@@ -1,0 +1,4132 @@
+{
+"/": {
+"h": "05a89d931d6e7558",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/about/": {
+"h": "910e4e55c660610c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/architectural-vs-3-tab-shingles/": {
+"h": "8f76a71861e7b081",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/asphalt-shingle-roofing/": {
+"h": "61a236fb91660f83",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/best-time-to-replace-roof/": {
+"h": "c238a123fd27793c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/choosing-a-roofer/": {
+"h": "40e4829a1d5f2191",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-coatings/": {
+"h": "9ac5b245319642c4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-inspection/": {
+"h": "40d4b6080372329f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-leak/": {
+"h": "ddc759b559cffda5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-maintenance/": {
+"h": "6db6b1e824300f56",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-replacement-cost/": {
+"h": "d19233645d987f32",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roof-warranty/": {
+"h": "dceda554f672e8e2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/commercial-roofing/": {
+"h": "f1f5d4336950f46c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/editorial-policy/": {
+"h": "3e07e364256939f1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/emergency-roof-repair/": {
+"h": "3aa97f59d8bd06a3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/emergency-roof-tarp/": {
+"h": "51d52fbf993f3994",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/faq/": {
+"h": "deb7e1ba14658e5e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/flat-roof-repair/": {
+"h": "dc3dfd32c1beea69",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/flat-roof-types/": {
+"h": "c346a151a2d479f9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/free-roof-inspection/": {
+"h": "a2316a79c06389cf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/get-quotes/": {
+"h": "124d3eb821d8cb03",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/guides/": {
+"h": "a87e3788f4fdfe0c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/hail-damage-roof/": {
+"h": "6393869b10e17542",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/hoa-roof-replacement/": {
+"h": "d15208d59d774608",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/how-it-works/": {
+"h": "f99bd0444b1e8551",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/how-long-does-a-roof-last/": {
+"h": "47ea696c90de09de",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/ice-dams/": {
+"h": "c8486192d88e5688",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/impact-resistant-shingles/": {
+"h": "9e5c4d3f7c1d7e9f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/insurance-roof-replacement/": {
+"h": "fe21ba30770a5acc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/metal-roof-vs-shingles/": {
+"h": "36c54e19f44f74b8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/old-roof-insurance/": {
+"h": "c93cadf16ea4a6d6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/privacy/": {
+"h": "6402efbfd842b4b7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/replace-roof-before-solar/": {
+"h": "a1a2e72dede78061",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/residential-roofing/": {
+"h": "dcd23601189297dd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-algae-black-streaks/": {
+"h": "1129ddfdfd073878",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-cost-calculator/": {
+"h": "972dceda47c4e607",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-financing/": {
+"h": "78231d6c7b5c6cb9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-flashing/": {
+"h": "1327e1676b1b1b0b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-inspection/": {
+"h": "ab507abab84dd156",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-insurance-claim/": {
+"h": "8f0e0f9771190c8a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-leak/": {
+"h": "31a07c6c95f9e7dd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-overlay-vs-tear-off/": {
+"h": "5e3afce99bc4454e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-repair-cost/": {
+"h": "4a6dfa8ef0388538",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-repair-or-replace/": {
+"h": "64d3693e9e345e2f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-replacement-cost/": {
+"h": "b00e328ab901b1a5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-replacement-permit/": {
+"h": "c62b1940ad7c0805",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-replacement-process/": {
+"h": "0f5dc027999c331b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-restoration/": {
+"h": "c2304d593657d283",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-underlayment/": {
+"h": "dd1a001e9563fe7d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-ventilation/": {
+"h": "043a99c07868cb0f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roof-warranty/": {
+"h": "8562846b101979e6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/": {
+"h": "5870489408325662",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/abilene-tx/": {
+"h": "50cb715752174d55",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/akron-oh/": {
+"h": "11942e63b60561d6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alabama/": {
+"h": "ab842ac3975510fb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alafaya-fl/": {
+"h": "8fa7df3a95d2f924",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alameda-ca/": {
+"h": "d2a790ed46013304",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alaska/": {
+"h": "cc4e0fb6fa39e938",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/albany-ga/": {
+"h": "e30e3f127b1efd7e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/albany-ny/": {
+"h": "92fb703e19c21dbb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/albuquerque-nm/": {
+"h": "340a414f3dbad3fc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alexandria-va/": {
+"h": "ead49063a9ef49f3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alhambra-ca/": {
+"h": "a886c5a9c49df5d7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/allen-tx/": {
+"h": "49d123fde23219e5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/allentown-pa/": {
+"h": "c0f78ef4dd86f985",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/alpharetta-ga/": {
+"h": "26dd0fac063dcf97",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/amarillo-tx/": {
+"h": "a2b010933f9fd7f7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ames-ia/": {
+"h": "d9318984da9aea7a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/amherst-ny/": {
+"h": "9c12563c39775322",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/anaheim-ca/": {
+"h": "111097b8a74b300e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/anchorage-ak/": {
+"h": "979de710f0e35f04",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ann-arbor-mi/": {
+"h": "f2d419ba52ba86a8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/antioch-ca/": {
+"h": "2b7880416d0a1434",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/apple-valley-ca/": {
+"h": "fb40cd501bae36c9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/appleton-wi/": {
+"h": "7c9a6cdf7150b21f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arcadia-ca/": {
+"h": "c43478a91212074b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arden-arcade-ca/": {
+"h": "8cb376a314d509a6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arizona/": {
+"h": "ba92fd2095e9aa84",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arkansas/": {
+"h": "18f533f4f6a78a55",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arlington-heights-il/": {
+"h": "0f2a44579a896482",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arlington-tx/": {
+"h": "baedc755036c48a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arlington-va/": {
+"h": "16105a7fffe193fb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/arvada-co/": {
+"h": "0d6e9dc7e35b10db",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/asheville-nc/": {
+"h": "8a8e5c6cb8ecd05a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/atascocita-tx/": {
+"h": "122099b8ccc4b483",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/athens-ga/": {
+"h": "4cf745ea3c84284d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/atlanta-ga/": {
+"h": "8dde39e7b152d5db",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/auburn-al/": {
+"h": "af10f21943cdeb80",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/auburn-wa/": {
+"h": "3be4a618eecb418b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/aurora-co/": {
+"h": "85acce5846dc0495",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/aurora-il/": {
+"h": "dc2fbeb1dec72628",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/austin-tx/": {
+"h": "ac503a73270c16a5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/avondale-az/": {
+"h": "2cf7bdec22c44c50",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bakersfield-ca/": {
+"h": "dc6b3c5b6b6f5e89",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/baldwin-park-ca/": {
+"h": "6464e5d8b9cda1ea",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/baltimore-md/": {
+"h": "a947e06bd32a9fdf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bartlett-tn/": {
+"h": "d2bac6d873c1030f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/baton-rouge-la/": {
+"h": "8a369e81a4a7b15b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bayonne-nj/": {
+"h": "1e3d628cfb98a779",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/baytown-tx/": {
+"h": "3df51c086cb64b79",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/beaumont-tx/": {
+"h": "8cf749290aa73e3d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/beaverton-or/": {
+"h": "2024a26ce72fbc46",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bellevue-wa/": {
+"h": "a497905bfdfb8e0d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bellflower-ca/": {
+"h": "0c5ff575bc5cd337",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bellingham-wa/": {
+"h": "1e5a2df46c1fcc57",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bend-or/": {
+"h": "96ea67e1b10b2be9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/berkeley-ca/": {
+"h": "e946e743c00aed62",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bethesda-md/": {
+"h": "c3380027a866b3cb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bethlehem-pa/": {
+"h": "ef996086f9919c51",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/billings-mt/": {
+"h": "c1c452aeeabb0e32",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/birmingham-al/": {
+"h": "80b33a4a1477bd9a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bismarck-nd/": {
+"h": "b2d0b27223910ed9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/blaine-mn/": {
+"h": "4ccf83044d0075bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bloomington-il/": {
+"h": "7aeee49e5834548e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bloomington-in/": {
+"h": "7e30bc531c1a4b3f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bloomington-mn/": {
+"h": "8bba878664c8fca1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/boca-raton-fl/": {
+"h": "1afbd0ff9e5dd5e7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/boise-id/": {
+"h": "7c9592ab525eea11",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bolingbrook-il/": {
+"h": "e98b88e631b2d2cb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bossier-city-la/": {
+"h": "b61dd6d04dc812b9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/boston-ma/": {
+"h": "bdea022eaef519db",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/boulder-co/": {
+"h": "269723b7c1e63b89",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bowie-md/": {
+"h": "f2df786b5501cf2e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bowling-green-ky/": {
+"h": "51851c4b5d1ccdd7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/boynton-beach-fl/": {
+"h": "b2781af3f3ab950f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brandon-fl/": {
+"h": "81ae000b351fc45a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brentwood-ca/": {
+"h": "f5249ce36b836d4b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brentwood-ny/": {
+"h": "48ec3e088fabb6e6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bridgeport-ct/": {
+"h": "f207cd29e66888ba",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bristol-ct/": {
+"h": "8b43aa20d7e1bcc9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brockton-ma/": {
+"h": "528675894766d86d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/broken-arrow-ok/": {
+"h": "acda449b346db6b5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brookline-ma/": {
+"h": "cb8c7bcd6693147b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brooklyn-ny/": {
+"h": "3edf5896e96239a3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brooklyn-park-mn/": {
+"h": "8ad896b9095852cf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/broomfield-co/": {
+"h": "543d74c9fd051a74",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/brownsville-tx/": {
+"h": "df35c2559a5f19ce",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/bryan-tx/": {
+"h": "77474c0b4221c603",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/buena-park-ca/": {
+"h": "8fe1f7f2d3490765",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/buffalo-ny/": {
+"h": "2f68a0b304ee5ab1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/burbank-ca/": {
+"h": "1bc537a79ba6135f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/burnsville-mn/": {
+"h": "306edec925289deb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/california/": {
+"h": "21fbb4e8c0158f38",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/camarillo-ca/": {
+"h": "444b8a421ab2bd10",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cambridge-ma/": {
+"h": "22e502512befdc31",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/camden-nj/": {
+"h": "23e4d2ede366f7d3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/canton-mi/": {
+"h": "60c349cffab206d5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/canton-oh/": {
+"h": "c0948297aec74ec4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cape-coral-fl/": {
+"h": "2a1b451701f60ba6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/carlsbad-ca/": {
+"h": "bb7a331e0b6bed97",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/carmel-in/": {
+"h": "dd1a8026f70d8ddf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/carmichael-ca/": {
+"h": "eb12ef16b7b03557",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/carrollton-tx/": {
+"h": "573c0f9cd9fc6323",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/carson-ca/": {
+"h": "bacb53b1836b7248",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cary-nc/": {
+"h": "b2ddba3185c9dc10",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/casas-adobes-az/": {
+"h": "855a228eb7ecd918",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/casper-wy/": {
+"h": "57656e8681523444",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/castro-valley-ca/": {
+"h": "9bc2640b2f270b8a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cedar-park-tx/": {
+"h": "a0db4aa6f986b3e9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cedar-rapids-ia/": {
+"h": "e6f99671d2cb0860",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/centennial-co/": {
+"h": "501e2265aa4ed4ac",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/centreville-va/": {
+"h": "8e40d6766ff58346",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/champaign-il/": {
+"h": "5ff2a368ce76c736",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chandler-az/": {
+"h": "afd2a0ca7b816d22",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chapel-hill-nc/": {
+"h": "680fdba6ef4ce309",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/charleston-sc/": {
+"h": "b047c3352e0c2929",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/charlotte-nc/": {
+"h": "0a56cb8b22c7cbca",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chattanooga-tn/": {
+"h": "3bc49c90edbb700b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cheektowaga-ny/": {
+"h": "68bc556974e49bf9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cherry-hill-nj/": {
+"h": "025e76c6e7e36cb6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chesapeake-va/": {
+"h": "bcbd6f00f9736344",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cheyenne-wy/": {
+"h": "f450e8784f2eadd0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chicago-il/": {
+"h": "0e1dd6488aa454d8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chico-ca/": {
+"h": "4d9188d3cda60392",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chino-ca/": {
+"h": "b97d189a7d492eea",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chino-hills-ca/": {
+"h": "1be23870ba223fdc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/chula-vista-ca/": {
+"h": "e76630c13b012d17",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cicero-il/": {
+"h": "2a342e6f2a41064b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cincinnati-oh/": {
+"h": "4a3166d8cdbee7b6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/citrus-heights-ca/": {
+"h": "1b5b155526c000d6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/clarksville-tn/": {
+"h": "8ffe738aeb4abeaa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/clearwater-fl/": {
+"h": "dd0378e05cfbd01a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cleveland-oh/": {
+"h": "0600f2edc5b16cbc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/clifton-nj/": {
+"h": "3eee7da641fddd85",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/clinton-township-mi/": {
+"h": "25210cea57465d0e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/clovis-ca/": {
+"h": "4e9ee075e88f15ad",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/coconut-creek-fl/": {
+"h": "b47b85582088f3bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/college-station-tx/": {
+"h": "f6ed944450d5f5c0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/colorado-springs-co/": {
+"h": "f9a04d034d294be3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/colorado/": {
+"h": "f816ad14dd3a9f34",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/columbia-md/": {
+"h": "1e5c7edfa60c7464",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/columbia-mo/": {
+"h": "bd4982721577df6b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/columbia-sc/": {
+"h": "665d549fa0e2affe",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/columbus-ga/": {
+"h": "c0fe0789223eb00a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/columbus-oh/": {
+"h": "9432a3394cf5f882",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/compton-ca/": {
+"h": "ba19650bb0167f25",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/concord-ca/": {
+"h": "0f2b4061f7ba49ed",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/concord-nc/": {
+"h": "878bbc3e9d58a1fb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/connecticut/": {
+"h": "902e7031b9f95eed",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/conroe-tx/": {
+"h": "fdd987fdbe9824c8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/conway-ar/": {
+"h": "9a7d6a8d55c1d313",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/coon-rapids-mn/": {
+"h": "446f9b54948d7eb9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/coral-springs-fl/": {
+"h": "a2641a532a414f96",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/corona-ca/": {
+"h": "5fa957006b88e203",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/corpus-christi-tx/": {
+"h": "09e044243fea1545",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/costa-mesa-ca/": {
+"h": "2e1c2da565d6f1cd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/council-bluffs-ia/": {
+"h": "afb762305e12d689",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cranston-ri/": {
+"h": "a080712b429d6e8e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/cupertino-ca/": {
+"h": "a42257ae9e92fb24",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dale-city-va/": {
+"h": "b10c816ec91fc4c4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dallas-tx/": {
+"h": "72e6ae555e1f1890",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/daly-city-ca/": {
+"h": "327c5411336c5145",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/danbury-ct/": {
+"h": "d28c6b773b257577",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/davenport-ia/": {
+"h": "2d982d3b537ed4ae",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/davie-fl/": {
+"h": "6177de32667318c7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/davis-ca/": {
+"h": "3cac11bcc700fecd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dayton-oh/": {
+"h": "3d89ecb00707f7f4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/daytona-beach-fl/": {
+"h": "6dc52681b21ad7b0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dearborn-mi/": {
+"h": "858bb4373d1ad5f9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/decatur-il/": {
+"h": "cd5f12a7c770a4df",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/deerfield-beach-fl/": {
+"h": "96e3f491381b636a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/delaware/": {
+"h": "415f5a613c716ffd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/delray-beach-fl/": {
+"h": "12deb0278a03ff57",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/deltona-fl/": {
+"h": "baab6793cc88cf62",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/denton-tx/": {
+"h": "9eeb3b5a786e1b23",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/denver-co/": {
+"h": "45e6fcab7a6f7629",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/des-moines-ia/": {
+"h": "fc1ba30fa83929a2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/des-plaines-il/": {
+"h": "887b0daefd539ddb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/detroit-mi/": {
+"h": "4b5bf98d14006414",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/diamond-bar-ca/": {
+"h": "2c278e0939f47db3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/district-of-columbia/": {
+"h": "96d3715c90a51ec0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dothan-al/": {
+"h": "c9d47c37327fa253",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/downey-ca/": {
+"h": "765e12d733e6bc58",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dublin-ca/": {
+"h": "dc1b34b566c16371",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dubuque-ia/": {
+"h": "235e90b5973f560d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/duluth-mn/": {
+"h": "cbb180d982c656ba",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/dundalk-md/": {
+"h": "d4760740e4732163",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/durham-nc/": {
+"h": "13a463cedb4e1382",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/eagan-mn/": {
+"h": "374c5c08003b2cbe",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/east-los-angeles-ca/": {
+"h": "6cce92ed11f5447f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/east-orange-nj/": {
+"h": "4b613c429ff6539a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/eastvale-ca/": {
+"h": "5f612d7d4c18671e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/eau-claire-wi/": {
+"h": "18ca9aa58022d982",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/eden-prairie-mn/": {
+"h": "e7db51007bf8f89b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/edinburg-tx/": {
+"h": "532f96b71ca8e5e8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/edison-nj/": {
+"h": "53bcbb244748b7e0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/edmond-ok/": {
+"h": "d8d6d9f5acb28248",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/el-cajon-ca/": {
+"h": "36ccdb48d6557724",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/el-monte-ca/": {
+"h": "650d12947954420c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/el-paso-tx/": {
+"h": "c5a5d92ed6c5eaa3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/elgin-il/": {
+"h": "46be5f061014349d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/elizabeth-nj/": {
+"h": "df3221ec56bdfd0c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/elk-grove-ca/": {
+"h": "f3f81e5836941bce",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ellicott-city-md/": {
+"h": "f8a66b64da2008f0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/encinitas-ca/": {
+"h": "158c32fe725e2e7b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/enterprise-nv/": {
+"h": "befaf2c8935c9986",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/erie-pa/": {
+"h": "0b4e8a4aff62fcfa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/escondido-ca/": {
+"h": "8ba13abddd9484b1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/eugene-or/": {
+"h": "d947003f51bbc664",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/evanston-il/": {
+"h": "ff1541a98edeb750",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/evansville-in/": {
+"h": "2b8d6b8ac809e929",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/everett-wa/": {
+"h": "c6703c9c2efd3602",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fairfield-ca/": {
+"h": "d95186ffc04ed3f6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fairfield-ct/": {
+"h": "b005aef20dd3e542",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fall-river-ma/": {
+"h": "7512cab5a0b41bd0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fargo-nd/": {
+"h": "1d683f48884d3600",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/farmington-hills-mi/": {
+"h": "d482d5d25e46ed68",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fayetteville-ar/": {
+"h": "dbb4740b32e08b9a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fayetteville-nc/": {
+"h": "830b40d88d66f1d7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/federal-way-wa/": {
+"h": "11e51dae7c2ab626",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fishers-in/": {
+"h": "3730b7ea72f08896",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/flagstaff-az/": {
+"h": "d1b24a8111a23377",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/flint-mi/": {
+"h": "1f2bb22fa47a9516",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/florence-graham-ca/": {
+"h": "c766c89c785f33cd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/florida/": {
+"h": "b80e1c113af5b1b8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/flower-mound-tx/": {
+"h": "5608111583344554",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/folsom-ca/": {
+"h": "058280098a97b28c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fontana-ca/": {
+"h": "4c75c8fc813d54eb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-collins-co/": {
+"h": "02c197b5d7151efe",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-lauderdale-fl/": {
+"h": "6b96c0394246fbb6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-myers-fl/": {
+"h": "e3b75b5f0ada4114",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-smith-ar/": {
+"h": "f84ec2237fc7cef0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-wayne-in/": {
+"h": "9f7cfe5bac376439",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fort-worth-tx/": {
+"h": "9dc61604b55195c4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fountain-valley-ca/": {
+"h": "d6b4190e9661fedb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/framingham-ma/": {
+"h": "9c7217e0e99d1bbf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/franklin-tn/": {
+"h": "981b00423e1066dc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/frederick-md/": {
+"h": "7d61f7b87f519051",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fremont-ca/": {
+"h": "ee02502f0b5c2014",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fresno-ca/": {
+"h": "df53505c02617060",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/frisco-tx/": {
+"h": "b79e759ae402733b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/fullerton-ca/": {
+"h": "39d3a4c70a3a1099",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gainesville-fl/": {
+"h": "7440ea5d53aa3e82",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gaithersburg-md/": {
+"h": "43e08cbbd278f7e3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/garden-grove-ca/": {
+"h": "fdfe71d8e95f274f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gardena-ca/": {
+"h": "2b70ecdec0b6574a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/garland-tx/": {
+"h": "51bfedf4007a1096",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gary-in/": {
+"h": "0d5d8663dc0d81f1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gastonia-nc/": {
+"h": "7c8a03b91034d9b2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/georgetown-tx/": {
+"h": "6cbaa2b009910959",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/georgia/": {
+"h": "1b2cf2e9c001b21e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/germantown-md/": {
+"h": "a6da46c16f07d20d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gilbert-az/": {
+"h": "96f31ddb4d85172e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/glen-burnie-md/": {
+"h": "eb2db284cb826054",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/glendale-az/": {
+"h": "896e9e89eef16fa5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/glendale-ca/": {
+"h": "13c8cff103ef3f4b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/goodyear-az/": {
+"h": "f6bffbfbbb99e678",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/grand-forks-nd/": {
+"h": "6454a44191f4e5f2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/grand-junction-co/": {
+"h": "16b5909f5c956801",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/grand-prairie-tx/": {
+"h": "4ded9e816bd438a0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/grand-rapids-mi/": {
+"h": "f60934cdcc258921",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/great-falls-mt/": {
+"h": "f783ad54521030fe",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/greeley-co/": {
+"h": "147a7803c188922b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/green-bay-wi/": {
+"h": "967df25694e92ac1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/greenburgh-ny/": {
+"h": "07dfd215cf60bfde",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/greensboro-nc/": {
+"h": "cbf43adc68216b39",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/greenville-nc/": {
+"h": "2e565ef2624c6d3f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/greenville-sc/": {
+"h": "fbe2b8d3d5c7773a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gresham-or/": {
+"h": "02a689c2d5ccc385",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/gulfport-ms/": {
+"h": "c3053f36c5f2e1e8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hamden-ct/": {
+"h": "04289492fd330e23",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hamilton-oh/": {
+"h": "cab7376916d378ae",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hammond-in/": {
+"h": "4c8b179fab5d99c8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hampton-va/": {
+"h": "3f7759bf8edbc688",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/harlingen-tx/": {
+"h": "6b587761f12ca743",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hartford-ct/": {
+"h": "e65cc9630c1de854",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/haverhill-ma/": {
+"h": "8d2ca8b201cb8686",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hawaii/": {
+"h": "f39603af07f41cb6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hawthorne-ca/": {
+"h": "77dc3e7bf5a077b8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hayward-ca/": {
+"h": "6c9cc094739587f2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hemet-ca/": {
+"h": "1020dff2b3a7db04",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/henderson-nv/": {
+"h": "de39d57e220fdb6c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hesperia-ca/": {
+"h": "a6f59995bf03d587",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hialeah-fl/": {
+"h": "9a725c5a010e08d5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/high-point-nc/": {
+"h": "32d23e89301eef25",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/highlands-ranch-co/": {
+"h": "1f8f3604d5c22357",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hillsboro-or/": {
+"h": "def465b55b3b97e1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hollywood-fl/": {
+"h": "51d993ad15a49042",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/homestead-fl/": {
+"h": "f04bfb95678236fe",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/honolulu-hi/": {
+"h": "e83603926d33f922",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/hoover-al/": {
+"h": "43bac0f8137e7a1b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/houston-tx/": {
+"h": "d7d679b9b1e77623",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/huntington-beach-ca/": {
+"h": "c67c44beb806dbde",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/huntington-park-ca/": {
+"h": "4cda6751b3d34c3b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/huntsville-al/": {
+"h": "d4c279c6cfbd5113",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/idaho-falls-id/": {
+"h": "816f03dd8c3b6f15",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/idaho/": {
+"h": "dc06291938541976",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/illinois/": {
+"h": "2b31a89a64356293",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/independence-mo/": {
+"h": "275926c3043c7633",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/indiana/": {
+"h": "adeb417b9f6d5020",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/indianapolis-in/": {
+"h": "e1858d177084b975",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/indio-ca/": {
+"h": "dcb6f3c729c5f69f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/inglewood-ca/": {
+"h": "75d9f51c9a31158e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/iowa-city-ia/": {
+"h": "d299894d9206831c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/iowa/": {
+"h": "d90f4c1aaef599ee",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/irvine-ca/": {
+"h": "f1d717cb35716f5f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/irving-tx/": {
+"h": "1e91fd31a93eba28",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/irvington-nj/": {
+"h": "a352e135a223d3d2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jackson-ms/": {
+"h": "68b6cf3ebb95a216",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jackson-tn/": {
+"h": "68376f54795ea3d2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jacksonville-fl/": {
+"h": "2b79e73fad8f6447",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jacksonville-nc/": {
+"h": "52667aaad31aab12",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/janesville-wi/": {
+"h": "df663810aa734a0e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jersey-city-nj/": {
+"h": "b1bc7010876534c2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/johns-creek-ga/": {
+"h": "aadbe8b865aa60b1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/johnson-city-tn/": {
+"h": "edc02ae98f7b289f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/joliet-il/": {
+"h": "93edbc05846ad527",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jonesboro-ar/": {
+"h": "2a8aeb8ddb79827b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/jupiter-fl/": {
+"h": "07299554248f69eb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kalamazoo-mi/": {
+"h": "591e71ac99f79ec4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kansas-city-ks/": {
+"h": "b78ea941aee50cfc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kansas-city-mo/": {
+"h": "f6a47c2e2d5476ac",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kansas/": {
+"h": "997e64f8280f5d1b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kendall-fl/": {
+"h": "36f1dbe084bc1d94",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kenner-la/": {
+"h": "064f7ee75f7b5136",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kennewick-wa/": {
+"h": "02368061beb35075",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kenosha-wi/": {
+"h": "437313f964daf994",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kent-wa/": {
+"h": "e124246ecf541483",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kentucky/": {
+"h": "fe809c8f9212d34d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/killeen-tx/": {
+"h": "1bbbb16abd20f9bb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kirkland-wa/": {
+"h": "014b637b203a0b11",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kissimmee-fl/": {
+"h": "fda070a984db7353",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/knoxville-tn/": {
+"h": "2d2597bf06fe81d6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/kokomo-in/": {
+"h": "4c4f63c5a9f3b73b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/la-habra-ca/": {
+"h": "508e5f0d9e39be01",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/la-mesa-ca/": {
+"h": "53c9a15a1e966f30",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lafayette-in/": {
+"h": "383a05e86082d197",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lafayette-la/": {
+"h": "e45c7120269b140a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/laguna-niguel-ca/": {
+"h": "c3e556318a7baa6c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lake-charles-la/": {
+"h": "29f75b2942371bf2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lake-elsinore-ca/": {
+"h": "16ecf7ba4a2632fd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lake-forest-ca/": {
+"h": "85be51972cf34515",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lakeland-fl/": {
+"h": "b37b47a667d201b6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lakeville-mn/": {
+"h": "0e843aac8593fc68",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lakewood-ca/": {
+"h": "48b1f2c91a2bcb87",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lakewood-co/": {
+"h": "6c53d7fa7420d925",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lakewood-wa/": {
+"h": "27935c58e2c394c5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lancaster-ca/": {
+"h": "0b6aed15e3dd8d7c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lancaster-pa/": {
+"h": "14a3bbe11a43a523",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lansing-mi/": {
+"h": "902db35d1437f545",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/laredo-tx/": {
+"h": "eff1df8adc08b927",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/largo-fl/": {
+"h": "7f6416134707e4b2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/las-cruces-nm/": {
+"h": "37e465577f5126a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/las-vegas-nv/": {
+"h": "3f63039b1f9fd72d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lauderhill-fl/": {
+"h": "19d8a0674e90530e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lawrence-ks/": {
+"h": "a540ce197a9f43d2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lawrence-ma/": {
+"h": "06636a68888a2aed",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lawton-ok/": {
+"h": "6512ea0faa1af30a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/layton-ut/": {
+"h": "c0fb01bed0487ae8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/league-city-tx/": {
+"h": "4d5d54a26ae8cea9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lee-s-summit-mo/": {
+"h": "dc418b1020f0eaea",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lehi-ut/": {
+"h": "bf327f0fb0f8db8c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lehigh-acres-fl/": {
+"h": "933d52316f3db4ce",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lewisville-tx/": {
+"h": "e4c254b378166559",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lexington-ky/": {
+"h": "1cd847a9b1334f5f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lincoln-ne/": {
+"h": "52abe41f2c5f56cd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/little-rock-ar/": {
+"h": "d73174c6f6eeeb31",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/livermore-ca/": {
+"h": "ceb0c0ae4e95a4df",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/livonia-mi/": {
+"h": "bb8bbed5812ae8c6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lodi-ca/": {
+"h": "ce6934ac03353930",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/long-beach-ca/": {
+"h": "47496fc73e44889c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/longmont-co/": {
+"h": "8b72749598083f32",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/longview-tx/": {
+"h": "6905c770d49ebeaf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lorain-oh/": {
+"h": "a522eef2cbce4e69",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/los-angeles-ca/": {
+"h": "5eaff71388cff02d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/louisiana/": {
+"h": "449b9102915408d2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/louisville-ky/": {
+"h": "8229d3d74730167b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/loveland-co/": {
+"h": "ea4e2c2f3bcfd21c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lowell-ma/": {
+"h": "ede021513cc9f7d4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lubbock-tx/": {
+"h": "d1cdf434fdf2495e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lynchburg-va/": {
+"h": "4ac77eebf41a8826",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lynn-ma/": {
+"h": "631f9e198523712e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/lynwood-ca/": {
+"h": "f5b80fa58be1674f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/macon-ga/": {
+"h": "e3b0b3259effbff8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/madera-ca/": {
+"h": "88b14665b59056f6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/madison-wi/": {
+"h": "eb2c8af822412f3a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/maine/": {
+"h": "f121f59caa2d1032",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/malden-ma/": {
+"h": "1dbc20eb3c683120",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/manchester-nh/": {
+"h": "b8a69b9d47950f27",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/manhattan-ny/": {
+"h": "69cf70a25b4ccfbf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mansfield-tx/": {
+"h": "30101d8d4d18a391",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/manteca-ca/": {
+"h": "f601ca96c504f44a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/maple-grove-mn/": {
+"h": "ea33f395b3288072",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/margate-fl/": {
+"h": "f796bd4447c4eb9a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/marietta-ga/": {
+"h": "3fa733ae1a797ea5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/maryland/": {
+"h": "a5b3b589c24e655c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/marysville-wa/": {
+"h": "92d55e6edacde0fd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/massachusetts/": {
+"h": "02b7c67fabdbc7f6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mcallen-tx/": {
+"h": "9edc1b86f1910587",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mckinney-tx/": {
+"h": "840d8efaa4e1afc4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/medford-ma/": {
+"h": "7b390101aa4d0ef9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/medford-or/": {
+"h": "7bed632b24efb39e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/melbourne-fl/": {
+"h": "c5e08ac8f6d57bc3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/memphis-tn/": {
+"h": "52fa0f3a6f49a08e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/menifee-ca/": {
+"h": "b36a2d58d5e3516a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/merced-ca/": {
+"h": "231958a7d7e4a266",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/meriden-ct/": {
+"h": "daedd70530230f91",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/meridian-id/": {
+"h": "7036c42d297332a6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mesa-az/": {
+"h": "4f5d192bd2f4b712",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mesquite-tx/": {
+"h": "189108dae61533cc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/metairie-la/": {
+"h": "82dc8f905d159830",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/miami-beach-fl/": {
+"h": "1b76ff461c466787",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/miami-fl/": {
+"h": "89e29d87277dc1ba",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/miami-gardens-fl/": {
+"h": "85507e7b08bc6091",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/michigan/": {
+"h": "6995ce2f0a5ad6aa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/midland-tx/": {
+"h": "ea3ea0a97837b811",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/midwest-city-ok/": {
+"h": "1f211da06020b015",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/millcreek-ut/": {
+"h": "f43a8ee760a744a0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/milpitas-ca/": {
+"h": "350fba556218528a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/milwaukee-wi/": {
+"h": "6da7218113ae2350",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/minneapolis-mn/": {
+"h": "1cd5fe08685d7d3b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/minnesota/": {
+"h": "45ab27682862d74d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/miramar-fl/": {
+"h": "ffacb6b0e8d4058a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mission-tx/": {
+"h": "e6449a87f8fc2184",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mission-viejo-ca/": {
+"h": "5558b85762c3795c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mississippi/": {
+"h": "727e01bcfa1f2359",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/missoula-mt/": {
+"h": "7c28dc850dd118a8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/missouri-city-tx/": {
+"h": "c9e428f9bae9e99f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/missouri/": {
+"h": "7dd4b6822f9eb9ec",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mobile-al/": {
+"h": "9279e2a818e59323",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/modesto-ca/": {
+"h": "60c0ecd487db3a2e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/montana/": {
+"h": "e9018e7edb338ef9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/montebello-ca/": {
+"h": "136ab386b02a88dd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/monterey-park-ca/": {
+"h": "273942d5e2e6d3af",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/montgomery-al/": {
+"h": "10a644179212c859",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/moore-ok/": {
+"h": "caf4d2714294df79",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/moreno-valley-ca/": {
+"h": "2536b0fbf4e18eab",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mount-pleasant-sc/": {
+"h": "6a4d0bc6040c03aa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mount-vernon-ny/": {
+"h": "7b22042d158f28ec",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/mountain-view-ca/": {
+"h": "3136910bc7643e88",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/muncie-in/": {
+"h": "57039c22e76cbc5a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/murfreesboro-tn/": {
+"h": "ad6615ab2d5dafea",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/murrieta-ca/": {
+"h": "6d7431a57fae3d71",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/nampa-id/": {
+"h": "d716a39c37339a1f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/napa-ca/": {
+"h": "a8d7a17f2ecb962a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/naperville-il/": {
+"h": "42273de35aab597f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/nashua-nh/": {
+"h": "be77fa173674d119",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/nashville-tn/": {
+"h": "1a9ca333225e0bd4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/national-city-ca/": {
+"h": "0bc55b19aa48d17d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/nebraska/": {
+"h": "6feee6c70c17ddf7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/nevada/": {
+"h": "916054f051135915",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-bedford-ma/": {
+"h": "15b415ab4a32064a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-braunfels-tx/": {
+"h": "457885eb0f7a62bf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-britain-ct/": {
+"h": "89ceedcde577e9bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-brunswick-nj/": {
+"h": "d462d75a4129f45c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-hampshire/": {
+"h": "e135905b9005897c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-haven-ct/": {
+"h": "01e8e8ae305bd2a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-jersey/": {
+"h": "35402d63c6da9216",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-mexico/": {
+"h": "601279869f8e07b9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-orleans-la/": {
+"h": "d2173bc16e89b596",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-rochelle-ny/": {
+"h": "3c9f2469f3094520",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-york-city-ny/": {
+"h": "d8d47c8dae180e3f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/new-york/": {
+"h": "c4252298f7574099",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/newark-nj/": {
+"h": "3834c484839d14a8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/newport-beach-ca/": {
+"h": "5bcb699c02d28d66",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/newport-news-va/": {
+"h": "c2bb39bf9c128b46",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/newton-ma/": {
+"h": "6704da4cb94ebd33",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/noblesville-in/": {
+"h": "5c7e55e354904c52",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/norfolk-va/": {
+"h": "2a876ffb915e75c7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/norman-ok/": {
+"h": "0a7c6a17e3696546",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-bergen-nj/": {
+"h": "b5b0dbc0397f8c6d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-carolina/": {
+"h": "a396eafa509510f3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-charleston-sc/": {
+"h": "df09d444cb8aef2c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-dakota/": {
+"h": "93c7e2299083c8cc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-las-vegas-nv/": {
+"h": "93e7febfa84fc99d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-little-rock-ar/": {
+"h": "550867e3461898d7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-miami-fl/": {
+"h": "6e003da9eba37185",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-port-fl/": {
+"h": "ff85da4966e7dc78",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/north-richland-hills-tx/": {
+"h": "92476d36124b015b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/norwalk-ca/": {
+"h": "fc84ca8351b8d8ab",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/norwalk-ct/": {
+"h": "cecf01662c873971",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/novi-mi/": {
+"h": "5cfd851bdbe7a1b6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/o-fallon-mo/": {
+"h": "63f176e00bdd3e79",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oakland-ca/": {
+"h": "b3e7248d051f7e51",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ocala-fl/": {
+"h": "88d6f994fcd68dfb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oceanside-ca/": {
+"h": "71e626b7d50ae7d4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/odessa-tx/": {
+"h": "c2568f06ca891283",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ogden-ut/": {
+"h": "09f9f3c6c966e838",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ohio/": {
+"h": "2b83685c2c6e6dd8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oklahoma-city-ok/": {
+"h": "aa475691453f0508",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oklahoma/": {
+"h": "ef660467b3944a42",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/olathe-ks/": {
+"h": "bccf15a6c1e7fe9b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/omaha-ne/": {
+"h": "42757576ffbc85d4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ontario-ca/": {
+"h": "f6f71ba00b31edeb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/orange-ca/": {
+"h": "dd19dd7a1ce2554c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oregon/": {
+"h": "848b5cc94fae9f25",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/orem-ut/": {
+"h": "89123fe900726b3b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/orland-park-il/": {
+"h": "b4d43b1b1baf97f5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/orlando-fl/": {
+"h": "d93d2b960767d6a5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oshkosh-wi/": {
+"h": "996284ca0d85908f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/overland-park-ks/": {
+"h": "4013f98d2b07b373",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/owensboro-ky/": {
+"h": "0f9a090f45e496a5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/oxnard-ca/": {
+"h": "d6c0ed9496e1cd1c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palatine-il/": {
+"h": "d06e89dd31950190",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palm-bay-fl/": {
+"h": "334b76163e899363",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palm-coast-fl/": {
+"h": "1fb11cebfde8dc47",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palm-harbor-fl/": {
+"h": "574adbaa034d7daa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palmdale-ca/": {
+"h": "e51403809262a89e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/palo-alto-ca/": {
+"h": "3e745b4399165f3f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/paradise-nv/": {
+"h": "8519626efbed703b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/parma-oh/": {
+"h": "47fb4cd41b139f6a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pasadena-ca/": {
+"h": "93fd5c757656163d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pasadena-tx/": {
+"h": "01d3882d8c2da188",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pasco-wa/": {
+"h": "90cba774f0a90cab",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/passaic-nj/": {
+"h": "df3371e921576b95",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/paterson-nj/": {
+"h": "ab0ea9affdfc0ced",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pawtucket-ri/": {
+"h": "1d00e9de98793604",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pearland-tx/": {
+"h": "ec71c37ddf0725b1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pembroke-pines-fl/": {
+"h": "70b821cf944fbdc5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pennsylvania/": {
+"h": "aea16a59adff5276",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/peoria-az/": {
+"h": "365781fd513527b9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/peoria-il/": {
+"h": "63b0286bc31cc5bc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/perris-ca/": {
+"h": "8b716c552aaca594",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/petaluma-ca/": {
+"h": "f8484a1300d0c06b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pflugerville-tx/": {
+"h": "9ccbcaff00f9e7bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pharr-tx/": {
+"h": "9ba5abe70d541eb6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/philadelphia-pa/": {
+"h": "787d91093b0078df",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/phoenix-az/": {
+"h": "c550fc1f836ea863",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pico-rivera-ca/": {
+"h": "976a70b3009b3cbc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pine-hills-fl/": {
+"h": "7086f840849548e3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pittsburg-ca/": {
+"h": "324003149ef51c39",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pittsburgh-pa/": {
+"h": "57e3b5a7357f96bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/plano-tx/": {
+"h": "2262dd54da50f0f2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/plantation-fl/": {
+"h": "97e938a9bf47f360",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pleasanton-ca/": {
+"h": "e5187bd66cb4825f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/plymouth-mn/": {
+"h": "d01cc0f38d2b708c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pomona-ca/": {
+"h": "d95ea86b1ba6901b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pompano-beach-fl/": {
+"h": "ef87349cddcf28e7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pontiac-mi/": {
+"h": "4f2fb362616a65a2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/port-orange-fl/": {
+"h": "64befaaf788147ab",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/port-saint-lucie-fl/": {
+"h": "cd6322a00e3e659f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/portland-me/": {
+"h": "01852e4a3e28140b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/portland-or/": {
+"h": "7757de857cb88fa5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/portsmouth-va/": {
+"h": "c83107de6e4fbb03",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/providence-ri/": {
+"h": "7d75b16854aa48a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/provo-ut/": {
+"h": "a3eac9786dc03794",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/pueblo-co/": {
+"h": "557f8a9adec5115a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/queens-ny/": {
+"h": "aa33765a097b9cdb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/quincy-ma/": {
+"h": "24bff974c03d388d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/racine-wi/": {
+"h": "892af073baa72c97",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/raleigh-nc/": {
+"h": "c68e86f3d8722d7e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rancho-cordova-ca/": {
+"h": "004ee2d7c3efba59",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rancho-cucamonga-ca/": {
+"h": "13e5c5686a37426d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rapid-city-sd/": {
+"h": "9e0dae90cafdcef5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/reading-pa/": {
+"h": "883b3083e9742ca0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/redding-ca/": {
+"h": "84bd54d5328c76ad",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/redlands-ca/": {
+"h": "3b984c7f93966cb2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/redmond-wa/": {
+"h": "be09936706aa103a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/redondo-beach-ca/": {
+"h": "0e621c4ba114d953",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/redwood-city-ca/": {
+"h": "b6acbe5726cbc48c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/reno-nv/": {
+"h": "06b58ea3a1c390ce",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/renton-wa/": {
+"h": "ff710bf2c8dfece3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/reston-va/": {
+"h": "437f59b23a6b3800",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rhode-island/": {
+"h": "00bc305a5cd50b87",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rialto-ca/": {
+"h": "5a21449f78f6fab1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/richardson-tx/": {
+"h": "4a18e875252c80c4",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/richmond-ca/": {
+"h": "4d857c78d1c24304",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/richmond-va/": {
+"h": "ab994263eb6f54ae",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rio-rancho-nm/": {
+"h": "382747cad07e7afd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/riverside-ca/": {
+"h": "61fa96bb4fc5bfbf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/riverview-fl/": {
+"h": "78b11223b6970154",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/roanoke-va/": {
+"h": "c448bf5f2c52eeaf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rochester-hills-mi/": {
+"h": "3af6ae5d764bbf8c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rochester-mn/": {
+"h": "447e9a418166fa19",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rochester-ny/": {
+"h": "cca2059a02c6bcda",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rock-hill-sc/": {
+"h": "6d0631b178988720",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rockford-il/": {
+"h": "7ef015246e409c8b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rocklin-ca/": {
+"h": "17c2401a81c410f9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rockville-md/": {
+"h": "91154f9fe7a2bdc3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rogers-ar/": {
+"h": "c65f8bb10c566ac0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/roseville-ca/": {
+"h": "7bcde9f2ffbf0e07",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/roswell-ga/": {
+"h": "bf6e1fa035f2c428",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/round-rock-tx/": {
+"h": "c8665c3c6ec8ebf5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/rowlett-tx/": {
+"h": "dd5219cfa8483561",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/royal-oak-mi/": {
+"h": "d3cf82bc6eb7262c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sacramento-ca/": {
+"h": "f254879b87050a21",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/saint-charles-mo/": {
+"h": "fc2604c1a401fd00",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/saint-clair-shores-mi/": {
+"h": "2591e51841801d80",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/saint-cloud-mn/": {
+"h": "b5d4fda4eb29edee",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/saint-george-ut/": {
+"h": "9cabbf77c913334a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/saint-joseph-mo/": {
+"h": "446d88f59d3640f2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/salem-or/": {
+"h": "efaa3c4ddee3a755",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/salinas-ca/": {
+"h": "df27db2648c54293",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/salt-lake-city-ut/": {
+"h": "6e900961deef50cb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-angelo-tx/": {
+"h": "d28c809cb653886f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-antonio-tx/": {
+"h": "6ebcd2c75d485277",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-bernardino-ca/": {
+"h": "485431ff7e61d4cf",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-clemente-ca/": {
+"h": "d5c55a3c2f1920a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-diego-ca/": {
+"h": "a1e894a6ee55cc8c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-francisco-ca/": {
+"h": "5217afcf466e03ca",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-jose-ca/": {
+"h": "b7a80d498853d347",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-leandro-ca/": {
+"h": "68a1eb69307c8675",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-marcos-ca/": {
+"h": "bb7aba66ce9c3bc5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-marcos-tx/": {
+"h": "06e7f7ab379a03a8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-mateo-ca/": {
+"h": "56c2c845006acfbb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-rafael-ca/": {
+"h": "8d96d6377a9b4d36",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-ramon-ca/": {
+"h": "23b770bb7345ad81",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/san-tan-valley-az/": {
+"h": "a32c499d059302ea",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sandy-springs-ga/": {
+"h": "d0f485cc5fca2600",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sandy-ut/": {
+"h": "34691538341f21be",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sanford-fl/": {
+"h": "25d0ddfc62e24e52",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-ana-ca/": {
+"h": "8aa423e64cd22204",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-barbara-ca/": {
+"h": "edc8cb149aa2a076",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-clara-ca/": {
+"h": "13829e6880c7d68b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-clarita-ca/": {
+"h": "724400eb682ed9d8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-cruz-ca/": {
+"h": "200d822b9caab7a9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-fe-nm/": {
+"h": "7a1623d776465878",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-maria-ca/": {
+"h": "7466d3d96ce704e2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-monica-ca/": {
+"h": "59168f537bac071e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santa-rosa-ca/": {
+"h": "b386fbc1dba4fda0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/santee-ca/": {
+"h": "444b7c681f17f7b1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/savannah-ga/": {
+"h": "31b8ba623f2edd5a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/schaumburg-il/": {
+"h": "61b8be21253f1203",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/schenectady-ny/": {
+"h": "5e42a2cec142f213",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/scottsdale-az/": {
+"h": "5d34bacab0a986e6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/scranton-pa/": {
+"h": "40b59e3b51f90ff9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/seattle-wa/": {
+"h": "589c347d69095871",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/shawnee-ks/": {
+"h": "a59585fbfb7dccba",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/shelby-mi/": {
+"h": "05fab9ab21db1912",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/shreveport-la/": {
+"h": "8c0d5e5724bf3bd0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/silver-spring-md/": {
+"h": "844fe4ba79d36b75",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/simi-valley-ca/": {
+"h": "26c74b90976d5a6e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sioux-city-ia/": {
+"h": "419781937b1f723e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sioux-falls-sd/": {
+"h": "728d41d660fcea34",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/skokie-il/": {
+"h": "86b1aea45fe78039",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/somerville-ma/": {
+"h": "d53ef1d74cb727a8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-bend-in/": {
+"h": "f096004bdb51b910",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-carolina/": {
+"h": "eda727f4a8fd7740",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-dakota/": {
+"h": "062e6e4a9c9fd6de",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-gate-ca/": {
+"h": "cb9e2bdb9f0ab352",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-jordan-ut/": {
+"h": "6fa689b49ea96c94",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-san-francisco-ca/": {
+"h": "e8357f3f3cf5e88d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/south-whittier-ca/": {
+"h": "d286824858f9c1fa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/southfield-mi/": {
+"h": "5bc4da654b183ada",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sparks-nv/": {
+"h": "c4efa49c45a4fe4c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/spokane-valley-wa/": {
+"h": "8ad58b2cd292a249",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/spokane-wa/": {
+"h": "9f8888eff83eb0c2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/spring-hill-fl/": {
+"h": "a588e5a49c7046f1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/spring-valley-nv/": {
+"h": "96c08c77f50cf584",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springdale-ar/": {
+"h": "38cfdfa6f224ee60",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springfield-il/": {
+"h": "48e05aec7df4ee57",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springfield-ma/": {
+"h": "70e12ef5d08dff6f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springfield-mo/": {
+"h": "f2489c9edc21cc89",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springfield-oh/": {
+"h": "5e92132858b817a5",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/springfield-or/": {
+"h": "28056f53eb4fe5db",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/st-louis-mo/": {
+"h": "885b510f16fbbfa7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/st-paul-mn/": {
+"h": "6cfdce1223da0667",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/st-petersburg-fl/": {
+"h": "d9799d0e224d0880",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/stamford-ct/": {
+"h": "2f466726680296aa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/staten-island-ny/": {
+"h": "cd68b273786b5ac7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sterling-heights-mi/": {
+"h": "57fd3c4774517112",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/stockton-ca/": {
+"h": "650397e263d1df5f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/suffolk-va/": {
+"h": "1e7b1e8113f0f669",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sugar-land-tx/": {
+"h": "107628a1d5c86b3a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sunnyvale-ca/": {
+"h": "4f863716620caad9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sunrise-fl/": {
+"h": "37c355c6d7894be1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/sunrise-manor-nv/": {
+"h": "26632473d13db7d0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/surprise-az/": {
+"h": "5996ac3ea9cc9464",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/syracuse-ny/": {
+"h": "789e8d666225f22d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tacoma-wa/": {
+"h": "004ea7be1a99e035",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tallahassee-fl/": {
+"h": "4f129b04cc5a1c1b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tamarac-fl/": {
+"h": "c65d5bb9cee51d8b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tampa-fl/": {
+"h": "9b65a2d8cfb76659",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/taunton-ma/": {
+"h": "9a6afff810b9b73c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/taylor-mi/": {
+"h": "8597d3a997fa0a20",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/taylorsville-ut/": {
+"h": "e8653585ab618c74",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/temecula-ca/": {
+"h": "f8d643e6ee1c7fa2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tempe-az/": {
+"h": "458a5fbee959de0d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/temple-tx/": {
+"h": "b67cf8310e78b474",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tennessee/": {
+"h": "29f0d95bee880cd7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/terre-haute-in/": {
+"h": "b31bb46e8fe8cd86",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/texas/": {
+"h": "c08bfa32c458b093",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/the-bronx-ny/": {
+"h": "12509f4eb210c5c7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/the-woodlands-tx/": {
+"h": "4afd864140a230ff",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/thornton-co/": {
+"h": "73fa5d07b04e47c6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/thousand-oaks-ca/": {
+"h": "23d03f72683f2d67",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tinley-park-il/": {
+"h": "e6efc4e8dc6238ec",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/toledo-oh/": {
+"h": "cc226bdfdcf92e5c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/toms-river-nj/": {
+"h": "1b0febde565dfed0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/topeka-ks/": {
+"h": "dcae5bf4c8510aee",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/torrance-ca/": {
+"h": "761928e4fa87b8c3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/town-n-country-fl/": {
+"h": "cf730189b628721f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tracy-ca/": {
+"h": "2fe23e4dd61d71b8",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/trenton-nj/": {
+"h": "ed2773ae940ee513",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/troy-mi/": {
+"h": "dc2f429977aeee23",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tucson-az/": {
+"h": "0bb5ac352ba75509",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tulare-ca/": {
+"h": "bd50d5ee7d8bd85f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tulsa-ok/": {
+"h": "8f69bb3df62eb6db",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/turlock-ca/": {
+"h": "2e602a9c4c563e35",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tuscaloosa-al/": {
+"h": "526f04949e7d5fdc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tustin-ca/": {
+"h": "c0e75baf57deea87",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/tyler-tx/": {
+"h": "6d59a192d3b2b5e6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/union-city-ca/": {
+"h": "c00bb2771b9d77d0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/union-city-nj/": {
+"h": "e53c3aa83cc06403",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/upland-ca/": {
+"h": "d92909d1f628dad9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/utah/": {
+"h": "3603cbd6a50b4234",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/utica-ny/": {
+"h": "c06e7772cbc3f381",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vacaville-ca/": {
+"h": "8ba6078a8b98c34f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vallejo-ca/": {
+"h": "a4327a03d7f438f3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vancouver-wa/": {
+"h": "3e56eec9d7a422d2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/ventura-ca/": {
+"h": "2b4109d5c4ce5bc1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vermont/": {
+"h": "adc27ea35dfc1eac",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/victoria-tx/": {
+"h": "a5d62740b134b601",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/victorville-ca/": {
+"h": "f09abebf96c8ff99",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vineland-nj/": {
+"h": "2933e6b1397f4af6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/virginia-beach-va/": {
+"h": "2965a502d04fe393",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/virginia/": {
+"h": "e81b77e2efdcfefa",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/visalia-ca/": {
+"h": "5700a7279a08db67",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/vista-ca/": {
+"h": "f0a630595cef5eb7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waco-tx/": {
+"h": "293dd0dd969bcc8d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waldorf-md/": {
+"h": "dceb02f1e90def19",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/walnut-creek-ca/": {
+"h": "e3c370c81e47a653",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waltham-ma/": {
+"h": "64441f4a62054743",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/warner-robins-ga/": {
+"h": "30fe2e3fbb5a0444",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/warren-mi/": {
+"h": "da01a693dd370d89",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/warwick-ri/": {
+"h": "324f43ed7021c7d7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/washington-dc-dc/": {
+"h": "1bdad5887070a668",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/washington/": {
+"h": "f27e9ac37660fd04",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waterbury-ct/": {
+"h": "2cab9f1e886161cc",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waterford-mi/": {
+"h": "e9dfabf0e33285a9",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waterloo-ia/": {
+"h": "ede023bbdb360386",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waukegan-il/": {
+"h": "058f906b435efe77",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/waukesha-wi/": {
+"h": "23ec9b1ae2784c5f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wayne-nj/": {
+"h": "0b04f2c025de37bd",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wellington-fl/": {
+"h": "a71411a2f7e3caa7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-allis-wi/": {
+"h": "b656bc781a28f0e6",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-bloomfield-township-mi/": {
+"h": "732ff5af8655b98b",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-covina-ca/": {
+"h": "d590d22816b797b0",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-des-moines-ia/": {
+"h": "ddffe071d0cf2571",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-hartford-ct/": {
+"h": "c6dae0e9578f52a1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-jordan-ut/": {
+"h": "ce169f466f184e10",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-palm-beach-fl/": {
+"h": "979a3b7f60806eda",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-valley-city-ut/": {
+"h": "745603ea683fd541",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/west-virginia/": {
+"h": "c017d204f15c4c89",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/westland-mi/": {
+"h": "1f68ff7c14cf8842",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/westminster-ca/": {
+"h": "77c057d506bc943f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/westminster-co/": {
+"h": "0b2ee7a4586513cb",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/weston-fl/": {
+"h": "9b49b90202039390",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/white-plains-ny/": {
+"h": "51f5956756e8c405",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/whittier-ca/": {
+"h": "c8a5042f34f432e2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wichita-falls-tx/": {
+"h": "88fd509036a2f528",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wichita-ks/": {
+"h": "66da2b4ee186d39c",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wilmington-de/": {
+"h": "6ca9c9e4ce14f68d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wilmington-nc/": {
+"h": "19588610964c2129",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/winston-salem-nc/": {
+"h": "56ce0666de849987",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wisconsin/": {
+"h": "b171582ee7cd994f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/woodbury-mn/": {
+"h": "bfaab0775648fbb3",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/woodland-ca/": {
+"h": "c0f9c06727d144c2",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/worcester-ma/": {
+"h": "6c7489598583ec6d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wyoming-mi/": {
+"h": "5386f951eaaf7ca1",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/wyoming/": {
+"h": "c4cc3087ac4032b7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/yakima-wa/": {
+"h": "cf2bbce279cc8e3d",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/yonkers-ny/": {
+"h": "09d40eff2869be39",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/yorba-linda-ca/": {
+"h": "79e50cd4104c3cad",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/youngstown-oh/": {
+"h": "b58589a87f929642",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/yuba-city-ca/": {
+"h": "3124cd52e276bf1e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofers/yuma-az/": {
+"h": "bca5da4353c64d22",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofing-estimate/": {
+"h": "e9304a891ac5637a",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofing-materials/": {
+"h": "91fb86b9761a5f0e",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/roofing-scams/": {
+"h": "a7647abc87deb768",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/signs-you-need-a-new-roof/": {
+"h": "94a8f60eb4ff7b72",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/storm-damage/": {
+"h": "0d8f967f588de870",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/terms/": {
+"h": "1dc7a4598870605f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/tile-roof/": {
+"h": "115aa17be29da4a7",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/tpo-vs-epdm/": {
+"h": "8257e9480168f447",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+},
+"/wind-mitigation-inspection/": {
+"h": "f443f83e819ee50f",
+"mod": "2026-11-26",
+"pub": "2026-11-26"
+}
+}

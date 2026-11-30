@@ -1,11 +1,19 @@
-# Tells IndexNow search engines (Bing, which feeds ChatGPT search, plus Yandex and others)
-# about the site's pages after each GitHub Pages deploy. Sends only public page URLs.
+# Tells IndexNow search engines (Bing, which feeds ChatGPT search and Copilot, plus Yandex and others)
+# about NEW or CHANGED pages after each GitHub Pages deploy. Sends only public page URLs.
+# Bing asks sites not to resubmit unchanged URLs, so this compares the sitemap's per-page <lastmod>
+# (set by tools/build.py from tools/pagedates.json) with the previous commit and sends only the
+# differences. A manual run (workflow_dispatch) with "all" sends every URL.
 name: indexnow
 on:
   workflow_run:
     workflows: ["pages-build-deployment"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      all:
+        description: "Send every sitemap URL (use rarely)"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -14,16 +22,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Submit sitemap URLs to IndexNow
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 2
+      - name: Work out which URLs are new or changed
+        env:
+          ALL: ${{ github.event.inputs.all || 'false' }}
         run: |
           KEY=$(grep -oP 'INDEXNOW_KEY = "\K[0-9a-f]+' tools/build.py)
+          git show HEAD~1:sitemap.xml > old-sitemap.xml 2>/dev/null || echo "" > old-sitemap.xml
           python3 - "$KEY" <<'PY'
-          import json, re, sys
+          import json, os, re, sys
           key = sys.argv[1]
-          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml").read())
-          body = {"host": "bedrockroof.com", "key": key, "keyLocation": f"https://bedrockroof.com/{key}.txt", "urlList": urls}
-          open("indexnow.json", "w").write(json.dumps(body))
-          print(len(urls), "urls")
+          pat = r"<loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?"
+          new = dict(re.findall(pat, open("sitemap.xml").read()))
+          old = dict(re.findall(pat, open("old-sitemap.xml").read()))
+          if os.environ.get("ALL") == "true":
+              urls = list(new)
+          else:
+              urls = [u for u, d in new.items() if old.get(u) != d]
+          print(len(urls), "new or changed urls of", len(new))
+          for u in urls[:50]: print(" ", u)
+          if urls:
+              open("indexnow.json", "w").write(json.dumps({"host": "bedrockroof.com", "key": key,
+                  "keyLocation": f"https://bedrockroof.com/{key}.txt", "urlList": urls[:10000]}))
           PY
+      - name: Send to IndexNow
+        run: |
+          if [ ! -f indexnow.json ]; then echo "Nothing new to announce"; exit 0; fi
           curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
             -H "Content-Type: application/json; charset=utf-8" --data @indexnow.json

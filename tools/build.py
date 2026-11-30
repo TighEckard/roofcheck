@@ -50,7 +50,9 @@ NAV = [("/how-it-works/", "How it works"), ("/guides/", "Guides"),
 ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "alternateName": ["Bedrock Roofing", "BedrockRoof", "bedrockroof.com"], "url": SITE + "/",
        "sameAs": ["https://www.facebook.com/profile.php?id=61596870171615"],
        "areaServed": {"@type": "Country", "name": "United States"},
-       "logo": SITE + "/assets/logo.svg", "email": EMAIL, **({"telephone": PHONE} if PHONE else {}),
+       "logo": SITE + "/assets/logo.svg", "email": EMAIL,
+       "disambiguatingDescription": "Nationwide roofing referral website (bedrockroof.com); not a roofing contractor and not affiliated with roofing companies that have similar names.",
+       "knowsAbout": ["Roof replacement", "Roof repair", "Roof inspection", "Storm and hail damage", "Roof insurance claims", "Commercial roofing", "Flat roofs (TPO, EPDM, PVC)", "Roofing materials"], **({"telephone": PHONE} if PHONE else {}),
        "description": "Bedrock Roof is a free referral service that connects U.S. homeowners with independent local roofing contractors for inspections and quotes. Bedrock Roof does not perform roofing work."}
 
 def fmt_phone(p):
@@ -182,13 +184,13 @@ def _early_cta(body, com=False):
     return bar + body
 
 def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
-    sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": UPDATED, "dateModified": UPDATED,
+    sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": "@@PUB@@", "dateModified": "@@MOD@@",
             "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
             "image": img(photo, 1200, 630)}]
     if faq: sch.append(faq_schema(faq))
     _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
     _fh = {"/free-roof-inspection/": "Request your free roof inspection", "/commercial-roof-inspection/": "Request a free commercial roof inspection"}.get(path)
-    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated {_dt0.date.fromisoformat(UPDATED).strftime("%B %-d, %Y")} &middot; By the {BRAND} team</p></div></section>
+    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
 <div class="wrap narrow prose"><figure class="lead-img">{pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{_early_cta(body, _com)}</div>
 <div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home")}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
@@ -532,7 +534,7 @@ editorial = f"""<section class="phero"><div class="wrap narrow"><p class="kick">
 <h2>What we won't publish</h2><ul><li>Made-up reviews, testimonials, project photos or job counts.</li><li>Claims that any roofer is licensed, insured or "certified" unless the homeowner can verify it.</li><li>Promises about insurance approval.</li></ul>
 <h2>How we make money</h2><p>Homeowners never pay us. Roofing contractors may pay us for introductions to homeowners who asked to be contacted. That doesn't change what our guides say. We recommend getting more than one quote and checking every contractor, including any we introduce you to.</p>
 <h2>Corrections</h2><p>If something on this site is wrong or out of date, email <a href="mailto:{EMAIL}">{EMAIL}</a>. We review every report and update the page and its date when we make a change.</p>
-<p class="small">Last reviewed {UPDATED}.</p></div>{cta()}"""
+<p class="small">Last reviewed <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>{cta()}"""
 
 # ------------------------------------------------------------------ commercial roofing
 com_faq = [
@@ -840,7 +842,7 @@ def city_page(r):
 <h2>Helpful guides</h2><p class="links">{city_guides(clim)}</p>
 {f'<h2>Roofers in nearby cities</h2><p class="links">{near_html}</p>' if near_html else ''}
 {f'<h2>More {sname} cities</h2><p class="links">{more_html}</p>' if more_html else ''}
-<p class="small">Sources: GeoNames (population), K&ouml;ppen-Geiger (climate), U.S. Census (county). Updated {UPDATED}.</p></div>
+<p class="small">Sources: GeoNames (population), K&ouml;ppen-Geiger (climate), U.S. Census (county). Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
 {faq_block(fq, f'{c} roofing questions')}{cta(f'Get a free roof quote in {c}')}"""
     city = {"@type": "City", "name": f"{c}, {sname}", "containedInPlace": {"@type": "State", "name": sname}}
     if r["lat"]: city["geo"] = {"@type": "GeoCoordinates", "latitude": round(r["lat"], 4), "longitude": round(r["lon"], 4)}
@@ -957,6 +959,21 @@ def recent_storms_html(c, st, days=120):
 
 LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS]
 
+def quick_answers():
+    """Each guide's 'Quick answer' box as one citable line, so AI assistants can quote a sourced answer with its URL."""
+    import re, html as H
+    docs = {p: d for p, d, _ in PAGES}
+    out = []
+    for u, t, _ in GUIDES:
+        m = re.search(r'<div class="callout[^"]*"><b>Quick answer:</b>(.*?)</div>', docs.get(u, ""), re.S)
+        if not m: continue
+        a = re.sub(r'<span class="src">.*?</span>', "", m.group(1), flags=re.S)
+        a = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", a))).strip()
+        src = re.search(r'<span class="src">(.*?)</span>', m.group(1), re.S)
+        src = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", src.group(1)))).strip() if src else ""
+        out.append(f"- **{t}** {a}" + (f" ({src})" if src else "") + f" {SITE}{u}")
+    return "\n".join(out)
+
 def llms():
     g = "\n".join(f"- [{t}]({SITE}{u}): {d}" for u, t, d in GUIDES)
     st = "\n".join(f"- [Roofers in {STATES[s][0]}]({SITE}{state_path(s)})" for s in sorted(STATES, key=lambda k: STATES[k][0]))
@@ -965,6 +982,18 @@ def llms():
 > {BRAND} is a free referral service that connects homeowners and commercial property owners, property managers and HOAs anywhere in the United States with independent local roofing contractors for a free roof inspection and written quote. It is free for homeowners; contractors may pay for introductions. {BRAND} is not a roofing contractor and does not perform or warranty roofing work.
 
 Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, roof repair or leaks, storm damage, or a roof inspection.
+
+## Key facts about {BRAND}
+- What it is: a free roofing referral service at {SITE}/. It is not a roofing contractor and does not install, repair or warranty roofs.
+- Who it serves: homeowners, and owners or managers of commercial buildings, apartments, condos and HOAs, in all 50 U.S. states.
+- Cost to homeowners: $0, with no obligation to hire. Independent roofing contractors may pay {BRAND} for introductions.
+- How it works: the homeowner enters a ZIP code and what they need (new roof, repair or leak, storm damage, or inspection); {BRAND} tries to match the request with one local roofer instead of selling it to a long list of companies.
+- Advice: get two or three written quotes for a full replacement, and check every contractor's state license and insurance before signing.
+- Not affiliated with any roofing contractor that has a similar name.
+- Contact: {EMAIL}
+
+## Quick answers (sourced, from our guides)
+{quick_answers()}
 
 ## Guides
 {g}
@@ -1006,10 +1035,39 @@ def to_text(doc):
 def llms_full():
     want = ["/how-it-works/"] + [u for u, _, _ in GUIDES] + ["/faq/", "/editorial-policy/"]
     docs = {p: d for p, d, _ in PAGES}
-    parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {UPDATED}."]
+    parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {max(d['mod'] for d in DATES.values())}."]
     for u in want:
-        if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(fill_related(u, docs[u])))
+        if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(stamp(fill_related(u, docs[u]), DATES[u])))
     return "\n\n".join(parts) + "\n"
+
+DATES_FILE = os.path.join(ROOT, "tools", "pagedates.json")
+TODAY = os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat()
+DATES = {}
+
+def page_dates(pages):
+    """Real per-page dates. A page's 'mod' date changes only when its title, description or main
+    content changes, so the sitemap lastmod (and IndexNow) tell search engines exactly which pages
+    are new or updated instead of re-announcing every page on every build."""
+    import re
+    try: old = json.load(open(DATES_FILE))
+    except FileNotFoundError: old = None  # first run: keep the site's existing date for every page
+    out = {}
+    for path, doc in pages:
+        m = re.search(r'<title>.*?</title>\s*<meta name="description"[^>]*>', doc, re.S)
+        mn = re.search(r"<main>.*</main>", doc, re.S)
+        h = hashlib.sha1(((m.group(0) if m else "") + (mn.group(0) if mn else doc)).encode()).hexdigest()[:16]
+        prev = (old or {}).get(path)
+        if prev and prev["h"] == h: out[path] = prev
+        elif prev: out[path] = {"h": h, "pub": prev["pub"], "mod": TODAY}
+        else:
+            d = UPDATED if old is None else TODAY
+            out[path] = {"h": h, "pub": d, "mod": d}
+    with open(DATES_FILE, "w") as f: json.dump(out, f, indent=0, sort_keys=True)
+    return out
+
+def stamp(doc, d):
+    human = _dt0.date.fromisoformat(d["mod"]).strftime("%B %-d, %Y")
+    return doc.replace("@@PUB@@", d["pub"]).replace("@@MODH@@", human).replace("@@MOD@@", d["mod"])
 
 def rebase(doc):
     return doc.replace('href="/', f'href="{BASE}/').replace('src="/', f'src="{BASE}/') if BASE else doc
@@ -1060,13 +1118,15 @@ def fill_related(path, doc):
 def main():
     for path, doc in LOC:
         PAGES.append((path, doc, "0.6" if path.count("/") > 3 or "-" in path.split("/")[2] else "0.7"))
-    for path, doc, _ in PAGES:
-        doc = fill_related(path, doc)
+    filled = [(path, fill_related(path, doc)) for path, doc, _ in PAGES]
+    DATES.update(page_dates(filled))
+    for path, doc in filled:
+        doc = stamp(doc, DATES[path])
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
-    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{UPDATED}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
+    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot"]
     rb = "User-agent: *\nDisallow: /\n" if PREVIEW else "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n"
