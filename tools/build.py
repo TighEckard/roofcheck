@@ -632,7 +632,8 @@ GUIDES = [("/roof-replacement-cost/", "How much does a roof replacement cost?", 
 from guides2 import G2
 import guides3
 from guides3 import G3
-G2 = G2 + G3
+from guides4 import G4
+G2 = G2 + G3 + G4
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -767,9 +768,9 @@ def services_html(r, c, cty):
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
     return f"""<h2>Roofing services in {c}</h2><p>Every request goes to an independent local roofer serving {where}. Here's what to expect for the most common jobs.</p>
 <h3>Roof inspection in {c}</h3><p>A good inspection covers the shingles or membrane, flashing, vents, gutters and the attic. Around {c}, roofers look closely at {citygen.join(insp) if insp else 'wear, leaks and storm damage'}. Get one before you buy a home, after any big storm, or every couple of years on an older roof. Inspections through Bedrock Roof are free.</p>
-<h3>Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back.</p>
-<h3>Asphalt shingle roofing in {c}</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. Architectural shingles usually carry higher wind ratings than basic 3-tab. {shing} See our <a href="/roofing-materials/">roofing materials guide</a>.</p>
-<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-types/">flat roof types</a>.</p>"""
+<h3>Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
+<h3>Asphalt shingle roofing in {c}</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. Architectural shingles usually carry higher wind ratings than basic 3-tab. {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
+<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>"""
 
 RECS = citygen.load()
 PAGE_KEYS = {(slug(r["n"]), r["st"]) for r in RECS}
