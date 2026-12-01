@@ -73,6 +73,10 @@ GA_TAG = f"<script>window.TRK=1;(function(){{{_OK}if(o)return;{_GA}{_CL}}})();</
 JS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
 
+def short_title(t):
+    """Search results cut titles near 60 characters; drop the brand suffix on long ones so the topic stays visible."""
+    return t[:-len(" | Bedrock Roof")] if len(t) > 60 and t.endswith(" | Bedrock Roof") else t
+
 def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     url = SITE + path
     graph = [ORG, {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": BRAND, "publisher": {"@id": SITE + "/#org"}}]
@@ -84,7 +88,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title>
+<title>{html.escape(short_title(title))}</title>
 <meta name="description" content="{html.escape(desc)}">
 {robots}
 <link rel="canonical" href="{url}">
@@ -104,9 +108,9 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
 <div><a class="logo" href="/">{LOGO}<span>Bedrock<b>Roof</b></span></a>
 <p>A free referral service that connects homeowners across the U.S. with independent local roofing contractors.</p>
 <p class="disc"><b>Bedrock Roof is not a roofing contractor</b> and does not perform, guarantee or warranty any roofing work. Contractors are independent businesses and may pay us for introductions. Always check a contractor's license, insurance and references before you sign anything.</p></div>
-<div><h4>Homeowners</h4><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
-<div><h4>Guides</h4><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/guides/">All guides</a></div>
-<div><h4>Company</h4><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
+<div><h2 class="fh">Homeowners</h2><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
+<div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/guides/">All guides</a></div>
+<div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Photos from <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, shown for illustration.</div></footer>
 <a class="mbar" href="/get-quotes/" data-mbar>Get a free roof quote</a>
 <script src="/assets/site.js?v={JS_V}" defer></script>
@@ -229,9 +233,9 @@ home = f"""
 </div><p class="center"><a href="/how-it-works/">More about how it works &rarr;</a></p></section>
 
 <section class="wrap narrow"><p class="kick">Why homeowners use Bedrock Roof</p><h2>Straight answers, no runaround</h2>
-<div class="feat"><div><h4>Honest about how we work</h4><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
-<div><h4>Your number isn't blasted out</h4><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
-<div><h4>Know what to check</h4><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
+<div class="feat"><div><h3>Honest about how we work</h3><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
+<div><h3>Your number isn't blasted out</h3><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
+<div><h3>Know what to check</h3><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
 
 <section class="wrap narrow inform">{QCHECK}</section>
 
@@ -851,7 +855,7 @@ def city_page(r):
     if r["lat"]: city["geo"] = {"@type": "GeoCoordinates", "latitude": round(r["lat"], 4), "longitude": round(r["lon"], 4)}
     sch = [dict(SVC, name=f"Free roofer referrals in {c}, {st}", areaServed=city), faq_schema(fq)]
     return path, page(path, f"{c}, {st} Roofing: Free Repair & Replacement Quotes",
-        f"Roof repair or a new roof in {c}, {st}? Get a free inspection and written quote from one local roofer. No obligation. Typical U.S. repair about $1,155, new roof about $9,500.",
+        f"Roof repair or a new roof in {c}, {st}? Free inspection and written quote from one local roofer, no obligation. Typical repair ~$1,155, new roof ~$9,500.",
         body, sch, [(sname, state_path(st)), (c, path)], og_img=P[cl['photo']])
 
 def state_page(st):
