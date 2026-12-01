@@ -73,6 +73,10 @@ GA_TAG = f"<script>window.TRK=1;(function(){{{_OK}if(o)return;{_GA}{_CL}}})();</
 JS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
 
+def short_title(t):
+    """Search results cut titles near 60 characters; drop the brand suffix on long ones so the topic stays visible."""
+    return t[:-len(" | Bedrock Roof")] if len(t) > 60 and t.endswith(" | Bedrock Roof") else t
+
 def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     url = SITE + path
     graph = [ORG, {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": BRAND, "publisher": {"@id": SITE + "/#org"}}]
@@ -84,7 +88,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title>
+<title>{html.escape(short_title(title))}</title>
 <meta name="description" content="{html.escape(desc)}">
 {robots}
 <link rel="canonical" href="{url}">
@@ -104,9 +108,9 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
 <div><a class="logo" href="/">{LOGO}<span>Bedrock<b>Roof</b></span></a>
 <p>A free referral service that connects homeowners across the U.S. with independent local roofing contractors.</p>
 <p class="disc"><b>Bedrock Roof is not a roofing contractor</b> and does not perform, guarantee or warranty any roofing work. Contractors are independent businesses and may pay us for introductions. Always check a contractor's license, insurance and references before you sign anything.</p></div>
-<div><h4>Homeowners</h4><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
-<div><h4>Guides</h4><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/guides/">All guides</a></div>
-<div><h4>Company</h4><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
+<div><h2 class="fh">Homeowners</h2><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
+<div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/guides/">All guides</a></div>
+<div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Photos from <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, shown for illustration.</div></footer>
 <a class="mbar" href="/get-quotes/" data-mbar>Get a free roof quote</a>
 <script src="/assets/site.js?v={JS_V}" defer></script>
@@ -229,9 +233,9 @@ home = f"""
 </div><p class="center"><a href="/how-it-works/">More about how it works &rarr;</a></p></section>
 
 <section class="wrap narrow"><p class="kick">Why homeowners use Bedrock Roof</p><h2>Straight answers, no runaround</h2>
-<div class="feat"><div><h4>Honest about how we work</h4><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
-<div><h4>Your number isn't blasted out</h4><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
-<div><h4>Know what to check</h4><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
+<div class="feat"><div><h3>Honest about how we work</h3><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
+<div><h3>Your number isn't blasted out</h3><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
+<div><h3>Know what to check</h3><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
 
 <section class="wrap narrow inform">{QCHECK}</section>
 
@@ -770,7 +774,10 @@ def services_html(r, c, cty):
 <h3>Roof inspection in {c}</h3><p>A good inspection covers the shingles or membrane, flashing, vents, gutters and the attic. Around {c}, roofers look closely at {citygen.join(insp) if insp else 'wear, leaks and storm damage'}. Get one before you buy a home, after any big storm, or every couple of years on an older roof. Inspections through Bedrock Roof are free.</p>
 <h3>Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
 <h3>Asphalt shingle roofing in {c}</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. Architectural shingles usually carry higher wind ratings than basic 3-tab. {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
-<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>"""
+<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
+<h3>Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many roofers will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a>.</p>
+<h3>Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
+<h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. Clean gutters each fall and spring, check for missing or lifted shingles after big storms, look for stains on ceilings and in the attic, and have an older roof inspected every couple of years. Ask any roofer you meet whether they offer a yearly maintenance check.</p>"""
 
 RECS = citygen.load()
 PAGE_KEYS = {(slug(r["n"]), r["st"]) for r in RECS}
@@ -813,7 +820,9 @@ def city_page(r):
      (f"Will insurance pay for roof damage in {c}?", citygen.insurance(r, c)),
      (f"Can I get emergency roof repair in {c}?", f"Yes. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
      (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM, TPO, PVC and modified bitumen roofs, roof coatings and full commercial roof replacement."),
-     (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
+     (f"Can a roofer in {c} help with my roof insurance claim?", f"Many can. A roofer serving {c} can document storm damage with photos and a written estimate for your insurer and may meet the adjuster. Coverage is your insurer's decision, and you should never sign over your claim."),
+     (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
+ (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
     ]
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
@@ -846,7 +855,7 @@ def city_page(r):
     if r["lat"]: city["geo"] = {"@type": "GeoCoordinates", "latitude": round(r["lat"], 4), "longitude": round(r["lon"], 4)}
     sch = [dict(SVC, name=f"Free roofer referrals in {c}, {st}", areaServed=city), faq_schema(fq)]
     return path, page(path, f"{c}, {st} Roofing: Free Repair & Replacement Quotes",
-        f"Roof repair or a new roof in {c}, {st}? Get a free inspection and written quote from one local roofer. No obligation. Typical U.S. repair about $1,155, new roof about $9,500.",
+        f"Roof repair or a new roof in {c}, {st}? Free inspection and written quote from one local roofer, no obligation. Typical repair ~$1,155, new roof ~$9,500.",
         body, sch, [(sname, state_path(st)), (c, path)], og_img=P[cl['photo']])
 
 def state_page(st):
