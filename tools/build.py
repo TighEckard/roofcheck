@@ -50,7 +50,9 @@ NAV = [("/how-it-works/", "How it works"), ("/guides/", "Guides"),
 ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "alternateName": ["Bedrock Roofing", "BedrockRoof", "bedrockroof.com"], "url": SITE + "/",
        "sameAs": ["https://www.facebook.com/profile.php?id=61596870171615"],
        "areaServed": {"@type": "Country", "name": "United States"},
-       "logo": SITE + "/assets/logo.svg", "email": EMAIL, **({"telephone": PHONE} if PHONE else {}),
+       "logo": SITE + "/assets/logo.svg", "email": EMAIL,
+       "disambiguatingDescription": "Nationwide roofing referral website (bedrockroof.com); not a roofing contractor and not affiliated with roofing companies that have similar names.",
+       "knowsAbout": ["Roof replacement", "Roof repair", "Roof inspection", "Storm and hail damage", "Roof insurance claims", "Commercial roofing", "Flat roofs (TPO, EPDM, PVC)", "Roofing materials"], **({"telephone": PHONE} if PHONE else {}),
        "description": "Bedrock Roof is a free referral service that connects U.S. homeowners with independent local roofing contractors for inspections and quotes. Bedrock Roof does not perform roofing work."}
 
 def fmt_phone(p):
@@ -73,6 +75,10 @@ GA_TAG = f"<script>window.TRK=1;(function(){{{_OK}if(o)return;{_GA}{_CL}}})();</
 JS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
 
+def short_title(t):
+    """Search results cut titles near 60 characters; drop the brand suffix on long ones so the topic stays visible."""
+    return t[:-len(" | Bedrock Roof")] if len(t) > 60 and t.endswith(" | Bedrock Roof") else t
+
 def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     url = SITE + path
     graph = [ORG, {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": BRAND, "publisher": {"@id": SITE + "/#org"}}]
@@ -84,7 +90,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title>
+<title>{html.escape(short_title(title))}</title>
 <meta name="description" content="{html.escape(desc)}">
 {robots}
 <link rel="canonical" href="{url}">
@@ -104,9 +110,9 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
 <div><a class="logo" href="/">{LOGO}<span>Bedrock<b>Roof</b></span></a>
 <p>A free referral service that connects homeowners across the U.S. with independent local roofing contractors.</p>
 <p class="disc"><b>Bedrock Roof is not a roofing contractor</b> and does not perform, guarantee or warranty any roofing work. Contractors are independent businesses and may pay us for introductions. Always check a contractor's license, insurance and references before you sign anything.</p></div>
-<div><h4>Homeowners</h4><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
-<div><h4>Guides</h4><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/roofing-glossary/">Roofing glossary</a><a href="/guides/">All guides</a></div>
-<div><h4>Company</h4><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
+<div><h2 class="fh">Homeowners</h2><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
+<div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/guides/">All guides</a></div>
+<div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Photos from <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, shown for illustration.</div></footer>
 <a class="mbar" href="/get-quotes/" data-mbar>Get a free roof quote</a>
 <script src="/assets/site.js?v={JS_V}" defer></script>
@@ -182,13 +188,13 @@ def _early_cta(body, com=False):
     return bar + body
 
 def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
-    sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": UPDATED, "dateModified": UPDATED,
+    sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": "@@PUB@@", "dateModified": "@@MOD@@",
             "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
             "image": img(photo, 1200, 630)}]
     if faq: sch.append(faq_schema(faq))
     _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
     _fh = {"/free-roof-inspection/": "Request your free roof inspection", "/commercial-roof-inspection/": "Request a free commercial roof inspection"}.get(path)
-    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated {_dt0.date.fromisoformat(UPDATED).strftime("%B %-d, %Y")} &middot; By the {BRAND} team</p></div></section>
+    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
 <div class="wrap narrow prose"><figure class="lead-img">{pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{_early_cta(body, _com)}</div>
 <div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home")}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
@@ -229,9 +235,9 @@ home = f"""
 </div><p class="center"><a href="/how-it-works/">More about how it works &rarr;</a></p></section>
 
 <section class="wrap narrow"><p class="kick">Why homeowners use Bedrock Roof</p><h2>Straight answers, no runaround</h2>
-<div class="feat"><div><h4>Honest about how we work</h4><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
-<div><h4>Your number isn't blasted out</h4><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
-<div><h4>Know what to check</h4><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
+<div class="feat"><div><h3>Honest about how we work</h3><p>We're a referral service, not a contractor, and we say so on every page. Roofers may pay us for introductions. You never do.</p></div>
+<div><h3>Your number isn't blasted out</h3><p>We aim to share your request with one roofer serving your ZIP code, not a dozen.</p></div>
+<div><h3>Know what to check</h3><p>Our free guides show you how to verify a license and insurance, read a quote and spot red flags.</p></div></div></section>
 
 <section class="wrap narrow inform">{QCHECK}</section>
 
@@ -532,7 +538,7 @@ editorial = f"""<section class="phero"><div class="wrap narrow"><p class="kick">
 <h2>What we won't publish</h2><ul><li>Made-up reviews, testimonials, project photos or job counts.</li><li>Claims that any roofer is licensed, insured or "certified" unless the homeowner can verify it.</li><li>Promises about insurance approval.</li></ul>
 <h2>How we make money</h2><p>Homeowners never pay us. Roofing contractors may pay us for introductions to homeowners who asked to be contacted. That doesn't change what our guides say. We recommend getting more than one quote and checking every contractor, including any we introduce you to.</p>
 <h2>Corrections</h2><p>If something on this site is wrong or out of date, email <a href="mailto:{EMAIL}">{EMAIL}</a>. We review every report and update the page and its date when we make a change.</p>
-<p class="small">Last reviewed {UPDATED}.</p></div>{cta()}"""
+<p class="small">Last reviewed <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>{cta()}"""
 
 # ------------------------------------------------------------------ commercial roofing
 com_faq = [
@@ -633,8 +639,7 @@ from guides2 import G2
 import guides3
 from guides3 import G3
 from guides4 import G4
-from guides5 import G5
-G2 = G2 + G3 + G4 + G5
+G2 = G2 + G3 + G4
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -671,10 +676,10 @@ quotes = f"""<section class="phero short"><div class="wrap narrow"><h1>Get a fre
 <aside class="side"><h3>What happens next</h3><ol><li>We match your request with an independent roofer serving your ZIP code.</li><li>The roofer calls or texts you to book a free inspection.</li><li>You get a written quote and decide on your own time.</li></ol>
 <p class="small">Bedrock Roof is a referral service, not a roofing contractor. <a href="/how-it-works/">How it works</a>.</p>{pic(P['crew1'], 'Roofers installing shingles', 720, 0.66)}</aside></div>"""
 
-privacy = f"""<section class="phero short"><div class="wrap narrow"><h1>Privacy policy</h1><p class="sub">Last updated November 15, 2026</p></div></section>
+privacy = f"""<section class="phero short"><div class="wrap narrow"><h1>Privacy policy</h1><p class="sub">Last updated December 1, 2026</p></div></section>
 <div class="wrap narrow prose">
 <p>This policy explains what information Bedrock Roof ("we") collects on bedrockroof.com and how we use it.</p>
-<h2>Information you give us</h2><p>When you request a quote we collect your name, mobile phone number, ZIP code, the type of help you need and any note you add.</p>
+<h2>Information you give us</h2><p>When you request a quote we collect your name, mobile phone number, ZIP code, the type of help you need and any note you add. With your request we also record how you first found the site (for example a search engine or a link), the first page you visited, how many times you have visited and the pages you viewed on this visit, so we know which pages help people. This is kept on your device and sent only when you submit a request.</p>
 <h2>Information collected automatically</h2><p>We use our own analytics to understand how the site is used: pages viewed, how you arrived (for example a search engine or a link), device and browser type, approximate city and region based on your IP address, scroll depth and clicks, and whether a form was started or sent. We don't store your IP address with these records. We honor Do Not Track and Global Privacy Control signals by turning this analytics off. The site uses a third-party service (ipwho.is) to estimate your city from your IP address. When you send the quote form, a copy of your request is emailed to us through FormSubmit (formsubmit.co), an email delivery service, so we don't miss it.' + (' We also use Google Analytics, which sets cookies, to measure visits and which pages and buttons are used. You can opt out with Google\'s <a href="https://tools.google.com/dlpage/gaoptout">browser add-on</a>.' if GA_ID else '')  + (' We use Microsoft Clarity to record how visitors use the site, including mouse movements, clicks, scrolling and the pages viewed, and to build heatmaps. Clarity masks what you type into forms, so recordings don\\'t capture your name, phone number or ZIP code. Clarity sets cookies; see <a href="https://privacy.microsoft.com/privacystatement">Microsoft\\'s privacy statement</a>.' if CLARITY_ID else '') + ' You can turn off all of our analytics and recordings on this device at any time: <a href="/privacy/?notrack" data-optout>opt out of tracking</a>.' + '</p>
 <h2>How we use and share it</h2><ul><li>To pass your request to an independent roofing contractor serving your area so they can contact you about your roof. Contractors may pay us for these introductions.</li><li>To contact you about your request by call or text, with your consent.</li><li>To run, secure and improve the site.</li><li>When required by law.</li></ul>
 <p>We don't sell your information to data brokers or marketing lists. Once a contractor receives your request, their use of it is governed by their own privacy practices.</p>
@@ -771,7 +776,10 @@ def services_html(r, c, cty):
 <h3>Roof inspection in {c}</h3><p>A good inspection covers the shingles or membrane, flashing, vents, gutters and the attic. Around {c}, roofers look closely at {citygen.join(insp) if insp else 'wear, leaks and storm damage'}. Get one before you buy a home, after any big storm, or every couple of years on an older roof. Inspections through Bedrock Roof are free.</p>
 <h3>Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
 <h3>Asphalt shingle roofing in {c}</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. Architectural shingles usually carry higher wind ratings than basic 3-tab. {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
-<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>"""
+<h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
+<h3>Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many roofers will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a>.</p>
+<h3>Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
+<h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. Clean gutters each fall and spring, check for missing or lifted shingles after big storms, look for stains on ceilings and in the attic, and have an older roof inspected every couple of years. Ask any roofer you meet whether they offer a yearly maintenance check.</p>"""
 
 RECS = citygen.load()
 PAGE_KEYS = {(slug(r["n"]), r["st"]) for r in RECS}
@@ -814,7 +822,9 @@ def city_page(r):
      (f"Will insurance pay for roof damage in {c}?", citygen.insurance(r, c)),
      (f"Can I get emergency roof repair in {c}?", f"Yes. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
      (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM, TPO, PVC and modified bitumen roofs, roof coatings and full commercial roof replacement."),
-     (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
+     (f"Can a roofer in {c} help with my roof insurance claim?", f"Many can. A roofer serving {c} can document storm damage with photos and a written estimate for your insurer and may meet the adjuster. Coverage is your insurer's decision, and you should never sign over your claim."),
+     (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
+ (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
     ]
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
@@ -841,13 +851,13 @@ def city_page(r):
 <h2>Helpful guides</h2><p class="links">{city_guides(clim)}</p>
 {f'<h2>Roofers in nearby cities</h2><p class="links">{near_html}</p>' if near_html else ''}
 {f'<h2>More {sname} cities</h2><p class="links">{more_html}</p>' if more_html else ''}
-<p class="small">Sources: GeoNames (population), K&ouml;ppen-Geiger (climate), U.S. Census (county). Updated {UPDATED}.</p></div>
+<p class="small">Sources: GeoNames (population), K&ouml;ppen-Geiger (climate), U.S. Census (county). Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
 {faq_block(fq, f'{c} roofing questions')}{cta(f'Get a free roof quote in {c}')}"""
     city = {"@type": "City", "name": f"{c}, {sname}", "containedInPlace": {"@type": "State", "name": sname}}
     if r["lat"]: city["geo"] = {"@type": "GeoCoordinates", "latitude": round(r["lat"], 4), "longitude": round(r["lon"], 4)}
     sch = [dict(SVC, name=f"Free roofer referrals in {c}, {st}", areaServed=city), faq_schema(fq)]
     return path, page(path, f"{c}, {st} Roofing: Free Repair & Replacement Quotes",
-        f"Roof repair or a new roof in {c}, {st}? Get a free inspection and written quote from one local roofer. No obligation. Typical U.S. repair about $1,155, new roof about $9,500.",
+        f"Roof repair or a new roof in {c}, {st}? Free inspection and written quote from one local roofer, no obligation. Typical repair ~$1,155, new roof ~$9,500.",
         body, sch, [(sname, state_path(st)), (c, path)], og_img=P[cl['photo']])
 
 def state_page(st):
@@ -958,6 +968,21 @@ def recent_storms_html(c, st, days=120):
 
 LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS]
 
+def quick_answers():
+    """Each guide's 'Quick answer' box as one citable line, so AI assistants can quote a sourced answer with its URL."""
+    import re, html as H
+    docs = {p: d for p, d, _ in PAGES}
+    out = []
+    for u, t, _ in GUIDES:
+        m = re.search(r'<div class="callout[^"]*"><b>Quick answer:</b>(.*?)</div>', docs.get(u, ""), re.S)
+        if not m: continue
+        a = re.sub(r'<span class="src">.*?</span>', "", m.group(1), flags=re.S)
+        a = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", a))).strip()
+        src = re.search(r'<span class="src">(.*?)</span>', m.group(1), re.S)
+        src = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", src.group(1)))).strip() if src else ""
+        out.append(f"- **{t}** {a}" + (f" ({src})" if src else "") + f" {SITE}{u}")
+    return "\n".join(out)
+
 def llms():
     g = "\n".join(f"- [{t}]({SITE}{u}): {d}" for u, t, d in GUIDES)
     st = "\n".join(f"- [Roofers in {STATES[s][0]}]({SITE}{state_path(s)})" for s in sorted(STATES, key=lambda k: STATES[k][0]))
@@ -966,6 +991,18 @@ def llms():
 > {BRAND} is a free referral service that connects homeowners and commercial property owners, property managers and HOAs anywhere in the United States with independent local roofing contractors for a free roof inspection and written quote. It is free for homeowners; contractors may pay for introductions. {BRAND} is not a roofing contractor and does not perform or warranty roofing work.
 
 Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, roof repair or leaks, storm damage, or a roof inspection.
+
+## Key facts about {BRAND}
+- What it is: a free roofing referral service at {SITE}/. It is not a roofing contractor and does not install, repair or warranty roofs.
+- Who it serves: homeowners, and owners or managers of commercial buildings, apartments, condos and HOAs, in all 50 U.S. states.
+- Cost to homeowners: $0, with no obligation to hire. Independent roofing contractors may pay {BRAND} for introductions.
+- How it works: the homeowner enters a ZIP code and what they need (new roof, repair or leak, storm damage, or inspection); {BRAND} tries to match the request with one local roofer instead of selling it to a long list of companies.
+- Advice: get two or three written quotes for a full replacement, and check every contractor's state license and insurance before signing.
+- Not affiliated with any roofing contractor that has a similar name.
+- Contact: {EMAIL}
+
+## Quick answers (sourced, from our guides)
+{quick_answers()}
 
 ## Guides
 {g}
@@ -1007,10 +1044,39 @@ def to_text(doc):
 def llms_full():
     want = ["/how-it-works/"] + [u for u, _, _ in GUIDES] + ["/faq/", "/editorial-policy/"]
     docs = {p: d for p, d, _ in PAGES}
-    parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {UPDATED}."]
+    parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {max(d['mod'] for d in DATES.values())}."]
     for u in want:
-        if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(fill_related(u, docs[u])))
+        if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(stamp(fill_related(u, docs[u]), DATES[u])))
     return "\n\n".join(parts) + "\n"
+
+DATES_FILE = os.path.join(ROOT, "tools", "pagedates.json")
+TODAY = os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat()
+DATES = {}
+
+def page_dates(pages):
+    """Real per-page dates. A page's 'mod' date changes only when its title, description or main
+    content changes, so the sitemap lastmod (and IndexNow) tell search engines exactly which pages
+    are new or updated instead of re-announcing every page on every build."""
+    import re
+    try: old = json.load(open(DATES_FILE))
+    except FileNotFoundError: old = None  # first run: keep the site's existing date for every page
+    out = {}
+    for path, doc in pages:
+        m = re.search(r'<title>.*?</title>\s*<meta name="description"[^>]*>', doc, re.S)
+        mn = re.search(r"<main>.*</main>", doc, re.S)
+        h = hashlib.sha1(((m.group(0) if m else "") + (mn.group(0) if mn else doc)).encode()).hexdigest()[:16]
+        prev = (old or {}).get(path)
+        if prev and prev["h"] == h: out[path] = prev
+        elif prev: out[path] = {"h": h, "pub": prev["pub"], "mod": TODAY}
+        else:
+            d = UPDATED if old is None else TODAY
+            out[path] = {"h": h, "pub": d, "mod": d}
+    with open(DATES_FILE, "w") as f: json.dump(out, f, indent=0, sort_keys=True)
+    return out
+
+def stamp(doc, d):
+    human = _dt0.date.fromisoformat(d["mod"]).strftime("%B %-d, %Y")
+    return doc.replace("@@PUB@@", d["pub"]).replace("@@MODH@@", human).replace("@@MOD@@", d["mod"])
 
 def rebase(doc):
     return doc.replace('href="/', f'href="{BASE}/').replace('src="/', f'src="{BASE}/') if BASE else doc
@@ -1061,13 +1127,15 @@ def fill_related(path, doc):
 def main():
     for path, doc in LOC:
         PAGES.append((path, doc, "0.6" if path.count("/") > 3 or "-" in path.split("/")[2] else "0.7"))
-    for path, doc, _ in PAGES:
-        doc = fill_related(path, doc)
+    filled = [(path, fill_related(path, doc)) for path, doc, _ in PAGES]
+    DATES.update(page_dates(filled))
+    for path, doc in filled:
+        doc = stamp(doc, DATES[path])
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
-    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{UPDATED}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
+    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot"]
     rb = "User-agent: *\nDisallow: /\n" if PREVIEW else "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n"
