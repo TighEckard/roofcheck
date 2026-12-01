@@ -105,8 +105,8 @@
 "pub": "2026-11-26"
 },
 "/guides/": {
-"h": "a87e3788f4fdfe0c",
-"mod": "2026-11-26",
+"h": "69bf32cd28ec5fa6",
+"mod": "2026-12-01",
 "pub": "2026-11-26"
 },
 "/hail-damage-roof/": {
@@ -5088,6 +5088,11 @@
 "h": "e9304a891ac5637a",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
+},
+"/roofing-glossary/": {
+"h": "bef6d9dce1af6b64",
+"mod": "2026-12-01",
+"pub": "2026-12-01"
 },
 "/roofing-materials/": {
 "h": "5bae0528b7afeab4",
