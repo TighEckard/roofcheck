@@ -8,7 +8,7 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
 var rid=function(){return Math.random().toString(36).slice(2,10)+Date.now().toString(36)};
 var vid=ls('v_id'),isNew=!vid;if(isNew){vid=rid();ls('v_id',vid)}
-var sid=ss('s_id'),now=Date.now();if(!sid||now-(+ss('s_ts')||0)>18e5){sid=rid();ss('s_id',sid)}ss('s_ts',String(now));
+var sid=ss('s_id'),now=Date.now(),newS=false;if(!sid||now-(+ss('s_ts')||0)>18e5){sid=rid();ss('s_id',sid);newS=true}ss('s_ts',String(now));
 var q=new URLSearchParams(location.search),h='';
 try{h=d.referrer?new URL(d.referrer).hostname.replace(/^www\./,''):''}catch(e){}
 if(h===location.hostname.replace(/^www\./,''))h='';
@@ -16,7 +16,14 @@ var src=(q.get('utm_source')||q.get('src')||'').toLowerCase();
 if(!src&&q.get('fbclid'))src='facebook';
 if(!src&&h)src=/facebook\.com$|fb\.com$/.test(h)?'facebook':/instagram\.com$/.test(h)?'instagram':/google\./.test(h)?'google':/bing\.com$/.test(h)?'bing':/nextdoor\.com$/.test(h)?'nextdoor':/(^|\.)t\.co$|twitter\.com$|x\.com$/.test(h)?'x':/youtube\.com$/.test(h)?'youtube':/reddit\.com$/.test(h)?'reddit':h;
 src=('bedrock-'+(src||'direct')).slice(0,60);
-w.RT={vid:vid,src:src};
+/* Lead attribution: kept on this device only and sent only with a quote request, so each lead says what brought it in. */
+var ft=null;try{ft=JSON.parse(ls('ft')||'null')}catch(e){}
+if(!ft||!ft.s){ft={s:src.replace(/^bedrock-/,''),l:location.pathname.slice(0,80),r:h.slice(0,60),c:(q.get('utm_campaign')||'').slice(0,60),d:new Date().toISOString().slice(0,10)};ls('ft',JSON.stringify(ft))}
+var nv=+(ls('v_n')||0);if(newS||!nv){nv++;ls('v_n',String(nv));ss('s_src',src.replace(/^bedrock-/,''));ss('s_land',location.pathname.slice(0,80));ss('s_paths','[]')}
+var paths=[];try{paths=JSON.parse(ss('s_paths')||'[]')}catch(e){}if(paths[paths.length-1]!==location.pathname)paths.push(location.pathname);paths=paths.slice(-8);ss('s_paths',JSON.stringify(paths));
+w.RT={vid:vid,src:src,ft:ft,nv:nv,ssrc:ss('s_src')||src.replace(/^bedrock-/,''),land:ss('s_land')||location.pathname,paths:paths};
+function cl(){try{if(w.clarity)w.clarity.apply(null,arguments)}catch(e){}}
+w.RTcl=cl;cl('set','first_source',ft.s);cl('set','first_page',ft.l);cl('set','visit_number',String(nv>5?'6+':nv));
 if(/[?&]notrack/.test(location.search)){ls('no_track','1')}
 d.addEventListener('click',function(x){var a=x.target.closest&&x.target.closest('[data-optout]');if(a){x.preventDefault();ls('no_track','1');a.textContent='Tracking is off on this device.'}});
 if(w.TRK&&!ls('no_track')&&!ls('t_notice')&&!(nav.doNotTrack==='1'||nav.globalPrivacyControl)){w.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.className='tnote';b.setAttribute('role','region');b.setAttribute('aria-label','Analytics notice');b.innerHTML='Analytics &amp; recordings on. <a href="/privacy/">Privacy</a> &middot; <a href="/privacy/?notrack" data-optout>Opt out</a> <button type="button" data-ok aria-label="Close">OK</button>';d.body.appendChild(b);var y0=w.pageYOffset;w.addEventListener('scroll',function sc(){if(Math.abs(w.pageYOffset-y0)>120){ls('t_notice','1');if(b.parentNode)b.remove();w.removeEventListener('scroll',sc)}},{passive:true});d.addEventListener('focusin',function(e){if(e.target.closest&&e.target.closest('[data-form]')&&b.parentNode)b.remove()});b.querySelector('[data-ok]').onclick=function(){ls('t_notice','1');b.remove()};b.querySelector('[data-optout]').addEventListener('click',function(){ls('t_notice','1');setTimeout(function(){b.remove()},800)})})}
@@ -58,17 +65,17 @@ e1.hidden=true;var nd=f.querySelector('input[name=need]:checked');sm.textContent
 nx.addEventListener('click',go2);za.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go2()}});
 f.querySelector('[data-back]').addEventListener('click',function(){f.classList.remove('on2');za.focus()});
 f.querySelectorAll('.s1 input[name=need]').forEach(function(r){r.addEventListener('change',function(){if(!za.value)za.focus({preventScroll:true})})})}
-f.addEventListener('submit',function(e){e.preventDefault();var RT=window.RT||{src:'bedrock-direct',vid:''};
+f.addEventListener('submit',function(e){e.preventDefault();var RT=window.RT||{src:'bedrock-direct',vid:''},ft=RT.ft,ua=navigator.userAgent||'',dv=(/iPad|Tablet/.test(ua)||(/Android/.test(ua)&&!/Mobile/.test(ua))?'tablet':/Mobi|iPhone|Android/.test(ua)?'phone':'computer')+(/FBAN|FBAV/.test(ua)?' (Facebook app)':/Instagram/.test(ua)?' (Instagram app)':'');
 var v=function(n){return (f.elements[n].value||'').trim()};
 var need=(f.querySelector('input[name=need]:checked')||{}).value||'';var prop=(f.querySelector('input[name=prop]:checked')||{}).value||'home';if(prop!=='home')need=(prop==='commercial'?'COMMERCIAL ':'MULTIFAMILY/HOA ')+need;
 var nm=v('n'),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),zip=v('a').replace(/\D/g,''),note=v('m');
 var bad=[];if(nm.length<2)bad.push('your name');if(ph.length!==10)bad.push('a 10-digit mobile number');if(zip.length!==5)bad.push('a 5-digit ZIP code');
 if(bad.length){if(nx&&zip.length!==5){f.classList.remove('on2')}er.textContent='Please enter '+bad.join(', ')+'.';er.hidden=false;if(RT.ev)RT.ev('form:invalid '+bad.length);return}
 er.hidden=true;if(RT.ev)RT.ev('form:submit_attempt');b.disabled=true;b.textContent='Sending...';
-var mail=fetch('https://formsubmit.co/ajax/hello@bedrockroof.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,Page:location.pathname,Source:RT.src})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
+var mail=fetch('https://formsubmit.co/ajax/hello@bedrockroof.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,Page:location.pathname,Source:RT.ssrc?'bedrock-'+RT.ssrc:RT.src,'First found us':ft?(ft.s+(ft.r&&ft.r!==ft.s?' ('+ft.r+')':'')+(ft.c?' campaign '+ft.c:'')+', landed on '+ft.l+', '+ft.d):'','This visit':(RT.ssrc||'')+', landed on '+(RT.land||'')+', visit #'+(RT.nv||1),'Pages this visit':(RT.paths||[]).join(' > '),Device:dv})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
-body:JSON.stringify({name:(nm+' | ZIP '+zip+' | '+need+(note?' | '+note:'')).slice(0,100),email:ph+'@roofing.lead',slot:'roofing',source:(RT.src+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
-Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev)RT.ev('form:submitted');if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
+body:JSON.stringify({name:(nm+' | ZIP '+zip+' | '+need+(note?' | '+note:'')).slice(0,100),email:ph+'@roofing.lead',slot:'roofing',source:((RT.ssrc?'bedrock-'+RT.ssrc:RT.src)+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
+Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev){RT.ev('form:submitted');if(ft)RT.ev(('lead:first '+ft.s+' '+ft.l).slice(0,80))}if(window.RTcl){RTcl('event','quote_submitted');RTcl('set','lead','yes');RTcl('upgrade','lead')}if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
 .catch(function(){if(RT.ev)RT.ev('form:submit_failed');b.disabled=false;b.textContent='Get my free quote';er.textContent='Something went wrong. Please try again.';er.hidden=false})});
 });
 var h=document.querySelector('[data-city]');if(!h)return;
