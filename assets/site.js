@@ -36,7 +36,10 @@ var buf=[],timer,depth=0,start=Date.now(),shown=0,vis=true,clicks=0,started=fals
 function push(e){buf.push(e);clearTimeout(timer);timer=setTimeout(flush,3000)}
 function flush(){if(!buf.length)return;var b=buf;buf=[];try{fetch(SB+'/rest/v1/analytics_events',{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(b)}).catch(function(){})}catch(e){}}
 function base(t){return {vid:vid,sid:sid,type:t,path:P}}
-function ev(name){var e=base('click');e.el=name.slice(0,80);e.vw=w.innerWidth;push(e)}
+var CLE={'form:started':'form_started','form:step2':'form_step2','form:zip_invalid':'form_zip_invalid','form:invalid':'form_invalid','form:submit_attempt':'form_submit_attempt','form:submit_failed':'form_submit_failed','form:email_failed':'form_email_failed','calc:estimate':'calculator_used','calc:cta':'calculator_to_quote','mbar:click':'sticky_quote_bar_click'};
+/* Mirror key steps to Clarity as events so its Funnels and filters show where visitors drop off. */
+function clev(name){var k=name.split(' ')[0],c=CLE[k]||(/^call:/.test(k)?'phone_click':/^email:/.test(k)?'email_click':'');if(!c)return;cl('event',c);if(k==='form:started'){var f=d.getElementById(name.split(' ')[1]||'');var kind=f&&f.closest('#qcheck')?'second_opinion':f&&f.closest('.hero,.phero')?'top_form':'quote_form';cl('event','form_started_'+kind);cl('set','form_started',kind)}}
+function ev(name){var e=base('click');e.el=name.slice(0,80);e.vw=w.innerWidth;push(e);clev(name)}
 function measure(){var de=d.documentElement,H=Math.max(de.scrollHeight,d.body.scrollHeight);depth=Math.max(depth,Math.min(100,(w.pageYOffset+w.innerHeight)/H*100))}
 function leave(){var t=shown+(vis?Date.now()-start:0);var e=base('scroll');e.depth=Math.round(depth);e.dur=Math.min(t,36e5);push(e);flush()}
 w.addEventListener('scroll',function(){if(!w._at){w._at=1;requestAnimationFrame(function(){w._at=0;measure()})}},{passive:true});
