@@ -877,7 +877,7 @@ def city_page(r):
 {recent_storms_html(c, st)}
 <h2>Roofing in {c}: what to know</h2><p>{r['local']}</p>
 <h3>{c} roofing snapshot</h3>{table}
-<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>
+<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 <h2>Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs in the U.S. cost about $393 to $1,934, roughly $1,155 on average, according to an Angi survey. Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
 <h2>Best time to replace a roof in {c}</h2><p>{when_a}</p>
@@ -1100,7 +1100,92 @@ def recent_storms_html(c, st, days=120):
     items = "".join(f'<li><a href="{storm_path(e)}">{storm_kind(e)} on {nice_date(e["date"])}</a>' + (f' (hail up to {e["hail_max"]:.2f} in.)' if e["hail_max"] else "") + "</li>" for e in ev[:5])
     return f'<div class="callout"><b>Recent severe weather near {c}:</b><ul>{items}</ul></div>'
 
-LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS]
+# ------------------------------------------------------------------ 10-year hail history (tools/hailstats.json, made by tools/hailstats.py in Actions)
+_HP = os.path.join(ROOT, "tools", "hailstats.json")
+HAIL = json.load(open(_HP)) if os.path.exists(_HP) else None
+HAIL_SRC = "https://www.spc.noaa.gov/wcm/#data"
+HAIL_PATH = "/hail-risk-by-city/"
+
+def _hk(c, st): return f"{slug(c)}|{st}"
+
+def _hail_rank():
+    if not HAIL: return {}, {}
+    keys = [(_hk(r["n"], r["st"]), r) for r in RECS if _hk(r["n"], r["st"]) in HAIL["cities"]]
+    nat = sorted(keys, key=lambda kr: -HAIL["cities"][kr[0]]["h1"])
+    rank = {k: i + 1 for i, (k, _) in enumerate(nat)}
+    srank = {}
+    for st in STATES:
+        lst = sorted([k for k, r in keys if r["st"] == st], key=lambda k: -HAIL["cities"][k]["h1"])
+        for i, k in enumerate(lst): srank[k] = (i + 1, len(lst))
+    return rank, srank
+HAIL_RANK, HAIL_SRANK = _hail_rank()
+
+def hail_history_html(c, st):
+    if not HAIL: return ""
+    k = _hk(c, st); d = HAIL["cities"].get(k)
+    if d is None: return ""
+    yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
+    sr, sn = HAIL_SRANK.get(k, (0, 0))
+    if d["h1"] == 0:
+        lead = f"NOAA's storm database has no reports of hail an inch or larger within {rad} miles of {c} from {yrs}."
+    else:
+        lead = (f"From {yrs}, the NOAA Storm Prediction Center logged <b>{d['h1']} reports of hail an inch or larger</b> within {rad} miles of {c}"
+                + (f", including <b>{d['h2']} of hail 2 inches or larger</b>" if d["h2"] else "")
+                + f". The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {HAIL['last'] - HAIL['first'] + 1} years.")
+    wind = (f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {round(d['wmax'] * 1.151)} mph." if d["wmax"] else ".")) if d["w"] else ""
+    rank = f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports." if sr and sn > 1 and d["h1"] else ""
+    tip = (" Hail an inch or larger can bruise and crack asphalt shingles without any damage you can see from the ground, so a roof inspection after a hailstorm is worth it. See <a href=\"/hail-damage-roof/\">how to spot hail damage</a>." if d["h1"] else "")
+    return (f'<h2>Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
+            f'<p class="small">Source: <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a>. '
+            f'Counts are reports sent to the National Weather Service, so busier areas tend to report more. <a href="{HAIL_PATH}">Compare cities &rarr;</a></p>')
+
+def hail_rank_page():
+    yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
+    keyed = [(r, HAIL["cities"][_hk(r["n"], r["st"])]) for r in RECS if _hk(r["n"], r["st"]) in HAIL["cities"]]
+    top = sorted(keyed, key=lambda x: (-x[1]["h1"], -x[1]["h2"]))[:100]
+    big = sorted(keyed, key=lambda x: (-x[1]["h2"], -x[1]["h1"]))[:25]
+    rows = "".join(f'<tr><td>{i}</td><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["h1"]}</td><td>{d["h2"]}</td><td>{d["hmax"]:.2f}"</td></tr>' for i, (r, d) in enumerate(top, 1))
+    brows = "".join(f'<tr><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["h2"]}</td><td>{d["hmax"]:.2f}"</td></tr>' for r, d in big if d["h2"])
+    sts = sorted(((st, v) for st, v in HAIL["states"].items() if st in STATES), key=lambda x: -x[1]["h1"])
+    srows = "".join(f'<tr><td>{i}</td><td><a href="{state_path(st)}">{STATES[st][0]}</a></td><td>{v["h1"]:,}</td><td>{v["h2"]:,}</td><td>{v["w"]:,}</td></tr>' for i, (st, v) in enumerate(sts, 1))
+    t1, (r1, d1) = top[0], top[0]
+    s1 = STATES[sts[0][0]][0] if sts else ""
+    quick = (f"From {yrs}, {r1['n']}, {r1['st']} had the most severe hail reports of the {len(keyed)} U.S. cities we cover, with {d1['h1']} reports of hail an inch or larger within {rad} miles. "
+             f"{s1} had the most severe hail reports of any state. Counts come from the NOAA Storm Prediction Center's official severe weather database.")
+    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Data</p><h1>Hail risk by city: {yrs} severe hail reports</h1><p class="sub">Which U.S. cities get the most damaging hail? Ten years of official NOAA storm reports for {len(keyed)} cities, ranked.</p></div></section>
+<div class="wrap narrow prose">
+<div class="callout quick"><b>Quick answer:</b> {quick}</div>
+<h2>Top 100 cities for severe hail ({yrs})</h2>
+<p>Reports of hail 1 inch (quarter size) or larger within {rad} miles of each city's center. One inch is the National Weather Service's severe hail threshold and roughly where shingle damage starts.</p>
+<table><thead><tr><th>#</th><th>City</th><th>Hail 1"+ reports</th><th>Hail 2"+ reports</th><th>Largest</th></tr></thead><tbody>{rows}</tbody></table>
+<h2>Cities with the most giant hail (2 inches or larger)</h2>
+<p>Hail 2 inches and up (hen egg size or bigger) often damages even newer roofs, including tile, metal and skylights.</p>
+<table><thead><tr><th>City</th><th>Hail 2"+ reports</th><th>Largest</th></tr></thead><tbody>{brows}</tbody></table>
+<h2>Severe hail and wind reports by state ({yrs})</h2>
+<table><thead><tr><th>#</th><th>State</th><th>Hail 1"+</th><th>Hail 2"+</th><th>Wind 58 mph+</th></tr></thead><tbody>{srows}</tbody></table>
+<h2>How to read these numbers</h2>
+<ul><li><b>They're reports, not a full count of storms.</b> Each one is a sighting sent to the National Weather Service by spotters, emergency managers or the public, so more populated areas tend to log more reports.</li>
+<li><b>One storm can produce several reports.</b> A big hailstorm crossing a city may be reported many times.</li>
+<li><b>Radius:</b> we count reports within {rad} miles of each city's center point.</li>
+<li><b>Source:</b> the <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a> ({HAIL["hail_file"]}, {HAIL["wind_file"]}). Updated yearly when NOAA adds the latest year.</li></ul>
+<h2>Use this data</h2>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}).</p>
+<h2>Live in hail country?</h2>
+<p>Hail damage often isn't visible from the ground, and most policies have a deadline for claims. See <a href="/hail-damage-roof/">how to spot hail damage</a>, <a href="/impact-resistant-shingles/">impact-resistant shingles</a> and <a href="/roof-insurance-claim/">filing a roof claim</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
+<p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
+<div class="wrap narrow inform">{form("Get a free roof inspection", "a", "home")}</div>"""
+    fq = [(f"Which U.S. city gets the most hail?", f"Among the {len(keyed)} cities we track, {r1['n']}, {r1['st']} had the most reports of hail an inch or larger from {yrs}: {d1['h1']} within {rad} miles, per NOAA Storm Prediction Center data."),
+          (f"Which state gets the most hail?", f"{s1} logged the most severe hail reports of any state from {yrs} in the NOAA Storm Prediction Center database."),
+          ("What size hail damages a roof?", "Hail around 1 inch (quarter size) can damage asphalt shingles, especially older ones. Hail 2 inches and larger often damages newer roofs, tile, metal and skylights.")]
+    sch = [{"@type": "Dataset", "name": f"Severe hail reports by U.S. city, {HAIL['first']}-{HAIL['last']}",
+            "description": f"Counts of NOAA Storm Prediction Center reports of hail 1 inch or larger and 2 inches or larger within {rad} miles of {len(keyed)} U.S. cities, plus state totals.",
+            "url": SITE + HAIL_PATH, "creator": {"@id": SITE + "/#org"}, "isBasedOn": "https://www.spc.noaa.gov/wcm/",
+            "temporalCoverage": f"{HAIL['first']}/{HAIL['last']}", "spatialCoverage": "United States", "license": "https://creativecommons.org/licenses/by/4.0/"},
+           faq_schema(fq)]
+    return HAIL_PATH, page(HAIL_PATH, f"Hail Risk by City: Most Severe Hail Reports {HAIL['first']}-{HAIL['last']} | {BRAND}",
+                           f"Which U.S. cities get the most hail? Ten years of NOAA severe hail reports ranked for {len(keyed)} cities and every state.", body + faq_block(fq, "Hail questions"), sch, [("Hail risk by city", HAIL_PATH)])
+
+LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS] + ([hail_rank_page()] if HAIL else [])
 
 def quick_answers():
     """Each guide's 'Quick answer' box as one citable line, so AI assistants can quote a sourced answer with its URL."""
