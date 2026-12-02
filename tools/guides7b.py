@@ -272,7 +272,7 @@ G7B = [
 <p>Combining a ridge vent with box vents, gable vents or powered fans on the same attic can short-circuit airflow: one exhaust vent pulls air in through another instead of from the soffits. When replacing a roof, roofers usually close old box vents if they add a ridge vent.</p>
 <h2>Why ventilation matters</h2>
 <ul><li>Hot attics bake shingles from below and raise cooling costs.</li>
-<li>Moist attics in winter cause condensation, frost and mold. See <a href="/attic-condensation/">attic condensation</a>.</li>
+<li>Moist attics in winter cause condensation, frost and mold. See <a href="/attic-condensation-vs-roof-leak/">attic condensation</a>.</li>
 <li>Poor ventilation contributes to ice dams. See <a href="/ice-dams/">ice dams</a>.</li>
 <li>Shingle manufacturers may require proper ventilation for warranty coverage.</li></ul>
 <h2>Get your attic ventilation checked</h2>
@@ -283,7 +283,7 @@ G7B = [
   ("Do I need soffit vents with a ridge vent?", "Yes. Exhaust vents need intake low on the roof, usually soffit vents, to pull fresh air through the attic."),
   ("How do I know if my attic is poorly ventilated?", "Signs include a very hot attic in summer, frost or condensation on the roof deck in winter, ice dams, and musty smells.")],
  "Airflow, looks, intake and why not to mix vent types.",
- ["/roof-ventilation/", "/attic-condensation/", "/ice-dams/", "/soffit-and-fascia-repair/"]),
+ ["/roof-ventilation/", "/attic-condensation-vs-roof-leak/", "/ice-dams/", "/soffit-and-fascia-repair/"]),
 
 # ---------------------------------------------------------------- HIP vs GABLE
 ("/hip-vs-gable-roof/", "Hip vs Gable Roof: Wind, Cost and Insurance | Bedrock Roof", "Hip roof vs. gable roof",

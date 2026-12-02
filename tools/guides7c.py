@@ -110,7 +110,7 @@ G7C = [
   ("Can I just paint over a water stain?", "Only after the leak is fixed and the area is dry. Use a stain-blocking primer first or the stain will bleed through."),
   ("Why is the stain far from where the roof leaks?", "Water often runs along rafters or insulation before dripping, so the stain can be several feet from the entry point.")],
  "Roof vs plumbing vs AC, what to do now and mold risk.",
- ["/roof-leak/", "/roof-repair-cost/", "/pipe-boot-leak/", "/attic-condensation/"]),
+ ["/roof-leak/", "/roof-repair-cost/", "/pipe-boot-leak/", "/attic-condensation-vs-roof-leak/"]),
 
 ("/curling-shingles/", "Curling Shingles: Causes and Repair or Replace | Bedrock Roof", "Curling shingles: causes and what to do",
  "Why asphalt shingles curl or cup at the edges, whether curling means you need a new roof, ventilation and installation causes, and what it costs.",
@@ -195,37 +195,6 @@ G7C = [
  "Flashing, seals and condensation, and repair vs replace.",
  ["/skylight-replacement/", "/roof-flashing/", "/roof-leak/", "/ceiling-water-stain/"]),
 
-("/attic-condensation/", "Attic Condensation and Frost: Causes and Fixes | Bedrock Roof", "Attic condensation: why your roof deck is wet",
- "Wet roof sheathing, frost or dripping nails in the attic? Causes of attic condensation, how it differs from a roof leak, mold risk and fixes.",
- "Water in the attic on a dry winter day is usually condensation, not a leak. Here's why it happens and how to stop it.",
- f"""<div class="callout quick"><b>Quick answer:</b> Attic condensation happens when warm, moist air from the house leaks into a cold attic and condenses on the roof deck and nails, often as frost that melts on sunny days and drips like a leak. The fixes are sealing air leaks from the house (bath fans, light fixtures, attic hatch), venting bath and kitchen fans outside, and balanced attic ventilation. Ongoing moisture can rot sheathing and grow mold. {_src(EPA_MOLD)}</div>
-<h2>Leak or condensation?</h2>
-<ul><li><b>Condensation:</b> frost or droplets spread across the underside of the deck, rusty nail tips ("dripping nails"), dark staining over wide areas, worst in cold weather.</li>
-<li><b>Leak:</b> water or stains in one area, below a penetration or valley, after rain or snowmelt.</li></ul>
-<h2>Common causes</h2>
-<ul><li>Bathroom or kitchen fans venting into the attic instead of outside.</li>
-<li>Air leaks around recessed lights, plumbing stacks, wiring holes and the attic hatch.</li>
-<li>Blocked soffit vents or too little exhaust ventilation. See <a href="/ridge-vent-vs-box-vent/">ridge vent vs. box vents</a>.</li>
-<li>High indoor humidity from humidifiers, drying laundry, or a new, tightly sealed home.</li>
-<li>Unvented dryers or exhausts in the attic.</li></ul>
-<h2>Fixes, in order</h2>
-<ol><li>Duct all fans to the outdoors through a roof or wall cap.</li>
-<li>Air-seal the attic floor, then add insulation.</li>
-<li>Restore soffit intake (baffles) and confirm adequate exhaust.</li>
-<li>Lower indoor humidity in winter.</li>
-<li>Replace rotted sheathing and treat mold if needed. See <a href="/roof-decking-replacement/">roof decking replacement</a>.</li></ol>
-<h2>Does a roof replacement fix it?</h2>
-<p>Only if the roofer also fixes ventilation and fan ducting. New shingles over the same moist attic will rot the new deck too. Ask for ventilation to be in the scope. See <a href="/roof-ventilation/">roof ventilation</a>.</p>
-<h2>Get your attic checked</h2>
-<p><a href="#quote">Request a free inspection</a> through Bedrock Roof.</p>""",
- "Attic condensation", "home3",
- [("Why is there frost in my attic?", "Warm, moist air from the house leaks into the cold attic and freezes on the roof deck and nails. Air sealing, venting fans outside and attic ventilation fix it."),
-  ("Is attic condensation a roof leak?", "No. Condensation spreads across the deck and is worst in cold weather; leaks appear in one area after rain."),
-  ("Can attic condensation cause mold?", "Yes. Ongoing moisture can grow mold and rot roof sheathing."),
-  ("Will more vents stop attic condensation?", "Ventilation helps, but stopping moist air from entering the attic, by sealing leaks and venting fans outdoors, matters most.")],
- "Frost, dripping nails, mold and how to stop moisture.",
- ["/roof-ventilation/", "/ridge-vent-vs-box-vent/", "/roof-decking-replacement/", "/ice-dams/"]),
-
 ("/nail-pops/", "Roof Nail Pops: Causes, Leaks and Repair | Bedrock Roof", "Roof nail pops: causes and repair",
  "What roof nail pops are, why nails back out of the deck, how they cause leaks, how roofers fix them, and when they point to a bigger problem.",
  "Little bumps in your shingles can be nails working their way up. Left alone, they tear through and leak.",
@@ -234,7 +203,7 @@ G7C = [
 <ul><li>Small raised bumps in rows of shingles.</li>
 <li>Shingles with a hole or a nail head showing.</li>
 <li>Tiny leaks or ceiling spots with no obvious cause.</li>
-<li>Rusty nail tips in the attic, which can also point to <a href="/attic-condensation/">attic condensation</a>.</li></ul>
+<li>Rusty nail tips in the attic, which can also point to <a href="/attic-condensation-vs-roof-leak/">attic condensation</a>.</li></ul>
 <h2>Why nails pop</h2>
 <ul><li><b>Wood movement:</b> decking expands and shrinks with seasons and humidity, slowly pushing nails up.</li>
 <li><b>Missed framing:</b> nails into a gap or the edge of a board don't hold.</li>
@@ -253,7 +222,7 @@ G7C = [
   ("Can I just hammer popped nails back down?", "Not reliably. Roofers pull the nail, drive a new one nearby and seal or replace the shingle."),
   ("Are a lot of nail pops a bad sign?", "Many pops can point to poor original nailing or a deck problem, so have the roof deck checked.")],
  "Why nails back out, leak risk and how they're fixed.",
- ["/roof-repair-cost/", "/roof-decking-replacement/", "/attic-condensation/", "/ceiling-water-stain/"]),
+ ["/roof-repair-cost/", "/roof-decking-replacement/", "/attic-condensation-vs-roof-leak/", "/ceiling-water-stain/"]),
 
 ("/pipe-boot-leak/", "Plumbing Vent Pipe Boot Leak: Signs and Repair | Bedrock Roof", "Pipe boot leak: the most common small roof leak",
  "Leak around a plumbing vent pipe? How rubber pipe boots crack, signs of a pipe boot leak, repair options and when to replace boots with the roof.",
@@ -427,7 +396,7 @@ G7C = [
 <li>Visible sagging between rafters. See <a href="/sagging-roof/">sagging roof</a>.</li>
 <li>Rot, delamination or mold seen from the attic.</li>
 <li>Old plank (board) decking with wide gaps, which some shingle manufacturers don't allow without a solid overlay.</li>
-<li>Damage from long-term leaks, condensation or ice dams. See <a href="/attic-condensation/">attic condensation</a>.</li></ul>
+<li>Damage from long-term leaks, condensation or ice dams. See <a href="/attic-condensation-vs-roof-leak/">attic condensation</a>.</li></ul>
 <h2>Costs</h2>
 <table><thead><tr><th>Item</th><th>Typical cost</th></tr></thead><tbody>
 <tr><td>Installed, per sq ft</td><td>$2&ndash;$5</td></tr>
@@ -520,5 +489,5 @@ G7C = [
  ["/moss-on-roof/", "/roof-algae-black-streaks/", "/signs-you-need-a-new-roof/", "/gutter-replacement/"]),
 ]
 
-PROBLEMS = [g[0] for g in G7C[:10]]
-SERVICES = [g[0] for g in G7C[10:]]
+PROBLEMS = [g[0] for g in G7C[:9]]
+SERVICES = [g[0] for g in G7C[9:]]

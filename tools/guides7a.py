@@ -377,7 +377,7 @@ G7A = [
  "For self-storage owners and operators: how to keep units dry across many buildings and budget roof work across a whole facility.",
  f"""<div class="callout quick"><b>Quick answer:</b> Most self-storage facilities have many long, low buildings with <b>metal roofs</b>, plus a climate-controlled building that may have a flat membrane roof. Leaks into units mean damaged customer goods and complaints, and condensation dripping from the underside of unheated metal roofs can look like a leak. Fastener maintenance, coatings and building-by-building replacement are the main tools.</div>
 <h2>Leak or condensation?</h2>
-<p>Warm, humid air meets the cold underside of a metal roof and condenses, then drips onto stored items. It happens most on cool nights after warm, humid days and in buildings without a vapor barrier or insulation under the panels. Real leaks follow rain; condensation can appear on dry days. A roofer can check fasteners and laps, and solutions for condensation include insulation with a vapor retarder or anti-condensation backing on new panels. See <a href="/attic-condensation/">condensation under roofs</a>.</p>
+<p>Warm, humid air meets the cold underside of a metal roof and condenses, then drips onto stored items. It happens most on cool nights after warm, humid days and in buildings without a vapor barrier or insulation under the panels. Real leaks follow rain; condensation can appear on dry days. A roofer can check fasteners and laps, and solutions for condensation include insulation with a vapor retarder or anti-condensation backing on new panels. See <a href="/attic-condensation-vs-roof-leak/">condensation under roofs</a>.</p>
 <h2>Common metal roof problems at storage facilities</h2>
 <ul><li>Fasteners backing out or washers drying out, leaving pinholes over units.</li>
 <li>Rust at panel ends, laps and gutters.</li>
@@ -399,7 +399,7 @@ G7A = [
   ("How long do metal roofs on storage buildings last?", "Well-built metal roofs can last decades. Research for the Metal Construction Association found modern unpainted Galvalume roofs can exceed 60 years with best practices."),
   ("Should all storage buildings be reroofed at once?", "Not necessarily. Rate each building, fix the worst first, and bundle similar buildings into one contract for better pricing.")],
  "Metal roofs, condensation in units and multi-building plans.",
- ["/commercial-metal-roof/", "/silicone-vs-acrylic-roof-coating/", "/attic-condensation/", "/warehouse-roofing/"]),
+ ["/commercial-metal-roof/", "/silicone-vs-acrylic-roof-coating/", "/attic-condensation-vs-roof-leak/", "/warehouse-roofing/"]),
 
 # ---------------------------------------------------------------- BARN / AG
 ("/barn-roofing/", "Barn and Farm Building Roofing: Metal, Repairs, Costs | Bedrock Roof", "Barn and farm building roofing",

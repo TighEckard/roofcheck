@@ -647,7 +647,7 @@ G2 = G2 + G3 + G4 + G5
 # In-depth guides (added 2026-12-02): residential material costs, commercial systems and
 # management, storm/insurance, contracts and money. One module per topic group.
 import importlib
-for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E")):
+for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E"), ("guides7", "G7")):
     G2 = G2 + getattr(importlib.import_module(_m), _v)
 # New page families (added 2026-12-02): commercial roofing by building type, X vs Y comparisons,
 # roof problems/symptoms and roofing services.
@@ -842,7 +842,7 @@ def city_page(r):
     if r["pop"]: rows.append(("Population", f"About {citygen.fmt_pop(r['pop'])}"))
     if r["kg"] in citygen.KOPPEN: rows.append(("Climate", citygen.KOPPEN[r["kg"]].split(",")[0].capitalize() + f" (K&ouml;ppen {r['kg']})"))
     if r["coast_km"] is not None and r.get("ocean") and r["coast_km"] <= 80:
-        rows.append(("Nearest coast", f"About {max(1, citygen.km_mi(r['coast_km']))} miles to the {citygen.OCEAN[r['ocean']]}"))
+        rows.append(("Nearest coast", (f"About {citygen.km_mi(r['coast_km'])} miles to the {citygen.OCEAN[r['ocean']]}" if citygen.km_mi(r['coast_km']) > 1 else f"About a mile or less to the {citygen.OCEAN[r['ocean']]}")))
     elif r["lat"]: rows.append(("Nearest coast", "Well inland"))
     rows.append(("Main roof risks", "RISKROW"))
     rows.append(("Roofer licensing", f"<a href=\"#license\">See {sname} rules</a>"))
@@ -1290,7 +1290,7 @@ for _src, _extra in {
  "/metal-roof-cost/": ["/aluminum-vs-steel-roof/", "/metal-roof-vs-tile/"],
  "/cedar-shake-roof/": ["/cedar-shake-vs-asphalt-shingles/"],
  "/roof-underlayment/": ["/synthetic-vs-felt-underlayment/"],
- "/roof-ventilation/": ["/ridge-vent-vs-box-vent/", "/attic-condensation/"],
+ "/roof-ventilation/": ["/ridge-vent-vs-box-vent/", "/attic-condensation-vs-roof-leak/"],
  "/wind-mitigation-inspection/": ["/hip-vs-gable-roof/"],
  "/roof-repair-cost/": ["/missing-shingles/", "/pipe-boot-leak/"],
  "/wind-damage-roof/": ["/missing-shingles/"],
@@ -1299,7 +1299,7 @@ for _src, _extra in {
  "/hail-damage-roof/": ["/granules-in-gutters/", "/shingle-blisters/"],
  "/replace-roof-before-solar/": ["/solar-panel-removal-reinstall/"],
  "/roof-replacement-process/": ["/roof-decking-replacement/", "/gutter-replacement/"],
- "/ice-dams/": ["/attic-condensation/", "/soffit-and-fascia-repair/"],
+ "/ice-dams/": ["/attic-condensation-vs-roof-leak/", "/soffit-and-fascia-repair/"],
  "/sagging-roof/": ["/roof-decking-replacement/"],
 }.items():
     RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
