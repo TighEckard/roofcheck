@@ -9,6 +9,16 @@
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
+"/aluminum-vs-steel-roof/": {
+"h": "4b83d2309bf77a4b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/apartment-roofing/": {
+"h": "f0fa58182de80bdc",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/architectural-vs-3-tab-shingles/": {
 "h": "8f76a71861e7b081",
 "mod": "2026-11-26",
@@ -24,13 +34,28 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/barn-roofing/": {
+"h": "9848b614b55ede55",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/best-time-to-replace-roof/": {
 "h": "c238a123fd27793c",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
 "/cedar-shake-roof/": {
-"h": "8a877a80e29e226c",
+"h": "afc5b36115854063",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/cedar-shake-vs-asphalt-shingles/": {
+"h": "9447959a78ff12e3",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/ceiling-water-stain/": {
+"h": "7d60573bd2556a60",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -44,6 +69,16 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/church-roofing/": {
+"h": "1a25587efa74d76a",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/clay-vs-concrete-tile/": {
+"h": "4c39bca629f2eb6a",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/commercial-built-up-roof/": {
 "h": "1827fafc3534eac2",
 "mod": "2026-12-02",
@@ -55,12 +90,12 @@
 "pub": "2026-12-02"
 },
 "/commercial-metal-roof/": {
-"h": "4ed7435325c884c4",
+"h": "41e713f0fff3d359",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/commercial-modified-bitumen-roof/": {
-"h": "996748b8798cc20d",
+"h": "8a93d9fa9de7493a",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -70,7 +105,7 @@
 "pub": "2026-12-02"
 },
 "/commercial-roof-coatings/": {
-"h": "b57de4c107d5a3a6",
+"h": "8a05b284a1da5878",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -135,17 +170,22 @@
 "pub": "2026-12-02"
 },
 "/commercial-roofing/": {
-"h": "7a48bf21b1088148",
+"h": "acc577ff393749eb",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/commercial-single-ply-roof-cost/": {
-"h": "d3532d24936561a1",
+"h": "d64b7a2bab4ba066",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/commercial-spray-foam-roof/": {
-"h": "c48ca4e06cc1d05e",
+"h": "1e55632275dfd7b2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/curling-shingles/": {
+"h": "ad554d1489f82507",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -194,20 +234,40 @@
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
+"/granules-in-gutters/": {
+"h": "06116ec24a6aee43",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/guides/": {
-"h": "e1d9a38bf92142ce",
+"h": "fa6ce7ab6d913368",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/gutter-replacement/": {
+"h": "e34bdf08f1a11035",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/hail-damage-roof/": {
-"h": "f24bb89e1c9b4759",
+"h": "d7e215cdc50baea8",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/hip-vs-gable-roof/": {
+"h": "b2bf824704c80ee4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/hoa-roof-replacement/": {
-"h": "763556087e26295e",
+"h": "061575a1973e585a",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/hotel-roofing/": {
+"h": "840e06e0e787ab01",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/how-it-works/": {
 "h": "f99bd0444b1e8551",
@@ -225,8 +285,8 @@
 "pub": "2026-12-02"
 },
 "/ice-dams/": {
-"h": "7799dc960cf74976",
-"mod": "2026-12-01",
+"h": "ec342f35a15762ba",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/ice-storm-roof-damage/": {
@@ -239,13 +299,23 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/industrial-roofing/": {
+"h": "095f752e05f6d8a4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/insurance-roof-replacement/": {
 "h": "845b063d4581ed44",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/medical-building-roofing/": {
+"h": "dd864073c3ddccd1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/metal-roof-cost/": {
-"h": "eb1e95c6ceb957f4",
+"h": "d2f4b2aeb5f73c68",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -253,6 +323,31 @@
 "h": "d12fb92061d8f186",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/metal-roof-vs-tile/": {
+"h": "0b08dc877765977d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/missing-shingles/": {
+"h": "a7f74234db67d365",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/modified-bitumen-vs-tpo/": {
+"h": "a06faebfa90adcbf",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/moss-on-roof/": {
+"h": "3a94aae16eb6a056",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/nail-pops/": {
+"h": "482a11f62fa2679c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/new-roof-home-value/": {
 "h": "1f714ef0401b5c2c",
@@ -264,10 +359,20 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/office-building-roofing/": {
+"h": "fa443658cdba13b9",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/old-roof-insurance/": {
 "h": "816932a4da56baae",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/pipe-boot-leak/": {
+"h": "6bebbb9e3d30ce97",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/privacy/": {
 "h": "3e4da4383410bb3c",
@@ -295,8 +400,8 @@
 "pub": "2026-12-02"
 },
 "/replace-roof-before-solar/": {
-"h": "5427660fe68d2539",
-"mod": "2026-12-01",
+"h": "6fcde4561efacc23",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/residential-roofing/": {
@@ -304,13 +409,33 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/restaurant-roofing/": {
+"h": "35d75767f821319e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/retail-roofing/": {
+"h": "f3ad1becab7841f2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/ridge-vent-vs-box-vent/": {
+"h": "d47551c1e6634222",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-algae-black-streaks/": {
-"h": "89a5153f4194d1a1",
-"mod": "2026-12-01",
+"h": "57c2cb3b40557fdd",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-claim-denied/": {
 "h": "ad47703346b82ffd",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/roof-cleaning/": {
+"h": "87b3fbd6dbd660fa",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -319,13 +444,18 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/roof-decking-replacement/": {
+"h": "7b20f1c9f6b1e96c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-financing/": {
 "h": "7babf094e038326a",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-flashing/": {
-"h": "2cc5187b99457004",
+"h": "8d08d87060d2bd0f",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -370,7 +500,7 @@
 "pub": "2026-11-26"
 },
 "/roof-repair-cost/": {
-"h": "7617b6549462c253",
+"h": "57f76ff06a76e1ed",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -390,8 +520,8 @@
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
-"h": "0f5dc027999c331b",
-"mod": "2026-11-26",
+"h": "3038928e0d6a60d1",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-restoration/": {
@@ -400,13 +530,13 @@
 "pub": "2026-11-26"
 },
 "/roof-underlayment/": {
-"h": "dd1a001e9563fe7d",
-"mod": "2026-11-26",
+"h": "c8cd219a96b48576",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-ventilation/": {
-"h": "043a99c07868cb0f",
-"mod": "2026-11-26",
+"h": "492067f48d59f7c7",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-warranty/": {
@@ -6310,12 +6440,27 @@
 "pub": "2026-11-26"
 },
 "/sagging-roof/": {
-"h": "2007f2363d61da5e",
+"h": "02a84c3e3d68fbf1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/school-roofing/": {
+"h": "f5ad09b2a9c71519",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/self-storage-roofing/": {
+"h": "f1f2554d392fbdcb",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/selling-house-old-roof/": {
 "h": "9808d97ac07d34e6",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/shingle-blisters/": {
+"h": "c0e1190cac73a6f1",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -6329,6 +6474,21 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/silicone-vs-acrylic-roof-coating/": {
+"h": "e8eb0bc192676ec4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/skylight-leak/": {
+"h": "70c54a13dfed0951",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/skylight-replacement/": {
+"h": "8663390290a1ea3d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/slate-roof-cost/": {
 "h": "23db198fb8a9fc7b",
 "mod": "2026-12-02",
@@ -6336,6 +6496,21 @@
 },
 "/snow-on-roof/": {
 "h": "9836f34d3cc60a8b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/soffit-and-fascia-repair/": {
+"h": "7f0677e90435362e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/solar-panel-removal-reinstall/": {
+"h": "d4d71f4285a36e21",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/spray-foam-vs-tpo/": {
+"h": "bb2f4ab95336d853",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -6354,13 +6529,18 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/synthetic-vs-felt-underlayment/": {
+"h": "6f2a239db8c4fd7e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/terms/": {
 "h": "1dc7a4598870605f",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
 "/tile-roof-cost/": {
-"h": "a5f973135ed1744b",
+"h": "f9407dc78512a7fa",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -6374,18 +6554,28 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/tpo-vs-pvc/": {
+"h": "ae6378bc518d114b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/tree-fell-on-roof/": {
 "h": "40fa34528b58a910",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/warehouse-roofing/": {
+"h": "9e16440c32f64331",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/wind-damage-roof/": {
-"h": "c00047d294755348",
+"h": "ef82dc5af50f15f2",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/wind-mitigation-inspection/": {
-"h": "1aa68773e3b1483a",
+"h": "78363be21b4a9975",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
