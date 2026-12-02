@@ -662,6 +662,15 @@ CLIMATE = [g[0] for g in guides8a.G8A[:6]]
 COM_EXTRA.update(g[0] for g in guides8a.G8A[6:])
 CMP_EXTRA.update(guides8b.CMP)
 G2 = G2 + guides8a.G8A + guides8b.G8B
+# Round 3 (2026-12-02): shingle brands, certifications, home types, Florida insurance, paying and buying.
+import guides9a, guides9b
+CMP_EXTRA.update(["/gaf-vs-owens-corning/", "/gaf-vs-certainteed/", "/owens-corning-vs-certainteed/"])
+CAT_OVERRIDE = {"/roofer-certifications/": "Prices, hiring and paying for a roof", "/roof-repair-assistance/": "Prices, hiring and paying for a roof",
+ "/roof-inspection-before-buying/": "Prices, hiring and paying for a roof", "/four-point-inspection/": "Storms and insurance",
+ "/florida-roof-age-insurance-law/": "Storms and insurance", "/townhouse-roofing/": "Roofing by home type",
+ "/rental-property-roofing/": "Roofing by home type", "/historic-home-roofing/": "Roofing by home type",
+ "/mobile-home-roofing/": "Roofing by home type", "/garage-roofing/": "Roofing by home type"}
+G2 = G2 + guides9a.G9A + guides9b.G9B
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -681,6 +690,7 @@ for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
 def guide_cat(u):
+    if u in CAT_OVERRIDE: return CAT_OVERRIDE[u]
     if u in COM_EXTRA: return "Commercial roofing by building type"
     if u in CMP_EXTRA: return "Commercial and flat roofs" if u in _COM_FLAT else "Roofing comparisons"
     if u in CLIMATE: return "Best roof for your climate"
@@ -691,7 +701,7 @@ def guide_cat(u):
     if any(k in u for k in ("cost", "estimate", "financ", "tax", "value", "deposit", "contract", "choosing", "questions", "scams", "permit", "selling", "free-roof")): return "Prices, hiring and paying for a roof"
     if any(k in u for k in ("leak", "repair", "sagging", "flashing", "ice-dams", "algae", "ventilation", "restoration", "inspection", "signs", "overlay")): return "Leaks, repairs and upkeep"
     return "Roofing materials and how roofs work"
-_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Best roof for your climate", "Roofing comparisons", "Leaks, repairs and upkeep", "Roof problems and warning signs", "Roofing services: gutters, skylights and more", "Commercial and flat roofs", "Commercial roofing by building type"]
+_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Best roof for your climate", "Roofing comparisons", "Leaks, repairs and upkeep", "Roof problems and warning signs", "Roofing services: gutters, skylights and more", "Roofing by home type", "Commercial and flat roofs", "Commercial roofing by building type"]
 guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p></div></section>
 <div class="wrap narrow prose"><p class="links">""" + "".join(f'<a href="#{slug(c)}">{c}</a>' for c in _CATS) + "</p></div>" + "".join(
     f'<div class="wrap narrow states"><h2 id="{slug(c)}">{c}</h2>' + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES if guide_cat(u) == c) + "</div>"
@@ -1371,6 +1381,15 @@ for _src, _extra in {
     RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
 # Point existing guides at the new page families added 2026-12-02 (building types, comparisons, problems, services).
 for _src, _extra in {
+ "/roof-warranty/": ["/roofer-certifications/", "/gaf-vs-owens-corning/"],
+ "/architectural-vs-3-tab-shingles/": ["/gaf-vs-owens-corning/", "/gaf-vs-certainteed/"],
+ "/questions-to-ask-a-roofer/": ["/roofer-certifications/"],
+ "/old-roof-insurance/": ["/florida-roof-age-insurance-law/", "/four-point-inspection/"],
+ "/roof-financing/": ["/roof-repair-assistance/"],
+ "/selling-house-old-roof/": ["/roof-inspection-before-buying/"],
+ "/residential-roofing/": ["/townhouse-roofing/", "/historic-home-roofing/"],
+ "/slate-roof-cost/": ["/historic-home-roofing/"],
+ "/apartment-roofing/": ["/rental-property-roofing/"],
  "/roofing-materials/": ["/best-roof-for-hot-climates/", "/best-roof-for-cold-climates/"],
  "/hurricane-roof-preparation/": ["/best-roof-for-hurricanes/"],
  "/impact-resistant-shingles/": ["/best-roof-for-hail/"],

@@ -20,13 +20,13 @@
 "pub": "2026-12-02"
 },
 "/apartment-roofing/": {
-"h": "f0fa58182de80bdc",
+"h": "dbbd7dcb214eb790",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/architectural-vs-3-tab-shingles/": {
-"h": "8f76a71861e7b081",
-"mod": "2026-11-26",
+"h": "f12fc5631c070699",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/asphalt-shingle-roofing/": {
@@ -284,10 +284,30 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/florida-roof-age-insurance-law/": {
+"h": "52cea13b3acf97dd",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/four-point-inspection/": {
+"h": "d549d30ef998abb9",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/free-roof-inspection/": {
 "h": "e6a8e281667ac18d",
 "mod": "2026-12-01",
 "pub": "2026-11-26"
+},
+"/gaf-vs-certainteed/": {
+"h": "4c9812eef1f2949f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/gaf-vs-owens-corning/": {
+"h": "53ca2d678ca164ee",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/garage-roofing/": {
 "h": "3d3d8307b5249fbe",
@@ -315,7 +335,7 @@
 "pub": "2026-12-02"
 },
 "/guides/": {
-"h": "c26d8e4552114a9e",
+"h": "b24df9e94e3ec183",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -336,6 +356,11 @@
 },
 "/hip-vs-gable-roof/": {
 "h": "b2bf824704c80ee4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/historic-home-roofing/": {
+"h": "5f03176b6a666a90",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -455,9 +480,14 @@
 "pub": "2026-12-02"
 },
 "/old-roof-insurance/": {
-"h": "816932a4da56baae",
+"h": "7cfe2de3cb9292d7",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/owens-corning-vs-certainteed/": {
+"h": "c035b3ff3599fda0",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/pipe-boot-leak/": {
 "h": "6bebbb9e3d30ce97",
@@ -480,12 +510,17 @@
 "pub": "2026-12-02"
 },
 "/questions-to-ask-a-roofer/": {
-"h": "6c13df25bd13b82e",
+"h": "2fb05a528752a51b",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/recoverable-depreciation/": {
 "h": "8d5e05645788e4c2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/rental-property-roofing/": {
+"h": "11811513b4928703",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -500,8 +535,8 @@
 "pub": "2026-11-26"
 },
 "/residential-roofing/": {
-"h": "cc555dbc459ca368",
-"mod": "2026-12-01",
+"h": "9b4b690b75f7247b",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/restaurant-roofing/": {
@@ -560,7 +595,7 @@
 "pub": "2026-12-02"
 },
 "/roof-financing/": {
-"h": "7babf094e038326a",
+"h": "075166272da14f0d",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -568,6 +603,11 @@
 "h": "8d08d87060d2bd0f",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/roof-inspection-before-buying/": {
+"h": "d4bfb485da83908c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/roof-inspection/": {
 "h": "98157fb4ae796d25",
@@ -624,6 +664,11 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/roof-repair-assistance/": {
+"h": "9907b80d9f4c0312",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-repair-cost/": {
 "h": "57f76ff06a76e1ed",
 "mod": "2026-12-02",
@@ -670,9 +715,14 @@
 "pub": "2026-11-26"
 },
 "/roof-warranty/": {
-"h": "d700d29d54ef0fd5",
-"mod": "2026-12-01",
+"h": "346cfc6e18da10a0",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/roofer-certifications/": {
+"h": "8ea30e4279f88608",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/roofer-deposit/": {
 "h": "89067fcdd41b97d7",
@@ -8055,7 +8105,7 @@
 "pub": "2026-12-02"
 },
 "/selling-house-old-roof/": {
-"h": "9808d97ac07d34e6",
+"h": "ea8674ce28cbd76b",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -8090,7 +8140,7 @@
 "pub": "2026-12-02"
 },
 "/slate-roof-cost/": {
-"h": "23db198fb8a9fc7b",
+"h": "8fc364a3b80a2c13",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -8158,6 +8208,11 @@
 "h": "a53b9c431a7bad22",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/townhouse-roofing/": {
+"h": "369c0ff07b21787e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/tpo-vs-epdm/": {
 "h": "971bb4704a292a4f",
