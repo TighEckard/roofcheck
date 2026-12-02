@@ -645,7 +645,7 @@ G2 = G2 + G3 + G4 + G5
 # In-depth guides (added 2026-12-02): residential material costs, commercial systems and
 # management, storm/insurance, contracts and money. One module per topic group.
 import importlib
-for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E")):
+for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E"), ("guides7", "G7")):
     G2 = G2 + getattr(importlib.import_module(_m), _v)
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
