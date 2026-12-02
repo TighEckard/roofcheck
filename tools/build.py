@@ -111,7 +111,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
 <p>A free referral service that connects homeowners across the U.S. with independent local roofing contractors.</p>
 <p class="disc"><b>Bedrock Roof is not a roofing contractor</b> and does not perform, guarantee or warranty any roofing work. Contractors are independent businesses and may pay us for introductions. Always check a contractor's license, insurance and references before you sign anything.</p></div>
 <div><h2 class="fh">Homeowners</h2><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
-<div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/roofing-glossary/">Roofing glossary</a><a href="/guides/">All guides</a></div>
+<div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-insurance-claim-checker/">Insurance claim checker</a><a href="/repair-or-replace-roof-quiz/">Repair or replace quiz</a><a href="/roof-life-calculator/">Roof life calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/roofing-glossary/">Roofing glossary</a><a href="/guides/">All guides</a></div>
 <div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Photos from <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, shown for illustration.</div></footer>
 <a class="mbar" href="/get-quotes/" data-mbar>Get a free roof quote</a>
@@ -646,6 +646,16 @@ calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.C
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
  guides3.CALC_BODY.replace("WIDGET", guides3.CALC_WIDGET), "Roof cost calculator", P["home2"], guides3.CALC_FAQ)
 G2_PAGES = [(guides3.CALC_PATH, calc)]
+import quizzes
+_TJS = hashlib.md5(open(os.path.join(ROOT, "assets", "tools.js"), "rb").read()).hexdigest()[:8]
+_TCSS = hashlib.md5(open(os.path.join(ROOT, "assets", "tools.css"), "rb").read()).hexdigest()[:8]
+for _n, (_p, _t, _h, _d, _i, _blurb, _c, _ph, _b, _fq, _rel, _cfg) in enumerate(quizzes.TOOLS):
+    _w = quizzes.widget(_cfg).replace("TOOLS_JS_V", _TJS).replace("TOOLS_CSS_V", _TCSS)
+    _doc = article(_p, _t, _h, _d, _i, _b.replace("WIDGET", _w), _c, P[_ph], _fq)
+    _a = _doc.find('<div class="ctabar">')  # the tool itself is the call to action on these pages
+    if _a > 0: _doc = _doc[:_a] + _doc[_doc.index("</div>", _a) + 6:]
+    G2_PAGES.append((_p, _doc))
+    GUIDES.insert(2 + _n, (_p, _h[0].upper() + _h[1:], _blurb))
 for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
@@ -1107,6 +1117,7 @@ RELATED["/choosing-a-roofer/"] = ["/roofing-scams/", "/roof-warranty/", "/roof-r
 RELATED["/roofing-materials/"] = ["/metal-roof-vs-shingles/", "/how-long-does-a-roof-last/", "/impact-resistant-shingles/", "/roof-replacement-cost/"]
 RELATED["/signs-you-need-a-new-roof/"] = ["/roof-inspection/", "/how-long-does-a-roof-last/", "/roof-repair-or-replace/", "/best-time-to-replace-roof/"]
 RELATED["/roof-replacement-cost/"] = ["/roof-cost-calculator/", "/roof-repair-cost/", "/metal-roof-vs-shingles/", "/insurance-roof-replacement/"]
+RELATED.update({_t[0]: _t[10] for _t in quizzes.TOOLS})
 RELATED["/roof-cost-calculator/"] = ["/roof-replacement-cost/", "/roof-repair-cost/", "/roofing-materials/", "/insurance-roof-replacement/"]
 RELATED["/roof-repair-or-replace/"] = ["/roof-repair-cost/", "/roof-cost-calculator/", "/signs-you-need-a-new-roof/", "/roof-leak/"]
 RELATED["/roof-leak/"] = ["/roof-repair-cost/", "/roof-repair-or-replace/", "/storm-damage/", "/roof-insurance-claim/"]
@@ -1121,6 +1132,9 @@ def top_cities():
 
 def fill_related(path, doc):
     if "TOPCITIES" in doc: doc = doc.replace("TOPCITIES", top_cities())
+    if path in quizzes.PROMOS and "</figure>" in doc:
+        i = doc.index("</figure>"); j = doc.find("<h2>", i)
+        if j > 0: doc = doc[:j] + quizzes.promo(quizzes.PROMOS[path]) + doc[j:]
     if "RELATED" not in doc: return doc
     t = {u: x for u, x, _ in GUIDES}
     return doc.replace("RELATED", "".join(f'<a href="{u}">{t[u]}</a>' for u in RELATED.get(path, [])))

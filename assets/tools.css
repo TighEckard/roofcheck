@@ -1,0 +1,22 @@
+/* Bedrock Roof interactive tools (claim checker, repair-or-replace quiz, roof life calculator) */
+.quiz{margin:28px 0;border:2px solid var(--amber)}
+.qz-prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:4px 0 10px}.qz-prog span{display:block;height:100%;background:var(--amber);transition:width .25s}
+.qz-step{font-size:13px;color:var(--mut);margin:0 0 4px;font-weight:600}
+.qz-q{border:0;padding:0;margin:0 0 10px;min-width:0}.qz-q legend{font-size:20px;font-weight:700;color:var(--navy);line-height:1.3;margin:0 0 6px;padding:0}
+.qz-help{font-size:14px;color:var(--mut);margin:0 0 10px}
+.qz-opt{display:block;width:100%;text-align:left;min-height:52px;padding:13px 44px 13px 16px;margin:0 0 10px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent;transition:border-color .15s,background .15s}
+.qz-opt:after{content:"\203A";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--mut)}
+.qz-opt:hover,.qz-opt:focus-visible{border-color:var(--navy2);background:#f3f6fb;outline:none}.qz-opt.on{border-color:var(--amber);background:#fff8ec}
+.qz-sel{width:100%;padding:13px 12px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:9px;background:#fff;margin:0 0 12px}.qz-sel.bad{border-color:#c0392b}
+.qz-start{margin-top:4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.qz-res{padding:18px;border-radius:12px;background:var(--bg);border-top:5px solid var(--mut)}
+.qz-res.good{border-top-color:#2f7d55}.qz-res.mid{border-top-color:var(--amber)}.qz-res.low{border-top-color:#b5432f}
+.qz-tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
+.qz-res h3{font-size:22px;color:var(--navy);margin:0 0 8px}.qz-res h4{font-size:16px;margin:14px 0 6px}
+.qz-res ul{margin:0 0 6px;padding-left:20px}.qz-res li{margin:0 0 6px;font-size:15px}
+.qz-big{font-size:30px;font-weight:800;color:var(--navy);margin:4px 0 0;line-height:1.2}.qz-sub{font-size:14px;color:var(--mut);margin:4px 0 8px}
+.qz-meter{height:10px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:8px 0}.qz-meter span{display:block;height:100%;background:#2f7d55}.qz-meter span.mid{background:var(--amber)}.qz-meter span.low{background:#b5432f}
+.qz-cta{margin-top:14px}.qz-fine{font-size:13px;color:var(--mut);margin:10px 0 6px}.qz-again{font-size:14px}
+.qz-back{margin-top:2px;font-size:15px}
+.quiz{scroll-margin-top:76px}
