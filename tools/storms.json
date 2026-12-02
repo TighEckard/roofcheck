@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "date": "2026-12-01",
+  "n": "Tustin",
+  "st": "CA",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 72,
+  "wind_n": 1,
+  "places": [
+   "8 Ne Tustin (Orange County)"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "n": "Aliso Viejo",
+  "st": "CA",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 73,
+  "wind_n": 2,
+  "places": [
+   "1 W Laguna Beach (Orange County)",
+   "2 W Aliso Viejo (Orange County)"
+  ]
+ }
+]
