@@ -188,14 +188,15 @@ def _early_cta(body, com=False):
         return body[:i] + bar + body[i:]
     return bar + body
 
+COM_EXTRA, CMP_EXTRA = set(), set()  # filled from guides7a (building types) and guides7b (comparisons)
 def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
     sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": "@@PUB@@", "dateModified": "@@MOD@@",
             "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
             "image": img(photo, 1200, 630)}]
     if faq: sch.append(faq_schema(faq))
-    _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
+    _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/") or path in COM_EXTRA
     _fh = {"/free-roof-inspection/": "Request your free roof inspection", "/commercial-roof-inspection/": "Request a free commercial roof inspection"}.get(path)
-    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
+    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" or path in COM_EXTRA else ("Comparison" if path in CMP_EXTRA else "Homeowner guide")}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
 <div class="wrap narrow prose"><figure class="lead-img">{pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{_early_cta(body, _com)}</div>
 <div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home")}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
@@ -560,7 +561,8 @@ commercial = article("/commercial-roofing/", "Commercial Roofing: Free Inspectio
 <h2>What a commercial inspection usually covers</h2><ol><li>The membrane or roof surface, seams and penetrations (HVAC curbs, pipes, vents).</li><li>Drainage: drains, scuppers, gutters and any areas where water ponds.</li><li>Flashing at walls, parapets and edges.</li><li>Signs of trapped moisture in the insulation, sometimes checked with core cuts or an infrared or moisture survey.</li><li>Rooftop equipment and foot-traffic damage.</li><li>The age and warranty status of the roof.</li></ol>
 <h2>Before you hire a commercial roofer</h2><ul><li>Check the contractor's state license or registration for commercial work. Rules differ by state; see our <a href="/roofers/">state pages</a>.</li><li>Ask for certificates of general liability and workers' comp insurance, and to be named as an additional insured if your lease or lender requires it.</li><li>Ask whether the contractor is certified by the membrane manufacturer, which is often required for a manufacturer's system warranty.</li><li>Get a written scope that lists the roof system, insulation, flashing details, warranty terms and how tenants and operations will be protected during the work.</li><li>Ask for references from similar buildings.</li></ul>
 <h2>Maintenance matters more on flat roofs</h2><p>Flat and low-slope roofs don't shed water as quickly as steep roofs, so small problems like a clogged drain or an open seam turn into leaks faster. A twice-yearly inspection and prompt repairs are usually the cheapest way to make a commercial roof last. See our <a href="/commercial-roof-maintenance/">commercial roof maintenance checklist</a>.</p>
-<h2>Commercial roofing guides</h2><ul><li><a href="/tpo-vs-epdm/">TPO vs. EPDM vs. PVC membranes</a></li><li><a href="/commercial-roof-replacement-cost/">What drives commercial roof replacement cost</a></li><li><a href="/commercial-roof-leak/">Commercial roof leak: what to do first</a></li><li><a href="/commercial-roof-warranty/">Commercial roof warranties explained</a></li><li><a href="/hoa-roof-replacement/">HOA and condo roof replacement</a></li><li><a href="/flat-roof-types/">Flat roof types</a> and <a href="/commercial-roof-coatings/">roof coatings</a></li></ul>""",
+<h2>Commercial roofing by building type</h2><p class="links"><a href="/warehouse-roofing/">Warehouses</a><a href="/industrial-roofing/">Factories and industrial plants</a><a href="/retail-roofing/">Retail and shopping centers</a><a href="/restaurant-roofing/">Restaurants</a><a href="/office-building-roofing/">Office buildings</a><a href="/medical-building-roofing/">Medical and healthcare</a><a href="/apartment-roofing/">Apartments and multifamily</a><a href="/hoa-roof-replacement/">HOAs and condos</a><a href="/hotel-roofing/">Hotels and motels</a><a href="/school-roofing/">Schools</a><a href="/church-roofing/">Churches</a><a href="/self-storage-roofing/">Self-storage</a><a href="/barn-roofing/">Barns and farm buildings</a></p>
+<h2>Commercial roofing guides</h2><ul><li><a href="/tpo-vs-pvc/">TPO vs. PVC</a>, <a href="/modified-bitumen-vs-tpo/">modified bitumen vs. TPO</a>, <a href="/spray-foam-vs-tpo/">spray foam vs. TPO</a> and <a href="/silicone-vs-acrylic-roof-coating/">silicone vs. acrylic coatings</a></li><li><a href="/tpo-vs-epdm/">TPO vs. EPDM vs. PVC membranes</a></li><li><a href="/commercial-roof-replacement-cost/">What drives commercial roof replacement cost</a></li><li><a href="/commercial-roof-leak/">Commercial roof leak: what to do first</a></li><li><a href="/commercial-roof-warranty/">Commercial roof warranties explained</a></li><li><a href="/hoa-roof-replacement/">HOA and condo roof replacement</a></li><li><a href="/flat-roof-types/">Flat roof types</a> and <a href="/commercial-roof-coatings/">roof coatings</a></li></ul>""",
  "Commercial roofing", P["metal"], com_faq)
 
 flat_faq = [
@@ -647,6 +649,13 @@ G2 = G2 + G3 + G4 + G5
 import importlib
 for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E")):
     G2 = G2 + getattr(importlib.import_module(_m), _v)
+# New page families (added 2026-12-02): commercial roofing by building type, X vs Y comparisons,
+# roof problems/symptoms and roofing services.
+import guides7a, guides7b, guides7c
+COM_EXTRA.update(g[0] for g in guides7a.G7A)
+CMP_EXTRA.update(g[0] for g in guides7b.G7B)
+_COM_FLAT = {"/tpo-vs-pvc/", "/modified-bitumen-vs-tpo/", "/silicone-vs-acrylic-roof-coating/", "/spray-foam-vs-tpo/"}
+G2 = G2 + guides7a.G7A + guides7b.G7B + guides7c.G7C
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -666,12 +675,16 @@ for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
 def guide_cat(u):
+    if u in COM_EXTRA: return "Commercial roofing by building type"
+    if u in CMP_EXTRA: return "Commercial and flat roofs" if u in _COM_FLAT else "Roofing comparisons"
+    if u in guides7c.PROBLEMS: return "Roof problems and warning signs"
+    if u in guides7c.SERVICES: return "Roofing services: gutters, skylights and more"
     if u.startswith("/commercial") or u in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/"): return "Commercial and flat roofs"
     if any(k in u for k in ("insurance", "claim", "storm", "hail", "wind", "hurricane", "tree-fell", "depreciation", "matching", "adjuster", "tarp")): return "Storms and insurance"
     if any(k in u for k in ("cost", "estimate", "financ", "tax", "value", "deposit", "contract", "choosing", "questions", "scams", "permit", "selling", "free-roof")): return "Prices, hiring and paying for a roof"
     if any(k in u for k in ("leak", "repair", "sagging", "flashing", "ice-dams", "algae", "ventilation", "restoration", "inspection", "signs", "overlay")): return "Leaks, repairs and upkeep"
     return "Roofing materials and how roofs work"
-_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Leaks, repairs and upkeep", "Commercial and flat roofs"]
+_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Roofing comparisons", "Leaks, repairs and upkeep", "Roof problems and warning signs", "Roofing services: gutters, skylights and more", "Commercial and flat roofs", "Commercial roofing by building type"]
 guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p></div></section>
 <div class="wrap narrow prose"><p class="links">""" + "".join(f'<a href="#{slug(c)}">{c}</a>' for c in _CATS) + "</p></div>" + "".join(
     f'<div class="wrap narrow states"><h2 id="{slug(c)}">{c}</h2>' + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES if guide_cat(u) == c) + "</div>"
@@ -1262,6 +1275,32 @@ for _src, _extra in {
  "/roof-leak/": ["/chimney-leak/", "/sagging-roof/"],
  "/roof-flashing/": ["/chimney-leak/", "/roof-leak/"],
  "/signs-you-need-a-new-roof/": ["/sagging-roof/", "/new-roof-home-value/"],
+}.items():
+    RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
+# Point existing guides at the new page families added 2026-12-02 (building types, comparisons, problems, services).
+for _src, _extra in {
+ "/commercial-roofing/": ["/warehouse-roofing/", "/apartment-roofing/"],
+ "/hoa-roof-replacement/": ["/apartment-roofing/"],
+ "/commercial-metal-roof/": ["/warehouse-roofing/", "/industrial-roofing/"],
+ "/commercial-roof-coatings/": ["/silicone-vs-acrylic-roof-coating/"],
+ "/commercial-spray-foam-roof/": ["/spray-foam-vs-tpo/"],
+ "/commercial-modified-bitumen-roof/": ["/modified-bitumen-vs-tpo/"],
+ "/commercial-single-ply-roof-cost/": ["/tpo-vs-pvc/"],
+ "/tile-roof-cost/": ["/clay-vs-concrete-tile/", "/metal-roof-vs-tile/"],
+ "/metal-roof-cost/": ["/aluminum-vs-steel-roof/", "/metal-roof-vs-tile/"],
+ "/cedar-shake-roof/": ["/cedar-shake-vs-asphalt-shingles/"],
+ "/roof-underlayment/": ["/synthetic-vs-felt-underlayment/"],
+ "/roof-ventilation/": ["/ridge-vent-vs-box-vent/", "/attic-condensation/"],
+ "/wind-mitigation-inspection/": ["/hip-vs-gable-roof/"],
+ "/roof-repair-cost/": ["/missing-shingles/", "/pipe-boot-leak/"],
+ "/wind-damage-roof/": ["/missing-shingles/"],
+ "/roof-flashing/": ["/pipe-boot-leak/", "/skylight-leak/"],
+ "/roof-algae-black-streaks/": ["/moss-on-roof/", "/roof-cleaning/"],
+ "/hail-damage-roof/": ["/granules-in-gutters/", "/shingle-blisters/"],
+ "/replace-roof-before-solar/": ["/solar-panel-removal-reinstall/"],
+ "/roof-replacement-process/": ["/roof-decking-replacement/", "/gutter-replacement/"],
+ "/ice-dams/": ["/attic-condensation/", "/soffit-and-fascia-repair/"],
+ "/sagging-roof/": ["/roof-decking-replacement/"],
 }.items():
     RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
 
