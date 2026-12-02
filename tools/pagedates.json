@@ -264,6 +264,401 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/es/": {
+"h": "1a346e4dc9151b3c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/como-elegir-un-techero/": {
+"h": "212d5393fd429f36",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/como-funciona/": {
+"h": "e8ecb49ca71becea",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/costo-de-reparacion-de-techo/": {
+"h": "845be0ff78fbeb40",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/costo-de-techo-nuevo/": {
+"h": "96a52ed6df1c92d2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/cotizacion/": {
+"h": "46d816e8c05e0aac",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/danos-de-tormenta-en-el-techo/": {
+"h": "3dd8994301972663",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/danos-por-granizo-en-el-techo/": {
+"h": "50e78417dfe29f64",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/financiamiento-de-techos/": {
+"h": "51bdb6cac57a3202",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/fraudes-de-techos/": {
+"h": "c586c402ee0bfe56",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/goteras-en-el-techo/": {
+"h": "0e65f4a1ff8041e6",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/guias/": {
+"h": "66a6275386c4c34f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/huracanes-y-su-techo/": {
+"h": "ed0030739d654885",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/inspeccion-de-techo-gratis/": {
+"h": "4d18ff5caf061ce7",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/reclamo-al-seguro-por-el-techo/": {
+"h": "e219cdbc6b3f1963",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/seguro-cubre-techo-nuevo/": {
+"h": "3ff7c95b64d11c0e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/senales-de-que-necesita-techo-nuevo/": {
+"h": "c572ae7082ca3cfb",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos-comerciales/": {
+"h": "654956f520dba032",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/": {
+"h": "4ff3e8e049a7d5ff",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/albuquerque-nm/": {
+"h": "cbb9de4e822b2194",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/anaheim-ca/": {
+"h": "1645305cc2388a87",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/arlington-tx/": {
+"h": "dfc3e7e395a99711",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/aurora-co/": {
+"h": "a309461b74c440d7",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/austin-tx/": {
+"h": "632970235f428a47",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/bakersfield-ca/": {
+"h": "75ba91aed6d0d37b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/brownsville-tx/": {
+"h": "64e51278243fe802",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/chicago-il/": {
+"h": "71504b688f4a671e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/chula-vista-ca/": {
+"h": "f5e8b0eb73a2985e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/corpus-christi-tx/": {
+"h": "dd931517d99881df",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/dallas-tx/": {
+"h": "1e144b75cfb5882c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/denver-co/": {
+"h": "24fbc1187d5066db",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/doral-fl/": {
+"h": "4d0402149f25b0e1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/edinburg-tx/": {
+"h": "871b9dd92fb791bf",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/el-paso-tx/": {
+"h": "4b20beaad819ffbc",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/elizabeth-nj/": {
+"h": "391f2aefd67ba6ee",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/fontana-ca/": {
+"h": "bb4e478198fb1e3d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/fort-worth-tx/": {
+"h": "3c457c831a8edb08",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/fresno-ca/": {
+"h": "d02630660b00dc0d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/garland-tx/": {
+"h": "1607e85d45400e1b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/glendale-az/": {
+"h": "fa0b88372697866c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/grand-prairie-tx/": {
+"h": "774f48a576684e5d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/hialeah-fl/": {
+"h": "d7af1dc655da43e5",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/houston-tx/": {
+"h": "06bc9abf093137d2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/irving-tx/": {
+"h": "a4f42c40ed95d8ba",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/kissimmee-fl/": {
+"h": "59b1799ad2b7b982",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/laredo-tx/": {
+"h": "a90efd137bd562c5",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/las-cruces-nm/": {
+"h": "dc5acc0ae01a1347",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/las-vegas-nv/": {
+"h": "a1ef45da0681a675",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/long-beach-ca/": {
+"h": "419fdec5d3a72c32",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/los-angeles-ca/": {
+"h": "5f311251970c72da",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/mcallen-tx/": {
+"h": "13165c1f6df33948",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/mesa-az/": {
+"h": "9a0b1a50f546d396",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/miami-fl/": {
+"h": "68d5fee24550a880",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/miramar-fl/": {
+"h": "628a0414fe39a559",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/mission-tx/": {
+"h": "7638b75585f97d1b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/moreno-valley-ca/": {
+"h": "bc602d48ed98c247",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/newark-nj/": {
+"h": "97114e220251186a",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/odessa-tx/": {
+"h": "35d6cde6c49a901f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/ontario-ca/": {
+"h": "32a07faa13cc5890",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/orlando-fl/": {
+"h": "c737a1aba18c8ee1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/oxnard-ca/": {
+"h": "d2b3b7a105bfe738",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/pasadena-tx/": {
+"h": "30e14b3d19b8c697",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/paterson-nj/": {
+"h": "9c1e813453aef038",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/pembroke-pines-fl/": {
+"h": "49fd0b3d62d7c7ff",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/philadelphia-pa/": {
+"h": "5519b03df8e01f45",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/phoenix-az/": {
+"h": "cfd32c593905fb13",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/pomona-ca/": {
+"h": "741a56f6c76f32fc",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/riverside-ca/": {
+"h": "5a18dabc5f5863a4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/sacramento-ca/": {
+"h": "de43c2c0686ba62c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/salinas-ca/": {
+"h": "590c8b845f63746e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/san-antonio-tx/": {
+"h": "26fcf1ef938030ac",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/san-bernardino-ca/": {
+"h": "47f18081d52e4306",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/san-diego-ca/": {
+"h": "99d4f72d9f2507a3",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/san-jose-ca/": {
+"h": "607d173697acc745",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/santa-ana-ca/": {
+"h": "ca7b990761a90579",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/stockton-ca/": {
+"h": "7822536f4d59da9e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/tampa-fl/": {
+"h": "4d71cb6513d408f2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/tucson-az/": {
+"h": "8a8f104f89af946e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/es/techos/yonkers-ny/": {
+"h": "ca3f29284c111452",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/faq/": {
 "h": "deb7e1ba14658e5e",
 "mod": "2026-11-26",
