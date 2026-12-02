@@ -1233,6 +1233,10 @@ Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, 
 ## City pages
 Each city page (for example {SITE}/roofers/houston-tx/) gives a short quick answer, the city's main roof risks, recommended roofing materials, the best time of year for roof work, the state's roofer licensing rules, and local notes. Sources: GeoNames (population), Koppen-Geiger (climate), U.S. Census (county).
 
+## En español (Spanish)
+- [Bedrock Roof en español]({SITE}/es/): free roof quotes in Spanish; the quote form tells the roofer the homeowner prefers Spanish.
+- [Guías en español]({SITE}/es/guias/) and [techeros por ciudad]({SITE}/es/techos/) (Spanish city pages for large Hispanic-population cities).
+
 ## About this site
 - [How it works]({SITE}/how-it-works/)
 - [Editorial policy]({SITE}/editorial-policy/): how pages are researched and corrected; no made-up reviews or jobs.
@@ -1406,13 +1410,16 @@ def fill_related(path, doc):
     t = {u: x for u, x, _ in GUIDES}
     return doc.replace("RELATED", "".join(f'<a href="{u}">{t[u]}</a>' for u in RELATED.get(path, [])))
 
+import es  # Spanish section (/es/)
+PAGES.extend(es.build(sys.modules[__name__]))
+
 def main():
     for path, doc in LOC:
         PAGES.append((path, doc, "0.6" if path.count("/") > 3 or "-" in path.split("/")[2] else "0.7"))
     filled = [(path, fill_related(path, doc)) for path, doc, _ in PAGES]
     DATES.update(page_dates(filled))
     for path, doc in filled:
-        doc = stamp(doc, DATES[path])
+        doc = stamp(es.alt_links(path, doc), DATES[path])
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
