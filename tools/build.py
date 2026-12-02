@@ -641,6 +641,11 @@ from guides3 import G3
 from guides4 import G4
 from guides5 import G5
 G2 = G2 + G3 + G4 + G5
+# In-depth guides (added 2026-12-02): residential material costs, commercial systems and
+# management, storm/insurance, contracts and money. One module per topic group.
+import importlib
+for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E")):
+    G2 = G2 + getattr(importlib.import_module(_m), _v)
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -649,8 +654,17 @@ G2_PAGES = [(guides3.CALC_PATH, calc)]
 for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
-guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Homeowner roofing guides</h1><p class="sub">Plain-English answers to the questions homeowners ask before hiring a roofer.</p></div></section>
-<div class="wrap narrow states">""" + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES) + "</div>" + cta()
+def guide_cat(u):
+    if u.startswith("/commercial") or u in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/"): return "Commercial and flat roofs"
+    if any(k in u for k in ("insurance", "claim", "storm", "hail", "wind", "hurricane", "tree-fell", "depreciation", "matching", "adjuster", "tarp")): return "Storms and insurance"
+    if any(k in u for k in ("cost", "estimate", "financ", "tax", "value", "deposit", "contract", "choosing", "questions", "scams", "permit", "selling", "free-roof")): return "Prices, hiring and paying for a roof"
+    if any(k in u for k in ("leak", "repair", "sagging", "flashing", "ice-dams", "algae", "ventilation", "restoration", "inspection", "signs", "overlay")): return "Leaks, repairs and upkeep"
+    return "Roofing materials and how roofs work"
+_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Leaks, repairs and upkeep", "Commercial and flat roofs"]
+guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p></div></section>
+<div class="wrap narrow prose"><p class="links">""" + "".join(f'<a href="#{slug(c)}">{c}</a>' for c in _CATS) + "</p></div>" + "".join(
+    f'<div class="wrap narrow states"><h2 id="{slug(c)}">{c}</h2>' + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES if guide_cat(u) == c) + "</div>"
+    for c in _CATS) + cta()
 
 faq_all = HOME_FAQ + [
  ("What happens after I submit the form?", "We pass your request to an independent roofer serving your ZIP code, who will call or text you to set up a free inspection."),
@@ -1110,6 +1124,39 @@ RELATED["/roof-replacement-cost/"] = ["/roof-cost-calculator/", "/roof-repair-co
 RELATED["/roof-cost-calculator/"] = ["/roof-replacement-cost/", "/roof-repair-cost/", "/roofing-materials/", "/insurance-roof-replacement/"]
 RELATED["/roof-repair-or-replace/"] = ["/roof-repair-cost/", "/roof-cost-calculator/", "/signs-you-need-a-new-roof/", "/roof-leak/"]
 RELATED["/roof-leak/"] = ["/roof-repair-cost/", "/roof-repair-or-replace/", "/storm-damage/", "/roof-insurance-claim/"]
+# Point existing guides at the in-depth guides added 2026-12-02 (two extra links each).
+for _src, _extra in {
+ "/roof-replacement-cost/": ["/metal-roof-cost/", "/tile-roof-cost/"],
+ "/roofing-materials/": ["/synthetic-roofing/", "/slate-roof-cost/"],
+ "/metal-roof-vs-shingles/": ["/metal-roof-cost/", "/standing-seam-metal-roof/"],
+ "/tile-roof/": ["/tile-roof-cost/", "/synthetic-roofing/"],
+ "/how-long-does-a-roof-last/": ["/commercial-roof-lifespan/", "/cedar-shake-roof/"],
+ "/flat-roof-types/": ["/flat-roof-replacement-cost/", "/commercial-single-ply-roof-cost/"],
+ "/flat-roof-repair/": ["/flat-roof-replacement-cost/", "/commercial-roof-drainage/"],
+ "/tpo-vs-epdm/": ["/commercial-single-ply-roof-cost/", "/commercial-cool-roof/"],
+ "/commercial-roofing/": ["/commercial-roofing-contractor/", "/commercial-roof-repair-or-replace/"],
+ "/commercial-roof-replacement-cost/": ["/commercial-single-ply-roof-cost/", "/commercial-roof-budget/"],
+ "/commercial-roof-coatings/": ["/commercial-spray-foam-roof/", "/commercial-roof-recover/"],
+ "/commercial-roof-maintenance/": ["/commercial-roof-drainage/", "/commercial-roof-snow-load/"],
+ "/commercial-roof-leak/": ["/commercial-roof-repair-or-replace/", "/commercial-roof-insurance-claim/"],
+ "/commercial-roof-warranty/": ["/commercial-roofing-contractor/", "/commercial-roof-lifespan/"],
+ "/hoa-roof-replacement/": ["/commercial-roof-budget/", "/commercial-roofing-contractor/"],
+ "/roof-insurance-claim/": ["/recoverable-depreciation/", "/roof-claim-denied/"],
+ "/insurance-roof-replacement/": ["/shingle-matching-insurance/", "/public-adjuster-roof-claim/"],
+ "/storm-damage/": ["/wind-damage-roof/", "/tree-fell-on-roof/"],
+ "/hail-damage-roof/": ["/wind-damage-roof/", "/roof-claim-denied/"],
+ "/wind-mitigation-inspection/": ["/hurricane-roof-preparation/", "/wind-damage-roof/"],
+ "/emergency-roof-tarp/": ["/tree-fell-on-roof/", "/hurricane-roof-preparation/"],
+ "/choosing-a-roofer/": ["/questions-to-ask-a-roofer/", "/roofing-contract/"],
+ "/roofing-scams/": ["/roofer-deposit/", "/roofing-contract/"],
+ "/roofing-estimate/": ["/roofing-contract/", "/questions-to-ask-a-roofer/"],
+ "/roof-financing/": ["/new-roof-tax-deduction/", "/new-roof-home-value/"],
+ "/old-roof-insurance/": ["/selling-house-old-roof/", "/new-roof-home-value/"],
+ "/roof-leak/": ["/chimney-leak/", "/sagging-roof/"],
+ "/roof-flashing/": ["/chimney-leak/", "/roof-leak/"],
+ "/signs-you-need-a-new-roof/": ["/sagging-roof/", "/new-roof-home-value/"],
+}.items():
+    RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
 
 TOP = [("Denver", "CO"), ("Raleigh", "NC"), ("Oklahoma City", "OK"), ("Wilmington", "NC"), ("Kent", "WA"), ("Portland", "OR"),
        ("Albuquerque", "NM"), ("Tampa", "FL"), ("Plano", "TX"), ("Cincinnati", "OH"), ("Tucson", "AZ"), ("Springfield", "MO"),
