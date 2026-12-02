@@ -6,6 +6,7 @@ import json, os, html
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from places import CLIMATES, STATES, CITIES, slug
 from local import STATE_LICENSE, CITY_LOCAL
+from states2 import STATE_NOTES
 import citygen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -861,28 +862,123 @@ def city_page(r):
         f"Roof repair or a new roof in {c}, {st}? Free inspection and written quote from one local roofer, no obligation. Typical repair ~$1,155, new roof ~$9,500.",
         body, sch, [(sname, state_path(st)), (c, path)], og_img=P[cl['photo']])
 
+NEIGHBORS = {
+ "AL": "FL GA MS TN", "AK": "WA HI", "AZ": "CA NV UT NM CO", "AR": "LA MS TN MO OK TX", "CA": "OR NV AZ", "CO": "WY NE KS OK NM UT",
+ "CT": "NY MA RI", "DE": "MD PA NJ", "DC": "MD VA", "FL": "GA AL", "GA": "FL AL TN NC SC", "HI": "CA AK", "ID": "WA OR NV UT WY MT",
+ "IL": "WI IA MO KY IN", "IN": "IL MI OH KY", "IA": "MN WI IL MO NE SD", "KS": "NE MO OK CO", "KY": "IN OH WV VA TN MO IL",
+ "LA": "TX AR MS", "ME": "NH MA", "MD": "PA DE VA WV DC", "MA": "NH VT NY CT RI", "MI": "OH IN WI", "MN": "ND SD IA WI",
+ "MS": "LA AR TN AL", "MO": "IA IL KY TN AR OK KS NE", "MT": "ND SD WY ID", "NE": "SD IA MO KS CO WY", "NV": "CA OR ID UT AZ",
+ "NH": "ME MA VT", "NJ": "NY PA DE", "NM": "AZ UT CO OK TX", "NY": "VT MA CT NJ PA", "NC": "VA TN GA SC", "ND": "MN SD MT",
+ "OH": "PA WV KY IN MI", "OK": "KS MO AR TX NM CO", "OR": "WA ID NV CA", "PA": "NY NJ DE MD WV OH", "RI": "CT MA",
+ "SC": "NC GA", "SD": "ND MN IA NE WY MT", "TN": "KY VA NC GA AL MS AR MO", "TX": "NM OK AR LA", "UT": "ID WY CO NM AZ NV",
+ "VT": "NY NH MA", "VA": "MD DC NC TN KY WV", "WA": "ID OR", "WV": "OH PA MD VA KY", "WI": "MI MN IA IL", "WY": "MT SD NE CO UT ID",
+}
+HURRICANE_SEASON_ST = {"FL", "LA", "MS", "AL", "TX", "GA", "SC", "NC", "VA", "HI"}
+
+def state_money(rpp):
+    f = rpp / 100
+    return dict(avg=int(round(9500 * f / 500) * 500), lo=int(round(5800 * f / 100) * 100), hi=int(round(46000 * f / 1000) * 1000),
+                rep=int(round(1155 * f / 50) * 50), rlo=int(round(393 * f / 10) * 10), rhi=int(round(1934 * f / 10) * 10))
+
+def price_level(rpp):
+    if rpp >= 106: return "well above the national average"
+    if rpp >= 102: return "a little above the national average"
+    if rpp >= 98: return "close to the national average"
+    if rpp >= 92: return "a little below the national average"
+    return "well below the national average"
+
+def state_guides(clim, st):
+    urls = {"hail": ["/hail-damage-roof/", "/impact-resistant-shingles/"], "hurricane": ["/storm-damage/", "/wind-mitigation-inspection/"],
+            "snow": ["/ice-dams/", "/roof-ventilation/"], "desert": ["/tile-roof/", "/roof-underlayment/"],
+            "wildfire": ["/roofing-materials/", "/metal-roof-vs-shingles/"], "rain": ["/roof-algae-black-streaks/", "/roof-flashing/"],
+            "humid": ["/roof-algae-black-streaks/", "/storm-damage/"]}.get(clim, [])
+    urls += ["/roof-replacement-cost/", "/roof-insurance-claim/", "/choosing-a-roofer/", "/roofing-scams/", "/commercial-roofing/", "/old-roof-insurance/"]
+    t = {u: t for u, t, _ in GUIDES}
+    seen = []
+    for u in urls:
+        if u in t and u not in seen: seen.append(u)
+    return "".join(f'<a href="{u}">{t[u]}</a>' for u in seen[:7])
+
 def state_page(st):
     sname, clim = STATES[st]; cl = CLIMATES[clim]; path = state_path(st)
-    cities = [x for x in RECS if x["st"] == st]
-    cities.sort(key=lambda x: -x["pop"])
-    links = "".join(f'<a class="chip" href="{city_path(x["n"], st)}">Roofers near {x["n"]}</a>' for x in cities)
+    N = STATE_NOTES[st]; m = state_money(N["rpp"]); lvl = price_level(N["rpp"])
+    cities = sorted([x for x in RECS if x["st"] == st], key=lambda x: -x["pop"])
     from collections import Counter
     fc = Counter(f for x in cities for f in x["flags"])
     top = [f for f, _ in fc.most_common(4)]
     rl = [citygen.RISK_TEXT[f] for f in top] or [x[0].upper() + x[1:] for x in cl["risks"]]
+    short = [citygen.RISK_SHORT[f] for f in top][:3] or [x.split(" that ")[0].lower() for x in cl["risks"][:3]]
+    risk_phrase = citygen.join(short)
+    mshort = [citygen.MAT_SHORT[f] for f in top if f in citygen.MAT_SHORT][:2]
     risks = "".join(f"<li>{x}.</li>" for x in rl)
-    city_block = (f'<h2>{sname} cities</h2><p class="chips">{links}</p>' if links else "")
-    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick"><a href="/roofers/">All states</a> &rsaquo; {sname}</p><h1>Roofers in {sname}</h1>
-<p class="sub">Free roof inspections and quotes from independent roofing contractors across {sname}. {"Pick your city or " if links else ""}<a href="/get-quotes/">send a request</a> from anywhere in the state.</p></div></section>
-<div class="wrap narrow prose">{city_block}
-<p>Don't see your city? Homeowners anywhere in {sname} can <a href="/get-quotes/">request a free quote</a>. If we can't find a roofer serving your ZIP code, we'll let you know.</p>
-<h2>Common roof problems in {sname}</h2><ul>{risks}</ul><p>{cl['materials']}</p>
-<div class="callout"><b>Tip:</b> {cl['tip']}</div>
-<h2>Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]}</p><p>Ask every contractor for their license or registration number and check it before you sign. Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p></div>
-<div class="wrap narrow inform">{form(f'Free roof quote in {sname}', 'st')}</div>{cta()}"""
-    return path, page(path, f"{sname} Roofers: Free Roof Repair & Replacement Quotes by City",
-        f"Find roofers in {sname}. Get a free roof inspection and quote from an independent local roofing contractor in your city.",
-        body, [dict(SVC, name=f"Free roofer referrals in {sname}", areaServed={"@type": "State", "name": sname})], [(sname, path)])
+    lic1 = STATE_LICENSE[st].split(". ")[0].rstrip(".") + "."
+    usd = lambda n: f"${n:,}"
+    big = cities[:8]
+    big_html = "".join(f'<li><a href="{city_path(x["n"], st)}">{x["n"]} roofers</a> <span class="mi">(pop. about {citygen.fmt_pop(x["pop"])})</span></li>' for x in big if x["pop"])
+    rest = cities[8:]
+    rest_html = "".join(f'<a class="chip" href="{city_path(x["n"], st)}">{x["n"]}</a>' for x in rest)
+    nb = [s for s in NEIGHBORS.get(st, "").split() if s in STATES]
+    nb_html = "".join(f'<a href="{state_path(s)}">Roofers in {STATES[s][0]}</a>' for s in nb)
+    rows = [("Climate", cl["label"][0].upper() + cl["label"][1:]),
+            ("Main roof risks", risk_phrase[0].upper() + risk_phrase[1:]),
+            ("Typical new roof (estimate)", f"About {usd(m['avg'])}; most jobs roughly {usd(m['lo'])} to {usd(m['hi'])}"),
+            ("Typical roof repair (estimate)", f"About {usd(m['rep'])}; most roughly {usd(m['rlo'])} to {usd(m['rhi'])}"),
+            ("Overall price level", lvl[0].upper() + lvl[1:])]
+    if st in HURRICANE_SEASON_ST: rows.append(("Hurricane season", "June 1 to November 30"))
+    rows.append(("Roofer licensing", f'<a href="#license">See {sname} rules</a>'))
+    if cities: rows.append(("City guides", f'<a href="#cities">{len(cities)} {sname} {"city" if len(cities) == 1 else "cities"}</a>'))
+    table = '<table class="snap"><tbody>' + "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows) + "</tbody></table>"
+    quick = (f"The main roof risks in {sname} are {risk_phrase}"
+             + (f", so roofers here often suggest {', as well as '.join(mshort)}." if mshort else ".")
+             + f" A typical new roof in {sname} runs roughly {usd(m['avg'])} (our estimate; most jobs land between about {usd(m['lo'])} and {usd(m['hi'])}). {lic1} Compare at least two written quotes before you hire.")
+    city_block = ""
+    if cities:
+        city_block = f'<h2 id="cities">Roofers by city in {sname}</h2>'
+        if big_html: city_block += f"<p>Our local guides cover the biggest {sname} cities, each with local roof risks, materials, permits and a free quote form:</p><ul class=\"cols\">{big_html}</ul>"
+        if rest_html: city_block += f'<h3>More {sname} cities</h3><p class="chips">{rest_html}</p>'
+    fq = [
+     (f"How much does a new roof cost in {sname}?", f"Our rough estimate for {sname} is about {usd(m['avg'])} for a typical home, with most jobs between about {usd(m['lo'])} and {usd(m['hi'])}. That's the national Angi average (about $9,500, reported by NerdWallet) adjusted for {sname}'s overall price level, which is {lvl}. Size, pitch, material, tear-off and local labor move the price most, so get a written quote."),
+     (f"How much does roof repair cost in {sname}?", f"Most roof repairs in {sname} should land somewhere around {usd(m['rlo'])} to {usd(m['rhi'])}, about {usd(m['rep'])} on average by our estimate. Small fixes like a pipe boot or a few shingles cost less; storm damage or rotted decking costs more."),
+     (f"What are the biggest roof risks in {sname}?", N["wx"]),
+     (f"Does homeowners insurance cover roof damage in {sname}?", N["ins"]),
+     (f"Do roofers need a license in {sname}?", STATE_LICENSE[st]),
+     (f"When is the best time to replace a roof in {sname}?", N["when"]),
+     (f"Can you help with commercial roofing in {sname}?", f"Yes. We connect business owners, property managers and HOAs across {sname} with independent commercial roofers for TPO, EPDM, PVC, modified bitumen, metal roofs and roof coatings. {N['com']}"),
+     (f"Is Bedrock Roof a roofing contractor in {sname}?", f"No. Bedrock Roof is a free referral service. When you request a quote from anywhere in {sname}, we share it with an independent local roofer serving your ZIP code, who contacts you directly. There's no cost and no obligation."),
+    ]
+    body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in {sname}', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
+<p class="kick light"><a href="/roofers/">All states</a> &rsaquo; {sname}</p><h1>{sname} roofers: roof costs, storm risks and free quotes</h1>
+<p class="sub">Get a free roof inspection and written quote from an independent roofing contractor anywhere in {sname}, for homes and commercial buildings. Free, no obligation.</p>
+<ul class="ticks"><li>Free inspection and written quote</li><li>Homes, businesses, apartments and HOAs</li><li>One local roofer, not a flood of calls</li></ul>
+<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a></p></div>
+{form(f'Free roof quote in {sname}', 'st')}</div></section>
+<div class="wrap narrow prose">
+<div class="callout quick"><b>Quick answer:</b> {quick}</div>
+<h2>{sname} roofing at a glance</h2>{table}
+{city_block}
+<p>Don't see your city? Homeowners and businesses anywhere in {sname} can <a href="/get-quotes/">request a free quote</a>. If we can't find a roofer serving your ZIP code, we'll tell you.</p>
+<h2>How much does a new roof cost in {sname}?</h2><p>Nationally, Angi data reported by NerdWallet puts the average roof replacement near $9,500, with most jobs between about $5,800 and $46,000. {sname}'s overall price level is {lvl}, so a typical job here works out to roughly <b>{usd(m['avg'])}</b>, with most between about {usd(m['lo'])} and {usd(m['hi'])}. Roof repairs land around {usd(m['rlo'])} to {usd(m['rhi'])}, about {usd(m['rep'])} on average.</p>
+<p>Treat these as starting points, not quotes. The size and pitch of the roof, the material, whether the old roof is torn off, decking repairs and local labor costs move the price most. <a href="/roof-cost-calculator/">Estimate your own roof with our free calculator &rarr;</a> or read the full <a href="/roof-replacement-cost/">roof replacement cost guide</a>.</p>
+<h2>Weather and storm risks for {sname} roofs</h2><p>{N['wx']}</p><ul>{risks}</ul>
+<h2>Best roofing materials for {sname}</h2><p>{cl['materials']}</p>
+<div class="callout"><b>{sname} tip:</b> {cl['tip']}</div>
+<h2>Roof insurance claims in {sname}</h2><p>{N['ins']}</p><p>Whatever your policy, take dated photos of any damage, cover openings to prevent more damage, keep receipts, and get a written estimate before you call your insurer. Coverage is always your insurer's decision, and no roofer can promise a claim will be approved. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a> and <a href="/roofing-scams/">how to spot storm-chaser scams</a>.</p>
+<h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]}</p><p>Ask every contractor for their license or registration number, proof of liability and workers' compensation insurance, and a written contract, and check them before you sign. Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
+<h2>Best time to replace a roof in {sname}</h2><p>{N['when']}</p>
+<h2>Commercial roofing in {sname}</h2><p>{N['com']}</p><p>We connect owners and managers of offices, retail, warehouses, churches, apartments and HOAs across {sname} with independent commercial roofers, from a single leak repair to a full tear-off. A roofer can tell you whether a coating, a repair or a replacement makes the most sense for your building. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-replacement-cost/">commercial roof costs</a>.</p>
+<p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
+</div><div class="wrap narrow inform">{QCHECK}</div><div class="wrap narrow prose">
+<h2>Helpful guides for {sname} homeowners</h2><p class="links">{state_guides(clim, st)}</p>
+{f'<h2>Neighboring states</h2><p class="links">{nb_html}</p>' if nb_html else ''}
+<p class="small">Cost estimates scale national Angi survey figures (reported by NerdWallet) by the U.S. Bureau of Economic Analysis Regional Price Parities for {sname}, rounded. They are rough guides, not quotes. Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
+{faq_block(fq, f'{sname} roofing questions')}{cta(f'Get a free roof quote in {sname}')}"""
+    sch = [dict(SVC, name=f"Free roofer referrals in {sname}", areaServed={"@type": "State", "name": sname}), faq_schema(fq)]
+    if cities:
+        sch.append({"@type": "ItemList", "name": f"Roofer guides for {sname} cities", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": f"Roofers in {x['n']}, {st}", "url": SITE + city_path(x["n"], st)} for i, x in enumerate(cities)]})
+    return path, page(path, f"{sname} Roofers: Roof Costs, Storm Risks & Free Quotes",
+        f"Roofing in {sname}: typical new roof about {usd(m['avg'])}, main risks ({risk_phrase}), licensing and insurance rules, plus free quotes from local roofers.",
+        body, sch, [(sname, path)], og_img=P[cl['photo']])
 
 def hub_page():
     rows = "".join(f'<div class="srow"><h3><a href="{state_path(st)}">{STATES[st][0]}</a></h3><p>' + " &middot; ".join(f'<a href="{city_path(x["n"], st)}">{x["n"]}</a>' for x in sorted([x for x in RECS if x["st"] == st], key=lambda x: -x["pop"])) + '</p></div>' for st in sorted(STATES, key=lambda k: STATES[k][0]))
