@@ -14,6 +14,11 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/animals-in-roof/": {
+"h": "c2aff4abcbc79275",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/apartment-roofing/": {
 "h": "f0fa58182de80bdc",
 "mod": "2026-12-02",
@@ -29,13 +34,53 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/asphalt-shingles-vs-tile/": {
+"h": "9d252db3760ec318",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/attic-condensation-vs-roof-leak/": {
 "h": "b8c16f75b047621f",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/auto-dealership-roofing/": {
+"h": "e213bab0d01e86ac",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/barn-roofing/": {
 "h": "9848b614b55ede55",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-coastal-homes/": {
+"h": "9859b2438634e9ca",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-cold-climates/": {
+"h": "e093fc60a3a519a9",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-hail/": {
+"h": "38dd1bde2a6d7647",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-hot-climates/": {
+"h": "497ca824ea1aec2d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-hurricanes/": {
+"h": "258e736f18bb0e38",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/best-roof-for-wildfire-areas/": {
+"h": "c733ddcb7f637b0b",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -65,7 +110,7 @@
 "pub": "2026-12-02"
 },
 "/choosing-a-roofer/": {
-"h": "57693355029667ae",
+"h": "f1197ab77b07dc24",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -85,7 +130,7 @@
 "pub": "2026-12-02"
 },
 "/commercial-cool-roof/": {
-"h": "9575011e1edb6d30",
+"h": "e7e5eefca754e583",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -170,7 +215,7 @@
 "pub": "2026-12-02"
 },
 "/commercial-roofing/": {
-"h": "acc577ff393749eb",
+"h": "0f1837cabdbfb26a",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -184,8 +229,23 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/cracked-shingles/": {
+"h": "ab35d71a107d5189",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/curling-shingles/": {
 "h": "ad554d1489f82507",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/data-center-roofing/": {
+"h": "acae25c1f8f0dd4b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/drip-edge/": {
+"h": "2722cc29647f8349",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -210,7 +270,7 @@
 "pub": "2026-11-26"
 },
 "/flat-roof-repair/": {
-"h": "16c37480e141ed04",
+"h": "88e483fefebe3560",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -229,23 +289,38 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/garage-roofing/": {
+"h": "3d3d8307b5249fbe",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/get-quotes/": {
 "h": "124d3eb821d8cb03",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
+},
+"/government-building-roofing/": {
+"h": "7dfd8760117e8bd2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/granules-in-gutters/": {
 "h": "06116ec24a6aee43",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/grocery-store-roofing/": {
+"h": "1c20255f075db7c6",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/guides/": {
-"h": "fa6ce7ab6d913368",
+"h": "c26d8e4552114a9e",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/gutter-replacement/": {
-"h": "e34bdf08f1a11035",
+"h": "9d117d7ba5661402",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -285,7 +360,7 @@
 "pub": "2026-11-26"
 },
 "/hurricane-roof-preparation/": {
-"h": "481bf2c904b8222f",
+"h": "4781dff7d3a2eefa",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -300,8 +375,8 @@
 "pub": "2026-12-02"
 },
 "/impact-resistant-shingles/": {
-"h": "470c63265f4542f4",
-"mod": "2026-12-01",
+"h": "ad9b583ad8a9a123",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/industrial-roofing/": {
@@ -339,6 +414,16 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/mixed-use-building-roofing/": {
+"h": "e281c78c1e546dc1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/mobile-home-roofing/": {
+"h": "7333479aeaae1b54",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/modified-bitumen-vs-tpo/": {
 "h": "a06faebfa90adcbf",
 "mod": "2026-12-02",
@@ -365,7 +450,7 @@
 "pub": "2026-12-02"
 },
 "/office-building-roofing/": {
-"h": "fa443658cdba13b9",
+"h": "18ad1e8307550946",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -376,6 +461,11 @@
 },
 "/pipe-boot-leak/": {
 "h": "6bebbb9e3d30ce97",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/porch-roof-repair/": {
+"h": "2b91547ae86725ff",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -420,12 +510,22 @@
 "pub": "2026-12-02"
 },
 "/retail-roofing/": {
-"h": "f3ad1becab7841f2",
+"h": "af53dbbe05e3c7d9",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/ridge-cap-damage/": {
+"h": "c625fbeac64db220",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/ridge-vent-vs-box-vent/": {
 "h": "d47551c1e6634222",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/rolled-roofing-vs-shingles/": {
+"h": "3d136b880149c41d",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -436,6 +536,11 @@
 },
 "/roof-claim-denied/": {
 "h": "ad47703346b82ffd",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/roof-claim-vs-paying-out-of-pocket/": {
+"h": "3303a8816d4fcfd2",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -465,8 +570,8 @@
 "pub": "2026-11-26"
 },
 "/roof-inspection/": {
-"h": "ab507abab84dd156",
-"mod": "2026-11-26",
+"h": "98157fb4ae796d25",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-insurance-claim-checker/": {
@@ -475,12 +580,17 @@
 "pub": "2026-12-02"
 },
 "/roof-insurance-claim/": {
-"h": "2e5e71962752439e",
+"h": "e02e0036da23d330",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-leak-after-snow/": {
 "h": "8c13af8f1c729d6d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/roof-leak-in-heavy-rain/": {
+"h": "562901978172cf0e",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -490,7 +600,7 @@
 "pub": "2026-12-02"
 },
 "/roof-leak/": {
-"h": "1d83f233a8e8faee",
+"h": "87f900938abea387",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -499,10 +609,20 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/roof-maintenance-checklist/": {
+"h": "49735d8437c9a8b5",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-overlay-vs-tear-off/": {
 "h": "be0608c9743a91bd",
 "mod": "2026-12-01",
 "pub": "2026-11-26"
+},
+"/roof-popping-noises/": {
+"h": "c9014c15bd0c009c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/roof-repair-cost/": {
 "h": "57f76ff06a76e1ed",
@@ -539,6 +659,11 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/roof-valley-leak/": {
+"h": "b303b7c7a609830f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-ventilation/": {
 "h": "492067f48d59f7c7",
 "mod": "2026-12-02",
@@ -551,6 +676,11 @@
 },
 "/roofer-deposit/": {
 "h": "89067fcdd41b97d7",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/roofer-vs-general-contractor/": {
+"h": "2465afecf53e0cd2",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -7900,7 +8030,7 @@
 "pub": "2026-12-01"
 },
 "/roofing-materials/": {
-"h": "36e5ba998c80077c",
+"h": "daee29b8d7b9db66",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -7915,7 +8045,7 @@
 "pub": "2026-12-02"
 },
 "/school-roofing/": {
-"h": "f5ad09b2a9c71519",
+"h": "012cd37be4648c7b",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -7979,13 +8109,23 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"/solar-shingles-vs-solar-panels/": {
+"h": "e5967044bd354e88",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/spray-foam-vs-tpo/": {
 "h": "bb2f4ab95336d853",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
 "/standing-seam-metal-roof/": {
-"h": "66718fcdfbe30920",
+"h": "de669d67ad276ba7",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/standing-seam-vs-metal-shingles/": {
+"h": "3b1d40847227e78e",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
@@ -8015,7 +8155,7 @@
 "pub": "2026-12-02"
 },
 "/tile-roof/": {
-"h": "e11592d1e31ac9d5",
+"h": "a53b9c431a7bad22",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -8050,7 +8190,7 @@
 "pub": "2026-11-26"
 },
 "/winter-roof-replacement/": {
-"h": "f60a93f6c683f256",
+"h": "c0e9585105505937",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 }
