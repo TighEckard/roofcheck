@@ -10,9 +10,9 @@ from places import CITIES as HAND, STATES, slug
 from local import CITY_LOCAL, CITY_LOCAL_ST
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MIN_POP = int(os.environ.get("MIN_POP", "37000"))
+MIN_POP = int(os.environ.get("MIN_POP", "30000"))
 # Cities under 100,000 people are released in batches, biggest first. Raise this number to release the next batch.
-SMALL_RELEASED = int(os.environ.get("SMALL_RELEASED", "807"))
+SMALL_RELEASED = int(os.environ.get("SMALL_RELEASED", "1100"))
 
 KOPPEN = {
  "Af": "tropical rainforest climate, hot and wet all year",
