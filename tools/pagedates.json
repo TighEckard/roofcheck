@@ -24,45 +24,125 @@
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
+"/cedar-shake-roof/": {
+"h": "8a877a80e29e226c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/chimney-leak/": {
+"h": "fb0812c21a913032",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/choosing-a-roofer/": {
-"h": "894b40b36df271a6",
-"mod": "2026-12-01",
+"h": "57693355029667ae",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/commercial-built-up-roof/": {
+"h": "1827fafc3534eac2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-cool-roof/": {
+"h": "9575011e1edb6d30",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-metal-roof/": {
+"h": "4ed7435325c884c4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-modified-bitumen-roof/": {
+"h": "996748b8798cc20d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-roof-budget/": {
+"h": "00ca37b63e94297b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/commercial-roof-coatings/": {
-"h": "9ac5b245319642c4",
-"mod": "2026-11-26",
+"h": "b57de4c107d5a3a6",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/commercial-roof-drainage/": {
+"h": "34350cb8074089af",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/commercial-roof-inspection/": {
 "h": "40d4b6080372329f",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
+"/commercial-roof-insurance-claim/": {
+"h": "48d9481a4d752c0b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/commercial-roof-leak/": {
-"h": "ddc759b559cffda5",
-"mod": "2026-11-26",
+"h": "ad80aa5b5b710b24",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/commercial-roof-lifespan/": {
+"h": "2ce0aabab7be2f1f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/commercial-roof-maintenance/": {
-"h": "11a86c425fe6087a",
-"mod": "2026-12-01",
+"h": "fe045b1e049eb961",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/commercial-roof-recover/": {
+"h": "f1107ba998cd3944",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-roof-repair-or-replace/": {
+"h": "77bdc817b04dee9e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/commercial-roof-replacement-cost/": {
-"h": "b07b59138bf5a775",
-"mod": "2026-12-01",
+"h": "bbaeaf7eb3f2fa37",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/commercial-roof-snow-load/": {
+"h": "9e373a92aa85677d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/commercial-roof-warranty/": {
-"h": "dceda554f672e8e2",
-"mod": "2026-11-26",
+"h": "0926957a833c0563",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/commercial-roofing-contractor/": {
+"h": "ec4fdc96485e0843",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/commercial-roofing/": {
-"h": "e20a1de32be48fec",
-"mod": "2026-12-01",
+"h": "7a48bf21b1088148",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/commercial-single-ply-roof-cost/": {
+"h": "d3532d24936561a1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/commercial-spray-foam-roof/": {
+"h": "c48ca4e06cc1d05e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/editorial-policy/": {
 "h": "3e07e364256939f1",
@@ -75,8 +155,8 @@
 "pub": "2026-11-26"
 },
 "/emergency-roof-tarp/": {
-"h": "bb81129b803bc123",
-"mod": "2026-12-01",
+"h": "2f6987df239dfbc6",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/faq/": {
@@ -85,13 +165,18 @@
 "pub": "2026-11-26"
 },
 "/flat-roof-repair/": {
-"h": "c0f6eb81e1c7ad70",
-"mod": "2026-12-01",
+"h": "16c37480e141ed04",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/flat-roof-replacement-cost/": {
+"h": "984246dcc5175b03",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/flat-roof-types/": {
-"h": "37d28e388fa2a642",
-"mod": "2026-12-01",
+"h": "21f1adb14f0ea7df",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/free-roof-inspection/": {
@@ -105,18 +190,18 @@
 "pub": "2026-11-26"
 },
 "/guides/": {
-"h": "025dd3b68226ac9e",
+"h": "1f4d09a19095228e",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/hail-damage-roof/": {
-"h": "27e386f26a958566",
+"h": "f24bb89e1c9b4759",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/hoa-roof-replacement/": {
-"h": "216c0d83ac1de652",
-"mod": "2026-12-01",
+"h": "763556087e26295e",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/how-it-works/": {
@@ -125,9 +210,14 @@
 "pub": "2026-11-26"
 },
 "/how-long-does-a-roof-last/": {
-"h": "a72f26e9c23f1716",
+"h": "457466f62c37992e",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/hurricane-roof-preparation/": {
+"h": "481bf2c904b8222f",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/ice-dams/": {
 "h": "7799dc960cf74976",
@@ -140,17 +230,32 @@
 "pub": "2026-11-26"
 },
 "/insurance-roof-replacement/": {
-"h": "cf9fcf4c37e1e083",
+"h": "845b063d4581ed44",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/metal-roof-cost/": {
+"h": "eb1e95c6ceb957f4",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/metal-roof-vs-shingles/": {
-"h": "36c54e19f44f74b8",
-"mod": "2026-11-26",
+"h": "d12fb92061d8f186",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/new-roof-home-value/": {
+"h": "1f714ef0401b5c2c",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/new-roof-tax-deduction/": {
+"h": "b01bc7449f8c61af",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/old-roof-insurance/": {
-"h": "5b97cd5d0d6852be",
+"h": "816932a4da56baae",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -158,6 +263,21 @@
 "h": "3e4da4383410bb3c",
 "mod": "2026-12-01",
 "pub": "2026-11-26"
+},
+"/public-adjuster-roof-claim/": {
+"h": "d36e20e79d6f8050",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/questions-to-ask-a-roofer/": {
+"h": "6c13df25bd13b82e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/recoverable-depreciation/": {
+"h": "8d5e05645788e4c2",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/repair-or-replace-roof-quiz/": {
 "h": "1a2efb8915927775",
@@ -179,19 +299,24 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/roof-claim-denied/": {
+"h": "ad47703346b82ffd",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roof-cost-calculator/": {
 "h": "62ba5e984427d764",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-financing/": {
-"h": "78231d6c7b5c6cb9",
-"mod": "2026-11-26",
+"h": "7babf094e038326a",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-flashing/": {
-"h": "1327e1676b1b1b0b",
-"mod": "2026-11-26",
+"h": "2cc5187b99457004",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-inspection/": {
@@ -205,12 +330,12 @@
 "pub": "2026-12-02"
 },
 "/roof-insurance-claim/": {
-"h": "cb864bf003c73974",
+"h": "2e5e71962752439e",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-leak/": {
-"h": "15610c81b0420ffd",
+"h": "1d83f233a8e8faee",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
@@ -235,8 +360,8 @@
 "pub": "2026-11-26"
 },
 "/roof-replacement-cost/": {
-"h": "b00e328ab901b1a5",
-"mod": "2026-11-26",
+"h": "b3c5e21cfc672dab",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roof-replacement-permit/": {
@@ -268,6 +393,11 @@
 "h": "d700d29d54ef0fd5",
 "mod": "2026-12-01",
 "pub": "2026-11-26"
+},
+"/roofer-deposit/": {
+"h": "89067fcdd41b97d7",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/roofers/": {
 "h": "d928345b6b9f670f",
@@ -5099,9 +5229,14 @@
 "mod": "2026-12-01",
 "pub": "2026-11-26"
 },
+"/roofing-contract/": {
+"h": "8549341f4f96fe60",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/roofing-estimate/": {
-"h": "e9304a891ac5637a",
-"mod": "2026-11-26",
+"h": "0f40daddf6973802",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roofing-glossary/": {
@@ -5110,43 +5245,88 @@
 "pub": "2026-12-01"
 },
 "/roofing-materials/": {
-"h": "5bae0528b7afeab4",
-"mod": "2026-12-01",
+"h": "36e5ba998c80077c",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/roofing-scams/": {
-"h": "d2d30b5e5ff19d07",
-"mod": "2026-12-01",
+"h": "694eb13f48a87d71",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/sagging-roof/": {
+"h": "2007f2363d61da5e",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/selling-house-old-roof/": {
+"h": "9808d97ac07d34e6",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/shingle-matching-insurance/": {
+"h": "57265f60ba46e95d",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/signs-you-need-a-new-roof/": {
-"h": "526e5ed46e1dbc26",
+"h": "379ae6eacd58df83",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/slate-roof-cost/": {
+"h": "23db198fb8a9fc7b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/standing-seam-metal-roof/": {
+"h": "66718fcdfbe30920",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/storm-damage/": {
-"h": "323bc2ba26d6fc8f",
+"h": "0adab8d6aa5f8d04",
 "mod": "2026-12-02",
 "pub": "2026-11-26"
+},
+"/synthetic-roofing/": {
+"h": "755848ff3585bde1",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
 },
 "/terms/": {
 "h": "1dc7a4598870605f",
 "mod": "2026-11-26",
 "pub": "2026-11-26"
 },
+"/tile-roof-cost/": {
+"h": "a5f973135ed1744b",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/tile-roof/": {
-"h": "49f7b00fd0c21a77",
-"mod": "2026-12-01",
+"h": "e11592d1e31ac9d5",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
 "/tpo-vs-epdm/": {
-"h": "36db044835a38302",
-"mod": "2026-12-01",
+"h": "971bb4704a292a4f",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/tree-fell-on-roof/": {
+"h": "40fa34528b58a910",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
+"/wind-damage-roof/": {
+"h": "c00047d294755348",
+"mod": "2026-12-02",
+"pub": "2026-12-02"
+},
 "/wind-mitigation-inspection/": {
-"h": "c58e2ac93c57abff",
-"mod": "2026-12-01",
+"h": "1aa68773e3b1483a",
+"mod": "2026-12-02",
 "pub": "2026-11-26"
 }
 }
