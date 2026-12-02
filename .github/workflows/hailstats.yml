@@ -1,0 +1,35 @@
+# Ten-year hail and wind history for every city page, from the NOAA Storm Prediction Center's
+# severe weather database. SPC adds each finished year in spring, so this runs once a year
+# (and on demand). Logic lives in tools/hailstats.py; the build reads tools/hailstats.json.
+name: hail-stats
+on:
+  schedule:
+    - cron: "0 14 15 5 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: storm-pages
+  cancel-in-progress: false
+jobs:
+  hail:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build hail and wind history
+        run: python3 tools/hailstats.py
+      - name: Rebuild site
+        run: PREVIEW=0 python3 tools/build.py
+      - name: Publish if anything changed
+        run: |
+          git config user.name "bedrockroof-storm-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Hail history: update from NOAA SPC"
+          git push origin HEAD:main

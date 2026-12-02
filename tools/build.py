@@ -188,14 +188,15 @@ def _early_cta(body, com=False):
         return body[:i] + bar + body[i:]
     return bar + body
 
+COM_EXTRA, CMP_EXTRA = set(), set()  # filled from guides7a (building types) and guides7b (comparisons)
 def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
     sch = [{"@type": "Article", "headline": h1, "description": desc, "datePublished": "@@PUB@@", "dateModified": "@@MOD@@",
             "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
             "image": img(photo, 1200, 630)}]
     if faq: sch.append(faq_schema(faq))
-    _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
+    _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/") or path in COM_EXTRA
     _fh = {"/free-roof-inspection/": "Request your free roof inspection", "/commercial-roof-inspection/": "Request a free commercial roof inspection"}.get(path)
-    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" else "Homeowner guide"}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
+    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" or path in COM_EXTRA else ("Comparison" if path in CMP_EXTRA else "Homeowner guide")}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
 <div class="wrap narrow prose"><figure class="lead-img">{pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{_early_cta(body, _com)}</div>
 <div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home")}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
@@ -560,7 +561,8 @@ commercial = article("/commercial-roofing/", "Commercial Roofing: Free Inspectio
 <h2>What a commercial inspection usually covers</h2><ol><li>The membrane or roof surface, seams and penetrations (HVAC curbs, pipes, vents).</li><li>Drainage: drains, scuppers, gutters and any areas where water ponds.</li><li>Flashing at walls, parapets and edges.</li><li>Signs of trapped moisture in the insulation, sometimes checked with core cuts or an infrared or moisture survey.</li><li>Rooftop equipment and foot-traffic damage.</li><li>The age and warranty status of the roof.</li></ol>
 <h2>Before you hire a commercial roofer</h2><ul><li>Check the contractor's state license or registration for commercial work. Rules differ by state; see our <a href="/roofers/">state pages</a>.</li><li>Ask for certificates of general liability and workers' comp insurance, and to be named as an additional insured if your lease or lender requires it.</li><li>Ask whether the contractor is certified by the membrane manufacturer, which is often required for a manufacturer's system warranty.</li><li>Get a written scope that lists the roof system, insulation, flashing details, warranty terms and how tenants and operations will be protected during the work.</li><li>Ask for references from similar buildings.</li></ul>
 <h2>Maintenance matters more on flat roofs</h2><p>Flat and low-slope roofs don't shed water as quickly as steep roofs, so small problems like a clogged drain or an open seam turn into leaks faster. A twice-yearly inspection and prompt repairs are usually the cheapest way to make a commercial roof last. See our <a href="/commercial-roof-maintenance/">commercial roof maintenance checklist</a>.</p>
-<h2>Commercial roofing guides</h2><ul><li><a href="/tpo-vs-epdm/">TPO vs. EPDM vs. PVC membranes</a></li><li><a href="/commercial-roof-replacement-cost/">What drives commercial roof replacement cost</a></li><li><a href="/commercial-roof-leak/">Commercial roof leak: what to do first</a></li><li><a href="/commercial-roof-warranty/">Commercial roof warranties explained</a></li><li><a href="/hoa-roof-replacement/">HOA and condo roof replacement</a></li><li><a href="/flat-roof-types/">Flat roof types</a> and <a href="/commercial-roof-coatings/">roof coatings</a></li></ul>""",
+<h2>Commercial roofing by building type</h2><p class="links"><a href="/warehouse-roofing/">Warehouses</a><a href="/industrial-roofing/">Factories and industrial plants</a><a href="/retail-roofing/">Retail and shopping centers</a><a href="/restaurant-roofing/">Restaurants</a><a href="/office-building-roofing/">Office buildings</a><a href="/medical-building-roofing/">Medical and healthcare</a><a href="/apartment-roofing/">Apartments and multifamily</a><a href="/hoa-roof-replacement/">HOAs and condos</a><a href="/hotel-roofing/">Hotels and motels</a><a href="/school-roofing/">Schools</a><a href="/church-roofing/">Churches</a><a href="/self-storage-roofing/">Self-storage</a><a href="/barn-roofing/">Barns and farm buildings</a></p>
+<h2>Commercial roofing guides</h2><ul><li><a href="/tpo-vs-pvc/">TPO vs. PVC</a>, <a href="/modified-bitumen-vs-tpo/">modified bitumen vs. TPO</a>, <a href="/spray-foam-vs-tpo/">spray foam vs. TPO</a> and <a href="/silicone-vs-acrylic-roof-coating/">silicone vs. acrylic coatings</a></li><li><a href="/tpo-vs-epdm/">TPO vs. EPDM vs. PVC membranes</a></li><li><a href="/commercial-roof-replacement-cost/">What drives commercial roof replacement cost</a></li><li><a href="/commercial-roof-leak/">Commercial roof leak: what to do first</a></li><li><a href="/commercial-roof-warranty/">Commercial roof warranties explained</a></li><li><a href="/hoa-roof-replacement/">HOA and condo roof replacement</a></li><li><a href="/flat-roof-types/">Flat roof types</a> and <a href="/commercial-roof-coatings/">roof coatings</a></li></ul>""",
  "Commercial roofing", P["metal"], com_faq)
 
 flat_faq = [
@@ -647,6 +649,13 @@ G2 = G2 + G3 + G4 + G5
 import importlib
 for _m, _v in (("guides6a", "G6A"), ("guides6b", "G6B"), ("guides6c", "G6C"), ("guides6d", "G6D"), ("guides6e", "G6E"), ("guides7", "G7")):
     G2 = G2 + getattr(importlib.import_module(_m), _v)
+# New page families (added 2026-12-02): commercial roofing by building type, X vs Y comparisons,
+# roof problems/symptoms and roofing services.
+import guides7a, guides7b, guides7c
+COM_EXTRA.update(g[0] for g in guides7a.G7A)
+CMP_EXTRA.update(g[0] for g in guides7b.G7B)
+_COM_FLAT = {"/tpo-vs-pvc/", "/modified-bitumen-vs-tpo/", "/silicone-vs-acrylic-roof-coating/", "/spray-foam-vs-tpo/"}
+G2 = G2 + guides7a.G7A + guides7b.G7B + guides7c.G7C
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -666,12 +675,16 @@ for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
 def guide_cat(u):
+    if u in COM_EXTRA: return "Commercial roofing by building type"
+    if u in CMP_EXTRA: return "Commercial and flat roofs" if u in _COM_FLAT else "Roofing comparisons"
+    if u in guides7c.PROBLEMS: return "Roof problems and warning signs"
+    if u in guides7c.SERVICES: return "Roofing services: gutters, skylights and more"
     if u.startswith("/commercial") or u in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/"): return "Commercial and flat roofs"
     if any(k in u for k in ("insurance", "claim", "storm", "hail", "wind", "hurricane", "tree-fell", "depreciation", "matching", "adjuster", "tarp")): return "Storms and insurance"
     if any(k in u for k in ("cost", "estimate", "financ", "tax", "value", "deposit", "contract", "choosing", "questions", "scams", "permit", "selling", "free-roof")): return "Prices, hiring and paying for a roof"
     if any(k in u for k in ("leak", "repair", "sagging", "flashing", "ice-dams", "algae", "ventilation", "restoration", "inspection", "signs", "overlay")): return "Leaks, repairs and upkeep"
     return "Roofing materials and how roofs work"
-_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Leaks, repairs and upkeep", "Commercial and flat roofs"]
+_CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Roofing comparisons", "Leaks, repairs and upkeep", "Roof problems and warning signs", "Roofing services: gutters, skylights and more", "Commercial and flat roofs", "Commercial roofing by building type"]
 guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p></div></section>
 <div class="wrap narrow prose"><p class="links">""" + "".join(f'<a href="#{slug(c)}">{c}</a>' for c in _CATS) + "</p></div>" + "".join(
     f'<div class="wrap narrow states"><h2 id="{slug(c)}">{c}</h2>' + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES if guide_cat(u) == c) + "</div>"
@@ -864,7 +877,7 @@ def city_page(r):
 {recent_storms_html(c, st)}
 <h2>Roofing in {c}: what to know</h2><p>{r['local']}</p>
 <h3>{c} roofing snapshot</h3>{table}
-<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>
+<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 <h2>Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs in the U.S. cost about $393 to $1,934, roughly $1,155 on average, according to an Angi survey. Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
 <h2>Best time to replace a roof in {c}</h2><p>{when_a}</p>
@@ -1087,7 +1100,92 @@ def recent_storms_html(c, st, days=120):
     items = "".join(f'<li><a href="{storm_path(e)}">{storm_kind(e)} on {nice_date(e["date"])}</a>' + (f' (hail up to {e["hail_max"]:.2f} in.)' if e["hail_max"] else "") + "</li>" for e in ev[:5])
     return f'<div class="callout"><b>Recent severe weather near {c}:</b><ul>{items}</ul></div>'
 
-LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS]
+# ------------------------------------------------------------------ 10-year hail history (tools/hailstats.json, made by tools/hailstats.py in Actions)
+_HP = os.path.join(ROOT, "tools", "hailstats.json")
+HAIL = json.load(open(_HP)) if os.path.exists(_HP) else None
+HAIL_SRC = "https://www.spc.noaa.gov/wcm/#data"
+HAIL_PATH = "/hail-risk-by-city/"
+
+def _hk(c, st): return f"{slug(c)}|{st}"
+
+def _hail_rank():
+    if not HAIL: return {}, {}
+    keys = [(_hk(r["n"], r["st"]), r) for r in RECS if _hk(r["n"], r["st"]) in HAIL["cities"]]
+    nat = sorted(keys, key=lambda kr: -HAIL["cities"][kr[0]]["h1"])
+    rank = {k: i + 1 for i, (k, _) in enumerate(nat)}
+    srank = {}
+    for st in STATES:
+        lst = sorted([k for k, r in keys if r["st"] == st], key=lambda k: -HAIL["cities"][k]["h1"])
+        for i, k in enumerate(lst): srank[k] = (i + 1, len(lst))
+    return rank, srank
+HAIL_RANK, HAIL_SRANK = _hail_rank()
+
+def hail_history_html(c, st):
+    if not HAIL: return ""
+    k = _hk(c, st); d = HAIL["cities"].get(k)
+    if d is None: return ""
+    yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
+    sr, sn = HAIL_SRANK.get(k, (0, 0))
+    if d["h1"] == 0:
+        lead = f"NOAA's storm database has no reports of hail an inch or larger within {rad} miles of {c} from {yrs}."
+    else:
+        lead = (f"From {yrs}, the NOAA Storm Prediction Center logged <b>{d['h1']} reports of hail an inch or larger</b> within {rad} miles of {c}"
+                + (f", including <b>{d['h2']} of hail 2 inches or larger</b>" if d["h2"] else "")
+                + f". The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {HAIL['last'] - HAIL['first'] + 1} years.")
+    wind = (f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {round(d['wmax'] * 1.151)} mph." if d["wmax"] else ".")) if d["w"] else ""
+    rank = f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports." if sr and sn > 1 and d["h1"] else ""
+    tip = (" Hail an inch or larger can bruise and crack asphalt shingles without any damage you can see from the ground, so a roof inspection after a hailstorm is worth it. See <a href=\"/hail-damage-roof/\">how to spot hail damage</a>." if d["h1"] else "")
+    return (f'<h2>Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
+            f'<p class="small">Source: <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a>. '
+            f'Counts are reports sent to the National Weather Service, so busier areas tend to report more. <a href="{HAIL_PATH}">Compare cities &rarr;</a></p>')
+
+def hail_rank_page():
+    yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
+    keyed = [(r, HAIL["cities"][_hk(r["n"], r["st"])]) for r in RECS if _hk(r["n"], r["st"]) in HAIL["cities"]]
+    top = sorted(keyed, key=lambda x: (-x[1]["h1"], -x[1]["h2"]))[:100]
+    big = sorted(keyed, key=lambda x: (-x[1]["h2"], -x[1]["h1"]))[:25]
+    rows = "".join(f'<tr><td>{i}</td><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["h1"]}</td><td>{d["h2"]}</td><td>{d["hmax"]:.2f}"</td></tr>' for i, (r, d) in enumerate(top, 1))
+    brows = "".join(f'<tr><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["h2"]}</td><td>{d["hmax"]:.2f}"</td></tr>' for r, d in big if d["h2"])
+    sts = sorted(((st, v) for st, v in HAIL["states"].items() if st in STATES), key=lambda x: -x[1]["h1"])
+    srows = "".join(f'<tr><td>{i}</td><td><a href="{state_path(st)}">{STATES[st][0]}</a></td><td>{v["h1"]:,}</td><td>{v["h2"]:,}</td><td>{v["w"]:,}</td></tr>' for i, (st, v) in enumerate(sts, 1))
+    t1, (r1, d1) = top[0], top[0]
+    s1 = STATES[sts[0][0]][0] if sts else ""
+    quick = (f"From {yrs}, {r1['n']}, {r1['st']} had the most severe hail reports of the {len(keyed)} U.S. cities we cover, with {d1['h1']} reports of hail an inch or larger within {rad} miles. "
+             f"{s1} had the most severe hail reports of any state. Counts come from the NOAA Storm Prediction Center's official severe weather database.")
+    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Data</p><h1>Hail risk by city: {yrs} severe hail reports</h1><p class="sub">Which U.S. cities get the most damaging hail? Ten years of official NOAA storm reports for {len(keyed)} cities, ranked.</p></div></section>
+<div class="wrap narrow prose">
+<div class="callout quick"><b>Quick answer:</b> {quick}</div>
+<h2>Top 100 cities for severe hail ({yrs})</h2>
+<p>Reports of hail 1 inch (quarter size) or larger within {rad} miles of each city's center. One inch is the National Weather Service's severe hail threshold and roughly where shingle damage starts.</p>
+<table><thead><tr><th>#</th><th>City</th><th>Hail 1"+ reports</th><th>Hail 2"+ reports</th><th>Largest</th></tr></thead><tbody>{rows}</tbody></table>
+<h2>Cities with the most giant hail (2 inches or larger)</h2>
+<p>Hail 2 inches and up (hen egg size or bigger) often damages even newer roofs, including tile, metal and skylights.</p>
+<table><thead><tr><th>City</th><th>Hail 2"+ reports</th><th>Largest</th></tr></thead><tbody>{brows}</tbody></table>
+<h2>Severe hail and wind reports by state ({yrs})</h2>
+<table><thead><tr><th>#</th><th>State</th><th>Hail 1"+</th><th>Hail 2"+</th><th>Wind 58 mph+</th></tr></thead><tbody>{srows}</tbody></table>
+<h2>How to read these numbers</h2>
+<ul><li><b>They're reports, not a full count of storms.</b> Each one is a sighting sent to the National Weather Service by spotters, emergency managers or the public, so more populated areas tend to log more reports.</li>
+<li><b>One storm can produce several reports.</b> A big hailstorm crossing a city may be reported many times.</li>
+<li><b>Radius:</b> we count reports within {rad} miles of each city's center point.</li>
+<li><b>Source:</b> the <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a> ({HAIL["hail_file"]}, {HAIL["wind_file"]}). Updated yearly when NOAA adds the latest year.</li></ul>
+<h2>Use this data</h2>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}).</p>
+<h2>Live in hail country?</h2>
+<p>Hail damage often isn't visible from the ground, and most policies have a deadline for claims. See <a href="/hail-damage-roof/">how to spot hail damage</a>, <a href="/impact-resistant-shingles/">impact-resistant shingles</a> and <a href="/roof-insurance-claim/">filing a roof claim</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
+<p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
+<div class="wrap narrow inform">{form("Get a free roof inspection", "a", "home")}</div>"""
+    fq = [(f"Which U.S. city gets the most hail?", f"Among the {len(keyed)} cities we track, {r1['n']}, {r1['st']} had the most reports of hail an inch or larger from {yrs}: {d1['h1']} within {rad} miles, per NOAA Storm Prediction Center data."),
+          (f"Which state gets the most hail?", f"{s1} logged the most severe hail reports of any state from {yrs} in the NOAA Storm Prediction Center database."),
+          ("What size hail damages a roof?", "Hail around 1 inch (quarter size) can damage asphalt shingles, especially older ones. Hail 2 inches and larger often damages newer roofs, tile, metal and skylights.")]
+    sch = [{"@type": "Dataset", "name": f"Severe hail reports by U.S. city, {HAIL['first']}-{HAIL['last']}",
+            "description": f"Counts of NOAA Storm Prediction Center reports of hail 1 inch or larger and 2 inches or larger within {rad} miles of {len(keyed)} U.S. cities, plus state totals.",
+            "url": SITE + HAIL_PATH, "creator": {"@id": SITE + "/#org"}, "isBasedOn": "https://www.spc.noaa.gov/wcm/",
+            "temporalCoverage": f"{HAIL['first']}/{HAIL['last']}", "spatialCoverage": "United States", "license": "https://creativecommons.org/licenses/by/4.0/"},
+           faq_schema(fq)]
+    return HAIL_PATH, page(HAIL_PATH, f"Hail Risk by City: Most Severe Hail Reports {HAIL['first']}-{HAIL['last']} | {BRAND}",
+                           f"Which U.S. cities get the most hail? Ten years of NOAA severe hail reports ranked for {len(keyed)} cities and every state.", body + faq_block(fq, "Hail questions"), sch, [("Hail risk by city", HAIL_PATH)])
+
+LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS] + ([hail_rank_page()] if HAIL else [])
 
 def quick_answers():
     """Each guide's 'Quick answer' box as one citable line, so AI assistants can quote a sourced answer with its URL."""
@@ -1262,6 +1360,32 @@ for _src, _extra in {
  "/roof-leak/": ["/chimney-leak/", "/sagging-roof/"],
  "/roof-flashing/": ["/chimney-leak/", "/roof-leak/"],
  "/signs-you-need-a-new-roof/": ["/sagging-roof/", "/new-roof-home-value/"],
+}.items():
+    RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
+# Point existing guides at the new page families added 2026-12-02 (building types, comparisons, problems, services).
+for _src, _extra in {
+ "/commercial-roofing/": ["/warehouse-roofing/", "/apartment-roofing/"],
+ "/hoa-roof-replacement/": ["/apartment-roofing/"],
+ "/commercial-metal-roof/": ["/warehouse-roofing/", "/industrial-roofing/"],
+ "/commercial-roof-coatings/": ["/silicone-vs-acrylic-roof-coating/"],
+ "/commercial-spray-foam-roof/": ["/spray-foam-vs-tpo/"],
+ "/commercial-modified-bitumen-roof/": ["/modified-bitumen-vs-tpo/"],
+ "/commercial-single-ply-roof-cost/": ["/tpo-vs-pvc/"],
+ "/tile-roof-cost/": ["/clay-vs-concrete-tile/", "/metal-roof-vs-tile/"],
+ "/metal-roof-cost/": ["/aluminum-vs-steel-roof/", "/metal-roof-vs-tile/"],
+ "/cedar-shake-roof/": ["/cedar-shake-vs-asphalt-shingles/"],
+ "/roof-underlayment/": ["/synthetic-vs-felt-underlayment/"],
+ "/roof-ventilation/": ["/ridge-vent-vs-box-vent/", "/attic-condensation-vs-roof-leak/"],
+ "/wind-mitigation-inspection/": ["/hip-vs-gable-roof/"],
+ "/roof-repair-cost/": ["/missing-shingles/", "/pipe-boot-leak/"],
+ "/wind-damage-roof/": ["/missing-shingles/"],
+ "/roof-flashing/": ["/pipe-boot-leak/", "/skylight-leak/"],
+ "/roof-algae-black-streaks/": ["/moss-on-roof/", "/roof-cleaning/"],
+ "/hail-damage-roof/": ["/granules-in-gutters/", "/shingle-blisters/"],
+ "/replace-roof-before-solar/": ["/solar-panel-removal-reinstall/"],
+ "/roof-replacement-process/": ["/roof-decking-replacement/", "/gutter-replacement/"],
+ "/ice-dams/": ["/attic-condensation-vs-roof-leak/", "/soffit-and-fascia-repair/"],
+ "/sagging-roof/": ["/roof-decking-replacement/"],
 }.items():
     RELATED[_src] = RELATED.get(_src, []) + [u for u in _extra if u not in RELATED.get(_src, [])]
 
