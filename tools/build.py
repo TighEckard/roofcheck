@@ -829,7 +829,7 @@ def city_page(r):
     if r["pop"]: rows.append(("Population", f"About {citygen.fmt_pop(r['pop'])}"))
     if r["kg"] in citygen.KOPPEN: rows.append(("Climate", citygen.KOPPEN[r["kg"]].split(",")[0].capitalize() + f" (K&ouml;ppen {r['kg']})"))
     if r["coast_km"] is not None and r.get("ocean") and r["coast_km"] <= 80:
-        rows.append(("Nearest coast", f"About {max(1, citygen.km_mi(r['coast_km']))} miles to the {citygen.OCEAN[r['ocean']]}"))
+        rows.append(("Nearest coast", (f"About {citygen.km_mi(r['coast_km'])} miles to the {citygen.OCEAN[r['ocean']]}" if citygen.km_mi(r['coast_km']) > 1 else f"About a mile or less to the {citygen.OCEAN[r['ocean']]}")))
     elif r["lat"]: rows.append(("Nearest coast", "Well inland"))
     rows.append(("Main roof risks", "RISKROW"))
     rows.append(("Roofer licensing", f"<a href=\"#license\">See {sname} rules</a>"))
