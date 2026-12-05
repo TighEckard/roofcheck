@@ -38,7 +38,7 @@ G4 = [
  "Free local quotes, 3-tab vs architectural and what a fair quote includes.",
  ["/architectural-vs-3-tab-shingles/", "/roof-replacement-cost/", "/roof-overlay-vs-tear-off/", "/impact-resistant-shingles/"]),
 
-("/flat-roof-repair/", "Flat Roof Repair & Replacement: Rubber (EPDM), TPO & PVC Roofers | Bedrock Roof",
+("/flat-roof-repair/", "Flat Roof Repair & Rubber Roofing Contractors: EPDM, TPO, PVC | Bedrock Roof",
  "Flat roof repair and replacement: rubber (EPDM), TPO and PVC roofers",
  "Free quotes from local flat roof contractors for EPDM rubber, TPO, PVC and modified bitumen roofs on homes and commercial buildings. Leak causes, repair vs replace, coatings.",
  "For homes with flat or low-slope sections and for commercial buildings: how to get a flat roof leak fixed or the whole roof replaced.",
