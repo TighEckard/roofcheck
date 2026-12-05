@@ -829,12 +829,12 @@ def services_html(r, c, cty):
     shing = (f"Around {c}, ask about {' and '.join(mshort)}." if mshort else f"Ask any roofer in {c} which shingle line and warranty they are quoting.")
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
     return f"""<h2>Roofing services in {c}</h2><p>Every request goes to an independent local roofer serving {where}. Here's what to expect for the most common jobs.</p>
-<h3>Roof inspection in {c}</h3><p>A good inspection covers the shingles or membrane, flashing, vents, gutters and the attic. Around {c}, roofers look closely at {citygen.join(insp) if insp else 'wear, leaks and storm damage'}. Get one before you buy a home, after any big storm, or every couple of years on an older roof. Inspections through Bedrock Roof are free.</p>
-<h3>Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
+<h3 id="inspection">Roof inspection in {c}</h3><p>A good inspection covers the shingles or membrane, flashing, vents, gutters and the attic. Around {c}, roofers look closely at {citygen.join(insp) if insp else 'wear, leaks and storm damage'}. Get one before you buy a home, after any big storm, or every couple of years on an older roof. Roof inspections through Bedrock Roof are free: pick "Inspection" on the form and a local roof inspection company or roofer will set a time.</p>
+<h3 id="emergency">Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
 <h3>Asphalt shingle roofing in {c}</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. Architectural shingles usually carry higher wind ratings than basic 3-tab. {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
 <h3>Flat and rubber (EPDM) roofs in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
-<h3>Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many roofers will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a>.</p>
-<h3>Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
+<h3 id="insurance">Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many insurance claim roofing contractors will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a>.</p>
+<h3 id="financing">Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
 <h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. Clean gutters each fall and spring, check for missing or lifted shingles after big storms, look for stains on ceilings and in the attic, and have an older roof inspected every couple of years. Ask any roofer you meet whether they offer a yearly maintenance check.</p>"""
 
 RECS = citygen.load()
@@ -868,40 +868,45 @@ def city_page(r):
     weather_a = f"Around {c}, the most common causes of roof damage are " + "; ".join(x[0].lower() + x[1:] for x in rl[:3]) + "."
     when_a = citygen.season(r)
     lic1 = STATE_LICENSE[st].split(". ")[0].rstrip(".") + "."
+    m = state_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"
     mshort = [citygen.MAT_SHORT[f] for f in r["flags"] if f in citygen.MAT_SHORT][:2]
     quick = (f"The main roof risks in {c} are {risk_phrase}"
              + (f", so roofers here often suggest {', as well as '.join(mshort)}." if mshort else ".")
-             + f" {lic1} Compare at least two written quotes before you hire.")
+             + f" A typical roof replacement in {sname} runs about {usd(m['avg'])} and a typical repair about {usd(m['rep'])}. {lic1} Compare at least two written quotes before you hire.")
     fq = [
-     (f"How much does a new roof cost in {c}?", f"Nationally, Angi data reported by NerdWallet puts the average near $9,500, with most jobs between about $5,800 and $46,000. Your price in {c} depends on size, pitch, material and local labor, so get a written quote."),
-     (f"How much does roof repair cost in {c}?", f"Most roof repairs in the U.S. run about $393 to $1,934, about $1,155 on average (Angi survey). Small fixes like a vent boot or a few shingles cost less; hail damage or rotted decking costs more. A roofer serving {c} can give you a written price after a free inspection."),
+     (f"How much does a roof replacement cost in {c}?", f"Our rough estimate for a typical home in {c} is about {usd(m['avg'])}, with most jobs between about {usd(m['lo'])} and {usd(m['hi'])}. That's the national Angi average (about $9,500, reported by NerdWallet) adjusted for {sname}'s price level, which is {lvl}. Size, pitch, material and tear-off move the price most, so get a free written quote."),
+     (f"How much does roof repair cost in {c}?", f"Most roof repairs around {c} should land between about {usd(m['rlo'])} and {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Small fixes like a vent boot or a few shingles cost less; hail damage or rotted decking costs more. A roofer serving {c} can give you a written price after a free inspection."),
      (f"Will insurance pay for roof damage in {c}?", citygen.insurance(r, c)),
-     (f"Can I get emergency roof repair in {c}?", f"Yes. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
-     (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM, TPO, PVC and modified bitumen roofs, roof coatings and full commercial roof replacement."),
+     (f"Can I get emergency roof repair in {c}?", f"Yes, emergency roof repair and tarping requests in {c} go to a local roofer right away. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
+     (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM rubber, TPO, PVC and modified bitumen roofs, commercial roof repair and inspections, roof coatings and full commercial roof replacement or new installation."),
      (f"Can a roofer in {c} help with my roof insurance claim?", f"Many can. A roofer serving {c} can document storm damage with photos and a written estimate for your insurer and may meet the adjuster. Coverage is your insurer's decision, and you should never sign over your claim."),
      (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
  (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
     ]
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
-<p class="sub">Get a free roof inspection and written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. Free, no obligation.</p>
+<p class="sub">Roof replacement, roof repair, emergency tarping and inspections: get a free written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. No obligation.</p>
 <ul class="ticks"><li>Free inspection and written quote</li><li>No obligation to hire</li><li>One local roofer, not a flood of calls</li></ul>
 <p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a></p></div>
 {form(f'Free roof quote in {c}', 'c')}</div></section>
 <div class="wrap narrow prose">
 <div class="callout quick"><b>Quick answer:</b> {quick}</div>
+<p class="links jump"><a href="#replacement">Roof replacement</a><a href="#repair">Roof repair</a><a href="#emergency">Emergency repair</a><a href="#inspection">Roof inspection</a><a href="#commercial">Commercial roofing</a><a href="#insurance">Insurance claims</a><a href="#financing">Financing</a></p>
 <p><a href="/roof-cost-calculator/">Estimate what a new roof could cost with our free calculator &rarr;</a></p>
 {recent_storms_html(c, st)}
 <h2>Roofing in {c}: what to know</h2><p>{r['local']}</p>
 <h3>{c} roofing snapshot</h3>{table}
 <h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
-<h2>Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs in the U.S. cost about $393 to $1,934, roughly $1,155 on average, according to an Angi survey. Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
+<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a {c} roofer.</p>
+<h2 id="repair">Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs around {c} should cost about {usd(m['rlo'])} to {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
 <h2>Best time to replace a roof in {c}</h2><p>{when_a}</p>
 <div class="callout"><b>Local tip:</b> {cl['tip']}</div>
 <h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]} Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
 {services_html(r, c, cty)}
-<h2>Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings, from a single repair to a full commercial roof replacement. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
+<h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
+<h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
+<h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
 </div><div class="wrap narrow inform">{QCHECK}</div><div class="wrap narrow prose">
 <h2>Helpful guides</h2><p class="links">{city_guides(clim)}</p>
@@ -912,8 +917,11 @@ def city_page(r):
     city = {"@type": "City", "name": f"{c}, {sname}", "containedInPlace": {"@type": "State", "name": sname}}
     if r["lat"]: city["geo"] = {"@type": "GeoCoordinates", "latitude": round(r["lat"], 4), "longitude": round(r["lon"], 4)}
     sch = [dict(SVC, name=f"Free roofer referrals in {c}, {st}", areaServed=city), faq_schema(fq)]
-    return path, page(path, f"{c}, {st} Roofing: Free Repair & Replacement Quotes",
-        f"Roof repair or a new roof in {c}, {st}? Free inspection and written quote from one local roofer, no obligation. Typical repair ~$1,155, new roof ~$9,500.",
+    ttl = f"{c}, {st} Roofers: Free Roof Replacement & Repair Quotes"
+    if len(ttl) > 62: ttl = f"{c}, {st} Roofers: Roof Replacement & Repair Quotes"
+    if len(ttl) > 62: ttl = f"{c}, {st} Roofers: Replacement & Repair Quotes"
+    return path, page(path, ttl,
+        f"Free roof replacement, repair, emergency and inspection quotes from a local {c}, {st} roofer. New roof ~{usd(m['avg'])}, repair ~{usd(m['rep'])}. Homes and commercial, no obligation.",
         body, sch, [(sname, state_path(st)), (c, path)], og_img=P[cl['photo']])
 
 NEIGHBORS = {

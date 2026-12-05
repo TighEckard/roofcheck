@@ -7,9 +7,9 @@ ANGI = '<a href="https://www.angi.com/articles/how-much-do-roof-repairs-cost.htm
 
 # ------------------------------------------------------------------ calculator
 CALC_PATH = "/roof-cost-calculator/"
-CALC_TITLE = "Roof Replacement Cost Calculator (Free, 2026) | Bedrock Roof"
+CALC_TITLE = "Roof Replacement Cost Calculator: Free New Roof Estimate | Bedrock Roof"
 CALC_H1 = "Roof replacement cost calculator"
-CALC_DESC = "Free roof cost calculator: enter your home's size, roof pitch and material to see a ballpark price range for a new roof, based on published U.S. cost data."
+CALC_DESC = "Get a free new roof cost estimate in 30 seconds: enter your home's size, roof pitch and material for a price range based on U.S. cost data, then get a free written quote."
 CALC_BLURB = "Ballpark a new roof by size, pitch and material."
 
 CALC_WIDGET = """<div class="card calc" id="calc" data-calc>
