@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "0 14 15 5 *"
   workflow_dispatch:
+  # New city pages need their hail history right away, so also run when the city list changes.
+  push:
+    branches: [main]
+    paths: ["tools/cities.json", "tools/local2.py", ".github/workflows/hailstats.yml"]
 permissions:
   contents: write
 concurrency:
