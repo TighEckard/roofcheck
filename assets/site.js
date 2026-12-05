@@ -36,7 +36,7 @@ var buf=[],timer,depth=0,start=Date.now(),shown=0,vis=true,clicks=0,started=fals
 function push(e){buf.push(e);clearTimeout(timer);timer=setTimeout(flush,3000)}
 function flush(){if(!buf.length)return;var b=buf;buf=[];try{fetch(SB+'/rest/v1/analytics_events',{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(b)}).catch(function(){})}catch(e){}}
 function base(t){return {vid:vid,sid:sid,type:t,path:P}}
-var CLE={'form:started':'form_started','form:step2':'form_step2','form:zip_invalid':'form_zip_invalid','form:invalid':'form_invalid','form:submit_attempt':'form_submit_attempt','form:submit_failed':'form_submit_failed','form:email_failed':'form_email_failed','calc:estimate':'calculator_used','calc:cta':'calculator_to_quote','mbar:click':'sticky_quote_bar_click'};
+var CLE={'form:estimate':'form_estimate_shown','exit:shown':'exit_offer_shown','exit:next':'exit_offer_used','exit:closed':'exit_offer_closed','form:started':'form_started','form:step2':'form_step2','form:zip_invalid':'form_zip_invalid','form:invalid':'form_invalid','form:submit_attempt':'form_submit_attempt','form:submit_failed':'form_submit_failed','form:email_failed':'form_email_failed','calc:estimate':'calculator_used','calc:cta':'calculator_to_quote','mbar:click':'sticky_quote_bar_click'};
 /* Mirror key steps to Clarity as events so its Funnels and filters show where visitors drop off. */
 function clev(name){var k=name.split(' ')[0],c=CLE[k]||(/^call:/.test(k)?'phone_click':/^email:/.test(k)?'email_click':'');if(!c)return;cl('event',c);if(k==='form:started'){var f=d.getElementById(name.split(' ')[1]||'');var kind=f&&f.closest('#qcheck')?'second_opinion':f&&f.closest('.hero,.phero')?'top_form':'quote_form';cl('event','form_started_'+kind);cl('set','form_started',kind)}}
 function ev(name){var e=base('click');e.el=name.slice(0,80);e.vw=w.innerWidth;push(e);clev(name)}
@@ -65,7 +65,7 @@ document.querySelectorAll('[data-form]').forEach(function(f){
 var box=f.parentNode.querySelector('.okbox'),er=f.querySelector('.s2 .err')||f.querySelector('.err'),b=f.querySelector('button[type=submit]');
 var nx=f.querySelector('[data-next]');if(nx){var e1=f.querySelector('.e1'),za=f.elements.a,sm=f.querySelector('[data-sum]');
 var go2=function(){var z=(za.value||'').replace(/\D/g,'');if(z.length!==5){e1.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';e1.hidden=false;za.focus();if(window.RT&&RT.ev)RT.ev('form:zip_invalid');return}
-e1.hidden=true;var nd=f.querySelector('input[name=need]:checked');sm.textContent=(nd?nd.parentNode.textContent:'')+' \u00b7 ZIP '+z;f.classList.add('on2');if(window.RT&&RT.ev)RT.ev('form:step2');var i=f.elements.n;setTimeout(function(){i.focus({preventScroll:true});f.scrollIntoView({behavior:'smooth',block:'nearest'})},50)};
+e1.hidden=true;var nd=f.querySelector('input[name=need]:checked');sm.textContent=(nd?nd.parentNode.textContent:'')+' \u00b7 ZIP '+z;f.classList.add('on2');if(window.RT&&RT.ev)RT.ev('form:step2');if(window.RTest)RTest(f,z);var i=f.elements.n;setTimeout(function(){i.focus({preventScroll:true});f.scrollIntoView({behavior:'smooth',block:'nearest'})},50)};
 nx.addEventListener('click',go2);za.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go2()}});
 f.querySelector('[data-back]').addEventListener('click',function(){f.classList.remove('on2');za.focus()});
 f.querySelectorAll('.s1 input[name=need]').forEach(function(r){r.addEventListener('change',function(){if(!za.value)za.focus({preventScroll:true})})})}
@@ -80,7 +80,7 @@ er.hidden=true;if(RT.ev)RT.ev('form:submit_attempt');b.disabled=true;b.textConte
 var mail=fetch('https://formsubmit.co/ajax/hello@bedrockroof.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,'Tool answers':ta,Page:location.pathname,Source:RT.ssrc?'bedrock-'+RT.ssrc:RT.src,'First found us':ft?(ft.s+(ft.r&&ft.r!==ft.s?' ('+ft.r+')':'')+(ft.c?' campaign '+ft.c:'')+', landed on '+ft.l+', '+ft.d):'','This visit':(RT.ssrc||'')+', landed on '+(RT.land||'')+', visit #'+(RT.nv||1),'Pages this visit':(RT.paths||[]).join(' > '),Device:dv,Language:ES?'Spanish (prefers a Spanish-speaking roofer)':'English'})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
 body:JSON.stringify({name:(nm+' | ZIP '+zip+' | '+need+(note?' | '+note:'')).slice(0,100),email:ph+'@roofing.lead',slot:'roofing',source:((RT.ssrc?'bedrock-'+RT.ssrc:RT.src)+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
-Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev){RT.ev('form:submitted');if(ft)RT.ev(('lead:first '+ft.s+' '+ft.l).slice(0,80))}if(window.RTcl){RTcl('event','quote_submitted');RTcl('set','lead','yes');RTcl('upgrade','lead')}if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});try{sessionStorage.removeItem('tool_ans')}catch(x){}f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
+Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev){RT.ev('form:submitted');if(ft)RT.ev(('lead:first '+ft.s+' '+ft.l).slice(0,80))}try{localStorage.setItem('lead_sent','1')}catch(x){}if(window.RTcl){RTcl('event','quote_submitted');RTcl('set','lead','yes');RTcl('upgrade','lead')}if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});try{sessionStorage.removeItem('tool_ans')}catch(x){}f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
 .catch(function(){if(RT.ev)RT.ev('form:submit_failed');b.disabled=false;b.textContent=ES?'Quiero mi cotización gratis':'Get my free quote';er.textContent=ES?'Algo salió mal. Intente de nuevo.':'Something went wrong. Please try again.';er.hidden=false})});
 });
 var h=document.querySelector('[data-city]');if(!h)return;
@@ -113,4 +113,43 @@ if(ev&&window.RT&&RT.ev)RT.ev('calc:estimate '+mat+' '+Math.round(area/100)+'sq'
 c.querySelector('[data-calc-go]').addEventListener('click',go);
 c.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go(e)}});
 c.querySelector('[data-calc-cta]').addEventListener('click',function(){var q=document.getElementById('am');if(q&&!q.value)q.value=last;if(window.RT&&RT.ev)RT.ev('calc:cta')});
+})();
+
+/* Instant estimate + remembered answers + desktop exit offer. Shows a typical state price on step 2 of the quote form,
+   prefills need/ZIP the visitor already gave on another page, and offers the quote once when a desktop visitor heads for the tab bar. */
+(function(){var d=document,w=window,ES=d.documentElement.lang==='es';
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function ev(n){if(w.RT&&RT.ev)RT.ev(n)}
+/* ZIP prefix (first 3 digits) ranges to state; anything not listed falls back to no estimate. */
+var ZR='005NY,006-,010MA,028RI,030NH,039ME,050VT,055MA,056VT,060CT,070NJ,090-,100NY,150PA,197DE,200DC,201VA,202DC,206MD,220VA,247WV,269-,270NC,290SC,300GA,320FL,340-,341FL,350AL,370TN,386MS,398GA,400KY,428-,430OH,460IN,480MI,500IA,529-,530WI,550MN,568-,570SD,578-,580ND,589-,590MT,600IL,630MO,659-,660KS,680NE,694-,700LA,715-,716AR,730OK,733TX,734OK,750TX,800CO,817-,820WY,832ID,839-,840UT,848-,850AZ,866-,870NM,885TX,886-,889NV,899-,900CA,962-,967HI,969-,970OR,980WA,995AK'.split(',');
+function zst(z){var n=+z.slice(0,3),r=null;for(var i=0;i<ZR.length;i++){if(+ZR[i].slice(0,3)<=n)r=ZR[i].slice(3);else break}return r&&r!=='-'?r:null}
+var P=null,pend=[];function prices(cb){if(P)return cb(P);pend.push(cb);if(pend.length>1)return;var s=d.querySelector('script[src*="assets/site.js"]'),u=s?s.src.replace(/site\.js.*$/,'prices.json'):'/assets/prices.json';
+fetch(u).then(function(r){return r.json()}).then(function(j){P=j}).catch(function(){P={}}).then(function(){var q=pend;pend=[];q.forEach(function(f){f(P)})})}
+d.addEventListener('focusin',function(e){if(e.target.name==='a'&&e.target.closest('.qsteps'))prices(function(){})});
+var $=function(n){return '$'+n.toLocaleString('en-US')};
+function txt(f,z,P){var st=zst(z),row=st&&P[st],nd=(f.querySelector('input[name=need]:checked')||{}).value,pr=(f.querySelector('input[name=prop]:checked')||{}).value||'home';
+if(pr!=='home')return ES?'Los precios de techos comerciales dependen del tamaño y el sistema. Un contratista comercial puede inspeccionar y darle un precio por escrito gratis.':'Commercial roof prices depend on the building size and roof system. A local commercial roofer can inspect it and give you a written price, free.';
+if(nd==='storm')return ES?'El seguro de vivienda a menudo cubre daños por tormenta. Un techador local puede inspeccionar y documentar el daño para su reclamo, gratis.':'Storm damage is often covered by homeowners insurance. A local roofer can inspect and document the damage for your claim, free.';
+if(nd==='inspection')return ES?'La inspección y la cotización por escrito son gratis y sin compromiso.':'Your roof inspection and written quote are free, with no obligation.';
+if(!row)return '';var rep=nd==='repair';
+return ES?('Precio típico de '+(rep?'una reparación de techo':'un techo nuevo')+' en '+row[0]+': unos <b>'+$(rep?row[2]:row[1])+'</b>. Un techador local le dará el precio exacto de su techo por escrito, gratis.')
+:('Typical '+(rep?'roof repair':'new roof')+' in '+row[0]+': about <b>'+$(rep?row[2]:row[1])+'</b>. Get the exact price for your roof in writing from a local roofer, free.')}
+function show(f,z){var el=f.querySelector('[data-est]');if(!el)return;prices(function(P){var t=txt(f,z,P);el.innerHTML=t;el.hidden=!t;if(t&&!f._est){f._est=1;ev('form:estimate '+(zst(z)||'none'))}})}
+w.RTest=function(f,z){ls('q_zip',z);var nd=f.querySelector('input[name=need]:checked');if(nd)ls('q_need',nd.value);show(f,z)};
+d.querySelectorAll('.qsteps').forEach(function(f){f.querySelectorAll('input[name=prop]').forEach(function(r){r.addEventListener('change',function(){if(f.classList.contains('on2'))show(f,(f.elements.a.value||'').replace(/\D/g,''))})})});
+/* Prefill answers given on an earlier page (this device only). */
+var qz=ls('q_zip'),qn=ls('q_need');d.querySelectorAll('form[data-form]').forEach(function(f){var a=f.elements.a;if(qz&&a&&!a.value&&/^\d{5}$/.test(qz))a.value=qz;if(qn&&f.classList.contains('qsteps')){var r=f.querySelector('.s1 input[name=need][value="'+qn+'"]');if(r)r.checked=true}});
+/* Desktop exit offer: once per visitor every 3 days, after 10s, only on pages with a quote form that is out of view, never after a lead. */
+var main=d.getElementById('quote');if(!main||!main.querySelector('.qsteps')||ls('lead_sent')||!w.matchMedia||!w.matchMedia('(pointer:fine) and (min-width:900px)').matches)return;
+if(+(ls('xo_ts')||0)>Date.now()-2592e5)return;
+var t0=Date.now(),done=false;
+d.addEventListener('mouseout',function(e){if(done||e.relatedTarget||e.clientY>8||Date.now()-t0<1e4)return;var r=main.getBoundingClientRect();if(r.bottom>0&&r.top<w.innerHeight)return;if(main.querySelector('form').hidden)return;done=true;ls('xo_ts',String(Date.now()));open()});
+function open(){var m=d.createElement('div');m.className='xo';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-labelledby','xoh');
+m.innerHTML='<div class="xo-box"><button type="button" class="xo-x" aria-label="'+(ES?'Cerrar':'Close')+'">&times;</button><h2 id="xoh">'+(ES?'Antes de irse: ¿cuánto costaría su techo?':'Before you go: what would your roof cost?')+'</h2><p>'+(ES?'Escriba su código postal y vea el precio típico en su estado. Un techador local puede darle el precio exacto gratis.':'Enter your ZIP to see the typical price in your state. A local roofer can give you the exact price for free.')+'</p><div class="xo-row"><input inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="'+(ES?'Código postal':'ZIP code')+'" aria-label="ZIP"><button type="button" class="btn">'+(ES?'Ver mi precio':'See my price')+' &rarr;</button></div><p class="err" role="alert" hidden></p><p class="fine">'+(ES?'Gratis, sin compromiso.':'Free, no obligation. One local roofer, not a flood of calls.')+'</p></div>';
+d.body.appendChild(m);var inp=m.querySelector('input'),er=m.querySelector('.err');inp.focus();ev('exit:shown');
+function close(){m.remove();d.removeEventListener('keydown',esc)}function esc(e){if(e.key==='Escape'){ev('exit:closed');close()}}
+d.addEventListener('keydown',esc);m.querySelector('.xo-x').addEventListener('click',function(){ev('exit:closed');close()});m.addEventListener('click',function(e){if(e.target===m){ev('exit:closed');close()}});
+function go(){var z=(inp.value||'').replace(/\D/g,'');if(z.length!==5){er.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';er.hidden=false;return}
+ev('exit:next');close();var f=main.querySelector('.qsteps');f.elements.a.value=z;main.scrollIntoView({behavior:'smooth',block:'start'});var nx=f.querySelector('[data-next]');if(nx)nx.click()}
+m.querySelector('.btn').addEventListener('click',go);inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go()}})}
 })();

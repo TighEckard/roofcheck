@@ -78,6 +78,7 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 </div>
 <div class="s2">
 <p class="back"><button type="button" class="lnk" data-back>&larr; Atrás</button> <span data-sum></span></p>
+<p class="est" data-est hidden></p>
 <fieldset class="need prop"><legend>Tipo de propiedad</legend>
 <label><input type="radio" name="prop" value="home" checked><span>Casa</span></label>
 <label><input type="radio" name="prop" value="commercial"><span>Comercial</span></label>
