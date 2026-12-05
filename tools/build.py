@@ -134,6 +134,7 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 </div>
 <div class="s2">
 <p class="back"><button type="button" class="lnk" data-back>&larr; Back</button> <span data-sum></span></p>
+<p class="est" data-est hidden></p>
 <fieldset class="need prop"><legend>Property type</legend>
 <label><input type="radio" name="prop" value="home" checked><span>Home</span></label>
 <label><input type="radio" name="prop" value="commercial"><span>Commercial</span></label>
@@ -1312,7 +1313,8 @@ def page_dates(pages):
     for path, doc in pages:
         m = re.search(r'<title>.*?</title>\s*<meta name="description"[^>]*>', doc, re.S)
         mn = re.search(r"<main>.*</main>", doc, re.S)
-        h = hashlib.sha1(((m.group(0) if m else "") + (mn.group(0) if mn else doc)).encode()).hexdigest()[:16]
+        body = (mn.group(0) if mn else doc).replace('<p class="est" data-est hidden></p>\n', "")  # form widgets aren't content updates
+        h = hashlib.sha1(((m.group(0) if m else "") + body).encode()).hexdigest()[:16]
         prev = (old or {}).get(path)
         if prev and prev["h"] == h: out[path] = prev
         elif prev: out[path] = {"h": h, "pub": prev["pub"], "mod": TODAY}
@@ -1484,6 +1486,9 @@ def main():
     # Google Search Console ownership file; keep it or verification is lost
     open(os.path.join(ROOT, "google1dfcdf84782c73c9.html"), "w").write("google-site-verification: google1dfcdf84782c73c9.html")
     open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
+    # State price table for the instant estimate shown on step 2 of the quote form (assets/site.js)
+    pr = {st: [STATES[st][0], state_money(STATE_NOTES[st]["rpp"])["avg"], state_money(STATE_NOTES[st]["rpp"])["rep"]] for st in STATES if st in STATE_NOTES}
+    open(os.path.join(ROOT, "assets", "prices.json"), "w").write(json.dumps(pr, separators=(",", ":")))
     print("built", len(PAGES) + 1, "pages; preview mode" if PREVIEW else "; launch mode")
 
 if __name__ == "__main__":
