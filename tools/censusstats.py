@@ -54,16 +54,23 @@ def norm(s):
 def gaz_places(raw):
     """[(state, geoid, name, base_name, lat, lon)] from the Gazetteer file."""
     rows = []
-    lines = raw.splitlines()
-    head = [h.strip() for h in lines[0].split("\t")]
+    lines = raw.lstrip("\ufeff").splitlines()
+    delim = "\t" if "\t" in lines[0] else "|" if "|" in lines[0] else ","
+    head = [h.strip().strip('"').upper() for h in lines[0].split(delim)]
+    print(f"  Gazetteer columns: {head}")
     ix = {h: i for i, h in enumerate(head)}
+    nk = "NAME" if "NAME" in ix else next(h for h in head if h.startswith("NAME"))
+    sk = "USPS" if "USPS" in ix else next(h for h in head if h in ("STUSPS", "STATE", "ST"))
+    gk = "GEOID" if "GEOID" in ix else next(h for h in head if h.startswith("GEOID"))
+    lak = next(h for h in head if h.startswith("INTPTLAT")); lok = next(h for h in head if h.startswith("INTPTLON"))
     for ln in lines[1:]:
-        p = [x.strip() for x in ln.split("\t")]
+        p = [x.strip().strip('"') for x in ln.split(delim)]
         if len(p) < len(head): continue
-        name = p[ix["NAME"]]
+        name = p[ix[nk]]
         base = SUFFIX.sub("", name.replace(" (balance)", "")).split("/")[0]
         if "government" in name.lower(): base = base.split("-")[0]
-        rows.append((p[ix["USPS"]], p[ix["GEOID"]], name, base, float(p[ix["INTPTLAT"]]), float(p[ix["INTPTLONG"]])))
+        g = p[ix[gk]]; g = g[-7:] if len(g) > 7 else g  # GEOIDFQ style "1600000US3755000" -> "3755000"
+        rows.append((p[ix[sk]], g, name, base, float(p[ix[lak]]), float(p[ix[lok]])))
     return rows
 
 def km(a, b, c, d):
@@ -102,12 +109,14 @@ def find_year():
     raise SystemExit("No ACS 5-year table-based summary file found")
 
 def gazetteer(y):
-    for gy in range(y + 1, y - 4, -1):
+    for gy in [y, y + 1, y - 1, y - 2]:
         try:
             z = zipfile.ZipFile(io.BytesIO(get(GAZ.format(y=gy))))
             inner = next(n for n in z.namelist() if n.endswith(".txt"))
+            txt = z.read(inner).decode("latin-1")
+            if len(gaz_places(txt)) < 1000: raise ValueError("too few places parsed")
             print(f"  Gazetteer {gy}")
-            return z.read(inner).decode("latin-1")
+            return txt
         except Exception as e:
             print(f"  Gazetteer {gy}: {e}")
     raise SystemExit("No Gazetteer place file found")
