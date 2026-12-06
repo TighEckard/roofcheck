@@ -1,0 +1,40 @@
+# Housing age and home values for every city page, from the U.S. Census Bureau's American Community
+# Survey 5-year estimates (keyless summary-file downloads). The Census Bureau publishes a new 5-year
+# release each December, so this runs yearly (and when the city list or the script changes).
+# Logic lives in tools/censusstats.py; the build reads tools/census.json.
+name: census-stats
+on:
+  schedule:
+    - cron: "0 15 20 12 *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/cities.json", "tools/censusstats.py", ".github/workflows/census.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: storm-pages
+  cancel-in-progress: false
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build housing age data
+        run: python3 tools/censusstats.py
+      - name: Rebuild site
+        run: PREVIEW=0 python3 tools/build.py
+      - name: Publish if anything changed
+        run: |
+          git config user.name "bedrockroof-storm-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Housing age: update from Census ACS"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
