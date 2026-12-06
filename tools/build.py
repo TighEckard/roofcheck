@@ -113,7 +113,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
 <p class="disc"><b>Bedrock Roof is not a roofing contractor</b> and does not perform, guarantee or warranty any roofing work. Contractors are independent businesses and may pay us for introductions. Always check a contractor's license, insurance and references before you sign anything.</p></div>
 <div><h2 class="fh">Homeowners</h2><a href="/get-quotes/">Get a free quote</a><a href="/free-roof-inspection/">Free roof inspection</a><a href="/commercial-roof-inspection/">Commercial inspection</a><a href="/how-it-works/">How it works</a><a href="/roofers/">Find a roofer by state</a><a href="/faq/">FAQ</a></div>
 <div><h2 class="fh">Guides</h2><a href="/roof-replacement-cost/">Roof replacement cost</a><a href="/roof-cost-calculator/">Roof cost calculator</a><a href="/roof-insurance-claim-checker/">Insurance claim checker</a><a href="/repair-or-replace-roof-quiz/">Repair or replace quiz</a><a href="/roof-life-calculator/">Roof life calculator</a><a href="/roof-repair-cost/">Roof repair cost</a><a href="/choosing-a-roofer/">How to choose a roofer</a><a href="/storm-damage/">After storm damage</a><a href="/hail-damage-roof/">Hail damage</a><a href="/roof-leak/">Roof leaks</a><a href="/roof-insurance-claim/">Filing a roof claim</a><a href="/roofing-scams/">Roofing scams</a><a href="/roofing-materials/">Roofing materials</a><a href="/roofing-glossary/">Roofing glossary</a><a href="/guides/">All guides</a></div>
-<div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
+<div><h2 class="fh">Company</h2><a href="/about/">About us</a><a href="/partners/">Partners: refer a client</a><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Photos from <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, shown for illustration.</div></footer>
 <a class="mbar" href="/get-quotes/" data-mbar>Get a free roof quote</a>
 <script src="/assets/site.js?v={JS_V}" defer></script>
@@ -695,6 +695,10 @@ CAT_OVERRIDE = {"/roofer-certifications/": "Prices, hiring and paying for a roof
  "/rental-property-roofing/": "Roofing by home type", "/historic-home-roofing/": "Roofing by home type",
  "/mobile-home-roofing/": "Roofing by home type", "/garage-roofing/": "Roofing by home type"}
 G2 = G2 + guides9a.G9A + guides9b.G9B
+# Home-sale roof guides (2026-12-06): pages agents and inspectors send buyers/sellers to.
+import guides10
+CAT_OVERRIDE.update({g[0]: "Prices, hiring and paying for a roof" for g in guides10.G10})
+G2 = G2 + guides10.G10
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -1385,6 +1389,8 @@ RELATED.update({_t[0]: _t[10] for _t in quizzes.TOOLS})
 RELATED["/roof-cost-calculator/"] = ["/roof-replacement-cost/", "/roof-repair-cost/", "/roofing-materials/", "/insurance-roof-replacement/"]
 RELATED["/roof-repair-or-replace/"] = ["/roof-repair-cost/", "/roof-cost-calculator/", "/signs-you-need-a-new-roof/", "/roof-leak/"]
 RELATED["/roof-leak/"] = ["/roof-repair-cost/", "/roof-repair-or-replace/", "/storm-damage/", "/roof-insurance-claim/"]
+for _u in ("/roof-inspection-before-buying/", "/selling-house-old-roof/", "/four-point-inspection/", "/new-roof-home-value/"):
+    RELATED[_u] = RELATED.get(_u, []) + [x for x in ("/roof-problems-home-inspection/", "/roof-certification/") if x not in RELATED.get(_u, []) and x != _u]
 # Point existing guides at the in-depth guides added 2026-12-02 (two extra links each).
 for _src, _extra in {
  "/roof-replacement-cost/": ["/metal-roof-cost/", "/tile-roof-cost/"],
@@ -1489,6 +1495,8 @@ def fill_related(path, doc):
 
 import es  # Spanish section (/es/)
 PAGES.extend(es.build(sys.modules[__name__]))
+import partners  # partner referral program (/partners/) + embeddable calculator (/embed/)
+PAGES.extend(partners.build(sys.modules[__name__]))
 
 def main():
     for path, doc in LOC:
@@ -1500,6 +1508,7 @@ def main():
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
+    partners.write_extra(sys.modules[__name__], ROOT)
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
     sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
