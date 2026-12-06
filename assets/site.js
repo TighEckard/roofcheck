@@ -36,7 +36,7 @@ var buf=[],timer,depth=0,start=Date.now(),shown=0,vis=true,clicks=0,started=fals
 function push(e){buf.push(e);clearTimeout(timer);timer=setTimeout(flush,3000)}
 function flush(){if(!buf.length)return;var b=buf;buf=[];try{fetch(SB+'/rest/v1/analytics_events',{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(b)}).catch(function(){})}catch(e){}}
 function base(t){return {vid:vid,sid:sid,type:t,path:P}}
-var CLE={'form:estimate':'form_estimate_shown','exit:shown':'exit_offer_shown','exit:next':'exit_offer_used','exit:closed':'exit_offer_closed','form:started':'form_started','form:step2':'form_step2','form:zip_invalid':'form_zip_invalid','form:invalid':'form_invalid','form:submit_attempt':'form_submit_attempt','form:submit_failed':'form_submit_failed','form:email_failed':'form_email_failed','calc:estimate':'calculator_used','calc:cta':'calculator_to_quote','mbar:click':'sticky_quote_bar_click'};
+var CLE={'zipgo:submit':'hero_zip_submit','zipgo:invalid':'hero_zip_invalid','form:zip_prefill':'form_zip_prefill','form:estimate':'form_estimate_shown','exit:shown':'exit_offer_shown','exit:next':'exit_offer_used','exit:closed':'exit_offer_closed','form:started':'form_started','form:step2':'form_step2','form:zip_invalid':'form_zip_invalid','form:invalid':'form_invalid','form:submit_attempt':'form_submit_attempt','form:submit_failed':'form_submit_failed','form:email_failed':'form_email_failed','calc:estimate':'calculator_used','calc:cta':'calculator_to_quote','mbar:click':'sticky_quote_bar_click'};
 /* Mirror key steps to Clarity as events so its Funnels and filters show where visitors drop off. */
 function clev(name){var k=name.split(' ')[0],c=CLE[k]||(/^call:/.test(k)?'phone_click':/^email:/.test(k)?'email_click':'');if(!c)return;cl('event',c);if(k==='form:started'){var f=d.getElementById(name.split(' ')[1]||'');var kind=f&&f.closest('#qcheck')?'second_opinion':f&&f.closest('.hero,.phero')?'top_form':'quote_form';cl('event','form_started_'+kind);cl('set','form_started',kind)}}
 function ev(name){var e=base('click');e.el=name.slice(0,80);e.vw=w.innerWidth;push(e);clev(name)}
@@ -62,11 +62,11 @@ try{fetch('https://ipwho.is/?fields=success,country,region,city').then(function(
 var U='https://yhsxxblilclylzgejehk.supabase.co/rest/v1/signups',K='sb_publishable_9BiONVmj8Ht4k7lBsxGkkA_Yajbl8Rj';
 var ES=document.documentElement.lang==='es';
 document.querySelectorAll('[data-form]').forEach(function(f){
-var box=f.parentNode.querySelector('.okbox'),er=f.querySelector('.s2 .err')||f.querySelector('.err'),b=f.querySelector('button[type=submit]');
+var box=f.parentNode.querySelector('.okbox'),er=f.querySelector('.s2 .err')||f.querySelector('.err'),b=f.querySelector('button[type=submit]'),bl=b.textContent;
 var nx=f.querySelector('[data-next]');if(nx){var e1=f.querySelector('.e1'),za=f.elements.a,sm=f.querySelector('[data-sum]');
-var go2=function(){var z=(za.value||'').replace(/\D/g,'');if(z.length!==5){e1.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';e1.hidden=false;za.focus();if(window.RT&&RT.ev)RT.ev('form:zip_invalid');return}
-e1.hidden=true;var nd=f.querySelector('input[name=need]:checked');sm.textContent=(nd?nd.parentNode.textContent:'')+' \u00b7 ZIP '+z;f.classList.add('on2');if(window.RT&&RT.ev)RT.ev('form:step2');if(window.RTest)RTest(f,z);var i=f.elements.n;setTimeout(function(){i.focus({preventScroll:true});f.scrollIntoView({behavior:'smooth',block:'nearest'})},50)};
-nx.addEventListener('click',go2);za.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go2()}});
+var go2=function(ns){var z=(za.value||'').replace(/\D/g,'');if(z.length!==5){e1.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';e1.hidden=false;za.focus();if(window.RT&&RT.ev)RT.ev('form:zip_invalid');return}
+e1.hidden=true;var nd=f.querySelector('input[name=need]:checked');sm.textContent=(nd?nd.parentNode.textContent:'')+' \u00b7 ZIP '+z;f.classList.add('on2');if(window.RT&&RT.ev)RT.ev('form:step2');if(window.RTest)RTest(f,z);var i=f.elements.n;if(ns!==true)setTimeout(function(){i.focus({preventScroll:true});f.scrollIntoView({behavior:'smooth',block:'nearest'})},50);return true};f._go2=go2;
+nx.addEventListener('click',function(){go2()});za.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go2()}});
 f.querySelector('[data-back]').addEventListener('click',function(){f.classList.remove('on2');za.focus()});
 f.querySelectorAll('.s1 input[name=need]').forEach(function(r){r.addEventListener('change',function(){if(!za.value)za.focus({preventScroll:true})})})}
 f.addEventListener('submit',function(e){e.preventDefault();var RT=window.RT||{src:'bedrock-direct',vid:''},ft=RT.ft,ua=navigator.userAgent||'',dv=(/iPad|Tablet/.test(ua)||(/Android/.test(ua)&&!/Mobile/.test(ua))?'tablet':/Mobi|iPhone|Android/.test(ua)?'phone':'computer')+(/FBAN|FBAV/.test(ua)?' (Facebook app)':/Instagram/.test(ua)?' (Instagram app)':'');
@@ -75,13 +75,13 @@ var need=(f.querySelector('input[name=need]:checked')||{}).value||'';var prop=(f
 var ta='';try{ta=sessionStorage.getItem('tool_ans')||''}catch(x){}
 var nm=v('n'),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),zip=v('a').replace(/\D/g,''),note=v('m');var rf=f.elements.ref?v('ref'):'';if(rf)note='REF: '+rf+(note?' | '+note:'');
 var bad=[];if(nm.length<2)bad.push(ES?'su nombre':'your name');if(ph.length!==10)bad.push(ES?'un celular de 10 dígitos':'a 10-digit mobile number');if(zip.length!==5)bad.push(ES?'un código postal de 5 dígitos':'a 5-digit ZIP code');if(f.elements.ref&&rf.length<2)bad.push('your name and company');
-if(bad.length){if(nx&&zip.length!==5){f.classList.remove('on2')}er.textContent=(ES?'Escriba ':'Please enter ')+bad.join(', ')+'.';er.hidden=false;if(RT.ev)RT.ev('form:invalid '+bad.length);return}
+if(bad.length){if(nx&&zip.length!==5){f.classList.remove('on2');var e1b=f.querySelector('.e1');e1b.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';e1b.hidden=false;f.elements.a.focus()}er.textContent=(ES?'Escriba ':'Please enter ')+bad.join(', ')+'.';er.hidden=false;if(RT.ev)RT.ev('form:invalid '+bad.length);return}
 er.hidden=true;if(RT.ev)RT.ev('form:submit_attempt');b.disabled=true;b.textContent=ES?'Enviando...':'Sending...';
 var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,'Tool answers':ta,Page:location.pathname,Source:RT.ssrc?'bedrock-'+RT.ssrc:RT.src,'First found us':ft?(ft.s+(ft.r&&ft.r!==ft.s?' ('+ft.r+')':'')+(ft.c?' campaign '+ft.c:'')+', landed on '+ft.l+', '+ft.d):'','This visit':(RT.ssrc||'')+', landed on '+(RT.land||'')+', visit #'+(RT.nv||1),'Pages this visit':(RT.paths||[]).join(' > '),Device:dv,Language:ES?'Spanish (prefers a Spanish-speaking roofer)':'English'})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
 body:JSON.stringify({name:(nm+' | ZIP '+zip+' | '+need+(note?' | '+note:'')).slice(0,100),email:ph+'@roofing.lead',slot:'roofing',source:((RT.ssrc?'bedrock-'+RT.ssrc:RT.src)+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
 Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev){RT.ev('form:submitted');if(ft)RT.ev(('lead:first '+ft.s+' '+ft.l).slice(0,80))}try{localStorage.setItem('lead_sent','1')}catch(x){}if(window.RTcl){RTcl('event','quote_submitted');RTcl('set','lead','yes');RTcl('upgrade','lead')}if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});try{sessionStorage.removeItem('tool_ans')}catch(x){}f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
-.catch(function(){if(RT.ev)RT.ev('form:submit_failed');b.disabled=false;b.textContent=ES?'Quiero mi cotización gratis':'Get my free quote';er.textContent=ES?'Algo salió mal. Intente de nuevo.':'Something went wrong. Please try again.';er.hidden=false})});
+.catch(function(){if(RT.ev)RT.ev('form:submit_failed');b.disabled=false;b.textContent=bl;er.innerHTML=ES?'Algo salió mal. Intente de nuevo, o envíe su nombre, teléfono y código postal a <a href="mailto:hello@bedrockroof.com?subject=Cotizacion%20de%20techo">hello@bedrockroof.com</a>.':'Something went wrong. Please try again, or email your name, phone and ZIP to <a href="mailto:hello@bedrockroof.com?subject=Roof%20quote%20request">hello@bedrockroof.com</a>.';er.hidden=false})});
 });
 var h=document.querySelector('[data-city]');if(!h)return;
 function set(c){if(c&&/^[\p{L}\s.'-]{2,40}$/u.test(c))h.textContent='Need a new roof in '+c+'? Get a free quote from a local roofer.'}
@@ -89,13 +89,25 @@ var c=null;try{c=sessionStorage.getItem('h_city')}catch(e){}if(c){set(c);return}
 try{fetch('https://ipwho.is/?fields=success,country_code,city').then(function(r){return r.json()}).then(function(j){if(j&&j.success&&j.country_code==='US'&&j.city){try{sessionStorage.setItem('h_city',j.city)}catch(e){}set(j.city)}}).catch(function(){})}catch(e){}
 })();
 
-(function(){var b=document.querySelector('[data-mbar]');if(!b)return;var f=document.getElementById('quote');
-if(/^\/(get-quotes|es\/cotizacion)\//.test(location.pathname)){b.remove();return}
-if(f){b.setAttribute('href','#quote');b.addEventListener('click',function(e){e.preventDefault();f.scrollIntoView({behavior:'smooth',block:'start'});var i=f.querySelector('input[name=n]');if(i)setTimeout(function(){i.focus({preventScroll:true})},500)});
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){b.classList.toggle('off',e.isIntersecting)})}).observe(f)}}
-b.addEventListener('click',function(){if(window.RT&&window.RT.ev)window.RT.ev('mbar:click');if(window.RTga)window.RTga('quote_button_click',{link_text:'sticky bar',page:location.pathname})});})();
-
-(function(){var f=document.getElementById('quote');if(!f)return;document.querySelectorAll('.top .btn,.cta .btn').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();f.scrollIntoView({behavior:'smooth',block:'start'});var i=f.querySelector('input[name=n]');if(i)setTimeout(function(){i.focus({preventScroll:true})},500)})})})();
+/* Quote CTAs: header button, sticky phone bar, in-article bars and hero ZIP boxes all lead into the page's quote form (or /get-quotes/). */
+(function(){var d=document,w=window,card=d.getElementById('quote'),f=card&&card.querySelector('form[data-form]'),ES=d.documentElement.lang==='es';
+function ev(n){if(w.RT&&w.RT.ev)w.RT.ev(n)}
+w.BRquote=function(zip){if(!card)return false;var live=f&&!f.hidden;
+if(live&&zip&&f._go2){f.elements.a.value=zip;f._go2(true)}
+card.scrollIntoView({behavior:'smooth',block:'start'});
+if(live){var i=f.classList.contains('on2')?f.elements.n:f.elements.a;if(i)setTimeout(function(){i.focus({preventScroll:true})},500)}return true};
+var b=d.querySelector('[data-mbar]');
+if(b){if(/^\/(get-quotes|es\/cotizacion)\//.test(location.pathname))b.remove();
+else{d.documentElement.classList.add('mbon');if(card){b.setAttribute('href','#quote');if('IntersectionObserver' in w){new IntersectionObserver(function(es){es.forEach(function(e){b.classList.toggle('off',e.isIntersecting);d.documentElement.classList.toggle('mbon',!e.isIntersecting)})}).observe(card)}}
+b.addEventListener('click',function(){ev('mbar:click');if(w.RTga)w.RTga('quote_button_click',{link_text:'sticky bar',page:location.pathname})})}}
+d.addEventListener('click',function(e){if(!card)return;var a=e.target.closest&&e.target.closest('a');if(!a||!a.matches('.top .btn,.cta .btn,[data-mbar],a[href="#quote"]'))return;e.preventDefault();w.BRquote()});
+d.querySelectorAll('[data-zipgo]').forEach(function(z){z.addEventListener('submit',function(e){var i=z.elements.zip,v=(i.value||'').replace(/\D/g,''),er=z.querySelector('.err');
+if(v.length!==5){e.preventDefault();er.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';er.hidden=false;i.focus();ev('zipgo:invalid');return}
+er.hidden=true;i.value=v;ev('zipgo:submit');if(w.RTga)w.RTga('quote_button_click',{link_text:'hero zip',page:location.pathname});if(w.BRquote(v))e.preventDefault()})});
+var qs=new URLSearchParams(location.search),qz=(qs.get('zip')||'').replace(/\D/g,''),qn=qs.get('need');
+if(f&&f._go2&&!f.hidden){if(qn){var r=f.querySelector('input[name=need][value="'+qn.replace(/[^a-z]/g,'')+'"]');if(r)r.checked=true}
+if(qz.length===5){f.elements.a.value=qz;f._go2(true);ev('form:zip_prefill')}}
+})();
 (function(){var c=document.querySelector('[data-calc]');if(!c)return;
 function n(id){var v=(document.getElementById(id).value||'').replace(/[^0-9.]/g,'');return parseFloat(v)||0}
 function r(x){return Math.round(x/100)*100}function m(x){return '$'+r(x).toLocaleString('en-US')}

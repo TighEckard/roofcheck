@@ -144,14 +144,34 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 <label for="{p}m">Anything the roofer should know? <span class="opt">(optional)</span></label><input id="{p}m" name="m" maxlength="45" autocomplete="off" placeholder="e.g. leak in the kitchen, roof is 20 years old">
 <p class="err" role="alert" hidden></p>
 <button class="btn full" type="submit">Get my free quote</button>
+<ol class="nextsteps"><li>We send your request to one independent roofer who serves your ZIP code.</li><li>They call or text to set up a free inspection.</li><li>You get a written quote. You never have to hire them.</li></ol>
 <p class="fine">By tapping &ldquo;Get my free quote&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code, and that Bedrock Roof and that contractor may call or text you at the number you entered about your roof, including by automated means. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
 </div>
-<ul class="trust"><li>100% free</li><li>No obligation</li><li>One local roofer, not a flood of calls</li></ul>
+<ul class="trust"><li>100% free</li><li>No obligation</li><li>One local roofer, not a flood of calls</li><li>Never sold to marketing lists</li></ul>
 </form>
 <div class="okbox" hidden><h2>Thanks, we got your request.</h2><p>A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.</p><p><a href="/choosing-a-roofer/">While you wait: 7 questions to ask any roofer &rarr;</a></p></div>"""
 
-def form(h="Get a free roof quote", p="q", prop="home"):
+def zipgo(label="Get a free quote from a local roofer"):
+    """Small ZIP box for page heroes. With JS it fills the page's quote form and opens step 2;
+    without JS (or on pages with no form) it sends the visitor to /get-quotes/?zip=12345."""
+    return (f'<form class="zipgo" action="/get-quotes/" method="get" novalidate data-zipgo data-clarity-mask="true"><label for="zg">{label}</label>'
+            '<div class="zrow"><input id="zg" name="zip" required inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="Your ZIP code">'
+            '<button class="btn" type="submit">Get my free quote</button></div><p class="err" role="alert" hidden></p>'
+            '<p class="zfine">Free &middot; No obligation &middot; One local roofer</p></form>')
+
+def guess_need(path):
+    """Most likely need for a guide topic (pre-selected in its quote form; visitors can change it)."""
+    if path in ("/roof-repair-or-replace/", "/roof-replacement-cost/", "/repair-or-replace-roof-quiz/", "/roof-life-calculator/"): return "replacement"
+    if path == "/insurance-roof-replacement/": return "storm"
+    for n, keys in (("inspection", ("inspection",)), ("storm", ("storm", "hail", "claim", "insurance", "tarp", "wind", "adjuster", "tree-fell")),
+                    ("repair", ("leak", "repair", "flashing", "ice-dams", "algae", "emergency", "missing-shingles", "cracked", "curling", "nail-pops", "sagging", "pipe-boot", "ridge-cap", "granules", "ceiling-water-stain", "animals-in-roof"))):
+        if any(k in path for k in keys): return n
+    return "replacement"
+
+def form(h="Get a free roof quote", p="q", prop="home", need="replacement"):
     f = FORM.format(h=h, p=p)
+    if need != "replacement":
+        f = f.replace('value="replacement" checked', 'value="replacement"').replace(f'name="need" value="{need}"', f'name="need" value="{need}" checked')
     if prop != "home":
         f = f.replace('value="home" checked', 'value="home"').replace(f'value="{prop}"', f'value="{prop}" checked')
     return '<div class="card" id="quote">' + f + '</div>'
@@ -197,9 +217,12 @@ def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
     if faq: sch.append(faq_schema(faq))
     _com = path.startswith("/commercial") or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/") or path in COM_EXTRA
     _fh = {"/free-roof-inspection/": "Request your free roof inspection", "/commercial-roof-inspection/": "Request a free commercial roof inspection"}.get(path)
-    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" or path in COM_EXTRA else ("Comparison" if path in CMP_EXTRA else "Homeowner guide")}</p><h1>{h1}</h1><p class="sub">{intro}</p><p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
-<div class="wrap narrow prose"><figure class="lead-img">{pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{_early_cta(body, _com)}</div>
-<div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home")}</div>
+    _calc = path == "/roof-cost-calculator/"
+    _zg = "" if _calc else zipgo("Get a free commercial roof quote" if _com else "Get a free quote from a local roofer")
+    _top = body if _calc else '<figure class="lead-img">' + pic(photo, h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw") + '</figure>' + _early_cta(body, _com)
+    b = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Commercial roofing" if path.startswith("/commercial") or path == "/flat-roof-types/" or path in COM_EXTRA else ("Comparison" if path in CMP_EXTRA else "Homeowner guide")}</p><h1>{h1}</h1><p class="sub">{intro}</p>{_zg}<p class="meta">Updated <time datetime="@@MOD@@">@@MODH@@</time> &middot; By the {BRAND} team</p></div></section>
+<div class="wrap narrow prose">{_top}</div>
+<div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home", "inspection" if _fh else guess_need(path))}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
 <div class="wrap narrow prose"><h2>Related guides</h2><p class="links">RELATED</p></div>
 {faq_block(faq) if faq else ''}{cta()}"""
@@ -254,7 +277,7 @@ home = f"""
 {faq_block(HOME_FAQ)}
 {cta()}"""
 
-how = f"""<section class="phero"><div class="wrap narrow"><p class="kick">How it works</p><h1>How Bedrock Roof works</h1><p class="sub">A free, simple way to get a roofer out to look at your roof. Here's exactly what happens, and how we're paid.</p></div></section>
+how = f"""<section class="phero"><div class="wrap narrow"><p class="kick">How it works</p><h1>How Bedrock Roof works</h1><p class="sub">A free, simple way to get a roofer out to look at your roof. Here's exactly what happens, and how we're paid.</p>{zipgo()}</div></section>
 <div class="wrap narrow prose">
 <h2>1. You send a request</h2><p>Choose what you need (new roof, repair, storm damage or inspection) and enter your name, mobile number and ZIP code. A short note helps the roofer come prepared.</p>
 <h2>2. We match you with a local roofer</h2><p>We pass your request to an independent roofing contractor that serves your ZIP code. We aim to send each request to one roofer so your phone doesn't ring off the hook. If we can't find anyone in your area, we'll let you know.</p>
@@ -707,7 +730,7 @@ def guide_cat(u):
     if any(k in u for k in ("leak", "repair", "sagging", "flashing", "ice-dams", "algae", "ventilation", "restoration", "inspection", "signs", "overlay")): return "Leaks, repairs and upkeep"
     return "Roofing materials and how roofs work"
 _CATS = ["Prices, hiring and paying for a roof", "Storms and insurance", "Roofing materials and how roofs work", "Best roof for your climate", "Roofing comparisons", "Leaks, repairs and upkeep", "Roof problems and warning signs", "Roofing services: gutters, skylights and more", "Roofing by home type", "Commercial and flat roofs", "Commercial roofing by building type"]
-guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p></div></section>
+guides_idx = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guides</p><h1>Roofing guides for homeowners and building owners</h1><p class="sub">Plain-English answers to the questions people ask before hiring a roofer, from costs and insurance claims to commercial roof systems.</p>{zipgo()}</div></section>
 <div class="wrap narrow prose"><p class="links">""" + "".join(f'<a href="#{slug(c)}">{c}</a>' for c in _CATS) + "</p></div>" + "".join(
     f'<div class="wrap narrow states"><h2 id="{slug(c)}">{c}</h2>' + "".join(f'<div class="srow"><h3><a href="{u}">{t}</a></h3><p>{d}</p></div>' for u, t, d in GUIDES if guide_cat(u) == c) + "</div>"
     for c in _CATS) + cta()
@@ -1049,7 +1072,7 @@ def state_page(st):
 
 def hub_page():
     rows = "".join(f'<div class="srow"><h3><a href="{state_path(st)}">{STATES[st][0]}</a></h3><p>' + " &middot; ".join(f'<a href="{city_path(x["n"], st)}">{x["n"]}</a>' for x in sorted([x for x in RECS if x["st"] == st], key=lambda x: -x["pop"])) + '</p></div>' for st in sorted(STATES, key=lambda k: STATES[k][0]))
-    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Find a roofer</p><h1>Roofers near you, by state and city</h1><p class="sub">Homeowners anywhere in the U.S. can <a href="/get-quotes/">request a free quote</a>. Or start with your state below.</p></div></section>
+    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Find a roofer</p><h1>Roofers near you, by state and city</h1><p class="sub">Homeowners anywhere in the U.S. can <a href="/get-quotes/">request a free quote</a>. Or start with your state below.</p>{zipgo()}</div></section>
 <div class="wrap narrow states">{rows}</div>{cta()}"""
     return "/roofers/", page("/roofers/", f"Find Roofers Near You by State and City | {BRAND}", "Find local roofers by state and city and get a free roof inspection and quote.", body, None, [("Find a roofer", "/roofers/")])
 
@@ -1106,7 +1129,7 @@ def storm_page(e):
 <h2>What to do now</h2><ol><li>Stay off the roof. Watch for downed lines and limbs.</li><li>Take dated photos of damage, including dented metal and any leaks.</li><li>Cover openings or catch drips to prevent more damage, and keep receipts.</li><li>Check your policy's deductible and deadlines, and report damage promptly. See <a href="/roof-insurance-claim/">how to file a roof claim</a>.</li><li>Get a roofer to inspect and document the damage in writing.</li></ol>
 <div class="callout"><b>Watch out for storm chasers.</b> After storms, out-of-town crews often go door to door. Don't sign anything on the spot, and never accept an offer to pay or waive your deductible. See <a href="/roofing-scams/">roofing scams and red flags</a>.</div>
 <h2>Get a free inspection in {c}</h2><p>Bedrock Roof can connect you with an independent local roofer for a free inspection and written quote, for homes and commercial buildings. More about local roof risks and licensing: {city_link}.</p></div>
-<div class="wrap narrow">{form(f'Free storm damage inspection in {c}', 's')}</div>{cta()}"""
+<div class="wrap narrow">{form(f'Free storm damage inspection in {c}', 's', 'home', 'storm')}</div>{cta()}"""
     sch = [{"@type": "Article", "headline": f"{kind} near {c}, {st} on {d}", "datePublished": e["date"], "dateModified": e["date"],
             "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
             "about": {"@type": "City", "name": f"{c}, {sname}"}}]
@@ -1318,6 +1341,8 @@ def page_dates(pages):
         m = re.search(r'<title>.*?</title>\s*<meta name="description"[^>]*>', doc, re.S)
         mn = re.search(r"<main>.*</main>", doc, re.S)
         body = (mn.group(0) if mn else doc).replace('<p class="est" data-est hidden></p>\n', "")  # form widgets aren't content updates
+        body = re.sub(r'<form class="zipgo".*?</form>|<ol class="nextsteps">.*?</ol>\n?|<li>Never sold to marketing lists</li>', "", body, flags=re.S)
+        body = re.sub(r'(name="need" value="[a-z]+") checked', r"\1", body).replace('name="need" value="replacement"', 'name="need" value="replacement" checked')  # pre-selected need isn't content
         h = hashlib.sha1(((m.group(0) if m else "") + body).encode()).hexdigest()[:16]
         prev = (old or {}).get(path)
         if prev and prev["h"] == h: out[path] = prev
