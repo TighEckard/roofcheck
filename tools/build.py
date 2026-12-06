@@ -889,6 +889,10 @@ def city_page(r):
     if r["coast_km"] is not None and r.get("ocean") and r["coast_km"] <= 80:
         rows.append(("Nearest coast", (f"About {citygen.km_mi(r['coast_km'])} miles to the {citygen.OCEAN[r['ocean']]}" if citygen.km_mi(r['coast_km']) > 1 else f"About a mile or less to the {citygen.OCEAN[r['ocean']]}")))
     elif r["lat"]: rows.append(("Nearest coast", "Well inland"))
+    _cd = census_for(c, st)
+    if _cd:
+        rows.append(("Median home built", f"{_cd['yb']} (<a href=\"#homes\">roof age</a>)"))
+        if _cd.get("val"): rows.append(("Median home value", f"${_cd['val']:,}"))
     rows.append(("Main roof risks", "RISKROW"))
     rows.append(("Roofer licensing", f"<a href=\"#license\">See {sname} rules</a>"))
     rows = [(k, v if v != "RISKROW" else risk_phrase[0].upper() + risk_phrase[1:]) for k, v in rows]
@@ -911,6 +915,7 @@ def city_page(r):
      (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
  (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
     ]
+    if housing_faq(c, st): fq.insert(2, housing_faq(c, st))
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
 <p class="sub">Roof replacement, roof repair, emergency tarping and inspections: get a free written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. No obligation.</p>
@@ -924,7 +929,7 @@ def city_page(r):
 {recent_storms_html(c, st)}
 <h2>Roofing in {c}: what to know</h2><p>{r['local']}</p>
 <h3>{c} roofing snapshot</h3>{table}
-<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
+{housing_html(c, st, m['avg'])}<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 <h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a {c} roofer.</p>
 <h2 id="repair">Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs around {c} should cost about {usd(m['rlo'])} to {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
@@ -1222,7 +1227,7 @@ def hail_rank_page():
 <li><b>Radius:</b> we count reports within {rad} miles of each city's center point.</li>
 <li><b>Source:</b> the <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a> ({HAIL["hail_file"]}, {HAIL["wind_file"]}). Updated yearly when NOAA adds the latest year.</li></ul>
 <h2>Use this data</h2>
-<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}).</p>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}).{f' See also <a href="/home-age-by-city/">home age by city</a>.' if CENSUS else ''}</p>
 <h2>Live in hail country?</h2>
 <p>Hail damage often isn't visible from the ground, and most policies have a deadline for claims. See <a href="/hail-damage-roof/">how to spot hail damage</a>, <a href="/impact-resistant-shingles/">impact-resistant shingles</a> and <a href="/roof-insurance-claim/">filing a roof claim</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
 <p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
@@ -1238,7 +1243,121 @@ def hail_rank_page():
     return HAIL_PATH, page(HAIL_PATH, f"Hail Risk by City: Most Severe Hail Reports {HAIL['first']}-{HAIL['last']} | {BRAND}",
                            f"Which U.S. cities get the most hail? Ten years of NOAA severe hail reports ranked for {len(keyed)} cities and every state.", body + faq_block(fq, "Hail questions"), sch, [("Hail risk by city", HAIL_PATH)])
 
-LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS] + ([hail_rank_page()] if HAIL else [])
+# ------------------------------------------------------------------ housing age and values (tools/census.json, made by tools/censusstats.py in Actions)
+_CP = os.path.join(ROOT, "tools", "census.json")
+CENSUS = json.load(open(_CP)) if os.path.exists(_CP) else None
+HOME_AGE_PATH = "/home-age-by-city/"
+NOW_YEAR = int((os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat())[:4])
+
+def census_for(c, st):
+    return CENSUS["cities"].get(_hk(c, st)) if CENSUS else None
+
+def _ord(n): return {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth"}.get(n, f"{n}th")
+
+def roof_round(yb):
+    """Which roof the median home is likely on, assuming an asphalt shingle roof lasts about 25 years."""
+    age = NOW_YEAR - yb
+    return age, (age // 25) + 1
+
+def housing_html(c, st, avg):
+    d = census_for(c, st)
+    if not d: return ""
+    nat = CENSUS["nat_yb"]; yb = d["yb"]; age, rnd = roof_round(yb)
+    cmp = (f"older than the U.S. median of {nat}" if yb <= nat - 5 else f"newer than the U.S. median of {nat}" if yb >= nat + 5 else f"close to the U.S. median of {nat}")
+    if age < 18:
+        life = f"That makes the typical home about {age} years old, so most {c} homes still have their first roof, and the oldest of those are getting close to their first replacement."
+    elif age < 30:
+        life = (f"That makes the typical home about {age} years old. Asphalt shingle roofs usually last roughly 20 to 25 years (15 to 30 depending on climate and care), "
+                f"so many {c} homes are still on their <b>first roof</b>, and it is at or near the end of its life.")
+    else:
+        life = (f"That makes the typical home about {age} years old. Asphalt shingle roofs usually last roughly 20 to 25 years (15 to 30 depending on climate and care), "
+                f"so the median {c} home is likely on its <b>{_ord(rnd)} roof</b> by now.")
+    p1 = (f"The median home in {c} was built in <b>{yb}</b>, {cmp}. {life} About <b>{d['pre2000']}%</b> of homes here were built before 2000, "
+          f"so they are 25 or more years old: any still on an original shingle roof is past due for an inspection.")
+    extra = []
+    if d["pre1940"] >= 15:
+        extra.append(f"About {d['pre1940']}% of {c}'s homes date from before 1940. Older houses often have board decking, several layers of old shingles, or slate and tile that needs a specialist, so ask for a tear-off quote that prices decking repairs per sheet.")
+    elif d["pre1980"] >= 50:
+        extra.append(f"About {d['pre1980']}% of homes here were built before 1980. Many of those have undersized attic ventilation, so a re-roof is a good time to fix it, which helps the new shingles last longer.")
+    if d["since2010"] >= 25:
+        extra.append(f"About {d['since2010']}% of {c}'s homes were built in 2010 or later. Newer subdivisions often have builder-grade shingles, so have them checked after a hailstorm even if the roof is young; insurance claims have deadlines.")
+    money = []
+    if d.get("val"):
+        pct = round(100 * avg / d["val"], 1)
+        money.append(f"The median owner-occupied home in {c} is worth about <b>${d['val']:,}</b>, so a typical roof replacement here (about ${avg:,}) costs roughly {pct}% of a home's value.")
+    own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
+    money.append(f"{c} has about {d['hu']:,} homes and apartments.{own}")
+    return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
+            f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census place "{html.escape(d["place"])}". '
+            f'Roof age is our estimate from the median year built. <a href="{HOME_AGE_PATH}">Compare cities &rarr;</a></p>')
+
+def housing_faq(c, st):
+    d = census_for(c, st)
+    if not d: return None
+    age, rnd = roof_round(d["yb"])
+    tail = (f"Asphalt shingle roofs usually last roughly 20 to 25 years, so the typical {c} home is likely on its {_ord(rnd)} roof, and any older home still on its original roof is due for an inspection."
+            if age >= 30 else f"Asphalt shingle roofs usually last roughly 20 to 25 years, so many {c} homes are still on a first roof that is at or near the end of its life." if age >= 18 else f"Most {c} homes still have their first roof, and the oldest are getting close to their first replacement.")
+    return (f"How old are homes in {c}, and are their roofs due?",
+            f"The median home in {c} was built in {d['yb']} and about {d['pre2000']}% were built before 2000 (U.S. Census ACS {CENSUS['acs']}). {tail}")
+
+def home_age_page():
+    keyed = [(r, CENSUS["cities"][_hk(r["n"], r["st"])]) for r in RECS if _hk(r["n"], r["st"]) in CENSUS["cities"]]
+    acs = CENSUS["acs"]; nat = CENSUS["nat_yb"]
+    old = sorted(keyed, key=lambda x: (x[1]["yb"], -x[1]["pre1940"]))[:50]
+    new = sorted(keyed, key=lambda x: (-x[1]["yb"], -x[1]["since2010"]))[:50]
+    due = sorted(keyed, key=lambda x: (-x[1]["pre2000"], x[1]["yb"]))[:50]
+    def row(i, r, d): return (f'<tr><td>{i}</td><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["yb"]}</td>'
+                              f'<td>{d["pre2000"]}%</td><td>{"$" + format(d["val"], ",") if d.get("val") else "&ndash;"}</td></tr>')
+    th = '<thead><tr><th>#</th><th>City</th><th>Median year built</th><th>Built before 2000</th><th>Median home value</th></tr></thead>'
+    orow = "".join(row(i, r, d) for i, (r, d) in enumerate(old, 1))
+    nrow = "".join(row(i, r, d) for i, (r, d) in enumerate(new, 1))
+    drow = "".join(row(i, r, d) for i, (r, d) in enumerate(due, 1))
+    per = []
+    for st in sorted(STATES, key=lambda k: STATES[k][0]):
+        lst = [(r, d) for r, d in keyed if r["st"] == st]
+        if not lst: continue
+        r, d = min(lst, key=lambda x: x[1]["yb"])
+        per.append(f'<tr><td><a href="{state_path(st)}">{STATES[st][0]}</a></td><td><a href="{city_path(r["n"], st)}">{r["n"]}</a></td><td>{d["yb"]}</td><td>{len(lst)}</td></tr>')
+    (r1, d1), (rn, dn) = old[0], new[0]
+    quick = (f"Of the {len(keyed)} U.S. cities we cover, {r1['n']}, {r1['st']} has the oldest housing, with a median home built in {d1['yb']}, and {rn['n']}, {rn['st']} the newest ({dn['yb']}). "
+             f"The U.S. median home was built in {nat}. Asphalt shingle roofs usually last about 20 to 25 years, so in cities with older housing most homes are on their second or third roof. Source: U.S. Census Bureau ACS {acs}.")
+    body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Data</p><h1>Home age by city: where roofs are due for replacement</h1><p class="sub">How old are the homes in your city, and how many roofs have they been through? Census data for {len(keyed)} U.S. cities, ranked.</p></div></section>
+<div class="wrap narrow prose">
+<div class="callout quick"><b>Quick answer:</b> {quick}</div>
+<h2>50 cities with the oldest homes</h2>
+<p>Ranked by median year built of all housing units. Older housing means more homes on a second or third roof, more old decking and more layers to tear off.</p>
+<table>{th}<tbody>{orow}</tbody></table>
+<h2>50 cities where the most homes are 25+ years old</h2>
+<p>Share of housing units built before 2000. A home this old that still has its original asphalt shingle roof is past due for an inspection.</p>
+<table>{th}<tbody>{drow}</tbody></table>
+<h2>50 cities with the newest homes</h2>
+<p>Newer cities have mostly first roofs, often builder-grade shingles. In hail country, those still need checking after big storms.</p>
+<table>{th}<tbody>{nrow}</tbody></table>
+<h2>City with the oldest homes in each state</h2>
+<table><thead><tr><th>State</th><th>Oldest-housing city</th><th>Median year built</th><th>Cities covered</th></tr></thead><tbody>{"".join(per)}</tbody></table>
+<h2>How to read these numbers</h2>
+<ul><li><b>Median year built</b> is the year half of a city's homes and apartments were built before and half after (Census table B25035).</li>
+<li><b>Built before 2000</b> comes from homes by year built (B25034). Median home value is for owner-occupied homes (B25077).</li>
+<li><b>Roof age is an estimate.</b> We assume an asphalt shingle roof lasts about 25 years; climate, ventilation, material and storms move that a lot.</li>
+<li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place.</li></ul>
+<h2>Use this data</h2>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
+<h2>Is your roof due?</h2>
+<p>Check our <a href="/how-long-does-a-roof-last/">roof lifespan guide</a>, <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-cost-calculator/">roof cost calculator</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
+<p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
+<div class="wrap narrow inform">{form("Get a free roof inspection", "a", "home")}</div>"""
+    fq = [("Which U.S. city has the oldest homes?", f"Among the {len(keyed)} cities we track, {r1['n']}, {r1['st']} has the oldest housing: its median home was built in {d1['yb']} (U.S. Census ACS {acs})."),
+          ("How old is the average American home?", f"The median U.S. home was built in {nat}, according to the Census Bureau's American Community Survey ({acs}), so it is about {NOW_YEAR - nat} years old."),
+          ("How many roofs has an older home had?", "Asphalt shingle roofs usually last roughly 20 to 25 years, so a home built 50 years ago is typically on its second or third roof. Metal, tile and slate last much longer.")]
+    sch = [{"@type": "Dataset", "name": f"Median year built and home age by U.S. city ({acs})",
+            "description": f"Median year built, share of homes built before 2000 and median home value for {len(keyed)} U.S. cities, from U.S. Census Bureau ACS 5-year estimates, with estimated roof replacement cycles.",
+            "url": SITE + HOME_AGE_PATH, "creator": {"@id": SITE + "/#org"}, "isBasedOn": "https://www.census.gov/programs-surveys/acs",
+            "temporalCoverage": acs.replace("-", "/"), "spatialCoverage": "United States", "license": "https://creativecommons.org/licenses/by/4.0/"},
+           faq_schema(fq)]
+    return HOME_AGE_PATH, page(HOME_AGE_PATH, f"Home Age by City: Oldest Homes and Roofs Due ({acs}) | {BRAND}",
+                               f"How old are homes in your city? Census median year built, homes 25+ years old and home values for {len(keyed)} U.S. cities, ranked.", body + faq_block(fq, "Home age questions"), sch, [("Home age by city", HOME_AGE_PATH)])
+
+LOC = [hub_page()] + [state_page(st) for st in STATES] + [city_page(r) for r in RECS] + ([storms_index()] if STORMS else []) + [storm_page(e) for e in STORMS] + ([hail_rank_page()] if HAIL else []) + ([home_age_page()] if CENSUS else [])
 
 def quick_answers():
     """Each guide's 'Quick answer' box as one citable line, so AI assistants can quote a sourced answer with its URL."""
