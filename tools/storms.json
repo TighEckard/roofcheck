@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-05",
+  "n": "Edmond",
+  "st": "OK",
+  "hail_max": 3.5,
+  "hail_n": 3,
+  "wind_max": 0,
+  "wind_n": 0,
+  "places": [
+   "4 Ne The Village (Oklahoma County)",
+   "The Village (Oklahoma County)",
+   "Arcadia (Oklahoma County)"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "n": "Broken Arrow",
+  "st": "OK",
+  "hail_max": 1.75,
+  "hail_n": 1,
+  "wind_max": 0,
+  "wind_n": 0,
+  "places": [
+   "3 Nw Coweta (Wagoner County)"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "n": "Springfield",
+  "st": "MO",
+  "hail_max": 1.75,
+  "hail_n": 3,
+  "wind_max": 0,
+  "wind_n": 1,
+  "places": [
+   "4 S Turners (Greene County)",
+   "Fremont Hills (Christian County)",
+   "2 Ne Fremont Hills (Christian County)"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "n": "Tustin",
   "st": "CA",
