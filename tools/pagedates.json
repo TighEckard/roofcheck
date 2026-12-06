@@ -685,8 +685,8 @@
 "pub": "2026-12-02"
 },
 "/four-point-inspection/": {
-"h": "d549d30ef998abb9",
-"mod": "2026-12-02",
+"h": "2319f6b9a6780387",
+"mod": "2026-12-06",
 "pub": "2026-12-02"
 },
 "/free-roof-inspection/": {
@@ -730,8 +730,8 @@
 "pub": "2026-12-02"
 },
 "/guides/": {
-"h": "b24df9e94e3ec183",
-"mod": "2026-12-02",
+"h": "53bac2e2c27eee44",
+"mod": "2026-12-06",
 "pub": "2026-11-26"
 },
 "/gutter-replacement/": {
@@ -860,8 +860,8 @@
 "pub": "2026-12-02"
 },
 "/new-roof-home-value/": {
-"h": "1f714ef0401b5c2c",
-"mod": "2026-12-02",
+"h": "6292291f65a0b022",
+"mod": "2026-12-06",
 "pub": "2026-12-02"
 },
 "/new-roof-tax-deduction/": {
@@ -883,6 +883,11 @@
 "h": "c035b3ff3599fda0",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
+},
+"/partners/": {
+"h": "03ecc1847cd20be4",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
 },
 "/pipe-boot-leak/": {
 "h": "6bebbb9e3d30ce97",
@@ -964,6 +969,11 @@
 "mod": "2026-12-02",
 "pub": "2026-11-26"
 },
+"/roof-certification/": {
+"h": "5bb7d8ff1c45d6fe",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
+},
 "/roof-claim-denied/": {
 "h": "ad47703346b82ffd",
 "mod": "2026-12-02",
@@ -1000,8 +1010,8 @@
 "pub": "2026-11-26"
 },
 "/roof-inspection-before-buying/": {
-"h": "d4bfb485da83908c",
-"mod": "2026-12-02",
+"h": "7c932a7a57d93dbb",
+"mod": "2026-12-06",
 "pub": "2026-12-02"
 },
 "/roof-inspection/": {
@@ -1058,6 +1068,11 @@
 "h": "c9014c15bd0c009c",
 "mod": "2026-12-02",
 "pub": "2026-12-02"
+},
+"/roof-problems-home-inspection/": {
+"h": "087838c7abb785d8",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
 },
 "/roof-repair-assistance/": {
 "h": "9907b80d9f4c0312",
@@ -8500,8 +8515,8 @@
 "pub": "2026-12-02"
 },
 "/selling-house-old-roof/": {
-"h": "ea8674ce28cbd76b",
-"mod": "2026-12-02",
+"h": "703520f1c93e6940",
+"mod": "2026-12-06",
 "pub": "2026-12-02"
 },
 "/shingle-blisters/": {
