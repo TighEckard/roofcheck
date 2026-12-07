@@ -913,7 +913,7 @@ def city_page(r):
     weather_a = f"Around {c}, the most common causes of roof damage are " + "; ".join(x[0].lower() + x[1:] for x in rl[:3]) + "."
     when_a = citygen.season(r)
     lic1 = STATE_LICENSE[st].split(". ")[0].rstrip(".") + "."
-    m = state_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"
+    m = state_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"; cm = com_money(STATE_NOTES[st]["rpp"])
     mshort = [citygen.MAT_SHORT[f] for f in r["flags"] if f in citygen.MAT_SHORT][:2]
     quick = (f"The main roof risks in {c} are {risk_phrase}"
              + (f", so roofers here often suggest {', as well as '.join(mshort)}." if mshort else ".")
@@ -925,6 +925,7 @@ def city_page(r):
      (f"Is a roof inspection in {c} free?", f"Yes. Roof inspections requested through Bedrock Roof are free and come with no obligation. Pick \"Inspection\" on the form and an independent roofer or roof inspection company serving {c} will check the shingles or membrane, flashing, gutters and attic, then give you a written summary and a quote if anything needs work."),
      (f"Can I get emergency roof repair in {c}?", f"Yes, emergency roof repair and tarping requests in {c} go to a local roofer right away. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
      (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM rubber, TPO, PVC and modified bitumen roofs, commercial roof repair and inspections, roof coatings and full commercial roof replacement or new installation."),
+     (f"How much does a commercial roof cost in {c}?", f"A commercial TPO, EPDM or PVC roof in {c} costs roughly ${cm['tlo']:.2f} to ${cm['thi']:.2f} per square foot with tear-off and insulation, or about ${cm['rlo']:.2f} to ${cm['rhi']:.2f} as a recover, so a 10,000-square-foot roof is about ${cm['b_lo']:,} to ${cm['b_hi']:,}. That's 2026 national single-ply averages adjusted for {sname} prices. Building owners and managers can request a free commercial roof inspection and quote."),
      (f"Can a roofer in {c} help with my roof insurance claim?", f"Many can. A roofer serving {c} can document storm damage with photos and a written estimate for your insurer and may meet the adjuster. Coverage is your insurer's decision, and you should never sign over your claim."),
      (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
  (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
@@ -953,6 +954,7 @@ def city_page(r):
 <h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]} Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
 {services_html(r, c, cty)}
 <h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
+{com_cost_html(c, sname, lvl, cm)}
 <h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
 <h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
@@ -989,6 +991,21 @@ def state_money(rpp):
     f = rpp / 100
     return dict(avg=int(round(9500 * f / 500) * 500), lo=int(round(5800 * f / 100) * 100), hi=int(round(46000 * f / 1000) * 1000),
                 rep=int(round(1155 * f / 50) * 50), rlo=int(round(393 * f / 10) * 10), rhi=int(round(1934 * f / 10) * 10))
+
+def com_money(rpp):
+    """Commercial single-ply (TPO/EPDM/PVC) $/sq ft, Roof Observations 2026 national averages, scaled by state price level."""
+    f = rpp / 100; r = lambda x: round(x * f * 20) / 20
+    d = dict(tlo=r(9.40), thi=r(15.40), rlo=r(4.15), rhi=r(6.45))
+    d["b_lo"] = int(round(d["tlo"] * 10000 / 1000) * 1000); d["b_hi"] = int(round(d["thi"] * 10000 / 1000) * 1000)
+    return d
+
+def com_cost_html(c, sname, lvl, cm):
+    return (f'<h3>Commercial roof cost in {c}</h3><p>A commercial single-ply roof (TPO, EPDM or PVC) in {c} runs roughly '
+            f'<b>${cm["tlo"]:.2f} to ${cm["thi"]:.2f} per square foot</b> with tear-off and new code insulation, or about ${cm["rlo"]:.2f} to ${cm["rhi"]:.2f} '
+            f'per square foot as a recover over a sound existing roof. For a 10,000-square-foot building that is about ${cm["b_lo"]:,} to ${cm["b_hi"]:,} for a full replacement. '
+            f'These are 2026 national averages from <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations</a> '
+            f'adjusted for {sname}\'s price level ({lvl}); TPO usually lands at the low end and PVC at the high end, and a roof coating often costs less. '
+            f'A free commercial roof inspection gives you a real number for your building.</p>')
 
 def price_level(rpp):
     if rpp >= 106: return "well above the national average"
@@ -1303,7 +1320,7 @@ def housing_html(c, st, avg):
     own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
     money.append(f"{c} has about {d['hu']:,} homes and apartments.{own}")
     return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
-            f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census place "{html.escape(d["place"])}". '
+            f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census {d.get("kind", "place")} "{html.escape(d["place"])}". '
             f'Roof age is our estimate from the median year built. <a href="{HOME_AGE_PATH}">Compare cities &rarr;</a></p>')
 
 def housing_faq(c, st):
@@ -1354,7 +1371,7 @@ def home_age_page():
 <ul><li><b>Median year built</b> is the year half of a city's homes and apartments were built before and half after (Census table B25035).</li>
 <li><b>Built before 2000</b> comes from homes by year built (B25034). Median home value is for owner-occupied homes (B25077).</li>
 <li><b>Roof age is an estimate.</b> We assume an asphalt shingle roof lasts about 25 years; climate, ventilation, material and storms move that a lot.</li>
-<li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place.</li></ul>
+<li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place (or, for townships and consolidated city-counties, its Census town, township or county).</li></ul>
 <h2>Use this data</h2>
 <p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
 <h2>Is your roof due?</h2>
