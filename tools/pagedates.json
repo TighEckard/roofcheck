@@ -740,8 +740,8 @@
 "pub": "2026-12-02"
 },
 "/hail-damage-roof/": {
-"h": "d7e215cdc50baea8",
-"mod": "2026-12-02",
+"h": "8307d1fcf4bc9d90",
+"mod": "2026-12-07",
 "pub": "2026-11-26"
 },
 "/hail-risk-by-city/": {
@@ -1090,8 +1090,8 @@
 "pub": "2026-11-26"
 },
 "/roof-repair-or-replace/": {
-"h": "83cf6d3f59b4497d",
-"mod": "2026-12-02",
+"h": "bf42905f04bf60ef",
+"mod": "2026-12-07",
 "pub": "2026-11-26"
 },
 "/roof-replacement-cost/": {
