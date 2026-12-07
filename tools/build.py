@@ -349,20 +349,60 @@ choose = article("/choosing-a-roofer/", "How to Choose a Roofer: Checklist and R
 <p>Roofers we connect you with are independent businesses. We encourage you to run every one through this checklist.</p>""",
  "Choosing a roofer", P["crew3"], choose_faq)
 
+def _storm_hub_data():
+    """State table (NOAA SPC 10-year reports) and the newest local storm reports for /storm-damage/."""
+    hp = os.path.join(ROOT, "tools", "hailstats.json"); sp = os.path.join(ROOT, "tools", "storms.json")
+    hd = json.load(open(hp)) if os.path.exists(hp) else None
+    sd = json.load(open(sp)) if os.path.exists(sp) else []
+    tbl = ""
+    if hd and hd.get("states"):
+        sts = [(k, v) for k, v in hd["states"].items() if k in STATES]
+        top = sorted(sts, key=lambda kv: -(kv[1]["h1"] + kv[1]["w"]))[:12]
+        rows = "".join(f'<tr><td><a href="/roofers/{slug(STATES[k][0])}/">{STATES[k][0]}</a></td><td>{v["h1"]:,}</td><td>{v["h2"]:,}</td><td>{v["w"]:,}</td></tr>' for k, v in top)
+        tbl = (f'<h2 id="by-state">Which states get the most roof-damaging storms?</h2>'
+               f'<p>These are the states with the most severe hail and damaging wind reports in the NOAA Storm Prediction Center database from {hd["first"]} to {hd["last"]}. Severe hail means hail 1 inch or larger, about the size a roofer starts to check shingles for bruising. Damaging wind means gusts of 58 mph or more, where shingles start to lift and tear. Reports come from storm spotters and the public, so busier areas report more.</p>'
+               f'<table><thead><tr><th>State</th><th>Severe hail reports (1 in.+)</th><th>Large hail (2 in.+)</th><th>Damaging wind reports</th></tr></thead><tbody>{rows}</tbody></table>'
+               f'<p>Source: <a href="https://www.spc.noaa.gov/wcm/#data" rel="nofollow">NOAA Storm Prediction Center severe weather database</a>. For your own city, see <a href="{"/hail-risk-by-city/"}">hail risk by city</a> or find your city on the <a href="/roofers/">roofers by state</a> page, where each city page shows its 10-year hail and wind history.</p>')
+    rec = ""
+    if sd:
+        lis = []
+        for e in sd[:6]:
+            kind = []
+            if e.get("hail_max"): kind.append(f'{e["hail_max"]:g} in. hail')
+            if e.get("wind_max"): kind.append(f'{e["wind_max"]} mph wind')
+            lis.append(f'<li><a href="/storms/{e["date"]}-{slug(e["n"])}-{e["st"].lower()}/">{e["n"]}, {e["st"]} ({e["date"]})</a>: {" and ".join(kind) or "severe weather"} reported nearby</li>')
+        rec = f'<h2 id="recent">Recent storm reports near U.S. cities</h2><p>We publish a roof damage checklist for cities where the National Weather Service received severe hail or wind reports in the last few days:</p><ul>{"".join(lis)}</ul><p>See all <a href="/storms/">recent hail and wind storm reports</a>.</p>'
+    return tbl, rec
+
+_STORM_TBL, _STORM_REC = _storm_hub_data()
 storm_faq = [
  ("Will insurance cover storm damage to my roof?", "It may, if your policy covers the type of damage (for example wind or hail) and the damage came from a covered event rather than age or wear. Your insurer decides. Read your policy and talk to your agent."),
- ("How soon should I file a claim?", "Report damage to your insurer promptly. Many policies set deadlines for reporting, so check yours."),
+ ("How soon should I file a storm damage claim?", "Report damage to your insurer promptly. Many policies and some state laws set deadlines for reporting roof damage, often measured in months, so check your policy rather than waiting for the next storm."),
+ ("How much does storm damage roof repair cost?", "Small repairs like replacing a few blown-off shingles or a flashing section often cost a few hundred dollars. Most roof repairs in the U.S. run about $400 to $1,900. Widespread hail or wind damage can mean a full replacement, which typically costs several thousand dollars, and insurance may pay for much of it if the claim is approved, minus your deductible."),
+ ("How do I know if my roof has storm damage?", "From the ground, look for missing or lifted shingles, shingle pieces or granules in the yard and gutters, dents in gutters, vents and window screens, and new ceiling stains inside. Hail bruising is often invisible from the ground, so a roofer's inspection is the reliable way to know."),
+ ("Can I wait to fix storm damage until spring?", "A small, dry problem can sometimes wait, but an opening that lets water in should be tarped right away. Many policies expect you to prevent further damage, and water can rot decking and insulation in weeks."),
  ("Should I sign with the first roofer who knocks?", "Take your time. Get a written estimate, check the license and insurance, and get more than one opinion before signing."),
 ]
-storm = article("/storm-damage/", "Roof Storm Damage: What to Do Next | Bedrock Roof", "What to do after storm damage to your roof",
- "Step-by-step guide for homeowners after hail, wind or hurricane damage: safety, photos, temporary repairs, insurance and avoiding storm chasers.",
- "Hail, high wind or a hurricane can damage a roof in minutes. Here's what to do in the hours and days after, in the right order.",
- """<h2>1. Stay safe</h2><p>Don't climb on a wet or damaged roof. Watch for downed power lines, and if water is coming through a ceiling near lights or outlets, turn off power to that area if it's safe to do so.</p>
+storm = article("/storm-damage/", "Storm Damage Roof Repair: What to Do, Signs & Insurance | Bedrock Roof", "Storm damage to your roof: what to do next",
+ "Roof damaged by hail, wind or a hurricane? What to do first, how to spot storm damage, typical repair costs, insurance tips, and which states get the most storms.",
+ "Hail, high wind or a hurricane can damage a roof in minutes. Here's what to do in the hours and days after, how to tell what kind of damage you have, and what repairs usually cost.",
+ """<div class="callout quick"><b>Quick answer:</b> After a storm, stay off the roof, photograph the damage from the ground, cover any opening that lets water in, and report the damage to your insurer promptly. Then get a written inspection from a licensed local roofer before signing anything. Most storm repairs cost a few hundred to about $1,900; widespread hail or wind damage can mean a full replacement that insurance may help pay for.</div>
+<h2>1. Stay safe</h2><p>Don't climb on a wet or damaged roof. Watch for downed power lines, and if water is coming through a ceiling near lights or outlets, turn off power to that area if it's safe to do so.</p>
 <h2>2. Document everything</h2><p>Take dated photos and video of the roof from the ground, damaged shingles in the yard, gutters, siding, windows and any leaks or stains inside. Keep receipts for anything you spend.</p>
-<h2>3. Prevent more damage</h2><p>Your policy may require you to take reasonable steps to prevent further damage, like a tarp over a hole. Put buckets under drips and move belongings. Keep receipts for temporary repairs.</p>
-<h2>4. Call your insurance company</h2><p>Report the damage and ask about your deductible (some policies have separate wind or hurricane deductibles), what's covered and the next steps. An adjuster may inspect.</p>
-<h2>5. Get a roofer's inspection</h2><p>A roofer can inspect, document damage with photos and give you a written estimate to share with your insurer. Only your insurance company can decide whether a claim is approved.</p>
-<h2>6. Watch out for storm chasers</h2><p>After big storms, out-of-town crews often go door to door. Check the license and local address, never pay large sums up front, and don't sign anything under pressure. See our <a href="/choosing-a-roofer/">roofer checklist</a>.</p>""",
+<h2>3. Prevent more damage</h2><p>Your policy may require you to take reasonable steps to prevent further damage, like a tarp over a hole. Put buckets under drips and move belongings. Keep receipts for temporary repairs. See <a href="/emergency-roof-tarp/">emergency roof tarping</a> and <a href="/emergency-roof-repair/">emergency roof repair</a>.</p>
+<h2>4. Call your insurance company</h2><p>Report the damage and ask about your deductible (some policies have separate wind or hurricane deductibles), what's covered and the next steps. An adjuster may inspect. Our <a href="/roof-insurance-claim/">roof insurance claim guide</a> walks through each step, and the <a href="/roof-insurance-claim-checker/">insurance claim checker</a> helps you judge whether a claim is worth filing.</p>
+<h2>5. Get a roofer's inspection</h2><p>A roofer can inspect, document damage with photos and give you a written estimate to share with your insurer. Only your insurance company can decide whether a claim is approved. A <a href="/free-roof-inspection/">free roof inspection</a> is the easiest way to find out what the storm did.</p>
+<h2>6. Watch out for storm chasers</h2><p>After big storms, out-of-town crews often go door to door. Check the license and local address, never pay large sums up front, and don't sign anything under pressure. See our <a href="/choosing-a-roofer/">roofer checklist</a> and <a href="/roofing-scams/">common roofing scams</a>.</p>
+<h2 id="signs">Signs of storm damage by type of storm</h2>
+<h3>Hail damage</h3><p>Hail knocks granules off shingles and bruises the mat underneath, which shortens the roof's life even when nothing leaks yet. Look for dents in gutters, downspouts, vents and AC fins, and granules collecting at downspouts. Read more about <a href="/hail-damage-roof/">hail damage to roofs</a>.</p>
+<h3>Wind damage</h3><p>Wind lifts shingles and breaks their seal strips, so damage shows up as missing tabs, creased shingles, torn ridge caps and loose flashing, most often along edges, corners and ridges. See <a href="/wind-damage-roof/">wind damage to roofs</a>.</p>
+<h3>Hurricanes and tropical storms</h3><p>Hurricanes combine sustained wind, flying debris and wind-driven rain. Even a roof that looks intact can let water in through lifted flashing or failed underlayment. See the <a href="/best-roof-for-hurricanes/">best roofs for hurricanes</a>.</p>
+<h3>Ice storms and heavy snow</h3><p>Ice adds weight and causes ice dams that push water under shingles at the eaves. Watch for sagging, icicles at the eaves and new stains on ceilings near outside walls. See <a href="/ice-storm-roof-damage/">ice storm roof damage</a>.</p>
+<h3>Fallen trees and branches</h3><p>Impact from limbs can crack decking and rafters, not just shingles. If a tree hit the roof, stay out of the rooms below until someone checks the structure.</p>
+<h2 id="cost">How much does storm damage roof repair cost?</h2><p>Most roof repairs in the U.S. cost about $400 to $1,900, with an average near $1,150, according to Angi. Replacing a handful of blown-off shingles or a flashing section is usually at the low end. A large hail or wind claim often becomes a full replacement, which typically costs about $5,900 to $12,900 for an average home before insurance. Emergency tarping is usually extra but is often covered as part of an approved claim. See <a href="/roof-repair-cost/">roof repair cost</a> and <a href="/roof-replacement-cost/">roof replacement cost</a>, or estimate your own roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2 id="claim-tips">If your insurer denies or underpays the claim</h2><p>Ask for the adjuster's report in writing and compare it line by line with your roofer's estimate. You can ask for a re-inspection with your roofer present, file a written appeal, or hire a licensed public adjuster. Read <a href="/roof-claim-denied/">what to do if your roof claim is denied</a> and <a href="/public-adjuster-roof-claim/">when a public adjuster helps</a>.</p>
+<h2 id="commercial">Storm damage on a commercial or flat roof</h2><p>On flat roofs, hail can puncture or crack membranes and wind can peel back edges and flashing. Check the roof after every major storm, clear drains, and document damage before temporary repairs. See <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
+""" + _STORM_TBL + _STORM_REC,
  "Storm damage", P["roofsky"], storm_faq)
 
 rr_faq = [
