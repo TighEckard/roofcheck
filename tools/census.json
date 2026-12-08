@@ -337,6 +337,19 @@
 "val": 484900,
 "yb": 1975
 },
+"amherst|NY": {
+"geo": "3602902000",
+"hu": 55811,
+"kind": "county subdivision",
+"own": 70,
+"place": "Amherst town",
+"pre1940": 8,
+"pre1980": 66,
+"pre2000": 86,
+"since2010": 7,
+"val": 311600,
+"yb": 1971
+},
 "anaheim|CA": {
 "geo": "0602000",
 "hu": 110705,
@@ -1081,6 +1094,19 @@
 "val": 141300,
 "yb": 1962
 },
+"belleville|NJ": {
+"geo": "3401304695",
+"hu": 15104,
+"kind": "county subdivision",
+"own": 56,
+"place": "Belleville township",
+"pre1940": 32,
+"pre1980": 83,
+"pre2000": 92,
+"since2010": 4,
+"val": 421000,
+"yb": 1951
+},
 "bellevue|NE": {
 "geo": "3103950",
 "hu": 26560,
@@ -1285,6 +1311,19 @@
 "val": 650300,
 "yb": 1956
 },
+"billerica|MA": {
+"geo": "2501705805",
+"hu": 15632,
+"kind": "county subdivision",
+"own": 79,
+"place": "Billerica town",
+"pre1940": 10,
+"pre1980": 62,
+"pre2000": 80,
+"since2010": 9,
+"val": 612000,
+"yb": 1973
+},
 "billings|MT": {
 "geo": "3006550",
 "hu": 54346,
@@ -1369,6 +1408,19 @@
 "val": 352400,
 "yb": 1996
 },
+"bloomfield|NJ": {
+"geo": "3401306260",
+"hu": 21789,
+"kind": "county subdivision",
+"own": 51,
+"place": "Bloomfield township",
+"pre1940": 38,
+"pre1980": 80,
+"pre2000": 89,
+"since2010": 9,
+"val": 470800,
+"yb": 1950
+},
 "bloomington|IL": {
 "geo": "1706613",
 "hu": 37162,
@@ -1416,6 +1468,19 @@
 "since2010": 11,
 "val": 263100,
 "yb": 1986
+},
+"boardman|OH": {
+"geo": "3909907468",
+"hu": 19210,
+"kind": "county subdivision",
+"own": 71,
+"place": "Boardman township",
+"pre1940": 7,
+"pre1980": 77,
+"pre2000": 95,
+"since2010": 1,
+"val": 172100,
+"yb": 1968
 },
 "boca-raton|FL": {
 "geo": "1207300",
@@ -1801,6 +1866,19 @@
 "val": 336200,
 "yb": 1980
 },
+"brooklyn|NY": {
+"geo": "36047",
+"hu": 1100772,
+"kind": "county",
+"own": 29,
+"place": "Kings County, NY",
+"pre1940": 47,
+"pre1980": 80,
+"pre2000": 86,
+"since2010": 8,
+"val": 905000,
+"yb": 1944
+},
 "broomfield|CO": {
 "geo": "0809280",
 "hu": 33202,
@@ -2100,6 +2178,19 @@
 "since2010": 7,
 "val": 1617000,
 "yb": 1972
+},
+"canton|MI": {
+"geo": "2616313120",
+"hu": 38169,
+"kind": "county subdivision",
+"own": 77,
+"place": "Canton charter township",
+"pre1940": 1,
+"pre1980": 37,
+"pre2000": 71,
+"since2010": 11,
+"val": 372400,
+"yb": 1991
 },
 "canton|OH": {
 "geo": "3912000",
@@ -2593,6 +2684,19 @@
 "val": 185500,
 "yb": 1960
 },
+"chelmsford|MA": {
+"geo": "2501713135",
+"hu": 13942,
+"kind": "county subdivision",
+"own": 82,
+"place": "Chelmsford town",
+"pre1940": 15,
+"pre1980": 68,
+"pre2000": 87,
+"since2010": 6,
+"val": 593700,
+"yb": 1967
+},
 "chelsea|MA": {
 "geo": "2513205",
 "hu": 14165,
@@ -2892,6 +2996,19 @@
 "since2010": 3,
 "val": 461900,
 "yb": 1951
+},
+"clinton-township|MI": {
+"geo": "2609916520",
+"hu": 46737,
+"kind": "county subdivision",
+"own": 66,
+"place": "Clinton charter township",
+"pre1940": 2,
+"pre1980": 51,
+"pre2000": 84,
+"since2010": 7,
+"val": 225000,
+"yb": 1980
 },
 "clinton|MD": {
 "geo": "2417900",
@@ -3396,6 +3513,19 @@
 "since2010": 3,
 "val": 378600,
 "yb": 1988
+},
+"coventry|RI": {
+"geo": "4400318640",
+"hu": 15430,
+"kind": "county subdivision",
+"own": 82,
+"place": "Coventry town",
+"pre1940": 13,
+"pre1980": 61,
+"pre2000": 88,
+"since2010": 5,
+"val": 356200,
+"yb": 1973
 },
 "covina|CA": {
 "geo": "0616742",
@@ -4129,6 +4259,19 @@
 "val": 397100,
 "yb": 1988
 },
+"east-brunswick|NJ": {
+"geo": "3402319000",
+"hu": 17438,
+"kind": "county subdivision",
+"own": 80,
+"place": "East Brunswick township",
+"pre1940": 5,
+"pre1980": 57,
+"pre2000": 88,
+"since2010": 7,
+"val": 521900,
+"yb": 1975
+},
 "east-hartford|CT": {
 "geo": "0922700",
 "hu": 21528,
@@ -4296,6 +4439,19 @@
 "since2010": 31,
 "val": 189600,
 "yb": 2003
+},
+"edison|NJ": {
+"geo": "3402320230",
+"hu": 39225,
+"kind": "county subdivision",
+"own": 61,
+"place": "Edison township",
+"pre1940": 6,
+"pre1980": 56,
+"pre2000": 90,
+"since2010": 4,
+"val": 496900,
+"yb": 1975
 },
 "edmonds|WA": {
 "geo": "5320750",
@@ -4525,6 +4681,19 @@
 "val": 1646800,
 "yb": 1980
 },
+"enfield|CT": {
+"geo": "0911025990",
+"hu": 17178,
+"kind": "county subdivision",
+"own": 76,
+"place": "Enfield town",
+"pre1940": 13,
+"pre1980": 73,
+"pre2000": 96,
+"since2010": 2,
+"val": 252900,
+"yb": 1963
+},
 "englewood|CO": {
 "geo": "0824785",
 "hu": 17798,
@@ -4681,6 +4850,19 @@
 "val": 565300,
 "yb": 1981
 },
+"ewing|NJ": {
+"geo": "3402122185",
+"hu": 14908,
+"kind": "county subdivision",
+"own": 67,
+"place": "Ewing township",
+"pre1940": 12,
+"pre1980": 72,
+"pre2000": 84,
+"since2010": 9,
+"val": 294400,
+"yb": 1964
+},
 "fair-lawn|NJ": {
 "geo": "3422470",
 "hu": 12500,
@@ -4728,6 +4910,19 @@
 "since2010": 11,
 "val": 624300,
 "yb": 1986
+},
+"fairfield|CT": {
+"geo": "0912026620",
+"hu": 22537,
+"kind": "county subdivision",
+"own": 83,
+"place": "Fairfield town",
+"pre1940": 19,
+"pre1980": 74,
+"pre2000": 87,
+"since2010": 7,
+"val": 780500,
+"yb": 1960
 },
 "fairfield|OH": {
 "geo": "3925970",
@@ -5809,6 +6004,19 @@
 "val": 291000,
 "yb": 1987
 },
+"greenburgh|NY": {
+"geo": "3611930367",
+"hu": 38167,
+"kind": "county subdivision",
+"own": 74,
+"place": "Greenburgh town",
+"pre1940": 22,
+"pre1980": 76,
+"pre2000": 90,
+"since2010": 5,
+"val": 697100,
+"yb": 1959
+},
 "greenfield|WI": {
 "geo": "5531175",
 "hu": 17932,
@@ -5976,6 +6184,19 @@
 "since2010": 6,
 "val": 218800,
 "yb": 1978
+},
+"hamden|CT": {
+"geo": "0917035650",
+"hu": 25639,
+"kind": "county subdivision",
+"own": 62,
+"place": "Hamden town",
+"pre1940": 15,
+"pre1980": 68,
+"pre2000": 88,
+"since2010": 6,
+"val": 298200,
+"yb": 1964
 },
 "hamilton|OH": {
 "geo": "3933012",
@@ -6780,6 +7001,19 @@
 "since2010": 33,
 "val": 1191500,
 "yb": 2002
+},
+"irvington|NJ": {
+"geo": "3401334450",
+"hu": 25155,
+"kind": "county subdivision",
+"own": 30,
+"place": "Irvington township",
+"pre1940": 24,
+"pre1980": 80,
+"pre2000": 93,
+"since2010": 3,
+"val": 335600,
+"yb": 1960
 },
 "irving|TX": {
 "geo": "4837000",
@@ -8485,6 +8719,19 @@
 "val": 2000001,
 "yb": 1972
 },
+"louisville|KY": {
+"geo": "21111",
+"hu": 359710,
+"kind": "county",
+"own": 62,
+"place": "Jefferson County, KY",
+"pre1940": 14,
+"pre1980": 62,
+"pre2000": 80,
+"since2010": 9,
+"val": 248400,
+"yb": 1972
+},
 "loveland|CO": {
 "geo": "0846465",
 "hu": 35143,
@@ -8713,6 +8960,19 @@
 "val": 246700,
 "yb": 1983
 },
+"manhattan|NY": {
+"geo": "36061",
+"hu": 923472,
+"kind": "county",
+"own": 25,
+"place": "New York County, NY",
+"pre1940": 43,
+"pre1980": 78,
+"pre2000": 88,
+"since2010": 6,
+"val": 1090500,
+"yb": 1951
+},
 "manitowoc|WI": {
 "geo": "5548500",
 "hu": 16506,
@@ -8880,6 +9140,19 @@
 "since2010": 9,
 "val": 513100,
 "yb": 1974
+},
+"marlboro|NJ": {
+"geo": "3402544070",
+"hu": 14716,
+"kind": "county subdivision",
+"own": 93,
+"place": "Marlboro township",
+"pre1940": 2,
+"pre1980": 31,
+"pre2000": 79,
+"since2010": 5,
+"val": 701200,
+"yb": 1987
 },
 "marrero|LA": {
 "geo": "2248785",
@@ -9625,6 +9898,19 @@
 "val": 569100,
 "yb": 1969
 },
+"montclair|NJ": {
+"geo": "3401347500",
+"hu": 16521,
+"kind": "county subdivision",
+"own": 57,
+"place": "Montclair township",
+"pre1940": 59,
+"pre1980": 86,
+"pre2000": 91,
+"since2010": 5,
+"val": 906400,
+"yb": 1938
+},
 "montebello|CA": {
 "geo": "0648816",
 "hu": 20386,
@@ -9756,6 +10042,32 @@
 "since2010": 40,
 "val": 460100,
 "yb": 2006
+},
+"mount-laurel|NJ": {
+"geo": "3400549020",
+"hu": 20362,
+"kind": "county subdivision",
+"own": 77,
+"place": "Mount Laurel township",
+"pre1940": 1,
+"pre1980": 29,
+"pre2000": 81,
+"since2010": 8,
+"val": 357200,
+"yb": 1987
+},
+"mount-lebanon|PA": {
+"geo": "4200351696",
+"hu": 14640,
+"kind": "county subdivision",
+"own": 72,
+"place": "Mount Lebanon township",
+"pre1940": 31,
+"pre1980": 88,
+"pre2000": 96,
+"since2010": 2,
+"val": 378300,
+"yb": 1953
 },
 "mount-pleasant|SC": {
 "geo": "4548535",
@@ -9984,6 +10296,19 @@
 "since2010": 22,
 "val": 413600,
 "yb": 1987
+},
+"natick|MA": {
+"geo": "2501743895",
+"hu": 15777,
+"kind": "county subdivision",
+"own": 68,
+"place": "Natick town",
+"pre1940": 22,
+"pre1980": 61,
+"pre2000": 83,
+"since2010": 11,
+"val": 821000,
+"yb": 1968
 },
 "national-city|CA": {
 "geo": "0650398",
@@ -10345,6 +10670,19 @@
 "val": 213900,
 "yb": 1957
 },
+"north-bergen|NJ": {
+"geo": "3401752470",
+"hu": 24959,
+"kind": "county subdivision",
+"own": 42,
+"place": "North Bergen township",
+"pre1940": 29,
+"pre1980": 75,
+"pre2000": 89,
+"since2010": 6,
+"val": 473500,
+"yb": 1961
+},
 "north-bethesda|MD": {
 "geo": "2456337",
 "hu": 23335,
@@ -10476,6 +10814,19 @@
 "since2010": 27,
 "val": 362500,
 "yb": 2005
+},
+"north-providence|RI": {
+"geo": "4400751760",
+"hu": 15555,
+"kind": "county subdivision",
+"own": 64,
+"place": "North Providence town",
+"pre1940": 19,
+"pre1980": 66,
+"pre2000": 96,
+"since2010": 2,
+"val": 355900,
+"yb": 1970
 },
 "north-richland-hills|TX": {
 "geo": "4852356",
@@ -11449,6 +11800,19 @@
 "val": 439500,
 "yb": 1992
 },
+"pennsauken|NJ": {
+"geo": "3400757660",
+"hu": 13653,
+"kind": "county subdivision",
+"own": 74,
+"place": "Pennsauken township",
+"pre1940": 19,
+"pre1980": 81,
+"pre2000": 92,
+"since2010": 5,
+"val": 232900,
+"yb": 1958
+},
 "pensacola|FL": {
 "geo": "1255925",
 "hu": 28298,
@@ -11640,6 +12004,19 @@
 "since2010": 8,
 "val": 278900,
 "yb": 1978
+},
+"piscataway|NJ": {
+"geo": "3402359010",
+"hu": 18289,
+"kind": "county subdivision",
+"own": 64,
+"place": "Piscataway township",
+"pre1940": 5,
+"pre1980": 57,
+"pre2000": 83,
+"since2010": 9,
+"val": 449900,
+"yb": 1975
 },
 "pittsburgh|PA": {
 "geo": "4261000",
@@ -12133,6 +12510,19 @@
 "val": 635400,
 "yb": 2012
 },
+"queens|NY": {
+"geo": "36081",
+"hu": 910206,
+"kind": "county",
+"own": 45,
+"place": "Queens County, NY",
+"pre1940": 30,
+"pre1980": 83,
+"pre2000": 90,
+"since2010": 6,
+"val": 723800,
+"yb": 1953
+},
 "quincy|IL": {
 "geo": "1762367",
 "hu": 19139,
@@ -12276,6 +12666,19 @@
 "since2010": 5,
 "val": 382300,
 "yb": 1983
+},
+"redford|MI": {
+"geo": "2616367625",
+"hu": 19515,
+"kind": "county subdivision",
+"own": 79,
+"place": "Redford charter township",
+"pre1940": 6,
+"pre1980": 94,
+"pre2000": 97,
+"since2010": 2,
+"val": 155600,
+"yb": 1955
 },
 "redlands|CA": {
 "geo": "0659962",
@@ -13225,6 +13628,19 @@
 "val": 801800,
 "yb": 1976
 },
+"san-francisco|CA": {
+"geo": "06075",
+"hu": 414602,
+"kind": "county",
+"own": 38,
+"place": "San Francisco County, CA",
+"pre1940": 45,
+"pre1980": 76,
+"pre2000": 86,
+"since2010": 8,
+"val": 1394500,
+"yb": 1946
+},
 "san-gabriel|CA": {
 "geo": "0667042",
 "hu": 13818,
@@ -13765,6 +14181,19 @@
 "val": 174200,
 "yb": 1959
 },
+"shelby|MI": {
+"geo": "2609972820",
+"hu": 33882,
+"kind": "county subdivision",
+"own": 74,
+"place": "Shelby charter township",
+"pre1940": 1,
+"pre1980": 35,
+"pre2000": 73,
+"since2010": 11,
+"val": 354500,
+"yb": 1989
+},
 "shelton|CT": {
 "geo": "0968100",
 "hu": 16927,
@@ -13812,6 +14241,19 @@
 "since2010": 6,
 "val": 178900,
 "yb": 1973
+},
+"shrewsbury|MA": {
+"geo": "2502761800",
+"hu": 15393,
+"kind": "county subdivision",
+"own": 72,
+"place": "Shrewsbury town",
+"pre1940": 11,
+"pre1980": 51,
+"pre2000": 85,
+"since2010": 6,
+"val": 592300,
+"yb": 1979
 },
 "sicklerville|NJ": {
 "geo": "3467470",
@@ -14317,6 +14759,19 @@
 "val": 437800,
 "yb": 1971
 },
+"staten-island|NY": {
+"geo": "36085",
+"hu": 184621,
+"kind": "county",
+"own": 68,
+"place": "Richmond County, NY",
+"pre1940": 18,
+"pre1980": 60,
+"pre2000": 85,
+"since2010": 5,
+"val": 675500,
+"yb": 1974
+},
 "statesboro|GA": {
 "geo": "1373256",
 "hu": 14034,
@@ -14653,6 +15108,19 @@
 "val": 152600,
 "yb": 1963
 },
+"teaneck|NJ": {
+"geo": "3400372360",
+"hu": 14060,
+"kind": "county subdivision",
+"own": 78,
+"place": "Teaneck township",
+"pre1940": 33,
+"pre1980": 87,
+"pre2000": 94,
+"since2010": 4,
+"val": 546100,
+"yb": 1950
+},
 "temecula|CA": {
 "geo": "0678120",
 "hu": 37813,
@@ -14748,6 +15216,19 @@
 "since2010": 9,
 "val": 524800,
 "yb": 1996
+},
+"the-bronx|NY": {
+"geo": "36005",
+"hu": 559415,
+"kind": "county",
+"own": 20,
+"place": "Bronx County, NY",
+"pre1940": 33,
+"pre1980": 78,
+"pre2000": 87,
+"since2010": 7,
+"val": 529500,
+"yb": 1955
 },
 "the-colony|TX": {
 "geo": "4872530",
@@ -15601,6 +16082,19 @@
 "val": 208500,
 "yb": 1959
 },
+"waterford|MI": {
+"geo": "2612584240",
+"hu": 32111,
+"kind": "county subdivision",
+"own": 76,
+"place": "Waterford charter township",
+"pre1940": 7,
+"pre1980": 66,
+"pre2000": 90,
+"since2010": 3,
+"val": 250900,
+"yb": 1971
+},
 "waterloo|IA": {
 "geo": "1982425",
 "hu": 32143,
@@ -15696,6 +16190,19 @@
 "since2010": 39,
 "val": 336500,
 "yb": 2004
+},
+"wayne|NJ": {
+"geo": "3403177840",
+"hu": 18938,
+"kind": "county subdivision",
+"own": 79,
+"place": "Wayne township",
+"pre1940": 8,
+"pre1980": 66,
+"pre2000": 92,
+"since2010": 1,
+"val": 612700,
+"yb": 1967
 },
 "wellington|FL": {
 "geo": "1275812",
@@ -15793,6 +16300,19 @@
 "val": 263100,
 "yb": 1977
 },
+"west-bloomfield-township|MI": {
+"geo": "2612585480",
+"hu": 26190,
+"kind": "county subdivision",
+"own": 84,
+"place": "West Bloomfield charter township",
+"pre1940": 4,
+"pre1980": 50,
+"pre2000": 88,
+"since2010": 4,
+"val": 426200,
+"yb": 1980
+},
 "west-covina|CA": {
 "geo": "0684200",
 "hu": 34287,
@@ -15888,6 +16408,19 @@
 "since2010": 9,
 "val": 465600,
 "yb": 1966
+},
+"west-orange|NJ": {
+"geo": "3401379800",
+"hu": 17870,
+"kind": "county subdivision",
+"own": 69,
+"place": "West Orange township",
+"pre1940": 25,
+"pre1980": 77,
+"pre2000": 90,
+"since2010": 4,
+"val": 557300,
+"yb": 1956
 },
 "west-palm-beach|FL": {
 "geo": "1276600",
@@ -16176,6 +16709,19 @@
 "since2010": 2,
 "val": 117200,
 "yb": 1943
+},
+"willingboro|NJ": {
+"geo": "3400581440",
+"hu": 11314,
+"kind": "county subdivision",
+"own": 84,
+"place": "Willingboro township",
+"pre1940": 3,
+"pre1980": 90,
+"pre2000": 95,
+"since2010": 3,
+"val": 270300,
+"yb": 1964
 },
 "wilmington|DE": {
 "geo": "1077580",
