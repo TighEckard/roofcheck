@@ -349,94 +349,242 @@ choose = article("/choosing-a-roofer/", "How to Choose a Roofer: Checklist and R
 <p>Roofers we connect you with are independent businesses. We encourage you to run every one through this checklist.</p>""",
  "Choosing a roofer", P["crew3"], choose_faq)
 
+def _storm_hub_data():
+    """State table (NOAA SPC 10-year reports) and the newest local storm reports for /storm-damage/."""
+    hp = os.path.join(ROOT, "tools", "hailstats.json"); sp = os.path.join(ROOT, "tools", "storms.json")
+    hd = json.load(open(hp)) if os.path.exists(hp) else None
+    sd = json.load(open(sp)) if os.path.exists(sp) else []
+    tbl = ""
+    if hd and hd.get("states"):
+        sts = [(k, v) for k, v in hd["states"].items() if k in STATES]
+        top = sorted(sts, key=lambda kv: -(kv[1]["h1"] + kv[1]["w"]))[:12]
+        rows = "".join(f'<tr><td><a href="/roofers/{slug(STATES[k][0])}/">{STATES[k][0]}</a></td><td>{v["h1"]:,}</td><td>{v["h2"]:,}</td><td>{v["w"]:,}</td></tr>' for k, v in top)
+        tbl = (f'<h2 id="by-state">Which states get the most roof-damaging storms?</h2>'
+               f'<p>These are the states with the most severe hail and damaging wind reports in the NOAA Storm Prediction Center database from {hd["first"]} to {hd["last"]}. Severe hail means hail 1 inch or larger, about the size a roofer starts to check shingles for bruising. Damaging wind means gusts of 58 mph or more, where shingles start to lift and tear. Reports come from storm spotters and the public, so busier areas report more.</p>'
+               f'<table><thead><tr><th>State</th><th>Severe hail reports (1 in.+)</th><th>Large hail (2 in.+)</th><th>Damaging wind reports</th></tr></thead><tbody>{rows}</tbody></table>'
+               f'<p>Source: <a href="https://www.spc.noaa.gov/wcm/#data" rel="nofollow">NOAA Storm Prediction Center severe weather database</a>. For your own city, see <a href="{"/hail-risk-by-city/"}">hail risk by city</a> or find your city on the <a href="/roofers/">roofers by state</a> page, where each city page shows its 10-year hail and wind history.</p>')
+    rec = ""
+    if sd:
+        lis = []
+        for e in sd[:6]:
+            kind = []
+            if e.get("hail_max"): kind.append(f'{e["hail_max"]:g} in. hail')
+            if e.get("wind_max"): kind.append(f'{e["wind_max"]} mph wind')
+            lis.append(f'<li><a href="/storms/{e["date"]}-{slug(e["n"])}-{e["st"].lower()}/">{e["n"]}, {e["st"]} ({e["date"]})</a>: {" and ".join(kind) or "severe weather"} reported nearby</li>')
+        rec = f'<h2 id="recent">Recent storm reports near U.S. cities</h2><p>We publish a roof damage checklist for cities where the National Weather Service received severe hail or wind reports in the last few days:</p><ul>{"".join(lis)}</ul><p>See all <a href="/storms/">recent hail and wind storm reports</a>.</p>'
+    return tbl, rec
+
+_STORM_TBL, _STORM_REC = _storm_hub_data()
 storm_faq = [
  ("Will insurance cover storm damage to my roof?", "It may, if your policy covers the type of damage (for example wind or hail) and the damage came from a covered event rather than age or wear. Your insurer decides. Read your policy and talk to your agent."),
- ("How soon should I file a claim?", "Report damage to your insurer promptly. Many policies set deadlines for reporting, so check yours."),
+ ("How soon should I file a storm damage claim?", "Report damage to your insurer promptly. Many policies and some state laws set deadlines for reporting roof damage, often measured in months, so check your policy rather than waiting for the next storm."),
+ ("How much does storm damage roof repair cost?", "Small repairs like replacing a few blown-off shingles or a flashing section often cost a few hundred dollars. Most roof repairs in the U.S. run about $400 to $1,900. Widespread hail or wind damage can mean a full replacement, which typically costs several thousand dollars, and insurance may pay for much of it if the claim is approved, minus your deductible."),
+ ("How do I know if my roof has storm damage?", "From the ground, look for missing or lifted shingles, shingle pieces or granules in the yard and gutters, dents in gutters, vents and window screens, and new ceiling stains inside. Hail bruising is often invisible from the ground, so a roofer's inspection is the reliable way to know."),
+ ("Can I wait to fix storm damage until spring?", "A small, dry problem can sometimes wait, but an opening that lets water in should be tarped right away. Many policies expect you to prevent further damage, and water can rot decking and insulation in weeks."),
  ("Should I sign with the first roofer who knocks?", "Take your time. Get a written estimate, check the license and insurance, and get more than one opinion before signing."),
 ]
-storm = article("/storm-damage/", "Roof Storm Damage: What to Do Next | Bedrock Roof", "What to do after storm damage to your roof",
- "Step-by-step guide for homeowners after hail, wind or hurricane damage: safety, photos, temporary repairs, insurance and avoiding storm chasers.",
- "Hail, high wind or a hurricane can damage a roof in minutes. Here's what to do in the hours and days after, in the right order.",
- """<h2>1. Stay safe</h2><p>Don't climb on a wet or damaged roof. Watch for downed power lines, and if water is coming through a ceiling near lights or outlets, turn off power to that area if it's safe to do so.</p>
+storm = article("/storm-damage/", "Storm Damage Roof Repair: What to Do, Signs & Insurance | Bedrock Roof", "Storm damage to your roof: what to do next",
+ "Roof damaged by hail, wind or a hurricane? What to do first, how to spot storm damage, typical repair costs, insurance tips, and which states get the most storms.",
+ "Hail, high wind or a hurricane can damage a roof in minutes. Here's what to do in the hours and days after, how to tell what kind of damage you have, and what repairs usually cost.",
+ """<div class="callout quick"><b>Quick answer:</b> After a storm, stay off the roof, photograph the damage from the ground, cover any opening that lets water in, and report the damage to your insurer promptly. Then get a written inspection from a licensed local roofer before signing anything. Most storm repairs cost a few hundred to about $1,900; widespread hail or wind damage can mean a full replacement that insurance may help pay for.</div>
+<h2>1. Stay safe</h2><p>Don't climb on a wet or damaged roof. Watch for downed power lines, and if water is coming through a ceiling near lights or outlets, turn off power to that area if it's safe to do so.</p>
 <h2>2. Document everything</h2><p>Take dated photos and video of the roof from the ground, damaged shingles in the yard, gutters, siding, windows and any leaks or stains inside. Keep receipts for anything you spend.</p>
-<h2>3. Prevent more damage</h2><p>Your policy may require you to take reasonable steps to prevent further damage, like a tarp over a hole. Put buckets under drips and move belongings. Keep receipts for temporary repairs.</p>
-<h2>4. Call your insurance company</h2><p>Report the damage and ask about your deductible (some policies have separate wind or hurricane deductibles), what's covered and the next steps. An adjuster may inspect.</p>
-<h2>5. Get a roofer's inspection</h2><p>A roofer can inspect, document damage with photos and give you a written estimate to share with your insurer. Only your insurance company can decide whether a claim is approved.</p>
-<h2>6. Watch out for storm chasers</h2><p>After big storms, out-of-town crews often go door to door. Check the license and local address, never pay large sums up front, and don't sign anything under pressure. See our <a href="/choosing-a-roofer/">roofer checklist</a>.</p>""",
+<h2>3. Prevent more damage</h2><p>Your policy may require you to take reasonable steps to prevent further damage, like a tarp over a hole. Put buckets under drips and move belongings. Keep receipts for temporary repairs. See <a href="/emergency-roof-tarp/">emergency roof tarping</a> and <a href="/emergency-roof-repair/">emergency roof repair</a>.</p>
+<h2>4. Call your insurance company</h2><p>Report the damage and ask about your deductible (some policies have separate wind or hurricane deductibles), what's covered and the next steps. An adjuster may inspect. Our <a href="/roof-insurance-claim/">roof insurance claim guide</a> walks through each step, and the <a href="/roof-insurance-claim-checker/">insurance claim checker</a> helps you judge whether a claim is worth filing.</p>
+<h2>5. Get a roofer's inspection</h2><p>A roofer can inspect, document damage with photos and give you a written estimate to share with your insurer. Only your insurance company can decide whether a claim is approved. A <a href="/free-roof-inspection/">free roof inspection</a> is the easiest way to find out what the storm did.</p>
+<h2>6. Watch out for storm chasers</h2><p>After big storms, out-of-town crews often go door to door. Check the license and local address, never pay large sums up front, and don't sign anything under pressure. See our <a href="/choosing-a-roofer/">roofer checklist</a> and <a href="/roofing-scams/">common roofing scams</a>.</p>
+<h2 id="signs">Signs of storm damage by type of storm</h2>
+<h3>Hail damage</h3><p>Hail knocks granules off shingles and bruises the mat underneath, which shortens the roof's life even when nothing leaks yet. Look for dents in gutters, downspouts, vents and AC fins, and granules collecting at downspouts. Read more about <a href="/hail-damage-roof/">hail damage to roofs</a>.</p>
+<h3>Wind damage</h3><p>Wind lifts shingles and breaks their seal strips, so damage shows up as missing tabs, creased shingles, torn ridge caps and loose flashing, most often along edges, corners and ridges. See <a href="/wind-damage-roof/">wind damage to roofs</a>.</p>
+<h3>Hurricanes and tropical storms</h3><p>Hurricanes combine sustained wind, flying debris and wind-driven rain. Even a roof that looks intact can let water in through lifted flashing or failed underlayment. See the <a href="/best-roof-for-hurricanes/">best roofs for hurricanes</a>.</p>
+<h3>Ice storms and heavy snow</h3><p>Ice adds weight and causes ice dams that push water under shingles at the eaves. Watch for sagging, icicles at the eaves and new stains on ceilings near outside walls. See <a href="/ice-storm-roof-damage/">ice storm roof damage</a>.</p>
+<h3>Fallen trees and branches</h3><p>Impact from limbs can crack decking and rafters, not just shingles. If a tree hit the roof, stay out of the rooms below until someone checks the structure.</p>
+<h2 id="cost">How much does storm damage roof repair cost?</h2><p>Most roof repairs in the U.S. cost about $400 to $1,900, with an average near $1,150, according to Angi. Replacing a handful of blown-off shingles or a flashing section is usually at the low end. A large hail or wind claim often becomes a full replacement, which typically costs about $5,900 to $12,900 for an average home before insurance. Emergency tarping is usually extra but is often covered as part of an approved claim. See <a href="/roof-repair-cost/">roof repair cost</a> and <a href="/roof-replacement-cost/">roof replacement cost</a>, or estimate your own roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2 id="claim-tips">If your insurer denies or underpays the claim</h2><p>Ask for the adjuster's report in writing and compare it line by line with your roofer's estimate. You can ask for a re-inspection with your roofer present, file a written appeal, or hire a licensed public adjuster. Read <a href="/roof-claim-denied/">what to do if your roof claim is denied</a> and <a href="/public-adjuster-roof-claim/">when a public adjuster helps</a>.</p>
+<h2 id="commercial">Storm damage on a commercial or flat roof</h2><p>On flat roofs, hail can puncture or crack membranes and wind can peel back edges and flashing. Check the roof after every major storm, clear drains, and document damage before temporary repairs. See <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
+""" + _STORM_TBL + _STORM_REC,
  "Storm damage", P["roofsky"], storm_faq)
 
 rr_faq = [
- ("How long does a roof last?", "It depends on material, climate, ventilation and installation. Asphalt shingle roofs commonly last a couple of decades, while metal, tile and slate can last much longer."),
- ("Can I put new shingles over old ones?", "Some areas allow one layer over another, but many roofers recommend a full tear-off so they can inspect the decking. Local codes may limit layers."),
+ ("How do I know if my roof needs to be repaired or replaced?", "Repair is usually enough when the damage is limited to one area, the roof is less than about two-thirds of the way through its expected life, and the decking is solid. Replacement makes more sense when the roof is near the end of its life, has widespread curling, cracking or granule loss, multiple leaks or soft spots, or when repairs keep adding up."),
+ ("Is it cheaper to repair or replace a roof?", "A repair is far cheaper today: most cost about $400 to $1,900, versus roughly $5,900 to $12,900 for a typical asphalt shingle replacement. But on an old roof, repeated repairs can add up, and a repair won't fix worn-out shingles across the rest of the roof."),
+ ("What is the 25% roof rule?", "Some building codes have required that if more than 25% of a roof is repaired or replaced within a 12-month period, the whole roof section be brought up to current code, which often means a full replacement. Florida changed its rule in 2022 so roofs built to the 2007 code or later can be repaired instead. Rules vary by state and city, so ask your roofer or local building department."),
+ ("How long does a roof last?", "It depends on material, climate, ventilation and installation. Asphalt shingle roofs commonly last about 15 to 30 years, metal 40 to 70, and tile and slate much longer. See how long roofs last."),
+ ("Can I put new shingles over old ones?", "Some areas allow one layer over another, but many roofers recommend a full tear-off so they can inspect the decking. Local codes usually limit roofs to two layers."),
+ ("Can I replace only part of my roof?", "Yes, a single slope or section can be replaced, but new shingles rarely match weathered ones exactly, and a partial replacement leaves the older sections to fail on their own schedule."),
 ]
-rr = article("/roof-repair-or-replace/", "Roof Repair or Replacement? How to Decide | Bedrock Roof", "Should you repair or replace your roof?",
- "Signs your roof can be repaired versus signs it's time for a full replacement.",
- "Not every leak means you need a new roof. Here's how roofers usually think about repair versus replacement.",
- """<h2>A repair may be enough when</h2><ul><li>The damage is limited to a small area, like a few missing shingles or a flashing leak around a chimney or vent.</li><li>The roof is relatively young and otherwise in good shape.</li><li>The decking underneath is solid.</li></ul>
-<h2>Replacement makes more sense when</h2><ul><li>The roof is near the end of its expected life.</li><li>Shingles are curling, cracking or losing granules across large areas.</li><li>There are multiple leaks, sagging, or soft spots in the decking.</li><li>Repairs keep adding up year after year.</li><li>Your insurer is asking questions about the roof's age or condition.</li></ul>
-<h2>Get an honest opinion</h2><p>Ask the roofer to show you photos of what they found and explain why they recommend repair or replacement. For a big decision, a second opinion is always reasonable.</p>""",
+rr = article("/roof-repair-or-replace/", "Repair or Replace Roof? Costs, Age Rules & How to Decide | Bedrock Roof", "Should you repair or replace your roof?",
+ "How to decide whether to repair or replace your roof: signs, roof age by material, repair vs. replacement cost, the 25% rule, and insurance considerations.",
+ "Not every leak means you need a new roof. Here's how roofers decide between a repair and a replacement, with typical costs and age guidelines.",
+ """<div class="callout quick"><b>Quick answer:</b> Repair when the damage is limited to one area, the roof has plenty of life left, and the decking is solid. Replace when the roof is near the end of its expected life (around 20+ years for asphalt shingles), problems are spread across the roof, or repairs keep adding up. A repair typically costs $400 to $1,900; a full asphalt replacement about $5,900 to $12,900. Not sure? Take the <a href="/repair-or-replace-roof-quiz/">2-minute repair or replace quiz</a>.</div>
+<h2>A repair may be enough when</h2><ul><li>The damage is limited to a small area, like a few missing shingles or a flashing leak around a chimney or vent.</li><li>The roof is relatively young and otherwise in good shape.</li><li>The decking underneath is solid.</li><li>The problem is a single part that wears out early, like a <a href="/pipe-boot-leak/">cracked pipe boot</a> or loose <a href="/roof-flashing/">flashing</a>.</li></ul>
+<h2>Replacement makes more sense when</h2><ul><li>The roof is near the end of its expected life.</li><li>Shingles are <a href="/curling-shingles/">curling</a>, <a href="/cracked-shingles/">cracking</a> or losing granules across large areas.</li><li>There are multiple leaks, <a href="/sagging-roof/">sagging</a>, or soft spots in the decking.</li><li>Repairs keep adding up year after year.</li><li>Your insurer is asking questions about the roof's age or condition, or won't renew. See <a href="/old-roof-insurance/">insurance on an old roof</a>.</li><li>Storm damage covers a whole slope or more, and insurance may pay for most of a replacement.</li></ul>
+<h2 id="age">Roof age: how much life is left?</h2>
+<table><thead><tr><th>Roof type</th><th>Typical lifespan</th><th>Lean toward replacing at about</th></tr></thead><tbody>
+<tr><td>3-tab asphalt shingles</td><td>15 to 20 years</td><td>15+ years</td></tr>
+<tr><td>Architectural asphalt shingles</td><td>20 to 30 years</td><td>20+ years</td></tr>
+<tr><td>Metal (standing seam)</td><td>40 to 70 years</td><td>Rarely; repair seams and fasteners</td></tr>
+<tr><td>Wood shakes</td><td>20 to 40 years</td><td>25+ years</td></tr>
+<tr><td>Clay or concrete tile</td><td>50+ years</td><td>Underlayment often fails first (20 to 30 years)</td></tr>
+<tr><td>Slate</td><td>75 to 100+ years</td><td>Rarely; replace individual slates</td></tr>
+<tr><td>Flat: TPO, EPDM, mod-bit</td><td>15 to 30 years</td><td>20+ years, or recover if the insulation is dry</td></tr>
+</tbody></table>
+<p>A common rule of thumb: once a roof is about two-thirds of the way through its expected life, money spent on big repairs is often better put toward a replacement. Hot sun, hail, poor ventilation and bad installation all shorten these ranges. Estimate yours with the <a href="/roof-life-calculator/">roof life calculator</a> or read <a href="/how-long-does-a-roof-last/">how long roofs last</a>.</p>
+<h2 id="cost">Repair vs. replacement cost</h2><p>Most roof repairs in the U.S. cost about $400 to $1,900, with an average near $1,150, according to Angi. A full asphalt shingle replacement typically runs about $5,900 to $12,900 for an average home, and metal, tile and slate cost more. A simple way to compare: if a repair costs more than about a quarter to a third of a replacement on a roof that's past mid-life, replacement usually wins over time. See <a href="/roof-repair-cost/">roof repair cost</a>, <a href="/roof-replacement-cost/">roof replacement cost</a>, or price your own roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2 id="25-percent">The 25% rule and building codes</h2><p>Some building codes have required that when more than 25% of a roof section is repaired or replaced within 12 months, the whole section be brought up to current code, which usually means a full replacement. Florida changed this in 2022 so roofs built to the 2007 Florida Building Code or later can be repaired instead. Rules vary by state and city, and a permit may be needed either way. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</p>
+<h2 id="insurance">Insurance: when it changes the answer</h2><p>If storm damage caused the problem, insurance may pay for a repair or replacement, minus your deductible. Insurers often replace a whole slope rather than patch it when <a href="/shingle-matching-insurance/">shingles can't be matched</a>. Wear and tear from age usually isn't covered. See <a href="/insurance-roof-replacement/">does insurance cover roof replacement</a> and <a href="/roof-claim-vs-paying-out-of-pocket/">filing a claim vs. paying yourself</a>.</p>
+<h2 id="overlay">Overlay or full tear-off?</h2><p>Many codes allow one new layer of shingles over an existing one, which costs less up front but hides the decking and usually shortens the new roof's life. See <a href="/roof-overlay-vs-tear-off/">roof overlay vs. tear-off</a>.</p>
+<h2 id="commercial">Commercial and flat roofs</h2><p>On commercial roofs the choice is often repair, recover (a new membrane over the old one when the insulation is dry), coat, or replace. A moisture survey tells you which is possible. See <a href="/commercial-roof-repair-or-replace/">commercial roof repair or replace</a>.</p>
+<h2>Get an honest opinion</h2><p>Ask the roofer to show you photos of what they found and explain why they recommend repair or replacement. For a big decision, a second opinion is always reasonable. A <a href="/free-roof-inspection/">free roof inspection</a> is a good place to start.</p>""",
  "Repair or replace", P["home5"], rr_faq)
 
 
 # ------------------------------------------------------------------ more guides
 leak_faq = [
+ ("What should I do first when my roof is leaking?", "Catch the water with a bucket, move belongings out of the way, and photograph the leak. If a ceiling stain is bulging, poke a small hole in its center to let the water drain into a bucket. If water is near lights or outlets, turn off power to that area at the breaker if it's safe. Then call a roofer for a temporary tarp or repair."),
+ ("How much does it cost to fix a roof leak?", "Most roof leak repairs cost a few hundred dollars. Resealing flashing or replacing a pipe boot is often $150 to $500, replacing a small patch of shingles $300 to $1,000, and repairs involving rotted decking or a chimney can reach $1,000 to $2,500 or more. Most roof repairs in the U.S. run about $400 to $1,900 (Angi)."),
  ("Can I put a tarp on my roof myself?", "Only if it's safe. Wet and steep roofs are dangerous. Many roofers offer emergency tarping, and your insurer may expect reasonable steps to prevent more damage."),
- ("Will homeowners insurance pay for a roof leak?", "It depends on the cause. Sudden damage, like a tree limb or wind, is often covered, while leaks from age or wear usually aren't. Your policy and insurer decide."),
+ ("Will homeowners insurance pay for a roof leak?", "It depends on the cause. Sudden damage, like a tree limb, wind or hail, is often covered, while leaks from age or wear usually aren't. Interior water damage from a covered event is often covered too. Your policy and insurer decide."),
+ ("Why does my roof only leak when it rains hard?", "Leaks that show up only in heavy or wind-driven rain usually point to flashing, a valley, or shingles lifted by wind, where water only gets in when it's moving fast or sideways. A roofer can water-test those spots to find it."),
+ ("Can a roof leak be fixed from inside?", "Not permanently. Sealant or a patch inside the attic can slow a drip for a day or two, but the fix has to happen on the roof surface where water is getting in."),
+ ("Is a roof leak an emergency?", "An active leak is urgent because water can soak insulation, rot decking and grow mold within days. If water is pouring in, near electrical, or the ceiling is sagging, treat it as an emergency and get it tarped the same day."),
 ]
-leak = article("/roof-leak/", "Roof Leaking? What to Do Right Now | Bedrock Roof", "Roof leaking? What to do right now",
- "Step-by-step help for a leaking roof: limit the damage, find the source, and get it repaired properly.",
- "A drip from the ceiling is stressful. Here's how to limit the damage today and get the leak fixed for good.",
- """<h2>Right now: limit the damage</h2><ol><li>Move furniture and electronics out of the way and put a bucket under the drip.</li><li>If a ceiling stain is bulging, water may be pooling above it. Carefully poke a small hole in the center to let it drain into a bucket, which can keep the ceiling from collapsing.</li><li>If water is near light fixtures or outlets, turn off power to that area at the breaker if you can do so safely.</li><li>Take photos and video of the leak and any damage.</li></ol>
-<h2>Common causes of roof leaks</h2><ul><li><b>Flashing</b> around chimneys, vents, skylights and walls that has cracked, rusted or pulled away.</li><li><b>Missing or damaged shingles</b> after wind or hail.</li><li><b>Pipe boots</b> (the rubber seals around plumbing vents) that have cracked with age.</li><li><b>Ice dams</b> in cold climates that push water under shingles.</li><li><b>Clogged gutters</b> that back water up under the roof edge.</li><li><b>An aging roof</b> where the shingles and underlayment have simply worn out.</li></ul>
-<h2>Get it inspected</h2><p>Water often travels along rafters before it drips, so the leak on your ceiling may be several feet from the hole in the roof. A roofer can trace it and tell you whether a repair will do or whether the roof is near the end of its life. See <a href="/roof-repair-or-replace/">repair or replace?</a></p>""",
+leak = article("/roof-leak/", "Roof Leaking? What to Do Now, Common Causes & Repair Cost | Bedrock Roof", "Roof leaking? What to do right now",
+ "Roof leaking? What to do in the first hour, how to find the source, the most common causes, typical leak repair costs, and when insurance pays.",
+ "A drip from the ceiling is stressful. Here's how to limit the damage today, find where the water is coming from, and what a proper fix usually costs.",
+ """<div class="callout quick"><b>Quick answer:</b> Catch the water, move belongings, photograph everything, and if a ceiling is bulging, poke a small hole to let it drain. Get the roof tarped or patched as soon as it's safe. Most leaks come from flashing, pipe boots or damaged shingles, and most leak repairs cost a few hundred dollars. A <a href="/free-roof-inspection/">free roof inspection</a> finds the source.</div>
+<h2>Right now: limit the damage</h2><ol><li>Move furniture and electronics out of the way and put a bucket under the drip.</li><li>If a ceiling stain is bulging, water may be pooling above it. Carefully poke a small hole in the center to let it drain into a bucket, which can keep the ceiling from collapsing.</li><li>If water is near light fixtures or outlets, turn off power to that area at the breaker if you can do so safely.</li><li>Take photos and video of the leak and any damage, with dates. You may need them for insurance.</li><li>If you can safely reach the attic, put a board and bucket under the drip and pull back wet insulation.</li><li>Call a roofer for <a href="/emergency-roof-tarp/">emergency tarping</a> or a temporary patch. See <a href="/emergency-roof-repair/">emergency roof repair</a>.</li></ol>
+<h2 id="find">How to find where a roof leak is coming from</h2><p>Water often runs along rafters and the underside of the decking before it drips, so the stain on your ceiling may be several feet from the hole in the roof. In the attic with a flashlight, look uphill from the stain for wet wood, dark rings, or daylight. Check around anything that goes through the roof: plumbing vents, chimneys, skylights, exhaust fans and valleys. A roofer can water-test sections with a hose, one area at a time, to pin it down. Not every ceiling stain is a roof leak; it can also be <a href="/attic-condensation-vs-roof-leak/">attic condensation</a> or plumbing. See <a href="/ceiling-water-stain/">ceiling water stains</a>.</p>
+<h2 id="causes">Common causes of roof leaks</h2><table><thead><tr><th>Cause</th><th>Where you'll usually see it</th><th>Typical fix</th></tr></thead><tbody>
+<tr><td><a href="/roof-flashing/">Flashing</a> that cracked, rusted or pulled away</td><td>Next to chimneys, walls, skylights</td><td>Reseal or replace flashing</td></tr>
+<tr><td><a href="/pipe-boot-leak/">Cracked pipe boots</a></td><td>Ceiling below a bathroom or kitchen vent</td><td>Replace the boot</td></tr>
+<tr><td><a href="/missing-shingles/">Missing</a> or <a href="/cracked-shingles/">cracked shingles</a></td><td>After wind or hail</td><td>Replace shingles</td></tr>
+<tr><td><a href="/chimney-leak/">Chimney</a> crown or counter-flashing</td><td>Around the fireplace or chimney chase</td><td>Flashing and crown repair</td></tr>
+<tr><td><a href="/skylight-leak/">Skylights</a></td><td>Around the skylight frame</td><td>Reflash or replace the skylight</td></tr>
+<tr><td><a href="/roof-valley-leak/">Valleys</a></td><td>Where two roof slopes meet</td><td>Rework the valley</td></tr>
+<tr><td><a href="/ice-dams/">Ice dams</a></td><td>Near outside walls in winter</td><td>Ventilation and insulation, ice and water shield</td></tr>
+<tr><td><a href="/nail-pops/">Nail pops</a></td><td>Small drips spread across a ceiling</td><td>Reseat or replace nails and shingles</td></tr>
+<tr><td>Clogged gutters</td><td>At the roof edge, soffits and fascia</td><td>Clean gutters, repair <a href="/drip-edge/">drip edge</a></td></tr>
+<tr><td>Worn-out roof</td><td>Several spots at once</td><td>Replacement</td></tr>
+</tbody></table>
+<p>Leaks that appear only in some weather have their own patterns: see <a href="/roof-leak-in-heavy-rain/">roof leaks in heavy rain</a> and <a href="/roof-leak-after-snow/">roof leaks after snow</a>.</p>
+<h2 id="cost">How much does roof leak repair cost?</h2><p>Most roof repairs in the U.S. cost about $400 to $1,900, with an average near $1,150 (Angi). Small leak fixes are at the low end: resealing flashing or replacing a pipe boot is often a few hundred dollars. Leaks that rotted the decking, or that need chimney or skylight work, cost more. Emergency and after-hours calls usually carry a premium. See <a href="/roof-repair-cost/">roof repair cost</a> for a full price list.</p>
+<h2 id="insurance">Will insurance pay for a roof leak?</h2><p>Homeowners insurance usually covers leaks caused by sudden events like wind, hail or a falling tree, along with the interior water damage they cause, minus your deductible. Leaks from age, wear or poor maintenance usually aren't covered. Report storm damage promptly and keep receipts for tarping. Read <a href="/roof-leak-insurance/">does insurance cover a roof leak</a> and <a href="/insurance-roof-replacement/">does insurance cover roof replacement</a>.</p>
+<h2 id="repair-or-replace">Repair the leak or replace the roof?</h2><p>One leak on a roof with plenty of life left is a repair. Several leaks, a roof near the end of its life, or shingles that are curling and shedding granules everywhere usually mean it's time to replace. See <a href="/roof-repair-or-replace/">repair or replace?</a> and <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a>.</p>
+<h2 id="commercial">Leaking flat or commercial roof?</h2><p>On flat roofs, water can travel a long way under the membrane, so the drip inside is rarely below the hole. Clear the drains, keep people away from wet ceiling tiles, and get an infrared or moisture survey. See <a href="/commercial-roof-leak/">commercial roof leaks</a> and <a href="/flat-roof-repair/">flat roof repair</a>.</p>""",
  "Roof leak", P["home5"], leak_faq)
 
+def _hail_state_tbl():
+    hp = os.path.join(ROOT, "tools", "hailstats.json")
+    hd = json.load(open(hp)) if os.path.exists(hp) else None
+    if not (hd and hd.get("states")): return ""
+    sts = [(k, v) for k, v in hd["states"].items() if k in STATES]
+    top = sorted(sts, key=lambda kv: -kv[1]["h1"])[:15]
+    rows = "".join(f'<tr><td><a href="/roofers/{slug(STATES[k][0])}/">{STATES[k][0]}</a></td><td>{v["h1"]:,}</td><td>{v["h2"]:,}</td></tr>' for k, v in top)
+    return (f'<h2 id="by-state">Which states get the most damaging hail?</h2>'
+            f'<p>These states had the most reports of hail 1 inch or larger in the NOAA Storm Prediction Center database from {hd["first"]} to {hd["last"]}. One inch is roughly where asphalt shingles start to bruise; 2-inch hail can crack tile and dent metal. Reports come from spotters and the public, so more populated areas report more.</p>'
+            f'<table><thead><tr><th>State</th><th>Hail reports 1 in.+</th><th>Hail reports 2 in.+</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<p>Source: <a href="https://www.spc.noaa.gov/wcm/#data" rel="nofollow">NOAA Storm Prediction Center</a>. Each city page shows that city\'s own 10-year hail history; see <a href="/hail-risk-by-city/">hail risk by city</a>.</p>')
+
 hail_faq = [
- ("Can hail damage a roof without causing a leak?", "Yes. Hail can bruise shingles and knock off the protective granules, which shortens the roof's life and can lead to leaks later."),
- ("How long do I have to file a hail claim?", "It depends on your policy and state. Many policies set a deadline for reporting damage, so check yours and report promptly."),
- ("What are impact-resistant shingles?", "Shingles tested to resist hail impacts, often labeled Class 4. They cost more, but some insurers in hail-prone states offer premium discounts for them."),
+ ("What size hail damages a roof?", "Hail about 1 inch across (quarter size) is generally where asphalt shingles start to show bruising and granule loss. Older or brittle shingles can be damaged by smaller hail, and 1.75 inch (golf ball) and larger hail often damages most roofs, including cracked tile and dented metal. Wind-driven hail does more damage than hail falling straight down."),
+ ("What does hail damage look like on a roof?", "On asphalt shingles it looks like random dark spots where granules were knocked off, often with a soft, bruised feel underneath, plus cracks or punctures in bad storms. On metal it shows as round dents, on wood shakes as fresh splits, and on tile as cracks or broken corners. Damage that runs in a pattern or only on one slope is usually not hail."),
+ ("Can hail damage a roof without causing a leak?", "Yes. Hail can bruise shingles and knock off the protective granules, which shortens the roof's life and can lead to leaks months or years later."),
+ ("Will insurance pay for hail damage to my roof?", "Hail is a covered peril in most standard homeowners policies, so an approved claim usually pays to repair or replace the damaged roof minus your deductible. Many policies in hail-prone states have a separate wind and hail deductible, often 1% to 5% of the home's insured value, and some policies pay only actual cash value on older roofs. Your insurer decides."),
+ ("How long do I have to file a hail claim?", "It depends on your policy and state. Many policies and some state laws set a deadline, often one to two years from the storm, but reporting promptly makes damage easier to tie to a specific storm date."),
+ ("Does hail damage mean I need a whole new roof?", "Not always. A few damaged shingles can be repaired. When hail has bruised shingles across a whole slope or the whole roof, insurers and roofers usually recommend replacing at least that slope, because patched shingles rarely match and the damaged ones will fail early."),
+ ("What are impact-resistant shingles?", "Shingles tested to resist hail impacts, often labeled Class 4 under UL 2218. They cost more, but some insurers in hail-prone states offer premium discounts for them."),
 ]
-hail = article("/hail-damage-roof/", "Hail Damage on Your Roof: Signs and Next Steps | Bedrock Roof", "How to tell if hail damaged your roof",
- "How to spot hail damage on a roof, what to do after a hailstorm, and how insurance claims usually work.",
- "Hail damage is easy to miss from the ground. Here are the signs to look for after a storm and what to do next.",
- """<h2>Signs to look for from the ground</h2><ul><li>Dents in gutters, downspouts, vents and air-conditioning units.</li><li>Granules from shingles collecting in gutters or at the bottom of downspouts.</li><li>Damaged siding, window screens or outdoor furniture.</li><li>Shingle pieces in the yard.</li></ul>
-<h2>What hail does to shingles</h2><p>Hail can leave dark spots where granules were knocked off, soft "bruises" that feel like a bruised apple, and cracks or punctures. Damage that looks minor can still shorten a roof's life. Please don't climb on the roof yourself. A roofer can inspect safely and photograph what they find.</p>
-<h2>After a hailstorm</h2><ol><li>Photograph damage you can see from the ground, along with the hail itself if you can, with dates.</li><li>Get a roofer's inspection and written findings.</li><li>Report the damage to your insurer and ask about your deductible. Some states and policies have separate wind and hail deductibles.</li><li>Be careful with storm chasers knocking on doors. Check the license and local address of anyone you hire. See <a href="/choosing-a-roofer/">how to choose a roofer</a>.</li></ol>""",
+hail = article("/hail-damage-roof/", "Hail Damage on a Roof: What It Looks Like, Size Chart & Claims | Bedrock Roof", "Hail damage on your roof: signs, sizes and next steps",
+ "What hail damage looks like on shingles, metal and tile, what size hail damages a roof, repair vs. replacement cost, and how hail insurance claims work.",
+ "Hail damage is easy to miss from the ground. Here's what it looks like on each roof type, what size hail does damage, and what to do after a storm.",
+ """<div class="callout quick"><b>Quick answer:</b> Hail about 1 inch (quarter size) and larger can bruise asphalt shingles and knock off their granules, even if nothing leaks yet. Check from the ground for dented gutters, vents and AC fins and granules at downspouts, then get a written roof inspection before you file a claim. Hail is covered by most homeowners policies, minus your deductible.</div>
+<h2>Signs to look for from the ground</h2><ul><li>Dents in gutters, downspouts, vents and air-conditioning units.</li><li>Granules from shingles collecting in gutters or at the bottom of downspouts.</li><li>Damaged siding, window screens or outdoor furniture.</li><li>Shingle pieces in the yard.</li><li>New dark spots on the roof that weren't there before the storm.</li></ul>
+<h2 id="size">What size hail damages a roof?</h2>
+<table><thead><tr><th>Hail size</th><th>About the size of</th><th>Typical effect on a roof</th></tr></thead><tbody>
+<tr><td>Under 3/4 in.</td><td>Pea to penny</td><td>Rarely damages a sound roof; can strip granules on old, brittle shingles.</td></tr>
+<tr><td>1 in.</td><td>Quarter</td><td>Where asphalt shingles start to bruise and lose granules. The National Weather Service calls 1 inch "severe."</td></tr>
+<tr><td>1.75 in.</td><td>Golf ball</td><td>Bruised and cracked shingles, dented gutters and soft metal, split wood shakes.</td></tr>
+<tr><td>2 to 2.5 in.</td><td>Hen egg to tennis ball</td><td>Broken shingles, cracked tile, dented metal panels, punctured flat-roof membranes.</td></tr>
+<tr><td>2.75 in. and up</td><td>Baseball or larger</td><td>Holes through shingles and decking; most roofs need replacement.</td></tr>
+</tbody></table>
+<p>Size isn't everything: wind-driven hail hits harder and at an angle, roofs in direct sun soften and bruise more easily, and older roofs fail at smaller sizes than new ones.</p>
+<h2 id="what-it-looks-like">What hail damage looks like on each roof type</h2>
+<h3>Asphalt shingles</h3><p>Random dark spots where granules were knocked off, a soft "bruise" that feels like a bruised apple when pressed, and cracks or punctures in heavier storms. Damage that looks minor can still shorten a roof's life. Please don't climb on the roof yourself; a roofer can inspect safely and photograph what they find.</p>
+<h3>Metal roofs</h3><p>Round dents in panels, ridge caps and trim. Many insurers treat purely cosmetic dents differently from damage that lets water in, so check whether your policy has a cosmetic damage exclusion. See <a href="/metal-roof-vs-shingles/">metal roofs vs. shingles</a>.</p>
+<h3>Wood shakes and shingles</h3><p>Fresh splits with sharp, light-colored edges and dents along the grain. Old splits are gray and weathered.</p>
+<h3>Tile and slate</h3><p>Cracked or broken tiles and chipped corners, usually from 1.5 inch hail and larger. See <a href="/tile-roof/">tile roofs</a>.</p>
+<h3>Flat and commercial roofs</h3><p>Punctures, cracked or crushed insulation under the membrane, and fractured coatings. Damage is often invisible until it leaks, so get an inspection with core samples after a big storm. See <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
+<h2 id="not-hail">Hail damage vs. other problems</h2><p>Adjusters look for damage that is random and on every slope that faced the storm. Things that are often mistaken for hail: <a href="/shingle-blisters/">shingle blisters</a> (small raised bubbles from manufacturing or heat), normal granule loss on an aging roof (see <a href="/granules-in-gutters/">granules in gutters</a>), foot traffic scuffs, and mechanical damage from installation. A roofer's photos with chalk circles around each hit help separate real hail hits from wear.</p>
+<h2 id="cost">Hail damage repair cost</h2><p>Replacing a handful of damaged shingles is a small repair; most roof repairs in the U.S. cost about $400 to $1,900 (Angi). Hail damage across a full slope or roof usually means replacement, typically about $5,900 to $12,900 for an average home before insurance. If your claim is approved, your out-of-pocket cost is often your deductible. See <a href="/roof-repair-cost/">roof repair cost</a>, <a href="/roof-replacement-cost/">roof replacement cost</a> and the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2 id="claim">After a hailstorm: step by step</h2><ol><li>Photograph damage you can see from the ground, along with the hail itself next to a coin or ruler if you can, with dates.</li><li>Note the storm date; local hail reports from the National Weather Service help tie the damage to a specific storm. Each of our city pages lists recent hail reports nearby.</li><li>Get a roofer's inspection and written findings. A <a href="/free-roof-inspection/">free roof inspection</a> is the easiest way to start.</li><li>Report the damage to your insurer and ask about your deductible. Some states and policies have separate wind and hail deductibles. Our <a href="/roof-insurance-claim-checker/">insurance claim checker</a> helps you judge whether a claim is worth filing.</li><li>If the claim is denied or underpaid, read <a href="/roof-claim-denied/">what to do if your roof claim is denied</a>.</li><li>Be careful with storm chasers knocking on doors. Check the license and local address of anyone you hire. See <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams</a>.</li></ol>
+<h2 id="prevent">Make the next roof hail-resistant</h2><p>If you're replacing the roof anyway, Class 4 <a href="/impact-resistant-shingles/">impact-resistant shingles</a> or metal hold up far better, and some insurers discount premiums for them. See the <a href="/best-roof-for-hail/">best roofs for hail</a>.</p>
+""" + _hail_state_tbl(),
  "Hail damage", P["roofsky"], hail_faq)
 
 ins_faq = [
- ("Will insurance replace an old roof?", "Usually only if a covered event, like a storm, damaged it. Normal wear and tear from age generally isn't covered. Some policies pay less on older roofs, so read yours."),
- ("What's the difference between replacement cost and actual cash value?", "Replacement cost coverage pays to replace the roof with similar materials, minus your deductible. Actual cash value subtracts depreciation for the roof's age, so it pays less."),
- ("Should a roofer handle my insurance claim?", "A roofer can document damage and give you an estimate, but your claim is between you and your insurer. Be careful about signing anything that hands over your insurance benefits before you understand it, and never agree to have your deductible waived."),
+ ("Will insurance replace an old roof?", "Usually only if a covered event, like a storm, damaged it. Normal wear and tear from age generally isn't covered. Many insurers pay only actual cash value on older roofs, which subtracts depreciation, so read your policy."),
+ ("What's the difference between replacement cost and actual cash value?", "Replacement cost coverage pays to replace the roof with similar materials, minus your deductible. Actual cash value subtracts depreciation for the roof's age, so it pays less. With replacement cost, insurers often pay the depreciation (recoverable depreciation) after the work is done."),
+ ("How much will I pay out of pocket for an insured roof replacement?", "Usually your deductible, plus any upgrades you choose and anything excluded by your policy. In hail and hurricane areas, a percentage deductible of 1% to 5% of your home's insured value is common, so on a $300,000 home a 2% deductible is $6,000."),
+ ("Should a roofer handle my insurance claim?", "A roofer can document damage and give you an estimate, but your claim is between you and your insurer. Be careful about signing anything that hands over your insurance benefits before you understand it, and never agree to have your deductible waived; that is insurance fraud in many states."),
+ ("How do I get insurance to pay for a new roof?", "Insurance pays when a covered event caused the damage. Report storm damage promptly, document it with dated photos, get a written inspection from a licensed roofer, and be present when the adjuster inspects. Honest documentation is what gets claims approved."),
+ ("Will my premium go up if I file a roof claim?", "It can. Some insurers raise rates after claims, especially more than one in a few years. For small damage close to your deductible, paying yourself can make sense. See claim vs. paying out of pocket."),
+ ("Can my insurer cancel my policy because of an old roof?", "In many states, yes. Insurers can ask for a roof inspection, require replacement, or decline to renew when a roof is past a certain age, often about 15 to 20 years for shingles. Florida limits this for roofs under 15 years old."),
 ]
-ins = article("/insurance-roof-replacement/", "Does Homeowners Insurance Cover Roof Replacement? | Bedrock Roof", "Does homeowners insurance cover roof replacement?",
- "When homeowners insurance usually pays for roof damage, when it doesn't, and how the claim process works.",
+ins = article("/insurance-roof-replacement/", "Does Insurance Cover Roof Replacement? What's Covered & How to Claim | Bedrock Roof", "Does homeowners insurance cover roof replacement?",
+ "When homeowners insurance pays for a new roof and when it doesn't: covered storm damage, wear and tear, deductibles, ACV vs. replacement cost, roof age rules and claim steps.",
  "Insurance can pay for a new roof in some cases, but not all. Here's how it usually works, in plain English.",
  """<p class="note"><i>This is general information, not insurance or legal advice. Your policy and your insurer decide what's covered.</i></p>
-<h2>What's usually covered</h2><p>Most standard homeowners policies cover sudden, accidental damage from covered events, such as wind, hail, fire or a falling tree. If a storm damages your roof, your policy may pay to repair or replace it, minus your deductible.</p>
-<h2>What usually isn't</h2><ul><li>Wear and tear from age.</li><li>Damage from lack of maintenance, like long-term leaks that weren't fixed.</li><li>Problems from poor installation.</li><li>Events your policy excludes, such as flood (which needs separate flood insurance).</li></ul>
-<h2>Things that affect your payout</h2><ul><li><b>Your deductible.</b> Some policies, especially in coastal and hail-prone states, have separate percentage deductibles for wind, hail or hurricanes.</li><li><b>Replacement cost or actual cash value.</b> Actual cash value pays less because it subtracts depreciation for the roof's age.</li><li><b>Roof age.</b> Some insurers limit coverage on older roofs or ask about roof age before renewing a policy.</li></ul>
-<h2>How a roof claim usually works</h2><ol><li>Document the damage with dated photos.</li><li>Report it to your insurer promptly.</li><li>An adjuster inspects the roof.</li><li>Get a roofer's written estimate so you can compare it with the adjuster's.</li><li>If you disagree with the decision, ask your insurer how to dispute it.</li></ol>
-<p>See also: <a href="/storm-damage/">what to do after storm damage</a> and <a href="/hail-damage-roof/">hail damage</a>.</p>""",
+<div class="callout quick"><b>Quick answer:</b> Homeowners insurance usually pays to repair or replace a roof damaged by a sudden covered event, like hail, wind, fire or a falling tree, minus your deductible. It usually doesn't pay to replace a roof that's simply old or worn out. How much you get depends on your deductible, whether you have replacement cost or actual cash value coverage, and your roof's age. Not sure if you have a claim? Try the <a href="/roof-insurance-claim-checker/">insurance claim checker</a>.</div>
+<h2>What's usually covered</h2><ul><li><a href="/hail-damage-roof/">Hail damage</a>, including bruised shingles that haven't leaked yet.</li><li><a href="/wind-damage-roof/">Wind damage</a>: missing, lifted or creased shingles.</li><li><a href="/tree-fell-on-roof/">Falling trees and limbs</a>.</li><li>Fire and lightning.</li><li>Weight of ice and snow, depending on the policy. See <a href="/ice-storm-roof-damage/">ice storm roof damage</a>.</li><li>Interior water damage caused by a covered roof event.</li></ul>
+<h2>What usually isn't</h2><ul><li>Wear and tear from age.</li><li>Damage from lack of maintenance, like long-term leaks that weren't fixed.</li><li>Problems from poor installation.</li><li>Cosmetic damage, like dents in metal roofs, if your policy has a cosmetic damage exclusion.</li><li>Events your policy excludes, such as flood (which needs separate flood insurance).</li></ul>
+<h2 id="payout">Things that affect your payout</h2>
+<table><thead><tr><th>Factor</th><th>What it means for you</th></tr></thead><tbody>
+<tr><td>Deductible</td><td>Flat amounts like $1,000 to $2,500 are common. In hail and hurricane states, separate wind, hail or hurricane deductibles of 1% to 5% of the home's insured value are common.</td></tr>
+<tr><td>Replacement cost (RCV)</td><td>Pays to replace the roof with similar materials, minus the deductible. Insurers often hold back depreciation until the work is done; see <a href="/recoverable-depreciation/">recoverable depreciation</a>.</td></tr>
+<tr><td>Actual cash value (ACV)</td><td>Subtracts depreciation for the roof's age, so an older roof gets a much smaller check.</td></tr>
+<tr><td>Roof age schedule</td><td>Some policies switch roofs to ACV, or a payment schedule, once they reach a set age. See <a href="/old-roof-insurance/">insurance on an old roof</a>.</td></tr>
+<tr><td>Matching and code upgrades</td><td>Some states and policies pay to replace more of the roof when new shingles can't match (<a href="/shingle-matching-insurance/">shingle matching</a>), and ordinance-or-law coverage helps with code-required upgrades.</td></tr>
+</tbody></table>
+<h2 id="example">Example: what a hail claim might pay</h2><p>Say a hailstorm damages a 20-year-old shingle roof that would cost $14,000 to replace, and the policy has a 2% hail deductible on a $300,000 home ($6,000). With replacement cost coverage, the insurer might pay about $8,000 in total, possibly in two checks. With actual cash value and heavy depreciation, the payout could be a few thousand dollars or less. These numbers are only an illustration; your policy decides.</p>
+<h2 id="steps">How a roof claim usually works</h2><ol><li>Document the damage with dated photos from the ground, plus any leaks inside.</li><li>Prevent further damage, like a tarp, and keep receipts.</li><li>Report it to your insurer promptly; many policies set deadlines.</li><li>Get a written inspection and estimate from a licensed local roofer. A <a href="/free-roof-inspection/">free roof inspection</a> is a good start.</li><li>An adjuster inspects the roof. It helps to have your roofer there.</li><li>Compare the adjuster's estimate line by line with your roofer's.</li><li>If you disagree, ask for a re-inspection or appeal. See <a href="/roof-claim-denied/">roof claim denied</a> and <a href="/public-adjuster-roof-claim/">public adjusters</a>.</li></ol>
+<p>Full walkthrough: <a href="/roof-insurance-claim/">how to file a roof insurance claim</a>.</p>
+<h2 id="claim-or-not">Should you file a claim at all?</h2><p>If repair costs are close to your deductible, or you've filed a recent claim, paying yourself may cost less than a premium increase. See <a href="/roof-claim-vs-paying-out-of-pocket/">filing a claim vs. paying out of pocket</a> and our <a href="/roof-replacement-cost/">roof replacement cost</a> guide for typical prices.</p>
+<h2 id="red-flags">Insurance red flags</h2><ul><li>A contractor offers to "cover" or waive your deductible. That's illegal in many states.</li><li>Pressure to sign an assignment of benefits or contract on the spot after a storm.</li><li>Anyone who suggests damaging the roof or exaggerating a claim.</li></ul><p>See <a href="/roofing-scams/">roofing scams</a> and <a href="/choosing-a-roofer/">how to choose a roofer</a>.</p>
+<h2 id="commercial">Commercial property</h2><p>Commercial property policies work similarly but often have larger deductibles and stricter maintenance requirements. See <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
+<p>See also: <a href="/storm-damage/">what to do after storm damage</a>, <a href="/florida-roof-age-insurance-law/">Florida roof age insurance law</a> and <a href="/roof-financing/">roof financing</a> if insurance won't pay.</p>""",
  "Insurance and roofs", P["home4"], ins_faq)
 
 signs_faq = [
- ("Is a roof inspection worth it if I don't see a leak?", "Often yes, especially after a big storm or if the roof is getting older. Small problems are cheaper to fix before they become leaks."),
+ ("How do I know if I need a new roof or just repairs?", "Repairs usually fix problems in one spot on a roof with life left in it. Widespread curling, cracking or granule loss, several leaks, sagging, or a roof near the end of its expected life (about 20+ years for asphalt shingles) usually mean replacement."),
+ ("How long does a roof last?", "Asphalt shingle roofs commonly last about 15 to 30 years, metal 40 to 70, and tile and slate much longer. Climate, ventilation and installation quality move these numbers."),
+ ("Is a roof inspection worth it if I don't see a leak?", "Often yes, especially after a big storm or if the roof is getting older. Small problems are cheaper to fix before they become leaks, and hail damage is often invisible from the ground."),
  ("Are black streaks on my roof a problem?", "They're usually algae. It's mostly cosmetic, though it can be cleaned, and algae-resistant shingles prevent it."),
+ ("How much does a new roof cost?", "A typical asphalt shingle replacement runs about $5,900 to $12,900 for an average home, according to Angi; metal, tile and slate cost more. Try the roof cost calculator for your size and state."),
+ ("Can I wait a year to replace my roof?", "If the roof isn't leaking and the decking is solid, often yes, but watch for new stains and get it inspected after storms. Waiting through active leaks lets water rot decking, which adds to the eventual cost."),
 ]
-signs = article("/signs-you-need-a-new-roof/", "9 Signs You Need a New Roof | Bedrock Roof", "9 signs you might need a new roof",
- "Warning signs that your roof may need repair or replacement, from curling shingles to a sagging roof line.",
+signs = article("/signs-you-need-a-new-roof/", "11 Signs You Need a New Roof (and When a Repair Will Do) | Bedrock Roof", "11 signs you might need a new roof",
+ "11 warning signs your roof needs replacing, from roof age and curling shingles to sagging and attic daylight, plus when a repair is enough and what a new roof costs.",
  "Roofs rarely fail all at once. These are the signs roofers look for when deciding whether it's time for a new one.",
- """<ol><li><b>Age.</b> If your roof is approaching the typical lifespan for its material, it's worth an inspection. See <a href="/how-long-does-a-roof-last/">how long roofs last</a>.</li>
-<li><b>Curling or cupping shingles.</b> Edges that turn up or centers that sink are signs of wear or poor ventilation.</li>
-<li><b>Cracked or missing shingles</b>, especially across several areas of the roof.</li>
-<li><b>Granules in the gutters.</b> Shingles shed granules as they age, and heavy loss means less protection.</li>
-<li><b>Daylight in the attic</b> or water stains on rafters and decking.</li>
-<li><b>Ceiling stains or leaks</b> inside the home.</li>
-<li><b>A sagging roof line</b>, which can mean water damage or structural problems and should be checked soon.</li>
-<li><b>Damaged flashing</b> around chimneys, vents and skylights.</li>
-<li><b>Rising energy bills</b> together with an old roof can point to ventilation or insulation problems.</li></ol>
-<p>One sign alone doesn't always mean you need a whole new roof. A good roofer will explain what they see and whether a repair is enough.</p>""",
+ """<div class="callout quick"><b>Quick answer:</b> The strongest signs you need a new roof are age (about 20+ years for asphalt shingles), shingles curling, cracking or shedding granules across the roof, several leaks, daylight or wet decking in the attic, and a sagging roof line. One problem in one spot is usually a repair. Not sure? Take the <a href="/repair-or-replace-roof-quiz/">repair or replace quiz</a> or get a <a href="/free-roof-inspection/">free roof inspection</a>.</div>
+<h2>Signs you can check from the ground</h2><ol><li><b>Age.</b> If your roof is approaching the typical lifespan for its material, it's worth an inspection. See <a href="/how-long-does-a-roof-last/">how long roofs last</a> or estimate it with the <a href="/roof-life-calculator/">roof life calculator</a>.</li>
+<li><b><a href="/curling-shingles/">Curling or cupping shingles</a>.</b> Edges that turn up or centers that sink are signs of wear or poor ventilation.</li>
+<li><b><a href="/cracked-shingles/">Cracked</a> or <a href="/missing-shingles/">missing shingles</a></b>, especially across several areas of the roof.</li>
+<li><b><a href="/granules-in-gutters/">Granules in the gutters</a>.</b> Shingles shed granules as they age, and heavy loss means less protection from sun and water.</li>
+<li><b>A <a href="/sagging-roof/">sagging roof line</a></b>, which can mean water damage or structural problems and should be checked soon.</li>
+<li><b>Damaged <a href="/roof-flashing/">flashing</a></b> around chimneys, vents and skylights.</li>
+<li><b><a href="/moss-on-roof/">Moss</a> growing between shingles</b>, which holds water against the roof and lifts shingle edges.</li></ol>
+<h2>Signs inside the house and attic</h2><ol start="8"><li><b>Daylight in the attic</b> or water stains on rafters and decking.</li>
+<li><b><a href="/ceiling-water-stain/">Ceiling stains</a> or leaks</b>, especially more than one.</li>
+<li><b>Soft or bouncy spots</b> in the decking, which a roofer will feel when walking the roof. See <a href="/roof-decking-replacement/">roof decking replacement</a>.</li>
+<li><b>Rising energy bills</b> together with an old roof can point to ventilation or insulation problems. See <a href="/roof-ventilation/">roof ventilation</a>.</li></ol>
+<h2 id="age-table">How old is too old?</h2><table><thead><tr><th>Roof type</th><th>Typical lifespan</th></tr></thead><tbody>
+<tr><td>3-tab asphalt shingles</td><td>15 to 20 years</td></tr><tr><td>Architectural shingles</td><td>20 to 30 years</td></tr><tr><td>Metal</td><td>40 to 70 years</td></tr><tr><td>Wood shakes</td><td>20 to 40 years</td></tr><tr><td>Clay or concrete tile</td><td>50+ years (underlayment often sooner)</td></tr><tr><td>Slate</td><td>75 to 100+ years</td></tr><tr><td>Flat roofs (TPO, EPDM, mod-bit)</td><td>15 to 30 years</td></tr>
+</tbody></table><p>Hot sun, hail, poor ventilation and bad installation all shorten these ranges.</p>
+<h2 id="not-urgent">Signs that usually aren't urgent</h2><ul><li><b>Black streaks.</b> Usually algae; mostly cosmetic. See <a href="/roof-algae-black-streaks/">roof algae</a>.</li><li><b>A few <a href="/shingle-blisters/">blisters</a> or <a href="/nail-pops/">nail pops</a></b> on an otherwise sound roof are repairs.</li><li><b><a href="/roof-popping-noises/">Popping noises</a></b> on hot or cold days are usually wood expanding and contracting.</li></ul>
+<h2 id="other-reasons">Other reasons people replace a roof</h2><ul><li>Your insurer wants an inspection, or won't renew because of roof age. See <a href="/old-roof-insurance/">insurance on an old roof</a>.</li><li>You're selling, or buying, a home. See <a href="/selling-house-old-roof/">selling a house with an old roof</a> and <a href="/roof-inspection-before-buying/">roof inspection before buying</a>.</li><li>You're adding solar panels to a roof with less than about 10 years left. See <a href="/replace-roof-before-solar/">replace your roof before solar</a>.</li><li>A storm damaged the roof and insurance may pay. See <a href="/storm-damage/">storm damage</a>.</li></ul>
+<h2 id="cost">What a new roof costs</h2><p>A typical asphalt shingle replacement costs about $5,900 to $12,900 for an average home (Angi), while most repairs run about $400 to $1,900. See <a href="/roof-replacement-cost/">roof replacement cost</a>, price your roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>, or read about <a href="/roof-financing/">roof financing</a>.</p>
+<p>One sign alone doesn't always mean you need a whole new roof. A good roofer will explain what they see, show you photos, and tell you whether a repair is enough. See <a href="/roof-repair-or-replace/">repair or replace?</a></p>""",
  "Signs you need a new roof", P["tearoff"], signs_faq)
 
 life_faq = [
@@ -651,7 +799,7 @@ GUIDES = [("/roof-replacement-cost/", "How much does a roof replacement cost?", 
  ("/hail-damage-roof/", "How to tell if hail damaged your roof", "Signs to look for and what to do next."),
  ("/roof-leak/", "Roof leaking? What to do right now", "Limit the damage and find the cause."),
  ("/insurance-roof-replacement/", "Does insurance cover roof replacement?", "What's usually covered and how claims work."),
- ("/signs-you-need-a-new-roof/", "9 signs you might need a new roof", "What roofers look for."),
+ ("/signs-you-need-a-new-roof/", "11 signs you might need a new roof", "What roofers look for."),
  ("/how-long-does-a-roof-last/", "How long does a roof last?", "Lifespan by material."),
  ("/roof-repair-or-replace/", "Should you repair or replace your roof?", "How to decide."),
  ("/roof-insurance-claim/", "How to file a roof insurance claim, step by step", "Documenting damage, the adjuster visit, ACV vs RCV and disputes."),
@@ -913,7 +1061,7 @@ def city_page(r):
     weather_a = f"Around {c}, the most common causes of roof damage are " + "; ".join(x[0].lower() + x[1:] for x in rl[:3]) + "."
     when_a = citygen.season(r)
     lic1 = STATE_LICENSE[st].split(". ")[0].rstrip(".") + "."
-    m = state_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"
+    m = state_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"; cm = com_money(STATE_NOTES[st]["rpp"])
     mshort = [citygen.MAT_SHORT[f] for f in r["flags"] if f in citygen.MAT_SHORT][:2]
     quick = (f"The main roof risks in {c} are {risk_phrase}"
              + (f", so roofers here often suggest {', as well as '.join(mshort)}." if mshort else ".")
@@ -925,6 +1073,7 @@ def city_page(r):
      (f"Is a roof inspection in {c} free?", f"Yes. Roof inspections requested through Bedrock Roof are free and come with no obligation. Pick \"Inspection\" on the form and an independent roofer or roof inspection company serving {c} will check the shingles or membrane, flashing, gutters and attic, then give you a written summary and a quote if anything needs work."),
      (f"Can I get emergency roof repair in {c}?", f"Yes, emergency roof repair and tarping requests in {c} go to a local roofer right away. Pick \"Repair or leak\" or \"Storm damage\" on the form. A roofer serving {c} can tarp the damage to stop water getting in, then quote the permanent repair. Take photos first for your insurer."),
      (f"Do you help with flat, rubber (EPDM) and commercial roofs in {c}?", f"Yes. We connect homeowners and property managers in {c} with roofers for EPDM rubber, TPO, PVC and modified bitumen roofs, commercial roof repair and inspections, roof coatings and full commercial roof replacement or new installation."),
+     (f"How much does a commercial roof cost in {c}?", f"A commercial TPO, EPDM or PVC roof in {c} costs roughly ${cm['tlo']:.2f} to ${cm['thi']:.2f} per square foot with tear-off and insulation, or about ${cm['rlo']:.2f} to ${cm['rhi']:.2f} as a recover, so a 10,000-square-foot roof is about ${cm['b_lo']:,} to ${cm['b_hi']:,}. That's 2026 national single-ply averages adjusted for {sname} prices. Building owners and managers can request a free commercial roof inspection and quote."),
      (f"Can a roofer in {c} help with my roof insurance claim?", f"Many can. A roofer serving {c} can document storm damage with photos and a written estimate for your insurer and may meet the adjuster. Coverage is your insurer's decision, and you should never sign over your claim."),
      (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
  (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
@@ -953,6 +1102,7 @@ def city_page(r):
 <h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]} Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
 {services_html(r, c, cty)}
 <h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
+{com_cost_html(c, sname, lvl, cm)}
 <h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
 <h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
@@ -989,6 +1139,21 @@ def state_money(rpp):
     f = rpp / 100
     return dict(avg=int(round(9500 * f / 500) * 500), lo=int(round(5800 * f / 100) * 100), hi=int(round(46000 * f / 1000) * 1000),
                 rep=int(round(1155 * f / 50) * 50), rlo=int(round(393 * f / 10) * 10), rhi=int(round(1934 * f / 10) * 10))
+
+def com_money(rpp):
+    """Commercial single-ply (TPO/EPDM/PVC) $/sq ft, Roof Observations 2026 national averages, scaled by state price level."""
+    f = rpp / 100; r = lambda x: round(x * f * 20) / 20
+    d = dict(tlo=r(9.40), thi=r(15.40), rlo=r(4.15), rhi=r(6.45))
+    d["b_lo"] = int(round(d["tlo"] * 10000 / 1000) * 1000); d["b_hi"] = int(round(d["thi"] * 10000 / 1000) * 1000)
+    return d
+
+def com_cost_html(c, sname, lvl, cm):
+    return (f'<h3>Commercial roof cost in {c}</h3><p>A commercial single-ply roof (TPO, EPDM or PVC) in {c} runs roughly '
+            f'<b>${cm["tlo"]:.2f} to ${cm["thi"]:.2f} per square foot</b> with tear-off and new code insulation, or about ${cm["rlo"]:.2f} to ${cm["rhi"]:.2f} '
+            f'per square foot as a recover over a sound existing roof. For a 10,000-square-foot building that is about ${cm["b_lo"]:,} to ${cm["b_hi"]:,} for a full replacement. '
+            f'These are 2026 national averages from <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations</a> '
+            f'adjusted for {sname}\'s price level ({lvl}); TPO usually lands at the low end and PVC at the high end, and a roof coating often costs less. '
+            f'A free commercial roof inspection gives you a real number for your building.</p>')
 
 def price_level(rpp):
     if rpp >= 106: return "well above the national average"
@@ -1303,7 +1468,7 @@ def housing_html(c, st, avg):
     own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
     money.append(f"{c} has about {d['hu']:,} homes and apartments.{own}")
     return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
-            f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census place "{html.escape(d["place"])}". '
+            f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census {d.get("kind", "place")} "{html.escape(d["place"])}". '
             f'Roof age is our estimate from the median year built. <a href="{HOME_AGE_PATH}">Compare cities &rarr;</a></p>')
 
 def housing_faq(c, st):
@@ -1354,7 +1519,7 @@ def home_age_page():
 <ul><li><b>Median year built</b> is the year half of a city's homes and apartments were built before and half after (Census table B25035).</li>
 <li><b>Built before 2000</b> comes from homes by year built (B25034). Median home value is for owner-occupied homes (B25077).</li>
 <li><b>Roof age is an estimate.</b> We assume an asphalt shingle roof lasts about 25 years; climate, ventilation, material and storms move that a lot.</li>
-<li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place.</li></ul>
+<li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place (or, for townships and consolidated city-counties, its Census town, township or county).</li></ul>
 <h2>Use this data</h2>
 <p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
 <h2>Is your roof due?</h2>
