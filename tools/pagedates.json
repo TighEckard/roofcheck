@@ -85,7 +85,7 @@
 "pub": "2026-12-02"
 },
 "/best-time-to-replace-roof/": {
-"h": "6fb8252fc42fce1e",
+"h": "121bfbcc0bbd3770",
 "mod": "2026-12-08",
 "pub": "2026-11-26"
 },
@@ -245,8 +245,8 @@
 "pub": "2026-12-02"
 },
 "/drip-edge/": {
-"h": "2722cc29647f8349",
-"mod": "2026-12-02",
+"h": "941f985472be722b",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/editorial-policy/": {
@@ -730,13 +730,13 @@
 "pub": "2026-12-02"
 },
 "/guides/": {
-"h": "7a29e8bfed85b171",
+"h": "0180bc252a70721d",
 "mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/gutter-replacement/": {
-"h": "9d117d7ba5661402",
-"mod": "2026-12-02",
+"h": "dd265ac2775b080a",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/hail-damage-roof/": {
@@ -1000,8 +1000,8 @@
 "pub": "2026-11-26"
 },
 "/roof-decking-replacement/": {
-"h": "7b20f1c9f6b1e96c",
-"mod": "2026-12-02",
+"h": "988eca12ad3eb7e4",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/roof-financing/": {
@@ -1030,8 +1030,8 @@
 "pub": "2026-12-02"
 },
 "/roof-insurance-claim/": {
-"h": "e02e0036da23d330",
-"mod": "2026-12-02",
+"h": "a9721fcc13ca0943",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roof-leak-after-snow/": {
@@ -1065,8 +1065,8 @@
 "pub": "2026-12-02"
 },
 "/roof-overlay-vs-tear-off/": {
-"h": "be0608c9743a91bd",
-"mod": "2026-12-01",
+"h": "6502ee6f142598cc",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roof-popping-noises/": {
@@ -1100,13 +1100,13 @@
 "pub": "2026-11-26"
 },
 "/roof-replacement-permit/": {
-"h": "c62b1940ad7c0805",
-"mod": "2026-11-26",
+"h": "46c8fee43b185810",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
-"h": "3038928e0d6a60d1",
-"mod": "2026-12-02",
+"h": "e9b570ccce5bdf2e",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roof-restoration/": {
@@ -1115,8 +1115,8 @@
 "pub": "2026-11-26"
 },
 "/roof-underlayment/": {
-"h": "c8cd219a96b48576",
-"mod": "2026-12-02",
+"h": "b7e0a6132509ffc1",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roof-valley-leak/": {
@@ -1130,8 +1130,8 @@
 "pub": "2026-11-26"
 },
 "/roof-warranty/": {
-"h": "346cfc6e18da10a0",
-"mod": "2026-12-02",
+"h": "b0410071339bbf75",
+"mod": "2026-12-08",
 "pub": "2026-11-26"
 },
 "/roofer-certifications/": {
@@ -8490,8 +8490,8 @@
 "pub": "2026-11-26"
 },
 "/roofing-glossary/": {
-"h": "bef6d9dce1af6b64",
-"mod": "2026-12-01",
+"h": "ef5ee24909de9f44",
+"mod": "2026-12-08",
 "pub": "2026-12-01"
 },
 "/roofing-materials/": {
@@ -8550,8 +8550,8 @@
 "pub": "2026-12-02"
 },
 "/skylight-replacement/": {
-"h": "8663390290a1ea3d",
-"mod": "2026-12-02",
+"h": "8fe01f0ff797bb57",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/slate-roof-cost/": {
@@ -8570,13 +8570,13 @@
 "pub": "2026-12-02"
 },
 "/solar-panel-removal-reinstall/": {
-"h": "d4d71f4285a36e21",
-"mod": "2026-12-02",
+"h": "7331a563ad891bca",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/solar-shingles-vs-solar-panels/": {
-"h": "e5967044bd354e88",
-"mod": "2026-12-02",
+"h": "260a88dff1abbced",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/spray-foam-vs-tpo/": {
@@ -8635,8 +8635,8 @@
 "pub": "2026-12-02"
 },
 "/synthetic-vs-felt-underlayment/": {
-"h": "6f2a239db8c4fd7e",
-"mod": "2026-12-02",
+"h": "7f4749ab6dd19027",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 },
 "/terms/": {
@@ -8690,8 +8690,8 @@
 "pub": "2026-11-26"
 },
 "/winter-roof-replacement/": {
-"h": "c0e9585105505937",
-"mod": "2026-12-02",
+"h": "39b4044ef072b4c6",
+"mod": "2026-12-08",
 "pub": "2026-12-02"
 }
 }
