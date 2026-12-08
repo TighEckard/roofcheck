@@ -161,17 +161,26 @@ def main():
     if gzc: alt.append(match(cities, gaz_places(gzc), "0600000US"))
     print(f"  fallbacks: {len(alt[0])} counties" + (f", {len(alt[1])} county subdivisions" if gzc else ""))
     want = {pl[1] for pl in m.values()} | {pl[1] for a in alt for pl in a.values()}
-    tabs = {}
-    for t in TABLES:
-        txt = open(os.path.join(offline, f"acsdt5y{y}-{t}.dat")).read() if offline else get(SF.format(y=y, t=t)).decode("latin-1")
-        tabs[t] = load_table(txt, want)
-        if t == "b25035":  # national medians for comparison
-            nat_line = next((ln for ln in txt.splitlines() if ln.startswith("0100000US|")), "")
-            nat_yb = num(nat_line.split("|")[1]) if nat_line else None
-        if t == "b25077":
-            nat_line = next((ln for ln in txt.splitlines() if ln.startswith("0100000US|")), "")
-            nat_val = num(nat_line.split("|")[1]) if nat_line else None
-        print(f"  {t}: {len(tabs[t])} places")
+    def load_tabs(y):
+        tabs, nat = {}, {}
+        for t in TABLES:
+            txt = open(os.path.join(offline, f"acsdt5y{y}-{t}.dat")).read() if offline else get(SF.format(y=y, t=t)).decode("latin-1")
+            tabs[t] = load_table(txt, want)
+            if t in ("b25035", "b25077"):  # national medians for comparison
+                nat_line = next((ln for ln in txt.splitlines() if ln.startswith("0100000US|")), "")
+                nat[t] = num(nat_line.split("|")[1]) if nat_line else None
+            print(f"  {t}: {len(tabs[t])} places")
+            # A new release can be listed before its files are complete (or still restricted): treat
+            # a table with almost no places like a missing one so we fall back to the previous year.
+            if not offline and len(tabs[t]) < 500: raise ValueError(f"{t} has only {len(tabs[t])} places")
+        return tabs, nat
+    for attempt in range(3):
+        try:
+            tabs, nat = load_tabs(y); break
+        except Exception as e:
+            if offline or attempt == 2: raise
+            print(f"  ACS {y - 4}-{y} not usable ({e}); trying {y - 1}"); y -= 1
+    nat_yb, nat_val = nat.get("b25035"), nat.get("b25077")
     out = {}
     def has(pl): return pl[1] in tabs["b25035"] and num(tabs["b25035"][pl[1]].get("B25035_E001"))
     keys = set(m) | {k for a in alt for k in a}
