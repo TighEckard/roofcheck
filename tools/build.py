@@ -685,6 +685,11 @@ mat_faq = [
  ("Is a metal roof worth the extra cost?", "It can be if you plan to stay in the home a long time. Metal usually costs more up front but often lasts two to three times as long as asphalt shingles and handles wind, snow and wildfire embers well."),
  ("What roof lasts the longest?", "Natural slate and clay tile can last a century or more when installed and maintained well. Their weight and cost limit where they're used."),
  ("Can I put a new roof over my old shingles?", "Some codes allow one extra layer of asphalt shingles over an existing layer, but many roofers recommend a full tear-off so they can inspect and repair the decking. Your local building code and the shingle manufacturer's warranty terms decide what's allowed."),
+ ("What is the cheapest roofing material?", "For pitched roofs, 3-tab asphalt shingles and rolled roofing cost the least, though most roofers now install architectural shingles, which cost a little more and last longer. For flat roofs, modified bitumen and EPDM rubber are usually the lowest-cost options. See <a href=\"/rolled-roofing-vs-shingles/\">rolled roofing vs shingles</a>."),
+ ("What is the best roofing material for hail?", "Class 4 impact-resistant shingles and heavier-gauge standing-seam metal hold up best, and in hail states many insurers offer a premium discount for Class 4 roofs. See <a href=\"/impact-resistant-shingles/\">impact-resistant shingles</a>."),
+ ("What is the best roofing material for hurricanes and high wind?", "Standing-seam metal, concrete or clay tile, and high-wind-rated architectural shingles installed to local code with a sealed roof deck. Installation details such as nailing pattern and edge metal matter as much as the product."),
+ ("What roofing material is best for a flat or commercial roof?", "TPO is the most common single-ply membrane on new commercial roofs, with EPDM rubber, PVC, modified bitumen, spray foam and roof coatings as the other main options. The best fit depends on the building, foot traffic, ponding water and budget. See <a href=\"/flat-roof-types/\">flat roof types</a>."),
+ ("Is synthetic slate or shake a good alternative?", "Often. Composite slate and shake give a similar look at a fraction of the weight of natural slate or tile, usually without extra framing, and many carry Class 4 impact and Class A fire ratings. See <a href=\"/synthetic-roofing/\">synthetic roofing</a>."),
 ]
 mats_rows = [
  ("Asphalt shingles", "15 to 30 years", "$", "Most homes; easy to repair; architectural shingles last longer than 3-tab"),
@@ -698,12 +703,32 @@ mats_rows = [
  ("Flat-roof membranes (TPE, EPDM, modified bitumen)", "15 to 30 years", "$$", "Low-slope and flat roofs"),
 ]
 mats_table = "<table class=\"snap\"><thead><tr><th>Material</th><th>Typical lifespan</th><th>Relative cost</th><th>Best for</th></tr></thead><tbody>" + "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td></tr>" for a, b, c, d in mats_rows) + "</tbody></table>"
-materials = article("/roofing-materials/", "Roofing Materials Compared: Asphalt vs Metal vs Tile vs Slate | Bedrock Roof", "Roofing materials compared: asphalt, metal, tile and slate",
- "Compare roofing materials side by side: typical lifespan, relative cost and which climates each one suits best.",
+materials = article("/roofing-materials/", "Roofing Materials Compared: Cost and Lifespan Chart (2026) | Bedrock Roof", "Roofing materials compared: asphalt, metal, tile and slate",
+ "Compare roofing materials side by side: installed cost per square foot, lifespan, weight, and which climates suit asphalt, metal, tile, slate, synthetic and flat-roof membranes.",
  "The right roof depends on your climate, budget, home style and how long you plan to stay. Here's how the main options compare.",
  f"""<div class="callout quick"><b>Quick answer:</b> Asphalt shingles are the cheapest and most common choice and typically last 15 to 30 years. Metal costs more but often lasts 40 to 70 years and handles wind, snow and embers well. Concrete and clay tile suit hot, sunny and hurricane-prone areas and can last 50 years or more. Slate lasts the longest but is the most expensive and heaviest.</div>
 <h2>Side-by-side comparison</h2>{mats_table}
 <p class="small">Lifespans are typical ranges and depend heavily on installation quality, ventilation, climate and maintenance. Relative cost compares installed price for a typical home, from $ (lowest) to $$$$ (highest).</p>
+<h2>Installed cost per square foot</h2>
+<table class="snap"><thead><tr><th>Material</th><th>Installed cost (per sq ft)</th><th>Details</th></tr></thead><tbody>
+<tr><td>Asphalt shingles</td><td>about $4 to $11 (full replacement)</td><td><a href="/roof-replacement-cost/">Roof replacement cost</a>, <a href="/architectural-vs-3-tab-shingles/">architectural vs 3-tab</a></td></tr>
+<tr><td>Metal</td><td>about $4 to $30</td><td><a href="/metal-roof-cost/">Metal roof cost</a>, <a href="/standing-seam-metal-roof/">standing seam</a></td></tr>
+<tr><td>Concrete tile</td><td>about $9 to $18</td><td><a href="/tile-roof-cost/">Tile roof cost</a>, <a href="/clay-vs-concrete-tile/">clay vs concrete</a></td></tr>
+<tr><td>Clay tile</td><td>about $8 to $25</td><td><a href="/tile-roof/">Tile roofs</a></td></tr>
+<tr><td>Natural slate</td><td>about $20 to $30</td><td><a href="/slate-roof-cost/">Slate roof cost</a></td></tr>
+<tr><td>Synthetic slate or shake</td><td>about $9 to $15</td><td><a href="/synthetic-roofing/">Synthetic roofing</a></td></tr>
+<tr><td>Cedar shake</td><td>about $6 to $15</td><td><a href="/cedar-shake-roof/">Cedar shake roofs</a></td></tr>
+<tr><td>Flat-roof membranes (mod bit, EPDM, TPO)</td><td>about $4 to $14</td><td><a href="/flat-roof-replacement-cost/">Flat roof replacement cost</a></td></tr></tbody></table>
+<p class="small">Ranges come from the national cost data (Angi, HomeAdvisor and others) cited on each linked page. Local labor, roof pitch, tear-off layers and decking repairs move the final price. For a ballpark on your own roof, try the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2>Weight, wind and fire ratings</h2>
+<table class="snap"><thead><tr><th>Material</th><th>Approx. weight (per 100 sq ft)</th><th>Fire rating</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Asphalt shingles</td><td>about 200 to 450 lb</td><td>Usually Class A</td><td>Architectural lines carry higher wind ratings than 3-tab</td></tr>
+<tr><td>Metal</td><td>about 50 to 150 lb</td><td>Class A (with rated underlayment)</td><td>Lightest option; standing seam handles high wind well</td></tr>
+<tr><td>Concrete or clay tile</td><td>about 600 to 1,100 lb</td><td>Class A</td><td>May need structural reinforcement when switching from shingles</td></tr>
+<tr><td>Natural slate</td><td>about 800 to 1,500 lb</td><td>Class A</td><td>Needs a strong roof frame and slate specialists</td></tr>
+<tr><td>Synthetic slate or shake</td><td>about 250 to 450 lb</td><td>Often Class A</td><td>Many products are also Class 4 impact rated</td></tr>
+<tr><td>Wood shake</td><td>about 300 to 450 lb</td><td>Varies; untreated is not Class A</td><td>Check wildfire rules before choosing</td></tr></tbody></table>
+<p class="small">Weights are typical ranges for planning; the product's spec sheet and your roofer have the exact figures for your roof.</p>
 <h2>How climate changes the choice</h2><ul>
 <li><b>Hail country</b> (Texas to the Dakotas and the Front Range): impact-resistant shingles or metal. See <a href="/hail-damage-roof/">hail damage</a>.</li>
 <li><b>Hurricane coasts</b>: high-wind-rated shingles, tile or standing-seam metal installed to local wind codes, plus a sealed roof deck.</li>
@@ -712,6 +737,22 @@ materials = article("/roofing-materials/", "Roofing Materials Compared: Asphalt 
 <li><b>Wildfire areas</b>: Class A fire-rated roofing, such as asphalt, metal or tile, with ember-resistant vents.</li>
 <li><b>Wet Pacific Northwest</b>: moss-resistant shingles or metal, with careful flashing.</li></ul>
 <p>Our <a href="/roofers/">city pages</a> list the main roof risks and common material choices for each city.</p>
+<h2>Commercial and flat-roof materials</h2>
+<p>Low-slope roofs on businesses, apartments and warehouses use membranes and coatings instead of shingles:</p><ul>
+<li><b>TPO</b>: white, heat-welded single-ply membrane; the most common choice on new commercial roofs. See <a href="/tpo-vs-epdm/">TPO vs EPDM</a> and <a href="/tpo-vs-pvc/">TPO vs PVC</a>.</li>
+<li><b>EPDM rubber</b>: durable black or white rubber sheet with a long track record.</li>
+<li><b>Modified bitumen</b>: layered asphalt-based roll roofing, common on small flat roofs. See <a href="/modified-bitumen-vs-tpo/">modified bitumen vs TPO</a>.</li>
+<li><b>Spray foam (SPF)</b>: seamless insulation and roof in one. See <a href="/spray-foam-vs-tpo/">spray foam vs TPO</a>.</li>
+<li><b>Roof coatings</b>: silicone or acrylic layers that can extend an aging roof's life. See <a href="/commercial-roof-coatings/">commercial roof coatings</a>.</li>
+<li><b>Metal</b>: standing-seam and panel systems on low-slope buildings. See <a href="/commercial-metal-roof/">commercial metal roofs</a>.</li></ul>
+<p>Need a commercial roof priced? <a href="/get-quotes/">Request a free commercial roofing quote</a>.</p>
+<h2>Compare two materials head to head</h2><ul>
+<li><a href="/metal-roof-vs-shingles/">Metal roof vs shingles</a></li>
+<li><a href="/asphalt-shingles-vs-tile/">Asphalt shingles vs tile</a></li>
+<li><a href="/metal-roof-vs-tile/">Metal roof vs tile</a></li>
+<li><a href="/cedar-shake-vs-asphalt-shingles/">Cedar shake vs asphalt shingles</a></li>
+<li><a href="/standing-seam-vs-metal-shingles/">Standing seam vs metal shingles</a></li>
+<li><a href="/solar-shingles-vs-solar-panels/">Solar shingles vs solar panels</a></li></ul>
 <h2>Questions to ask about any material</h2><ol><li>What wind and impact ratings does this product have, and what does my local code require?</li><li>What does the manufacturer's warranty cover, and does it require a certified installer?</li><li>What underlayment, flashing and ventilation are included in the quote?</li><li>Can my roof structure carry the weight? (Important for tile and slate.)</li><li>Are there HOA or historic-district rules on color or material?</li></ol>
 <p>Material is only part of the cost. See <a href="/roof-replacement-cost/">roof replacement cost</a> and <a href="/how-long-does-a-roof-last/">how long a roof lasts</a>.</p>""",
  "Roofing materials", P["metal"], mat_faq)
