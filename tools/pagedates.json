@@ -730,8 +730,8 @@
 "pub": "2026-12-02"
 },
 "/guides/": {
-"h": "0180bc252a70721d",
-"mod": "2026-12-08",
+"h": "b3b9f9fc029eebe8",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/gutter-replacement/": {
@@ -1100,8 +1100,8 @@
 "pub": "2026-11-26"
 },
 "/roof-replacement-permit/": {
-"h": "46c8fee43b185810",
-"mod": "2026-12-08",
+"h": "30512e75cfbcd920",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
@@ -1130,8 +1130,8 @@
 "pub": "2026-11-26"
 },
 "/roof-warranty/": {
-"h": "b0410071339bbf75",
-"mod": "2026-12-08",
+"h": "df93982c595ecdbd",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/roofer-certifications/": {
