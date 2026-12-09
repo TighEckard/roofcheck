@@ -289,19 +289,33 @@ G2 = [
  "Premiums, ACV payouts, non-renewal and options.",
  ["/insurance-roof-replacement/", "/roof-insurance-claim/", "/roof-inspection/", "/signs-you-need-a-new-roof/"]),
 
-("/emergency-roof-tarp/", "Emergency Roof Tarping: What to Do After Damage | Bedrock Roof", "Emergency roof tarping after storm damage",
- "How to protect your home with an emergency roof tarp after a storm, when to call a pro, what insurance usually covers, and how long a tarp lasts.",
+("/emergency-roof-tarp/", "Emergency Roof Tarping: Cost, Steps and Insurance (2026) | Bedrock Roof", "Emergency roof tarping: cost, steps and insurance",
+ "Emergency roof tarping usually costs $175 to $700 (about $450 average, $0.70 to $2 per sq ft). How a tarp is installed, insurance, FEMA Blue Roof and how long it lasts.",
  "After a storm opens up your roof, a tarp buys time and limits water damage until repairs.",
  """<div class="callout quick"><b>Quick answer:</b> If storm damage lets water in, an emergency tarp can prevent much bigger interior damage. Most homeowner policies expect you to take reasonable steps to prevent further damage, and many cover the cost of emergency tarping as part of a covered claim. Climbing a damaged, wet roof is dangerous, so hire a roofer or emergency service when you can. Keep photos and receipts.</div>
 <h2>Right after the storm</h2><ol><li>Stay safe. Stay off the roof in wind, rain or darkness, and watch for downed power lines.</li><li>Photograph damage outside and inside before anything is moved.</li><li>Catch water inside with buckets and move belongings.</li><li>Call a roofer or tarping service, and call your insurer to start a claim.</li></ol>
 <h2>How a proper tarp is installed</h2><ul><li>A heavy-duty tarp extending well past the damaged area, ideally over the ridge so water runs off.</li><li>Fastened with wood battens screwed or nailed through the tarp's edges, not just weighed down with bricks.</li><li>Edges sealed so wind can't get under it.</li></ul>
-<h2>How long a tarp lasts</h2><p>A tarp is temporary. Sun and wind wear it down, so schedule permanent repairs as soon as possible. After hurricanes, some areas have free federal or local temporary roofing programs; check official announcements.</p>
+<h2 id="cost">How much does emergency roof tarping cost?</h2><p>HomeGuide's national figures put professional roof tarping at <b>$175 to $700</b>, about <b>$450</b> on average, or <b>$0.70 to $2.00 per square foot</b> of covered roof on most one-story homes. Emergency and after-hours calls run higher, about $1.00 to $2.80 per square foot, and some companies add a $100 to $200 call-out fee. After a major storm, demand spikes and prices rise.</p>
+<table><thead><tr><th>Area tarped</th><th>Typical installed cost</th></tr></thead><tbody>
+<tr><td>100 sq ft (small hole or a few missing shingles)</td><td>$70&ndash;$200</td></tr>
+<tr><td>250 sq ft</td><td>$175&ndash;$500</td></tr>
+<tr><td>500 sq ft (one roof slope section)</td><td>$350&ndash;$1,000</td></tr>
+<tr><td>1,000 sq ft</td><td>$700&ndash;$2,000</td></tr>
+<tr><td>2,000 sq ft (most of a roof)</td><td>$1,400&ndash;$4,000</td></tr></tbody></table>
+<p>A heavy-duty tarp alone costs about $15 to $45 for common 10x20 to 20x25 sizes; the rest is labor, battens and risk. <span class="src">Source: <a href="https://www.homeguide.com/costs/roof-tarp-cost" rel="nofollow noopener" target="_blank">HomeGuide, roof tarp cost</a>.</span></p>
+<h2>Tarping a roof step by step (what a pro does)</h2><ol><li>Measure the damaged area and pick a tarp at least 4 feet larger on every side, long enough to run over the ridge.</li><li>Clear loose debris and broken branches from the area.</li><li>Roll the top edge of the tarp around a 2x4 batten, run it over the ridge to the other slope, and screw the batten down so water can't get under the high side.</li><li>Fasten battens along the sides and bottom edge through the tarp into the roof deck.</li><li>Check that water flows off the tarp and not under it, and photograph the finished tarp for your insurer.</li></ol>
+<p>Ladder and roof falls are a leading cause of home injury. Don't climb a wet, steep or storm-damaged roof; hire it out.</p>
+<h2>Free tarps after disasters: FEMA and Operation Blue Roof</h2><p>After some federally declared disasters, FEMA and the U.S. Army Corps of Engineers run <b>Operation Blue Roof</b>, which installs free blue tarps on qualifying primary homes while permanent repairs are arranged. It only runs in declared areas and for a limited sign-up window, so watch official FEMA and county announcements. Never pay someone who claims to be "with FEMA."</p>
+<h2>Commercial roofs</h2><p>Flat and low-slope business roofs are usually protected with temporary membrane patches, sandbagged poly, or shrink wrap instead of a tarp nailed through the roof. A roofer should also clear drains so water doesn't pool on the temporary cover. See <a href="/commercial-roof-leak/">commercial roof leaks</a>.</p>
+<h2>How long a tarp lasts</h2><p>A tarp is temporary. A good heavy-duty tarp installed with battens typically holds up for weeks to a few months; sun, wind and debris wear it down faster. Many insurers expect permanent repairs to move forward promptly, and a long-term tarp can let water and mold in around fasteners. Schedule permanent repairs as soon as possible.</p>
 <p>More: <a href="/storm-damage/">storm damage guide</a> and <a href="/roof-insurance-claim/">filing a claim</a>.</p>""",
  "Emergency tarp", "crew3",
  [("Does insurance pay for an emergency roof tarp?", "Often, as part of a covered claim, because policies expect you to prevent further damage. Keep the invoice and photos and check your policy."),
   ("Can I tarp my roof myself?", "It's possible on a low, dry, safe roof, but falls are a real risk. A roofer or tarping service is safer, especially on steep or wet roofs."),
   ("How long can a roof tarp stay on?", "It's meant to be temporary. Tarps degrade in sun and wind, so plan permanent repairs promptly."),
-  ("Should I sign with the company that tarps my roof?", "You can hire a company to tarp without signing a full repair contract. Read anything carefully before signing, especially assignment-of-benefits forms.")],
+  ("Should I sign with the company that tarps my roof?", "You can hire a company to tarp without signing a full repair contract. Read anything carefully before signing, especially assignment-of-benefits forms."),
+  ("How much does it cost to tarp a roof?", "Usually $175 to $700, about $450 on average, or roughly $0.70 to $2 per square foot. Emergency and after-hours service costs more."),
+  ("Is there free roof tarping after a hurricane?", "After some federally declared disasters, FEMA and the Army Corps of Engineers offer free tarps through Operation Blue Roof for qualifying primary homes. Check official announcements.")],
  "Stay safe, limit damage and what insurance covers.",
  ["/storm-damage/", "/roof-leak/", "/roof-insurance-claim/", "/roofing-scams/"]),
 ("/roof-overlay-vs-tear-off/", "Roof Overlay vs Tear-Off: Can You Shingle Over? | Bedrock Roof", "Roof overlay vs. tear-off: can you put new shingles over old?",

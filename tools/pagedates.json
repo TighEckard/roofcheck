@@ -15,8 +15,8 @@
 "pub": "2026-12-02"
 },
 "/animals-in-roof/": {
-"h": "c2aff4abcbc79275",
-"mod": "2026-12-02",
+"h": "a9e6bb1f7330cac5",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/apartment-roofing/": {
@@ -245,8 +245,8 @@
 "pub": "2026-12-02"
 },
 "/drip-edge/": {
-"h": "941f985472be722b",
-"mod": "2026-12-08",
+"h": "2953df487310308c",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/editorial-policy/": {
@@ -255,13 +255,13 @@
 "pub": "2026-11-26"
 },
 "/emergency-roof-repair/": {
-"h": "9c0bb332af667a00",
-"mod": "2026-12-01",
+"h": "1323f28920d4dbfd",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/emergency-roof-tarp/": {
-"h": "2f6987df239dfbc6",
-"mod": "2026-12-02",
+"h": "48b2c7561ff6aeda",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/es/": {
@@ -730,13 +730,13 @@
 "pub": "2026-12-02"
 },
 "/guides/": {
-"h": "b3b9f9fc029eebe8",
+"h": "6d84283d1c73b33d",
 "mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/gutter-replacement/": {
-"h": "dd265ac2775b080a",
-"mod": "2026-12-08",
+"h": "716d23e5eb8e5a9c",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/hail-damage-roof/": {
@@ -785,18 +785,18 @@
 "pub": "2026-11-26"
 },
 "/hurricane-roof-preparation/": {
-"h": "4781dff7d3a2eefa",
-"mod": "2026-12-02",
+"h": "af768e91178b14d8",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/ice-dams/": {
-"h": "0fb12962b6a4a1d5",
-"mod": "2026-12-08",
+"h": "4c3b3f8880c201ac",
+"mod": "2026-12-09",
 "pub": "2026-11-26"
 },
 "/ice-storm-roof-damage/": {
-"h": "cef771c0914c0685",
-"mod": "2026-12-02",
+"h": "b8ec2893b055536e",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/impact-resistant-shingles/": {
@@ -835,8 +835,8 @@
 "pub": "2026-12-02"
 },
 "/missing-shingles/": {
-"h": "a7f74234db67d365",
-"mod": "2026-12-02",
+"h": "13a2574f5f66dad7",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/mixed-use-building-roofing/": {
@@ -900,8 +900,8 @@
 "pub": "2026-12-02"
 },
 "/porch-roof-repair/": {
-"h": "2b91547ae86725ff",
-"mod": "2026-12-02",
+"h": "7f17336636633f47",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/privacy/": {
@@ -925,8 +925,8 @@
 "pub": "2026-12-02"
 },
 "/rental-property-roofing/": {
-"h": "11811513b4928703",
-"mod": "2026-12-02",
+"h": "3b63686d2f6ea698",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/repair-or-replace-roof-quiz/": {
@@ -960,8 +960,8 @@
 "pub": "2026-12-02"
 },
 "/ridge-vent-vs-box-vent/": {
-"h": "d47551c1e6634222",
-"mod": "2026-12-02",
+"h": "c3d5aa5f6c6f6ddd",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/rolled-roofing-vs-shingles/": {
@@ -8565,8 +8565,8 @@
 "pub": "2026-12-02"
 },
 "/soffit-and-fascia-repair/": {
-"h": "7f0677e90435362e",
-"mod": "2026-12-02",
+"h": "0b7e565e7bfd50d5",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/solar-panel-removal-reinstall/": {
@@ -8670,8 +8670,8 @@
 "pub": "2026-12-02"
 },
 "/tree-fell-on-roof/": {
-"h": "40fa34528b58a910",
-"mod": "2026-12-02",
+"h": "02e7809d037d96c7",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/warehouse-roofing/": {
@@ -8680,8 +8680,8 @@
 "pub": "2026-12-02"
 },
 "/wind-damage-roof/": {
-"h": "ef82dc5af50f15f2",
-"mod": "2026-12-02",
+"h": "5dd921ebc978efc6",
+"mod": "2026-12-09",
 "pub": "2026-12-02"
 },
 "/wind-mitigation-inspection/": {
