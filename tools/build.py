@@ -326,6 +326,10 @@ choose_faq = [
  ("How do I check a roofer's license?", "Search your state's contractor licensing board website using the company's name or license number. Licensing rules vary by state, and in some states roofers are licensed by the city or county instead."),
  ("Should I pay a deposit up front?", "A reasonable deposit for materials is common, but be cautious with anyone who wants most or all of the money before work starts, or wants cash only. Check whether your state limits deposits."),
  ("How many quotes should I get?", "For a full replacement, two or three written quotes covering the same scope is a good rule of thumb."),
+ ("How do I find a good roofer near me?", "Start with roofers that have a local address and a few years of history in your area, check their license and insurance, read reviews on more than one independent site, and ask neighbors who reroofed recently. You can also <a href=\"/get-quotes/\">request a free quote</a> and we'll try to match you with one independent local roofer."),
+ ("Is the cheapest roofing quote a bad sign?", "Not always, but a price far below the others often means something is missing: underlayment, new flashing, decking allowance, permit or cleanup. Compare quotes line by line before deciding."),
+ ("Should I use a roofer my insurance company recommends?", "You can, but you usually aren't required to. You can choose your own licensed contractor and share their estimate with your adjuster."),
+ ("What is a manufacturer-certified roofer?", "Shingle makers like GAF, Owens Corning and CertainTeed certify roofers who meet their training and business requirements. Certified installers can often offer longer system warranties. See <a href=\"/roofer-certifications/\">roofer certifications</a>."),
 ]
 choose = article("/choosing-a-roofer/", "How to Choose a Roofer: Checklist and Red Flags | Bedrock Roof", "How to choose a roofer you can trust",
  "A homeowner checklist for hiring a roofing contractor: license, insurance, written estimates, warranties and red flags.",
@@ -346,7 +350,19 @@ choose = article("/choosing-a-roofer/", "How to Choose a Roofer: Checklist and R
 <li>A price far below every other quote.</li></ul>
 <h2>7 questions to ask any roofer</h2>
 <ol><li>What's your license number, and can I see your insurance certificates?</li><li>Will you pull the permit?</li><li>Who will be on the roof: your crew or subcontractors?</li><li>What exactly does the quote include, and how is rotted decking priced?</li><li>What warranties do I get, and who backs them?</li><li>How long will the job take and how do you protect my yard and gutters?</li><li>Can I talk to two customers whose roofs you did this year?</li></ol>
-<p>Roofers we connect you with are independent businesses. We encourage you to run every one through this checklist.</p>""",
+<h2>How to compare roofing quotes</h2>
+<table class="snap"><thead><tr><th>Line item</th><th>What to check</th></tr></thead><tbody>
+<tr><td>Tear-off</td><td>Full tear-off or overlay, and how many layers come off. See <a href="/roof-overlay-vs-tear-off/">overlay vs tear-off</a>.</td></tr>
+<tr><td>Shingle or material</td><td>Brand, product line and color, not just "architectural".</td></tr>
+<tr><td>Underlayment</td><td>Synthetic or felt, and ice-and-water barrier at eaves and valleys.</td></tr>
+<tr><td>Decking</td><td>Price per sheet for rotted plywood, since it's only found after tear-off. See <a href="/roof-decking-replacement/">decking replacement</a>.</td></tr>
+<tr><td>Flashing and vents</td><td>New drip edge, pipe boots and step flashing, or reused.</td></tr>
+<tr><td>Permit and cleanup</td><td>Who pulls the permit, dumpster, magnetic nail sweep.</td></tr>
+<tr><td>Warranty</td><td>Manufacturer warranty level and the roofer's workmanship years, in writing.</td></tr>
+<tr><td>Payment schedule</td><td>Deposit size and when the rest is due. See <a href="/roofer-deposit/">roofer deposits</a>.</td></tr></tbody></table>
+<p>Typical price ranges are in <a href="/roof-replacement-cost/">roof replacement cost</a>, and you can get a ballpark for your own roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>. Our <a href="/roofers/">state and city pages</a> explain each state's roofer licensing rules.</p>
+<h2>Roofer, or general contractor?</h2><p>For a reroof, a dedicated roofing company is usually the better pick: their crews do roofs every day and the warranty comes straight from them. A general contractor makes sense when the roof is part of a bigger remodel. See <a href="/roofer-vs-general-contractor/">roofer vs general contractor</a>.</p>
+<p>Roofers we connect you with are independent businesses. We encourage you to run every one through this checklist, and to read <a href="/roofing-contract/">what belongs in a roofing contract</a> before you sign.</p>""",
  "Choosing a roofer", P["crew3"], choose_faq)
 
 def _storm_hub_data():
@@ -588,22 +604,56 @@ signs = article("/signs-you-need-a-new-roof/", "11 Signs You Need a New Roof (an
  "Signs you need a new roof", P["tearoff"], signs_faq)
 
 life_faq = [
- ("What makes a roof wear out faster?", "Intense sun and heat, poor attic ventilation, storms, trees rubbing or dropping debris, and poor installation all shorten a roof's life."),
- ("Does a warranty tell me how long my roof will last?", "Not exactly. Manufacturer warranties cover material defects and often have conditions. Ask your roofer to explain what's covered and for how long."),
+ ("How long does a shingle roof last?", "Most asphalt shingle roofs last about 15 to 30 years. Older 3-tab shingles sit at the low end, often 15 to 20 years, while architectural (dimensional) shingles commonly last 25 to 30 years when installed and ventilated well. Hot, sunny and hail-prone climates shorten that."),
+ ("How long does a metal roof last?", "Standing-seam metal roofs often last 40 to 70 years. Exposed-fastener metal panels are usually closer to 30 to 50 years, and their screws and washers need checking every several years."),
+ ("How do I find out how old my roof is?", "Check closing documents or the home inspection report from when you bought the house, look up the roofing permit on your city or county permit website, ask the previous owner or neighbors who reroofed at the same time, or have a roofer estimate the age during an inspection."),
+ ("Should I replace a 20-year-old roof?", "Not automatically. A 20-year-old architectural shingle roof in good shape may have years left, while a 20-year-old 3-tab roof in a hot or hail-prone area is often near the end. An inspection that looks at granule loss, curling, cracking and leaks tells you more than the age alone."),
+ ("Does roof age affect homeowners insurance?", "Often, yes. Many insurers look at roof age when writing or renewing a policy, and some switch older roofs from replacement-cost to actual-cash-value coverage or decline to insure roofs past a certain age. Rules vary by insurer and state. See <a href=\"/old-roof-insurance/\">insurance for an old roof</a>."),
+ ("What makes a roof wear out faster?", "Intense sun and heat, poor attic ventilation, hail and wind storms, trees rubbing or dropping debris, clogged gutters, and poor installation all shorten a roof's life."),
+ ("Does a warranty tell me how long my roof will last?", "Not exactly. A 30-year or lifetime shingle warranty covers manufacturing defects, usually with conditions and prorating, and is not a promise of lifespan. The roofer's separate workmanship warranty covers installation errors, often for far fewer years."),
 ]
-life = article("/how-long-does-a-roof-last/", "How Long Does a Roof Last? Lifespan by Material | Bedrock Roof", "How long does a roof last?",
- "Typical lifespans for asphalt shingle, metal, tile, slate and wood roofs, and what shortens them.",
- "Every roof wears out eventually. Here's roughly how long common roofing materials last and what affects their lifespan.",
- """<p>These are general ranges. Climate, installation quality, ventilation and maintenance can move the real number a lot in either direction.</p>
-<table><thead><tr><th>Material</th><th>Typical lifespan</th></tr></thead><tbody>
-<tr><td>Asphalt shingles</td><td>Roughly 15 to 30 years, with architectural shingles at the longer end</td></tr>
-<tr><td>Metal</td><td>Often 40 years or more</td></tr>
-<tr><td>Wood shakes</td><td>Roughly 20 to 40 years with upkeep</td></tr>
-<tr><td>Clay or concrete tile</td><td>50 years or more for the tiles, though the underlayment may need replacing sooner</td></tr>
-<tr><td>Slate</td><td>Often 75 years or more</td></tr>
-<tr><td>Flat roofs (TPO, EPDM, modified bitumen)</td><td>Roughly 15 to 30 years depending on the system</td></tr></tbody></table>
-<h2>What shortens a roof's life</h2><ul><li>Hot, sunny climates and strong UV.</li><li>Hail, wind and storms.</li><li>Poor attic ventilation that traps heat and moisture.</li><li>Overhanging trees, clogged gutters and moss.</li><li>Poor installation.</li></ul>
-<h2>How to make it last</h2><ul><li>Keep gutters clean and trim back branches.</li><li>Have the roof checked after major storms.</li><li>Fix small problems like loose flashing or cracked pipe boots early.</li><li>Make sure the attic is properly ventilated and insulated.</li></ul>""",
+life_rows = [
+ ("3-tab asphalt shingles", "15 to 20 years", "Thin, flat shingles; first to fail in sun and wind"),
+ ("Architectural asphalt shingles", "25 to 30 years", "The most common new roof today"),
+ ("Impact-resistant (Class 4) shingles", "25 to 30 years", "Better hail survival; possible insurance discount"),
+ ("Standing-seam metal", "40 to 70 years", "Concealed fasteners; long life"),
+ ("Exposed-fastener metal panels", "30 to 50 years", "Check screws and washers every few years"),
+ ("Wood shakes", "20 to 40 years", "Needs upkeep; shorter in wet climates"),
+ ("Concrete tile", "50 years or more", "Underlayment often needs replacing at 20 to 30 years"),
+ ("Clay tile", "50 to 100 years", "Same underlayment caveat as concrete"),
+ ("Natural slate", "75 to 100+ years", "Flashing and fasteners often fail before the slate"),
+ ("Flat roofs: TPO, EPDM, modified bitumen", "15 to 30 years", "Depends on thickness, seams and drainage"),
+]
+life_table = "<table class=\"snap\"><thead><tr><th>Material</th><th>Typical lifespan</th><th>Notes</th></tr></thead><tbody>" + "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in life_rows) + "</tbody></table>"
+life = article("/how-long-does-a-roof-last/", "How Long Does a Roof Last? Lifespan by Material (2026 Chart) | Bedrock Roof", "How long does a roof last?",
+ "How long a roof lasts by material: shingles 15 to 30 years, metal 40 to 70, tile 50+, slate 75+. How climate shortens it, how to tell your roof's age, and when to replace.",
+ "Every roof wears out eventually. Here's how long each common roofing material lasts, what shortens it, and how to tell how much life your roof has left.",
+ f"""<div class="callout quick"><b>Quick answer:</b> An asphalt shingle roof typically lasts 15 to 30 years (3-tab about 15 to 20, architectural about 25 to 30). Metal roofs last about 40 to 70 years, concrete and clay tile 50 years or more, and slate 75 to 100 years or longer. Flat commercial membranes usually last 15 to 30 years. Hot sun, hail, poor ventilation and bad installation can cut these numbers by a third or more.</div>
+<h2>Roof lifespan by material</h2>{life_table}
+<p class="small">Typical ranges for a properly installed and ventilated roof, consistent with industry references such as <a href="https://www.nachi.org/life-expectancy.htm" rel="nofollow noopener">InterNACHI's life expectancy chart</a>. Real lifespans depend on climate, installation, ventilation and maintenance. For low-slope commercial systems see <a href="/commercial-roof-lifespan/">commercial roof lifespan</a>.</p>
+<h2>How climate changes the number</h2><ul>
+<li><b>Hot, sunny South and Southwest</b> (Florida, Texas, Arizona, Nevada): heat and UV dry out asphalt shingles, so 15 to 20 years is common for many shingle roofs. Tile and reflective metal hold up better.</li>
+<li><b>Hail belt</b> (Texas to the Dakotas and Colorado's Front Range): a single storm can end a roof's life early. Many roofs here are replaced on insurance claims long before they wear out. See <a href="/hail-damage-roof/">hail damage</a>.</li>
+<li><b>Hurricane coasts</b>: wind lifts and tears shingles; roofs installed to newer wind codes last longer. See <a href="/best-roof-for-hurricanes/">best roof for hurricanes</a>.</li>
+<li><b>Cold, snowy North</b>: freeze-thaw cycles and <a href="/ice-dams/">ice dams</a> damage the eaves; good ventilation and an ice-and-water barrier matter most.</li>
+<li><b>Wet Pacific Northwest</b>: moss and constant moisture shorten shingle and wood roofs. See <a href="/moss-on-roof/">moss on a roof</a>.</li></ul>
+<p>Each of our <a href="/roofers/">city pages</a> lists the local climate risks for roofs and the median age of homes there, from Census data. See the full ranking in <a href="/home-age-by-city/">home age by city</a>.</p>
+<h2>How to tell how old your roof is</h2><ol>
+<li><b>Paperwork:</b> your purchase documents, seller disclosure or home inspection report often list the roof's age.</li>
+<li><b>Permit records:</b> most cities and counties have a permit search website. A reroof permit shows the date the current roof went on.</li>
+<li><b>Ask around:</b> previous owners, or neighbors whose homes were built and reroofed at the same time.</li>
+<li><b>Inspection:</b> a roofer can estimate age from the shingle style, granule loss and wear. A <a href="/free-roof-inspection/">free roof inspection</a> also tells you how much life is left.</li></ol>
+<p>Then plug the age, material and your climate into the <a href="/roof-life-calculator/">roof life calculator</a> for an estimate of remaining years.</p>
+<h2>Signs your roof is near the end</h2><ul>
+<li>Shingles curling, cupping or cracking, or bare spots where granules have worn off (<a href="/granules-in-gutters/">granules in the gutters</a> are an early clue).</li>
+<li>Missing shingles after ordinary wind.</li>
+<li>Leaks or <a href="/ceiling-water-stain/">ceiling stains</a> in more than one spot.</li>
+<li>A sagging roofline or soft spots in the decking.</li>
+<li>Daylight through the roof boards in the attic.</li></ul>
+<p>See the full list of <a href="/signs-you-need-a-new-roof/">11 signs you need a new roof</a>.</p>
+<h2>Repair or replace an aging roof?</h2><p>A common rule of thumb: once a roof has used about two-thirds of its expected life, money spent on big repairs is often better put toward a replacement, especially if the damage covers more than about a third of the roof. A single leak on a younger roof is usually worth repairing. Read <a href="/roof-repair-or-replace/">repair or replace your roof</a> or take the <a href="/repair-or-replace-roof-quiz/">1-minute quiz</a>, and check typical prices in <a href="/roof-replacement-cost/">roof replacement cost</a>.</p>
+<h2>Roof age and insurance</h2><p>Insurers increasingly price policies on roof age. Some pay only actual cash value (depreciated) on older roofs, some require an inspection past a certain age, and some won't write new policies on roofs older than about 15 to 20 years. Florida has its own rules; see <a href="/florida-roof-age-insurance-law/">Florida's roof age insurance law</a>. If your insurer is asking about your roof's age, a <a href="/four-point-inspection/">4-point inspection</a> or roof certification may be needed.</p>
+<h2>How to make your roof last longer</h2><ul><li>Keep gutters clean and trim back branches.</li><li>Have the roof checked after major storms and every few years as it ages.</li><li>Fix small problems like loose flashing or cracked <a href="/pipe-boot-leak/">pipe boots</a> early.</li><li>Make sure the attic is properly <a href="/roof-ventilation/">ventilated</a> and insulated.</li><li>Don't pressure-wash shingles; use gentle cleaning for algae and moss.</li></ul>""",
  "Roof lifespan", P["home2"], life_faq)
 
 # ------------------------------------------------------------------ in-depth guides (Nov 2026)
@@ -635,6 +685,11 @@ mat_faq = [
  ("Is a metal roof worth the extra cost?", "It can be if you plan to stay in the home a long time. Metal usually costs more up front but often lasts two to three times as long as asphalt shingles and handles wind, snow and wildfire embers well."),
  ("What roof lasts the longest?", "Natural slate and clay tile can last a century or more when installed and maintained well. Their weight and cost limit where they're used."),
  ("Can I put a new roof over my old shingles?", "Some codes allow one extra layer of asphalt shingles over an existing layer, but many roofers recommend a full tear-off so they can inspect and repair the decking. Your local building code and the shingle manufacturer's warranty terms decide what's allowed."),
+ ("What is the cheapest roofing material?", "For pitched roofs, 3-tab asphalt shingles and rolled roofing cost the least, though most roofers now install architectural shingles, which cost a little more and last longer. For flat roofs, modified bitumen and EPDM rubber are usually the lowest-cost options. See <a href=\"/rolled-roofing-vs-shingles/\">rolled roofing vs shingles</a>."),
+ ("What is the best roofing material for hail?", "Class 4 impact-resistant shingles and heavier-gauge standing-seam metal hold up best, and in hail states many insurers offer a premium discount for Class 4 roofs. See <a href=\"/impact-resistant-shingles/\">impact-resistant shingles</a>."),
+ ("What is the best roofing material for hurricanes and high wind?", "Standing-seam metal, concrete or clay tile, and high-wind-rated architectural shingles installed to local code with a sealed roof deck. Installation details such as nailing pattern and edge metal matter as much as the product."),
+ ("What roofing material is best for a flat or commercial roof?", "TPO is the most common single-ply membrane on new commercial roofs, with EPDM rubber, PVC, modified bitumen, spray foam and roof coatings as the other main options. The best fit depends on the building, foot traffic, ponding water and budget. See <a href=\"/flat-roof-types/\">flat roof types</a>."),
+ ("Is synthetic slate or shake a good alternative?", "Often. Composite slate and shake give a similar look at a fraction of the weight of natural slate or tile, usually without extra framing, and many carry Class 4 impact and Class A fire ratings. See <a href=\"/synthetic-roofing/\">synthetic roofing</a>."),
 ]
 mats_rows = [
  ("Asphalt shingles", "15 to 30 years", "$", "Most homes; easy to repair; architectural shingles last longer than 3-tab"),
@@ -648,12 +703,32 @@ mats_rows = [
  ("Flat-roof membranes (TPE, EPDM, modified bitumen)", "15 to 30 years", "$$", "Low-slope and flat roofs"),
 ]
 mats_table = "<table class=\"snap\"><thead><tr><th>Material</th><th>Typical lifespan</th><th>Relative cost</th><th>Best for</th></tr></thead><tbody>" + "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td></tr>" for a, b, c, d in mats_rows) + "</tbody></table>"
-materials = article("/roofing-materials/", "Roofing Materials Compared: Asphalt vs Metal vs Tile vs Slate | Bedrock Roof", "Roofing materials compared: asphalt, metal, tile and slate",
- "Compare roofing materials side by side: typical lifespan, relative cost and which climates each one suits best.",
+materials = article("/roofing-materials/", "Roofing Materials Compared: Cost and Lifespan Chart (2026) | Bedrock Roof", "Roofing materials compared: asphalt, metal, tile and slate",
+ "Compare roofing materials side by side: installed cost per square foot, lifespan, weight, and which climates suit asphalt, metal, tile, slate, synthetic and flat-roof membranes.",
  "The right roof depends on your climate, budget, home style and how long you plan to stay. Here's how the main options compare.",
  f"""<div class="callout quick"><b>Quick answer:</b> Asphalt shingles are the cheapest and most common choice and typically last 15 to 30 years. Metal costs more but often lasts 40 to 70 years and handles wind, snow and embers well. Concrete and clay tile suit hot, sunny and hurricane-prone areas and can last 50 years or more. Slate lasts the longest but is the most expensive and heaviest.</div>
 <h2>Side-by-side comparison</h2>{mats_table}
 <p class="small">Lifespans are typical ranges and depend heavily on installation quality, ventilation, climate and maintenance. Relative cost compares installed price for a typical home, from $ (lowest) to $$$$ (highest).</p>
+<h2>Installed cost per square foot</h2>
+<table class="snap"><thead><tr><th>Material</th><th>Installed cost (per sq ft)</th><th>Details</th></tr></thead><tbody>
+<tr><td>Asphalt shingles</td><td>about $4 to $11 (full replacement)</td><td><a href="/roof-replacement-cost/">Roof replacement cost</a>, <a href="/architectural-vs-3-tab-shingles/">architectural vs 3-tab</a></td></tr>
+<tr><td>Metal</td><td>about $4 to $30</td><td><a href="/metal-roof-cost/">Metal roof cost</a>, <a href="/standing-seam-metal-roof/">standing seam</a></td></tr>
+<tr><td>Concrete tile</td><td>about $9 to $18</td><td><a href="/tile-roof-cost/">Tile roof cost</a>, <a href="/clay-vs-concrete-tile/">clay vs concrete</a></td></tr>
+<tr><td>Clay tile</td><td>about $8 to $25</td><td><a href="/tile-roof/">Tile roofs</a></td></tr>
+<tr><td>Natural slate</td><td>about $20 to $30</td><td><a href="/slate-roof-cost/">Slate roof cost</a></td></tr>
+<tr><td>Synthetic slate or shake</td><td>about $9 to $15</td><td><a href="/synthetic-roofing/">Synthetic roofing</a></td></tr>
+<tr><td>Cedar shake</td><td>about $6 to $15</td><td><a href="/cedar-shake-roof/">Cedar shake roofs</a></td></tr>
+<tr><td>Flat-roof membranes (mod bit, EPDM, TPO)</td><td>about $4 to $14</td><td><a href="/flat-roof-replacement-cost/">Flat roof replacement cost</a></td></tr></tbody></table>
+<p class="small">Ranges come from the national cost data (Angi, HomeAdvisor and others) cited on each linked page. Local labor, roof pitch, tear-off layers and decking repairs move the final price. For a ballpark on your own roof, try the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2>Weight, wind and fire ratings</h2>
+<table class="snap"><thead><tr><th>Material</th><th>Approx. weight (per 100 sq ft)</th><th>Fire rating</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Asphalt shingles</td><td>about 200 to 450 lb</td><td>Usually Class A</td><td>Architectural lines carry higher wind ratings than 3-tab</td></tr>
+<tr><td>Metal</td><td>about 50 to 150 lb</td><td>Class A (with rated underlayment)</td><td>Lightest option; standing seam handles high wind well</td></tr>
+<tr><td>Concrete or clay tile</td><td>about 600 to 1,100 lb</td><td>Class A</td><td>May need structural reinforcement when switching from shingles</td></tr>
+<tr><td>Natural slate</td><td>about 800 to 1,500 lb</td><td>Class A</td><td>Needs a strong roof frame and slate specialists</td></tr>
+<tr><td>Synthetic slate or shake</td><td>about 250 to 450 lb</td><td>Often Class A</td><td>Many products are also Class 4 impact rated</td></tr>
+<tr><td>Wood shake</td><td>about 300 to 450 lb</td><td>Varies; untreated is not Class A</td><td>Check wildfire rules before choosing</td></tr></tbody></table>
+<p class="small">Weights are typical ranges for planning; the product's spec sheet and your roofer have the exact figures for your roof.</p>
 <h2>How climate changes the choice</h2><ul>
 <li><b>Hail country</b> (Texas to the Dakotas and the Front Range): impact-resistant shingles or metal. See <a href="/hail-damage-roof/">hail damage</a>.</li>
 <li><b>Hurricane coasts</b>: high-wind-rated shingles, tile or standing-seam metal installed to local wind codes, plus a sealed roof deck.</li>
@@ -662,6 +737,22 @@ materials = article("/roofing-materials/", "Roofing Materials Compared: Asphalt 
 <li><b>Wildfire areas</b>: Class A fire-rated roofing, such as asphalt, metal or tile, with ember-resistant vents.</li>
 <li><b>Wet Pacific Northwest</b>: moss-resistant shingles or metal, with careful flashing.</li></ul>
 <p>Our <a href="/roofers/">city pages</a> list the main roof risks and common material choices for each city.</p>
+<h2>Commercial and flat-roof materials</h2>
+<p>Low-slope roofs on businesses, apartments and warehouses use membranes and coatings instead of shingles:</p><ul>
+<li><b>TPO</b>: white, heat-welded single-ply membrane; the most common choice on new commercial roofs. See <a href="/tpo-vs-epdm/">TPO vs EPDM</a> and <a href="/tpo-vs-pvc/">TPO vs PVC</a>.</li>
+<li><b>EPDM rubber</b>: durable black or white rubber sheet with a long track record.</li>
+<li><b>Modified bitumen</b>: layered asphalt-based roll roofing, common on small flat roofs. See <a href="/modified-bitumen-vs-tpo/">modified bitumen vs TPO</a>.</li>
+<li><b>Spray foam (SPF)</b>: seamless insulation and roof in one. See <a href="/spray-foam-vs-tpo/">spray foam vs TPO</a>.</li>
+<li><b>Roof coatings</b>: silicone or acrylic layers that can extend an aging roof's life. See <a href="/commercial-roof-coatings/">commercial roof coatings</a>.</li>
+<li><b>Metal</b>: standing-seam and panel systems on low-slope buildings. See <a href="/commercial-metal-roof/">commercial metal roofs</a>.</li></ul>
+<p>Need a commercial roof priced? <a href="/get-quotes/">Request a free commercial roofing quote</a>.</p>
+<h2>Compare two materials head to head</h2><ul>
+<li><a href="/metal-roof-vs-shingles/">Metal roof vs shingles</a></li>
+<li><a href="/asphalt-shingles-vs-tile/">Asphalt shingles vs tile</a></li>
+<li><a href="/metal-roof-vs-tile/">Metal roof vs tile</a></li>
+<li><a href="/cedar-shake-vs-asphalt-shingles/">Cedar shake vs asphalt shingles</a></li>
+<li><a href="/standing-seam-vs-metal-shingles/">Standing seam vs metal shingles</a></li>
+<li><a href="/solar-shingles-vs-solar-panels/">Solar shingles vs solar panels</a></li></ul>
 <h2>Questions to ask about any material</h2><ol><li>What wind and impact ratings does this product have, and what does my local code require?</li><li>What does the manufacturer's warranty cover, and does it require a certified installer?</li><li>What underlayment, flashing and ventilation are included in the quote?</li><li>Can my roof structure carry the weight? (Important for tile and slate.)</li><li>Are there HOA or historic-district rules on color or material?</li></ol>
 <p>Material is only part of the cost. See <a href="/roof-replacement-cost/">roof replacement cost</a> and <a href="/how-long-does-a-roof-last/">how long a roof lasts</a>.</p>""",
  "Roofing materials", P["metal"], mat_faq)
