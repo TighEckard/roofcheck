@@ -44,37 +44,68 @@ G2 = [
  "What a roofer checks and what to get in writing.",
  ["/signs-you-need-a-new-roof/", "/hail-damage-roof/", "/choosing-a-roofer/", "/roofing-scams/"]),
 
-("/roof-replacement-permit/", "Do You Need a Permit to Replace a Roof? | Bedrock Roof", "Do you need a permit to replace your roof?",
- "Whether a roof replacement or repair needs a building permit, who pulls it, what inspections happen, and what can go wrong if you skip it.",
+("/roof-replacement-permit/", "Do You Need a Permit to Replace a Roof? Cost and Rules (2026) | Bedrock Roof", "Do you need a permit to replace your roof?",
+ "Does a roof replacement or repair need a permit? Which jobs usually do, typical permit costs, who pulls it, inspections, commercial roof permits and what happens if you skip it.",
  "In most of the U.S., a full roof replacement needs a permit. Here's how it works and why it matters.",
  """<div class="callout quick"><b>Quick answer:</b> Most cities and counties require a building permit for a full roof replacement, and many also require one for larger repairs. Small repairs like replacing a few shingles often don't need one. Rules are set locally, so check with your city or county building department. A licensed roofer usually pulls the permit and schedules the inspection for you.</div>
 <h2>Why the permit matters</h2><ul><li>An inspector checks the work against the building code, including underlayment, nailing, flashing and ventilation.</li><li>Unpermitted work can cause trouble when you sell or when you file an insurance claim.</li><li>Some insurers and lenders ask for proof of a permitted, inspected roof.</li><li>In hurricane-prone areas, a permitted roof may help you qualify for wind-mitigation discounts.</li></ul>
 <h2>Who pulls it</h2><p>Usually the roofing contractor. In many places only a licensed contractor (or the owner of a home they live in) can pull one. Be wary if a roofer asks you to pull the permit in your own name; that can make you responsible for code issues. Put "contractor obtains all permits" in the contract.</p>
 <h2>What it costs</h2><p>Permit fees vary widely by city and are often based on the job's value. Ask for the fee to be listed on your quote.</p>
 <h2>Inspections</h2><p>Some places inspect only at the end. Others also inspect mid-job, for example after the decking or underlayment goes on, especially in high-wind zones. Don't make final payment until the roof passes.</p>
-<h2>HOAs</h2><p>If you have an HOA, you may also need its approval for material and color, separate from the city permit.</p>""",
+<h2>HOAs</h2><p>If you have an HOA, you may also need its approval for material and color, separate from the city permit.</p>
+<h2>Which roof jobs usually need a permit</h2>
+<table class="snap"><thead><tr><th>Job</th><th>Permit usually needed?</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Full tear-off and replacement</td><td>Yes, almost everywhere</td><td>Inspection of underlayment, flashing and nailing is common.</td></tr>
+<tr><td>Roof-over (second layer)</td><td>Yes</td><td>Many codes allow at most two layers; some areas ban overlays.</td></tr>
+<tr><td>Replacing decking or structural framing</td><td>Yes</td><td>Structural work often needs plans or an engineer letter.</td></tr>
+<tr><td>Large repair (often over 25% of the roof or a set number of squares)</td><td>Often</td><td>Thresholds are local; some coastal codes also require the whole roof be brought up to code.</td></tr>
+<tr><td>Small repair (a few shingles, a boot, a flashing patch)</td><td>Usually not</td><td>Still must meet code.</td></tr>
+<tr><td>Skylights, solar panels, new vents</td><td>Often</td><td>Solar usually needs its own electrical permit.</td></tr>
+<tr><td>Commercial membrane replacement or recover</td><td>Yes</td><td>Energy-code insulation and fire ratings are checked.</td></tr></tbody></table>
+<h2>Typical permit costs</h2><p>Residential roof permits commonly run about <b>$100 to $500</b>, and some cities charge a percentage of the job value instead, which can push larger or high-end jobs to $1,000 or more. Commercial roof permits are almost always valuation based and can run into the thousands. The fee is usually a small share of the total <a href="/roof-replacement-cost/">roof replacement cost</a>, so a quote that is much cheaper because it "doesn't need a permit" is a red flag.</p>
+<h2>Commercial and multifamily roof permits</h2><p>For businesses, warehouses, churches and apartment buildings, the permit set often includes the membrane system, insulation R-value to meet the energy code, fire classification, wind uplift design and, for tear-offs, a plan for rooftop units and drains. Many cities require a licensed commercial roofing contractor. Owners should keep the permit and final inspection record with the warranty; manufacturers and insurers may ask for both. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
+<h2>What happens if a roof was done without a permit</h2><ul><li>The city can require a retroactive permit, and an inspector may ask to open sections of the roof.</li><li>Fines or double permit fees are common.</li><li>Buyers' inspectors and appraisers often check permit history, which can slow a sale.</li><li>An insurer can question a claim on unpermitted work.</li></ul>
+<p>Want a roofer who handles the permit for you? <a href="/get-quotes/">Get free quotes from local roofers</a>, and ask each one to list the permit on the estimate.</p>""",
  "Roof permits", "tearoff",
  [("Do I need a permit to repair my roof?", "Small repairs often don't need one, but larger repairs or replacing a big section might. Your local building department sets the threshold."),
   ("Can I get in trouble for an unpermitted roof?", "You may be asked to get a permit after the fact, open up the work for inspection, or fix code issues, and it can complicate a home sale or insurance claim."),
   ("How do I check if my roofer pulled a permit?", "Many cities have online permit search by address. You can also ask the roofer for the permit number and call the building department."),
-  ("Does a roof-over (second layer) need a permit?", "Usually yes, and some places don't allow more than two layers or ban overlays entirely.")],
- "When you need one, who pulls it, and why it matters.",
+  ("Does a roof-over (second layer) need a permit?", "Usually yes, and some places don't allow more than two layers or ban overlays entirely."),
+  ("How much is a permit for a new roof?", "Often about $100 to $500 for a house. Some cities base the fee on the job's value, so larger jobs can cost more. The roofer usually includes it in the quote."),
+  ("How long does it take to get a roof permit?", "Many cities issue residential roof permits the same day or within a few days, often online. Busy cities, historic districts and commercial jobs can take weeks."),
+  ("Does a commercial roof replacement need a permit?", "Yes, in nearly every city. Commercial permits usually review the membrane, insulation for the energy code, fire rating and wind design, and they require a licensed contractor.")],
+ "When you need one, what it costs, who pulls it, and why it matters.",
  ["/choosing-a-roofer/", "/roof-replacement-cost/", "/roofing-scams/", "/roof-replacement-process/"]),
 
-("/roof-warranty/", "Roof Warranties Explained: Manufacturer vs Workmanship | Bedrock Roof", "Roof warranties explained",
- "The difference between a shingle manufacturer warranty and a roofer's workmanship warranty, what voids them, and what to ask before you sign.",
+("/roof-warranty/", "Roof Warranty Explained: What Is Covered and for How Long | Bedrock Roof", "Roof warranties explained",
+ "How roof warranties work: manufacturer vs workmanship coverage, typical lengths, prorating, enhanced and commercial NDL warranties, what voids them, how to file a claim.",
  "Two different warranties cover a new roof. Here's what each one does and how to protect both.",
  """<div class="callout quick"><b>Quick answer:</b> A new roof usually has two warranties. The <b>manufacturer warranty</b> covers defects in the shingles or other materials. The <b>workmanship warranty</b> comes from your roofer and covers installation mistakes, which cause most early roof problems. Get the workmanship warranty in writing, ask how many years it lasts, and keep your invoice and product details.</div>
 <h2>Manufacturer warranty</h2><p>Covers defective materials. Many shingle warranties are prorated after an initial period, so coverage shrinks over time. Some manufacturers offer enhanced warranties, which can include some labor coverage, when a roof is installed by a credentialed contractor using a full system of their components. Read what's actually covered; "lifetime" often has conditions.</p>
 <h2>Workmanship warranty</h2><p>Covers installation errors such as poor flashing, wrong nailing or bad ventilation. Length varies a lot between roofers. It's only worth something if the company is still in business, so ask how long they've operated locally.</p>
 <h2>What can void a warranty</h2><ul><li>Installing shingles in a way the manufacturer doesn't allow.</li><li>Poor attic ventilation.</li><li>Later work by another contractor on the same area.</li><li>Not registering the warranty when registration is required.</li></ul>
-<h2>Questions to ask before signing</h2><ol><li>How long is your workmanship warranty, and is it in the contract?</li><li>Which manufacturer warranty will this roof get, and will you register it?</li><li>Is the warranty transferable if I sell?</li><li>What do I need to do to keep it valid?</li></ol>""",
+<h2>Questions to ask before signing</h2><ol><li>How long is your workmanship warranty, and is it in the contract?</li><li>Which manufacturer warranty will this roof get, and will you register it?</li><li>Is the warranty transferable if I sell?</li><li>What do I need to do to keep it valid?</li></ol>
+<h2>Roof warranty types at a glance</h2>
+<table class="snap"><thead><tr><th>Warranty</th><th>Who gives it</th><th>Typical length</th><th>Covers</th></tr></thead><tbody>
+<tr><td>Standard shingle warranty</td><td>Manufacturer</td><td>25 years to "limited lifetime", prorated after about 10 years</td><td>Material defects; labor only in the early years, if at all</td></tr>
+<tr><td>Enhanced system warranty</td><td>Manufacturer, through a certified roofer</td><td>Up to 50 years on materials, often 10 to 25 years on workmanship</td><td>Materials plus some installation errors, when the full system is used and registered</td></tr>
+<tr><td>Workmanship warranty</td><td>Your roofer</td><td>1 to 10 years is common; some offer lifetime</td><td>Installation mistakes such as flashing and nailing</td></tr>
+<tr><td>Commercial NDL warranty</td><td>Membrane manufacturer</td><td>10 to 30 years</td><td>Leak repairs from materials or workmanship with no dollar limit</td></tr>
+<tr><td>Wind and algae warranties</td><td>Manufacturer</td><td>Wind ratings often 110 to 130+ mph; algae 10 to 25 years</td><td>Blow-offs within the rated speed; staining from algae</td></tr></tbody></table>
+<p class="small">Exact terms vary by brand and product line. Always read the actual warranty document for the shingles or membrane on your quote.</p>
+<h2>What prorated means, with an example</h2><p>A prorated warranty pays less as the roof ages. Say a shingle defect shows up in year 15 on a roof whose materials cost $8,000, and the warranty pays full value for the first 10 years, then drops by a set amount each year. By year 15 it might pay only a fraction of the material cost, and usually not the labor to tear off and reinstall. That's why the length of the full-coverage period matters more than the word "lifetime".</p>
+<h2>Commercial roof warranties</h2><p>Business owners usually choose between a material-only warranty and a <b>no dollar limit (NDL)</b> warranty, where the manufacturer inspects the finished roof and covers leak repairs regardless of cost. NDL warranties require a certified installer, a final inspection and often a fee, and they come with maintenance rules: keep drains clear, limit foot traffic, and log inspections. See <a href="/commercial-roof-warranty/">commercial roof warranties</a>.</p>
+<h2>How to file a warranty claim</h2><ol><li>Call the roofer first for any leak in the first years; most early problems are workmanship.</li><li>Take dated photos and note when the problem started.</li><li>Find the invoice, product name and warranty registration number.</li><li>For a material defect, contact the manufacturer; they may send an inspector or ask for a sample shingle.</li><li>Don't let another contractor repair the area before the claim is reviewed, as that can void coverage.</li></ol>
+<p>Comparing quotes? <a href="/get-quotes/">Get free quotes from local roofers</a> and ask each one which warranty comes with the roof.</p>""",
  "Roof warranties", "shingles",
  [("What does a lifetime roof warranty mean?", "Usually that the manufacturer covers material defects for as long as you own the home, often prorated after the first years. It rarely covers labor or storm damage unless stated."),
   ("Does a roof warranty cover storm damage?", "Generally no. Storm damage is usually a homeowner's insurance matter. Some shingles have separate wind ratings or limited wind warranties."),
   ("Is a roof warranty transferable?", "Many manufacturer warranties can transfer once, sometimes with a notice or fee. Check the terms, as this can help when you sell."),
-  ("Who do I call with a warranty problem?", "Start with your roofer for leaks or installation issues. For a suspected material defect, the manufacturer will usually want photos, the product details and proof of purchase.")],
- "Manufacturer vs workmanship coverage and what voids it.",
+  ("Who do I call with a warranty problem?", "Start with your roofer for leaks or installation issues. For a suspected material defect, the manufacturer will usually want photos, the product details and proof of purchase."),
+  ("How long should a roofer's workmanship warranty be?", "Many reputable roofers offer 2 to 10 years, and roofers certified by a manufacturer can often add longer workmanship coverage backed by that manufacturer. Less than a year is a warning sign."),
+  ("Does a roof warranty cover leaks?", "A workmanship warranty covers leaks caused by installation errors. A manufacturer warranty covers leaks only when a material defect caused them. Leaks from storms, falling trees or lack of maintenance are not covered."),
+  ("What is an NDL roof warranty?", "A commercial warranty where the manufacturer pays for leak repairs caused by materials or installation with no dollar limit for the warranty term, usually 10 to 30 years.")],
+ "Coverage types, typical lengths, what voids them and how to claim.",
  ["/choosing-a-roofer/", "/roofing-materials/", "/how-long-does-a-roof-last/", "/roof-replacement-process/"]),
 
 ("/best-time-to-replace-roof/", "Best Time of Year to Replace a Roof | Bedrock Roof", "When is the best time of year to replace a roof?",
@@ -92,19 +123,36 @@ G2 = [
  "Season by season and region by region.",
  ["/signs-you-need-a-new-roof/", "/roof-replacement-process/", "/roof-replacement-cost/", "/storm-damage/"]),
 
-("/roof-replacement-process/", "Roof Replacement Process: What to Expect | Bedrock Roof", "What to expect during a roof replacement",
- "Step by step: what happens on roof replacement day, how long it takes, how to prepare your home, and the final walkthrough.",
+("/roof-replacement-process/", "Roof Replacement Process Step by Step: Timeline and Checklist | Bedrock Roof", "Roof replacement process: what to expect, step by step",
+ "The roof replacement process step by step: quotes, contract and permit, tear-off, decking, underlayment, new roof, cleanup and final inspection, with a timeline and prep checklist.",
  "From the dumpster arriving to the final walkthrough, here's how a typical roof replacement goes.",
  """<div class="callout quick"><b>Quick answer:</b> Most roof replacements on a typical single-family home take one to three days once work starts. The crew tears off the old roof, repairs damaged decking, installs underlayment, flashing and the new roof covering, then cleans up with magnets for nails. Larger, steeper or more complex roofs, and metal, tile or slate, can take longer.</div>
 <h2>Before the job</h2><ul><li>Sign a written contract with the scope, materials, price, payment schedule, permit and warranty.</li><li>Confirm the permit and the start date.</li><li>Move cars, patio furniture and grills away from the house.</li><li>Take down wall hangings on top-floor walls; hammering can shake them.</li><li>Cover items in the attic to catch dust.</li><li>Plan for pets and kids; it's loud.</li></ul>
 <h2>Day by day</h2><ol><li><b>Setup:</b> dumpster or trailer, tarps over plants and siding.</li><li><b>Tear-off:</b> old shingles and underlayment come off down to the decking.</li><li><b>Decking:</b> rotted or soft boards are replaced. Contracts often price this per sheet, so ask in advance.</li><li><b>Underlayment and ice/water shield</b> in valleys, eaves and around penetrations, as code requires.</li><li><b>Flashing, drip edge and vents.</b></li><li><b>New roof covering.</b></li><li><b>Ridge cap and final details.</b></li><li><b>Cleanup:</b> magnetic sweep for nails, debris hauled away.</li></ol>
-<h2>Final walkthrough</h2><p>Walk the property with the crew lead. Ask for photos of the decking and underlayment stages, check gutters and the yard for nails, confirm the permit passed inspection, and get warranty paperwork before final payment. See <a href="/roof-warranty/">roof warranties</a>.</p>""",
+<h2>The full timeline, from first call to final inspection</h2>
+<table class="snap"><thead><tr><th>Stage</th><th>Typical time</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Inspection and quotes</td><td>1 to 2 weeks</td><td>Two or three roofers measure the roof and send written estimates. See <a href="/roofing-estimate/">how to compare estimates</a>.</td></tr>
+<tr><td>Contract and financing</td><td>a few days</td><td>Scope, materials, price, payment schedule and warranty in writing. Insurance claims add the adjuster visit. See <a href="/roof-insurance-claim/">roof insurance claims</a>.</td></tr>
+<tr><td>Permit and materials</td><td>1 to 4 weeks</td><td>The roofer pulls the permit and orders shingles or membrane. Busy storm seasons stretch this. See <a href="/roof-replacement-permit/">roof permits</a>.</td></tr>
+<tr><td>Installation</td><td>1 to 3 days (homes)</td><td>Tear-off, decking repair, underlayment, flashing, new roof, cleanup.</td></tr>
+<tr><td>Final inspection and paperwork</td><td>a few days to 2 weeks</td><td>City inspection where required, final walkthrough, warranty registration, final payment.</td></tr></tbody></table>
+<p class="small">Most homeowners go from first quote to finished roof in about 3 to 8 weeks. Emergency jobs can move faster; tile, slate and metal roofs and big commercial jobs take longer.</p>
+<h2>Prep checklist for the week before</h2><ul><li>Clear the driveway for the dumpster and the delivery truck.</li><li>Mark sprinkler heads, septic lids and anything fragile near the walls.</li><li>Ask whether the crew needs an outdoor outlet and access to the attic.</li><li>Tell close neighbors; nails and noise travel.</li><li>Unplug and protect anything stored directly under the roof deck in the attic.</li><li>Confirm who to call on the day if the crew finds a problem.</li></ul>
+<h2>What usually adds time or cost</h2><ul><li><b>Rotten decking:</b> often priced per sheet in the contract; about $2 to $5 per square foot installed, or roughly $64 to $160 per 4x8 sheet. See <a href="/roof-decking-replacement/">roof decking replacement</a>.</li><li><b>Extra layers:</b> removing two or more old layers takes longer and costs more to dispose of.</li><li><b>Steep or complex roofs:</b> more safety setup, valleys and flashing work.</li><li><b>Weather:</b> crews won't tear off ahead of rain; a reputable roofer keeps tarps on site.</li><li><b>Code upgrades:</b> drip edge, ice and water shield or ventilation required by the current local code.</li></ul>
+<p>See what these do to the price in our <a href="/roof-replacement-cost/">roof replacement cost guide</a> or get a ballpark with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2>How a commercial or flat roof replacement differs</h2><p>Low-slope roofs on businesses and apartment buildings usually start with a core cut and moisture survey to see whether the old roof can be recovered or must be torn off. Work is scheduled around tenants and rooftop units, insulation is replaced to energy-code R-values, and the new TPO, EPDM, PVC or modified bitumen membrane is fastened or adhered in sections so the building stays watertight each night. Large jobs run weeks, not days. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
+<h2>Final walkthrough</h2><p>Walk the property with the crew lead. Ask for photos of the decking and underlayment stages, check gutters and the yard for nails, confirm the permit passed inspection, and get warranty paperwork before final payment. See <a href="/roof-warranty/">roof warranties</a>.</p>
+<p>Ready to start the process? <a href="/get-quotes/">Get a free roof replacement quote</a> from a local roofer.</p>""",
  "Replacement process", "crew1",
  [("How long does a roof replacement take?", "One to three days of work is typical for an average single-family home with asphalt shingles. Weather, roof size, steepness and material can extend that."),
   ("Do I need to be home during a roof replacement?", "Not usually, but be reachable in case the crew finds rotten decking or needs a decision."),
   ("What if they find rotten wood?", "The roofer replaces damaged decking, usually at a price per sheet agreed in the contract. Ask to see photos."),
-  ("Will my gutters be removed?", "Usually not, though some may be loosened to install drip edge. Ask whether gutter work is included.")],
- "Prep, day-by-day steps and the final walkthrough.",
+  ("Will my gutters be removed?", "Usually not, though some may be loosened to install drip edge. Ask whether gutter work is included."),
+  ("How long does the whole roof replacement process take from start to finish?", "About 3 to 8 weeks from first quote to finished roof is common for a home: a week or two for quotes, a few days for the contract, one to four weeks for the permit and materials, then one to three days of work and a final inspection."),
+  ("Can a roof be replaced in the rain or in winter?", "Crews avoid tearing off in rain and will dry-in or tarp the roof if weather moves in. Winter replacements are common in milder climates; in cold areas, asphalt shingles need a minimum temperature to seal properly, so ask your roofer how they handle cold-weather installs."),
+  ("Do I need a permit to replace my roof?", "Most cities and counties require a permit for a full roof replacement, and the roofer usually pulls it. Ask to see the permit before work starts and confirm it passes final inspection."),
+  ("What should be in the roof replacement contract?", "The scope (tear-off or overlay), materials by brand and line, decking price per sheet, permit, cleanup, start date, payment schedule, and both the manufacturer and workmanship warranties.")],
+ "Prep, timeline, day-by-day steps and the final walkthrough.",
  ["/roof-replacement-permit/", "/roof-warranty/", "/choosing-a-roofer/", "/roof-replacement-cost/"]),
 ("/roofing-estimate/", "How to Read and Compare Roofing Estimates | Bedrock Roof", "How to read and compare roofing estimates",
  "What a good roofing estimate should include, line by line, how to compare quotes fairly, and the red flags that mean you should keep looking.",
