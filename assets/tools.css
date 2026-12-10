@@ -20,3 +20,13 @@
 .qz-cta{margin-top:14px}.qz-fine{font-size:13px;color:var(--mut);margin:10px 0 6px}.qz-again{font-size:14px}
 .qz-back{margin-top:2px;font-size:15px}
 .quiz{scroll-margin-top:76px}
+/* tools2: quote checker + claim letter */
+.tool2{margin:28px 0;border:2px solid var(--amber);scroll-margin-top:76px}
+.tool2 .chk{display:flex;gap:8px;align-items:center;font-weight:400;margin:6px 0 10px;font-size:15px}.tool2 .chk input{width:auto;margin:0}
+.tool2 .qs-help{margin:-4px 0 10px}.tool2 .q-out,.tool2 .l-out{margin-top:14px}
+.lseen{border:0;padding:0;margin:4px 0 8px;min-width:0}.lseen legend{font-weight:600;margin:0 0 4px;padding:0}
+.ltx{width:100%;box-sizing:border-box;font:15px/1.5 Georgia,serif;padding:12px;border:1px solid var(--line);border-radius:9px;background:#fff;margin:6px 0 10px}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.q-scale{background:linear-gradient(90deg,#f6e7c4 0,#d9eedf 20%,#d9eedf 45%,#f6e7c4 62%,#f3d3cc 82%)}.q-scale span{background:transparent!important;border-right:4px solid var(--navy)}
+.tool2 [hidden]{display:none!important}.tool2 .row{align-items:end}
+.tool2 .row{grid-template-columns:1fr 1fr}

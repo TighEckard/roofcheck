@@ -245,7 +245,7 @@ home = f"""
 <h1 data-city>Need a new roof? Get a free quote from a local roofer.</h1>
 <p class="sub">Tell us what's going on with your roof. We'll connect you with an independent roofing contractor near you for a free inspection and a written quote.</p>
 <ul class="ticks"><li>Free for homeowners</li><li>No obligation to hire</li><li>One local roofer, not a flood of calls</li></ul>
-<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a><br><a href="/roof-cost-calculator/">Or estimate your roof cost in 20 seconds &rarr;</a></p></div>
+<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a> or <a href="/roof-quote-checker/">check if it&rsquo;s fair</a><br><a href="/roof-cost-calculator/">Or estimate your roof cost in 20 seconds &rarr;</a></p></div>
 {form()}</div></section>
 
 <section class="band"><div class="wrap three">
@@ -1007,6 +1007,12 @@ for _n, (_p, _t, _h, _d, _i, _blurb, _c, _ph, _b, _fq, _rel, _cfg) in enumerate(
     if _a > 0: _doc = _doc[:_a] + _doc[_doc.index("</div>", _a) + 6:]
     G2_PAGES.append((_p, _doc))
     GUIDES.insert(2 + _n, (_p, _h[0].upper() + _h[1:], _blurb))
+import tools2
+_T2JS = hashlib.md5(open(os.path.join(ROOT, "assets", "tools2.js"), "rb").read()).hexdigest()[:8]
+for _n, (_p, _t, _h, _d, _i, _blurb, _c, _ph, _b, _fq, _rel, _wf) in enumerate(tools2.TOOLS):
+    _w = _wf().replace("TOOLS2_JS_V", _T2JS).replace("TOOLS_CSS_V", _TCSS)
+    G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b.replace("WIDGET", _w), _c, P[_ph], _fq)))
+    GUIDES.insert(2 + len(quizzes.TOOLS) + _n, (_p, _h[0].upper() + _h[1:], _blurb))
 for _p, _t, _h, _d, _i, _b, _c, _ph, _fq, _blurb, _rel in G2:
     G2_PAGES.append((_p, article(_p, _t, _h, _d, _i, _b, _c, P[_ph], _fq)))
     GUIDES.append((_p, _h[0].upper() + _h[1:], _blurb))
@@ -1273,7 +1279,7 @@ def city_page(r):
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
 <p class="sub">Roof replacement, roof repair, emergency tarping and inspections: get a free written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. No obligation.</p>
 <ul class="ticks"><li>Free inspection and written quote</li><li>No obligation to hire</li><li>One local roofer, not a flood of calls</li></ul>
-<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a></p></div>
+<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a><br><a href="/roof-quote-checker/">Or check if your quote is fair in 30 seconds &rarr;</a></p></div>
 {form(f'Free roof quote in {c}', 'c')}</div></section>
 <div class="wrap narrow prose">
 <div class="callout quick"><b>Quick answer:</b> {quick}</div>
@@ -1411,7 +1417,7 @@ def state_page(st):
 <p class="kick light"><a href="/roofers/">All states</a> &rsaquo; {sname}</p><h1>{sname} roofers: roof costs, storm risks and free quotes</h1>
 <p class="sub">Get a free roof inspection and written quote from an independent roofing contractor anywhere in {sname}, for homes and commercial buildings. Free, no obligation.</p>
 <ul class="ticks"><li>Free inspection and written quote</li><li>Homes, businesses, apartments and HOAs</li><li>One local roofer, not a flood of calls</li></ul>
-<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a></p></div>
+<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a><br><a href="/roof-quote-checker/">Or check if your quote is fair in 30 seconds &rarr;</a></p></div>
 {form(f'Free roof quote in {sname}', 'st')}</div></section>
 <div class="wrap narrow prose">
 <div class="callout quick"><b>Quick answer:</b> {quick}</div>
@@ -1871,6 +1877,7 @@ RELATED["/roofing-materials/"] = ["/metal-roof-vs-shingles/", "/how-long-does-a-
 RELATED["/signs-you-need-a-new-roof/"] = ["/roof-inspection/", "/how-long-does-a-roof-last/", "/roof-repair-or-replace/", "/best-time-to-replace-roof/"]
 RELATED["/roof-replacement-cost/"] = ["/roof-cost-calculator/", "/roof-repair-cost/", "/metal-roof-vs-shingles/", "/insurance-roof-replacement/"]
 RELATED.update({_t[0]: _t[10] for _t in quizzes.TOOLS})
+RELATED.update({_t[0]: _t[10] for _t in tools2.TOOLS})
 RELATED["/roof-cost-calculator/"] = ["/roof-replacement-cost/", "/roof-repair-cost/", "/roofing-materials/", "/insurance-roof-replacement/"]
 RELATED["/roof-repair-or-replace/"] = ["/roof-repair-cost/", "/roof-cost-calculator/", "/signs-you-need-a-new-roof/", "/roof-leak/"]
 RELATED["/roof-leak/"] = ["/roof-repair-cost/", "/roof-repair-or-replace/", "/storm-damage/", "/roof-insurance-claim/"]
@@ -1974,6 +1981,9 @@ def fill_related(path, doc):
     if path in quizzes.PROMOS and "</figure>" in doc:
         i = doc.index("</figure>"); j = doc.find("<h2>", i)
         if j > 0: doc = doc[:j] + quizzes.promo(quizzes.PROMOS[path]) + doc[j:]
+    elif path in tools2.PROMOS and "</figure>" in doc:
+        i = doc.index("</figure>"); j = doc.find("<h2>", i)
+        if j > 0: doc = doc[:j] + tools2.promo(tools2.PROMOS[path]) + doc[j:]
     if "RELATED" not in doc: return doc
     t = {u: x for u, x, _ in GUIDES}
     return doc.replace("RELATED", "".join(f'<a href="{u}">{t[u]}</a>' for u in RELATED.get(path, [])))
