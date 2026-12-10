@@ -288,13 +288,38 @@ how = f"""<section class="phero"><div class="wrap narrow"><p class="kick">How it
 <h2>What we are not</h2><p>We are not a roofing contractor and we don't perform, inspect, guarantee or warranty roofing work. We don't handle insurance claims and can't promise any claim will be approved. Roofers are independent businesses, so always verify a roofer's license and insurance yourself before signing.</p>
 </div>{cta()}"""
 
+def state_money(rpp):
+    f = rpp / 100
+    return dict(avg=int(round(9500 * f / 500) * 500), lo=int(round(5800 * f / 100) * 100), hi=int(round(46000 * f / 1000) * 1000),
+                rep=int(round(1155 * f / 50) * 50), rlo=int(round(393 * f / 10) * 10), rhi=int(round(1934 * f / 10) * 10))
+
+def _cost_by_state_table():
+    rows = []
+    for st in sorted(STATES, key=lambda k: STATES[k][0]):
+        nm = STATES[st][0]; m = state_money(STATE_NOTES[st]["rpp"])
+        rows.append(f'<tr><td><a href="/roofers/{slug(nm)}/">Roof replacement cost in {nm}</a></td><td>${m["avg"]:,}</td><td>${m["lo"]:,} to ${m["hi"]:,}</td><td>${m["rep"]:,}</td></tr>')
+    return ('<table class="snap"><thead><tr><th>State</th><th>Typical new roof</th><th>Most jobs</th><th>Typical repair</th></tr></thead><tbody>'
+            + "".join(rows) + "</tbody></table>")
+
+def _cost_by_size_table():
+    out = []
+    for sq in (10, 15, 20, 25, 30, 40):
+        a = sq * 100
+        out.append(f"<tr><td>{sq} squares ({a:,} sq ft)</td><td>${a*4:,} to ${a*11:,}</td><td>${a*9:,} to ${a*26:,}</td></tr>")
+    return ('<table class="snap"><thead><tr><th>Roof size</th><th>Asphalt shingles</th><th>Metal</th></tr></thead><tbody>' + "".join(out) + "</tbody></table>")
+
 cost_faq = [
  ("What's the average cost to replace a roof?", "Angi's figures, as reported by NerdWallet, put the national average around $9,500, with most jobs between about $5,800 and $46,000 depending on size, material and location."),
  ("How much does a roof cost per square foot?", "About $4 to $11 per square foot for a typical replacement, according to Angi data cited by NerdWallet. Premium materials like slate and clay tile cost more."),
  ("Why are my quotes so different?", "Quotes vary with the materials, how many layers come off, whether decking needs replacing, ventilation and flashing work, the warranty offered, and the contractor's overhead. Ask each roofer to itemize so you compare the same scope."),
+ ("How much does a new roof cost for a 2,000 sq ft house?", "A 2,000 sq ft single-story house usually has about 2,300 to 3,100 sq ft of roof once overhangs and pitch are added, so asphalt shingles typically run about $9,000 to $34,000 at $4 to $11 per square foot. A two-story house with the same living space has about half the roof area and costs much less. Our <a href=\"/roof-cost-calculator/\">roof cost calculator</a> does this math for your home."),
+ ("How much does a roofing square cost?", "A roofing square is 100 square feet of roof. At the national $4 to $11 per square foot for a typical asphalt roof, that is about $400 to $1,100 per square installed, including labor."),
+ ("Which state has the cheapest roof replacement?", "Prices track local costs. By our estimate, states with the lowest overall price levels, such as Mississippi, Arkansas, West Virginia and Alabama, typically come in around $8,000 to $8,500 for a new roof, while Hawaii, Massachusetts, New Jersey, New York, Washington state and Washington, D.C. run about $10,500. See the state table above."),
+ ("Does homeowners insurance pay for a roof replacement?", "Only for sudden covered damage such as hail, wind or a fallen tree, not for age or wear. If a claim is approved you usually pay your deductible. See <a href=\"/insurance-roof-replacement/\">when insurance pays for a new roof</a>."),
+ ("How much does a commercial roof replacement cost?", "Commercial single-ply roofs (TPO, EPDM, PVC) run about $9 to $15 per square foot with tear-off, so a 10,000 sq ft building is roughly $94,000 to $154,000. See <a href=\"/commercial-roof-replacement-cost/\">commercial roof replacement cost</a>."),
 ]
-cost = article("/roof-replacement-cost/", "Roof Replacement Cost: 2026 Homeowner Guide | Bedrock Roof", "How much does a roof replacement cost?",
- "Typical U.S. roof replacement costs, what drives the price, and how to compare quotes fairly.",
+cost = article("/roof-replacement-cost/", "Roof Replacement Cost 2026: Prices by Size, Material & State", "How much does a roof replacement cost?",
+ "Roof replacement cost in 2026: about $9,500 on average ($4 to $11 per sq ft). Prices by roof size, material and all 50 states, plus how to compare quotes.",
  "Here are typical national price ranges, the factors that move the number up or down, and how to compare quotes so you're not overpaying.",
  """<div class="callout"><b>Quick answer:</b> A full roof replacement in the U.S. averages about <b>$9,500</b>, and most jobs fall between about <b>$5,800 and $46,000</b>. That works out to roughly <b>$4 to $11 per square foot</b>. <span class="src">Source: Angi data, as reported by <a href="https://www.nerdwallet.com/article/mortgage/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>.</span></div>
 <p><a class="btn" href="/roof-cost-calculator/">Estimate your roof with our free calculator &rarr;</a></p>
@@ -306,13 +331,29 @@ cost = article("/roof-replacement-cost/", "Roof Replacement Cost: 2026 Homeowner
 <li><b>Tear-off and repairs.</b> Removing old layers and replacing rotted decking adds cost. Ask how decking repairs are priced before you sign.</li>
 <li><b>Labor and location.</b> Labor is often more than half the bill and is higher in high-cost areas and after big storms.</li>
 <li><b>Permits and warranty.</b> Many areas require a permit. Extended manufacturer warranties are optional extras.</li></ul>
-<h2>Common roofing materials</h2>
-<table><thead><tr><th>Material</th><th>Cost</th><th>Good to know</th></tr></thead><tbody>
-<tr><td>Asphalt shingle</td><td>$</td><td>Most common in the U.S. and the most budget-friendly.</td></tr>
-<tr><td>Metal</td><td>$$</td><td>Long-lasting and sheds snow and rain well. Costs more up front.</td></tr>
-<tr><td>Wood shake</td><td>$$</td><td>Natural look. Needs more upkeep and may face fire-code limits.</td></tr>
-<tr><td>Clay or concrete tile</td><td>$$$</td><td>Popular in warm climates. Heavy, so the structure must support it.</td></tr>
-<tr><td>Slate</td><td>$$$$</td><td>Premium and very long-lived. Needs a specialist installer.</td></tr></tbody></table>
+<h2 id="size">Roof replacement cost by roof size</h2>
+<p>Roofers price by the "square," 100 square feet of roof. Your roof is usually bigger than your floor plan because of overhangs and pitch: a 2,000 sq ft single-story home often has 23 to 31 squares of roof, while a two-story home with the same living space has about half that.</p>
+""" + _cost_by_size_table() + """
+<p class="small">Asphalt uses the national $4 to $11 per sq ft installed range (Angi via NerdWallet). Metal adds the difference in material cost per that source, about $9 to $26 per sq ft installed. Steep roofs can add $1,000 to $3,000.</p>
+<h2 id="material">Roof replacement cost by material</h2>
+<table class="snap"><thead><tr><th>Material</th><th>Estimated installed cost</th><th>2,000 sq ft roof</th><th>Good to know</th></tr></thead><tbody>
+<tr><td><a href="/asphalt-shingle-roofing/">Asphalt shingle</a></td><td>$4 to $11 / sq ft</td><td>$8,000 to $22,000</td><td>Most common in the U.S. and the most budget-friendly.</td></tr>
+<tr><td><a href="/synthetic-roofing/">Synthetic shingle</a></td><td>$8 to $22 / sq ft</td><td>$16,000 to $44,000</td><td>Looks like slate or shake at less weight.</td></tr>
+<tr><td><a href="/cedar-shake-roof/">Wood shake</a></td><td>$9 to $25 / sq ft</td><td>$18,000 to $50,000</td><td>Natural look. Needs more upkeep and may face fire-code limits.</td></tr>
+<tr><td><a href="/metal-roof-cost/">Metal</a></td><td>$9 to $26 / sq ft</td><td>$18,000 to $52,000</td><td>Long-lasting and sheds snow and rain well. Costs more up front.</td></tr>
+<tr><td><a href="/tile-roof-cost/">Clay or concrete tile</a></td><td>$13 to $30 / sq ft</td><td>$26,000 to $60,000</td><td>Popular in warm climates. Heavy, so the structure must support it.</td></tr>
+<tr><td><a href="/slate-roof-cost/">Slate</a></td><td>$13 to $40 / sq ft</td><td>$26,000 to $80,000</td><td>Premium and very long-lived. Needs a specialist installer.</td></tr></tbody></table>
+<p class="small">Estimates add each material's cost difference over asphalt (NerdWallet, citing Angi) to the $4 to $11 installed asphalt range, the same method as our <a href="/roof-cost-calculator/">calculator</a>. Treat them as ballparks.</p>
+<h2 id="state">Roof replacement cost by state</h2>
+<p>Labor and materials cost more in some states than others. This table scales the national average by each state's overall price level (U.S. Bureau of Economic Analysis Regional Price Parities), rounded. Click a state for its storm risks, roofer licensing rules and city guides.</p>
+""" + _cost_by_state_table() + """
+<h2 id="extras">Extra costs to ask about</h2>
+<ul><li><b>Rotted decking:</b> usually priced per sheet of plywood or OSB; ask for the per-sheet price in writing. See <a href="/roof-decking-replacement/">roof decking replacement</a>.</li>
+<li><b>Extra layers:</b> tearing off two or more old layers costs more than one. See <a href="/roof-overlay-vs-tear-off/">overlay vs. tear-off</a>.</li>
+<li><b>Permit:</b> often $100 to $500. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</li>
+<li><b>Extended warranty:</b> about $500 to $5,000. See <a href="/roof-warranty/">roof warranties</a>.</li>
+<li><b>Gutters, skylights and solar:</b> priced separately. See <a href="/gutter-replacement/">gutter replacement</a> and <a href="/solar-panel-removal-reinstall/">solar panel removal and reinstall</a>.</li></ul>
+<p><a class="btn" href="#quote">Get a free written quote from a local roofer &rarr;</a></p>
 <h2>How to compare quotes</h2>
 <ol><li>Get at least two or three written quotes for a full replacement.</li>
 <li>Make sure each one covers the same scope: tear-off, underlayment, flashing, vents, drip edge, cleanup and disposal.</li>
@@ -1284,11 +1325,6 @@ NEIGHBORS = {
  "VT": "NY NH MA", "VA": "MD DC NC TN KY WV", "WA": "ID OR", "WV": "OH PA MD VA KY", "WI": "MI MN IA IL", "WY": "MT SD NE CO UT ID",
 }
 HURRICANE_SEASON_ST = {"FL", "LA", "MS", "AL", "TX", "GA", "SC", "NC", "VA", "HI"}
-
-def state_money(rpp):
-    f = rpp / 100
-    return dict(avg=int(round(9500 * f / 500) * 500), lo=int(round(5800 * f / 100) * 100), hi=int(round(46000 * f / 1000) * 1000),
-                rep=int(round(1155 * f / 50) * 50), rlo=int(round(393 * f / 10) * 10), rhi=int(round(1934 * f / 10) * 10))
 
 def com_money(rpp):
     """Commercial single-ply (TPO/EPDM/PVC) $/sq ft, Roof Observations 2026 national averages, scaled by state price level."""
