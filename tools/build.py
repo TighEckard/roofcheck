@@ -1070,12 +1070,41 @@ PAGES = [
 def city_path(c, st): return f"/roofers/{slug(c)}-{st.lower()}/"
 def state_path(st): return f"/roofers/{slug(STATES[st][0])}/"
 
-def city_guides(clim):
-    first = {"hail": "/impact-resistant-shingles/", "hurricane": "/storm-damage/", "snow": "/roof-leak/"}.get(clim, "/signs-you-need-a-new-roof/")
-    second = "/hail-damage-roof/" if clim == "hail" else "/roofing-materials/"
-    urls = [first, second] + [u for u in ["/roof-replacement-cost/", "/roofing-scams/", "/roof-insurance-claim/"] if u not in (first, second)]
-    t = {u: t for u, t, _ in GUIDES}
-    return "".join(f'<a href="{u}">{t[u]}</a>' for u in urls)
+# Guides matched to a city's weather risks (flags from citygen), so each city page links the
+# guides most useful there. Missing paths are skipped.
+FLAG_GUIDES = {"hail": ["/hail-damage-roof/", "/impact-resistant-shingles/", "/best-roof-for-hail/"],
+ "hurricane": ["/storm-damage/", "/best-roof-for-hurricanes/", "/wind-mitigation-inspection/"],
+ "noreaster": ["/storm-damage/", "/roof-flashing/"],
+ "snow": ["/ice-dams/", "/roof-leak-after-snow/", "/snow-on-roof/", "/best-roof-for-cold-climates/", "/winter-roof-replacement/"],
+ "ice": ["/ice-storm-roof-damage/", "/ice-dams/", "/winter-roof-replacement/"],
+ "heat": ["/best-roof-for-hot-climates/", "/tile-roof/", "/roof-underlayment/"],
+ "wildfire": ["/best-roof-for-wildfire-areas/", "/metal-roof-vs-shingles/"],
+ "salt": ["/best-roof-for-coastal-homes/", "/roof-flashing/"],
+ "rain": ["/moss-on-roof/", "/roof-leak-in-heavy-rain/", "/roof-algae-black-streaks/"],
+ "humid": ["/roof-algae-black-streaks/", "/roof-leak-in-heavy-rain/"],
+ "tropical": ["/metal-roof-vs-shingles/", "/roof-leak-in-heavy-rain/"],
+ "severe": ["/storm-damage/", "/emergency-roof-tarp/"]}
+CORE_GUIDES = ["/roof-replacement-cost/", "/roofing-materials/", "/roof-insurance-claim/", "/roofing-scams/", "/choosing-a-roofer/"]
+
+def city_guides(r, n_local=4, n_more=6):
+    """Helpful guides on a city page: weather-matched guides, the core cost/insurance/hiring guides,
+    then a rotating set (stable per city) so every guide gets links from some city pages."""
+    import zlib
+    t = {u: x for u, x, _ in GUIDES}
+    first = {"hail": "/impact-resistant-shingles/", "hurricane": "/storm-damage/", "snow": "/roof-leak/"}.get(r["clim"], "/signs-you-need-a-new-roof/")
+    local = [first] + [u for f in r["flags"] for u in FLAG_GUIDES.get(f, [])]
+    seen = []
+    for u in local:
+        if u in t and u not in seen and len(seen) < n_local: seen.append(u)
+    for u in CORE_GUIDES:
+        if u in t and u not in seen: seen.append(u)
+    pool = [u for u, _, _ in GUIDES if u not in seen and not u.startswith("/roofers/")]
+    if pool:
+        k = zlib.crc32(f"{r['n']}|{r['st']}".encode()) % len(pool)
+        for i in range(n_more):
+            u = pool[(k + i * 29) % len(pool)]
+            if u not in seen: seen.append(u)
+    return "".join(f'<a href="{u}">{t[u]}</a>' for u in seen)
 
 SVC_INSPECT = {"hail": "bruised or cracked shingles and granule loss after hail, which is hard to see from the ground",
  "snow": "damage at the eaves from ice dams, attic ventilation and insulation",
@@ -1221,7 +1250,7 @@ def city_page(r):
 <h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
 </div><div class="wrap narrow inform">{QCHECK}</div><div class="wrap narrow prose">
-<h2>Helpful guides</h2><p class="links">{city_guides(clim)}</p>
+<h2>Helpful guides</h2><p class="links">{city_guides(r)}</p>
 {f'<h2>Roofers in nearby cities</h2><p class="links">{near_html}</p>' if near_html else ''}
 {f'<h2>More {sname} cities</h2><p class="links">{more_html}</p>' if more_html else ''}
 <p class="small">Sources: GeoNames (population), K&ouml;ppen-Geiger (climate), U.S. Census (county). Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
