@@ -61,30 +61,57 @@ CALC_FAQ = [
  ("Does homeowners insurance pay for a new roof?", "It may, if the roof was damaged by a covered event like hail or wind. Wear and tear from age usually isn't covered, and the final decision is your insurer's."),
 ]
 
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from places import STATES as _STATES, slug as _slug
+from states2 import STATE_NOTES as _SN
+
+def _repair_by_state_table():
+    rows = []
+    for st in sorted(_STATES, key=lambda k: _STATES[k][0]):
+        nm = _STATES[st][0]; f = _SN[st]["rpp"] / 100
+        rep = int(round(1155 * f / 50) * 50); lo = int(round(393 * f / 10) * 10); hi = int(round(1934 * f / 10) * 10)
+        rows.append(f'<tr><td><a href="/roofers/{_slug(nm)}/">Roof repair cost in {nm}</a></td><td>${rep:,}</td><td>${lo:,} to ${hi:,}</td></tr>')
+    return ('<table class="snap"><thead><tr><th>State</th><th>Typical repair</th><th>Most repairs</th></tr></thead><tbody>'
+            + "".join(rows) + "</tbody></table>")
+
 # ------------------------------------------------------------------ repair cost guide (G2-style tuple)
 G3 = [
-("/roof-repair-cost/", "Roof Repair Cost: 2026 Prices by Repair Type | Bedrock Roof", "How much does roof repair cost?",
- "Typical U.S. roof repair costs by repair type and roof material, from small leaks and flashing to hail damage, plus when repair stops making sense.",
+("/roof-repair-cost/", "Roof Repair Cost 2026: Prices by Repair Type, Material & State", "How much does roof repair cost?",
+ "Roof repair cost in 2026: about $1,155 on average, most jobs $393 to $1,934. Prices by repair type, roof material, damage size and all 50 states.",
  "Typical national prices for common roof repairs, and how to tell a fair repair quote from a push to replace.",
  f"""<div class="callout quick"><b>Quick answer:</b> Most roof repairs in the U.S. cost between about <b>$393 and $1,934</b>, with an average of about <b>$1,155</b>. Small fixes like a vent boot or a patched hole can be a few hundred dollars, while hail damage or sagging can run into the thousands. A full replacement typically costs about $5,900 to $12,900 by comparison. <span class="src">Source: {ANGI} survey of more than 30,000 customers (2025 data).</span></div>
 <h2>Cost by repair type</h2>
 <table><thead><tr><th>Repair</th><th>Typical cost</th></tr></thead><tbody>
-<tr><td>Vent repair</td><td>$75 to $250</td></tr><tr><td>Hole patching</td><td>$100 to $1,000</td></tr>
-<tr><td>Flashing</td><td>$200 to $500</td></tr><tr><td>Ridge cap repair</td><td>$200 to $750</td></tr>
-<tr><td>Skylight leak</td><td>$300 to $800</td></tr><tr><td>Roof leak</td><td>$360 to $1,550</td></tr>
-<tr><td>Ice dam removal</td><td>$500 to $700</td></tr><tr><td>Roof truss</td><td>$500 to $5,000</td></tr>
-<tr><td>Soffit and fascia</td><td>$600 to $6,000</td></tr><tr><td>Hail damage</td><td>$700 to $4,000</td></tr>
-<tr><td>Sagging roof</td><td>$1,500 to $1,700</td></tr><tr><td>Eave repair</td><td>$1,500 to $1,700</td></tr></tbody></table>
+<tr><td><a href="/roof-ventilation/">Vent repair</a></td><td>$75 to $250</td></tr><tr><td>Hole patching</td><td>$100 to $1,000</td></tr>
+<tr><td><a href="/roof-flashing/">Flashing repair</a></td><td>$200 to $500</td></tr><tr><td><a href="/ridge-cap-damage/">Ridge cap repair</a></td><td>$200 to $750</td></tr>
+<tr><td><a href="/skylight-leak/">Skylight leak</a></td><td>$300 to $800</td></tr><tr><td><a href="/roof-leak/">Roof leak</a></td><td>$360 to $1,550</td></tr>
+<tr><td><a href="/ice-dams/">Ice dam removal</a></td><td>$500 to $700</td></tr><tr><td>Roof truss</td><td>$500 to $5,000</td></tr>
+<tr><td><a href="/soffit-and-fascia-repair/">Soffit and fascia</a></td><td>$600 to $6,000</td></tr><tr><td><a href="/hail-damage-roof/">Hail damage</a></td><td>$700 to $4,000</td></tr>
+<tr><td><a href="/sagging-roof/">Sagging roof</a></td><td>$1,500 to $1,700</td></tr><tr><td>Eave repair</td><td>$1,500 to $1,700</td></tr></tbody></table>
 <p class="src">Source: {ANGI}.</p>
 <h2>Cost by size of the damaged area</h2>
 <table><thead><tr><th>Area repaired</th><th>Typical cost</th></tr></thead><tbody>
 <tr><td>100 sq ft</td><td>$350 to $1,200</td></tr><tr><td>200 sq ft</td><td>$700 to $2,400</td></tr>
 <tr><td>500 sq ft</td><td>$1,750 to $6,000</td></tr><tr><td>1,000 sq ft</td><td>$3,500 to $12,000</td></tr></tbody></table>
+<p class="small">That works out to roughly $3.50 to $12 per square foot of damaged roof. Small jobs cost more per square foot because most roofers charge a minimum trip or service fee.</p>
 <h2>Average repair cost by roof material</h2>
 <table><thead><tr><th>Roof type</th><th>Average repair</th></tr></thead><tbody>
 <tr><td>Flat, foam or single-ply</td><td>$400</td></tr><tr><td>Composite</td><td>$450</td></tr><tr><td>Wood shake</td><td>$750</td></tr>
 <tr><td>Asphalt shingles</td><td>$975</td></tr><tr><td>Tile</td><td>$1,000</td></tr><tr><td>Metal</td><td>$1,700</td></tr><tr><td>Slate</td><td>$1,800</td></tr></tbody></table>
 <p class="src">Source: {ANGI}.</p>
+<h2 id="state">Roof repair cost by state</h2>
+<p>Labor and materials cost more in some states than others. This table scales the national Angi figures by each state's overall price level (U.S. Bureau of Economic Analysis Regional Price Parities), rounded. Click a state for local roofers, storm risks and licensing rules.</p>
+""" + _repair_by_state_table() + f"""
+<h2 id="common">Common repairs and what drives the price</h2>
+<ul><li><b><a href="/missing-shingles/">Missing or blown-off shingles</a>:</b> usually a small job, unless the shingles are discontinued and can't be matched. See <a href="/shingle-matching-insurance/">shingle matching</a>.</li>
+<li><b><a href="/pipe-boot-leak/">Pipe boot leak</a>:</b> one of the cheapest leak fixes, often near the low end of the vent repair range.</li>
+<li><b><a href="/chimney-leak/">Chimney leak</a>:</b> new step and counter flashing costs more than resealing; masonry work is extra.</li>
+<li><b><a href="/roof-valley-leak/">Valley leak</a>:</b> valleys carry the most water, so a proper fix often means re-laying the valley, not caulk.</li>
+<li><b><a href="/roof-decking-replacement/">Rotted decking</a>:</b> priced per sheet of plywood or OSB once the shingles are off. Ask for the per-sheet price in writing.</li>
+<li><b><a href="/wind-damage-roof/">Wind damage</a> and <a href="/tree-fell-on-roof/">fallen trees</a>:</b> often covered by insurance, minus your deductible.</li></ul>
+<h2 id="emergency">Emergency roof repair cost</h2><p>A same-day or after-hours call usually adds $100 to $300 or more on top of the repair, and an <a href="/emergency-roof-tarp/">emergency roof tarp</a> to stop water until the real repair is often billed separately. If the damage came from a storm, keep the receipts: temporary repairs are often reimbursed as part of an approved claim. See <a href="/emergency-roof-repair/">emergency roof repair</a>.</p>
+<h2 id="commercial">Commercial and flat roof repair cost</h2><p>Flat and low-slope roofs (TPO, EPDM, modified bitumen, built-up) are usually repaired by patching the membrane and resealing seams and penetrations, and the average flat-roof repair is among the cheapest by material in the table above. On a business roof the bigger cost is often the leak you don't see: wet insulation under the membrane. Ask for a moisture survey before you approve repeated patches. See <a href="/flat-roof-repair/">flat roof repair</a>, <a href="/commercial-roof-leak/">commercial roof leaks</a> and <a href="/commercial-roof-repair-or-replace/">commercial repair or replace</a>.</p>
 <h2>Other costs to expect</h2><ul><li><b>Inspection:</b> about $75 to $600 when it isn't free.</li><li><b>Emergency or after-hours call:</b> often an extra $100 to $300 or more.</li><li><b>Labor:</b> roughly $45 to $75 per hour.</li></ul>
 <h2>Repair or replace?</h2><p>Repair usually makes sense when the damage is limited to one area and the roof has years of life left. Replacement starts to make sense when repairs are adding up, damage is spread across the roof, or the roof is near the end of its life. If one repair would cost a large share of a new roof, get a replacement quote too. See <a href="/roof-repair-or-replace/">repair or replace</a> and use our <a href="/roof-cost-calculator/">roof cost calculator</a> to compare.</p>
 <h2>How to get a fair repair price</h2><ol><li>Ask for photos of the damage and a written scope before work starts.</li><li>Ask whether the price includes matching shingles and flashing, not just sealant.</li><li>If the damage came from a storm, ask the roofer to document it before you call your insurer. See <a href="/roof-insurance-claim/">filing a roof claim</a>.</li><li>Be careful with anyone who finds damage you can't see in the photos. See <a href="/roofing-scams/">roofing scams</a>.</li></ol>""",
@@ -92,6 +119,10 @@ G3 = [
  [("How much does it cost to fix a roof leak?", "Angi reports most roof leak repairs cost about $360 to $1,550, depending on the cause, how easy it is to reach and how much water damage there is underneath."),
   ("Is it worth repairing an old roof?", "If the damage is small and the rest of the roof is sound, a repair can buy years. If the roof is near the end of its expected life or problems keep coming back, putting the money toward a replacement is often better value."),
   ("Does insurance pay for roof repairs?", "It may if the damage came from a sudden covered event like hail, wind or a fallen tree, minus your deductible. Wear and tear and slow leaks from age usually aren't covered."),
+  ("How much does roof repair cost per square foot?", "Using Angi's ranges by damaged area, roof repair works out to roughly $3.50 to $12 per square foot. Small repairs cost more per square foot because of minimum service charges."),
+  ("How much does it cost to replace a few shingles?", "Replacing a few missing or damaged shingles is usually a small repair at the low end of the typical $393 to $1,934 range, often a few hundred dollars. The price rises if the decking underneath is wet or the shingles can't be matched."),
+  ("How much does emergency roof repair cost?", "Expect the normal repair price plus an emergency or after-hours charge, often $100 to $300 or more, and a separate charge if the roofer tarps the roof. Storm-related emergency repairs are often reimbursed in an approved insurance claim."),
+  ("Which state has the cheapest roof repair?", "By our estimate, states with the lowest overall price levels, such as Mississippi, Arkansas, Alabama, Kentucky and Oklahoma, average about $1,000 for a typical repair, while California, Hawaii and Washington, D.C. run about $1,300. See the state table above."),
   ("Can I get a free roof repair estimate?", "Many roofers inspect and quote repairs for free. You can request a free inspection from a local roofer on this page.")],
  "Prices by repair type, roof material and damage size.",
  ["/roof-cost-calculator/", "/roof-repair-or-replace/", "/roof-leak/", "/roof-replacement-cost/"]),
