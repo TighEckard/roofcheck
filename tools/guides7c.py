@@ -14,6 +14,7 @@ HA_SKY = _a("https://homeadvisor.com/cost/doors-and-windows/repair-or-seal-a-sky
 ANGI_SKY = _a("https://angi.com/articles/do-i-need-replace-skylights-roof-or-can-i-just-reflash-them.htm", "Angi, replacing vs. reflashing skylights")
 HA_SOL = _a("https://www.homeadvisor.com/cost/energy-efficiency/solar-panel-removal-cost", "HomeAdvisor, 2025 solar panel removal cost")
 ES_SOL = _a("https://www.energysage.com/solar/solar-panel-roof-replacement/", "EnergySage, roof replacement with solar (2026)")
+ANGI_SOF = _a("https://www.angi.com/articles/soffit-replacement-cost.htm", "Angi, soffit replacement cost (2025 data)")
 ANGI_SF = _a("https://angi.com/articles/how-much-does-it-cost-repair-fascia-and-soffit.htm", "Angi, soffit and fascia repair cost (2025 data)")
 HG_DECK = _a("https://homeguide.com/costs/cost-to-replace-roof-decking", "HomeGuide, roof decking replacement cost")
 ANGI_DECK = _a("https://angi.com/articles/roof-sheathing-cost.htm", "Angi, roof sheathing cost (2026)")
@@ -349,8 +350,8 @@ G7C = [
  "Costs by type, reflash vs replace and timing with a reroof.",
  ["/skylight-leak/", "/roof-flashing/", "/roof-replacement-process/", "/roofing-estimate/"]),
 
-("/soffit-and-fascia-repair/", "Soffit and Fascia Repair Cost and Signs of Damage | Bedrock Roof", "Soffit and fascia repair: cost and signs of damage",
- "Soffit and fascia repair averages about $3,300 (2025 data), typically $600 to $6,000. Signs of rot, pests and ventilation problems, and repair with a new roof.",
+("/soffit-and-fascia-repair/", "Soffit Repair Cost (2026): Soffit and Fascia Prices | Bedrock Roof", "Soffit repair and replacement: cost, signs of damage and fixes",
+ "Soffit repair costs $6 to $30 per linear foot; full soffit replacement averages $2,200 and soffit and fascia repair about $3,300 (2025 data). Prices by material, signs of rot and pests.",
  "The boards along your roof's edge hold gutters, ventilate the attic and keep animals out. Here's when they need work and what it costs.",
  f"""<div class="callout quick"><b>Quick answer:</b> Angi's 2025 data puts soffit and fascia repair at about <b>$3,300</b> on average, with a typical range of <b>$600 to $6,000</b>. Fascia repair runs about $1 to $20 per linear foot depending on material (wood cheapest, aluminum highest). Rot usually starts where gutters overflow or the roof edge lacks drip edge, so fix the water source too. {_src(ANGI_SF)}</div>
 <h2>What soffit and fascia do</h2>
@@ -371,6 +372,21 @@ G7C = [
 <tr><td>Dry rot repair</td><td>$500&ndash;$4,000</td></tr>
 <tr><td>Soffit vent upgrade</td><td>$3&ndash;$5 per sq ft</td></tr></tbody></table>
 <p>{_src(ANGI_SF)}</p>
+<h2 id="soffit-repair-cost">Soffit repair and replacement cost by material</h2>
+<p>Soffit is priced by the linear foot of overhang. Angi's 2025 data puts soffit replacement at <b>$6 to $30 per linear foot</b> installed, about <b>$2,200</b> on average for a whole house (most pay $1,000 to $4,000). A small soffit repair, like replacing one damaged panel or a section chewed by animals, often costs a few hundred dollars, usually set by the roofer's minimum charge.</p>
+<table><thead><tr><th>Soffit material</th><th>Installed cost per linear foot</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Wood</td><td>$5&ndash;$17</td><td>Classic look; needs paint and rots if wet</td></tr>
+<tr><td>Composite</td><td>$5&ndash;$25</td><td>Rot resistant, paintable</td></tr>
+<tr><td>Vinyl (PVC)</td><td>$7&ndash;$20</td><td>Most common; no painting; vented or solid panels</td></tr>
+<tr><td>Aluminum</td><td>$9&ndash;$30</td><td>Durable, fire resistant, won't rot</td></tr></tbody></table>
+<p>Labor is typically $5 to $20 per linear foot. {_src(ANGI_SOF)}</p>
+<h2>Soffit repair vs. replacement</h2>
+<ul><li><b>Repair</b> when damage is local: one rotten section under a bad gutter corner, a hole from animals, or a loose panel. The roofer cuts out the bad part, fixes the rafter tail or fascia behind it if needed, and patches in matching material.</li>
+<li><b>Replace</b> when rot or sagging runs along several walls, when painted wood keeps peeling, or when the attic needs more intake ventilation. Covering old wood with vinyl or aluminum soffit only works if the wood underneath is sound and dry.</li></ul>
+<h2>Can I repair soffit myself?</h2>
+<p>A single vinyl panel on a one-story house is a reasonable DIY job: panels slide into J-channel and nail to the fascia. Work at second-story height, rotten rafter tails, animals living in the overhang, or anything behind the gutters is better left to a roofer or carpenter, since ladder falls are a leading cause of home injuries. Saving labor averages about $1,300 on a full replacement, per Angi.</p>
+<h2>Commercial buildings</h2>
+<p>Strip malls, apartments and offices often have long runs of aluminum or stucco soffit. Damage there usually traces to roof drains, overflowing gutters or failed coping and edge metal. Fixing the soffit without fixing the roof edge brings the stain back. See <a href="/commercial-roof-leak/">commercial roof leaks</a>.</p>
 <h2>Fix the cause</h2>
 <ul><li>Clean or replace overflowing gutters. See <a href="/gutter-replacement/">gutter replacement</a>.</li>
 <li>Add drip edge so water can't run behind the gutter.</li>
@@ -383,7 +399,10 @@ G7C = [
  [("How much does soffit and fascia repair cost?", "Angi's 2025 data shows about $3,300 on average, with a typical range of $600 to $6,000 depending on material, length and damage."),
   ("What causes fascia to rot?", "Usually water from overflowing or leaking gutters, missing drip edge, or ice dams."),
   ("Do roofers repair soffit and fascia?", "Many do, especially during a roof replacement when the edge is exposed. Some homeowners use a carpenter or gutter company."),
-  ("Why are soffit vents important?", "They let fresh air into the attic, which keeps it cool in summer and dry in winter, protecting shingles and decking.")],
+  ("Why are soffit vents important?", "They let fresh air into the attic, which keeps it cool in summer and dry in winter, protecting shingles and decking."),
+  ("How much does soffit repair cost per foot?", "Angi's 2025 data shows $6 to $30 per linear foot installed: about $5 to $17 for wood, $7 to $20 for vinyl and $9 to $30 for aluminum."),
+  ("How much does it cost to replace all the soffit on a house?", "About $2,200 on average, with most homeowners paying $1,000 to $4,000 depending on overhang length, material and stories (Angi, 2025 data)."),
+  ("Does homeowners insurance cover soffit damage?", "Sudden damage from wind, hail, a falling tree or fire is often covered. Rot, wear and pest damage usually are not.")],
  "Costs, rot and pest signs, and fixing the water source.",
  ["/gutter-replacement/", "/roof-ventilation/", "/ridge-vent-vs-box-vent/", "/ice-dams/"]),
 
