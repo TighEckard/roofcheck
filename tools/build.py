@@ -1180,7 +1180,14 @@ def city_page(r):
     near = [(n, s2, mi) for n, s2, mi in r["nearby"] if (slug(n), s2) in PAGE_KEYS]
     near_sub = (" and nearby " + " and ".join(n for n, _, _ in r["nearby"][:2])) if r["nearby"] else ""
     near_html = "".join(f'<a href="{city_path(n, s2)}">{n}</a> <span class="mi">({mi} mi)</span>' for n, s2, mi in near)
-    more = [x for x in RECS if x["st"] == st and x is not r and (x["n"], x["st"]) not in {(n, s2) for n, s2, _ in near}][:10]
+    _skip = {(n, s2) for n, s2, _ in near}
+    _same = [x for x in RECS if x["st"] == st and x is not r and (x["n"], x["st"]) not in _skip]
+    # 4 biggest cities in the state, then the 6 closest other ones, so small or isolated cities also get links
+    more = _same[:4]
+    if r.get("lat") is not None:
+        more += sorted((x for x in _same[4:] if x.get("lat") is not None), key=lambda x: citygen.dist_km(r, x))[:6]
+    else:
+        more = _same[:10]
     more_html = "".join(f'<a href="{city_path(x["n"], st)}">{x["n"]}</a>' for x in more)
     rows = []
     cty = citygen.county(r)
