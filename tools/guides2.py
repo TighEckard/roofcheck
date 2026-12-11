@@ -1,6 +1,8 @@
 """More homeowner guides (added 2026-11-18). Plain, sourced or general statements only; no invented prices or stats."""
 
 # Each: (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
+from guides6a import _state_cost_table
+
 G2 = [
 ("/metal-roof-vs-shingles/", "Metal Roof vs Shingles: Which Is Better? | Bedrock Roof", "Metal roof vs. asphalt shingles: which is better?",
  "Metal roofing vs asphalt shingles compared: lifespan, up-front cost, hail and wind, noise, energy use and resale, plus who each one suits.",
@@ -436,20 +438,44 @@ G2 = [
  "Single-ply membranes compared for commercial roofs.",
  ["/flat-roof-types/", "/commercial-roofing/", "/commercial-roof-coatings/", "/commercial-roof-replacement-cost/"]),
 
-("/commercial-roof-replacement-cost/", "Commercial Roof Replacement Cost: What Drives the Price | Bedrock Roof", "What drives commercial roof replacement cost?",
- "What affects the cost of replacing a commercial or flat roof: membrane type, tear-off vs recover, insulation, roof size and access, permits, and warranty level.",
- "Commercial roof prices vary widely, so it helps to know what's actually driving the number in each bid.",
- """<div class="callout quick"><b>Quick answer:</b> Commercial roofs are usually priced per square foot or per "square" (100 square feet), and the biggest drivers are the roof system, whether the old roof must be torn off, how much insulation is added, the building's height and access, and the warranty you want. Bids for the same building can differ a lot, so compare scope line by line rather than just the total. We don't publish a single average price, because it would be misleading across U.S. regions and building types.</div>
-<h2>The main cost drivers</h2><ul><li><b>Roof system:</b> TPO, EPDM, PVC, modified bitumen, built-up, metal or a coating. See <a href="/tpo-vs-epdm/">TPO vs EPDM vs PVC</a>.</li><li><b>Tear-off or recover:</b> removing old layers costs more but finds wet insulation and deck damage. Codes limit how many layers you can have.</li><li><b>Insulation:</b> energy codes often require added insulation on a replacement, and tapered insulation fixes ponding water.</li><li><b>Deck repairs:</b> rusted metal deck or rotted wood is often priced per unit once exposed. Ask for those unit prices in the bid.</li><li><b>Penetrations and details:</b> HVAC curbs, drains, skylights, parapet walls and edge metal add labor.</li><li><b>Access and height:</b> cranes, hoists, street permits and working around tenants or business hours.</li><li><b>Warranty level:</b> a manufacturer's full system warranty usually requires specific materials and inspections, which can raise cost.</li></ul>
-<h2>How to compare bids</h2><ol><li>Give every bidder the same scope, ideally in writing.</li><li>Ask for core samples or an infrared or moisture survey so everyone prices the same conditions.</li><li>Get unit prices for deck and insulation replacement.</li><li>Confirm who pulls the permit and who handles HVAC disconnects.</li><li>Check the contractor's license and insurance with your state. See <a href="/choosing-a-roofer/">choosing a roofer</a>.</li></ol>
-<h2>Repair, coat or replace?</h2><p>If the insulation is mostly dry and the membrane is sound, a repair or a <a href="/commercial-roof-coatings/">restoration coating</a> may extend the roof's life for less. Widespread wet insulation or repeated leaks usually mean replacement. Planned maintenance helps either way; see the <a href="/commercial-roof-maintenance/">maintenance checklist</a>.</p>""",
+("/commercial-roof-replacement-cost/", "Commercial Roof Replacement Cost 2026: Per Sq Ft, by Size &amp; State", "How much does a commercial roof replacement cost?",
+ "2026 commercial roof replacement cost: about $9.40 to $15.40 per sq ft for TPO, EPDM or PVC with tear-off and insulation. Costs by building size, system and state.",
+ "Real 2026 numbers per square foot, by roof system, building size and state, plus what drives the price in each bid.",
+ """<div class="callout quick"><b>Quick answer:</b> A commercial flat roof replacement with a single-ply membrane (TPO, EPDM or PVC) costs about <b>$9.40 to $15.40 per square foot</b> on 2026 national averages, including tear-off and code-required insulation. That's roughly <b>$94,000 to $154,000 for a 10,000 sq ft building</b>. A recover over a dry existing roof runs about <b>$4.15 to $6.45 per sq ft</b>, and a multi-ply modified bitumen roof about <b>$15.60 to $20.20 per sq ft</b> with tear-off. <span class="src">Source: <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations, 2026 single-ply national averages</a>; <a href="https://roofobservations.com/modified-bitumen-roof-cost/" rel="nofollow noopener">Roof Observations, modified bitumen</a>.</span></div>
+<h2>Commercial roof cost per square foot, by system</h2>
+<table><thead><tr><th>Roof system</th><th>Recover (over existing roof)</th><th>Full replacement (tear-off + insulation)</th></tr></thead><tbody>
+<tr><td>TPO (60-mil)</td><td>$4.55 to $5.35</td><td>$9.80 to $14.30</td></tr>
+<tr><td>EPDM (60-mil)</td><td>$4.85 to $5.60</td><td>$10.10 to $14.55</td></tr>
+<tr><td>PVC (60-mil)</td><td>$5.85 to $6.10</td><td>$13.20 to $15.00</td></tr>
+<tr><td>Modified bitumen (2 to 3 ply)</td><td>$9.00 to $12.60</td><td>$15.60 to $20.20</td></tr>
+</tbody></table>
+<p><span class="src">Source: <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations</a> (single-ply, ballasted to fully adhered, R-25 to R-30 insulation); <a href="https://roofobservations.com/modified-bitumen-roof-cost/" rel="nofollow noopener">Roof Observations</a> (modified bitumen), national averages updated January 2026.</span> Ranges run from ballasted (cheapest) to fully adhered (most expensive). Details by thickness and attachment are in <a href="/commercial-single-ply-roof-cost/">TPO, EPDM and PVC roof cost</a> and <a href="/commercial-modified-bitumen-roof/">modified bitumen roofing</a>.</p>
+<h2>Commercial roof replacement cost by building size</h2>
+<p>Multiply the roof area (not the floor area, though on a one-story flat-roof building they're close) by the price per square foot. Using the single-ply national averages above:</p>
+<table><thead><tr><th>Roof area</th><th>Recover ($4.15 to $6.45)</th><th>Tear-off and replace ($9.40 to $15.40)</th></tr></thead><tbody>
+<tr><td>5,000 sq ft (small retail, restaurant)</td><td>$20,750 to $32,250</td><td>$47,000 to $77,000</td></tr>
+<tr><td>10,000 sq ft (strip center bay, church, office)</td><td>$41,500 to $64,500</td><td>$94,000 to $154,000</td></tr>
+<tr><td>25,000 sq ft (school wing, small warehouse)</td><td>$103,750 to $161,250</td><td>$235,000 to $385,000</td></tr>
+<tr><td>50,000 sq ft (warehouse, big-box)</td><td>$207,500 to $322,500</td><td>$470,000 to $770,000</td></tr>
+<tr><td>100,000 sq ft (distribution center)</td><td>$415,000 to $645,000</td><td>$940,000 to $1,540,000</td></tr>
+</tbody></table>
+<p>Very large roofs often come in lower per square foot because setup, cranes and mobilization are spread over more area, while small, cut-up roofs with many HVAC units and drains cost more per square foot.</p>
+<h2>Commercial roof replacement cost by state</h2>
+<p>Typical price for a 10,000 sq ft single-ply tear-off and replacement, scaled from the national averages by each state's overall price level (U.S. Bureau of Economic Analysis Regional Price Parities) and rounded to $100. Treat it as a rough budget, not a quote; union labor, building height and access can move it a lot. Click a state for local roofers and licensing rules.</p>
+""" + _state_cost_table("Commercial roof cost", 124000, 94000, 154000) + """
+<h2>What drives the price in each bid</h2><ul><li><b>Roof system:</b> TPO, EPDM, PVC, modified bitumen, built-up, metal or a coating. See <a href="/tpo-vs-epdm/">TPO vs EPDM vs PVC</a>.</li><li><b>Tear-off or recover:</b> removing old layers costs about $1 to $2 per sq ft more but finds wet insulation and deck damage. Codes limit how many layers you can have. See <a href="/commercial-roof-recover/">commercial roof recover</a>.</li><li><b>Insulation:</b> energy codes usually require added insulation on a full replacement, which is why tear-off prices roughly double. Tapered insulation fixes ponding water.</li><li><b>Deck repairs:</b> rusted metal deck or rotted wood is priced per unit once exposed. Ask for those unit prices in the bid.</li><li><b>Penetrations and details:</b> HVAC curbs, drains, skylights, parapet walls and edge metal add labor.</li><li><b>Access and height:</b> cranes, hoists, street permits and working around tenants or business hours.</li><li><b>Warranty level:</b> a manufacturer's 20 or 30-year NDL system warranty requires specific materials and inspections, which raises cost. See <a href="/commercial-roof-warranty/">commercial roof warranties</a>.</li></ul>
+<h2>How to compare bids</h2><ol><li>Give every bidder the same scope, ideally in writing.</li><li>Ask for core samples or an infrared or moisture survey so everyone prices the same conditions.</li><li>Get unit prices for deck and insulation replacement.</li><li>Confirm who pulls the permit and who handles HVAC disconnects.</li><li>Check the contractor's license and insurance with your state. See <a href="/commercial-roofing-contractor/">choosing a commercial roofing contractor</a>.</li></ol>
+<h2>Repair, coat or replace?</h2><p>If the insulation is mostly dry and the membrane is sound, a repair, a recover or a <a href="/commercial-roof-coatings/">restoration coating</a> can extend the roof's life for well under half the cost of a tear-off. Widespread wet insulation or repeated leaks usually mean replacement. To spread the cost over several years, see <a href="/commercial-roof-budget/">budgeting for a commercial roof</a>; for upkeep, the <a href="/commercial-roof-maintenance/">maintenance checklist</a>.</p>
+<h2>Get real numbers for your building</h2><p>National averages only get you a budget. Bedrock Roof connects owners and managers of offices, retail, warehouses, churches, apartments and HOAs with independent commercial roofers who can measure the roof, take cores and give you a written price. Choose "Commercial" on the <a href="#quote">free quote form</a>.</p>""",
  "Commercial roof cost", "crew1",
- [("How is commercial roofing priced?", "Usually per square foot or per square (100 square feet), plus line items for tear-off, insulation, deck repairs, flashing and edge metal."),
+ [("How much does a commercial roof replacement cost per square foot?", "About $9.40 to $15.40 per square foot for a TPO, EPDM or PVC roof with tear-off and code insulation, on 2026 national averages (Roof Observations). A recover over a dry existing roof runs about $4.15 to $6.45 per square foot."),
+  ("How much does it cost to replace a 10,000 sq ft commercial roof?", "Roughly $94,000 to $154,000 for a single-ply tear-off and replacement on national averages, or about $41,500 to $64,500 for a recover if the existing roof and insulation are dry."),
+  ("What is the cheapest commercial roof replacement?", "A ballasted EPDM or TPO system, or a recover or coating over a sound, dry roof. Ballasted systems need a structure that can carry the stone and usually get shorter warranties."),
+  ("How is commercial roofing priced?", "Usually per square foot or per square (100 square feet), plus line items for tear-off, insulation, deck repairs, flashing and edge metal."),
   ("Why are commercial roof bids so different?", "Bidders often assume different scopes, such as recover vs tear-off, insulation thickness or warranty level. Give everyone the same written scope."),
-  ("Is a roof coating cheaper than replacement?", "Usually, when the existing roof is sound and mostly dry. A coating won't fix wet insulation or a failing deck."),
   ("Can roof replacement be deducted for a business?", "Tax treatment of building improvements varies. Ask your accountant how a roof replacement is handled for your property.")],
- "Membrane, tear-off, insulation, access and warranty.",
- ["/commercial-roofing/", "/tpo-vs-epdm/", "/commercial-roof-coatings/", "/commercial-roof-maintenance/"]),
+ "Per sq ft, by building size, system and state.",
+ ["/commercial-single-ply-roof-cost/", "/commercial-roof-recover/", "/commercial-roof-budget/", "/commercial-roofing/"]),
 
 ("/commercial-roof-leak/", "Commercial Roof Leak: What to Do First | Bedrock Roof", "Commercial or flat roof leak: what to do first",
  "Steps for property managers when a commercial or flat roof leaks: protect people and equipment, document, find the source, temporary repairs and warranty claims.",
