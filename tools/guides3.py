@@ -7,9 +7,9 @@ ANGI = '<a href="https://www.angi.com/articles/how-much-do-roof-repairs-cost.htm
 
 # ------------------------------------------------------------------ calculator
 CALC_PATH = "/roof-cost-calculator/"
-CALC_TITLE = "Roof Replacement Cost Calculator: Free New Roof Estimate | Bedrock Roof"
+CALC_TITLE = "Roof Replacement Cost Calculator 2026: Free New Roof Estimate & Quote | Bedrock Roof"
 CALC_H1 = "Roof replacement cost calculator"
-CALC_DESC = "Get a free new roof cost estimate in 30 seconds: enter your home's size, roof pitch and material for a price range based on U.S. cost data, then get a free written quote."
+CALC_DESC = "Free new roof cost calculator: estimate by home size, pitch and material ($4 to $11 per sq ft for asphalt), see 2,000 sq ft house prices, then get a free written roof quote."
 CALC_BLURB = "Ballpark a new roof by size, pitch and material."
 
 CALC_WIDGET = """<div class="card calc" id="calc" data-calc>
@@ -31,6 +31,16 @@ CALC_WIDGET = """<div class="card calc" id="calc" data-calc>
 <p class="calc-sub">This is a national ballpark, not a quote. Local labor, tear-off, decking repairs and permits can move it a lot.</p>
 <a class="btn full" href="#quote" data-calc-cta>Get a real price from a local roofer (free)</a></div></div>"""
 
+
+def _mat_rows():
+    r = lambda x: int(round(x / 100) * 100)
+    out = []
+    for nm, lo, hi in (("Asphalt shingles", 4, 11), ("Synthetic (composite) shingles", 5, 12), ("Wood shingles or shakes", 6, 15),
+                       ("Metal", 6, 16), ("Clay or concrete tile", 10, 20), ("Slate", 10, 30)):
+        out.append(f"<tr><td>{nm}</td><td>${lo} to ${hi}</td><td>${r(2460*lo):,} to ${r(2460*hi):,}</td><td>${r(1230*lo):,} to ${r(1230*hi):,}</td></tr>")
+    return "".join(out)
+MATROWS = _mat_rows()
+
 CALC_BODY = f"""<div class="callout quick"><b>Quick answer:</b> A new roof in the U.S. costs about <b>$9,500</b> on average, and most jobs fall between about <b>$5,800 and $46,000</b>, or roughly <b>$4 to $11 per square foot</b> of roof with typical materials. Use the calculator below to scale that to your home. <span class="src">Source: Angi data, as reported by {NW}.</span></div>
 WIDGET
 <h2>How the calculator works</h2>
@@ -45,6 +55,22 @@ WIDGET
 <tr><td>2,000 sq ft</td><td>$8,000 to $22,000</td></tr><tr><td>2,500 sq ft</td><td>$10,000 to $27,500</td></tr>
 <tr><td>3,000 sq ft</td><td>$12,000 to $33,000</td></tr></tbody></table>
 <p class="src">Source: {NW}, typical materials.</p>
+<h2>New roof cost for a 2,000 sq ft house, by material</h2>
+<p>A 2,000 sq ft home usually has about 2,460 sq ft of roof if it's one story, or about 1,230 sq ft if it's two stories (footprint plus 10% for overhangs, at a typical 6/12 pitch).</p>
+<table><thead><tr><th>Material</th><th>Per sq ft installed</th><th>1-story 2,000 sq ft home</th><th>2-story 2,000 sq ft home</th></tr></thead><tbody>
+{MATROWS}</tbody></table>
+<p class="src">Per-square-foot ranges: Angi data via {NW}. Totals are those ranges times the roof area, rounded to $100; steep roofs, tear-off of extra layers and decking repairs are extra.</p>
+<h2>Roof pitch and cost</h2>
+<table><thead><tr><th>Pitch</th><th>Roof area vs footprint</th><th>Effect on price</th></tr></thead><tbody>
+<tr><td>Low (about 4/12)</td><td>&times;1.05</td><td>Cheapest to install; walkable</td></tr>
+<tr><td>Medium (about 6/12)</td><td>&times;1.12</td><td>Typical house</td></tr>
+<tr><td>Steep (about 9/12)</td><td>&times;1.25</td><td>More material, plus about $1,000 to $3,000 for safety and slower work</td></tr>
+<tr><td>Very steep (12/12+)</td><td>&times;1.41</td><td>Most material and labor</td></tr></tbody></table>
+<p>Prices per roofing square (100 sq ft): asphalt shingles run about <b>$400 to $1,100 per square</b> installed, metal about $600 to $1,600 and tile about $1,000 to $2,000, using the same per-square-foot data.</p>
+<h2>How to get a free new roof quote</h2>
+<p>A calculator gets you in the ballpark; a written estimate after someone has been on (or measured) your roof is the real number. A good roof quote lists:</p>
+<ul><li>Roof area in squares and the exact shingle or panel product</li><li>Tear-off of existing layers and disposal</li><li>Underlayment, ice and water shield, drip edge and flashing</li><li>Price per sheet for any rotted decking found</li><li>Permit, cleanup, and both the manufacturer and workmanship warranties</li></ul>
+<p>Enter your ZIP code below and we'll pass your request to one independent local roofer for a free inspection and written quote, with no obligation. Already have a quote? Use the <a href="/roof-quote-checker/">roof quote checker</a> to see if it's fair.</p>
 <h2>Why your real quote may differ</h2>
 <ul><li><b>Local labor.</b> Labor is often more than half the bill and runs higher in expensive metros and right after big storms.</li>
 <li><b>Tear-off.</b> Removing one or more old layers adds labor and disposal.</li>
@@ -57,6 +83,9 @@ CALC_FAQ = [
  ("How accurate is a roof cost calculator?", "It gives a ballpark range based on national data. Your actual price depends on local labor, your roof's shape, how many layers need to come off and whether the decking needs repair. Only a written quote after an inspection is exact."),
  ("How do I measure my roof area?", "Roofers measure it for you during an inspection, often from satellite imagery. As a rough guide, roof area is your home's footprint plus overhangs, multiplied by a factor for the pitch: about 1.05 for a low roof and up to about 1.41 for a very steep one."),
  ("What is a roofing square?", "A square is 100 square feet of roof. A 2,000 sq ft roof is 20 squares. Quotes and material orders are usually priced by the square."),
+ ("How much does a new roof cost for a 2,000 sq ft house?", "About $9,800 to $27,100 for asphalt shingles on a one-story 2,000 sq ft home (about 2,460 sq ft of roof), or about $4,900 to $13,500 if it's two stories. Metal runs about $14,800 to $39,400 on the one-story home. A steep roof, extra layers or rotted decking add to that."),
+ ("How do I get a free roof estimate?", "Ask a local roofer for a free inspection and a written, itemized quote. Enter your ZIP code on this page and we'll pass your request to one independent roofer serving your area, with no obligation."),
+ ("How much does a flat roof cost?", "Flat and low-slope roofs are priced by membrane type, insulation and drainage rather than shingle squares. See our flat roof replacement cost guide for per-square-foot prices by system and state."),
  ("Why is my quote higher than the calculator?", "Common reasons are higher local labor rates, a steep or complex roof, extra layers to tear off, decking repairs, upgraded underlayment or an extended warranty. Ask the roofer to itemize the quote, or get a free second opinion."),
  ("Does homeowners insurance pay for a new roof?", "It may, if the roof was damaged by a covered event like hail or wind. Wear and tear from age usually isn't covered, and the final decision is your insurer's."),
 ]
