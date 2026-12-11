@@ -1,7 +1,7 @@
 """High-intent service hub pages (added 2026-11-30).
 Built for searches Google already shows us for in Search Console (e.g. "asphalt roof near me",
 "rubber roofing contractors near me", "pvc roofing contractors", "emergency roof tarping",
-"roof renewal", "residential roofing"). General statements only; no invented prices or stats."""
+"roof renewal", "residential roofing"). No invented prices or stats: the asphalt cost section (12-11) uses the cited NerdWallet/Angi range used sitewide."""
 
 FIND = '<p>Looking for a roofer in a specific place? <a href="/roofers/">Find your city or state</a>, or just enter your ZIP code on the form below.</p>'
 
@@ -16,12 +16,37 @@ def _resto_rows():
         out.append(f"<tr><td>{a:,} sq ft</td><td>${r(a*0.8):,} to ${r(a*1.25):,}</td><td>${r(a*4):,} to ${r(a*11):,}</td></tr>")
     return "".join(out)
 
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from places import STATES as _STATES, slug as _slug
+from states2 import STATE_NOTES as _SN
+
+def _asphalt_size_rows():
+    """Installed asphalt cost by roof area at $4 to $11 per sq ft (NerdWallet, from Angi data)."""
+    r = lambda x: int(round(x / 100) * 100)
+    out = []
+    for a, home in ((1000, "about 800 sq ft, one story"), (1500, "about 1,200 sq ft, one story"), (2000, "about 1,600 sq ft, one story"),
+                    (2500, "about 2,000 sq ft, one story"), (3000, "about 2,400 sq ft, one story"), (4000, "about 3,200 sq ft, one story")):
+        out.append(f"<tr><td>{a:,} sq ft ({a // 100} squares)</td><td>{home}</td><td>${r(a*4):,} to ${r(a*11):,}</td></tr>")
+    return "".join(out)
+
+def _asphalt_state_rows():
+    """$4 to $11 per sq ft scaled by each state's BEA Regional Price Parity; 2,000 sq ft of roof."""
+    out = []
+    for st in sorted(_STATES, key=lambda k: _STATES[k][0]):
+        nm = _STATES[st][0]; f = _SN[st]["rpp"] / 100
+        lo, hi = 4 * f, 11 * f
+        out.append(f'<tr><td><a href="/roofers/{_slug(nm)}/">Asphalt shingle roofers in {nm}</a></td><td>${lo:.2f} to ${hi:.2f}</td>'
+                   f'<td>${int(round(2000*lo/100)*100):,} to ${int(round(2000*hi/100)*100):,}</td></tr>')
+    return "".join(out)
+
 # Same tuple shape as guides2.G2:
 # (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
 G4 = [
-("/asphalt-shingle-roofing/", "Asphalt Shingle Roofing Near You: Free Repair & Replacement Quotes | Bedrock Roof",
- "Asphalt shingle roofing near you: free repair and replacement quotes",
- "Get a free quote from a local asphalt shingle roofer for a new roof, a re-roof or a shingle repair. What to ask, 3-tab vs architectural, and what a fair quote includes.",
+("/asphalt-shingle-roofing/", "Asphalt Shingle Roofing Near Me: 2026 Cost per Sq Ft & Free Local Quotes",
+ "Asphalt shingle roofing near you: cost and free local quotes",
+ "Asphalt shingle roof cost: about $4 to $11 per sq ft installed, $400 to $1,100 per square. Prices by roof size and state, plus a free quote from a local shingle roofer.",
  "Most U.S. homes have asphalt shingles. Here's how to get a fair price on a new shingle roof or a repair from a local roofer.",
  f"""<div class="callout quick"><b>Quick answer:</b> Asphalt shingles are the most common roof on U.S. homes because they cost the least up front and almost any roofer can install and repair them. Most new installs today use architectural (dimensional) shingles, which usually last longer and carry higher wind ratings than basic 3-tab. Enter your ZIP code below and an independent local roofer will contact you for a free inspection and quote.</div>
 <h2>What a shingle roofer can do for you</h2><ul>
@@ -38,15 +63,22 @@ G4 = [
 <li>Ventilation (ridge vent, intake) and pipe boots.</li>
 <li>The manufacturer warranty and the roofer's own workmanship warranty.</li>
 <li>Permit and cleanup.</li></ol>
-<p>Want a ballpark first? Use the <a href="/roof-cost-calculator/">roof cost calculator</a>. Already have a quote? Send it to us and we'll tell you what to ask about it, free.</p>
+<h2 id="cost">How much does an asphalt shingle roof cost?</h2><p>A new asphalt shingle roof costs about <b>$4 to $11 per square foot</b> of roof installed, or <b>$400 to $1,100 per roofing square</b> (100 sq ft), including tear-off, underlayment and labor. The national average for a full roof replacement is about <b>$9,500</b>. 3-tab shingles sit at the low end of that range, architectural shingles in the middle, and Class 4 impact-resistant shingles at the top. <span class="src">Source: <a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>, from Angi data.</span></p>
+<table><thead><tr><th>Roof area</th><th>Typical home (footprint)</th><th>Asphalt shingle roof cost</th></tr></thead><tbody>{_asphalt_size_rows()}</tbody></table>
+<p>Roof area is larger than floor area: a 1,600 sq ft one-story house has about 2,000 sq ft of roof once overhangs and pitch are counted, while a two-story home with the same floor area has about half as much roof. Steep pitch, extra layers to tear off, rotted decking and lots of valleys or skylights push the price up. Get a number for your own house with the <a href="/roof-cost-calculator/">roof cost calculator</a>, or see <a href="/roof-replacement-cost/">roof replacement cost</a> for every material.</p>
+<h2 id="by-state">Asphalt shingle roof cost by state</h2><p>Labor and materials cost more in some states than others. This table scales the national $4 to $11 per square foot range by each state's overall price level (U.S. Bureau of Economic Analysis Regional Price Parities), so treat it as a rough guide, not a quote. Click a state to find asphalt shingle roofers near you, local storm risks and licensing rules.</p>
+<table class="snap"><thead><tr><th>State</th><th>Per sq ft</th><th>2,000 sq ft roof</th></tr></thead><tbody>{_asphalt_state_rows()}</tbody></table>
+<p>Already have a quote? Check it with the <a href="/roof-quote-checker/">roof quote checker</a>, or send it to us and we'll tell you what to ask about it, free.</p>
 <h2>Repair or replace your shingle roof?</h2><p>A repair makes sense when damage is limited to one area and the roof has years left. Replacement makes sense when shingles are curling, cracking or shedding granules across the roof, or when leaks keep coming back. See <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-repair-or-replace/">repair or replace</a>.</p>
 {FIND}""",
  "Asphalt shingle roofing", "shingles",
  [("How do I find an asphalt shingle roofer near me?", "Enter your ZIP code on the form on this page. We pass your request to an independent roofer serving your area, who will contact you to set up a free inspection and quote. It's free and there's no obligation."),
   ("How long does an asphalt shingle roof last?", "Roughly 15 to 30 years, depending on the shingle, the installation, attic ventilation and your climate. Heat, hail and high winds shorten it."),
   ("Can new shingles go over old ones?", "Some local codes allow one overlay layer, but many roofers recommend a full tear-off so they can inspect and repair the decking underneath. See our overlay vs tear-off guide."),
-  ("Are architectural shingles worth it?", "For most homes, yes. They cost a bit more than 3-tab but usually last longer, look better and resist wind better, and many manufacturers have moved most of their lines to them.")],
- "Free local quotes, 3-tab vs architectural and what a fair quote includes.",
+  ("Are architectural shingles worth it?", "For most homes, yes. They cost a bit more than 3-tab but usually last longer, look better and resist wind better, and many manufacturers have moved most of their lines to them."),
+  ("How much does an asphalt shingle roof cost?", "About $4 to $11 per square foot of roof installed, or $400 to $1,100 per square (100 sq ft), according to NerdWallet from Angi data. On 2,000 sq ft of roof, about the size of a 1,600 sq ft one-story house, that's roughly $8,000 to $22,000. Prices run higher in high-cost states and on steep or complex roofs."),
+  ("How much do asphalt shingles cost per square?", "About $400 to $1,100 per roofing square installed. A square is 100 square feet of roof surface, and most homes need 15 to 30 squares.")],
+ "Cost per sq ft, prices by state, 3-tab vs architectural and free local quotes.",
  ["/architectural-vs-3-tab-shingles/", "/roof-replacement-cost/", "/roof-overlay-vs-tear-off/", "/impact-resistant-shingles/"]),
 
 ("/flat-roof-repair/", "Flat Roof Repair & Rubber Roofing Contractors: EPDM, TPO, PVC | Bedrock Roof",
