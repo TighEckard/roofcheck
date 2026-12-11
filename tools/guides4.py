@@ -5,6 +5,17 @@ Built for searches Google already shows us for in Search Console (e.g. "asphalt 
 
 FIND = '<p>Looking for a roofer in a specific place? <a href="/roofers/">Find your city or state</a>, or just enter your ZIP code on the form below.</p>'
 
+RO = '<a href="https://roofobservations.com/asphalt-shingle-rejuvenation-treatments/" rel="nofollow noopener">Roof Observations</a>'
+RC = '<a href="https://www.roofingcontractor.com/articles/101554-eco-roof-sprays-promise-longer-life-less-waste" rel="nofollow noopener">Roofing Contractor</a>'
+NW = '<a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>'
+
+def _resto_rows():
+    out = []
+    for a in (1500, 2000, 2500, 3000):
+        r = lambda x: int(round(x / 100) * 100)
+        out.append(f"<tr><td>{a:,} sq ft</td><td>${r(a*0.8):,} to ${r(a*1.25):,}</td><td>${r(a*4):,} to ${r(a*11):,}</td></tr>")
+    return "".join(out)
+
 # Same tuple shape as guides2.G2:
 # (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
 G4 = [
@@ -93,29 +104,51 @@ G4 = [
  "The first hour after a leak or storm, tarping and insurance.",
  ["/emergency-roof-tarp/", "/storm-damage/", "/roof-insurance-claim/", "/roof-leak/"]),
 
-("/roof-restoration/", "Roof Restoration & Roof Renewal Treatments: Do They Work? | Bedrock Roof",
- "Roof restoration and roof renewal treatments: do they work?",
- "Roof renewal sprays, rejuvenators, roof coatings and tile restoration explained: what they can and can't do, when they make sense, and when you need a new roof instead.",
- "Restoration can add years to some roofs and is a waste of money on others. Here's how to tell the difference.",
- f"""<div class="callout quick"><b>Quick answer:</b> "Roof restoration" covers several different things: spray-on shingle rejuvenators (often sold as "roof renewal"), coatings for flat and metal roofs, and cleaning and resealing for tile roofs. They can make sense on a roof that is still structurally sound and not leaking. They can't fix rotten decking, failed flashing, hail damage or shingles that are already cracking and shedding granules. Get an independent inspection before you pay for one.</div>
+("/roof-restoration/", "Does Roof Restoration Work? Rejuvenation Cost vs a New Roof (2026) | Bedrock Roof",
+ "Does roof restoration work? Rejuvenation, renewal and coatings explained",
+ "Does roof restoration really work? What shingle rejuvenation costs per sq ft vs a new roof, what testing shows, how many years it adds, and when to replace instead.",
+ "Restoration can add years to some roofs and is a waste of money on others. Here's what it costs, what the evidence says, and how to tell which kind of roof you have.",
+ f"""<div class="callout quick"><b>Quick answer:</b> Roof restoration can work, but only on a roof that is still sound. Spray-on shingle rejuvenators (sold as "roof renewal", "roof preservation" or "shingle reconditioning") typically cost about <b>$0.80 to $1.25 per square foot</b>, roughly 15% to 25% of a new roof, and are marketed as adding about <b>5 years per treatment</b>. They can't fix leaks, rotten decking, failed flashing, hail damage or shingles that are already cracking and bald. The lab tests behind them were tied to the product makers, and no long-term independent study shows how long the effect lasts. Get an independent inspection before you pay. <span class="src">Sources: {RO}, {RC}.</span></div>
+<h2>Does roof restoration really work?</h2>
+<p>It depends on which kind of restoration and which roof:</p><ul>
+<li><b>Coatings on flat, low-slope and metal roofs:</b> the most established kind. A silicone or acrylic coating over a dry, sound membrane is a normal commercial maintenance step that can delay a tear-off. See <a href="/commercial-roof-coatings/">coating vs replacement</a>.</li>
+<li><b>Tile restoration:</b> cleaning, replacing cracked tiles and redoing the underlayment and flashing works well, because the tile often outlasts what is under it. See <a href="/tile-roof/">tile roofs</a>.</li>
+<li><b>Asphalt shingle rejuvenators:</b> the most debated. Soy or oil-based sprays aim to make aging shingles flexible again and slow granule loss. They may help a sound 10 to 18-year-old roof; they do nothing for a roof that is already failing.</li></ul>
+<h2>Roof rejuvenation cost vs a new roof</h2>
+<table><thead><tr><th>Roof area</th><th>Rejuvenation treatment</th><th>New asphalt roof</th></tr></thead><tbody>
+{_resto_rows()}</tbody></table>
+<p class="src">Treatment at $0.80 to $1.25 per sq ft (typical dealer pricing reported by {RO}; one roofing magazine quoted $3,000 to $6,000 for a 2,500 sq ft roof). New roof at $4 to $11 per sq ft installed (Angi data via {NW}). Your price depends on local labor and what repairs are needed first. Price your own roof with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<p>The math only works if the treatment really buys you years. A treatment at about a fifth of the price of a roof has to add more than a fifth of a roof's life (about 4 to 6 years on a typical asphalt roof) to pay off. See <a href="/how-long-does-a-roof-last/">how long roofs last</a>.</p>
+<h2>What the testing shows</h2><ul>
+<li>A lab report on 17-year-old shingles treated with one brand found granule loss dropped about 46% and the treated shingles passed a bend test the untreated ones failed.</li>
+<li>A report on another product found granule loss fell from 1.12 g to 0.15 g, but impact resistance improved only about 6.6%.</li>
+<li>Both studies were tied to the product developers, and no published long-term study shows how long the effect lasts on a real roof.</li>
+<li>No major shingle manufacturer sells or endorses a rejuvenator, and many shingle warranties exclude unapproved topical treatments.</li></ul>
+<p class="src">Source: {RO} summary of the published reports.</p>
+<h2>Roof renewal, preservation, reconditioning: same thing?</h2>
+<p>Mostly, yes. "Roof renewal", "roof rejuvenation", "roof preservation treatment", "shingle reconditioning", "roof revitalization" and "roof refresh" are brand and marketing names for the same idea: a liquid sprayed on asphalt shingles to restore oils lost to sun and heat. "Roof restoration" is the broader term and also covers coatings, tile work and cleaning.</p>
 <h2>Types of roof restoration</h2><ul>
-<li><b>Shingle rejuvenation ("roof renewal") sprays</b>: oil-based treatments sprayed on asphalt shingles to restore flexibility. Results depend heavily on the product and the roof's condition. Ask what the treatment's warranty covers and whether it affects your shingle manufacturer's warranty.</li>
-<li><b>Roof coatings</b>: silicone, acrylic or polyurethane coatings over flat, low-slope and metal roofs to seal and reflect heat. Common on commercial buildings. See <a href="/commercial-roof-coatings/">coating vs replacement</a>.</li>
-<li><b>Tile restoration</b>: cleaning, replacing cracked tiles and repairing underlayment and flashing. Tile often outlasts the underlayment beneath it. See <a href="/tile-roof/">tile roofs</a>.</li>
+<li><b>Shingle rejuvenation sprays</b>: oil or soy-based treatments for asphalt shingles. Usually sold as a 5-year treatment that can be repeated, often up to three times. Ask what the treatment's warranty actually covers (often only flexibility) and who backs it.</li>
+<li><b>Roof coatings</b>: silicone, acrylic or polyurethane over flat, low-slope and metal roofs to seal and reflect heat. Common on commercial buildings.</li>
+<li><b>Tile restoration</b>: cleaning, replacing cracked tiles and repairing underlayment and flashing.</li>
 <li><b>Cleaning</b>: removing algae and moss with a soft wash, not a pressure washer. See <a href="/roof-algae-black-streaks/">black streaks</a>.</li></ul>
-<h2>When restoration can make sense</h2><ul><li>The roof is dry inside, with no active leaks.</li><li>The decking is solid and the flashing is intact.</li><li>The surface is aging but not cracked, curled or bare.</li><li>For coatings: the membrane and insulation underneath are mostly dry.</li></ul>
-<h2>When you need a new roof instead</h2><ul><li>Leaks in more than one place, or leaks that keep coming back.</li><li>Soft spots, sagging or rotten decking.</li><li>Shingles curling, cracking or missing across the roof, or heavy granule loss.</li><li>Storm damage, which may be an insurance matter rather than a maintenance one.</li></ul>
-<p>See <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/how-long-does-a-roof-last/">how long roofs last</a>.</p>
-<h2>Questions to ask before you pay</h2><ol><li>What exactly is the product, and is there independent data on it?</li><li>What does the warranty cover, for how long, and who backs it?</li><li>Will it void the shingle or membrane manufacturer's warranty?</li><li>What repairs are needed first, and are they in the price?</li></ol>
-<p>Not sure whether to restore or replace? Request a free inspection below and ask the roofer to price both.</p>
+<h2>When restoration can make sense</h2><ul><li>The roof is dry inside, with no active leaks.</li><li>The decking is solid and the flashing is intact.</li><li>The shingles are aging but not cracked, curled or bald (a common rule of thumb is at least 60% of the granules still in place).</li><li>The roof is no longer under a shingle manufacturer's warranty you want to keep.</li><li>For coatings: the membrane and insulation underneath are mostly dry.</li></ul>
+<h2>When you need a new roof instead</h2><ul><li>Leaks in more than one place, or leaks that keep coming back.</li><li>Soft spots, sagging or rotten decking.</li><li>Shingles curling, cracking or missing across the roof, or heavy granule loss.</li><li>The roof is at or past its expected life.</li><li>Storm damage, which may be an insurance matter rather than a maintenance one. See <a href="/insurance-roof-replacement/">does insurance cover roof replacement?</a></li></ul>
+<p>See <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-repair-or-replace/">repair or replace</a>.</p>
+<h2>Questions to ask before you pay</h2><ol><li>What exactly is the product, and is there independent data on it?</li><li>What does the warranty cover, for how long, and who backs it?</li><li>Will it void the shingle or membrane manufacturer's warranty?</li><li>What repairs are needed first, and are they in the price?</li><li>What would a new roof cost, so I can compare?</li></ol>
+<p>Not sure whether to restore or replace? Request a free inspection below and ask the roofer to price both options in writing.</p>
 {FIND}""",
  "Roof restoration", "home3",
- [("Does roof renewal spray really work?", "It depends on the product and the roof. It may help an aging but sound shingle roof stay flexible, but it can't repair cracked or missing shingles, leaks, flashing or decking. Get an inspection first and read the warranty carefully."),
-  ("Is roof restoration cheaper than replacement?", "Usually, yes, up front. Whether it's better value depends on how many extra years it actually adds. On a roof near the end of its life, the money is often better put toward a replacement."),
-  ("Can a commercial roof be restored with a coating?", "Often, if the membrane and insulation are mostly dry and sound. A contractor can check with a moisture survey. Wet insulation usually has to be replaced first."),
-  ("Will a roof treatment affect my warranty?", "It can. Ask the shingle or membrane manufacturer, or check the warranty terms, before applying any treatment.")],
- "Renewal sprays, coatings and tile restoration: when they make sense.",
- ["/commercial-roof-coatings/", "/signs-you-need-a-new-roof/", "/roof-repair-or-replace/", "/tile-roof/"]),
+ [("Does roof restoration really work?", "On the right roof, yes. Coatings on sound flat and metal roofs and tile restoration are well established. Spray-on shingle rejuvenators may help an aging but sound asphalt roof, but the testing behind them was tied to the makers and no long-term independent study shows how long they last. None of them fix leaks, rotten decking or storm damage."),
+  ("How much does roof rejuvenation cost?", "Typically about $0.80 to $1.25 per square foot, or roughly $1,600 to $2,500 for a 2,000 sq ft roof, which is about 15% to 25% of the cost of a new asphalt roof. Repairs needed first are extra."),
+  ("Is roof restoration worth it?", "It's worth it when the roof is sound and the treatment adds enough years to beat its price: at about a fifth of the cost of a new roof, it needs to add roughly 4 to 6 years. On a roof near the end of its life, the money is usually better put toward a replacement."),
+  ("Can an old roof be restored?", "A sound, dry roof that is aging but not failing often can. A roof with leaks, soft decking, bald or cracked shingles, or one past its expected life usually can't, and needs to be replaced."),
+  ("Can roof rejuvenation fix leaks?", "No. A leak means a hole, failed flashing or damaged shingles, which need a repair. Rejuvenators only treat the surface of shingles that are still intact."),
+  ("How long does roof rejuvenation last?", "Brands usually sell it as a 5-year treatment that can be repeated, often up to three times. There is no published long-term independent study confirming how long the effect lasts."),
+  ("Will a roof treatment affect my warranty?", "It can. No major shingle maker endorses rejuvenators, and many warranties exclude unapproved topical treatments. Check your warranty terms before applying anything."),
+  ("Can a commercial roof be restored with a coating?", "Often, if the membrane and insulation are mostly dry and sound. A contractor can check with a moisture survey. Wet insulation usually has to be replaced first.")],
+ "Does it work, what it costs vs a new roof, and when to replace.",
+ ["/commercial-roof-coatings/", "/signs-you-need-a-new-roof/", "/roof-repair-or-replace/", "/roof-cost-calculator/", "/how-long-does-a-roof-last/"]),
 
 ("/residential-roofing/", "Residential Roofing: Free Roof Repair & Replacement Quotes | Bedrock Roof",
  "Residential roofing: free roof repair and replacement quotes",
