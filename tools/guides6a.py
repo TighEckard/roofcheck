@@ -29,6 +29,27 @@ HA_FLAT = _a("https://www.homeadvisor.com/cost/roofing/flat-roof", "HomeAdvisor,
 TOH_FLAT = _a("https://www.thisoldhouse.com/roofing/flat-roof-replacement-cost", "This Old House, flat roof replacement cost (2026)")
 
 
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from places import STATES as _STATES, slug as _slug
+from states2 import STATE_NOTES as _SN
+
+
+def _state_cost_table(label, avg, lo, hi):
+    """National average/low/high scaled by each state's BEA Regional Price Parity, rounded to $100."""
+    r = lambda x, f: int(round(x * f / 100) * 100)
+    rows = []
+    for st in sorted(_STATES, key=lambda k: _STATES[k][0]):
+        nm = _STATES[st][0]; f = _SN[st]["rpp"] / 100
+        rows.append(f'<tr><td><a href="/roofers/{_slug(nm)}/">{label} in {nm}</a></td><td>${r(avg, f):,}</td><td>${r(lo, f):,} to ${r(hi, f):,}</td></tr>')
+    return ('<table class="snap"><thead><tr><th>State</th><th>Typical price</th><th>Most jobs</th></tr></thead><tbody>'
+            + "".join(rows) + "</tbody></table>")
+
+_RPP_NOTE = ("Labor and materials cost more in some states than others. This table scales the national HomeAdvisor figures above by each state's overall price level "
+             "(U.S. Bureau of Economic Analysis Regional Price Parities), rounded to the nearest $100, so treat it as a rough guide, not a quote. "
+             "Click a state for local roofers, storm risks and licensing rules.")
+
+
 def _src(*links):
     return '<span class="src">Source: ' + "; ".join(links) + ".</span>"
 
@@ -36,8 +57,8 @@ def _src(*links):
 # Each: (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
 G6A = [
 # ---------------------------------------------------------------- 1. METAL ROOF COST
-("/metal-roof-cost/", "Metal Roof Cost 2026: Price per Sq Ft by Type | Bedrock Roof", "How much does a metal roof cost?",
- "Metal roofs cost about $5,700 to $17,700 for most U.S. homes, or $4 to $30 per sq ft. Prices for standing seam, corrugated, metal shingles, steel and copper.",
+("/metal-roof-cost/", "Metal Roof Cost 2026: Price per Sq Ft, by Type, Size & State", "How much does a metal roof cost?",
+ "Metal roof cost in 2026: about $5,700 to $17,700 for most U.S. homes, or $4 to $30 per sq ft. Prices by panel style, metal, roof size and all 50 states.",
  "Real 2025&ndash;2026 price ranges for every common type of metal roof, and what pushes your quote up or down.",
  f"""<div class="callout quick"><b>Quick answer:</b> Most metal roofs on U.S. homes cost about <b>$5,700 to $17,700</b>, with a national average around <b>$11,700</b>, or roughly <b>$4 to $30 per square foot</b> installed. Exposed-fastener (corrugated) panels sit at the low end, metal shingles in the middle, and standing seam at the top. Copper costs the most, at about $15 to $30 per square foot. Prices vary a lot by region, roof size and roof shape. {_src(HA_METAL)}</div>
 <h2>Metal roof cost by style</h2>
@@ -63,6 +84,17 @@ G6A = [
 <tr><td>2,500 sq ft</td><td>$15,000&ndash;$112,500</td></tr>
 <tr><td>3,000 sq ft</td><td>$18,000&ndash;$135,000</td></tr></tbody></table>
 <p>{_src(HA_METAL)} To narrow it, multiply your roof area by the range for the style you want. For example, a 2,000 sq ft roof at standing seam's $7 to $30 per square foot works out to about $14,000 to $60,000. Our <a href="/roof-cost-calculator/">roof cost calculator</a> can help you estimate roof area.</p>
+<h2 id="2000">Metal roof replacement cost for a 2,000 sq ft roof, by style</h2>
+<p>Multiplying a 2,000 sq ft roof (20 squares) by HomeAdvisor's per-square-foot ranges gives these installed totals. Add tear-off of the old roof and any decking repair.</p>
+<table><thead><tr><th>Style</th><th>Per sq ft</th><th>2,000 sq ft roof</th></tr></thead><tbody>
+<tr><td>Corrugated / exposed-fastener</td><td>$3.50&ndash;$15</td><td>$7,000&ndash;$30,000</td></tr>
+<tr><td>Metal shingles</td><td>$7&ndash;$22</td><td>$14,000&ndash;$44,000</td></tr>
+<tr><td>Standing seam</td><td>$7&ndash;$30</td><td>$14,000&ndash;$60,000</td></tr>
+<tr><td>Copper</td><td>$15&ndash;$30</td><td>$30,000&ndash;$60,000</td></tr></tbody></table>
+<p>{_src(HA_METAL)}</p>
+<h2 id="state">Metal roof cost by state</h2>
+<p>{_RPP_NOTE}</p>
+""" + _state_cost_table("Metal roof cost", 11700, 5700, 17700) + f"""
 <h2>What drives the price</h2>
 <ul><li><b>Labor:</b> about 60% of a metal roof's total cost, so local labor rates and crew experience swing the price. {_src(HA_METAL)}</li>
 <li><b>Tear-off:</b> removing and disposing of the old roof typically adds $1,000 to $5,000. {_src(HA_METAL)} Some areas allow metal over one layer of shingles; see <a href="/roof-overlay-vs-tear-off/">overlay vs. tear-off</a>.</li>
@@ -90,7 +122,9 @@ G6A = [
   ("How much is a metal roof on a 2,000 sq ft house?", "It depends on the roof area and style. At HomeAdvisor's range of $4 to $30 per square foot, a 2,000 sq ft roof runs about $12,000 to $90,000, with corrugated panels at the low end and standing seam or copper at the high end."),
   ("Is a metal roof worth the extra cost?", "Often, if you stay long enough. Metal roofs are expected to last 40 to 70 years, much longer than typical asphalt shingles, so one metal roof can outlast two shingle roofs."),
   ("What is the cheapest type of metal roof?", "Exposed-fastener corrugated or ribbed steel panels are usually the cheapest, at about $3.50 to $15 per square foot installed. They need periodic screw maintenance."),
-  ("Does a metal roof lower insurance?", "Some insurers offer a discount, but not all, and the discount may come with a cosmetic damage exclusion for hail dents. Ask your agent before you choose.")],
+  ("Does a metal roof lower insurance?", "Some insurers offer a discount, but not all, and the discount may come with a cosmetic damage exclusion for hail dents. Ask your agent before you choose."),
+  ("How much does it cost to replace a shingle roof with metal?", "Expect the metal price for your style plus tear-off of the old shingles, which typically adds $1,000 to $5,000. On a 2,000 sq ft roof that is roughly $8,000 to $35,000 for exposed-fastener panels and $15,000 to $65,000 for standing seam."),
+  ("Is a metal roof cheaper in some states?", "Yes. Labor is about 60% of the cost, so states with lower overall prices, such as much of the South and Midwest, tend to come in below the national average, while California, Hawaii, New Jersey and the Northeast run higher. See the state table on this page.")],
  "Metal roof prices by style, metal and home size.",
  ["/standing-seam-metal-roof/", "/metal-roof-vs-shingles/", "/roof-replacement-cost/", "/roof-cost-calculator/"]),
 
@@ -370,8 +404,8 @@ G6A = [
  ["/metal-roof-cost/", "/metal-roof-vs-shingles/", "/roof-flashing/", "/replace-roof-before-solar/"]),
 
 # ---------------------------------------------------------------- 7. FLAT ROOF REPLACEMENT COST
-("/flat-roof-replacement-cost/", "Flat Roof Replacement Cost 2026: TPO, EPDM, Mod Bit | Bedrock Roof", "How much does a flat roof replacement cost?",
- "Flat roof replacement on a home averages about $7,400, most jobs $3,300 to $11,500. Compare TPO, EPDM, modified bitumen, coatings and tear-off costs.",
+("/flat-roof-replacement-cost/", "Flat Roof Replacement Cost 2026: Per Sq Ft, by Material & State", "How much does a flat roof replacement cost?",
+ "Flat roof replacement cost in 2026: about $7,400 on average, most jobs $3,300 to $11,500. Prices per sq ft for TPO, EPDM and mod bit, by roof size and all 50 states.",
  "Costs for replacing a low-slope roof on a house, porch, garage or addition, and what a complete quote should include.",
  f"""<div class="callout quick"><b>Quick answer:</b> Replacing a flat or low-slope roof on a home costs about <b>$7,400</b> on average, with most jobs between <b>$3,300 and $11,500</b>, according to HomeAdvisor's 2025 data. Common materials run about $4 to $8 per square foot for modified bitumen, $4 to $13 for EPDM rubber and $4 to $14 for TPO. Tear-off adds about $1 to $5 per square foot. Larger roofs cost more: a 2026 guide puts a 2,000 sq ft flat roof at about $11,300 to $37,700. {_src(HA_FLAT, TOH_FLAT)}</div>
 <h2>Flat roof cost by material</h2>
@@ -390,6 +424,10 @@ G6A = [
 <tr><td>2,500 sq ft</td><td>$10,000&ndash;$35,000</td></tr>
 <tr><td>3,000 sq ft</td><td>$12,000&ndash;$42,000</td></tr></tbody></table>
 <p>{_src(HA_FLAT)} Many residential flat roofs are much smaller, like a porch, garage or rear addition. Small jobs cost more per square foot because setup, flashing and minimum charges don't shrink with the roof.</p>
+<h2 id="state">Flat roof replacement cost by state</h2>
+<p>{_RPP_NOTE}</p>
+""" + _state_cost_table("Flat roof replacement cost", 7400, 3300, 11500) + f"""
+<p>Replacing a commercial flat roof is priced differently (insulation, drains, rooftop units and much larger areas). See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <h2>Tear-off, decking and labor</h2>
 <ul><li><b>Labor:</b> about $3 to $7 per square foot, or 20% to 30% of the bill. {_src(HA_FLAT)}</li>
 <li><b>Tear-off:</b> removing the old roof runs about $1 to $5 per square foot. {_src(HA_FLAT)} Multiple old layers, limited access and hazardous materials raise it. {_src(TOH_FLAT)}</li>
