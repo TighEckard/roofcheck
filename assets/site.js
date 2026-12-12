@@ -98,7 +98,7 @@ card.scrollIntoView({behavior:'smooth',block:'start'});
 if(live){var i=f.classList.contains('on2')?f.elements.n:f.elements.a;if(i)setTimeout(function(){i.focus({preventScroll:true})},500)}return true};
 var b=d.querySelector('[data-mbar]');
 if(b){if(/^\/(get-quotes|es\/cotizacion)\//.test(location.pathname))b.remove();
-else{d.documentElement.classList.add('mbon');if(card){b.setAttribute('href','#quote');if('IntersectionObserver' in w){new IntersectionObserver(function(es){es.forEach(function(e){b.classList.toggle('off',e.isIntersecting);d.documentElement.classList.toggle('mbon',!e.isIntersecting)})}).observe(card)}}
+else{d.documentElement.classList.add('mbon');if(card)b.setAttribute('href','#quote');var qt=[].slice.call(d.querySelectorAll('[data-zipgo]'));if(card)qt.push(card);if(qt.length&&'IntersectionObserver' in w){var qv=[],io=new IntersectionObserver(function(es){es.forEach(function(e){var k=qv.indexOf(e.target);if(e.isIntersecting){if(k<0)qv.push(e.target)}else if(k>-1)qv.splice(k,1)});b.classList.toggle('off',qv.length>0);d.documentElement.classList.toggle('mbon',!qv.length)});qt.forEach(function(x){io.observe(x)})}
 b.addEventListener('click',function(){ev('mbar:click');if(w.RTga)w.RTga('quote_button_click',{link_text:'sticky bar',page:location.pathname})})}}
 d.addEventListener('click',function(e){if(!card)return;var a=e.target.closest&&e.target.closest('a');if(!a||!a.matches('.top .btn,.cta .btn,[data-mbar],a[href="#quote"]'))return;e.preventDefault();w.BRquote()});
 d.querySelectorAll('[data-zipgo]').forEach(function(z){z.addEventListener('submit',function(e){var i=z.elements.zip,v=(i.value||'').replace(/\D/g,''),er=z.querySelector('.err');
