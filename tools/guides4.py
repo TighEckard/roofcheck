@@ -41,6 +41,18 @@ def _asphalt_state_rows():
                    f'<td>${int(round(2000*lo/100)*100):,} to ${int(round(2000*hi/100)*100):,}</td></tr>')
     return "".join(out)
 
+
+def _resi_state_rows():
+    """Typical new home roof and repair by state (same BEA RPP-scaled numbers as /roof-replacement-cost/) + license check."""
+    from local import STATE_LICENSE as _SL
+    out = []
+    for st in sorted(_STATES, key=lambda k: _STATES[k][0]):
+        nm = _STATES[st][0]; f = _SN[st]["rpp"] / 100
+        avg = int(round(9500 * f / 500) * 500); rep = int(round(1155 * f / 50) * 50)
+        lic = _SL.get(st, "").split(". ")[0].rstrip(".") + "."
+        out.append(f'<tr><td><a href="/roofers/{_slug(nm)}/">Residential roofers in {nm}</a></td><td>${avg:,}</td><td>${rep:,}</td><td>{lic}</td></tr>')
+    return "".join(out)
+
 # Same tuple shape as guides2.G2:
 # (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
 G4 = [
@@ -182,28 +194,53 @@ G4 = [
  "Does it work, what it costs vs a new roof, and when to replace.",
  ["/commercial-roof-coatings/", "/signs-you-need-a-new-roof/", "/roof-repair-or-replace/", "/roof-cost-calculator/", "/how-long-does-a-roof-last/"]),
 
-("/residential-roofing/", "Residential Roofing: Free Roof Repair & Replacement Quotes | Bedrock Roof",
- "Residential roofing: free roof repair and replacement quotes",
- "Free quotes from independent local roofers for residential roof repair, replacement, inspections and storm damage across the U.S. How it works and what to ask.",
- "Every common home roofing job, and how to get a free quote from a local roofer without being flooded with sales calls.",
- f"""<div class="callout quick"><b>Quick answer:</b> Bedrock Roof is a free referral service. Enter your ZIP code and what's going on with your roof, and we pass your request to an independent roofer serving your area, who contacts you for a free inspection and quote. There's no obligation, and we try to match you with one roofer instead of selling your number to a list.</div>
-<h2>Residential roofing services</h2><ul>
-<li><b>Roof replacement</b>: asphalt shingle, metal, tile and flat roofs. See <a href="/roof-replacement-cost/">roof replacement cost</a> and the <a href="/roof-cost-calculator/">calculator</a>.</li>
-<li><b>Roof repair and leaks</b>: see <a href="/roof-repair-cost/">roof repair cost</a> and <a href="/roof-leak/">roof leak</a>.</li>
-<li><b>Free roof inspections</b>: see <a href="/free-roof-inspection/">free roof inspection</a>.</li>
-<li><b>Storm and hail damage</b>: see <a href="/emergency-roof-repair/">emergency roof repair</a> and <a href="/hail-damage-roof/">hail damage</a>.</li>
-<li><b>Asphalt shingles</b>: see <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a>.</li>
-<li><b>Flat and rubber roofs</b>: see <a href="/flat-roof-repair/">flat roof repair</a>.</li>
-<li><b>Gutters, flashing and ventilation</b>: see <a href="/roof-flashing/">flashing</a> and <a href="/roof-ventilation/">ventilation</a>.</li></ul>
-<h2>How it works</h2><ol><li>Tell us your ZIP code and what you need (two quick steps).</li><li>An independent local roofer contacts you, usually by phone or text.</li><li>They inspect the roof and give you a written quote. You decide whether to hire them.</li></ol>
-<h2>Before you hire any roofer</h2><ul><li>Check the license with your state or local board, and ask for proof of insurance.</li><li>Get at least two or three written quotes for a replacement.</li><li>Don't pay a large deposit up front or sign over your insurance claim.</li></ul>
-<p>Our <a href="/choosing-a-roofer/">roofer checklist</a> has the full list. Own a building, apartments or an HOA? See <a href="/commercial-roofing/">commercial roofing</a>.</p>
+("/residential-roofing/", "Residential Roofing Contractors Near You: 2026 Costs & Free Quotes",
+ "Residential roofing contractors near you: 2026 costs and free quotes",
+ "Residential roofing costs in 2026: new home roof about $9,500 ($4 to $11 per sq ft), repairs about $400 to $1,900. Costs by state, how to check a roofer's license, and a free local quote.",
+ "What residential roof replacement and repair cost in 2026, how to pick a licensed home roofing contractor, and how to get a free quote from one near you.",
+ f"""<div class="callout quick"><b>Quick answer:</b> A new asphalt shingle roof on a typical U.S. home costs about $9,500 on average, or roughly $4 to $11 per square foot installed (most jobs $5,800 to $46,000 depending on size, material and state), per {NW} using Angi data. Most residential roof repairs run about $400 to $1,900. Always hire a licensed, insured residential roofing contractor and get a written quote. Enter your ZIP code below and an independent local roofer will contact you for a free inspection and quote.</div>
+<h2 id="services">Residential roofing services and typical costs</h2>
+<table class="snap"><thead><tr><th>Service</th><th>Typical cost</th><th>Learn more</th></tr></thead><tbody>
+<tr><td>Asphalt shingle roof replacement (2,000 sq ft of roof)</td><td>$8,000 to $22,000</td><td><a href="/asphalt-shingle-roofing/">Asphalt shingle roofing</a></td></tr>
+<tr><td>Metal roof replacement (2,000 sq ft)</td><td>$18,000 to $52,000</td><td><a href="/metal-roof-cost/">Metal roof cost</a></td></tr>
+<tr><td>Clay or concrete tile roof (2,000 sq ft)</td><td>$26,000 to $60,000</td><td><a href="/tile-roof-cost/">Tile roof cost</a></td></tr>
+<tr><td>Roof repair (most jobs)</td><td>$400 to $1,900</td><td><a href="/roof-repair-cost/">Roof repair cost</a></td></tr>
+<tr><td>Roof leak repair</td><td>$360 to $1,550</td><td><a href="/roof-leak/">Roof leak</a></td></tr>
+<tr><td>Flashing repair</td><td>$200 to $500</td><td><a href="/roof-flashing/">Roof flashing</a></td></tr>
+<tr><td>Hail damage repair</td><td>$700 to $4,000</td><td><a href="/hail-damage-roof/">Hail damage</a></td></tr>
+<tr><td>Soffit and fascia repair</td><td>$600 to $6,000</td><td><a href="/soffit-and-fascia-repair/">Soffit and fascia</a></td></tr>
+<tr><td>Emergency tarp after a storm</td><td>often a few hundred dollars</td><td><a href="/emergency-roof-tarp/">Emergency roof tarp</a></td></tr>
+<tr><td>Roof inspection through Bedrock Roof</td><td>Free</td><td><a href="/free-roof-inspection/">Free roof inspection</a></td></tr>
+</tbody></table>
+<p>Prices are national ranges from {NW} and Angi survey data; your local roofer's written quote is what counts. Get a ballpark for your own home with the <a href="/roof-cost-calculator/">roof cost calculator</a>.</p>
+<h2 id="replacement">Residential roof replacement: what's included</h2><p>A full residential roof replacement normally includes tearing off the old shingles, replacing any rotten decking, new underlayment, drip edge, flashing at walls, chimneys and vents, ridge ventilation, the new roof covering, and cleanup with a magnet sweep for nails. On most single-family homes the work itself takes one to three days. Ask whether the quote prices decking replacement per sheet, and whether permits and disposal are included. See <a href="/roof-replacement-process/">the roof replacement process</a> and <a href="/roof-replacement-cost/">roof replacement cost by state</a>.</p>
+<h2 id="repair">Residential roof repair</h2><p>Many problems don't need a new roof: a few missing shingles, a cracked vent boot, loose flashing or a small leak can usually be fixed in a few hours. A good roofer will tell you when a repair will hold and when the roof is near the end of its life. Not sure? Try the <a href="/repair-or-replace-roof-quiz/">repair or replace quiz</a> or read <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a>.</p>
+<h2 id="materials">Which roof is right for your home?</h2><ul>
+<li><b>Asphalt shingles</b>: lowest up-front cost and the most common roof on U.S. homes.</li>
+<li><b>Metal</b>: costs more but usually lasts much longer and sheds snow well. See <a href="/metal-roof-vs-shingles/">metal vs shingles</a>.</li>
+<li><b>Tile</b>: common in hot, dry climates and very long-lived, but heavy.</li>
+<li><b>Flat or low-slope</b> (porches, additions, some modern homes): TPO, EPDM rubber or modified bitumen. See <a href="/flat-roof-repair/">flat roof repair</a>.</li>
+<li><b>Impact-resistant (Class 4) shingles</b>: worth asking about in hail country. See <a href="/impact-resistant-shingles/">Class 4 shingles</a>.</li></ul>
+<h2 id="licensed">How to choose a licensed residential roofing contractor</h2><ol>
+<li><b>Check the license or registration</b> with your state or city board (rules differ a lot by state; see the table below).</li>
+<li><b>Ask for proof of insurance</b>: general liability and workers' compensation.</li>
+<li><b>Get two or three written quotes</b> that name the shingle brand and line, tear-off layers, decking price and warranty. Our <a href="/roof-quote-checker/">quote checker</a> flags common gaps.</li>
+<li><b>Keep the deposit small</b> and never sign over your insurance claim. See <a href="/roofer-deposit/">roofer deposits</a> and <a href="/roofing-scams/">roofing scams</a>.</li>
+<li><b>Ask about the warranty</b>: the manufacturer's material warranty and the roofer's own workmanship warranty. See <a href="/roof-warranty/">roof warranties</a>.</li></ol>
+<h2 id="vs-commercial">Residential vs. commercial roofing</h2><p>Residential roofers mostly work on steep-slope roofs (shingles, metal, tile) on houses, townhomes and small rentals. Commercial roofers handle low-slope membranes, coatings and large buildings. Many companies do both. Own apartments, a store or a warehouse? See <a href="/commercial-roofing/">commercial roofing</a>.</p>
+<h2 id="states">Residential roofing costs and license checks by state</h2><p>Typical new roof and repair costs are the national averages above adjusted for each state's prices (BEA Regional Price Parities). Click a state to find residential roofers in your city.</p>
+<table class="snap"><thead><tr><th>State</th><th>Typical new roof</th><th>Typical repair</th><th>Licensing</th></tr></thead><tbody>{_resi_state_rows()}</tbody></table>
+<h2>How Bedrock Roof works</h2><ol><li>Tell us your ZIP code and what you need (two quick steps).</li><li>An independent local roofer contacts you, usually by phone or text.</li><li>They inspect the roof and give you a written quote. You decide whether to hire them.</li></ol>
+<p>Bedrock Roof is a free referral service, not a roofing contractor, and we try to match you with one roofer instead of selling your number to a list.</p>
 {FIND}""",
  "Residential roofing", "home1",
- [("Is Bedrock Roof a roofing contractor?", "No. We're a free referral service. We connect you with an independent local roofing contractor, and any work is between you and that contractor."),
-  ("How much does a residential roof cost?", "It varies a lot with size, material and location. Our roof cost calculator gives a ballpark from published national data, and a local roofer can give you a written quote after an inspection."),
+ [("How much does a residential roof cost in 2026?", "A new asphalt shingle roof on a typical home averages about $9,500, or roughly $4 to $11 per square foot installed. Metal and tile cost more. Prices vary by state; see the table above or the roof cost calculator."),
+  ("How much does residential roof repair cost?", "Most residential roof repairs cost about $400 to $1,900. Small fixes like a vent boot or flashing can be a few hundred dollars; hail or structural repairs can cost more."),
+  ("How do I find a licensed residential roofing contractor near me?", "Check the contractor's license or registration with your state or city board, ask for proof of liability and workers' compensation insurance, and get written quotes. You can also enter your ZIP code on this page and we'll connect you with an independent local roofer."),
+  ("How long does a residential roof replacement take?", "On most single-family homes the work takes one to three days once materials arrive. Large, steep or complex roofs and bad weather can add time."),
+  ("Is Bedrock Roof a roofing contractor?", "No. We're a free referral service. We connect you with an independent local roofing contractor, and any work is between you and that contractor."),
   ("Which areas do you cover?", "Homeowners anywhere in the United States can send a request. If we can't find a roofer serving your ZIP code, we'll tell you."),
   ("Will lots of companies call me?", "We try to match each request with one local roofer instead of sending your number to a long list.")],
- "Repair, replacement, inspections and storm damage for homes.",
- ["/roof-replacement-cost/", "/free-roof-inspection/", "/choosing-a-roofer/", "/roof-repair-cost/"]),
+ "2026 costs, licensed contractors and free quotes for homes.",
+ ["/roof-replacement-cost/", "/roof-repair-cost/", "/free-roof-inspection/", "/choosing-a-roofer/", "/roof-cost-calculator/", "/asphalt-shingle-roofing/"]),
 ]
