@@ -130,18 +130,18 @@
 "pub": "2026-12-02"
 },
 "/commercial-cool-roof/": {
-"h": "e7e5eefca754e583",
-"mod": "2026-12-02",
+"h": "b40281db5eb90631",
+"mod": "2026-12-12",
 "pub": "2026-12-02"
 },
 "/commercial-metal-roof/": {
-"h": "41e713f0fff3d359",
-"mod": "2026-12-02",
+"h": "a9c3a838e8ce2cc0",
+"mod": "2026-12-12",
 "pub": "2026-12-02"
 },
 "/commercial-modified-bitumen-roof/": {
-"h": "8a93d9fa9de7493a",
-"mod": "2026-12-02",
+"h": "7ad350b1ddfcf34d",
+"mod": "2026-12-12",
 "pub": "2026-12-02"
 },
 "/commercial-roof-budget/": {
@@ -185,8 +185,8 @@
 "pub": "2026-11-26"
 },
 "/commercial-roof-recover/": {
-"h": "b697cb0ead730de8",
-"mod": "2026-12-11",
+"h": "281cb73e30137143",
+"mod": "2026-12-12",
 "pub": "2026-12-02"
 },
 "/commercial-roof-repair-or-replace/": {
@@ -195,8 +195,8 @@
 "pub": "2026-12-02"
 },
 "/commercial-roof-replacement-cost/": {
-"h": "39e500d05d0edfa1",
-"mod": "2026-12-11",
+"h": "3705311217076274",
+"mod": "2026-12-12",
 "pub": "2026-11-26"
 },
 "/commercial-roof-snow-load/": {
@@ -220,8 +220,8 @@
 "pub": "2026-11-26"
 },
 "/commercial-single-ply-roof-cost/": {
-"h": "d3579a689b95a457",
-"mod": "2026-12-11",
+"h": "90d830dd9b70b204",
+"mod": "2026-12-12",
 "pub": "2026-12-02"
 },
 "/commercial-spray-foam-roof/": {

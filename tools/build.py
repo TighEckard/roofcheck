@@ -91,12 +91,12 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_img=P["hero"]):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(short_title(title))}</title>
-<meta name="description" content="{html.escape(desc)}">
+<title>{html.escape(html.unescape(short_title(title)))}</title>
+<meta name="description" content="{html.escape(html.unescape(desc))}">
 {robots}
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{BRAND}">
-<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:title" content="{html.escape(html.unescape(title))}"><meta property="og:description" content="{html.escape(html.unescape(desc))}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{img(og_img, 1200, 630)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
