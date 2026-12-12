@@ -163,3 +163,4 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0}th,td{tex
 .nextsteps li{margin:2px 0}
 /* keep the analytics notice above the sticky quote bar on phones */
 @media (max-width:760px){.mbon .tnote{bottom:76px}}
+@media (max-width:760px){.phero:not(.city):not(.short){padding:24px 0 24px}.phero:not(.city) h1{font-size:28px;line-height:1.15}.phero:not(.city) .sub{font-size:16px;line-height:1.45;margin-bottom:12px}.phero:not(.city) .kick{margin-bottom:6px}}
