@@ -1879,6 +1879,7 @@ def hail_rank_page():
 _CP = os.path.join(ROOT, "tools", "census.json")
 CENSUS = json.load(open(_CP)) if os.path.exists(_CP) else None
 HOME_AGE_PATH = "/home-age-by-city/"
+ROOFDUE_PATH = "/is-my-roof-due/"
 NOW_YEAR = int((os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat())[:4])
 
 def census_for(c, st):
@@ -1919,7 +1920,8 @@ def housing_html(c, st, avg):
         money.append(f"The median owner-occupied home in {c} is worth about <b>${d['val']:,}</b>, so a typical roof replacement here (about ${avg:,}) costs roughly {pct}% of a home's value.")
     own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
     money.append(f"{c} has about {d['hu']:,} homes and apartments.{own}")
-    return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
+    due = f'<p class="toolpromo"><b>Is your {c} roof due?</b> <a href="{ROOFDUE_PATH}?c={slug(c)}-{st.lower()}" data-due-link>Check your roof&rsquo;s age against {c} homes and storm records &rarr;</a></p>'
+    return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + due + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
             f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census {d.get("kind", "place")} "{html.escape(d["place"])}". '
             f'Roof age is our estimate from the median year built. <a href="{HOME_AGE_PATH}">Compare cities &rarr;</a></p>')
 
@@ -1975,7 +1977,7 @@ def home_age_page():
 <h2>Use this data</h2>
 <p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
 <h2>Is your roof due?</h2>
-<p>Check our <a href="/how-long-does-a-roof-last/">roof lifespan guide</a>, <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-cost-calculator/">roof cost calculator</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
+<p><a href="/is-my-roof-due/">Check if your roof is due with our free roof age checker</a>, which uses this Census data and NOAA storm records for your city. See also our <a href="/how-long-does-a-roof-last/">roof lifespan guide</a>, <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-cost-calculator/">roof cost calculator</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
 <p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
 <div class="wrap narrow inform">{form("Get a free roof inspection", "a", "home")}</div>"""
     fq = [("Which U.S. city has the oldest homes?", f"Among the {len(keyed)} cities we track, {r1['n']}, {r1['st']} has the oldest housing: its median home was built in {d1['yb']} (U.S. Census ACS {acs})."),
@@ -2280,9 +2282,37 @@ def fill_related(path, doc):
     elif path in tools2.PROMOS and "</figure>" in doc:
         i = doc.index("</figure>"); j = doc.find("<h2>", i)
         if j > 0: doc = doc[:j] + tools2.promo(tools2.PROMOS[path]) + doc[j:]
+    if "ROOFDUE_TABLE" in doc: doc = doc.replace("ROOFDUE_TABLE", roofdue_table())
     if "RELATED" not in doc: return doc
     t = {u: x for u, x, _ in GUIDES}
     return doc.replace("RELATED", "".join(f'<a href="{u}">{t[u]}</a>' for u in RELATED.get(path, [])))
+
+# ------------------------------------------------------------------ "Is my roof due?" checker data (assets/roofdue.json, read by assets/tools2.js)
+def _roofdue_rows():
+    """City key -> [name, ST, median year built, % built before 1980, hail level 0-2, hot climate 0/1, near the ocean 0/1]."""
+    out = {}
+    for r in RECS:
+        c, st = r["n"], r["st"]; d = census_for(c, st)
+        if not d or not d.get("yb"): continue
+        h = HAIL["cities"].get(_hk(c, st)) if HAIL else None
+        hp = _pct("h1", h["h1"]) if h and h["h1"] else 0
+        kg = r.get("kg") or ""
+        hot = 1 if kg[:1] == "A" or kg[:3] in ("BWh", "BSh") else 0
+        coast = 1 if r.get("coast_km") is not None and r["coast_km"] <= 15 else 0
+        out[f"{slug(c)}-{st.lower()}"] = [c, st, d["yb"], d.get("pre1980", 0), 2 if hp >= 75 else 1 if hp >= 50 else 0, hot, coast]
+    return out
+ROOFDUE = _roofdue_rows() if CENSUS else {}
+if ROOFDUE:
+    with open(os.path.join(ROOT, "assets", "roofdue.json"), "w", encoding="utf-8") as _f:
+        json.dump(ROOFDUE, _f, separators=(",", ":"), sort_keys=True)
+
+def roofdue_table():
+    big = [(r, census_for(r["n"], r["st"])) for r in RECS]
+    big = sorted([x for x in big if x[1] and x[1].get("hu", 0) >= 40000], key=lambda x: (-x[1]["pre1980"], x[1]["yb"]))[:15]
+    rows = "".join(f'<tr><td><a href="{city_path(r["n"], r["st"])}">{r["n"]}, {r["st"]}</a></td><td>{d["pre1980"]}%</td><td>{d["yb"]}</td>'
+                   f'<td><a href="{ROOFDUE_PATH}?c={slug(r["n"])}-{r["st"].lower()}">Check a roof here</a></td></tr>' for r, d in big)
+    return (f'<table><thead><tr><th>City</th><th>Homes built before 1980</th><th>Median year built</th><th>Roof check</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<p class="small">Cities with 40,000+ homes. Source: U.S. Census Bureau ACS {CENSUS["acs"]}. Full rankings: <a href="{HOME_AGE_PATH}">home age by city</a>.</p>')
 
 import es  # Spanish section (/es/)
 PAGES.extend(es.build(sys.modules[__name__]))
