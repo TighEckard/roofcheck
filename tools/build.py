@@ -225,6 +225,7 @@ def article(path, title, h1, desc, intro, body, crumb, photo, faq=None):
 <div class="wrap narrow inform">{form(_fh or ("Talk to a commercial roofer" if _com else "Get a free quote from a local roofer"), "a", "commercial" if _com else "home", "inspection" if _fh else guess_need(path))}</div>
 <div class="wrap narrow inform">{"" if _com else QCHECK}</div>
 <div class="wrap narrow prose"><h2>Related guides</h2><p class="links">RELATED</p></div>
+NEARCITIES
 {faq_block(faq) if faq else ''}{cta()}"""
     return page(path, title, desc, b, sch, [(crumb, path)], og_img=photo)
 
@@ -1148,6 +1149,7 @@ faq_all = HOME_FAQ + [
  ("How do I stop calls or texts?", "Reply STOP to any text, tell the caller you're no longer interested, or email " + EMAIL + "."),
 ]
 faq = f"""<section class="phero"><div class="wrap narrow"><p class="kick">FAQ</p><h1>Questions homeowners ask</h1><p class="sub">Straight answers about how Bedrock Roof works.</p></div></section>
+<div class="wrap narrow inform">{form("Get a free quote from a local roofer", "a")}</div>
 {faq_block(faq_all, "All questions")}{cta()}"""
 
 about = f"""<section class="phero"><div class="wrap narrow"><p class="kick">About us</p><h1>About Bedrock Roof</h1><p class="sub">We help homeowners take the first step on a roof project: getting a qualified local roofer to come take a look.</p></div></section>
@@ -1626,7 +1628,8 @@ def storms_index():
     empty = "<p>No recent severe hail or wind reports near the cities we cover. Check back after the next storm.</p>"
     body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Storm reports</p><h1>Recent hail and wind storms by city</h1>
 <p class="sub">Severe hail and wind reports near U.S. cities, from NOAA's Storm Prediction Center, with what to do about your roof.</p></div></section>
-<div class="wrap narrow states">{rows or empty}<p class="small">Source: preliminary storm reports from the <a href="{STORM_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center</a>. Updated daily.</p></div>{cta()}"""
+<div class="wrap narrow states">{rows or empty}<p class="small">Source: preliminary storm reports from the <a href="{STORM_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center</a>. Updated daily.</p></div>
+<div class="wrap narrow inform">{form("Storm hit your roof? Get a free inspection", "a", "home", "storm")}</div>{cta()}"""
     return "/storms/", page("/storms/", f"Recent Hail and Wind Storms by City | {BRAND}", "Recent severe hail and wind reports near U.S. cities, with roof damage checklists and free inspections.", body, None, [("Storm reports", "/storms/")])
 
 def recent_storms_html(c, st, days=120):
@@ -2082,8 +2085,44 @@ def top_cities():
     out = [f'<a class="chip" href="{city_path(c, st)}">{c}, {st}</a>' for c, st in TOP if (slug(c), st) in PAGE_KEYS]
     return "".join(out)
 
+GUIDE_FLAGS = {}
+for _f, _us in FLAG_GUIDES.items():
+    for _u in _us: GUIDE_FLAGS.setdefault(_u, set()).add(_f)
+for _u, _fs in {"/hail-risk-by-city/": {"hail"}, "/hurricane-roof-preparation/": {"hurricane"}, "/wind-damage-roof/": {"hurricane", "severe", "noreaster"},
+                "/florida-roof-age-insurance-law/": {"hurricane"}, "/four-point-inspection/": {"hurricane"}, "/ice-dams/": {"snow", "ice"},
+                "/tile-roof/": {"heat"}, "/tile-roof-cost/": {"heat"}, "/clay-vs-concrete-tile/": {"heat"}}.items():
+    GUIDE_FLAGS.setdefault(_u, set()).update(_fs)
+
+def guide_cities(path, n=8):
+    """City pages that fit a guide's topic (weather flags), biggest first, at most 2 per state.
+    Guides with no weather topic get a stable rotating slice of the 400 biggest cities, so links
+    spread across many city pages instead of the same handful."""
+    import zlib
+    fs = GUIDE_FLAGS.get(path)
+    if path.startswith("/es/") or path.startswith("/roofers/"): return ""
+    com = path.startswith("/commercial") or path in COM_EXTRA or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
+    recs = sorted(RECS, key=lambda r: -r.get("pop", 0))
+    if fs:
+        pool = [r for r in recs if fs & set(r["flags"])]
+        k = 0
+    else:
+        pool = recs[:400]
+        k = zlib.crc32(path.encode()) % len(pool) if pool else 0
+    out, per = [], {}
+    for i in range(len(pool)):
+        r = pool[(k + i * 37) % len(pool)] if not fs else pool[i]
+        if per.get(r["st"], 0) >= 2 or r in out: continue
+        per[r["st"]] = per.get(r["st"], 0) + 1; out.append(r)
+        if len(out) >= n: break
+    if not out: return ""
+    lab = "Commercial roofers in" if com else "Roofers in"
+    h = "Get local commercial roof quotes" if com else ("Find a roofer where this matters most" if fs else "Find a roofer near you")
+    chips = "".join(f'<a class="chip" href="{city_path(r["n"], r["st"])}">{lab} {r["n"]}, {r["st"]}</a>' for r in out)
+    return f'<section class="cities wrap narrow"><h2>{h}</h2><p class="chips">{chips}</p><p><a href="/roofers/">All states and cities &rarr;</a></p></section>'
+
 def fill_related(path, doc):
     if "TOPCITIES" in doc: doc = doc.replace("TOPCITIES", top_cities())
+    if "NEARCITIES" in doc: doc = doc.replace("NEARCITIES", guide_cities(path))
     if path in quizzes.PROMOS and "</figure>" in doc:
         i = doc.index("</figure>"); j = doc.find("<h2>", i)
         if j > 0: doc = doc[:j] + quizzes.promo(quizzes.PROMOS[path]) + doc[j:]
