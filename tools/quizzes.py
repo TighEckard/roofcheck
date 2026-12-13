@@ -278,9 +278,8 @@ TOOLS = [
 PROMOS = {
  "/roof-insurance-claim/": "/roof-insurance-claim-checker/", "/insurance-roof-replacement/": "/roof-insurance-claim-checker/",
  "/hail-damage-roof/": "/roof-insurance-claim-checker/", "/storm-damage/": "/roof-insurance-claim-checker/",
- "/old-roof-insurance/": "/roof-life-calculator/", "/roof-repair-or-replace/": "/repair-or-replace-roof-quiz/",
+ "/roof-repair-or-replace/": "/repair-or-replace-roof-quiz/",
  "/roof-repair-cost/": "/repair-or-replace-roof-quiz/", "/roof-leak/": "/repair-or-replace-roof-quiz/",
- "/how-long-does-a-roof-last/": "/roof-life-calculator/", "/signs-you-need-a-new-roof/": "/roof-life-calculator/",
  "/roof-cost-calculator/": "/roof-life-calculator/",
 }
 PROMO_TEXT = {

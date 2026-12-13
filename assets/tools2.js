@@ -1,4 +1,4 @@
-/* Bedrock Roof lead tools: roof quote checker and roof damage claim letter generator (tools/tools2.py).
+/* Bedrock Roof lead tools: roof quote checker, roof damage claim letter generator and "is my roof due?" checker (tools/tools2.py).
    Everything stays in the browser; only a short summary is attached if the visitor asks for a roofer. */
 (function(){
 var root=document.querySelector('[data-tool]');if(!root)return;
@@ -79,5 +79,48 @@ lo2.querySelector('[data-print]').onclick=function(){var w=window.open('','_blan
 var need=(ck==='other'||ck==='ice')?'repair':'storm';
 lo2.querySelector('.qz-cta').addEventListener('click',function(e){ev('letter:cta '+ck);toQuote(need,'Claim letter: '+ck+(d?' '+d:''),'Claim letter generator -> cause '+ck+(d?' on '+d:'')+(seen.length?' | noticed: '+seen.join('; '):'')+(t?' | temp repairs: '+t:''),e)})}
 root.querySelector('[data-l-go]').addEventListener('click',make);
+}
+if(kind==='due'){
+var D=null,out3=root.querySelector('.d-out'),st3=false,dc=$('dc'),help=root.querySelector('.dc-help'),NOW=new Date().getFullYear(),LBL={};
+function cl3(a,b,c){try{if(window.RTcl)RTcl(a,b,c)}catch(e){}}
+function load(cb){if(D)return cb(D);try{fetch('/assets/roofdue.json').then(function(r){return r.json()}).then(function(j){D=j;var o=[];for(var k in j){var l=j[k][0]+', '+j[k][1];LBL[l.toLowerCase()]=k;o.push('<option value="'+esc(l)+'">')}$('dcl').innerHTML=o.join('');cb(D)}).catch(function(){cb(null)})}catch(e){cb(null)}}
+function key(){var v=(dc.value||'').trim().toLowerCase().replace(/\s+/g,' ');if(!v||!D)return null;if(LBL[v])return LBL[v];
+var m=v.match(/^(.*?),?\s+([a-z]{2})$/);if(m){var k2=m[1].replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+m[2];if(D[k2])return k2}
+var hit=null,n=0;for(var l in LBL){if(l.indexOf(v)===0){hit=LBL[l];n++}}return n===1?hit:null}
+root.addEventListener('focusin',function(){load(function(){});if(!st3){st3=true;ev('due:start');cl3('event','roofdue_started')}});
+$('dr').onchange=function(){root.querySelector('.dry').hidden=$('dr').value!=='yes'};
+var qc=(location.search.match(/[?&]c=([a-z0-9-]+)/)||[])[1];
+if(qc)load(function(d){if(d&&d[qc]){dc.value=d[qc][0]+', '+d[qc][1];help.textContent='Homes in '+d[qc][0]+' have a median build year of '+d[qc][2]+'. Add your own if you know it.';help.hidden=false;ev('due:city '+qc);cl3('event','roofdue_from_city')}});
+function yr(id){var v=+(($(id).value||'').replace(/\D/g,''));return v>=1700&&v<=NOW?v:0}
+function go(){load(function(d){if(!d){out3.innerHTML='<p class="err">Couldn\'t load city data. Please try again.</p>';return}
+var k=key();if(!k){out3.innerHTML='<p class="err">Pick your city from the list (city, state).</p>';dc.focus();return}
+var c=d[k],city=c[0],yb=yr('dy'),usedMed=!yb;if(!yb)yb=c[2];
+var rp=$('dr').value,ry=rp==='yes'?yr('dry'):0;if(rp==='yes'&&!ry){out3.innerHTML='<p class="err">Enter the year the roof was replaced, or pick &ldquo;Not sure&rdquo;.</p>';$('dry').focus();return}
+var ms=$('dm'),mat=ms.value,base=+ms.options[ms.selectedIndex].getAttribute('data-life'),f=1,why=[];
+if(c[4]===2){f*=0.85;why.push('frequent large hail (NOAA records)')}else if(c[4]===1){f*=0.93;why.push('above-average hail')}
+if(c[5]&&mat!=='slate'){f*=0.9;why.push('a hot climate')}if(c[6]&&mat!=='slate'&&mat!=='tile'){f*=0.95;why.push('salt air near the coast')}
+var life=Math.round(base*f),hage=NOW-yb,age=rp==='yes'?NOW-ry:hage,unk=rp==='ns'&&hage>=life*0.9;
+var res,need='inspection';
+if(unk)res={k:'unknown',cls:'mid',h:'Your roof has probably been replaced, but when?',p:'A home built in '+yb+' is about '+hage+' years old, longer than a roof like this typically lasts in '+city+' (about '+life+' years), so it has likely had at least one new roof. Its real age decides whether it\'s due. Check your purchase papers or your city\'s re-roof permit records, or have a roofer date it during a free inspection.',cta:'Get a free inspection to date my roof'};
+else{var r=age/life,left=life-age;
+if(r>=1){need='replacement';res={k:'due_now',cls:'low',h:'Your roof is due for replacement',p:'At about '+age+' years old, it\'s past the typical life of this roof in '+city+' (about '+life+' years). Older roofs leak, lose wind resistance and can make insurance harder to keep. Get a written replacement quote now, before a storm forces the timing.',cta:'Get a free roof replacement quote'}}
+else if(r>=0.8){need='replacement';res={k:'due_soon',cls:'mid',h:'Your roof is due soon',p:'At about '+age+' years old, it has roughly '+left+' year'+(left===1?'':'s')+' left of a typical '+life+'-year life in '+city+'. This is the time to get it inspected and price a replacement, so you can plan the cost instead of reacting to a leak.',cta:'Get a free inspection and quote'}}
+else if(r>=0.6)res={k:'plan_ahead',cls:'mid',h:'Start planning in the next few years',p:'At about '+age+' years old, it\'s past the halfway point of a typical '+life+'-year life in '+city+', with about '+left+' years to go. An inspection now catches small problems before they shorten that.',cta:'Get a free roof inspection'};
+else res={k:'good',cls:'good',h:'Your roof should have years left',p:'At about '+age+' years old, it has roughly '+left+' years left of a typical '+life+'-year life in '+city+'. Have it checked after big storms, since hail and wind damage aren\'t always visible from the ground.',cta:'Get a free roof inspection'}}
+var pos=unk?100:Math.max(3,Math.min(100,Math.round(age/life*100)));
+var loc='In '+city+', the median home was built in '+c[2]+', and about '+c[3]+'% of homes were built before 1980, so most are on their second or third roof.'+(why.length?' Roofs here wear out faster because of '+why.join(' and ')+'.':'');
+var h='<div class="qz-res '+res.cls+'"><p class="qz-tag">Your result</p><h3>'+esc(res.h)+'</h3>'+
+(unk?'':'<p class="qz-big">About '+age+' years old</p><p class="qz-sub">Typical life of this roof in '+esc(city)+': <b>about '+life+' years</b>'+(usedMed&&rp!=='yes'?' (age from the city\'s median build year)':'')+'</p>')+
+'<div class="qz-meter" aria-hidden="true"><span class="'+res.cls+'" style="width:'+pos+'%"></span></div>'+
+'<p>'+esc(res.p)+'</p><p class="qz-sub">'+esc(loc)+'</p>'+
+'<a class="btn full qz-cta" href="#quote">'+esc(res.cta)+' &rarr;</a>'+
+'<p class="qz-fine">A rule of thumb from Census home-age data, NOAA storm records and typical material lifespans, not an inspection.</p></div>';
+out3.innerHTML=h;var rr=out3.getBoundingClientRect();if(rr.top<0||rr.top>window.innerHeight*0.6)out3.scrollIntoView({behavior:'smooth',block:'start'});
+ev(('due:result '+res.k+' '+mat+' '+(unk?'?':age)+'y '+k).slice(0,80));cl3('event','roofdue_result');cl3('event','roofdue_'+res.k);cl3('set','roofdue_verdict',res.k);
+var note='Roof due check: '+(unk?'age unknown':age+'y')+' '+mat+' '+res.k;
+var full='Is my roof due -> '+res.h+' | '+city+', '+c[1]+' | home built '+yb+(usedMed?' (city median)':'')+' | roof '+(rp==='yes'?'replaced '+ry:rp==='ns'?'not sure if replaced':'original')+' | '+mat+' | typical life here '+life+'y';
+out3.querySelector('.qz-cta').addEventListener('click',function(e){ev('due:cta '+res.k);cl3('event','roofdue_to_quote');toQuote(need,note,full,e)})})}
+root.querySelector('[data-d-go]').addEventListener('click',go);
+root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();go()}});
 }
 })();

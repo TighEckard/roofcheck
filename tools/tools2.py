@@ -109,6 +109,55 @@ LETTER_FAQ = [
  ("How long do I have to file a roof damage claim?", "It depends on your policy and state. Many set limits of one to two years after the storm, and policies require prompt notice. Check your policy and report damage soon."),
 ]
 
+DUE_MATS = [("Asphalt shingles, not sure which", "asphalt", 22), ("Architectural shingles (thick, layered look)", "arch", 25),
+            ("3-tab shingles (flat, thin)", "3tab", 20), ("Metal", "metal", 50), ("Wood shakes", "wood", 30),
+            ("Clay or concrete tile", "tile", 35), ("Slate", "slate", 80), ("Flat roof (TPO, EPDM, modified bitumen)", "flat", 20)]
+
+def due_widget():
+    m = "".join(f'<option value="{k}" data-life="{y}"{" selected" if i == 0 else ""}>{t}</option>' for i, (t, k, y) in enumerate(DUE_MATS))
+    return f"""<div class="card calc tool2" id="tool" data-tool="due">
+<link rel="stylesheet" href="/assets/tools.css?v=TOOLS_CSS_V">
+<h2>Is your roof due?</h2><p class="lead">Takes 20 seconds. Uses Census home-age data and NOAA storm records for your city. Nothing you type is sent anywhere unless you ask for a roofer.</p>
+<label for="dc">Your city</label><input id="dc" list="dcl" maxlength="60" autocomplete="address-level2" placeholder="Start typing, e.g. Dallas, TX"><datalist id="dcl"></datalist>
+<p class="fine dc-help" hidden></p>
+<div class="row"><div><label for="dy">Year your home was built <span class="opt">(optional)</span></label><input id="dy" inputmode="numeric" maxlength="4" placeholder="Leave blank to use the city median"></div>
+<div><label for="dr">Has the roof been replaced?</label><select id="dr"><option value="orig" selected>No, it's the original roof</option><option value="yes">Yes</option><option value="ns">Not sure</option></select></div></div>
+<div class="dry" hidden><label for="dry">Year the roof was replaced</label><input id="dry" inputmode="numeric" maxlength="4" placeholder="e.g. 2008"></div>
+<label for="dm">Roof material</label><select id="dm">{m}</select>
+<button class="btn full" type="button" data-d-go>Check my roof</button>
+<div class="d-out" aria-live="polite"></div>
+<script src="/assets/tools2.js?v=TOOLS2_JS_V" defer></script></div>"""
+
+DUE_BODY = """<div class="callout quick"><b>Quick answer:</b> An asphalt shingle roof usually lasts about <b>20 to 25 years</b>, less in hot sun, hail country or salt air, and metal, tile and slate last much longer. If your home is over 20 years old and still has its original shingle roof, it's probably due for replacement or at least an inspection. Pick your city below to compare your roof with the homes around you.</div>
+WIDGET
+<h2>How the roof age check works</h2>
+<p>We estimate your roof's age from the year it was replaced, or, for an original roof, the year your home was built. If you leave the year blank, we use the median year homes in your city were built, from the U.S. Census Bureau's American Community Survey (2020&ndash;2024). We compare that age with the typical life of your roof material, shortened for local conditions: frequent large hail in NOAA's storm records, a hot climate, or a home close to the ocean. The result is a rule of thumb. Ventilation, installation quality and past storm damage can make a real roof age faster or slower, which is why a free inspection is the surest answer.</p>
+<h2>How long roofs last</h2>
+<table><thead><tr><th>Roof material</th><th>Typical life</th><th>Shorter where</th></tr></thead><tbody>
+<tr><td>3-tab asphalt shingles</td><td>15 to 20 years</td><td>Hot sun, hail, high wind</td></tr>
+<tr><td>Architectural asphalt shingles</td><td>22 to 30 years</td><td>Hot sun, hail, poor attic ventilation</td></tr>
+<tr><td>Metal</td><td>40 to 70 years</td><td>Salt air (fasteners and coatings)</td></tr>
+<tr><td>Wood shakes</td><td>20 to 40 years</td><td>Damp, shaded roofs; wildfire areas</td></tr>
+<tr><td>Clay or concrete tile</td><td>50+ years (underlayment 20 to 35)</td><td>Hail, foot traffic, Florida heat on the underlayment</td></tr>
+<tr><td>Slate</td><td>75 to 100+ years</td><td>Failing flashing and fasteners</td></tr>
+<tr><td>Flat roofs (TPO, EPDM, mod bit)</td><td>15 to 30 years</td><td>Ponding water, roof traffic</td></tr></tbody></table>
+<p class="small">Typical ranges consistent with industry references such as InterNACHI's life expectancy chart. See <a href="/how-long-does-a-roof-last/">how long a roof lasts</a> for details.</p>
+<h2>Cities where the most roofs are due</h2>
+<p>These cities have the oldest housing among the larger places we cover: the highest share of homes built before 1980, according to the Census Bureau. Almost every one of those homes is on its second or third roof, and many of those roofs are due again.</p>
+ROOFDUE_TABLE
+<h2>Signs your roof is due, whatever its age</h2>
+<ul><li>Curling, cracked or missing shingles, or bald patches where the granules are gone.</li><li>Lots of granules in the gutters.</li><li>Stains on ceilings, or daylight or damp spots in the attic.</li><li>A sagging ridge or soft spots.</li><li>Repeated leaks in different places, or repairs every year.</li></ul>
+<p>More: <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a>, <a href="/roof-repair-or-replace/">repair or replace?</a> and <a href="/best-time-to-replace-roof/">the best time to replace a roof</a>.</p>
+<h2>Get a free inspection to be sure</h2>
+<p>A roofer can date your roof from the shingle type, permits and wear, and tell you how many years it has left. <a href="#quote">Request a free inspection</a> and we'll pass it to one independent roofer serving your ZIP code. No obligation, and your number isn't sent to a list of contractors.</p>"""
+
+DUE_FAQ = [
+ ("How do I know if my roof needs replacing?", "Start with its age: most asphalt shingle roofs need replacing after about 20 to 25 years, sooner in hot, hail-prone or coastal areas. Then look for curling or missing shingles, granules in the gutters, stains inside and repeated leaks. A free inspection confirms it."),
+ ("How can I find out how old my roof is?", "Check your home purchase paperwork or inspection report, ask the previous owner, or search your city or county's building permit records for a re-roof permit. A roofer can also estimate the age from the shingle type and wear."),
+ ("Is a 20 year old roof due for replacement?", "For a 3-tab asphalt shingle roof, usually yes. An architectural shingle roof may have a few more years, and metal, tile or slate roofs can last decades longer. Insurers in some states also start limiting coverage on roofs around 15 to 20 years old."),
+ ("Does homeowners insurance cover an old roof?", "Many insurers pay only the depreciated value on older roofs, or decline to renew homes with roofs over about 15 to 20 years old. Storm damage may still be covered. See our guide to <a href=\"/old-roof-insurance/\">old roofs and insurance</a>."),
+]
+
 TOOLS = [
  ("/roof-quote-checker/", "Is My Roof Quote Fair? Free Roof Quote Checker | Bedrock Roof", "Is your roof quote fair? Free roof quote checker",
   "Enter the price, size and material on your roofing quote to see if it's fair, high or low for your state, plus what a good quote should include.",
@@ -120,6 +169,11 @@ TOOLS = [
   "Fill in your policy details, the storm date and what you've noticed to get a ready-to-send roof damage claim letter for your insurance company.",
   "Write a ready-to-send roof damage claim letter.", "Roof claim letter generator", "roofsky", LETTER_BODY, LETTER_FAQ,
   ["/roof-insurance-claim/", "/roof-insurance-claim-checker/", "/roof-claim-denied/", "/hail-damage-roof/"], letter_widget),
+ ("/is-my-roof-due/", "Is My Roof Due for Replacement? Free Roof Age Check by City | Bedrock Roof", "Is your roof due for replacement? Free roof age check by city",
+  "Check if your roof is due for replacement: compare its age with Census home-age data and NOAA hail records for your city, and see how many years it has left.",
+  "Pick your city and roof type to see how old your roof likely is, how long roofs last there, and whether it's due for replacement.",
+  "See if your roof is due, using your city's home age and storm data.", "Is my roof due?", "home5", DUE_BODY, DUE_FAQ,
+  ["/how-long-does-a-roof-last/", "/signs-you-need-a-new-roof/", "/roof-life-calculator/", "/best-time-to-replace-roof/"], due_widget),
 ]
 
 PROMOS = {
@@ -132,10 +186,13 @@ PROMOS = {
  "/recoverable-depreciation/": "/roof-insurance-claim-letter/", "/tree-fell-on-roof/": "/roof-insurance-claim-letter/",
  "/shingle-matching-insurance/": "/roof-insurance-claim-letter/", "/roof-claim-vs-paying-out-of-pocket/": "/roof-insurance-claim-letter/",
  "/ice-storm-roof-damage/": "/roof-insurance-claim-letter/", "/commercial-roof-insurance-claim/": "/roof-insurance-claim-letter/",
+ "/how-long-does-a-roof-last/": "/is-my-roof-due/", "/signs-you-need-a-new-roof/": "/is-my-roof-due/", "/best-time-to-replace-roof/": "/is-my-roof-due/",
+ "/old-roof-insurance/": "/is-my-roof-due/", "/selling-house-old-roof/": "/is-my-roof-due/", "/roof-inspection/": "/is-my-roof-due/",
 }
 PROMO_TEXT = {
  "/roof-quote-checker/": ("Already have a quote?", "Check if it's fair in 30 seconds"),
  "/roof-insurance-claim-letter/": ("Filing a claim?", "Write your roof damage claim letter free"),
+ "/is-my-roof-due/": ("How old is your roof?", "Check if it's due, using your city's home-age data"),
 }
 
 def promo(target):
