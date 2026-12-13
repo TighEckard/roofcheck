@@ -25,6 +25,31 @@
 "val": 183700,
 "yb": 1975
 },
+"acton|MA": {
+"geo": "2501700380",
+"hu": 9575,
+"kind": "county subdivision",
+"own": 75,
+"place": "Acton town",
+"pre1940": 9,
+"pre1980": 61,
+"pre2000": 83,
+"since2010": 7,
+"val": 807300,
+"yb": 1974
+},
+"acworth|GA": {
+"geo": "1300408",
+"hu": 9362,
+"own": 60,
+"place": "Acworth city",
+"pre1940": 1,
+"pre1980": 14,
+"pre2000": 50,
+"since2010": 18,
+"val": 339900,
+"yb": 2000
+},
 "addison|IL": {
 "geo": "1700243",
 "hu": 13266,
@@ -49,6 +74,30 @@
 "val": 349100,
 "yb": 1998
 },
+"adrian|MI": {
+"geo": "2600440",
+"hu": 9328,
+"own": 56,
+"place": "Adrian city",
+"pre1940": 29,
+"pre1980": 74,
+"pre2000": 93,
+"since2010": 1,
+"val": 138000,
+"yb": 1959
+},
+"affton|MO": {
+"geo": "2900280",
+"hu": 9092,
+"own": 81,
+"place": "Affton CDP",
+"pre1940": 9,
+"pre1980": 83,
+"pre2000": 95,
+"since2010": 3,
+"val": 212400,
+"yb": 1958
+},
 "agawam|MA": {
 "geo": "2500840",
 "hu": 12392,
@@ -60,6 +109,18 @@
 "since2010": 3,
 "val": 311600,
 "yb": 1970
+},
+"agoura-hills|CA": {
+"geo": "0600394",
+"hu": 7566,
+"own": 82,
+"place": "Agoura Hills city",
+"pre1940": 2,
+"pre1980": 53,
+"pre2000": 94,
+"since2010": 2,
+"val": 1098000,
+"yb": 1979
 },
 "aiken|SC": {
 "geo": "4500550",
@@ -169,6 +230,18 @@
 "val": 389200,
 "yb": 1983
 },
+"albertville|AL": {
+"geo": "0100988",
+"hu": 8663,
+"own": 70,
+"place": "Albertville city",
+"pre1940": 3,
+"pre1980": 51,
+"pre2000": 85,
+"since2010": 5,
+"val": 188400,
+"yb": 1980
+},
 "albuquerque|NM": {
 "geo": "3502000",
 "hu": 258178,
@@ -277,6 +350,30 @@
 "val": 464100,
 "yb": 2003
 },
+"alliance|OH": {
+"geo": "3901420",
+"hu": 9115,
+"own": 51,
+"place": "Alliance city",
+"pre1940": 41,
+"pre1980": 81,
+"pre2000": 94,
+"since2010": 2,
+"val": 125400,
+"yb": 1951
+},
+"allison-park|PA": {
+"geo": "4202056",
+"hu": 9487,
+"own": 77,
+"place": "Allison Park CDP",
+"pre1940": 5,
+"pre1980": 63,
+"pre2000": 88,
+"since2010": 4,
+"val": 346900,
+"yb": 1973
+},
 "aloha|OR": {
 "geo": "4101650",
 "hu": 19436,
@@ -349,6 +446,18 @@
 "val": 119900,
 "yb": 1944
 },
+"alvin|TX": {
+"geo": "4802272",
+"hu": 12327,
+"own": 61,
+"place": "Alvin city",
+"pre1940": 3,
+"pre1980": 42,
+"pre2000": 70,
+"since2010": 19,
+"val": 228700,
+"yb": 1985
+},
 "amarillo|TX": {
 "geo": "4803000",
 "hu": 89188,
@@ -360,6 +469,18 @@
 "since2010": 11,
 "val": 196900,
 "yb": 1973
+},
+"american-canyon|CA": {
+"geo": "0601640",
+"hu": 6131,
+"own": 74,
+"place": "American Canyon city",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 53,
+"since2010": 9,
+"val": 692600,
+"yb": 1998
 },
 "american-fork|UT": {
 "geo": "4901310",
@@ -518,6 +639,18 @@
 "val": 548900,
 "yb": 1975
 },
+"anniston|AL": {
+"geo": "0101852",
+"hu": 11420,
+"own": 58,
+"place": "Anniston city",
+"pre1940": 14,
+"pre1980": 75,
+"pre2000": 93,
+"since2010": 3,
+"val": 158800,
+"yb": 1967
+},
 "antelope|CA": {
 "geo": "0602210",
 "hu": 15513,
@@ -529,6 +662,18 @@
 "since2010": 4,
 "val": 489800,
 "yb": 1993
+},
+"anthem|AZ": {
+"geo": "0402430",
+"hu": 9481,
+"own": 85,
+"place": "Anthem CDP",
+"pre1940": 0,
+"pre1980": 2,
+"pre2000": 15,
+"since2010": 6,
+"val": 569900,
+"yb": 2004
 },
 "antioch|CA": {
 "geo": "0602252",
@@ -614,6 +759,18 @@
 "val": 231400,
 "yb": 1971
 },
+"arbutus|MD": {
+"geo": "2401975",
+"hu": 8618,
+"own": 69,
+"place": "Arbutus CDP",
+"pre1940": 18,
+"pre1980": 80,
+"pre2000": 94,
+"since2010": 2,
+"val": 322600,
+"yb": 1956
+},
 "arcadia|CA": {
 "geo": "0602462",
 "hu": 20992,
@@ -637,6 +794,18 @@
 "since2010": 3,
 "val": 560200,
 "yb": 1966
+},
+"ardmore|OK": {
+"geo": "4002600",
+"hu": 11276,
+"own": 54,
+"place": "Ardmore city",
+"pre1940": 12,
+"pre1980": 63,
+"pre2000": 81,
+"since2010": 8,
+"val": 170000,
+"yb": 1971
 },
 "arlington-heights|IL": {
 "geo": "1702154",
@@ -686,6 +855,30 @@
 "val": 895000,
 "yb": 1976
 },
+"arnold|MD": {
+"geo": "2402275",
+"hu": 9102,
+"own": 86,
+"place": "Arnold CDP",
+"pre1940": 2,
+"pre1980": 51,
+"pre2000": 91,
+"since2010": 5,
+"val": 564200,
+"yb": 1980
+},
+"arnold|MO": {
+"geo": "2901972",
+"hu": 8982,
+"own": 80,
+"place": "Arnold city",
+"pre1940": 2,
+"pre1980": 54,
+"pre2000": 84,
+"since2010": 6,
+"val": 220000,
+"yb": 1977
+},
 "arvada|CO": {
 "geo": "0803455",
 "hu": 52169,
@@ -697,6 +890,18 @@
 "since2010": 15,
 "val": 632600,
 "yb": 1979
+},
+"arvin|CA": {
+"geo": "0602924",
+"hu": 4896,
+"own": 54,
+"place": "Arvin city",
+"pre1940": 2,
+"pre1980": 32,
+"pre2000": 63,
+"since2010": 14,
+"val": 262700,
+"yb": 1993
 },
 "ashburn|VA": {
 "geo": "5103320",
@@ -710,6 +915,18 @@
 "val": 699300,
 "yb": 2000
 },
+"asheboro|NC": {
+"geo": "3702080",
+"hu": 12596,
+"own": 45,
+"place": "Asheboro city",
+"pre1940": 5,
+"pre1980": 48,
+"pre2000": 73,
+"since2010": 10,
+"val": 188100,
+"yb": 1981
+},
 "asheville|NC": {
 "geo": "3702140",
 "hu": 50034,
@@ -721,6 +938,54 @@
 "since2010": 17,
 "val": 440000,
 "yb": 1982
+},
+"ashland|CA": {
+"geo": "0602980",
+"hu": 7851,
+"own": 35,
+"place": "Ashland CDP",
+"pre1940": 8,
+"pre1980": 74,
+"pre2000": 92,
+"since2010": 3,
+"val": 775800,
+"yb": 1963
+},
+"ashland|KY": {
+"geo": "2102368",
+"hu": 10646,
+"own": 60,
+"place": "Ashland city",
+"pre1940": 16,
+"pre1980": 77,
+"pre2000": 92,
+"since2010": 3,
+"val": 125000,
+"yb": 1965
+},
+"ashland|OH": {
+"geo": "3902568",
+"hu": 8985,
+"own": 63,
+"place": "Ashland city",
+"pre1940": 29,
+"pre1980": 74,
+"pre2000": 89,
+"since2010": 3,
+"val": 157900,
+"yb": 1959
+},
+"ashland|OR": {
+"geo": "4103050",
+"hu": 11494,
+"own": 52,
+"place": "Ashland city",
+"pre1940": 12,
+"pre1980": 51,
+"pre2000": 79,
+"since2010": 11,
+"val": 583800,
+"yb": 1979
 },
 "aspen-hill|MD": {
 "geo": "2402825",
@@ -758,6 +1023,18 @@
 "val": 307400,
 "yb": 2006
 },
+"athens|AL": {
+"geo": "0102956",
+"hu": 12415,
+"own": 64,
+"place": "Athens city",
+"pre1940": 5,
+"pre1980": 38,
+"pre2000": 65,
+"since2010": 18,
+"val": 270000,
+"yb": 1989
+},
 "athens|GA": {
 "geo": "1303440",
 "hu": 57090,
@@ -769,6 +1046,18 @@
 "since2010": 11,
 "val": 299200,
 "yb": 1987
+},
+"athens|OH": {
+"geo": "3902736",
+"hu": 8221,
+"own": 33,
+"place": "Athens city",
+"pre1940": 24,
+"pre1980": 60,
+"pre2000": 79,
+"since2010": 10,
+"val": 247000,
+"yb": 1970
 },
 "atlanta|GA": {
 "geo": "1304000",
@@ -818,6 +1107,18 @@
 "val": 363400,
 "yb": 1982
 },
+"auburn-hills|MI": {
+"geo": "2604105",
+"hu": 12403,
+"own": 51,
+"place": "Auburn Hills city",
+"pre1940": 6,
+"pre1980": 34,
+"pre2000": 71,
+"since2010": 14,
+"val": 245000,
+"yb": 1991
+},
 "auburn|AL": {
 "geo": "0103076",
 "hu": 36033,
@@ -829,6 +1130,18 @@
 "since2010": 27,
 "val": 364800,
 "yb": 2001
+},
+"auburn|ME": {
+"geo": "2302060",
+"hu": 11136,
+"own": 59,
+"place": "Auburn city",
+"pre1940": 38,
+"pre1980": 74,
+"pre2000": 88,
+"since2010": 5,
+"val": 282000,
+"yb": 1954
 },
 "auburn|NY": {
 "geo": "3603078",
@@ -902,6 +1215,18 @@
 "val": 144300,
 "yb": 1969
 },
+"austin|MN": {
+"geo": "2702908",
+"hu": 10909,
+"own": 72,
+"place": "Austin city",
+"pre1940": 20,
+"pre1980": 75,
+"pre2000": 87,
+"since2010": 5,
+"val": 163900,
+"yb": 1957
+},
 "austin|TX": {
 "geo": "4805000",
 "hu": 483071,
@@ -926,6 +1251,18 @@
 "val": 451100,
 "yb": 1989
 },
+"avon-lake|OH": {
+"geo": "3903464",
+"hu": 11289,
+"own": 83,
+"place": "Avon Lake city",
+"pre1940": 6,
+"pre1980": 39,
+"pre2000": 66,
+"since2010": 14,
+"val": 368300,
+"yb": 1989
+},
 "avondale|AZ": {
 "geo": "0404720",
 "hu": 31547,
@@ -937,6 +1274,18 @@
 "since2010": 17,
 "val": 394600,
 "yb": 2002
+},
+"avon|OH": {
+"geo": "3903352",
+"hu": 9868,
+"own": 88,
+"place": "Avon city",
+"pre1940": 2,
+"pre1980": 18,
+"pre2000": 46,
+"since2010": 18,
+"val": 395900,
+"yb": 2001
 },
 "azusa|CA": {
 "geo": "0603386",
@@ -950,6 +1299,18 @@
 "val": 641400,
 "yb": 1970
 },
+"bainbridge-island|WA": {
+"geo": "5303736",
+"hu": 10900,
+"own": 81,
+"place": "Bainbridge Island city",
+"pre1940": 7,
+"pre1980": 36,
+"pre2000": 71,
+"since2010": 12,
+"val": 1155900,
+"yb": 1989
+},
 "bakersfield|CA": {
 "geo": "0603526",
 "hu": 135724,
@@ -960,6 +1321,18 @@
 "pre2000": 65,
 "since2010": 13,
 "val": 371700,
+"yb": 1990
+},
+"balch-springs|TX": {
+"geo": "4805372",
+"hu": 9110,
+"own": 65,
+"place": "Balch Springs city",
+"pre1940": 2,
+"pre1980": 37,
+"pre2000": 64,
+"since2010": 17,
+"val": 224400,
 "yb": 1990
 },
 "baldwin-park|CA": {
@@ -973,6 +1346,18 @@
 "since2010": 2,
 "val": 606900,
 "yb": 1964
+},
+"baldwin|NY": {
+"geo": "3604143",
+"hu": 11190,
+"own": 87,
+"place": "Baldwin CDP",
+"pre1940": 33,
+"pre1980": 92,
+"pre2000": 98,
+"since2010": 1,
+"val": 593800,
+"yb": 1949
 },
 "ballwin|MO": {
 "geo": "2903160",
@@ -1010,6 +1395,18 @@
 "val": 219600,
 "yb": 1954
 },
+"barberton|OH": {
+"geo": "3903828",
+"hu": 11905,
+"own": 62,
+"place": "Barberton city",
+"pre1940": 34,
+"pre1980": 84,
+"pre2000": 93,
+"since2010": 3,
+"val": 135200,
+"yb": 1955
+},
 "barnstable|MA": {
 "geo": "2503690",
 "hu": 27656,
@@ -1021,6 +1418,18 @@
 "since2010": 5,
 "val": 602500,
 "yb": 1978
+},
+"barstow|CA": {
+"geo": "0604030",
+"hu": 10017,
+"own": 44,
+"place": "Barstow city",
+"pre1940": 3,
+"pre1980": 64,
+"pre2000": 90,
+"since2010": 4,
+"val": 245000,
+"yb": 1970
 },
 "bartlesville|OK": {
 "geo": "4004450",
@@ -1058,6 +1467,18 @@
 "val": 310400,
 "yb": 1992
 },
+"batavia|IL": {
+"geo": "1704078",
+"hu": 10840,
+"own": 77,
+"place": "Batavia city",
+"pre1940": 16,
+"pre1980": 44,
+"pre2000": 78,
+"since2010": 5,
+"val": 387400,
+"yb": 1985
+},
 "baton-rouge|LA": {
 "geo": "2205000",
 "hu": 106712,
@@ -1093,6 +1514,42 @@
 "since2010": 2,
 "val": 97600,
 "yb": 1941
+},
+"bay-point|CA": {
+"geo": "0604415",
+"hu": 6914,
+"own": 56,
+"place": "Bay Point CDP",
+"pre1940": 2,
+"pre1980": 45,
+"pre2000": 88,
+"since2010": 4,
+"val": 525000,
+"yb": 1982
+},
+"bay-shore|NY": {
+"geo": "3604935",
+"hu": 10300,
+"own": 62,
+"place": "Bay Shore CDP",
+"pre1940": 15,
+"pre1980": 70,
+"pre2000": 84,
+"since2010": 7,
+"val": 492200,
+"yb": 1965
+},
+"bayonet-point|FL": {
+"geo": "1204162",
+"hu": 13515,
+"own": 72,
+"place": "Bayonet Point CDP",
+"pre1940": 0,
+"pre1980": 54,
+"pre2000": 94,
+"since2010": 1,
+"val": 177000,
+"yb": 1979
 },
 "bayonne|NJ": {
 "geo": "3403580",
@@ -1165,6 +1622,19 @@
 "since2010": 12,
 "val": 569800,
 "yb": 1987
+},
+"bedford|NH": {
+"geo": "3301104500",
+"hu": 8387,
+"kind": "county subdivision",
+"own": 83,
+"place": "Bedford town",
+"pre1940": 5,
+"pre1980": 30,
+"pre2000": 74,
+"since2010": 10,
+"val": 612100,
+"yb": 1990
 },
 "bedford|TX": {
 "geo": "4807132",
@@ -1287,6 +1757,18 @@
 "val": 627500,
 "yb": 1986
 },
+"bellview|FL": {
+"geo": "1205462",
+"hu": 11647,
+"own": 68,
+"place": "Bellview CDP",
+"pre1940": 0,
+"pre1980": 40,
+"pre2000": 71,
+"since2010": 13,
+"val": 205300,
+"yb": 1986
+},
 "bell|CA": {
 "geo": "0604870",
 "hu": 9436,
@@ -1311,6 +1793,18 @@
 "val": 2000001,
 "yb": 1966
 },
+"belmont|MA": {
+"geo": "2505105",
+"hu": 10881,
+"own": 65,
+"place": "Belmont CDP",
+"pre1940": 57,
+"pre1980": 87,
+"pre2000": 91,
+"since2010": 7,
+"val": 1159000,
+"yb": 1938
+},
 "beloit|WI": {
 "geo": "5506500",
 "hu": 14531,
@@ -1322,6 +1816,54 @@
 "since2010": 4,
 "val": 156500,
 "yb": 1957
+},
+"belton|MO": {
+"geo": "2904384",
+"hu": 11041,
+"own": 59,
+"place": "Belton city",
+"pre1940": 3,
+"pre1980": 40,
+"pre2000": 73,
+"since2010": 13,
+"val": 203200,
+"yb": 1987
+},
+"belton|TX": {
+"geo": "4807492",
+"hu": 8895,
+"own": 56,
+"place": "Belton city",
+"pre1940": 4,
+"pre1980": 38,
+"pre2000": 57,
+"since2010": 30,
+"val": 258700,
+"yb": 1994
+},
+"belvidere|IL": {
+"geo": "1705092",
+"hu": 9994,
+"own": 71,
+"place": "Belvidere city",
+"pre1940": 22,
+"pre1980": 54,
+"pre2000": 77,
+"since2010": 4,
+"val": 158900,
+"yb": 1976
+},
+"benbrook|TX": {
+"geo": "4807552",
+"hu": 10702,
+"own": 67,
+"place": "Benbrook city",
+"pre1940": 1,
+"pre1980": 43,
+"pre2000": 76,
+"since2010": 9,
+"val": 296400,
+"yb": 1983
 },
 "bend|OR": {
 "geo": "4105800",
@@ -1419,6 +1961,18 @@
 "val": 135900,
 "yb": 1963
 },
+"bethany|OR": {
+"geo": "4105950",
+"hu": 12049,
+"own": 66,
+"place": "Bethany CDP",
+"pre1940": 1,
+"pre1980": 4,
+"pre2000": 42,
+"since2010": 38,
+"val": 751700,
+"yb": 2004
+},
 "bethel-park|PA": {
 "geo": "4206064",
 "hu": 15672,
@@ -1490,6 +2044,18 @@
 "since2010": 7,
 "val": 650300,
 "yb": 1956
+},
+"biddeford|ME": {
+"geo": "2304860",
+"hu": 10502,
+"own": 48,
+"place": "Biddeford city",
+"pre1940": 41,
+"pre1980": 74,
+"pre2000": 89,
+"since2010": 5,
+"val": 396600,
+"yb": 1952
 },
 "big-spring|TX": {
 "geo": "4808236",
@@ -1564,6 +2130,18 @@
 "val": 158800,
 "yb": 1965
 },
+"birmingham|MI": {
+"geo": "2608640",
+"hu": 10342,
+"own": 77,
+"place": "Birmingham city",
+"pre1940": 16,
+"pre1980": 70,
+"pre2000": 81,
+"since2010": 8,
+"val": 698300,
+"yb": 1960
+},
 "bismarck|ND": {
 "geo": "3807200",
 "hu": 35361,
@@ -1575,6 +2153,18 @@
 "since2010": 21,
 "val": 300300,
 "yb": 1985
+},
+"bixby|OK": {
+"geo": "4006400",
+"hu": 11437,
+"own": 76,
+"place": "Bixby city",
+"pre1940": 1,
+"pre1980": 22,
+"pre2000": 44,
+"since2010": 29,
+"val": 334200,
+"yb": 2002
 },
 "blacksburg|VA": {
 "geo": "5107784",
@@ -1613,6 +2203,42 @@
 "val": 470800,
 "yb": 1950
 },
+"bloomingdale|FL": {
+"geo": "1206875",
+"hu": 8622,
+"own": 80,
+"place": "Bloomingdale CDP",
+"pre1940": 1,
+"pre1980": 16,
+"pre2000": 81,
+"since2010": 7,
+"val": 414700,
+"yb": 1989
+},
+"bloomingdale|IL": {
+"geo": "1706587",
+"hu": 9423,
+"own": 75,
+"place": "Bloomingdale village",
+"pre1940": 2,
+"pre1980": 48,
+"pre2000": 90,
+"since2010": 3,
+"val": 376500,
+"yb": 1981
+},
+"bloomington|CA": {
+"geo": "0607064",
+"hu": 6771,
+"own": 69,
+"place": "Bloomington CDP",
+"pre1940": 4,
+"pre1980": 57,
+"pre2000": 84,
+"since2010": 4,
+"val": 469200,
+"yb": 1975
+},
 "bloomington|IL": {
 "geo": "1706613",
 "hu": 37162,
@@ -1648,6 +2274,18 @@
 "since2010": 7,
 "val": 361700,
 "yb": 1972
+},
+"blue-island|IL": {
+"geo": "1706704",
+"hu": 8997,
+"own": 52,
+"place": "Blue Island city",
+"pre1940": 29,
+"pre1980": 74,
+"pre2000": 86,
+"since2010": 3,
+"val": 178700,
+"yb": 1961
 },
 "blue-springs|MO": {
 "geo": "2906652",
@@ -1866,6 +2504,18 @@
 "val": 339000,
 "yb": 1993
 },
+"brandon|MS": {
+"geo": "2808300",
+"hu": 9699,
+"own": 78,
+"place": "Brandon city",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 57,
+"since2010": 19,
+"val": 278900,
+"yb": 1996
+},
 "branford|CT": {
 "geo": "0907345",
 "hu": 3358,
@@ -1877,6 +2527,18 @@
 "since2010": 4,
 "val": 330600,
 "yb": 1967
+},
+"brawley|CA": {
+"geo": "0608058",
+"hu": 8650,
+"own": 52,
+"place": "Brawley city",
+"pre1940": 6,
+"pre1980": 43,
+"pre2000": 74,
+"since2010": 13,
+"val": 290700,
+"yb": 1985
 },
 "brea|CA": {
 "geo": "0608100",
@@ -1926,6 +2588,18 @@
 "val": 1031300,
 "yb": 1996
 },
+"brent|FL": {
+"geo": "1208300",
+"hu": 8191,
+"own": 56,
+"place": "Brent CDP",
+"pre1940": 2,
+"pre1980": 61,
+"pre2000": 83,
+"since2010": 6,
+"val": 159900,
+"yb": 1975
+},
 "bridgeport|CT": {
 "geo": "0908000",
 "hu": 59844,
@@ -1937,6 +2611,18 @@
 "since2010": 4,
 "val": 274900,
 "yb": 1955
+},
+"bridgeton|NJ": {
+"geo": "3407600",
+"hu": 7982,
+"own": 36,
+"place": "Bridgeton city",
+"pre1940": 29,
+"pre1980": 78,
+"pre2000": 90,
+"since2010": 4,
+"val": 145500,
+"yb": 1956
 },
 "bridgewater|NJ": {
 "geo": "3407728",
@@ -1985,6 +2671,19 @@
 "since2010": 2,
 "val": 277800,
 "yb": 1967
+},
+"bristol|RI": {
+"geo": "4400109280",
+"hu": 9510,
+"kind": "county subdivision",
+"own": 66,
+"place": "Bristol town",
+"pre1940": 28,
+"pre1980": 68,
+"pre2000": 88,
+"since2010": 4,
+"val": 485000,
+"yb": 1964
 },
 "bristol|TN": {
 "geo": "4708540",
@@ -2045,6 +2744,18 @@
 "since2010": 21,
 "val": 692700,
 "yb": 1994
+},
+"brookings|SD": {
+"geo": "4607580",
+"hu": 9984,
+"own": 48,
+"place": "Brookings city",
+"pre1940": 13,
+"pre1980": 46,
+"pre2000": 65,
+"since2010": 20,
+"val": 265500,
+"yb": 1986
 },
 "brookline|MA": {
 "geo": "2509210",
@@ -2107,6 +2818,18 @@
 "val": 664500,
 "yb": 2002
 },
+"brownsburg|IN": {
+"geo": "1808416",
+"hu": 11780,
+"own": 75,
+"place": "Brownsburg town",
+"pre1940": 2,
+"pre1980": 21,
+"pre2000": 46,
+"since2010": 27,
+"val": 309400,
+"yb": 2002
+},
 "brownsville|TX": {
 "geo": "4810768",
 "hu": 64878,
@@ -2130,6 +2853,18 @@
 "since2010": 9,
 "val": 249100,
 "yb": 1979
+},
+"brushy-creek|TX": {
+"geo": "4810897",
+"hu": 7147,
+"own": 73,
+"place": "Brushy Creek CDP",
+"pre1940": 0,
+"pre1980": 8,
+"pre2000": 69,
+"since2010": 5,
+"val": 499300,
+"yb": 1995
 },
 "bryan|TX": {
 "geo": "4810912",
@@ -2166,6 +2901,18 @@
 "since2010": 5,
 "val": 838800,
 "yb": 1965
+},
+"buenaventura-lakes|FL": {
+"geo": "1209415",
+"hu": 10934,
+"own": 74,
+"place": "Buenaventura Lakes CDP",
+"pre1940": 0,
+"pre1980": 8,
+"pre2000": 80,
+"since2010": 8,
+"val": 327500,
+"yb": 1989
 },
 "buffalo-grove|IL": {
 "geo": "1709447",
@@ -2275,6 +3022,30 @@
 "val": 2000001,
 "yb": 1957
 },
+"burlington|IA": {
+"geo": "1909550",
+"hu": 12296,
+"own": 71,
+"place": "Burlington city",
+"pre1940": 40,
+"pre1980": 81,
+"pre2000": 91,
+"since2010": 5,
+"val": 114300,
+"yb": 1951
+},
+"burlington|MA": {
+"geo": "2509875",
+"hu": 10371,
+"own": 74,
+"place": "Burlington CDP",
+"pre1940": 6,
+"pre1980": 62,
+"pre2000": 76,
+"since2010": 15,
+"val": 740600,
+"yb": 1972
+},
 "burlington|NC": {
 "geo": "3709060",
 "hu": 27762,
@@ -2335,6 +3106,30 @@
 "val": 257800,
 "yb": 1957
 },
+"cabot|AR": {
+"geo": "0510300",
+"hu": 10677,
+"own": 69,
+"place": "Cabot city",
+"pre1940": 0,
+"pre1980": 13,
+"pre2000": 50,
+"since2010": 17,
+"val": 207300,
+"yb": 2000
+},
+"calabasas|CA": {
+"geo": "0609598",
+"hu": 9431,
+"own": 69,
+"place": "Calabasas city",
+"pre1940": 1,
+"pre1980": 38,
+"pre2000": 86,
+"since2010": 3,
+"val": 1504500,
+"yb": 1984
+},
 "caldwell|ID": {
 "geo": "1612250",
 "hu": 22378,
@@ -2346,6 +3141,18 @@
 "since2010": 32,
 "val": 367300,
 "yb": 2003
+},
+"caledonia|WI": {
+"geo": "5511950",
+"hu": 10499,
+"own": 81,
+"place": "Caledonia village",
+"pre1940": 5,
+"pre1980": 55,
+"pre2000": 81,
+"since2010": 6,
+"val": 303400,
+"yb": 1978
 },
 "calexico|CA": {
 "geo": "0609710",
@@ -2383,6 +3190,18 @@
 "val": 827300,
 "yb": 1982
 },
+"camas|WA": {
+"geo": "5309480",
+"hu": 9540,
+"own": 78,
+"place": "Camas city",
+"pre1940": 11,
+"pre1980": 25,
+"pre2000": 49,
+"since2010": 29,
+"val": 711700,
+"yb": 2001
+},
 "cambridge|MA": {
 "geo": "2511000",
 "hu": 54840,
@@ -2419,6 +3238,43 @@
 "val": 1617000,
 "yb": 1972
 },
+"candler-mcafee|GA": {
+"geo": "1312834",
+"hu": 10046,
+"own": 65,
+"place": "Candler-McAfee CDP",
+"pre1940": 3,
+"pre1980": 84,
+"pre2000": 92,
+"since2010": 4,
+"val": 259300,
+"yb": 1963
+},
+"canton|GA": {
+"geo": "1312988",
+"hu": 13255,
+"own": 56,
+"place": "Canton city",
+"pre1940": 6,
+"pre1980": 13,
+"pre2000": 31,
+"since2010": 29,
+"val": 407800,
+"yb": 2005
+},
+"canton|MA": {
+"geo": "2502111315",
+"hu": 9866,
+"kind": "county subdivision",
+"own": 74,
+"place": "Canton town",
+"pre1940": 11,
+"pre1980": 50,
+"pre2000": 75,
+"since2010": 12,
+"val": 710600,
+"yb": 1980
+},
 "canton|MI": {
 "geo": "2616313120",
 "hu": 38169,
@@ -2444,6 +3300,18 @@
 "val": 97800,
 "yb": 1947
 },
+"canyon-lake|TX": {
+"geo": "4812580",
+"hu": 15565,
+"own": 87,
+"place": "Canyon Lake CDP",
+"pre1940": 2,
+"pre1980": 20,
+"pre2000": 49,
+"since2010": 34,
+"val": 389300,
+"yb": 2001
+},
 "cape-coral|FL": {
 "geo": "1210275",
 "hu": 100679,
@@ -2467,6 +3335,18 @@
 "since2010": 8,
 "val": 196300,
 "yb": 1975
+},
+"carbondale|IL": {
+"geo": "1711163",
+"hu": 12094,
+"own": 26,
+"place": "Carbondale city",
+"pre1940": 5,
+"pre1980": 58,
+"pre2000": 80,
+"since2010": 9,
+"val": 127900,
+"yb": 1976
 },
 "carlsbad|CA": {
 "geo": "0611194",
@@ -2540,6 +3420,30 @@
 "val": 234100,
 "yb": 1976
 },
+"carrboro|NC": {
+"geo": "3710620",
+"hu": 10189,
+"own": 44,
+"place": "Carrboro town",
+"pre1940": 1,
+"pre1980": 29,
+"pre2000": 72,
+"since2010": 13,
+"val": 539400,
+"yb": 1988
+},
+"carrollton|GA": {
+"geo": "1313492",
+"hu": 10843,
+"own": 41,
+"place": "Carrollton city",
+"pre1940": 6,
+"pre1980": 37,
+"pre2000": 64,
+"since2010": 11,
+"val": 311100,
+"yb": 1989
+},
 "carrollton|TX": {
 "geo": "4813024",
 "hu": 54365,
@@ -2575,6 +3479,30 @@
 "since2010": 5,
 "val": 704400,
 "yb": 1966
+},
+"carteret|NJ": {
+"geo": "3410750",
+"hu": 8741,
+"own": 55,
+"place": "Carteret borough",
+"pre1940": 15,
+"pre1980": 71,
+"pre2000": 80,
+"since2010": 8,
+"val": 405800,
+"yb": 1960
+},
+"cartersville|GA": {
+"geo": "1313688",
+"hu": 10161,
+"own": 59,
+"place": "Cartersville city",
+"pre1940": 4,
+"pre1980": 33,
+"pre2000": 64,
+"since2010": 21,
+"val": 338200,
+"yb": 1990
 },
 "cary|NC": {
 "geo": "3710740",
@@ -2696,6 +3624,18 @@
 "val": 416900,
 "yb": 1965
 },
+"cave-spring|VA": {
+"geo": "5113720",
+"hu": 11721,
+"own": 69,
+"place": "Cave Spring CDP",
+"pre1940": 1,
+"pre1980": 58,
+"pre2000": 87,
+"since2010": 7,
+"val": 325800,
+"yb": 1977
+},
 "cedar-city|UT": {
 "geo": "4911320",
 "hu": 13572,
@@ -2780,6 +3720,18 @@
 "val": 514800,
 "yb": 1970
 },
+"centerville|OH": {
+"geo": "3913190",
+"hu": 12143,
+"own": 67,
+"place": "Centerville city",
+"pre1940": 1,
+"pre1980": 57,
+"pre2000": 85,
+"since2010": 6,
+"val": 287200,
+"yb": 1977
+},
 "central-islip|NY": {
 "geo": "3613552",
 "hu": 10660,
@@ -2840,6 +3792,18 @@
 "val": 935300,
 "yb": 1974
 },
+"chambersburg|PA": {
+"geo": "4212536",
+"hu": 10329,
+"own": 43,
+"place": "Chambersburg borough",
+"pre1940": 24,
+"pre1980": 64,
+"pre2000": 81,
+"since2010": 7,
+"val": 215000,
+"yb": 1963
+},
 "chamblee|GA": {
 "geo": "1315172",
 "hu": 13743,
@@ -2864,6 +3828,18 @@
 "val": 210900,
 "yb": 1985
 },
+"champlin|MN": {
+"geo": "2710846",
+"hu": 8892,
+"own": 88,
+"place": "Champlin city",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 77,
+"since2010": 13,
+"val": 358700,
+"yb": 1988
+},
 "chandler|AZ": {
 "geo": "0412000",
 "hu": 112800,
@@ -2875,6 +3851,18 @@
 "since2010": 17,
 "val": 507800,
 "yb": 1997
+},
+"chanhassen|MN": {
+"geo": "2710918",
+"hu": 10186,
+"own": 84,
+"place": "Chanhassen city",
+"pre1940": 1,
+"pre1980": 20,
+"pre2000": 66,
+"since2010": 15,
+"val": 566300,
+"yb": 1994
 },
 "channelview|TX": {
 "geo": "4814236",
@@ -2888,6 +3876,18 @@
 "val": 195900,
 "yb": 1989
 },
+"chantilly|VA": {
+"geo": "5114744",
+"hu": 7598,
+"own": 81,
+"place": "Chantilly CDP",
+"pre1940": 1,
+"pre1980": 18,
+"pre2000": 77,
+"since2010": 9,
+"val": 663600,
+"yb": 1987
+},
 "chapel-hill|NC": {
 "geo": "3711800",
 "hu": 23581,
@@ -2899,6 +3899,18 @@
 "since2010": 15,
 "val": 613700,
 "yb": 1988
+},
+"charleston|IL": {
+"geo": "1712567",
+"hu": 8181,
+"own": 48,
+"place": "Charleston city",
+"pre1940": 17,
+"pre1980": 56,
+"pre2000": 87,
+"since2010": 5,
+"val": 137400,
+"yb": 1977
 },
 "charleston|SC": {
 "geo": "4513330",
@@ -2947,6 +3959,18 @@
 "since2010": 21,
 "val": 385700,
 "yb": 1995
+},
+"chaska|MN": {
+"geo": "2710972",
+"hu": 11104,
+"own": 68,
+"place": "Chaska city",
+"pre1940": 2,
+"pre1980": 20,
+"pre2000": 57,
+"since2010": 17,
+"val": 404700,
+"yb": 1996
 },
 "chattanooga|TN": {
 "geo": "4714000",
@@ -3057,6 +4081,18 @@
 "val": 83100,
 "yb": 1949
 },
+"chester|VA": {
+"geo": "5116096",
+"hu": 9829,
+"own": 71,
+"place": "Chester CDP",
+"pre1940": 0,
+"pre1980": 30,
+"pre2000": 66,
+"since2010": 16,
+"val": 327200,
+"yb": 1990
+},
 "cheyenne|WY": {
 "geo": "5613900",
 "hu": 30807,
@@ -3117,6 +4153,18 @@
 "val": 468100,
 "yb": 1983
 },
+"chillicothe|OH": {
+"geo": "3914184",
+"hu": 10659,
+"own": 60,
+"place": "Chillicothe city",
+"pre1940": 25,
+"pre1980": 81,
+"pre2000": 92,
+"since2010": 3,
+"val": 162500,
+"yb": 1957
+},
 "chino-hills|CA": {
 "geo": "0613214",
 "hu": 25885,
@@ -3139,6 +4187,18 @@
 "pre2000": 62,
 "since2010": 21,
 "val": 683400,
+"yb": 1987
+},
+"christiansburg|VA": {
+"geo": "5116608",
+"hu": 11271,
+"own": 60,
+"place": "Christiansburg town",
+"pre1940": 3,
+"pre1980": 39,
+"pre2000": 70,
+"since2010": 14,
+"val": 252600,
 "yb": 1987
 },
 "chula-vista|CA": {
@@ -3201,6 +4261,18 @@
 "val": 454600,
 "yb": 1977
 },
+"citrus-park|FL": {
+"geo": "1212425",
+"hu": 11587,
+"own": 66,
+"place": "Citrus Park CDP",
+"pre1940": 0,
+"pre1980": 10,
+"pre2000": 60,
+"since2010": 22,
+"val": 385000,
+"yb": 1993
+},
 "claremont|CA": {
 "geo": "0613756",
 "hu": 12530,
@@ -3212,6 +4284,18 @@
 "since2010": 5,
 "val": 897000,
 "yb": 1966
+},
+"clarksville|IN": {
+"geo": "1812934",
+"hu": 10080,
+"own": 61,
+"place": "Clarksville town",
+"pre1940": 7,
+"pre1980": 67,
+"pre2000": 81,
+"since2010": 9,
+"val": 179700,
+"yb": 1971
 },
 "clarksville|TN": {
 "geo": "4715160",
@@ -3297,6 +4381,18 @@
 "val": 272200,
 "yb": 1983
 },
+"cliffside-park|NJ": {
+"geo": "3413570",
+"hu": 11174,
+"own": 51,
+"place": "Cliffside Park borough",
+"pre1940": 28,
+"pre1980": 70,
+"pre2000": 84,
+"since2010": 11,
+"val": 588200,
+"yb": 1970
+},
 "clifton|NJ": {
 "geo": "3413690",
 "hu": 34611,
@@ -3322,6 +4418,18 @@
 "val": 225000,
 "yb": 1980
 },
+"clinton|IA": {
+"geo": "1914430",
+"hu": 12395,
+"own": 69,
+"place": "Clinton city",
+"pre1940": 41,
+"pre1980": 82,
+"pre2000": 91,
+"since2010": 5,
+"val": 118200,
+"yb": 1953
+},
 "clinton|MD": {
 "geo": "2417900",
 "hu": 14255,
@@ -3333,6 +4441,42 @@
 "since2010": 9,
 "val": 431400,
 "yb": 1988
+},
+"clinton|MS": {
+"geo": "2814420",
+"hu": 10993,
+"own": 68,
+"place": "Clinton city",
+"pre1940": 1,
+"pre1980": 46,
+"pre2000": 78,
+"since2010": 6,
+"val": 225800,
+"yb": 1982
+},
+"clinton|UT": {
+"geo": "4914290",
+"hu": 6827,
+"own": 91,
+"place": "Clinton city",
+"pre1940": 2,
+"pre1980": 21,
+"pre2000": 50,
+"since2010": 14,
+"val": 449100,
+"yb": 2000
+},
+"cloverleaf|TX": {
+"geo": "4815628",
+"hu": 7477,
+"own": 62,
+"place": "Cloverleaf CDP",
+"pre1940": 2,
+"pre1980": 52,
+"pre2000": 84,
+"since2010": 7,
+"val": 169600,
+"yb": 1979
 },
 "clovis|CA": {
 "geo": "0614218",
@@ -3369,6 +4513,18 @@
 "since2010": 10,
 "val": 367600,
 "yb": 2000
+},
+"cockeysville|MD": {
+"geo": "2418250",
+"hu": 11098,
+"own": 36,
+"place": "Cockeysville CDP",
+"pre1940": 3,
+"pre1980": 56,
+"pre2000": 86,
+"since2010": 5,
+"val": 419900,
+"yb": 1978
 },
 "coconut-creek|FL": {
 "geo": "1213275",
@@ -3418,6 +4574,18 @@
 "val": 346700,
 "yb": 1999
 },
+"colleyville|TX": {
+"geo": "4815988",
+"hu": 9403,
+"own": 97,
+"place": "Colleyville city",
+"pre1940": 0,
+"pre1980": 16,
+"pre2000": 66,
+"since2010": 17,
+"val": 784900,
+"yb": 1994
+},
 "collierville|TN": {
 "geo": "4716420",
 "hu": 19054,
@@ -3429,6 +4597,18 @@
 "since2010": 18,
 "val": 485900,
 "yb": 1998
+},
+"collinsville|IL": {
+"geo": "1715599",
+"hu": 11644,
+"own": 66,
+"place": "Collinsville city",
+"pre1940": 17,
+"pre1980": 61,
+"pre2000": 86,
+"since2010": 4,
+"val": 163600,
+"yb": 1971
 },
 "colorado-springs|CO": {
 "geo": "0816000",
@@ -3502,6 +4682,18 @@
 "val": 308700,
 "yb": 1981
 },
+"columbine|CO": {
+"geo": "0816110",
+"hu": 9809,
+"own": 89,
+"place": "Columbine CDP",
+"pre1940": 1,
+"pre1980": 71,
+"pre2000": 90,
+"since2010": 1,
+"val": 617200,
+"yb": 1976
+},
 "columbus|GA": {
 "geo": "1319000",
 "hu": 92031,
@@ -3525,6 +4717,30 @@
 "since2010": 18,
 "val": 244200,
 "yb": 1982
+},
+"columbus|MS": {
+"geo": "2815380",
+"hu": 11850,
+"own": 48,
+"place": "Columbus city",
+"pre1940": 9,
+"pre1980": 63,
+"pre2000": 91,
+"since2010": 2,
+"val": 125700,
+"yb": 1974
+},
+"columbus|NE": {
+"geo": "3110110",
+"hu": 10303,
+"own": 66,
+"place": "Columbus city",
+"pre1940": 12,
+"pre1980": 65,
+"pre2000": 83,
+"since2010": 11,
+"val": 213600,
+"yb": 1972
 },
 "columbus|OH": {
 "geo": "3918000",
@@ -3622,6 +4838,18 @@
 "val": 309600,
 "yb": 2006
 },
+"converse|TX": {
+"geo": "4816468",
+"hu": 10676,
+"own": 74,
+"place": "Converse city",
+"pre1940": 0,
+"pre1980": 14,
+"pre2000": 41,
+"since2010": 34,
+"val": 248400,
+"yb": 2003
+},
 "conway|AR": {
 "geo": "0515190",
 "hu": 29267,
@@ -3633,6 +4861,18 @@
 "since2010": 19,
 "val": 252100,
 "yb": 1998
+},
+"conway|SC": {
+"geo": "4516405",
+"hu": 9573,
+"own": 65,
+"place": "Conway city",
+"pre1940": 3,
+"pre1980": 32,
+"pre2000": 48,
+"since2010": 31,
+"val": 260900,
+"yb": 2001
 },
 "cookeville|TN": {
 "geo": "4716920",
@@ -3669,6 +4909,18 @@
 "since2010": 13,
 "val": 620900,
 "yb": 1987
+},
+"copiague|NY": {
+"geo": "3618146",
+"hu": 7338,
+"own": 80,
+"place": "Copiague CDP",
+"pre1940": 8,
+"pre1980": 78,
+"pre2000": 92,
+"since2010": 4,
+"val": 484500,
+"yb": 1963
 },
 "coppell|TX": {
 "geo": "4816612",
@@ -3718,6 +4970,30 @@
 "val": 545400,
 "yb": 1987
 },
+"coral-terrace|FL": {
+"geo": "1214412",
+"hu": 8692,
+"own": 60,
+"place": "Coral Terrace CDP",
+"pre1940": 3,
+"pre1980": 84,
+"pre2000": 95,
+"since2010": 3,
+"val": 582900,
+"yb": 1957
+},
+"coralville|IA": {
+"geo": "1916230",
+"hu": 10586,
+"own": 56,
+"place": "Coralville city",
+"pre1940": 2,
+"pre1980": 28,
+"pre2000": 60,
+"since2010": 24,
+"val": 298500,
+"yb": 1995
+},
 "coram|NY": {
 "geo": "3618157",
 "hu": 16304,
@@ -3730,6 +5006,30 @@
 "val": 452100,
 "yb": 1979
 },
+"corcoran|CA": {
+"geo": "0616224",
+"hu": 4537,
+"own": 53,
+"place": "Corcoran city",
+"pre1940": 6,
+"pre1980": 49,
+"pre2000": 77,
+"since2010": 6,
+"val": 236100,
+"yb": 1981
+},
+"corinth|TX": {
+"geo": "4816696",
+"hu": 8869,
+"own": 77,
+"place": "Corinth city",
+"pre1940": 0,
+"pre1980": 6,
+"pre2000": 60,
+"since2010": 12,
+"val": 375600,
+"yb": 1997
+},
 "cornelius|NC": {
 "geo": "3714700",
 "hu": 14956,
@@ -3741,6 +5041,18 @@
 "since2010": 23,
 "val": 559400,
 "yb": 2002
+},
+"coronado|CA": {
+"geo": "0616378",
+"hu": 9896,
+"own": 55,
+"place": "Coronado city",
+"pre1940": 15,
+"pre1980": 67,
+"pre2000": 86,
+"since2010": 6,
+"val": 2000001,
+"yb": 1974
 },
 "corona|CA": {
 "geo": "0616350",
@@ -3765,6 +5077,18 @@
 "since2010": 14,
 "val": 210400,
 "yb": 1982
+},
+"corsicana|TX": {
+"geo": "4817060",
+"hu": 9757,
+"own": 55,
+"place": "Corsicana city",
+"pre1940": 8,
+"pre1980": 66,
+"pre2000": 89,
+"since2010": 6,
+"val": 168900,
+"yb": 1974
 },
 "corvallis|OR": {
 "geo": "4115800",
@@ -3801,6 +5125,18 @@
 "since2010": 17,
 "val": 378800,
 "yb": 1990
+},
+"cottage-lake|WA": {
+"geo": "5314940",
+"hu": 8040,
+"own": 91,
+"place": "Cottage Lake CDP",
+"pre1940": 2,
+"pre1980": 34,
+"pre2000": 92,
+"since2010": 3,
+"val": 1230700,
+"yb": 1984
 },
 "cottonwood-heights|UT": {
 "geo": "4916270",
@@ -3888,6 +5224,18 @@
 "val": 421300,
 "yb": 1996
 },
+"cranford|NJ": {
+"geo": "3415638",
+"hu": 988,
+"own": 35,
+"place": "Cranford CDP",
+"pre1940": 32,
+"pre1980": 71,
+"pre2000": 79,
+"since2010": 18,
+"val": 646500,
+"yb": 1952
+},
 "cranston|RI": {
 "geo": "4419180",
 "hu": 33834,
@@ -3899,6 +5247,30 @@
 "since2010": 3,
 "val": 378300,
 "yb": 1958
+},
+"crest-hill|IL": {
+"geo": "1717458",
+"hu": 8280,
+"own": 67,
+"place": "Crest Hill city",
+"pre1940": 7,
+"pre1980": 41,
+"pre2000": 60,
+"since2010": 3,
+"val": 232900,
+"yb": 1992
+},
+"crestview|FL": {
+"geo": "1215475",
+"hu": 11554,
+"own": 61,
+"place": "Crestview city",
+"pre1940": 1,
+"pre1980": 21,
+"pre2000": 49,
+"since2010": 21,
+"val": 277900,
+"yb": 2000
 },
 "crofton|MD": {
 "geo": "2420875",
@@ -3935,6 +5307,42 @@
 "since2010": 6,
 "val": 311400,
 "yb": 1986
+},
+"crystal|MN": {
+"geo": "2714158",
+"hu": 9492,
+"own": 77,
+"place": "Crystal city",
+"pre1940": 6,
+"pre1980": 86,
+"pre2000": 95,
+"since2010": 3,
+"val": 296100,
+"yb": 1959
+},
+"cudahy|CA": {
+"geo": "0617498",
+"hu": 5925,
+"own": 14,
+"place": "Cudahy city",
+"pre1940": 8,
+"pre1980": 68,
+"pre2000": 94,
+"since2010": 3,
+"val": 494100,
+"yb": 1967
+},
+"cumberland|MD": {
+"geo": "2421325",
+"hu": 10610,
+"own": 60,
+"place": "Cumberland city",
+"pre1940": 48,
+"pre1980": 87,
+"pre2000": 96,
+"since2010": 2,
+"val": 123200,
+"yb": 1943
 },
 "cumberland|RI": {
 "geo": "4420260",
@@ -4080,6 +5488,18 @@
 "val": 319800,
 "yb": 1977
 },
+"danvers|MA": {
+"geo": "2516285",
+"hu": 11536,
+"own": 69,
+"place": "Danvers CDP",
+"pre1940": 25,
+"pre1980": 69,
+"pre2000": 83,
+"since2010": 7,
+"val": 644200,
+"yb": 1963
+},
 "danville|CA": {
 "geo": "0617988",
 "hu": 16004,
@@ -4115,6 +5535,42 @@
 "since2010": 2,
 "val": 119100,
 "yb": 1961
+},
+"daphne|AL": {
+"geo": "0119648",
+"hu": 12340,
+"own": 71,
+"place": "Daphne city",
+"pre1940": 1,
+"pre1980": 19,
+"pre2000": 60,
+"since2010": 22,
+"val": 323400,
+"yb": 1995
+},
+"darien|CT": {
+"geo": "0918936",
+"hu": 654,
+"own": 69,
+"place": "Darien Downtown CDP",
+"pre1940": 39,
+"pre1980": 48,
+"pre2000": 73,
+"since2010": 16,
+"val": 915400,
+"yb": 1981
+},
+"darien|IL": {
+"geo": "1718628",
+"hu": 8950,
+"own": 79,
+"place": "Darien city",
+"pre1940": 1,
+"pre1980": 55,
+"pre2000": 92,
+"since2010": 2,
+"val": 398700,
+"yb": 1978
 },
 "davenport|IA": {
 "geo": "1919000",
@@ -4176,6 +5632,18 @@
 "val": 100600,
 "yb": 1951
 },
+"de-pere|WI": {
+"geo": "5519775",
+"hu": 10324,
+"own": 65,
+"place": "De Pere city",
+"pre1940": 10,
+"pre1980": 42,
+"pre2000": 76,
+"since2010": 7,
+"val": 280600,
+"yb": 1985
+},
 "dearborn-heights|MI": {
 "geo": "2621020",
 "hu": 23808,
@@ -4212,6 +5680,18 @@
 "val": 210200,
 "yb": 1977
 },
+"decatur|GA": {
+"geo": "1322052",
+"hu": 10684,
+"own": 64,
+"place": "Decatur city",
+"pre1940": 23,
+"pre1980": 54,
+"pre2000": 64,
+"since2010": 23,
+"val": 701400,
+"yb": 1975
+},
 "decatur|IL": {
 "geo": "1718823",
 "hu": 36018,
@@ -4223,6 +5703,18 @@
 "since2010": 2,
 "val": 99600,
 "yb": 1960
+},
+"dedham|MA": {
+"geo": "2516530",
+"hu": 10828,
+"own": 73,
+"place": "Dedham CDP",
+"pre1940": 30,
+"pre1980": 76,
+"pre2000": 83,
+"since2010": 9,
+"val": 661800,
+"yb": 1956
 },
 "deer-park|NY": {
 "geo": "3619972",
@@ -4271,6 +5763,18 @@
 "since2010": 3,
 "val": 204700,
 "yb": 1976
+},
+"del-city|OK": {
+"geo": "4019900",
+"hu": 9697,
+"own": 56,
+"place": "Del City city",
+"pre1940": 2,
+"pre1980": 84,
+"pre2000": 90,
+"since2010": 3,
+"val": 126800,
+"yb": 1964
 },
 "deland|FL": {
 "geo": "1216875",
@@ -4332,6 +5836,18 @@
 "val": 285400,
 "yb": 1988
 },
+"denison|TX": {
+"geo": "4819900",
+"hu": 11397,
+"own": 59,
+"place": "Denison city",
+"pre1940": 12,
+"pre1980": 66,
+"pre2000": 81,
+"since2010": 13,
+"val": 180900,
+"yb": 1967
+},
 "denton|TX": {
 "geo": "4819972",
 "hu": 60531,
@@ -4355,6 +5871,30 @@
 "since2010": 20,
 "val": 616000,
 "yb": 1975
+},
+"derby|KS": {
+"geo": "2017800",
+"hu": 11026,
+"own": 69,
+"place": "Derby city",
+"pre1940": 1,
+"pre1980": 32,
+"pre2000": 63,
+"since2010": 19,
+"val": 236900,
+"yb": 1991
+},
+"derry|NH": {
+"geo": "3317860",
+"hu": 9904,
+"own": 59,
+"place": "Derry CDP",
+"pre1940": 10,
+"pre1980": 43,
+"pre2000": 89,
+"since2010": 3,
+"val": 391200,
+"yb": 1982
 },
 "des-moines|IA": {
 "geo": "1921000",
@@ -4428,6 +5968,30 @@
 "val": 902200,
 "yb": 1980
 },
+"dickinson|ND": {
+"geo": "3819620",
+"hu": 11902,
+"own": 61,
+"place": "Dickinson city",
+"pre1940": 8,
+"pre1980": 39,
+"pre2000": 59,
+"since2010": 36,
+"val": 263700,
+"yb": 1987
+},
+"dinuba|CA": {
+"geo": "0619318",
+"hu": 7138,
+"own": 58,
+"place": "Dinuba city",
+"pre1940": 9,
+"pre1980": 46,
+"pre2000": 71,
+"since2010": 17,
+"val": 275000,
+"yb": 1983
+},
 "dix-hills|NY": {
 "geo": "3620687",
 "hu": 8067,
@@ -4451,6 +6015,18 @@
 "since2010": 7,
 "val": 151700,
 "yb": 1973
+},
+"dolton|IL": {
+"geo": "1720292",
+"hu": 8838,
+"own": 73,
+"place": "Dolton village",
+"pre1940": 4,
+"pre1980": 86,
+"pre2000": 99,
+"since2010": 0,
+"val": 151300,
+"yb": 1965
 },
 "doral|FL": {
 "geo": "1217935",
@@ -4573,6 +6149,18 @@
 "val": 266400,
 "yb": 1949
 },
+"duarte|CA": {
+"geo": "0619990",
+"hu": 7832,
+"own": 61,
+"place": "Duarte city",
+"pre1940": 3,
+"pre1980": 72,
+"pre2000": 94,
+"since2010": 4,
+"val": 779400,
+"yb": 1968
+},
 "dublin|CA": {
 "geo": "0620018",
 "hu": 25157,
@@ -4644,6 +6232,18 @@
 "since2010": 2,
 "val": 255500,
 "yb": 1978
+},
+"duncan|OK": {
+"geo": "4021900",
+"hu": 11106,
+"own": 68,
+"place": "Duncan city",
+"pre1940": 9,
+"pre1980": 69,
+"pre2000": 90,
+"since2010": 3,
+"val": 131500,
+"yb": 1972
 },
 "dundalk|MD": {
 "geo": "2423975",
@@ -4729,6 +6329,30 @@
 "val": 188000,
 "yb": 1990
 },
+"eagle|ID": {
+"geo": "1623410",
+"hu": 13550,
+"own": 84,
+"place": "Eagle city",
+"pre1940": 2,
+"pre1980": 13,
+"pre2000": 35,
+"since2010": 43,
+"val": 772900,
+"yb": 2007
+},
+"easley|SC": {
+"geo": "4521985",
+"hu": 11898,
+"own": 69,
+"place": "Easley city",
+"pre1940": 4,
+"pre1980": 41,
+"pre2000": 75,
+"since2010": 12,
+"val": 263500,
+"yb": 1987
+},
 "east-brunswick|NJ": {
 "geo": "3402319000",
 "hu": 17438,
@@ -4790,6 +6414,18 @@
 "val": 1212000,
 "yb": 1975
 },
+"east-lake-orient-park|FL": {
+"geo": "1219212",
+"hu": 11647,
+"own": 51,
+"place": "East Lake-Orient Park CDP",
+"pre1940": 0,
+"pre1980": 44,
+"pre2000": 79,
+"since2010": 8,
+"val": 233200,
+"yb": 1983
+},
 "east-lansing|MI": {
 "geo": "2624120",
 "hu": 15638,
@@ -4826,6 +6462,30 @@
 "val": 631800,
 "yb": 1957
 },
+"east-moline|IL": {
+"geo": "1722073",
+"hu": 9376,
+"own": 64,
+"place": "East Moline city",
+"pre1940": 13,
+"pre1980": 70,
+"pre2000": 91,
+"since2010": 3,
+"val": 134600,
+"yb": 1968
+},
+"east-northport|NY": {
+"geo": "3622612",
+"hu": 7574,
+"own": 89,
+"place": "East Northport CDP",
+"pre1940": 12,
+"pre1980": 90,
+"pre2000": 95,
+"since2010": 3,
+"val": 623800,
+"yb": 1959
+},
 "east-orange|NJ": {
 "geo": "3419390",
 "hu": 29921,
@@ -4849,6 +6509,30 @@
 "since2010": 5,
 "val": 1102600,
 "yb": 1963
+},
+"east-patchogue|NY": {
+"geo": "3622733",
+"hu": 8691,
+"own": 73,
+"place": "East Patchogue CDP",
+"pre1940": 14,
+"pre1980": 76,
+"pre2000": 92,
+"since2010": 2,
+"val": 478700,
+"yb": 1970
+},
+"east-peoria|IL": {
+"geo": "1722164",
+"hu": 10915,
+"own": 76,
+"place": "East Peoria city",
+"pre1940": 13,
+"pre1980": 70,
+"pre2000": 87,
+"since2010": 4,
+"val": 163500,
+"yb": 1968
 },
 "east-point|GA": {
 "geo": "1325720",
@@ -4874,6 +6558,18 @@
 "val": 365500,
 "yb": 1958
 },
+"east-ridge|TN": {
+"geo": "4722720",
+"hu": 10443,
+"own": 58,
+"place": "East Ridge city",
+"pre1940": 5,
+"pre1980": 73,
+"pre2000": 89,
+"since2010": 5,
+"val": 211100,
+"yb": 1964
+},
 "east-saint-louis|IL": {
 "geo": "1722255",
 "hu": 10552,
@@ -4885,6 +6581,31 @@
 "since2010": 3,
 "val": 52600,
 "yb": 1956
+},
+"eastmont|WA": {
+"geo": "5319630",
+"hu": 8425,
+"own": 89,
+"place": "Eastmont CDP",
+"pre1940": 0,
+"pre1980": 32,
+"pre2000": 65,
+"since2010": 14,
+"val": 784000,
+"yb": 1989
+},
+"easton|MA": {
+"geo": "2500520100",
+"hu": 9382,
+"kind": "county subdivision",
+"own": 82,
+"place": "Easton town",
+"pre1940": 16,
+"pre1980": 51,
+"pre2000": 85,
+"since2010": 9,
+"val": 581200,
+"yb": 1979
 },
 "easton|PA": {
 "geo": "4221648",
@@ -4945,6 +6666,30 @@
 "since2010": 6,
 "val": 473900,
 "yb": 1988
+},
+"edgewater|FL": {
+"geo": "1219825",
+"hu": 11993,
+"own": 90,
+"place": "Edgewater city",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 74,
+"since2010": 8,
+"val": 256200,
+"yb": 1988
+},
+"edgewood|MD": {
+"geo": "2425150",
+"hu": 10211,
+"own": 70,
+"place": "Edgewood CDP",
+"pre1940": 2,
+"pre1980": 49,
+"pre2000": 85,
+"since2010": 5,
+"val": 242200,
+"yb": 1980
 },
 "edina|MN": {
 "geo": "2718188",
@@ -5007,6 +6752,18 @@
 "val": 351400,
 "yb": 1993
 },
+"edwardsville|IL": {
+"geo": "1722697",
+"hu": 10609,
+"own": 67,
+"place": "Edwardsville city",
+"pre1940": 16,
+"pre1980": 43,
+"pre2000": 73,
+"since2010": 14,
+"val": 299800,
+"yb": 1986
+},
 "el-cajon|CA": {
 "geo": "0621712",
 "hu": 35185,
@@ -5030,6 +6787,18 @@
 "since2010": 7,
 "val": 323100,
 "yb": 1982
+},
+"el-cerrito|CA": {
+"geo": "0621796",
+"hu": 11247,
+"own": 59,
+"place": "El Cerrito city",
+"pre1940": 13,
+"pre1980": 82,
+"pre2000": 91,
+"since2010": 4,
+"val": 1124400,
+"yb": 1956
 },
 "el-dorado-hills|CA": {
 "geo": "0621880",
@@ -5151,6 +6920,18 @@
 "val": 630100,
 "yb": 2000
 },
+"elk-river|MN": {
+"geo": "2718674",
+"hu": 10214,
+"own": 79,
+"place": "Elk River city",
+"pre1940": 2,
+"pre1980": 26,
+"pre2000": 56,
+"since2010": 19,
+"val": 370100,
+"yb": 1997
+},
 "elkhart|IN": {
 "geo": "1820728",
 "hu": 25223,
@@ -5162,6 +6943,18 @@
 "since2010": 4,
 "val": 139500,
 "yb": 1965
+},
+"elko|NV": {
+"geo": "3222500",
+"hu": 8589,
+"own": 63,
+"place": "Elko city",
+"pre1940": 8,
+"pre1980": 32,
+"pre2000": 74,
+"since2010": 18,
+"val": 309100,
+"yb": 1988
 },
 "ellicott-city|MD": {
 "geo": "2426000",
@@ -5211,6 +7004,30 @@
 "val": 602900,
 "yb": 1952
 },
+"elmwood-park|IL": {
+"geo": "1723724",
+"hu": 9882,
+"own": 65,
+"place": "Elmwood Park village",
+"pre1940": 29,
+"pre1980": 87,
+"pre2000": 95,
+"since2010": 3,
+"val": 339300,
+"yb": 1955
+},
+"elmwood-park|NJ": {
+"geo": "3421300",
+"hu": 7765,
+"own": 57,
+"place": "Elmwood Park borough",
+"pre1940": 11,
+"pre1980": 78,
+"pre2000": 88,
+"since2010": 10,
+"val": 483700,
+"yb": 1958
+},
 "elyria|OH": {
 "geo": "3925256",
 "hu": 25182,
@@ -5222,6 +7039,18 @@
 "since2010": 4,
 "val": 156100,
 "yb": 1967
+},
+"emporia|KS": {
+"geo": "2021275",
+"hu": 11538,
+"own": 50,
+"place": "Emporia city",
+"pre1940": 28,
+"pre1980": 71,
+"pre2000": 88,
+"since2010": 5,
+"val": 132700,
+"yb": 1969
 },
 "encinitas|CA": {
 "geo": "0622678",
@@ -5284,6 +7113,18 @@
 "val": 154900,
 "yb": 1969
 },
+"ensley|FL": {
+"geo": "1220925",
+"hu": 11164,
+"own": 57,
+"place": "Ensley CDP",
+"pre1940": 2,
+"pre1980": 31,
+"pre2000": 64,
+"since2010": 21,
+"val": 222000,
+"yb": 1989
+},
 "enterprise|AL": {
 "geo": "0124184",
 "hu": 12805,
@@ -5307,6 +7148,18 @@
 "since2010": 34,
 "val": 475500,
 "yb": 2007
+},
+"erie|CO": {
+"geo": "0824950",
+"hu": 11964,
+"own": 88,
+"place": "Erie town",
+"pre1940": 1,
+"pre1980": 5,
+"pre2000": 22,
+"since2010": 44,
+"val": 736500,
+"yb": 2008
 },
 "erie|PA": {
 "geo": "4224000",
@@ -5416,6 +7269,18 @@
 "val": 143100,
 "yb": 1961
 },
+"evans|CO": {
+"geo": "0825280",
+"hu": 7491,
+"own": 68,
+"place": "Evans city",
+"pre1940": 2,
+"pre1980": 19,
+"pre2000": 36,
+"since2010": 18,
+"val": 351000,
+"yb": 2003
+},
 "evans|GA": {
 "geo": "1328044",
 "hu": 13398,
@@ -5501,6 +7366,18 @@
 "val": 175000,
 "yb": 1970
 },
+"fairfax|VA": {
+"geo": "5126496",
+"hu": 9313,
+"own": 70,
+"place": "Fairfax city",
+"pre1940": 0,
+"pre1980": 66,
+"pre2000": 82,
+"since2010": 11,
+"val": 722600,
+"yb": 1967
+},
 "fairfield|CA": {
 "geo": "0623182",
 "hu": 40391,
@@ -5538,6 +7415,18 @@
 "val": 234500,
 "yb": 1978
 },
+"fairland|MD": {
+"geo": "2427250",
+"hu": 9812,
+"own": 46,
+"place": "Fairland CDP",
+"pre1940": 2,
+"pre1980": 24,
+"pre2000": 85,
+"since2010": 6,
+"val": 477300,
+"yb": 1985
+},
 "fall-river|MA": {
 "geo": "2523000",
 "hu": 44576,
@@ -5574,6 +7463,18 @@
 "val": 281900,
 "yb": 1991
 },
+"faribault|MN": {
+"geo": "2720546",
+"hu": 9341,
+"own": 66,
+"place": "Faribault city",
+"pre1940": 19,
+"pre1980": 59,
+"pre2000": 78,
+"since2010": 8,
+"val": 241500,
+"yb": 1974
+},
 "farmers-branch|TX": {
 "geo": "4825452",
 "hu": 17260,
@@ -5598,6 +7499,31 @@
 "val": 354500,
 "yb": 1978
 },
+"farmington|CT": {
+"geo": "0911027600",
+"hu": 11837,
+"kind": "county subdivision",
+"own": 74,
+"place": "Farmington town",
+"pre1940": 10,
+"pre1980": 49,
+"pre2000": 83,
+"since2010": 6,
+"val": 432700,
+"yb": 1980
+},
+"farmington|MN": {
+"geo": "2720618",
+"hu": 8528,
+"own": 86,
+"place": "Farmington city",
+"pre1940": 6,
+"pre1980": 21,
+"pre2000": 56,
+"since2010": 12,
+"val": 366200,
+"yb": 1998
+},
 "farmington|NM": {
 "geo": "3525800",
 "hu": 18788,
@@ -5609,6 +7535,30 @@
 "since2010": 10,
 "val": 233000,
 "yb": 1982
+},
+"farmington|UT": {
+"geo": "4924740",
+"hu": 7431,
+"own": 81,
+"place": "Farmington city",
+"pre1940": 3,
+"pre1980": 18,
+"pre2000": 46,
+"since2010": 28,
+"val": 650700,
+"yb": 2002
+},
+"farragut|TN": {
+"geo": "4725760",
+"hu": 9261,
+"own": 85,
+"place": "Farragut town",
+"pre1940": 2,
+"pre1980": 29,
+"pre2000": 68,
+"since2010": 17,
+"val": 583400,
+"yb": 1992
 },
 "fayetteville|AR": {
 "geo": "0523290",
@@ -5645,6 +7595,30 @@
 "since2010": 9,
 "val": 552800,
 "yb": 1984
+},
+"ferguson|MO": {
+"geo": "2923986",
+"hu": 9335,
+"own": 48,
+"place": "Ferguson city",
+"pre1940": 16,
+"pre1980": 91,
+"pre2000": 95,
+"since2010": 1,
+"val": 109900,
+"yb": 1957
+},
+"ferndale|MI": {
+"geo": "2627880",
+"hu": 10927,
+"own": 67,
+"place": "Ferndale city",
+"pre1940": 42,
+"pre1980": 90,
+"pre2000": 95,
+"since2010": 3,
+"val": 247700,
+"yb": 1945
 },
 "ferry-pass|FL": {
 "geo": "1222275",
@@ -5862,6 +7836,30 @@
 "val": 586800,
 "yb": 1989
 },
+"forest-grove|OR": {
+"geo": "4126200",
+"hu": 9094,
+"own": 64,
+"place": "Forest Grove city",
+"pre1940": 11,
+"pre1980": 48,
+"pre2000": 70,
+"since2010": 18,
+"val": 479600,
+"yb": 1982
+},
+"forest-hills|MI": {
+"geo": "2629580",
+"hu": 10465,
+"own": 94,
+"place": "Forest Hills CDP",
+"pre1940": 2,
+"pre1980": 41,
+"pre2000": 69,
+"since2010": 12,
+"val": 498500,
+"yb": 1988
+},
 "fort-collins|CO": {
 "geo": "0827425",
 "hu": 74558,
@@ -5873,6 +7871,18 @@
 "since2010": 17,
 "val": 577900,
 "yb": 1992
+},
+"fort-dodge|IA": {
+"geo": "1928515",
+"hu": 11475,
+"own": 64,
+"place": "Fort Dodge city",
+"pre1940": 32,
+"pre1980": 78,
+"pre2000": 89,
+"since2010": 6,
+"val": 144100,
+"yb": 1957
 },
 "fort-lauderdale|FL": {
 "geo": "1224000",
@@ -5934,6 +7944,30 @@
 "val": 178100,
 "yb": 1977
 },
+"fort-walton-beach|FL": {
+"geo": "1224475",
+"hu": 9901,
+"own": 62,
+"place": "Fort Walton Beach city",
+"pre1940": 1,
+"pre1980": 65,
+"pre2000": 85,
+"since2010": 7,
+"val": 321800,
+"yb": 1972
+},
+"fort-washington|MD": {
+"geo": "2429525",
+"hu": 8897,
+"own": 91,
+"place": "Fort Washington CDP",
+"pre1940": 0,
+"pre1980": 54,
+"pre2000": 83,
+"since2010": 4,
+"val": 480100,
+"yb": 1979
+},
 "fort-wayne|IN": {
 "geo": "1825000",
 "hu": 118657,
@@ -5958,6 +7992,18 @@
 "val": 303000,
 "yb": 1994
 },
+"fortuna-foothills|AZ": {
+"geo": "0425030",
+"hu": 19942,
+"own": 84,
+"place": "Fortuna Foothills CDP",
+"pre1940": 0,
+"pre1980": 9,
+"pre2000": 54,
+"since2010": 16,
+"val": 199200,
+"yb": 1998
+},
 "foster-city|CA": {
 "geo": "0625338",
 "hu": 13617,
@@ -5969,6 +8015,18 @@
 "since2010": 9,
 "val": 1838200,
 "yb": 1976
+},
+"fountain-hills|AZ": {
+"geo": "0425300",
+"hu": 13177,
+"own": 84,
+"place": "Fountain Hills town",
+"pre1940": 0,
+"pre1980": 12,
+"pre2000": 71,
+"since2010": 8,
+"val": 622900,
+"yb": 1994
 },
 "fountain-valley|CA": {
 "geo": "0625380",
@@ -6006,6 +8064,18 @@
 "val": 398000,
 "yb": 2000
 },
+"four-corners|FL": {
+"geo": "1224581",
+"hu": 37575,
+"own": 52,
+"place": "Four Corners CDP",
+"pre1940": 1,
+"pre1980": 4,
+"pre2000": 36,
+"since2010": 34,
+"val": 351800,
+"yb": 2005
+},
 "framingham|MA": {
 "geo": "2524960",
 "hu": 27918,
@@ -6041,6 +8111,18 @@
 "since2010": 3,
 "val": 657000,
 "yb": 1954
+},
+"franklin|IN": {
+"geo": "1825450",
+"hu": 10275,
+"own": 66,
+"place": "Franklin city",
+"pre1940": 11,
+"pre1980": 35,
+"pre2000": 64,
+"since2010": 12,
+"val": 231500,
+"yb": 1994
 },
 "franklin|TN": {
 "geo": "4727740",
@@ -6090,6 +8172,18 @@
 "val": 401500,
 "yb": 1991
 },
+"freeport|IL": {
+"geo": "1727884",
+"hu": 12056,
+"own": 59,
+"place": "Freeport city",
+"pre1940": 34,
+"pre1980": 79,
+"pre2000": 94,
+"since2010": 3,
+"val": 92100,
+"yb": 1957
+},
 "freeport|NY": {
 "geo": "3627485",
 "hu": 14793,
@@ -6113,6 +8207,18 @@
 "since2010": 9,
 "val": 1403800,
 "yb": 1979
+},
+"fremont|NE": {
+"geo": "3117670",
+"hu": 11797,
+"own": 62,
+"place": "Fremont city",
+"pre1940": 20,
+"pre1980": 69,
+"pre2000": 82,
+"since2010": 8,
+"val": 214700,
+"yb": 1966
 },
 "fresno|CA": {
 "geo": "0627000",
@@ -6185,6 +8291,18 @@
 "since2010": 4,
 "val": 902600,
 "yb": 1969
+},
+"fuquay-varina|NC": {
+"geo": "3725300",
+"hu": 15187,
+"own": 74,
+"place": "Fuquay-Varina town",
+"pre1940": 1,
+"pre1980": 7,
+"pre2000": 22,
+"since2010": 54,
+"val": 451500,
+"yb": 2011
 },
 "gadsden|AL": {
 "geo": "0128696",
@@ -6270,6 +8388,30 @@
 "val": 372000,
 "yb": 2004
 },
+"gallup|NM": {
+"geo": "3528460",
+"hu": 7462,
+"own": 52,
+"place": "Gallup city",
+"pre1940": 4,
+"pre1980": 57,
+"pre2000": 81,
+"since2010": 5,
+"val": 165200,
+"yb": 1977
+},
+"galt|CA": {
+"geo": "0628112",
+"hu": 8706,
+"own": 77,
+"place": "Galt city",
+"pre1940": 1,
+"pre1980": 22,
+"pre2000": 73,
+"since2010": 7,
+"val": 487500,
+"yb": 1994
+},
 "galveston|TX": {
 "geo": "4828068",
 "hu": 35776,
@@ -6306,6 +8448,18 @@
 "val": 168800,
 "yb": 1956
 },
+"garden-city|NY": {
+"geo": "3628178",
+"hu": 8051,
+"own": 94,
+"place": "Garden City village",
+"pre1940": 36,
+"pre1980": 94,
+"pre2000": 97,
+"since2010": 2,
+"val": 1075900,
+"yb": 1951
+},
 "garden-grove|CA": {
 "geo": "0629000",
 "hu": 50960,
@@ -6329,6 +8483,30 @@
 "since2010": 5,
 "val": 700600,
 "yb": 1964
+},
+"gardner|KS": {
+"geo": "2025425",
+"hu": 8472,
+"own": 68,
+"place": "Gardner city",
+"pre1940": 2,
+"pre1980": 15,
+"pre2000": 39,
+"since2010": 19,
+"val": 306200,
+"yb": 2003
+},
+"gardner|MA": {
+"geo": "2525485",
+"hu": 9488,
+"own": 59,
+"place": "Gardner city",
+"pre1940": 41,
+"pre1980": 72,
+"pre2000": 92,
+"since2010": 4,
+"val": 301600,
+"yb": 1954
 },
 "garfield-heights|OH": {
 "geo": "3929428",
@@ -6401,6 +8579,18 @@
 "since2010": 13,
 "val": 277600,
 "yb": 1978
+},
+"geneva|IL": {
+"geo": "1728872",
+"hu": 8704,
+"own": 85,
+"place": "Geneva city",
+"pre1940": 10,
+"pre1980": 37,
+"pre2000": 77,
+"since2010": 6,
+"val": 441400,
+"yb": 1987
 },
 "georgetown|KY": {
 "geo": "2130700",
@@ -6618,6 +8808,42 @@
 "val": 600600,
 "yb": 1946
 },
+"golden-gate|FL": {
+"geo": "1226300",
+"hu": 8530,
+"own": 55,
+"place": "Golden Gate CDP",
+"pre1940": 0,
+"pre1980": 24,
+"pre2000": 83,
+"since2010": 2,
+"val": 409700,
+"yb": 1987
+},
+"golden-valley|MN": {
+"geo": "2724308",
+"hu": 10367,
+"own": 71,
+"place": "Golden Valley city",
+"pre1940": 3,
+"pre1980": 70,
+"pre2000": 81,
+"since2010": 11,
+"val": 431400,
+"yb": 1966
+},
+"golden|CO": {
+"geo": "0830835",
+"hu": 8175,
+"own": 57,
+"place": "Golden city",
+"pre1940": 7,
+"pre1980": 43,
+"pre2000": 70,
+"since2010": 13,
+"val": 837700,
+"yb": 1989
+},
 "goldsboro|NC": {
 "geo": "3726880",
 "hu": 17294,
@@ -6678,6 +8904,18 @@
 "val": 184900,
 "yb": 1980
 },
+"graham|WA": {
+"geo": "5327785",
+"hu": 11541,
+"own": 82,
+"place": "Graham CDP",
+"pre1940": 1,
+"pre1980": 15,
+"pre2000": 53,
+"since2010": 23,
+"val": 516700,
+"yb": 1999
+},
 "grand-forks|ND": {
 "geo": "3832060",
 "hu": 28129,
@@ -6700,6 +8938,19 @@
 "pre2000": 81,
 "since2010": 10,
 "val": 218600,
+"yb": 1975
+},
+"grand-island|NY": {
+"geo": "3602929828",
+"hu": 8910,
+"kind": "county subdivision",
+"own": 82,
+"place": "Grand Island town",
+"pre1940": 4,
+"pre1980": 58,
+"pre2000": 81,
+"since2010": 13,
+"val": 327000,
 "yb": 1975
 },
 "grand-junction|CO": {
@@ -6738,6 +8989,30 @@
 "val": 244500,
 "yb": 1953
 },
+"grandview|MO": {
+"geo": "2928324",
+"hu": 12312,
+"own": 49,
+"place": "Grandview city",
+"pre1940": 2,
+"pre1980": 68,
+"pre2000": 84,
+"since2010": 9,
+"val": 188500,
+"yb": 1973
+},
+"granite-bay|CA": {
+"geo": "0630693",
+"hu": 8003,
+"own": 90,
+"place": "Granite Bay CDP",
+"pre1940": 0,
+"pre1980": 39,
+"pre2000": 80,
+"since2010": 7,
+"val": 1135900,
+"yb": 1987
+},
 "granite-city|IL": {
 "geo": "1730926",
 "hu": 12854,
@@ -6773,6 +9048,18 @@
 "since2010": 18,
 "val": 493100,
 "yb": 1993
+},
+"grayslake|IL": {
+"geo": "1731121",
+"hu": 8485,
+"own": 78,
+"place": "Grayslake village",
+"pre1940": 4,
+"pre1980": 24,
+"pre2000": 75,
+"since2010": 5,
+"val": 309500,
+"yb": 1994
 },
 "great-falls|MT": {
 "geo": "3032800",
@@ -6810,6 +9097,18 @@
 "val": 207200,
 "yb": 1971
 },
+"green-valley|AZ": {
+"geo": "0429710",
+"hu": 16603,
+"own": 86,
+"place": "Green Valley CDP",
+"pre1940": 0,
+"pre1980": 41,
+"pre2000": 76,
+"since2010": 7,
+"val": 293500,
+"yb": 1985
+},
 "greenacres-city|FL": {
 "geo": "1227322",
 "hu": 17482,
@@ -6821,6 +9120,18 @@
 "since2010": 4,
 "val": 291000,
 "yb": 1987
+},
+"greenbelt|MD": {
+"geo": "2434775",
+"hu": 10940,
+"own": 47,
+"place": "Greenbelt city",
+"pre1940": 9,
+"pre1980": 62,
+"pre2000": 86,
+"since2010": 9,
+"val": 255400,
+"yb": 1974
 },
 "greenburgh|NY": {
 "geo": "3611930367",
@@ -6834,6 +9145,18 @@
 "since2010": 5,
 "val": 697100,
 "yb": 1959
+},
+"greenfield|IN": {
+"geo": "1829520",
+"hu": 10744,
+"own": 65,
+"place": "Greenfield city",
+"pre1940": 9,
+"pre1980": 37,
+"pre2000": 58,
+"since2010": 20,
+"val": 216400,
+"yb": 1995
 },
 "greenfield|WI": {
 "geo": "5531175",
@@ -6907,6 +9230,30 @@
 "val": 276100,
 "yb": 1996
 },
+"greenwood|SC": {
+"geo": "4530895",
+"hu": 9924,
+"own": 43,
+"place": "Greenwood city",
+"pre1940": 15,
+"pre1980": 67,
+"pre2000": 88,
+"since2010": 5,
+"val": 136300,
+"yb": 1968
+},
+"green|OH": {
+"geo": "3931860",
+"hu": 11578,
+"own": 75,
+"place": "Green city",
+"pre1940": 3,
+"pre1980": 47,
+"pre2000": 73,
+"since2010": 14,
+"val": 280200,
+"yb": 1983
+},
 "greer|SC": {
 "geo": "4530985",
 "hu": 17551,
@@ -6931,6 +9278,18 @@
 "val": 458700,
 "yb": 1981
 },
+"griffin|GA": {
+"geo": "1335324",
+"hu": 10316,
+"own": 38,
+"place": "Griffin city",
+"pre1940": 7,
+"pre1980": 55,
+"pre2000": 78,
+"since2010": 11,
+"val": 220900,
+"yb": 1976
+},
 "grove-city|OH": {
 "geo": "3932592",
 "hu": 18486,
@@ -6942,6 +9301,18 @@
 "since2010": 19,
 "val": 310400,
 "yb": 1995
+},
+"guilford|CT": {
+"geo": "0935020",
+"hu": 1345,
+"own": 58,
+"place": "Guilford Center CDP",
+"pre1940": 32,
+"pre1980": 71,
+"pre2000": 89,
+"since2010": 10,
+"val": 582400,
+"yb": 1963
 },
 "gulfport|MS": {
 "geo": "2829700",
@@ -7002,6 +9373,18 @@
 "since2010": 5,
 "val": 224500,
 "yb": 1962
+},
+"haines-city|FL": {
+"geo": "1228400",
+"hu": 13711,
+"own": 71,
+"place": "Haines City city",
+"pre1940": 4,
+"pre1980": 21,
+"pre2000": 42,
+"since2010": 33,
+"val": 288900,
+"yb": 2003
 },
 "hallandale-beach|FL": {
 "geo": "1228452",
@@ -7064,6 +9447,18 @@
 "val": 159900,
 "yb": 1952
 },
+"hammond|LA": {
+"geo": "2232755",
+"hu": 9855,
+"own": 46,
+"place": "Hammond city",
+"pre1940": 3,
+"pre1980": 43,
+"pre2000": 71,
+"since2010": 15,
+"val": 221400,
+"yb": 1984
+},
 "hampton|VA": {
 "geo": "5135000",
 "hu": 62588,
@@ -7075,6 +9470,18 @@
 "since2010": 9,
 "val": 245700,
 "yb": 1974
+},
+"hamtramck|MI": {
+"geo": "2636280",
+"hu": 8371,
+"own": 58,
+"place": "Hamtramck city",
+"pre1940": 63,
+"pre1980": 93,
+"pre2000": 96,
+"since2010": 1,
+"val": 131000,
+"yb": 1938
 },
 "hanford|CA": {
 "geo": "0631960",
@@ -7172,6 +9579,54 @@
 "val": 228600,
 "yb": 1951
 },
+"harvey|IL": {
+"geo": "1733383",
+"hu": 9857,
+"own": 58,
+"place": "Harvey city",
+"pre1940": 24,
+"pre1980": 83,
+"pre2000": 94,
+"since2010": 0,
+"val": 88100,
+"yb": 1960
+},
+"harvey|LA": {
+"geo": "2233245",
+"hu": 9253,
+"own": 53,
+"place": "Harvey CDP",
+"pre1940": 2,
+"pre1980": 62,
+"pre2000": 87,
+"since2010": 5,
+"val": 200100,
+"yb": 1975
+},
+"hastings|MN": {
+"geo": "2727530",
+"hu": 9302,
+"own": 76,
+"place": "Hastings city",
+"pre1940": 9,
+"pre1980": 44,
+"pre2000": 69,
+"since2010": 7,
+"val": 322400,
+"yb": 1984
+},
+"hastings|NE": {
+"geo": "3121415",
+"hu": 11408,
+"own": 65,
+"place": "Hastings city",
+"pre1940": 23,
+"pre1980": 70,
+"pre2000": 85,
+"since2010": 8,
+"val": 184700,
+"yb": 1964
+},
 "hattiesburg|MS": {
 "geo": "2831020",
 "hu": 23300,
@@ -7183,6 +9638,30 @@
 "since2010": 15,
 "val": 165900,
 "yb": 1981
+},
+"hauppauge|NY": {
+"geo": "3632732",
+"hu": 7269,
+"own": 85,
+"place": "Hauppauge CDP",
+"pre1940": 1,
+"pre1980": 75,
+"pre2000": 92,
+"since2010": 3,
+"val": 652900,
+"yb": 1969
+},
+"havelock|NC": {
+"geo": "3730120",
+"hu": 6631,
+"own": 41,
+"place": "Havelock city",
+"pre1940": 1,
+"pre1980": 34,
+"pre2000": 70,
+"since2010": 9,
+"val": 207700,
+"yb": 1987
 },
 "haverhill|MA": {
 "geo": "2529405",
@@ -7208,6 +9687,18 @@
 "val": 863400,
 "yb": 1970
 },
+"hays|KS": {
+"geo": "2031100",
+"hu": 9702,
+"own": 58,
+"place": "Hays city",
+"pre1940": 10,
+"pre1980": 65,
+"pre2000": 84,
+"since2010": 7,
+"val": 225500,
+"yb": 1973
+},
 "hayward|CA": {
 "geo": "0633000",
 "hu": 52243,
@@ -7219,6 +9710,30 @@
 "since2010": 8,
 "val": 854400,
 "yb": 1972
+},
+"hazelwood|MO": {
+"geo": "2931276",
+"hu": 12379,
+"own": 59,
+"place": "Hazelwood city",
+"pre1940": 1,
+"pre1980": 66,
+"pre2000": 91,
+"since2010": 1,
+"val": 167400,
+"yb": 1970
+},
+"hazleton|PA": {
+"geo": "4233408",
+"hu": 12567,
+"own": 51,
+"place": "Hazleton city",
+"pre1940": 32,
+"pre1980": 86,
+"pre2000": 96,
+"since2010": 2,
+"val": 151600,
+"yb": 1952
 },
 "helena|MT": {
 "geo": "3035600",
@@ -7292,6 +9807,30 @@
 "val": 484900,
 "yb": 2001
 },
+"hercules|CA": {
+"geo": "0633308",
+"hu": 9581,
+"own": 79,
+"place": "Hercules city",
+"pre1940": 0,
+"pre1980": 16,
+"pre2000": 73,
+"since2010": 7,
+"val": 769400,
+"yb": 1988
+},
+"herndon|VA": {
+"geo": "5136648",
+"hu": 8076,
+"own": 62,
+"place": "Herndon town",
+"pre1940": 2,
+"pre1980": 43,
+"pre2000": 84,
+"since2010": 6,
+"val": 599100,
+"yb": 1983
+},
 "herriman|UT": {
 "geo": "4934970",
 "hu": 17965,
@@ -7315,6 +9854,18 @@
 "since2010": 7,
 "val": 409000,
 "yb": 1988
+},
+"hialeah-gardens|FL": {
+"geo": "1230025",
+"hu": 7635,
+"own": 61,
+"place": "Hialeah Gardens city",
+"pre1940": 0,
+"pre1980": 21,
+"pre2000": 82,
+"since2010": 5,
+"val": 342000,
+"yb": 1992
 },
 "hialeah|FL": {
 "geo": "1230000",
@@ -7400,6 +9951,18 @@
 "val": 485600,
 "yb": 1983
 },
+"highland|IN": {
+"geo": "1833466",
+"hu": 10879,
+"own": 78,
+"place": "Highland town",
+"pre1940": 5,
+"pre1980": 73,
+"pre2000": 88,
+"since2010": 2,
+"val": 233300,
+"yb": 1967
+},
 "hilliard|OH": {
 "geo": "3935476",
 "hu": 14931,
@@ -7423,6 +9986,19 @@
 "since2010": 19,
 "val": 521100,
 "yb": 1997
+},
+"hillside|NJ": {
+"geo": "3403931980",
+"hu": 7457,
+"kind": "county subdivision",
+"own": 67,
+"place": "Hillside township",
+"pre1940": 30,
+"pre1980": 91,
+"pre2000": 97,
+"since2010": 2,
+"val": 397400,
+"yb": 1950
 },
 "hilo|HI": {
 "geo": "1514650",
@@ -7520,6 +10096,18 @@
 "val": 536200,
 "yb": 1975
 },
+"holiday|FL": {
+"geo": "1231075",
+"hu": 13240,
+"own": 66,
+"place": "Holiday CDP",
+"pre1940": 0,
+"pre1980": 64,
+"pre2000": 95,
+"since2010": 3,
+"val": 170100,
+"yb": 1977
+},
 "holland|MI": {
 "geo": "2638640",
 "hu": 13998,
@@ -7568,6 +10156,18 @@
 "val": 410600,
 "yb": 1969
 },
+"holt|MI": {
+"geo": "2638780",
+"hu": 11354,
+"own": 65,
+"place": "Holt CDP",
+"pre1940": 4,
+"pre1980": 42,
+"pre2000": 66,
+"since2010": 12,
+"val": 226400,
+"yb": 1989
+},
 "holyoke|MA": {
 "geo": "2530840",
 "hu": 17057,
@@ -7580,6 +10180,18 @@
 "val": 274100,
 "yb": 1950
 },
+"homer-glen|IL": {
+"geo": "1735835",
+"hu": 8403,
+"own": 95,
+"place": "Homer Glen village",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 79,
+"since2010": 7,
+"val": 418800,
+"yb": 1989
+},
 "homestead|FL": {
 "geo": "1232275",
 "hu": 27474,
@@ -7591,6 +10203,18 @@
 "since2010": 17,
 "val": 380000,
 "yb": 2001
+},
+"homewood|AL": {
+"geo": "0135800",
+"hu": 10882,
+"own": 62,
+"place": "Homewood city",
+"pre1940": 12,
+"pre1980": 70,
+"pre2000": 85,
+"since2010": 8,
+"val": 558500,
+"yb": 1967
 },
 "honolulu|HI": {
 "geo": "1571550",
@@ -7615,6 +10239,18 @@
 "since2010": 14,
 "val": 412200,
 "yb": 1994
+},
+"hopewell|VA": {
+"geo": "5138424",
+"hu": 10448,
+"own": 58,
+"place": "Hopewell city",
+"pre1940": 14,
+"pre1980": 69,
+"pre2000": 86,
+"since2010": 7,
+"val": 181600,
+"yb": 1972
 },
 "hopkinsville|KY": {
 "geo": "2137918",
@@ -7688,6 +10324,18 @@
 "val": 177300,
 "yb": 1976
 },
+"hudson|OH": {
+"geo": "3936651",
+"hu": 8359,
+"own": 88,
+"place": "Hudson city",
+"pre1940": 8,
+"pre1980": 44,
+"pre2000": 88,
+"since2010": 8,
+"val": 466500,
+"yb": 1983
+},
 "huntersville|NC": {
 "geo": "3733120",
 "hu": 25913,
@@ -7748,6 +10396,18 @@
 "val": 127200,
 "yb": 1955
 },
+"huntley|IL": {
+"geo": "1736750",
+"hu": 12474,
+"own": 89,
+"place": "Huntley village",
+"pre1940": 2,
+"pre1980": 6,
+"pre2000": 24,
+"since2010": 13,
+"val": 334300,
+"yb": 2004
+},
 "huntsville|AL": {
 "geo": "0137000",
 "hu": 104388,
@@ -7796,6 +10456,18 @@
 "val": 125000,
 "yb": 1960
 },
+"hutto|TX": {
+"geo": "4835624",
+"hu": 12151,
+"own": 80,
+"place": "Hutto city",
+"pre1940": 2,
+"pre1980": 3,
+"pre2000": 6,
+"since2010": 51,
+"val": 365700,
+"yb": 2010
+},
 "idaho-falls|ID": {
 "geo": "1639700",
 "hu": 26531,
@@ -7807,6 +10479,30 @@
 "since2010": 11,
 "val": 335500,
 "yb": 1977
+},
+"ilchester|MD": {
+"geo": "2441475",
+"hu": 10257,
+"own": 76,
+"place": "Ilchester CDP",
+"pre1940": 1,
+"pre1980": 7,
+"pre2000": 67,
+"since2010": 16,
+"val": 532400,
+"yb": 1995
+},
+"immokalee|FL": {
+"geo": "1233250",
+"hu": 7336,
+"own": 40,
+"place": "Immokalee CDP",
+"pre1940": 0,
+"pre1980": 24,
+"pre2000": 67,
+"since2010": 9,
+"val": 210600,
+"yb": 1993
 },
 "imperial-beach|CA": {
 "geo": "0636294",
@@ -7891,6 +10587,18 @@
 "since2010": 3,
 "val": 792800,
 "yb": 1960
+},
+"inkster|MI": {
+"geo": "2640680",
+"hu": 11517,
+"own": 47,
+"place": "Inkster city",
+"pre1940": 6,
+"pre1980": 87,
+"pre2000": 94,
+"since2010": 0,
+"val": 80400,
+"yb": 1957
 },
 "inver-grove-heights|MN": {
 "geo": "2731076",
@@ -7977,6 +10685,18 @@
 "val": 315600,
 "yb": 1986
 },
+"isla-vista|CA": {
+"geo": "0636868",
+"hu": 5323,
+"own": 1,
+"place": "Isla Vista CDP",
+"pre1940": 1,
+"pre1980": 61,
+"pre2000": 87,
+"since2010": 8,
+"val": 1218800,
+"yb": 1975
+},
 "issaquah|WA": {
 "geo": "5333805",
 "hu": 17542,
@@ -8000,6 +10720,18 @@
 "since2010": 11,
 "val": 342700,
 "yb": 1956
+},
+"jacksonville-beach|FL": {
+"geo": "1235050",
+"hu": 13008,
+"own": 69,
+"place": "Jacksonville Beach city",
+"pre1940": 3,
+"pre1980": 45,
+"pre2000": 73,
+"since2010": 12,
+"val": 575800,
+"yb": 1983
 },
 "jacksonville|AR": {
 "geo": "0534750",
@@ -8133,6 +10865,18 @@
 "val": 216800,
 "yb": 1982
 },
+"jenks|OK": {
+"geo": "4037800",
+"hu": 9632,
+"own": 78,
+"place": "Jenks city",
+"pre1940": 1,
+"pre1980": 16,
+"pre2000": 33,
+"since2010": 40,
+"val": 327100,
+"yb": 2006
+},
 "jersey-city|NJ": {
 "geo": "3436000",
 "hu": 135231,
@@ -8168,6 +10912,18 @@
 "since2010": 13,
 "val": 268200,
 "yb": 1983
+},
+"johnston|IA": {
+"geo": "1939765",
+"hu": 9720,
+"own": 71,
+"place": "Johnston city",
+"pre1940": 1,
+"pre1980": 7,
+"pre2000": 37,
+"since2010": 30,
+"val": 369100,
+"yb": 2004
 },
 "johnston|RI": {
 "geo": "4400737720",
@@ -8218,6 +10974,18 @@
 "val": 168300,
 "yb": 1985
 },
+"junction-city|KS": {
+"geo": "2035750",
+"hu": 10846,
+"own": 50,
+"place": "Junction City city",
+"pre1940": 13,
+"pre1980": 49,
+"pre2000": 68,
+"since2010": 13,
+"val": 171500,
+"yb": 1981
+},
 "juneau|AK": {
 "geo": "0236400",
 "hu": 14249,
@@ -8242,6 +11010,30 @@
 "val": 608600,
 "yb": 1989
 },
+"jurupa-valley|CA": {
+"geo": "0637692",
+"hu": 29248,
+"own": 70,
+"place": "Jurupa Valley city",
+"pre1940": 3,
+"pre1980": 51,
+"pre2000": 80,
+"since2010": 11,
+"val": 574600,
+"yb": 1979
+},
+"kahului|HI": {
+"geo": "1522700",
+"hu": 8879,
+"own": 65,
+"place": "Kahului CDP",
+"pre1940": 1,
+"pre1980": 54,
+"pre2000": 75,
+"since2010": 7,
+"val": 862600,
+"yb": 1978
+},
 "kailua|HI": {
 "geo": "1523150",
 "hu": 14754,
@@ -8265,6 +11057,18 @@
 "since2010": 6,
 "val": 179000,
 "yb": 1959
+},
+"kalispell|MT": {
+"geo": "3040075",
+"hu": 12267,
+"own": 55,
+"place": "Kalispell city",
+"pre1940": 13,
+"pre1980": 45,
+"pre2000": 66,
+"since2010": 16,
+"val": 428000,
+"yb": 1985
 },
 "kaneohe|HI": {
 "geo": "1528250",
@@ -8374,6 +11178,18 @@
 "val": 459400,
 "yb": 1951
 },
+"keene|NH": {
+"geo": "3339300",
+"hu": 10540,
+"own": 55,
+"place": "Keene city",
+"pre1940": 34,
+"pre1980": 72,
+"pre2000": 90,
+"since2010": 5,
+"val": 252500,
+"yb": 1961
+},
 "keizer|OR": {
 "geo": "4138500",
 "hu": 15171,
@@ -8421,6 +11237,18 @@
 "since2010": 4,
 "val": 567900,
 "yb": 1978
+},
+"kenmore|WA": {
+"geo": "5335170",
+"hu": 9761,
+"own": 69,
+"place": "Kenmore city",
+"pre1940": 2,
+"pre1980": 40,
+"pre2000": 74,
+"since2010": 14,
+"val": 920800,
+"yb": 1985
 },
 "kenner|LA": {
 "geo": "2239475",
@@ -8506,6 +11334,30 @@
 "val": 587800,
 "yb": 1985
 },
+"kernersville|NC": {
+"geo": "3735600",
+"hu": 13134,
+"own": 60,
+"place": "Kernersville town",
+"pre1940": 3,
+"pre1980": 26,
+"pre2000": 59,
+"since2010": 20,
+"val": 290700,
+"yb": 1995
+},
+"kerrville|TX": {
+"geo": "4839040",
+"hu": 11650,
+"own": 59,
+"place": "Kerrville city",
+"pre1940": 3,
+"pre1980": 44,
+"pre2000": 73,
+"since2010": 13,
+"val": 303400,
+"yb": 1983
+},
 "kettering|OH": {
 "geo": "3940040",
 "hu": 27191,
@@ -8517,6 +11369,42 @@
 "since2010": 1,
 "val": 208500,
 "yb": 1961
+},
+"key-west|FL": {
+"geo": "1236550",
+"hu": 14574,
+"own": 49,
+"place": "Key West city",
+"pre1940": 20,
+"pre1980": 65,
+"pre2000": 88,
+"since2010": 4,
+"val": 852400,
+"yb": 1968
+},
+"keystone|FL": {
+"geo": "1236462",
+"hu": 9697,
+"own": 92,
+"place": "Keystone CDP",
+"pre1940": 1,
+"pre1980": 10,
+"pre2000": 53,
+"since2010": 9,
+"val": 653500,
+"yb": 1999
+},
+"kihei|HI": {
+"geo": "1536500",
+"hu": 12155,
+"own": 59,
+"place": "Kihei CDP",
+"pre1940": 0,
+"pre1980": 31,
+"pre2000": 75,
+"since2010": 9,
+"val": 919900,
+"yb": 1988
 },
 "killeen|TX": {
 "geo": "4839148",
@@ -8554,6 +11442,42 @@
 "val": 234100,
 "yb": 1975
 },
+"kingston|NY": {
+"geo": "3639727",
+"hu": 11221,
+"own": 48,
+"place": "Kingston city",
+"pre1940": 57,
+"pre1980": 90,
+"pre2000": 95,
+"since2010": 1,
+"val": 315500,
+"yb": 1938
+},
+"kingsville|TX": {
+"geo": "4839352",
+"hu": 11322,
+"own": 44,
+"place": "Kingsville city",
+"pre1940": 6,
+"pre1980": 63,
+"pre2000": 80,
+"since2010": 12,
+"val": 149400,
+"yb": 1973
+},
+"kinston|NC": {
+"geo": "3735920",
+"hu": 10599,
+"own": 43,
+"place": "Kinston city",
+"pre1940": 12,
+"pre1980": 75,
+"pre2000": 94,
+"since2010": 4,
+"val": 119300,
+"yb": 1966
+},
 "kirkland|WA": {
 "geo": "5335940",
 "hu": 41096,
@@ -8590,6 +11514,18 @@
 "val": 304400,
 "yb": 1992
 },
+"klamath-falls|OR": {
+"geo": "4139700",
+"hu": 10037,
+"own": 49,
+"place": "Klamath Falls city",
+"pre1940": 29,
+"pre1980": 70,
+"pre2000": 86,
+"since2010": 4,
+"val": 287000,
+"yb": 1965
+},
 "knoxville|TN": {
 "geo": "4740000",
 "hu": 96441,
@@ -8625,6 +11561,18 @@
 "since2010": 50,
 "val": 334600,
 "yb": 2010
+},
+"la-ca-ada-flintridge|CA": {
+"geo": "0639003",
+"hu": 7053,
+"own": 87,
+"place": "La Ca\u00c3\u00b1ada Flintridge city",
+"pre1940": 10,
+"pre1980": 81,
+"pre2000": 91,
+"since2010": 4,
+"val": 2000001,
+"yb": 1957
 },
 "la-crosse|WI": {
 "geo": "5540775",
@@ -8746,6 +11694,30 @@
 "val": 457100,
 "yb": 1996
 },
+"ladera-ranch|CA": {
+"geo": "0639114",
+"hu": 7716,
+"own": 74,
+"place": "Ladera Ranch CDP",
+"pre1940": 0,
+"pre1980": 3,
+"pre2000": 10,
+"since2010": 7,
+"val": 1151000,
+"yb": 2005
+},
+"lafayette|CA": {
+"geo": "0639122",
+"hu": 9998,
+"own": 77,
+"place": "Lafayette city",
+"pre1940": 4,
+"pre1980": 79,
+"pre2000": 90,
+"since2010": 7,
+"val": 2000001,
+"yb": 1960
+},
 "lafayette|CO": {
 "geo": "0841835",
 "hu": 12939,
@@ -8793,6 +11765,18 @@
 "since2010": 10,
 "val": 216300,
 "yb": 1982
+},
+"laguna-beach|CA": {
+"geo": "0639178",
+"hu": 13598,
+"own": 66,
+"place": "Laguna Beach city",
+"pre1940": 16,
+"pre1980": 76,
+"pre2000": 91,
+"since2010": 4,
+"val": 2000001,
+"yb": 1964
 },
 "laguna-hills|CA": {
 "geo": "0639220",
@@ -8914,6 +11898,18 @@
 "val": 471200,
 "yb": 1986
 },
+"lake-ronkonkoma|NY": {
+"geo": "3640838",
+"hu": 7104,
+"own": 70,
+"place": "Lake Ronkonkoma CDP",
+"pre1940": 7,
+"pre1980": 75,
+"pre2000": 86,
+"since2010": 9,
+"val": 525000,
+"yb": 1970
+},
 "lake-stevens|WA": {
 "geo": "5337900",
 "hu": 14272,
@@ -8949,6 +11945,18 @@
 "since2010": 12,
 "val": 249400,
 "yb": 1983
+},
+"lakeside|CA": {
+"geo": "0639766",
+"hu": 7672,
+"own": 69,
+"place": "Lakeside CDP",
+"pre1940": 2,
+"pre1980": 46,
+"pre2000": 86,
+"since2010": 6,
+"val": 634400,
+"yb": 1981
 },
 "lakeville|MN": {
 "geo": "2735180",
@@ -9082,6 +12090,18 @@
 "val": 377400,
 "yb": 1999
 },
+"landover|MD": {
+"geo": "2445325",
+"hu": 9520,
+"own": 46,
+"place": "Landover CDP",
+"pre1940": 3,
+"pre1980": 66,
+"pre2000": 84,
+"since2010": 5,
+"val": 313900,
+"yb": 1968
+},
 "lansing|IL": {
 "geo": "1742028",
 "hu": 12007,
@@ -9178,6 +12198,30 @@
 "val": 427900,
 "yb": 1994
 },
+"latham|NY": {
+"geo": "3641399",
+"hu": 6055,
+"own": 62,
+"place": "Latham CDP",
+"pre1940": 6,
+"pre1980": 58,
+"pre2000": 84,
+"since2010": 8,
+"val": 326900,
+"yb": 1976
+},
+"lathrop|CA": {
+"geo": "0640704",
+"hu": 9092,
+"own": 85,
+"place": "Lathrop city",
+"pre1940": 1,
+"pre1980": 10,
+"pre2000": 32,
+"since2010": 43,
+"val": 643600,
+"yb": 2007
+},
 "lauderdale-lakes|FL": {
 "geo": "1239525",
 "hu": 14878,
@@ -9201,6 +12245,18 @@
 "since2010": 1,
 "val": 272900,
 "yb": 1976
+},
+"laurel|MD": {
+"geo": "2445900",
+"hu": 13124,
+"own": 44,
+"place": "Laurel city",
+"pre1940": 6,
+"pre1980": 38,
+"pre2000": 71,
+"since2010": 15,
+"val": 385500,
+"yb": 1985
 },
 "lawndale|CA": {
 "geo": "0640886",
@@ -9298,6 +12354,18 @@
 "val": 360000,
 "yb": 2003
 },
+"lealman|FL": {
+"geo": "1239775",
+"hu": 10591,
+"own": 63,
+"place": "Lealman CDP",
+"pre1940": 2,
+"pre1980": 73,
+"pre2000": 88,
+"since2010": 7,
+"val": 196400,
+"yb": 1968
+},
 "leander|TX": {
 "geo": "4842016",
 "hu": 27000,
@@ -9334,6 +12402,30 @@
 "val": 658800,
 "yb": 1989
 },
+"lebanon|OH": {
+"geo": "3942364",
+"hu": 8647,
+"own": 61,
+"place": "Lebanon city",
+"pre1940": 8,
+"pre1980": 46,
+"pre2000": 71,
+"since2010": 9,
+"val": 290200,
+"yb": 1986
+},
+"lebanon|PA": {
+"geo": "4242168",
+"hu": 11685,
+"own": 47,
+"place": "Lebanon city",
+"pre1940": 40,
+"pre1980": 88,
+"pre2000": 95,
+"since2010": 3,
+"val": 156500,
+"yb": 1947
+},
 "lebanon|TN": {
 "geo": "4741520",
 "hu": 18262,
@@ -9357,6 +12449,18 @@
 "since2010": 16,
 "val": 340900,
 "yb": 1994
+},
+"leesburg|FL": {
+"geo": "1239875",
+"hu": 14883,
+"own": 63,
+"place": "Leesburg city",
+"pre1940": 7,
+"pre1980": 43,
+"pre2000": 68,
+"since2010": 13,
+"val": 228600,
+"yb": 1985
 },
 "leesburg|VA": {
 "geo": "5144984",
@@ -9394,6 +12498,18 @@
 "val": 612100,
 "yb": 2007
 },
+"leisure-city|FL": {
+"geo": "1239950",
+"hu": 8536,
+"own": 44,
+"place": "Leisure City CDP",
+"pre1940": 0,
+"pre1980": 49,
+"pre2000": 69,
+"since2010": 20,
+"val": 375100,
+"yb": 1981
+},
 "lemon-grove|CA": {
 "geo": "0641124",
 "hu": 9391,
@@ -9406,6 +12522,18 @@
 "val": 705400,
 "yb": 1969
 },
+"lemoore|CA": {
+"geo": "0641152",
+"hu": 9289,
+"own": 52,
+"place": "Lemoore city",
+"pre1940": 4,
+"pre1980": 37,
+"pre2000": 69,
+"since2010": 12,
+"val": 328300,
+"yb": 1991
+},
 "lenexa|KS": {
 "geo": "2039350",
 "hu": 25751,
@@ -9417,6 +12545,18 @@
 "since2010": 21,
 "val": 394900,
 "yb": 1992
+},
+"lennox|CA": {
+"geo": "0641180",
+"hu": 5704,
+"own": 27,
+"place": "Lennox CDP",
+"pre1940": 15,
+"pre1980": 85,
+"pre2000": 97,
+"since2010": 1,
+"val": 708000,
+"yb": 1958
 },
 "leominster|MA": {
 "geo": "2535075",
@@ -9526,6 +12666,42 @@
 "val": 1203100,
 "yb": 1965
 },
+"lexington|SC": {
+"geo": "4541335",
+"hu": 10348,
+"own": 69,
+"place": "Lexington town",
+"pre1940": 1,
+"pre1980": 9,
+"pre2000": 43,
+"since2010": 24,
+"val": 297700,
+"yb": 2002
+},
+"liberal|KS": {
+"geo": "2039825",
+"hu": 7444,
+"own": 59,
+"place": "Liberal city",
+"pre1940": 11,
+"pre1980": 60,
+"pre2000": 84,
+"since2010": 10,
+"val": 137100,
+"yb": 1973
+},
+"libertyville|IL": {
+"geo": "1743250",
+"hu": 7925,
+"own": 80,
+"place": "Libertyville village",
+"pre1940": 9,
+"pre1980": 61,
+"pre2000": 88,
+"since2010": 4,
+"val": 512000,
+"yb": 1976
+},
 "liberty|MO": {
 "geo": "2942032",
 "hu": 12085,
@@ -9562,6 +12738,18 @@
 "val": 131000,
 "yb": 1954
 },
+"lincolnia|VA": {
+"geo": "5145784",
+"hu": 8353,
+"own": 57,
+"place": "Lincolnia CDP",
+"pre1940": 1,
+"pre1980": 49,
+"pre2000": 81,
+"since2010": 7,
+"val": 647400,
+"yb": 1981
+},
 "lincoln|CA": {
 "geo": "0641474",
 "hu": 20779,
@@ -9586,6 +12774,19 @@
 "val": 264000,
 "yb": 1982
 },
+"lincoln|RI": {
+"geo": "4400741500",
+"hu": 9006,
+"kind": "county subdivision",
+"own": 72,
+"place": "Lincoln town",
+"pre1940": 21,
+"pre1980": 63,
+"pre2000": 83,
+"since2010": 8,
+"val": 450600,
+"yb": 1970
+},
 "lindenhurst|NY": {
 "geo": "3642554",
 "hu": 9117,
@@ -9609,6 +12810,30 @@
 "since2010": 5,
 "val": 419700,
 "yb": 1957
+},
+"lino-lakes|MN": {
+"geo": "2737322",
+"hu": 7791,
+"own": 92,
+"place": "Lino Lakes city",
+"pre1940": 1,
+"pre1980": 22,
+"pre2000": 68,
+"since2010": 14,
+"val": 407200,
+"yb": 1993
+},
+"lisle|IL": {
+"geo": "1743939",
+"hu": 10466,
+"own": 56,
+"place": "Lisle village",
+"pre1940": 3,
+"pre1980": 42,
+"pre2000": 83,
+"since2010": 10,
+"val": 406800,
+"yb": 1983
 },
 "little-elm|TX": {
 "geo": "4843012",
@@ -9683,6 +12908,42 @@
 "val": 281100,
 "yb": 1964
 },
+"lochearn|MD": {
+"geo": "2447450",
+"hu": 11002,
+"own": 65,
+"place": "Lochearn CDP",
+"pre1940": 6,
+"pre1980": 75,
+"pre2000": 92,
+"since2010": 3,
+"val": 286000,
+"yb": 1964
+},
+"lockport|IL": {
+"geo": "1744225",
+"hu": 10212,
+"own": 85,
+"place": "Lockport city",
+"pre1940": 12,
+"pre1980": 32,
+"pre2000": 54,
+"since2010": 9,
+"val": 316000,
+"yb": 1998
+},
+"lockport|NY": {
+"geo": "3643082",
+"hu": 10205,
+"own": 59,
+"place": "Lockport city",
+"pre1940": 49,
+"pre1980": 87,
+"pre2000": 97,
+"since2010": 1,
+"val": 139900,
+"yb": 1941
+},
 "lodi|CA": {
 "geo": "0642202",
 "hu": 24806,
@@ -9694,6 +12955,18 @@
 "since2010": 9,
 "val": 492500,
 "yb": 1976
+},
+"lodi|NJ": {
+"geo": "3441100",
+"hu": 10108,
+"own": 42,
+"place": "Lodi borough",
+"pre1940": 17,
+"pre1980": 83,
+"pre2000": 91,
+"since2010": 2,
+"val": 475000,
+"yb": 1958
 },
 "logan|UT": {
 "geo": "4945860",
@@ -9707,6 +12980,18 @@
 "val": 383600,
 "yb": 1984
 },
+"loma-linda|CA": {
+"geo": "0642370",
+"hu": 10181,
+"own": 38,
+"place": "Loma Linda city",
+"pre1940": 5,
+"pre1980": 42,
+"pre2000": 73,
+"since2010": 11,
+"val": 596900,
+"yb": 1984
+},
 "lombard|IL": {
 "geo": "1744407",
 "hu": 18467,
@@ -9718,6 +13003,18 @@
 "since2010": 8,
 "val": 335700,
 "yb": 1971
+},
+"lomita|CA": {
+"geo": "0642468",
+"hu": 7904,
+"own": 46,
+"place": "Lomita city",
+"pre1940": 10,
+"pre1980": 79,
+"pre2000": 92,
+"since2010": 4,
+"val": 831500,
+"yb": 1967
 },
 "lompoc|CA": {
 "geo": "0642524",
@@ -9863,6 +13160,18 @@
 "val": 2000001,
 "yb": 1972
 },
+"louisville|CO": {
+"geo": "0846355",
+"hu": 8497,
+"own": 72,
+"place": "Louisville city",
+"pre1940": 4,
+"pre1980": 20,
+"pre2000": 74,
+"since2010": 18,
+"val": 883900,
+"yb": 1991
+},
 "louisville|KY": {
 "geo": "21111",
 "hu": 359710,
@@ -9888,6 +13197,18 @@
 "val": 479000,
 "yb": 1993
 },
+"loves-park|IL": {
+"geo": "1745031",
+"hu": 10675,
+"own": 61,
+"place": "Loves Park city",
+"pre1940": 6,
+"pre1980": 42,
+"pre2000": 74,
+"since2010": 7,
+"val": 160400,
+"yb": 1986
+},
 "lowell|MA": {
 "geo": "2537000",
 "hu": 44850,
@@ -9912,6 +13233,19 @@
 "val": 212400,
 "yb": 1984
 },
+"ludlow|MA": {
+"geo": "2501337175",
+"hu": 9154,
+"kind": "county subdivision",
+"own": 78,
+"place": "Ludlow town",
+"pre1940": 19,
+"pre1980": 66,
+"pre2000": 88,
+"since2010": 6,
+"val": 335300,
+"yb": 1964
+},
 "lufkin|TX": {
 "geo": "4845072",
 "hu": 14555,
@@ -9924,6 +13258,18 @@
 "val": 179600,
 "yb": 1981
 },
+"lumberton|NC": {
+"geo": "3739700",
+"hu": 8322,
+"own": 44,
+"place": "Lumberton city",
+"pre1940": 6,
+"pre1980": 57,
+"pre2000": 84,
+"since2010": 8,
+"val": 152600,
+"yb": 1976
+},
 "lynchburg|VA": {
 "geo": "5147672",
 "hu": 34208,
@@ -9935,6 +13281,18 @@
 "since2010": 9,
 "val": 229800,
 "yb": 1971
+},
+"lynn-haven|FL": {
+"geo": "1241825",
+"hu": 8820,
+"own": 64,
+"place": "Lynn Haven city",
+"pre1940": 2,
+"pre1980": 19,
+"pre2000": 54,
+"since2010": 19,
+"val": 320000,
+"yb": 1998
 },
 "lynnwood|WA": {
 "geo": "5340840",
@@ -9984,6 +13342,18 @@
 "val": 313100,
 "yb": 1988
 },
+"machesney-park|IL": {
+"geo": "1745726",
+"hu": 9118,
+"own": 80,
+"place": "Machesney Park village",
+"pre1940": 3,
+"pre1980": 54,
+"pre2000": 82,
+"since2010": 4,
+"val": 173700,
+"yb": 1978
+},
 "macon|GA": {
 "geo": "1349008",
 "hu": 71962,
@@ -10020,6 +13390,18 @@
 "val": 398800,
 "yb": 2001
 },
+"madison|MS": {
+"geo": "2844520",
+"hu": 10214,
+"own": 94,
+"place": "Madison city",
+"pre1940": 2,
+"pre1980": 12,
+"pre2000": 61,
+"since2010": 14,
+"val": 352900,
+"yb": 1997
+},
 "madison|WI": {
 "geo": "5548000",
 "hu": 133530,
@@ -10043,6 +13425,19 @@
 "since2010": 14,
 "val": 376200,
 "yb": 1985
+},
+"mahwah|NJ": {
+"geo": "3400342750",
+"hu": 10319,
+"kind": "county subdivision",
+"own": 81,
+"place": "Mahwah township",
+"pre1940": 8,
+"pre1980": 38,
+"pre2000": 90,
+"since2010": 4,
+"val": 606000,
+"yb": 1984
 },
 "malden|MA": {
 "geo": "2537875",
@@ -10091,6 +13486,18 @@
 "since2010": 4,
 "val": 365600,
 "yb": 1966
+},
+"mandan|ND": {
+"geo": "3849900",
+"hu": 11491,
+"own": 69,
+"place": "Mandan city",
+"pre1940": 9,
+"pre1980": 49,
+"pre2000": 65,
+"since2010": 20,
+"val": 259800,
+"yb": 1981
 },
 "manhattan-beach|CA": {
 "geo": "0645400",
@@ -10153,6 +13560,18 @@
 "val": 261700,
 "yb": 1982
 },
+"mansfield|MA": {
+"geo": "2538230",
+"hu": 3341,
+"own": 63,
+"place": "Mansfield Center CDP",
+"pre1940": 33,
+"pre1980": 64,
+"pre2000": 82,
+"since2010": 7,
+"val": 480000,
+"yb": 1965
+},
 "mansfield|OH": {
 "geo": "3947138",
 "hu": 21807,
@@ -10201,6 +13620,30 @@
 "val": 418300,
 "yb": 1991
 },
+"maple-heights|OH": {
+"geo": "3947306",
+"hu": 9933,
+"own": 63,
+"place": "Maple Heights city",
+"pre1940": 10,
+"pre1980": 94,
+"pre2000": 99,
+"since2010": 0,
+"val": 97900,
+"yb": 1955
+},
+"maple-valley|WA": {
+"geo": "5343150",
+"hu": 9633,
+"own": 83,
+"place": "Maple Valley city",
+"pre1940": 0,
+"pre1980": 9,
+"pre2000": 47,
+"since2010": 19,
+"val": 724700,
+"yb": 2001
+},
 "maplewood|MN": {
 "geo": "2740382",
 "hu": 16108,
@@ -10212,6 +13655,19 @@
 "since2010": 6,
 "val": 323200,
 "yb": 1979
+},
+"maplewood|NJ": {
+"geo": "3401343800",
+"hu": 9051,
+"kind": "county subdivision",
+"own": 75,
+"place": "Maplewood township",
+"pre1940": 55,
+"pre1980": 83,
+"pre2000": 91,
+"since2010": 7,
+"val": 720700,
+"yb": 1938
 },
 "marana|AZ": {
 "geo": "0444270",
@@ -10260,6 +13716,18 @@
 "since2010": 10,
 "val": 448500,
 "yb": 1987
+},
+"marina|CA": {
+"geo": "0645778",
+"hu": 8161,
+"own": 43,
+"place": "Marina city",
+"pre1940": 1,
+"pre1980": 47,
+"pre2000": 80,
+"since2010": 12,
+"val": 818700,
+"yb": 1981
 },
 "marion|IA": {
 "geo": "1949485",
@@ -10322,6 +13790,18 @@
 "val": 701200,
 "yb": 1987
 },
+"marquette|MI": {
+"geo": "2651900",
+"hu": 9570,
+"own": 46,
+"place": "Marquette city",
+"pre1940": 28,
+"pre1980": 71,
+"pre2000": 87,
+"since2010": 7,
+"val": 274700,
+"yb": 1969
+},
 "marrero|LA": {
 "geo": "2248785",
 "hu": 13920,
@@ -10345,6 +13825,18 @@
 "since2010": 4,
 "val": 127700,
 "yb": 1958
+},
+"marshall|TX": {
+"geo": "4846776",
+"hu": 10007,
+"own": 60,
+"place": "Marshall city",
+"pre1940": 10,
+"pre1980": 67,
+"pre2000": 87,
+"since2010": 6,
+"val": 141400,
+"yb": 1969
 },
 "martinez|CA": {
 "geo": "0646114",
@@ -10381,6 +13873,18 @@
 "since2010": 6,
 "val": 227000,
 "yb": 1975
+},
+"marysville|OH": {
+"geo": "3948160",
+"hu": 10472,
+"own": 67,
+"place": "Marysville city",
+"pre1940": 11,
+"pre1980": 30,
+"pre2000": 53,
+"since2010": 25,
+"val": 300800,
+"yb": 1999
 },
 "marysville|WA": {
 "geo": "5343955",
@@ -10430,6 +13934,18 @@
 "val": 426200,
 "yb": 1996
 },
+"massapequa|NY": {
+"geo": "3645986",
+"hu": 7393,
+"own": 97,
+"place": "Massapequa CDP",
+"pre1940": 8,
+"pre1980": 92,
+"pre2000": 95,
+"since2010": 3,
+"val": 693200,
+"yb": 1956
+},
 "massillon|OH": {
 "geo": "3948244",
 "hu": 15379,
@@ -10454,6 +13970,18 @@
 "val": 445100,
 "yb": 1994
 },
+"mauldin|SC": {
+"geo": "4545115",
+"hu": 11907,
+"own": 68,
+"place": "Mauldin city",
+"pre1940": 0,
+"pre1980": 29,
+"pre2000": 60,
+"since2010": 19,
+"val": 258500,
+"yb": 1995
+},
 "maywood|CA": {
 "geo": "0646492",
 "hu": 6706,
@@ -10466,6 +13994,18 @@
 "val": 634400,
 "yb": 1953
 },
+"maywood|IL": {
+"geo": "1747774",
+"hu": 8239,
+"own": 60,
+"place": "Maywood village",
+"pre1940": 62,
+"pre1980": 92,
+"pre2000": 97,
+"since2010": 2,
+"val": 229800,
+"yb": 1938
+},
 "mcallen|TX": {
 "geo": "4845384",
 "hu": 55385,
@@ -10477,6 +14017,18 @@
 "since2010": 18,
 "val": 190400,
 "yb": 1995
+},
+"mcdonough|GA": {
+"geo": "1348624",
+"hu": 11619,
+"own": 55,
+"place": "McDonough city",
+"pre1940": 2,
+"pre1980": 11,
+"pre2000": 22,
+"since2010": 32,
+"val": 314600,
+"yb": 2006
 },
 "mchenry|IL": {
 "geo": "1745694",
@@ -10526,6 +14078,18 @@
 "val": 432800,
 "yb": 1991
 },
+"meadow-woods|FL": {
+"geo": "1243800",
+"hu": 15823,
+"own": 73,
+"place": "Meadow Woods CDP",
+"pre1940": 3,
+"pre1980": 6,
+"pre2000": 32,
+"since2010": 40,
+"val": 401000,
+"yb": 2006
+},
 "mechanicsville|VA": {
 "geo": "5150856",
 "hu": 15947,
@@ -10550,6 +14114,18 @@
 "val": 755500,
 "yb": 1942
 },
+"medford|NY": {
+"geo": "3646404",
+"hu": 8433,
+"own": 88,
+"place": "Medford CDP",
+"pre1940": 5,
+"pre1980": 71,
+"pre2000": 87,
+"since2010": 5,
+"val": 476200,
+"yb": 1975
+},
 "medford|OR": {
 "geo": "4147000",
 "hu": 36630,
@@ -10561,6 +14137,18 @@
 "since2010": 12,
 "val": 417100,
 "yb": 1984
+},
+"medina|OH": {
+"geo": "3948790",
+"hu": 11328,
+"own": 67,
+"place": "Medina city",
+"pre1940": 7,
+"pre1980": 46,
+"pre2000": 82,
+"since2010": 6,
+"val": 243600,
+"yb": 1983
 },
 "mehlville|MO": {
 "geo": "2947180",
@@ -10585,6 +14173,18 @@
 "since2010": 3,
 "val": 385000,
 "yb": 1963
+},
+"melrose-park|IL": {
+"geo": "1748242",
+"hu": 9072,
+"own": 57,
+"place": "Melrose Park village",
+"pre1940": 25,
+"pre1980": 81,
+"pre2000": 90,
+"since2010": 1,
+"val": 275800,
+"yb": 1956
 },
 "melrose|MA": {
 "geo": "2540115",
@@ -10658,6 +14258,18 @@
 "val": 247700,
 "yb": 1974
 },
+"mequon|WI": {
+"geo": "5551150",
+"hu": 10078,
+"own": 86,
+"place": "Mequon city",
+"pre1940": 5,
+"pre1980": 45,
+"pre2000": 77,
+"since2010": 10,
+"val": 501600,
+"yb": 1984
+},
 "merced|CA": {
 "geo": "0646898",
 "hu": 29758,
@@ -10669,6 +14281,18 @@
 "since2010": 10,
 "val": 372600,
 "yb": 1985
+},
+"mercer-island|WA": {
+"geo": "5345005",
+"hu": 10609,
+"own": 67,
+"place": "Mercer Island city",
+"pre1940": 3,
+"pre1980": 61,
+"pre2000": 77,
+"since2010": 10,
+"val": 2000001,
+"yb": 1973
 },
 "meriden|CT": {
 "geo": "0946450",
@@ -10705,6 +14329,18 @@
 "since2010": 3,
 "val": 107900,
 "yb": 1969
+},
+"merrick|NY": {
+"geo": "3646668",
+"hu": 7376,
+"own": 97,
+"place": "Merrick CDP",
+"pre1940": 20,
+"pre1980": 90,
+"pre2000": 94,
+"since2010": 4,
+"val": 771900,
+"yb": 1956
 },
 "merrillville|IN": {
 "geo": "1848528",
@@ -10826,6 +14462,18 @@
 "val": 626400,
 "yb": 1989
 },
+"miamisburg|OH": {
+"geo": "3949434",
+"hu": 7937,
+"own": 73,
+"place": "Miamisburg city",
+"pre1940": 15,
+"pre1980": 55,
+"pre2000": 80,
+"since2010": 3,
+"val": 231300,
+"yb": 1976
+},
 "miami|FL": {
 "geo": "1245000",
 "hu": 223826,
@@ -10850,6 +14498,30 @@
 "val": 143100,
 "yb": 1961
 },
+"middle-river|MD": {
+"geo": "2452300",
+"hu": 13410,
+"own": 66,
+"place": "Middle River CDP",
+"pre1940": 2,
+"pre1980": 48,
+"pre2000": 70,
+"since2010": 14,
+"val": 271700,
+"yb": 1982
+},
+"middleborough|MA": {
+"geo": "2540885",
+"hu": 3557,
+"own": 53,
+"place": "Middleborough Center CDP",
+"pre1940": 35,
+"pre1980": 70,
+"pre2000": 81,
+"since2010": 14,
+"val": 424900,
+"yb": 1955
+},
 "middletown|CT": {
 "geo": "0947290",
 "hu": 21644,
@@ -10861,6 +14533,18 @@
 "since2010": 4,
 "val": 295300,
 "yb": 1972
+},
+"middletown|DE": {
+"geo": "1047030",
+"hu": 9136,
+"own": 77,
+"place": "Middletown town",
+"pre1940": 3,
+"pre1980": 8,
+"pre2000": 22,
+"since2010": 25,
+"val": 409600,
+"yb": 2005
 },
 "middletown|NY": {
 "geo": "3647042",
@@ -10910,6 +14594,18 @@
 "val": 319200,
 "yb": 1989
 },
+"midlothian|TX": {
+"geo": "4848096",
+"hu": 13373,
+"own": 80,
+"place": "Midlothian city",
+"pre1940": 2,
+"pre1980": 11,
+"pre2000": 29,
+"since2010": 40,
+"val": 411800,
+"yb": 2007
+},
 "midvale|UT": {
 "geo": "4949710",
 "hu": 16070,
@@ -10946,6 +14642,18 @@
 "val": 415200,
 "yb": 1966
 },
+"milford|MA": {
+"geo": "2541200",
+"hu": 10530,
+"own": 62,
+"place": "Milford CDP",
+"pre1940": 24,
+"pre1980": 67,
+"pre2000": 89,
+"since2010": 5,
+"val": 464700,
+"yb": 1969
+},
 "mililani-town|HI": {
 "geo": "1551050",
 "hu": 9880,
@@ -10957,6 +14665,30 @@
 "since2010": 2,
 "val": 923900,
 "yb": 1978
+},
+"mill-creek|WA": {
+"geo": "5345865",
+"hu": 9224,
+"own": 59,
+"place": "Mill Creek city",
+"pre1940": 1,
+"pre1980": 15,
+"pre2000": 62,
+"since2010": 16,
+"val": 903800,
+"yb": 1995
+},
+"millbrae|CA": {
+"geo": "0647486",
+"hu": 8705,
+"own": 61,
+"place": "Millbrae city",
+"pre1940": 6,
+"pre1980": 77,
+"pre2000": 89,
+"since2010": 6,
+"val": 1934900,
+"yb": 1962
 },
 "millcreek|UT": {
 "geo": "4950150",
@@ -11030,6 +14762,18 @@
 "val": 184000,
 "yb": 1953
 },
+"milwaukie|OR": {
+"geo": "4148650",
+"hu": 9859,
+"own": 61,
+"place": "Milwaukie city",
+"pre1940": 11,
+"pre1980": 72,
+"pre2000": 93,
+"since2010": 3,
+"val": 505100,
+"yb": 1968
+},
 "minneapolis|MN": {
 "geo": "2743000",
 "hu": 209080,
@@ -11065,6 +14809,18 @@
 "since2010": 25,
 "val": 257100,
 "yb": 1983
+},
+"mint-hill|NC": {
+"geo": "3743480",
+"hu": 10820,
+"own": 83,
+"place": "Mint Hill town",
+"pre1940": 1,
+"pre1980": 29,
+"pre2000": 61,
+"since2010": 17,
+"val": 428900,
+"yb": 1992
 },
 "miramar|FL": {
 "geo": "1245975",
@@ -11197,6 +14953,18 @@
 "since2010": 8,
 "val": 198900,
 "yb": 1971
+},
+"monroe|MI": {
+"geo": "2655020",
+"hu": 9000,
+"own": 69,
+"place": "Monroe city",
+"pre1940": 33,
+"pre1980": 85,
+"pre2000": 95,
+"since2010": 1,
+"val": 167900,
+"yb": 1953
 },
 "monroe|NC": {
 "geo": "3743920",
@@ -11391,6 +15159,54 @@
 "val": 181100,
 "yb": 1976
 },
+"morrisville|NC": {
+"geo": "3744520",
+"hu": 13506,
+"own": 45,
+"place": "Morrisville town",
+"pre1940": 0,
+"pre1980": 3,
+"pre2000": 24,
+"since2010": 37,
+"val": 518800,
+"yb": 2007
+},
+"morton-grove|IL": {
+"geo": "1750647",
+"hu": 9624,
+"own": 85,
+"place": "Morton Grove village",
+"pre1940": 3,
+"pre1980": 76,
+"pre2000": 83,
+"since2010": 5,
+"val": 389100,
+"yb": 1961
+},
+"moscow|ID": {
+"geo": "1654550",
+"hu": 10829,
+"own": 40,
+"place": "Moscow city",
+"pre1940": 9,
+"pre1980": 48,
+"pre2000": 72,
+"since2010": 12,
+"val": 376400,
+"yb": 1983
+},
+"moses-lake|WA": {
+"geo": "5347245",
+"hu": 10607,
+"own": 61,
+"place": "Moses Lake city",
+"pre1940": 1,
+"pre1980": 39,
+"pre2000": 59,
+"since2010": 22,
+"val": 310000,
+"yb": 1992
+},
 "mount-juliet|TN": {
 "geo": "4750780",
 "hu": 16952,
@@ -11429,6 +15245,18 @@
 "val": 378300,
 "yb": 1953
 },
+"mount-pleasant|MI": {
+"geo": "2656020",
+"hu": 8551,
+"own": 36,
+"place": "Mount Pleasant city",
+"pre1940": 17,
+"pre1980": 56,
+"pre2000": 79,
+"since2010": 8,
+"val": 173100,
+"yb": 1976
+},
 "mount-pleasant|SC": {
 "geo": "4548535",
 "hu": 44376,
@@ -11440,6 +15268,18 @@
 "since2010": 29,
 "val": 748500,
 "yb": 2000
+},
+"mount-pleasant|WI": {
+"geo": "5554875",
+"hu": 12366,
+"own": 77,
+"place": "Mount Pleasant village",
+"pre1940": 5,
+"pre1980": 46,
+"pre2000": 75,
+"since2010": 7,
+"val": 292400,
+"yb": 1983
 },
 "mount-prospect|IL": {
 "geo": "1751089",
@@ -11477,6 +15317,18 @@
 "val": 472300,
 "yb": 1989
 },
+"mountain-brook|AL": {
+"geo": "0151696",
+"hu": 8965,
+"own": 90,
+"place": "Mountain Brook city",
+"pre1940": 14,
+"pre1980": 76,
+"pre2000": 87,
+"since2010": 8,
+"val": 916300,
+"yb": 1964
+},
 "mountain-view|CA": {
 "geo": "0649670",
 "hu": 39458,
@@ -11488,6 +15340,30 @@
 "since2010": 17,
 "val": 1927000,
 "yb": 1975
+},
+"mountlake-terrace|WA": {
+"geo": "5347490",
+"hu": 10210,
+"own": 57,
+"place": "Mountlake Terrace city",
+"pre1940": 0,
+"pre1980": 60,
+"pre2000": 84,
+"since2010": 11,
+"val": 667300,
+"yb": 1973
+},
+"mukilteo|WA": {
+"geo": "5347735",
+"hu": 8752,
+"own": 71,
+"place": "Mukilteo city",
+"pre1940": 1,
+"pre1980": 27,
+"pre2000": 76,
+"since2010": 5,
+"val": 884900,
+"yb": 1989
 },
 "muncie|IN": {
 "geo": "1851876",
@@ -11513,6 +15389,18 @@
 "val": 309700,
 "yb": 1985
 },
+"munster|IN": {
+"geo": "1851912",
+"hu": 9814,
+"own": 87,
+"place": "Munster town",
+"pre1940": 2,
+"pre1980": 69,
+"pre2000": 85,
+"since2010": 4,
+"val": 334300,
+"yb": 1973
+},
 "murfreesboro|TN": {
 "geo": "4751560",
 "hu": 66400,
@@ -11524,6 +15412,18 @@
 "since2010": 33,
 "val": 402100,
 "yb": 2002
+},
+"murphy|TX": {
+"geo": "4850100",
+"hu": 6030,
+"own": 94,
+"place": "Murphy city",
+"pre1940": 0,
+"pre1980": 5,
+"pre2000": 19,
+"since2010": 18,
+"val": 555500,
+"yb": 2005
 },
 "murray|UT": {
 "geo": "4953230",
@@ -11549,6 +15449,30 @@
 "val": 639800,
 "yb": 2000
 },
+"murrysville|PA": {
+"geo": "4252432",
+"hu": 8792,
+"own": 91,
+"place": "Murrysville municipality",
+"pre1940": 4,
+"pre1980": 52,
+"pre2000": 81,
+"since2010": 8,
+"val": 342100,
+"yb": 1979
+},
+"muscatine|IA": {
+"geo": "1955110",
+"hu": 10411,
+"own": 66,
+"place": "Muscatine city",
+"pre1940": 32,
+"pre1980": 72,
+"pre2000": 90,
+"since2010": 3,
+"val": 153600,
+"yb": 1963
+},
 "muskegon|MI": {
 "geo": "2656320",
 "hu": 16245,
@@ -11561,6 +15485,18 @@
 "val": 142300,
 "yb": 1951
 },
+"muskego|WI": {
+"geo": "5555275",
+"hu": 10548,
+"own": 85,
+"place": "Muskego city",
+"pre1940": 4,
+"pre1980": 42,
+"pre2000": 73,
+"since2010": 10,
+"val": 417400,
+"yb": 1988
+},
 "muskogee|OK": {
 "geo": "4050050",
 "hu": 17111,
@@ -11572,6 +15508,18 @@
 "since2010": 4,
 "val": 146100,
 "yb": 1972
+},
+"mustang|OK": {
+"geo": "4050100",
+"hu": 8481,
+"own": 76,
+"place": "Mustang city",
+"pre1940": 1,
+"pre1980": 28,
+"pre2000": 60,
+"since2010": 16,
+"val": 239200,
+"yb": 1992
 },
 "myrtle-beach|SC": {
 "geo": "4549075",
@@ -11632,6 +15580,18 @@
 "since2010": 8,
 "val": 540200,
 "yb": 1990
+},
+"naples|FL": {
+"geo": "1247625",
+"hu": 18902,
+"own": 82,
+"place": "Naples city",
+"pre1940": 1,
+"pre1980": 45,
+"pre2000": 76,
+"since2010": 12,
+"val": 1525600,
+"yb": 1983
 },
 "nashua|NH": {
 "geo": "3350260",
@@ -11718,6 +15678,18 @@
 "val": 1188500,
 "yb": 1965
 },
+"neenah|WI": {
+"geo": "5555750",
+"hu": 11941,
+"own": 66,
+"place": "Neenah city",
+"pre1940": 17,
+"pre1980": 64,
+"pre2000": 83,
+"since2010": 7,
+"val": 210700,
+"yb": 1970
+},
 "new-albany|IN": {
 "geo": "1852326",
 "hu": 18263,
@@ -11778,6 +15750,18 @@
 "val": 339400,
 "yb": 2006
 },
+"new-brighton|MN": {
+"geo": "2745430",
+"hu": 9448,
+"own": 61,
+"place": "New Brighton city",
+"pre1940": 5,
+"pre1980": 68,
+"pre2000": 91,
+"since2010": 6,
+"val": 364700,
+"yb": 1973
+},
 "new-britain|CT": {
 "geo": "0950370",
 "hu": 32065,
@@ -11801,6 +15785,18 @@
 "since2010": 10,
 "val": 353800,
 "yb": 1968
+},
+"new-castle|PA": {
+"geo": "4253368",
+"hu": 10622,
+"own": 55,
+"place": "New Castle city",
+"pre1940": 45,
+"pre1980": 94,
+"pre2000": 99,
+"since2010": 0,
+"val": 77400,
+"yb": 1944
 },
 "new-city|NY": {
 "geo": "3650100",
@@ -11826,6 +15822,18 @@
 "val": 287100,
 "yb": 1954
 },
+"new-hope|MN": {
+"geo": "2745628",
+"hu": 9229,
+"own": 53,
+"place": "New Hope city",
+"pre1940": 1,
+"pre1980": 77,
+"pre2000": 90,
+"since2010": 4,
+"val": 337000,
+"yb": 1969
+},
 "new-iberia|LA": {
 "geo": "2254035",
 "hu": 13546,
@@ -11837,6 +15845,18 @@
 "since2010": 6,
 "val": 158300,
 "yb": 1975
+},
+"new-lenox|IL": {
+"geo": "1752584",
+"hu": 9498,
+"own": 92,
+"place": "New Lenox village",
+"pre1940": 1,
+"pre1980": 19,
+"pre2000": 56,
+"since2010": 19,
+"val": 399900,
+"yb": 1998
 },
 "new-london|CT": {
 "geo": "0952280",
@@ -11873,6 +15893,18 @@
 "since2010": 7,
 "val": 702500,
 "yb": 1955
+},
+"new-smyrna-beach|FL": {
+"geo": "1248625",
+"hu": 22013,
+"own": 77,
+"place": "New Smyrna Beach city",
+"pre1940": 3,
+"pre1980": 32,
+"pre2000": 64,
+"since2010": 17,
+"val": 395300,
+"yb": 1989
 },
 "new-york-city|NY": {
 "geo": "3651000",
@@ -11921,6 +15953,18 @@
 "since2010": 3,
 "val": 192300,
 "yb": 1963
+},
+"newberg|OR": {
+"geo": "4152100",
+"hu": 10226,
+"own": 59,
+"place": "Newberg city",
+"pre1940": 5,
+"pre1980": 36,
+"pre2000": 65,
+"since2010": 18,
+"val": 472100,
+"yb": 1991
 },
 "newburgh|NY": {
 "geo": "3650034",
@@ -11982,6 +16026,18 @@
 "val": 260600,
 "yb": 1979
 },
+"newport|RI": {
+"geo": "4449960",
+"hu": 13552,
+"own": 50,
+"place": "Newport city",
+"pre1940": 58,
+"pre1980": 85,
+"pre2000": 94,
+"since2010": 3,
+"val": 746900,
+"yb": 1938
+},
 "newton|MA": {
 "geo": "2545560",
 "hu": 33959,
@@ -12030,6 +16086,18 @@
 "val": 358700,
 "yb": 1965
 },
+"nixa|MO": {
+"geo": "2952616",
+"hu": 9415,
+"own": 67,
+"place": "Nixa city",
+"pre1940": 1,
+"pre1980": 15,
+"pre2000": 49,
+"since2010": 20,
+"val": 258700,
+"yb": 2000
+},
 "noblesville|IN": {
 "geo": "1854180",
 "hu": 28672,
@@ -12041,6 +16109,42 @@
 "since2010": 27,
 "val": 349700,
 "yb": 2002
+},
+"nogales|AZ": {
+"geo": "0449640",
+"hu": 7414,
+"own": 49,
+"place": "Nogales city",
+"pre1940": 5,
+"pre1980": 56,
+"pre2000": 83,
+"since2010": 6,
+"val": 186300,
+"yb": 1978
+},
+"norco|CA": {
+"geo": "0651560",
+"hu": 6842,
+"own": 81,
+"place": "Norco city",
+"pre1940": 3,
+"pre1980": 67,
+"pre2000": 84,
+"since2010": 2,
+"val": 782400,
+"yb": 1975
+},
+"norfolk|NE": {
+"geo": "3134615",
+"hu": 11786,
+"own": 61,
+"place": "Norfolk city",
+"pre1940": 16,
+"pre1980": 57,
+"pre2000": 83,
+"since2010": 9,
+"val": 211700,
+"yb": 1976
 },
 "norfolk|VA": {
 "geo": "5157000",
@@ -12103,6 +16207,18 @@
 "val": 732900,
 "yb": 1979
 },
+"north-augusta|SC": {
+"geo": "4550695",
+"hu": 12745,
+"own": 71,
+"place": "North Augusta city",
+"pre1940": 2,
+"pre1980": 41,
+"pre2000": 66,
+"since2010": 18,
+"val": 233600,
+"yb": 1988
+},
 "north-bergen|NJ": {
 "geo": "3401752470",
 "hu": 24959,
@@ -12163,6 +16279,18 @@
 "since2010": 9,
 "val": 161800,
 "yb": 1986
+},
+"north-haven|CT": {
+"geo": "0954940",
+"hu": 9870,
+"own": 81,
+"place": "North Haven CDP",
+"pre1940": 10,
+"pre1980": 70,
+"pre2000": 90,
+"since2010": 6,
+"val": 393200,
+"yb": 1964
 },
 "north-highlands|CA": {
 "geo": "0651924",
@@ -12261,6 +16389,30 @@
 "val": 219800,
 "yb": 1966
 },
+"north-plainfield|NJ": {
+"geo": "3453280",
+"hu": 7898,
+"own": 53,
+"place": "North Plainfield borough",
+"pre1940": 28,
+"pre1980": 86,
+"pre2000": 99,
+"since2010": 0,
+"val": 374700,
+"yb": 1954
+},
+"north-platte|NE": {
+"geo": "3135000",
+"hu": 11479,
+"own": 59,
+"place": "North Platte city",
+"pre1940": 20,
+"pre1980": 73,
+"pre2000": 90,
+"since2010": 5,
+"val": 169100,
+"yb": 1966
+},
 "north-port|FL": {
 "geo": "1249675",
 "hu": 38930,
@@ -12272,6 +16424,18 @@
 "since2010": 27,
 "val": 362500,
 "yb": 2005
+},
+"north-potomac|MD": {
+"geo": "2456875",
+"hu": 8402,
+"own": 83,
+"place": "North Potomac CDP",
+"pre1940": 1,
+"pre1980": 16,
+"pre2000": 84,
+"since2010": 5,
+"val": 826200,
+"yb": 1988
 },
 "north-providence|RI": {
 "geo": "4400751760",
@@ -12322,6 +16486,18 @@
 "val": 197200,
 "yb": 1955
 },
+"north-tustin|CA": {
+"geo": "0652379",
+"hu": 9290,
+"own": 87,
+"place": "North Tustin CDP",
+"pre1940": 1,
+"pre1980": 86,
+"pre2000": 97,
+"since2010": 1,
+"val": 1347800,
+"yb": 1965
+},
 "northampton|MA": {
 "geo": "2546330",
 "hu": 14192,
@@ -12346,6 +16522,30 @@
 "val": 652300,
 "yb": 1976
 },
+"northdale|FL": {
+"geo": "1249260",
+"hu": 9672,
+"own": 73,
+"place": "Northdale CDP",
+"pre1940": 1,
+"pre1980": 19,
+"pre2000": 82,
+"since2010": 6,
+"val": 418900,
+"yb": 1986
+},
+"northfield|MN": {
+"geo": "2746924",
+"hu": 6771,
+"own": 69,
+"place": "Northfield city",
+"pre1940": 15,
+"pre1980": 43,
+"pre2000": 68,
+"since2010": 11,
+"val": 329400,
+"yb": 1986
+},
 "northglenn|CO": {
 "geo": "0854330",
 "hu": 14914,
@@ -12357,6 +16557,30 @@
 "since2010": 6,
 "val": 462100,
 "yb": 1974
+},
+"northport|AL": {
+"geo": "0155200",
+"hu": 13085,
+"own": 62,
+"place": "Northport city",
+"pre1940": 4,
+"pre1980": 33,
+"pre2000": 62,
+"since2010": 19,
+"val": 282600,
+"yb": 1992
+},
+"norton-shores|MI": {
+"geo": "2659140",
+"hu": 10658,
+"own": 84,
+"place": "Norton Shores city",
+"pre1940": 5,
+"pre1980": 57,
+"pre2000": 81,
+"since2010": 6,
+"val": 234800,
+"yb": 1975
 },
 "norwalk|CA": {
 "geo": "0652526",
@@ -12491,6 +16715,18 @@
 "val": 255100,
 "yb": 1975
 },
+"oak-harbor|WA": {
+"geo": "5350360",
+"hu": 10693,
+"own": 47,
+"place": "Oak Harbor city",
+"pre1940": 1,
+"pre1980": 34,
+"pre2000": 69,
+"since2010": 11,
+"val": 461200,
+"yb": 1990
+},
 "oak-lawn|IL": {
 "geo": "1754820",
 "hu": 22793,
@@ -12527,6 +16763,18 @@
 "val": 212300,
 "yb": 1958
 },
+"oak-ridge|FL": {
+"geo": "1250638",
+"hu": 8932,
+"own": 34,
+"place": "Oak Ridge CDP",
+"pre1940": 0,
+"pre1980": 47,
+"pre2000": 90,
+"since2010": 4,
+"val": 280200,
+"yb": 1981
+},
 "oak-ridge|TN": {
 "geo": "4755120",
 "hu": 15279,
@@ -12538,6 +16786,18 @@
 "since2010": 7,
 "val": 270200,
 "yb": 1965
+},
+"oakdale|CA": {
+"geo": "0652694",
+"hu": 8540,
+"own": 63,
+"place": "Oakdale city",
+"pre1940": 8,
+"pre1980": 38,
+"pre2000": 67,
+"since2010": 10,
+"val": 457900,
+"yb": 1988
 },
 "oakdale|MN": {
 "geo": "2747680",
@@ -12574,6 +16834,18 @@
 "since2010": 7,
 "val": 929900,
 "yb": 1953
+},
+"oakleaf-plantation|FL": {
+"geo": "1250630",
+"hu": 10902,
+"own": 82,
+"place": "Oakleaf Plantation CDP",
+"pre1940": 0,
+"pre1980": 1,
+"pre2000": 13,
+"since2010": 35,
+"val": 351200,
+"yb": 2007
 },
 "oakley|CA": {
 "geo": "0653070",
@@ -12683,6 +16955,18 @@
 "val": 355600,
 "yb": 1966
 },
+"okemos|MI": {
+"geo": "2660340",
+"hu": 10998,
+"own": 59,
+"place": "Okemos CDP",
+"pre1940": 4,
+"pre1980": 45,
+"pre2000": 75,
+"since2010": 15,
+"val": 359200,
+"yb": 1983
+},
 "oklahoma-city|OK": {
 "geo": "4055000",
 "hu": 306366,
@@ -12706,6 +16990,18 @@
 "since2010": 15,
 "val": 364700,
 "yb": 1994
+},
+"old-bridge|NJ": {
+"geo": "3454690",
+"hu": 10627,
+"own": 74,
+"place": "Old Bridge CDP",
+"pre1940": 4,
+"pre1980": 67,
+"pre2000": 94,
+"since2010": 2,
+"val": 485800,
+"yb": 1966
 },
 "olive-branch|MS": {
 "geo": "2854040",
@@ -12839,6 +17135,18 @@
 "val": 555800,
 "yb": 1992
 },
+"oregon|OH": {
+"geo": "3958730",
+"hu": 8673,
+"own": 75,
+"place": "Oregon city",
+"pre1940": 10,
+"pre1980": 67,
+"pre2000": 85,
+"since2010": 6,
+"val": 204600,
+"yb": 1971
+},
 "orem|UT": {
 "geo": "4957300",
 "hu": 32835,
@@ -12911,6 +17219,18 @@
 "val": 177700,
 "yb": 1971
 },
+"ossining|NY": {
+"geo": "3655530",
+"hu": 9661,
+"own": 51,
+"place": "Ossining village",
+"pre1940": 32,
+"pre1980": 75,
+"pre2000": 93,
+"since2010": 4,
+"val": 449100,
+"yb": 1961
+},
 "oswego|IL": {
 "geo": "1756887",
 "hu": 12440,
@@ -12922,6 +17242,18 @@
 "since2010": 14,
 "val": 344500,
 "yb": 2002
+},
+"ottumwa|IA": {
+"geo": "1960465",
+"hu": 11395,
+"own": 62,
+"place": "Ottumwa city",
+"pre1940": 29,
+"pre1980": 80,
+"pre2000": 93,
+"since2010": 1,
+"val": 106300,
+"yb": 1955
 },
 "overland-park|KS": {
 "geo": "2053775",
@@ -12959,6 +17291,18 @@
 "val": 243100,
 "yb": 2001
 },
+"owatonna|MN": {
+"geo": "2749300",
+"hu": 11500,
+"own": 76,
+"place": "Owatonna city",
+"pre1940": 14,
+"pre1980": 54,
+"pre2000": 77,
+"since2010": 7,
+"val": 245200,
+"yb": 1978
+},
 "owensboro|KY": {
 "geo": "2158620",
 "hu": 27274,
@@ -12970,6 +17314,42 @@
 "since2010": 6,
 "val": 178900,
 "yb": 1972
+},
+"oxford|AL": {
+"geo": "0157576",
+"hu": 9320,
+"own": 75,
+"place": "Oxford city",
+"pre1940": 2,
+"pre1980": 45,
+"pre2000": 78,
+"since2010": 7,
+"val": 170900,
+"yb": 1983
+},
+"oxford|MS": {
+"geo": "2854840",
+"hu": 16717,
+"own": 43,
+"place": "Oxford city",
+"pre1940": 3,
+"pre1980": 25,
+"pre2000": 51,
+"since2010": 27,
+"val": 385700,
+"yb": 2000
+},
+"oxford|OH": {
+"geo": "3959234",
+"hu": 7264,
+"own": 34,
+"place": "Oxford city",
+"pre1940": 7,
+"pre1980": 40,
+"pre2000": 73,
+"since2010": 11,
+"val": 238000,
+"yb": 1987
 },
 "oxnard|CA": {
 "geo": "0654652",
@@ -12983,6 +17363,18 @@
 "val": 652700,
 "yb": 1977
 },
+"pace|FL": {
+"geo": "1253725",
+"hu": 9695,
+"own": 83,
+"place": "Pace CDP",
+"pre1940": 1,
+"pre1980": 22,
+"pre2000": 59,
+"since2010": 21,
+"val": 293800,
+"yb": 1996
+},
 "pacifica|CA": {
 "geo": "0654806",
 "hu": 14665,
@@ -12994,6 +17386,18 @@
 "since2010": 2,
 "val": 1249800,
 "yb": 1966
+},
+"paducah|KY": {
+"geo": "2158836",
+"hu": 13878,
+"own": 55,
+"place": "Paducah city",
+"pre1940": 20,
+"pre1980": 68,
+"pre2000": 86,
+"since2010": 8,
+"val": 165300,
+"yb": 1967
 },
 "pahrump|NV": {
 "geo": "3253800",
@@ -13019,6 +17423,18 @@
 "val": 355600,
 "yb": 1977
 },
+"palisades-park|NJ": {
+"geo": "3455770",
+"hu": 7614,
+"own": 35,
+"place": "Palisades Park borough",
+"pre1940": 10,
+"pre1980": 55,
+"pre2000": 70,
+"since2010": 9,
+"val": 719600,
+"yb": 1976
+},
 "palm-bay|FL": {
 "geo": "1254000",
 "hu": 50147,
@@ -13042,6 +17458,18 @@
 "since2010": 15,
 "val": 606100,
 "yb": 1995
+},
+"palm-city|FL": {
+"geo": "1254175",
+"hu": 11607,
+"own": 90,
+"place": "Palm City CDP",
+"pre1940": 0,
+"pre1980": 11,
+"pre2000": 73,
+"since2010": 8,
+"val": 563400,
+"yb": 1993
 },
 "palm-coast|FL": {
 "geo": "1254200",
@@ -13079,6 +17507,18 @@
 "val": 405300,
 "yb": 1985
 },
+"palm-river-clair-mel|FL": {
+"geo": "1254387",
+"hu": 10749,
+"own": 60,
+"place": "Palm River-Clair Mel CDP",
+"pre1940": 1,
+"pre1980": 36,
+"pre2000": 59,
+"since2010": 24,
+"val": 271700,
+"yb": 1993
+},
 "palm-springs|CA": {
 "geo": "0655254",
 "hu": 36813,
@@ -13091,6 +17531,30 @@
 "val": 604000,
 "yb": 1977
 },
+"palm-springs|FL": {
+"geo": "1254450",
+"hu": 10037,
+"own": 48,
+"place": "Palm Springs village",
+"pre1940": 1,
+"pre1980": 56,
+"pre2000": 86,
+"since2010": 5,
+"val": 269800,
+"yb": 1978
+},
+"palm-valley|FL": {
+"geo": "1254525",
+"hu": 9803,
+"own": 81,
+"place": "Palm Valley CDP",
+"pre1940": 1,
+"pre1980": 11,
+"pre2000": 82,
+"since2010": 5,
+"val": 690800,
+"yb": 1991
+},
 "palmdale|CA": {
 "geo": "0655156",
 "hu": 48467,
@@ -13102,6 +17566,18 @@
 "since2010": 5,
 "val": 471000,
 "yb": 1989
+},
+"palmetto-bay|FL": {
+"geo": "1254275",
+"hu": 8681,
+"own": 78,
+"place": "Palmetto Bay village",
+"pre1940": 0,
+"pre1980": 64,
+"pre2000": 85,
+"since2010": 8,
+"val": 879700,
+"yb": 1976
 },
 "palo-alto|CA": {
 "geo": "0655282",
@@ -13175,6 +17651,30 @@
 "val": 813900,
 "yb": 1963
 },
+"paris|TX": {
+"geo": "4855080",
+"hu": 11531,
+"own": 48,
+"place": "Paris city",
+"pre1940": 7,
+"pre1980": 50,
+"pre2000": 79,
+"since2010": 9,
+"val": 150000,
+"yb": 1980
+},
+"park-forest|IL": {
+"geo": "1757732",
+"hu": 8841,
+"own": 66,
+"place": "Park Forest village",
+"pre1940": 3,
+"pre1980": 92,
+"pre2000": 97,
+"since2010": 0,
+"val": 115300,
+"yb": 1958
+},
 "park-ridge|IL": {
 "geo": "1757875",
 "hu": 15573,
@@ -13223,6 +17723,18 @@
 "val": 983000,
 "yb": 2006
 },
+"parma-heights|OH": {
+"geo": "3961028",
+"hu": 9529,
+"own": 58,
+"place": "Parma Heights city",
+"pre1940": 3,
+"pre1980": 86,
+"pre2000": 97,
+"since2010": 0,
+"val": 175100,
+"yb": 1960
+},
 "parma|OH": {
 "geo": "3961000",
 "hu": 36157,
@@ -13259,6 +17771,18 @@
 "val": 1093300,
 "yb": 1961
 },
+"pasadena|MD": {
+"geo": "2460475",
+"hu": 12978,
+"own": 84,
+"place": "Pasadena CDP",
+"pre1940": 1,
+"pre1980": 25,
+"pre2000": 56,
+"since2010": 32,
+"val": 423400,
+"yb": 1996
+},
 "pasadena|TX": {
 "geo": "4856000",
 "hu": 53756,
@@ -13270,6 +17794,18 @@
 "since2010": 7,
 "val": 209600,
 "yb": 1977
+},
+"pascagoula|MS": {
+"geo": "2855360",
+"hu": 10309,
+"own": 54,
+"place": "Pascagoula city",
+"pre1940": 3,
+"pre1980": 70,
+"pre2000": 87,
+"since2010": 2,
+"val": 144700,
+"yb": 1973
 },
 "pasco|WA": {
 "geo": "5353545",
@@ -13318,6 +17854,18 @@
 "since2010": 7,
 "val": 360100,
 "yb": 1954
+},
+"patterson|CA": {
+"geo": "0656112",
+"hu": 6898,
+"own": 71,
+"place": "Patterson city",
+"pre1940": 2,
+"pre1980": 16,
+"pre2000": 50,
+"since2010": 12,
+"val": 450200,
+"yb": 2000
 },
 "pawtucket|RI": {
 "geo": "4454640",
@@ -13391,6 +17939,30 @@
 "val": 356300,
 "yb": 2003
 },
+"pearl|MS": {
+"geo": "2855760",
+"hu": 12059,
+"own": 62,
+"place": "Pearl city",
+"pre1940": 1,
+"pre1980": 47,
+"pre2000": 78,
+"since2010": 9,
+"val": 182500,
+"yb": 1982
+},
+"peekskill|NY": {
+"geo": "3656979",
+"hu": 11572,
+"own": 59,
+"place": "Peekskill city",
+"pre1940": 31,
+"pre1980": 70,
+"pre2000": 86,
+"since2010": 5,
+"val": 395600,
+"yb": 1963
+},
 "pekin|IL": {
 "geo": "1758447",
 "hu": 14536,
@@ -13402,6 +17974,18 @@
 "since2010": 2,
 "val": 120700,
 "yb": 1961
+},
+"pelham|AL": {
+"geo": "0158848",
+"hu": 9690,
+"own": 84,
+"place": "Pelham city",
+"pre1940": 0,
+"pre1980": 15,
+"pre2000": 48,
+"since2010": 18,
+"val": 299800,
+"yb": 2001
 },
 "pembroke-pines|FL": {
 "geo": "1255775",
@@ -13487,6 +18071,18 @@
 "since2010": 2,
 "val": 349600,
 "yb": 1985
+},
+"perrysburg|OH": {
+"geo": "3962148",
+"hu": 10760,
+"own": 63,
+"place": "Perrysburg city",
+"pre1940": 9,
+"pre1980": 39,
+"pre2000": 67,
+"since2010": 18,
+"val": 329700,
+"yb": 1988
 },
 "perth-amboy|NJ": {
 "geo": "3458200",
@@ -13632,6 +18228,18 @@
 "val": 278900,
 "yb": 1978
 },
+"piqua|OH": {
+"geo": "3962848",
+"hu": 9311,
+"own": 65,
+"place": "Piqua city",
+"pre1940": 36,
+"pre1980": 77,
+"pre2000": 92,
+"since2010": 2,
+"val": 138600,
+"yb": 1953
+},
 "piscataway|NJ": {
 "geo": "3402359010",
 "hu": 18289,
@@ -13668,6 +18276,18 @@
 "since2010": 10,
 "val": 597900,
 "yb": 1983
+},
+"pittsburg|KS": {
+"geo": "2056025",
+"hu": 9456,
+"own": 46,
+"place": "Pittsburg city",
+"pre1940": 26,
+"pre1980": 66,
+"pre2000": 83,
+"since2010": 9,
+"val": 123200,
+"yb": 1968
 },
 "pittsfield|MA": {
 "geo": "2553960",
@@ -13716,6 +18336,30 @@
 "since2010": 4,
 "val": 410800,
 "yb": 1952
+},
+"plainview|NY": {
+"geo": "3658442",
+"hu": 9078,
+"own": 93,
+"place": "Plainview CDP",
+"pre1940": 1,
+"pre1980": 86,
+"pre2000": 91,
+"since2010": 4,
+"val": 796300,
+"yb": 1957
+},
+"plainview|TX": {
+"geo": "4857980",
+"hu": 8533,
+"own": 53,
+"place": "Plainview city",
+"pre1940": 3,
+"pre1980": 72,
+"pre2000": 91,
+"since2010": 5,
+"val": 113000,
+"yb": 1970
 },
 "plano|TX": {
 "geo": "4858016",
@@ -13777,6 +18421,18 @@
 "val": 1077100,
 "yb": 1972
 },
+"pleasant-prairie|WI": {
+"geo": "5563300",
+"hu": 9230,
+"own": 74,
+"place": "Pleasant Prairie village",
+"pre1940": 6,
+"pre1980": 33,
+"pre2000": 58,
+"since2010": 17,
+"val": 360400,
+"yb": 1996
+},
 "pleasanton|CA": {
 "geo": "0657792",
 "hu": 28975,
@@ -13788,6 +18444,18 @@
 "since2010": 9,
 "val": 1537100,
 "yb": 1984
+},
+"pleasantville|NJ": {
+"geo": "3459640",
+"hu": 7240,
+"own": 48,
+"place": "Pleasantville city",
+"pre1940": 19,
+"pre1980": 57,
+"pre2000": 83,
+"since2010": 6,
+"val": 194100,
+"yb": 1969
 },
 "plum|PA": {
 "geo": "4261536",
@@ -13861,6 +18529,18 @@
 "val": 349300,
 "yb": 1974
 },
+"ponca-city|OK": {
+"geo": "4059850",
+"hu": 11462,
+"own": 62,
+"place": "Ponca City city",
+"pre1940": 12,
+"pre1980": 79,
+"pre2000": 94,
+"since2010": 3,
+"val": 135800,
+"yb": 1964
+},
 "pontiac|MI": {
 "geo": "2665440",
 "hu": 28325,
@@ -13872,6 +18552,18 @@
 "since2010": 3,
 "val": 121700,
 "yb": 1961
+},
+"pooler|GA": {
+"geo": "1362104",
+"hu": 12422,
+"own": 60,
+"place": "Pooler city",
+"pre1940": 1,
+"pre1980": 9,
+"pre2000": 23,
+"since2010": 39,
+"val": 322400,
+"yb": 2007
 },
 "port-arthur|TX": {
 "geo": "4858820",
@@ -13908,6 +18600,18 @@
 "since2010": 4,
 "val": 582600,
 "yb": 1954
+},
+"port-hueneme|CA": {
+"geo": "0658296",
+"hu": 8694,
+"own": 48,
+"place": "Port Hueneme city",
+"pre1940": 2,
+"pre1980": 70,
+"pre2000": 91,
+"since2010": 2,
+"val": 587000,
+"yb": 1974
 },
 "port-huron|MI": {
 "geo": "2665820",
@@ -14005,6 +18709,30 @@
 "val": 581500,
 "yb": 1966
 },
+"portsmouth|NH": {
+"geo": "3362900",
+"hu": 11370,
+"own": 52,
+"place": "Portsmouth city",
+"pre1940": 33,
+"pre1980": 66,
+"pre2000": 84,
+"since2010": 9,
+"val": 688500,
+"yb": 1959
+},
+"portsmouth|OH": {
+"geo": "3964304",
+"hu": 8466,
+"own": 48,
+"place": "Portsmouth city",
+"pre1940": 42,
+"pre1980": 90,
+"pre2000": 97,
+"since2010": 1,
+"val": 103300,
+"yb": 1946
+},
 "portsmouth|VA": {
 "geo": "5164000",
 "hu": 43318,
@@ -14041,6 +18769,18 @@
 "val": 1157000,
 "yb": 1977
 },
+"pottstown|PA": {
+"geo": "4262416",
+"hu": 10447,
+"own": 55,
+"place": "Pottstown borough",
+"pre1940": 39,
+"pre1980": 87,
+"pre2000": 94,
+"since2010": 3,
+"val": 195400,
+"yb": 1951
+},
 "poughkeepsie|NY": {
 "geo": "3659641",
 "hu": 14290,
@@ -14064,6 +18804,18 @@
 "since2010": 3,
 "val": 1034800,
 "yb": 1978
+},
+"prairie-village|KS": {
+"geo": "2057575",
+"hu": 10287,
+"own": 77,
+"place": "Prairie Village city",
+"pre1940": 3,
+"pre1980": 83,
+"pre2000": 90,
+"since2010": 9,
+"val": 435700,
+"yb": 1959
 },
 "prairieville|LA": {
 "geo": "2262385",
@@ -14113,6 +18865,30 @@
 "val": 564100,
 "yb": 1992
 },
+"prichard|AL": {
+"geo": "0162496",
+"hu": 8915,
+"own": 55,
+"place": "Prichard city",
+"pre1940": 5,
+"pre1980": 72,
+"pre2000": 92,
+"since2010": 2,
+"val": 85700,
+"yb": 1968
+},
+"princeton|FL": {
+"geo": "1258975",
+"hu": 12738,
+"own": 69,
+"place": "Princeton CDP",
+"pre1940": 1,
+"pre1980": 10,
+"pre2000": 32,
+"since2010": 46,
+"val": 426900,
+"yb": 2008
+},
 "princeton|NJ": {
 "geo": "3460900",
 "hu": 9906,
@@ -14124,6 +18900,18 @@
 "since2010": 12,
 "val": 1050600,
 "yb": 1965
+},
+"prior-lake|MN": {
+"geo": "2752594",
+"hu": 10357,
+"own": 86,
+"place": "Prior Lake city",
+"pre1940": 2,
+"pre1980": 21,
+"pre2000": 54,
+"since2010": 21,
+"val": 450700,
+"yb": 1998
 },
 "providence|RI": {
 "geo": "4459000",
@@ -14271,6 +19059,18 @@
 "val": 166500,
 "yb": 1953
 },
+"radcliff|KY": {
+"geo": "2163912",
+"hu": 10249,
+"own": 50,
+"place": "Radcliff city",
+"pre1940": 1,
+"pre1980": 43,
+"pre2000": 74,
+"since2010": 9,
+"val": 169600,
+"yb": 1983
+},
 "rahway|NJ": {
 "geo": "3461530",
 "hu": 13002,
@@ -14294,6 +19094,30 @@
 "since2010": 21,
 "val": 415800,
 "yb": 1997
+},
+"ramona|CA": {
+"geo": "0659346",
+"hu": 7604,
+"own": 71,
+"place": "Ramona CDP",
+"pre1940": 4,
+"pre1980": 44,
+"pre2000": 85,
+"since2010": 6,
+"val": 766400,
+"yb": 1983
+},
+"ramsey|MN": {
+"geo": "2753026",
+"hu": 10963,
+"own": 85,
+"place": "Ramsey city",
+"pre1940": 1,
+"pre1980": 26,
+"pre2000": 59,
+"since2010": 22,
+"val": 359600,
+"yb": 1996
 },
 "rancho-cordova|CA": {
 "geo": "0659444",
@@ -14331,6 +19155,18 @@
 "val": 1609400,
 "yb": 1967
 },
+"rancho-san-diego|CA": {
+"geo": "0659550",
+"hu": 8267,
+"own": 75,
+"place": "Rancho San Diego CDP",
+"pre1940": 0,
+"pre1980": 25,
+"pre2000": 90,
+"since2010": 2,
+"val": 905300,
+"yb": 1985
+},
 "rancho-santa-margarita|CA": {
 "geo": "0659587",
 "hu": 17498,
@@ -14355,6 +19191,19 @@
 "val": 496400,
 "yb": 1966
 },
+"randolph|NJ": {
+"geo": "3402761890",
+"hu": 9349,
+"kind": "county subdivision",
+"own": 78,
+"place": "Randolph township",
+"pre1940": 4,
+"pre1980": 56,
+"pre2000": 89,
+"since2010": 5,
+"val": 670700,
+"yb": 1977
+},
 "rapid-city|SD": {
 "geo": "4652980",
 "hu": 35577,
@@ -14367,6 +19216,18 @@
 "val": 299400,
 "yb": 1979
 },
+"raymore|MO": {
+"geo": "2960752",
+"hu": 9655,
+"own": 78,
+"place": "Raymore city",
+"pre1940": 0,
+"pre1980": 14,
+"pre2000": 45,
+"since2010": 25,
+"val": 339100,
+"yb": 2002
+},
 "raytown|MO": {
 "geo": "2960788",
 "hu": 13452,
@@ -14378,6 +19239,18 @@
 "since2010": 1,
 "val": 182900,
 "yb": 1962
+},
+"reading|MA": {
+"geo": "2556165",
+"hu": 9951,
+"own": 82,
+"place": "Reading CDP",
+"pre1940": 27,
+"pre1980": 75,
+"pre2000": 85,
+"since2010": 10,
+"val": 809000,
+"yb": 1960
 },
 "reading|PA": {
 "geo": "4263624",
@@ -14475,6 +19348,30 @@
 "since2010": 11,
 "val": 1801700,
 "yb": 1968
+},
+"reedley|CA": {
+"geo": "0660242",
+"hu": 7619,
+"own": 56,
+"place": "Reedley city",
+"pre1940": 5,
+"pre1980": 45,
+"pre2000": 75,
+"since2010": 7,
+"val": 334800,
+"yb": 1984
+},
+"reisterstown|MD": {
+"geo": "2465600",
+"hu": 11118,
+"own": 66,
+"place": "Reisterstown CDP",
+"pre1940": 4,
+"pre1980": 48,
+"pre2000": 82,
+"since2010": 3,
+"val": 358700,
+"yb": 1981
 },
 "reno|NV": {
 "geo": "3260600",
@@ -14656,6 +19553,30 @@
 "val": 253900,
 "yb": 1981
 },
+"ridgeland|MS": {
+"geo": "2862520",
+"hu": 11728,
+"own": 47,
+"place": "Ridgeland city",
+"pre1940": 1,
+"pre1980": 22,
+"pre2000": 71,
+"since2010": 10,
+"val": 275200,
+"yb": 1991
+},
+"ridgewood|NJ": {
+"geo": "3463000",
+"hu": 9191,
+"own": 83,
+"place": "Ridgewood village",
+"pre1940": 38,
+"pre1980": 89,
+"pre2000": 94,
+"since2010": 5,
+"val": 891200,
+"yb": 1950
+},
 "rio-rancho|NM": {
 "geo": "3563460",
 "hu": 41908,
@@ -14668,6 +19589,18 @@
 "val": 310200,
 "yb": 2000
 },
+"riverbank|CA": {
+"geo": "0661068",
+"hu": 7762,
+"own": 72,
+"place": "Riverbank city",
+"pre1940": 2,
+"pre1980": 27,
+"pre2000": 60,
+"since2010": 5,
+"val": 463200,
+"yb": 1996
+},
 "riverside|CA": {
 "geo": "0662000",
 "hu": 99910,
@@ -14679,6 +19612,18 @@
 "since2010": 6,
 "val": 584800,
 "yb": 1976
+},
+"riverside|OH": {
+"geo": "3967468",
+"hu": 11782,
+"own": 56,
+"place": "Riverside city",
+"pre1940": 5,
+"pre1980": 77,
+"pre2000": 91,
+"since2010": 4,
+"val": 147800,
+"yb": 1963
 },
 "riverton|UT": {
 "geo": "4964340",
@@ -14800,6 +19745,18 @@
 "val": 125900,
 "yb": 1954
 },
+"rock-springs|WY": {
+"geo": "5667235",
+"hu": 10678,
+"own": 72,
+"place": "Rock Springs city",
+"pre1940": 14,
+"pre1980": 49,
+"pre2000": 73,
+"since2010": 12,
+"val": 256200,
+"yb": 1981
+},
 "rockford|IL": {
 "geo": "1765000",
 "hu": 67423,
@@ -14812,6 +19769,18 @@
 "val": 129000,
 "yb": 1963
 },
+"rockledge|FL": {
+"geo": "1261500",
+"hu": 13959,
+"own": 78,
+"place": "Rockledge city",
+"pre1940": 3,
+"pre1980": 33,
+"pre2000": 64,
+"since2010": 14,
+"val": 338100,
+"yb": 1990
+},
 "rocklin|CA": {
 "geo": "0662364",
 "hu": 26993,
@@ -14823,6 +19792,18 @@
 "since2010": 18,
 "val": 703400,
 "yb": 1998
+},
+"rockville-centre|NY": {
+"geo": "3663264",
+"hu": 10332,
+"own": 75,
+"place": "Rockville Centre village",
+"pre1940": 44,
+"pre1980": 88,
+"pre2000": 92,
+"since2010": 3,
+"val": 818700,
+"yb": 1945
 },
 "rockville|MD": {
 "geo": "2467675",
@@ -14860,6 +19841,18 @@
 "val": 165700,
 "yb": 1979
 },
+"rocky-river|OH": {
+"geo": "3968056",
+"hu": 10438,
+"own": 70,
+"place": "Rocky River city",
+"pre1940": 17,
+"pre1980": 81,
+"pre2000": 93,
+"since2010": 6,
+"val": 349300,
+"yb": 1962
+},
 "rogers|AR": {
 "geo": "0560410",
 "hu": 28579,
@@ -14883,6 +19876,30 @@
 "since2010": 10,
 "val": 666300,
 "yb": 1982
+},
+"rolla|MO": {
+"geo": "2962912",
+"hu": 9238,
+"own": 39,
+"place": "Rolla city",
+"pre1940": 3,
+"pre1980": 42,
+"pre2000": 70,
+"since2010": 14,
+"val": 187000,
+"yb": 1985
+},
+"rolling-meadows|IL": {
+"geo": "1765338",
+"hu": 9881,
+"own": 72,
+"place": "Rolling Meadows city",
+"pre1940": 2,
+"pre1980": 68,
+"pre2000": 89,
+"since2010": 3,
+"val": 326200,
+"yb": 1973
 },
 "romeoville|IL": {
 "geo": "1765442",
@@ -14920,6 +19937,66 @@
 "val": 154400,
 "yb": 1955
 },
+"romulus|MI": {
+"geo": "2669420",
+"hu": 10280,
+"own": 70,
+"place": "Romulus city",
+"pre1940": 4,
+"pre1980": 64,
+"pre2000": 80,
+"since2010": 8,
+"val": 159500,
+"yb": 1972
+},
+"rose-hill|VA": {
+"geo": "5168880",
+"hu": 7295,
+"own": 81,
+"place": "Rose Hill CDP",
+"pre1940": 2,
+"pre1980": 65,
+"pre2000": 87,
+"since2010": 5,
+"val": 687600,
+"yb": 1968
+},
+"roseburg|OR": {
+"geo": "4163650",
+"hu": 10343,
+"own": 54,
+"place": "Roseburg city",
+"pre1940": 15,
+"pre1980": 66,
+"pre2000": 88,
+"since2010": 5,
+"val": 289800,
+"yb": 1971
+},
+"roselle|IL": {
+"geo": "1765806",
+"hu": 8909,
+"own": 78,
+"place": "Roselle village",
+"pre1940": 3,
+"pre1980": 63,
+"pre2000": 91,
+"since2010": 3,
+"val": 344700,
+"yb": 1977
+},
+"roselle|NJ": {
+"geo": "3464620",
+"hu": 8687,
+"own": 55,
+"place": "Roselle borough",
+"pre1940": 32,
+"pre1980": 79,
+"pre2000": 88,
+"since2010": 10,
+"val": 379900,
+"yb": 1955
+},
 "rosemead|CA": {
 "geo": "0662896",
 "hu": 15447,
@@ -14931,6 +20008,30 @@
 "since2010": 2,
 "val": 807200,
 "yb": 1959
+},
+"rosemont|CA": {
+"geo": "0662910",
+"hu": 9016,
+"own": 62,
+"place": "Rosemont CDP",
+"pre1940": 1,
+"pre1980": 66,
+"pre2000": 90,
+"since2010": 2,
+"val": 460700,
+"yb": 1977
+},
+"rosemount|MN": {
+"geo": "2755726",
+"hu": 10175,
+"own": 87,
+"place": "Rosemount city",
+"pre1940": 3,
+"pre1980": 16,
+"pre2000": 50,
+"since2010": 19,
+"val": 424100,
+"yb": 2000
 },
 "rosenberg|TX": {
 "geo": "4863284",
@@ -15003,6 +20104,18 @@
 "since2010": 5,
 "val": 152600,
 "yb": 1968
+},
+"rotterdam|NY": {
+"geo": "3663924",
+"hu": 10516,
+"own": 76,
+"place": "Rotterdam CDP",
+"pre1940": 15,
+"pre1980": 77,
+"pre2000": 88,
+"since2010": 8,
+"val": 214400,
+"yb": 1957
 },
 "round-lake-beach|IL": {
 "geo": "1766040",
@@ -15100,6 +20213,30 @@
 "val": 172400,
 "yb": 1985
 },
+"ruston|LA": {
+"geo": "2266655",
+"hu": 9563,
+"own": 36,
+"place": "Ruston city",
+"pre1940": 1,
+"pre1980": 44,
+"pre2000": 78,
+"since2010": 12,
+"val": 225300,
+"yb": 1983
+},
+"sachse|TX": {
+"geo": "4864064",
+"hu": 10862,
+"own": 85,
+"place": "Sachse city",
+"pre1940": 0,
+"pre1980": 6,
+"pre2000": 33,
+"since2010": 34,
+"val": 406200,
+"yb": 2005
+},
 "sacramento|CA": {
 "geo": "0664000",
 "hu": 212485,
@@ -15123,6 +20260,42 @@
 "since2010": 2,
 "val": 60000,
 "yb": 1949
+},
+"saginaw|TX": {
+"geo": "4864112",
+"hu": 9200,
+"own": 68,
+"place": "Saginaw city",
+"pre1940": 0,
+"pre1980": 25,
+"pre2000": 50,
+"since2010": 20,
+"val": 298500,
+"yb": 2000
+},
+"sahuarita|AZ": {
+"geo": "0462140",
+"hu": 13682,
+"own": 81,
+"place": "Sahuarita town",
+"pre1940": 0,
+"pre1980": 4,
+"pre2000": 17,
+"since2010": 28,
+"val": 364300,
+"yb": 2006
+},
+"saint-andrews|SC": {
+"geo": "4562395",
+"hu": 11472,
+"own": 29,
+"place": "St. Andrews CDP",
+"pre1940": 1,
+"pre1980": 56,
+"pre2000": 85,
+"since2010": 5,
+"val": 161300,
+"yb": 1978
 },
 "saint-charles|IL": {
 "geo": "1766703",
@@ -15281,6 +20454,18 @@
 "val": 416900,
 "yb": 1980
 },
+"salem|VA": {
+"geo": "5170000",
+"hu": 11112,
+"own": 63,
+"place": "Salem city",
+"pre1940": 13,
+"pre1980": 70,
+"pre2000": 90,
+"since2010": 5,
+"val": 258600,
+"yb": 1971
+},
 "salinas|CA": {
 "geo": "0664224",
 "hu": 45249,
@@ -15376,6 +20561,18 @@
 "since2010": 15,
 "val": 235700,
 "yb": 1985
+},
+"san-benito|TX": {
+"geo": "4865036",
+"hu": 9367,
+"own": 66,
+"place": "San Benito city",
+"pre1940": 5,
+"pre1980": 40,
+"pre2000": 67,
+"since2010": 14,
+"val": 85300,
+"yb": 1987
 },
 "san-bernardino|CA": {
 "geo": "0665000",
@@ -15534,6 +20731,18 @@
 "val": 844200,
 "yb": 1959
 },
+"san-lorenzo|CA": {
+"geo": "0668112",
+"hu": 8816,
+"own": 67,
+"place": "San Lorenzo CDP",
+"pre1940": 6,
+"pre1980": 87,
+"pre2000": 94,
+"since2010": 2,
+"val": 847100,
+"yb": 1955
+},
 "san-luis-obispo|CA": {
 "geo": "0668154",
 "hu": 22250,
@@ -15618,6 +20827,18 @@
 "val": 410100,
 "yb": 2007
 },
+"sandusky|OH": {
+"geo": "3970380",
+"hu": 13137,
+"own": 50,
+"place": "Sandusky city",
+"pre1940": 32,
+"pre1980": 83,
+"pre2000": 94,
+"since2010": 1,
+"val": 113100,
+"yb": 1955
+},
 "sandy-springs|GA": {
 "geo": "1368516",
 "hu": 55203,
@@ -15654,6 +20875,18 @@
 "val": 309300,
 "yb": 1994
 },
+"sanford|ME": {
+"geo": "2365725",
+"hu": 10246,
+"own": 71,
+"place": "Sanford city",
+"pre1940": 23,
+"pre1980": 59,
+"pre2000": 86,
+"since2010": 4,
+"val": 280200,
+"yb": 1975
+},
 "sanford|NC": {
 "geo": "3759280",
 "hu": 12531,
@@ -15665,6 +20898,18 @@
 "since2010": 16,
 "val": 245400,
 "yb": 1985
+},
+"sanger|CA": {
+"geo": "0667056",
+"hu": 7688,
+"own": 64,
+"place": "Sanger city",
+"pre1940": 7,
+"pre1980": 47,
+"pre2000": 64,
+"since2010": 12,
+"val": 364800,
+"yb": 1983
 },
 "santa-ana|CA": {
 "geo": "0669000",
@@ -15798,6 +21043,18 @@
 "val": 727200,
 "yb": 1979
 },
+"sapulpa|OK": {
+"geo": "4065400",
+"hu": 9817,
+"own": 66,
+"place": "Sapulpa city",
+"pre1940": 11,
+"pre1980": 55,
+"pre2000": 73,
+"since2010": 11,
+"val": 171600,
+"yb": 1977
+},
 "sarasota|FL": {
 "geo": "1264175",
 "hu": 32324,
@@ -15821,6 +21078,18 @@
 "since2010": 16,
 "val": 478100,
 "yb": 1975
+},
+"saratoga-springs|UT": {
+"geo": "4967825",
+"hu": 12583,
+"own": 85,
+"place": "Saratoga Springs city",
+"pre1940": 0,
+"pre1980": 1,
+"pre2000": 6,
+"since2010": 58,
+"val": 605500,
+"yb": 2012
 },
 "saratoga|CA": {
 "geo": "0670280",
@@ -15930,6 +21199,19 @@
 "val": 317100,
 "yb": 2002
 },
+"scotch-plains|NJ": {
+"geo": "3403966060",
+"hu": 8840,
+"kind": "county subdivision",
+"own": 79,
+"place": "Scotch Plains township",
+"pre1940": 14,
+"pre1980": 81,
+"pre2000": 92,
+"since2010": 4,
+"val": 718200,
+"yb": 1960
+},
 "scottsdale|AZ": {
 "geo": "0465000",
 "hu": 139168,
@@ -15953,6 +21235,30 @@
 "since2010": 2,
 "val": 158100,
 "yb": 1938
+},
+"seal-beach|CA": {
+"geo": "0670686",
+"hu": 14632,
+"own": 77,
+"place": "Seal Beach city",
+"pre1940": 3,
+"pre1980": 89,
+"pre2000": 95,
+"since2010": 2,
+"val": 486800,
+"yb": 1966
+},
+"searcy|AR": {
+"geo": "0563020",
+"hu": 10016,
+"own": 54,
+"place": "Searcy city",
+"pre1940": 2,
+"pre1980": 38,
+"pre2000": 72,
+"since2010": 12,
+"val": 188500,
+"yb": 1989
 },
 "seaside|CA": {
 "geo": "0670742",
@@ -15990,6 +21296,30 @@
 "val": 938600,
 "yb": 1976
 },
+"sebastian|FL": {
+"geo": "1264825",
+"hu": 12976,
+"own": 85,
+"place": "Sebastian city",
+"pre1940": 0,
+"pre1980": 11,
+"pre2000": 59,
+"since2010": 12,
+"val": 317000,
+"yb": 1995
+},
+"sedalia|MO": {
+"geo": "2966440",
+"hu": 10203,
+"own": 57,
+"place": "Sedalia city",
+"pre1940": 21,
+"pre1980": 69,
+"pre2000": 83,
+"since2010": 10,
+"val": 143000,
+"yb": 1964
+},
 "seguin|TX": {
 "geo": "4866644",
 "hu": 13397,
@@ -16001,6 +21331,18 @@
 "since2010": 26,
 "val": 249400,
 "yb": 1990
+},
+"selma|CA": {
+"geo": "0670882",
+"hu": 7794,
+"own": 60,
+"place": "Selma city",
+"pre1940": 5,
+"pre1980": 47,
+"pre2000": 71,
+"since2010": 8,
+"val": 315300,
+"yb": 1983
 },
 "severna-park|MD": {
 "geo": "2471200",
@@ -16086,6 +21428,18 @@
 "val": 174200,
 "yb": 1959
 },
+"shelbyville|TN": {
+"geo": "4767760",
+"hu": 9498,
+"own": 51,
+"place": "Shelbyville city",
+"pre1940": 4,
+"pre1980": 42,
+"pre2000": 71,
+"since2010": 12,
+"val": 244000,
+"yb": 1985
+},
 "shelby|MI": {
 "geo": "2609972820",
 "hu": 33882,
@@ -16098,6 +21452,18 @@
 "since2010": 11,
 "val": 354500,
 "yb": 1989
+},
+"shelby|NC": {
+"geo": "3761200",
+"hu": 10758,
+"own": 60,
+"place": "Shelby city",
+"pre1940": 11,
+"pre1980": 70,
+"pre2000": 85,
+"since2010": 4,
+"val": 197200,
+"yb": 1970
 },
 "shelton|CT": {
 "geo": "0968100",
@@ -16147,6 +21513,30 @@
 "val": 811100,
 "yb": 1969
 },
+"shoreview|MN": {
+"geo": "2759998",
+"hu": 11580,
+"own": 80,
+"place": "Shoreview city",
+"pre1940": 2,
+"pre1980": 49,
+"pre2000": 86,
+"since2010": 7,
+"val": 383700,
+"yb": 1981
+},
+"short-pump|VA": {
+"geo": "5172272",
+"hu": 12025,
+"own": 58,
+"place": "Short Pump CDP",
+"pre1940": 0,
+"pre1980": 4,
+"pre2000": 53,
+"since2010": 21,
+"val": 568900,
+"yb": 1999
+},
 "shreveport|LA": {
 "geo": "2270000",
 "hu": 90007,
@@ -16184,6 +21574,18 @@
 "val": 278900,
 "yb": 1990
 },
+"sidney|OH": {
+"geo": "3972424",
+"hu": 9433,
+"own": 62,
+"place": "Sidney city",
+"pre1940": 22,
+"pre1980": 62,
+"pre2000": 87,
+"since2010": 5,
+"val": 169900,
+"yb": 1971
+},
 "sierra-vista|AZ": {
 "geo": "0466820",
 "hu": 20662,
@@ -16195,6 +21597,18 @@
 "since2010": 11,
 "val": 254200,
 "yb": 1990
+},
+"silver-firs|WA": {
+"geo": "5364380",
+"hu": 7719,
+"own": 89,
+"place": "Silver Firs CDP",
+"pre1940": 1,
+"pre1980": 14,
+"pre2000": 60,
+"since2010": 10,
+"val": 859900,
+"yb": 1997
 },
 "silver-spring|MD": {
 "geo": "2472450",
@@ -16219,6 +21633,18 @@
 "since2010": 5,
 "val": 823800,
 "yb": 1980
+},
+"simpsonville|SC": {
+"geo": "4566580",
+"hu": 10582,
+"own": 68,
+"place": "Simpsonville city",
+"pre1940": 1,
+"pre1980": 25,
+"pre2000": 51,
+"since2010": 30,
+"val": 299300,
+"yb": 1999
 },
 "sioux-city|IA": {
 "geo": "1973335",
@@ -16268,6 +21694,31 @@
 "val": 217700,
 "yb": 1979
 },
+"smithfield|RI": {
+"geo": "4400766200",
+"hu": 8220,
+"kind": "county subdivision",
+"own": 82,
+"place": "Smithfield town",
+"pre1940": 15,
+"pre1980": 56,
+"pre2000": 87,
+"since2010": 7,
+"val": 446400,
+"yb": 1976
+},
+"smithtown|NY": {
+"geo": "3667851",
+"hu": 8235,
+"own": 89,
+"place": "Smithtown CDP",
+"pre1940": 6,
+"pre1980": 74,
+"pre2000": 91,
+"since2010": 2,
+"val": 704700,
+"yb": 1967
+},
 "smyrna|GA": {
 "geo": "1371492",
 "hu": 27040,
@@ -16304,6 +21755,42 @@
 "val": 144500,
 "yb": 2000
 },
+"soledad|CA": {
+"geo": "0672520",
+"hu": 4829,
+"own": 58,
+"place": "Soledad city",
+"pre1940": 1,
+"pre1980": 25,
+"pre2000": 55,
+"since2010": 16,
+"val": 595900,
+"yb": 1996
+},
+"solon|OH": {
+"geo": "3972928",
+"hu": 9170,
+"own": 84,
+"place": "Solon city",
+"pre1940": 3,
+"pre1980": 49,
+"pre2000": 84,
+"since2010": 8,
+"val": 392900,
+"yb": 1980
+},
+"somerset|NJ": {
+"geo": "3468370",
+"hu": 9750,
+"own": 73,
+"place": "Somerset CDP",
+"pre1940": 3,
+"pre1980": 49,
+"pre2000": 93,
+"since2010": 2,
+"val": 438800,
+"yb": 1980
+},
 "somerville|MA": {
 "geo": "2562535",
 "hu": 37756,
@@ -16327,6 +21814,54 @@
 "since2010": 5,
 "val": 140400,
 "yb": 1955
+},
+"south-bradenton|FL": {
+"geo": "1267258",
+"hu": 15013,
+"own": 55,
+"place": "South Bradenton CDP",
+"pre1940": 1,
+"pre1980": 68,
+"pre2000": 94,
+"since2010": 3,
+"val": 167200,
+"yb": 1975
+},
+"south-el-monte|CA": {
+"geo": "0672996",
+"hu": 5292,
+"own": 51,
+"place": "South El Monte city",
+"pre1940": 5,
+"pre1980": 77,
+"pre2000": 89,
+"since2010": 6,
+"val": 601000,
+"yb": 1959
+},
+"south-elgin|IL": {
+"geo": "1770720",
+"hu": 8803,
+"own": 79,
+"place": "South Elgin village",
+"pre1940": 3,
+"pre1980": 22,
+"pre2000": 58,
+"since2010": 14,
+"val": 339100,
+"yb": 1997
+},
+"south-euclid|OH": {
+"geo": "3973264",
+"hu": 9173,
+"own": 82,
+"place": "South Euclid city",
+"pre1940": 15,
+"pre1980": 93,
+"pre2000": 97,
+"since2010": 2,
+"val": 153700,
+"yb": 1954
 },
 "south-gate|CA": {
 "geo": "0673080",
@@ -16352,6 +21887,18 @@
 "val": 543600,
 "yb": 1997
 },
+"south-holland|IL": {
+"geo": "1770850",
+"hu": 7730,
+"own": 83,
+"place": "South Holland village",
+"pre1940": 4,
+"pre1980": 84,
+"pre2000": 93,
+"since2010": 1,
+"val": 217200,
+"yb": 1966
+},
 "south-jordan|UT": {
 "geo": "4970850",
 "hu": 27365,
@@ -16364,6 +21911,114 @@
 "val": 650500,
 "yb": 2007
 },
+"south-lake-tahoe|CA": {
+"geo": "0673108",
+"hu": 16662,
+"own": 51,
+"place": "South Lake Tahoe city",
+"pre1940": 2,
+"pre1980": 74,
+"pre2000": 90,
+"since2010": 4,
+"val": 682400,
+"yb": 1973
+},
+"south-laurel|MD": {
+"geo": "2473650",
+"hu": 11630,
+"own": 41,
+"place": "South Laurel CDP",
+"pre1940": 3,
+"pre1980": 59,
+"pre2000": 85,
+"since2010": 8,
+"val": 458100,
+"yb": 1977
+},
+"south-milwaukee|WI": {
+"geo": "5575125",
+"hu": 8885,
+"own": 67,
+"place": "South Milwaukee city",
+"pre1940": 25,
+"pre1980": 77,
+"pre2000": 92,
+"since2010": 1,
+"val": 235700,
+"yb": 1958
+},
+"south-pasadena|CA": {
+"geo": "0673220",
+"hu": 10817,
+"own": 44,
+"place": "South Pasadena city",
+"pre1940": 33,
+"pre1980": 87,
+"pre2000": 96,
+"since2010": 1,
+"val": 1640000,
+"yb": 1953
+},
+"south-plainfield|NJ": {
+"geo": "3469390",
+"hu": 8530,
+"own": 86,
+"place": "South Plainfield borough",
+"pre1940": 4,
+"pre1980": 71,
+"pre2000": 82,
+"since2010": 8,
+"val": 470900,
+"yb": 1964
+},
+"south-portland|ME": {
+"geo": "2371990",
+"hu": 12782,
+"own": 58,
+"place": "South Portland city",
+"pre1940": 25,
+"pre1980": 61,
+"pre2000": 81,
+"since2010": 8,
+"val": 441200,
+"yb": 1968
+},
+"south-riding|VA": {
+"geo": "5174100",
+"hu": 10510,
+"own": 83,
+"place": "South Riding CDP",
+"pre1940": 0,
+"pre1980": 2,
+"pre2000": 23,
+"since2010": 29,
+"val": 746200,
+"yb": 2006
+},
+"south-saint-paul|MN": {
+"geo": "2761492",
+"hu": 8639,
+"own": 70,
+"place": "South St. Paul city",
+"pre1940": 23,
+"pre1980": 77,
+"pre2000": 88,
+"since2010": 3,
+"val": 281600,
+"yb": 1958
+},
+"south-salt-lake|UT": {
+"geo": "4971070",
+"hu": 11876,
+"own": 38,
+"place": "South Salt Lake city",
+"pre1940": 10,
+"pre1980": 44,
+"pre2000": 63,
+"since2010": 27,
+"val": 410200,
+"yb": 1986
+},
 "south-san-francisco|CA": {
 "geo": "0673262",
 "hu": 23515,
@@ -16375,6 +22030,18 @@
 "since2010": 7,
 "val": 1188800,
 "yb": 1965
+},
+"south-san-jose-hills|CA": {
+"geo": "0673290",
+"hu": 4158,
+"own": 78,
+"place": "South San Jose Hills CDP",
+"pre1940": 1,
+"pre1980": 82,
+"pre2000": 93,
+"since2010": 3,
+"val": 544400,
+"yb": 1964
 },
 "south-valley|NM": {
 "geo": "3574520",
@@ -16399,6 +22066,19 @@
 "since2010": 3,
 "val": 708300,
 "yb": 1957
+},
+"south-windsor|CT": {
+"geo": "0911071390",
+"hu": 10272,
+"kind": "county subdivision",
+"own": 85,
+"place": "South Windsor town",
+"pre1940": 7,
+"pre1980": 50,
+"pre2000": 83,
+"since2010": 9,
+"val": 375100,
+"yb": 1980
 },
 "southaven|MS": {
 "geo": "2869280",
@@ -16640,6 +22320,19 @@
 "val": 358700,
 "yb": 1976
 },
+"springfield|PA": {
+"geo": "4204573032",
+"hu": 8912,
+"kind": "county subdivision",
+"own": 94,
+"place": "Springfield township",
+"pre1940": 12,
+"pre1980": 92,
+"pre2000": 96,
+"since2010": 1,
+"val": 414900,
+"yb": 1955
+},
 "springfield|VA": {
 "geo": "5174592",
 "hu": 10801,
@@ -16724,6 +22417,18 @@
 "val": 579300,
 "yb": 1975
 },
+"starkville|MS": {
+"geo": "2870240",
+"hu": 14407,
+"own": 34,
+"place": "Starkville city",
+"pre1940": 4,
+"pre1980": 35,
+"pre2000": 66,
+"since2010": 18,
+"val": 299900,
+"yb": 1990
+},
 "state-college|PA": {
 "geo": "4273808",
 "hu": 13261,
@@ -16760,6 +22465,42 @@
 "since2010": 16,
 "val": 197900,
 "yb": 1989
+},
+"statesville|NC": {
+"geo": "3764740",
+"hu": 13538,
+"own": 52,
+"place": "Statesville city",
+"pre1940": 12,
+"pre1980": 48,
+"pre2000": 70,
+"since2010": 14,
+"val": 248000,
+"yb": 1982
+},
+"staunton|VA": {
+"geo": "5175216",
+"hu": 12397,
+"own": 61,
+"place": "Staunton city",
+"pre1940": 20,
+"pre1980": 78,
+"pre2000": 88,
+"since2010": 5,
+"val": 259200,
+"yb": 1962
+},
+"stephenville|TX": {
+"geo": "4870208",
+"hu": 9095,
+"own": 44,
+"place": "Stephenville city",
+"pre1940": 6,
+"pre1980": 45,
+"pre2000": 68,
+"since2010": 21,
+"val": 241300,
+"yb": 1984
 },
 "sterling-heights|MI": {
 "geo": "2676460",
@@ -16845,6 +22586,18 @@
 "val": 243500,
 "yb": 1999
 },
+"stoneham|MA": {
+"geo": "2567700",
+"hu": 10196,
+"own": 71,
+"place": "Stoneham CDP",
+"pre1940": 25,
+"pre1980": 70,
+"pre2000": 88,
+"since2010": 8,
+"val": 671900,
+"yb": 1964
+},
 "stoughton|MA": {
 "geo": "2502167945",
 "hu": 11742,
@@ -16918,6 +22671,18 @@
 "val": 347400,
 "yb": 1996
 },
+"sugar-hill|GA": {
+"geo": "1374180",
+"hu": 8978,
+"own": 80,
+"place": "Sugar Hill city",
+"pre1940": 0,
+"pre1980": 9,
+"pre2000": 41,
+"since2010": 31,
+"val": 413400,
+"yb": 2003
+},
 "sugar-land|TX": {
 "geo": "4870808",
 "hu": 39946,
@@ -16942,6 +22707,42 @@
 "val": 579500,
 "yb": 1984
 },
+"suitland|MD": {
+"geo": "2475725",
+"hu": 11533,
+"own": 37,
+"place": "Suitland CDP",
+"pre1940": 2,
+"pre1980": 63,
+"pre2000": 92,
+"since2010": 2,
+"val": 334800,
+"yb": 1973
+},
+"sulphur|LA": {
+"geo": "2273640",
+"hu": 10195,
+"own": 75,
+"place": "Sulphur city",
+"pre1940": 2,
+"pre1980": 51,
+"pre2000": 75,
+"since2010": 19,
+"val": 182900,
+"yb": 1980
+},
+"summerlin-south|NV": {
+"geo": "3270900",
+"hu": 14709,
+"own": 70,
+"place": "Summerlin South CDP",
+"pre1940": 0,
+"pre1980": 1,
+"pre2000": 14,
+"since2010": 26,
+"val": 672400,
+"yb": 2006
+},
 "summerville|SC": {
 "geo": "4570270",
 "hu": 22776,
@@ -16954,6 +22755,18 @@
 "val": 328100,
 "yb": 2001
 },
+"summit|NJ": {
+"geo": "3471430",
+"hu": 8786,
+"own": 68,
+"place": "Summit city",
+"pre1940": 33,
+"pre1980": 86,
+"pre2000": 92,
+"since2010": 2,
+"val": 994500,
+"yb": 1953
+},
 "sumter|SC": {
 "geo": "4570405",
 "hu": 18739,
@@ -16965,6 +22778,18 @@
 "since2010": 17,
 "val": 199100,
 "yb": 1986
+},
+"sun-city-west|AZ": {
+"geo": "0470355",
+"hu": 19120,
+"own": 88,
+"place": "Sun City West CDP",
+"pre1940": 0,
+"pre1980": 20,
+"pre2000": 84,
+"since2010": 1,
+"val": 377800,
+"yb": 1989
 },
 "sun-city|AZ": {
 "geo": "0470320",
@@ -16989,6 +22814,18 @@
 "since2010": 24,
 "val": 365700,
 "yb": 1999
+},
+"sunny-isles-beach|FL": {
+"geo": "1269555",
+"hu": 19666,
+"own": 54,
+"place": "Sunny Isles Beach city",
+"pre1940": 0,
+"pre1980": 47,
+"pre2000": 69,
+"since2010": 10,
+"val": 549100,
+"yb": 1983
 },
 "sunnyvale|CA": {
 "geo": "0677000",
@@ -17049,6 +22886,18 @@
 "since2010": 22,
 "val": 435100,
 "yb": 2005
+},
+"sweetwater|FL": {
+"geo": "1270345",
+"hu": 7080,
+"own": 42,
+"place": "Sweetwater city",
+"pre1940": 0,
+"pre1980": 48,
+"pre2000": 92,
+"since2010": 4,
+"val": 294200,
+"yb": 1981
 },
 "syracuse|NY": {
 "geo": "3673000",
@@ -17134,6 +22983,18 @@
 "val": 420400,
 "yb": 1985
 },
+"tarpon-springs|FL": {
+"geo": "1271150",
+"hu": 13421,
+"own": 81,
+"place": "Tarpon Springs city",
+"pre1940": 6,
+"pre1980": 40,
+"pre2000": 83,
+"since2010": 7,
+"val": 340700,
+"yb": 1984
+},
 "taunton|MA": {
 "geo": "2569170",
 "hu": 25188,
@@ -17157,6 +23018,18 @@
 "since2010": 5,
 "val": 433800,
 "yb": 1982
+},
+"taylors|SC": {
+"geo": "4571395",
+"hu": 10584,
+"own": 74,
+"place": "Taylors CDP",
+"pre1940": 1,
+"pre1980": 45,
+"pre2000": 77,
+"since2010": 9,
+"val": 257500,
+"yb": 1983
 },
 "taylor|MI": {
 "geo": "2679000",
@@ -17219,6 +23092,18 @@
 "val": 961800,
 "yb": 1959
 },
+"temple-terrace|FL": {
+"geo": "1271400",
+"hu": 12079,
+"own": 50,
+"place": "Temple Terrace city",
+"pre1940": 1,
+"pre1980": 43,
+"pre2000": 86,
+"since2010": 5,
+"val": 334800,
+"yb": 1982
+},
 "temple|TX": {
 "geo": "4872176",
 "hu": 37299,
@@ -17242,6 +23127,18 @@
 "since2010": 9,
 "val": 115700,
 "yb": 1957
+},
+"terrytown|LA": {
+"geo": "2275180",
+"hu": 9723,
+"own": 49,
+"place": "Terrytown CDP",
+"pre1940": 1,
+"pre1980": 60,
+"pre2000": 93,
+"since2010": 3,
+"val": 220300,
+"yb": 1976
 },
 "tewksbury|MA": {
 "geo": "2501769415",
@@ -17316,6 +23213,18 @@
 "since2010": 29,
 "val": 383900,
 "yb": 2001
+},
+"the-crossings|FL": {
+"geo": "1271567",
+"hu": 8492,
+"own": 73,
+"place": "The Crossings CDP",
+"pre1940": 0,
+"pre1980": 46,
+"pre2000": 96,
+"since2010": 1,
+"val": 463300,
+"yb": 1981
 },
 "the-hammocks|FL": {
 "geo": "1271569",
@@ -17545,6 +23454,18 @@
 "val": 160700,
 "yb": 1953
 },
+"trotwood|OH": {
+"geo": "3977504",
+"hu": 12254,
+"own": 58,
+"place": "Trotwood city",
+"pre1940": 9,
+"pre1980": 85,
+"pre2000": 94,
+"since2010": 1,
+"val": 113200,
+"yb": 1963
+},
 "troy|MI": {
 "geo": "2680700",
 "hu": 34883,
@@ -17569,6 +23490,18 @@
 "val": 206500,
 "yb": 1938
 },
+"troy|OH": {
+"geo": "3977588",
+"hu": 11733,
+"own": 66,
+"place": "Troy city",
+"pre1940": 16,
+"pre1980": 61,
+"pre2000": 78,
+"since2010": 8,
+"val": 217400,
+"yb": 1972
+},
 "trumbull|CT": {
 "geo": "0977278",
 "hu": 3815,
@@ -17580,6 +23513,18 @@
 "since2010": 7,
 "val": 486000,
 "yb": 1965
+},
+"trussville|AL": {
+"geo": "0176944",
+"hu": 9813,
+"own": 92,
+"place": "Trussville city",
+"pre1940": 3,
+"pre1980": 19,
+"pre2000": 52,
+"since2010": 20,
+"val": 370300,
+"yb": 1999
 },
 "tualatin|OR": {
 "geo": "4174950",
@@ -17628,6 +23573,18 @@
 "since2010": 6,
 "val": 266200,
 "yb": 1979
+},
+"tukwila|WA": {
+"geo": "5372625",
+"hu": 8522,
+"own": 40,
+"place": "Tukwila city",
+"pre1940": 7,
+"pre1980": 48,
+"pre2000": 80,
+"since2010": 13,
+"val": 489000,
+"yb": 1981
 },
 "tulare|CA": {
 "geo": "0680644",
@@ -17701,6 +23658,18 @@
 "val": 950400,
 "yb": 1983
 },
+"twentynine-palms|CA": {
+"geo": "0680994",
+"hu": 10642,
+"own": 38,
+"place": "Twentynine Palms city",
+"pre1940": 2,
+"pre1980": 39,
+"pre2000": 72,
+"since2010": 9,
+"val": 268200,
+"yb": 1985
+},
 "twin-falls|ID": {
 "geo": "1682810",
 "hu": 21838,
@@ -17737,6 +23706,18 @@
 "val": 1104900,
 "yb": 1980
 },
+"union-city|GA": {
+"geo": "1378324",
+"hu": 11861,
+"own": 40,
+"place": "Union City city",
+"pre1940": 1,
+"pre1980": 23,
+"pre2000": 45,
+"since2010": 21,
+"val": 245600,
+"yb": 2002
+},
 "union-city|NJ": {
 "geo": "3474630",
 "hu": 27408,
@@ -17748,6 +23729,18 @@
 "since2010": 6,
 "val": 471600,
 "yb": 1961
+},
+"uniondale|NY": {
+"geo": "3676089",
+"hu": 9214,
+"own": 70,
+"place": "Uniondale CDP",
+"pre1940": 11,
+"pre1980": 71,
+"pre2000": 79,
+"since2010": 12,
+"val": 539000,
+"yb": 1956
 },
 "union|NJ": {
 "geo": "3474478",
@@ -17772,6 +23765,18 @@
 "since2010": 4,
 "val": 306700,
 "yb": 1949
+},
+"university-park|TX": {
+"geo": "4874492",
+"hu": 7444,
+"own": 83,
+"place": "University Park city",
+"pre1940": 18,
+"pre1980": 37,
+"pre2000": 64,
+"since2010": 18,
+"val": 1861800,
+"yb": 1990
 },
 "university-place|WA": {
 "geo": "5373465",
@@ -17881,6 +23886,18 @@
 "val": 182800,
 "yb": 1986
 },
+"valinda|CA": {
+"geo": "0681638",
+"hu": 4954,
+"own": 79,
+"place": "Valinda CDP",
+"pre1940": 3,
+"pre1980": 89,
+"pre2000": 94,
+"since2010": 2,
+"val": 636700,
+"yb": 1957
+},
 "vallejo|CA": {
 "geo": "0681666",
 "hu": 47084,
@@ -17929,6 +23946,18 @@
 "val": 393700,
 "yb": 1996
 },
+"van-buren|AR": {
+"geo": "0571480",
+"hu": 9862,
+"own": 66,
+"place": "Van Buren city",
+"pre1940": 4,
+"pre1980": 36,
+"pre2000": 74,
+"since2010": 7,
+"val": 181500,
+"yb": 1990
+},
 "vancouver|WA": {
 "geo": "5374060",
 "hu": 85421,
@@ -17940,6 +23969,18 @@
 "since2010": 14,
 "val": 462400,
 "yb": 1988
+},
+"venice|FL": {
+"geo": "1273900",
+"hu": 20966,
+"own": 80,
+"place": "Venice city",
+"pre1940": 2,
+"pre1980": 42,
+"pre2000": 66,
+"since2010": 19,
+"val": 434700,
+"yb": 1986
 },
 "ventura|CA": {
 "geo": "0665042",
@@ -17953,6 +23994,30 @@
 "val": 827300,
 "yb": 1973
 },
+"vernon-hills|IL": {
+"geo": "1777694",
+"hu": 11497,
+"own": 67,
+"place": "Vernon Hills village",
+"pre1940": 0,
+"pre1980": 31,
+"pre2000": 65,
+"since2010": 11,
+"val": 412300,
+"yb": 1991
+},
+"vero-beach-south|FL": {
+"geo": "1274200",
+"hu": 14236,
+"own": 80,
+"place": "Vero Beach South CDP",
+"pre1940": 0,
+"pre1980": 31,
+"pre2000": 69,
+"since2010": 7,
+"val": 335200,
+"yb": 1987
+},
 "vestavia-hills|AL": {
 "geo": "0178552",
 "hu": 15014,
@@ -17964,6 +24029,18 @@
 "since2010": 9,
 "val": 530000,
 "yb": 1978
+},
+"vicksburg|MS": {
+"geo": "2876720",
+"hu": 10478,
+"own": 55,
+"place": "Vicksburg city",
+"pre1940": 14,
+"pre1980": 73,
+"pre2000": 92,
+"since2010": 3,
+"val": 125900,
+"yb": 1967
 },
 "victoria|TX": {
 "geo": "4875428",
@@ -17989,6 +24066,18 @@
 "val": 385600,
 "yb": 1994
 },
+"villa-park|IL": {
+"geo": "1777993",
+"hu": 8847,
+"own": 76,
+"place": "Villa Park village",
+"pre1940": 20,
+"pre1980": 86,
+"pre2000": 95,
+"since2010": 1,
+"val": 329000,
+"yb": 1958
+},
 "vineland|NJ": {
 "geo": "3476070",
 "hu": 22768,
@@ -18000,6 +24089,18 @@
 "since2010": 5,
 "val": 240700,
 "yb": 1971
+},
+"vineyard|CA": {
+"geo": "0682852",
+"hu": 12814,
+"own": 75,
+"place": "Vineyard CDP",
+"pre1940": 1,
+"pre1980": 9,
+"pre2000": 48,
+"since2010": 20,
+"val": 596000,
+"yb": 2000
 },
 "virginia-beach|VA": {
 "geo": "5182000",
@@ -18061,6 +24162,30 @@
 "val": 221700,
 "yb": 1979
 },
+"wade-hampton|SC": {
+"geo": "4573870",
+"hu": 9661,
+"own": 65,
+"place": "Wade Hampton CDP",
+"pre1940": 0,
+"pre1980": 73,
+"pre2000": 89,
+"since2010": 5,
+"val": 339000,
+"yb": 1973
+},
+"wadsworth|OH": {
+"geo": "3980304",
+"hu": 10909,
+"own": 68,
+"place": "Wadsworth city",
+"pre1940": 13,
+"pre1980": 53,
+"pre2000": 73,
+"since2010": 9,
+"val": 247900,
+"yb": 1978
+},
 "waipahu|HI": {
 "geo": "1579700",
 "hu": 9800,
@@ -18085,6 +24210,18 @@
 "val": 474500,
 "yb": 2009
 },
+"wakefield|MA": {
+"geo": "2572250",
+"hu": 11750,
+"own": 71,
+"place": "Wakefield CDP",
+"pre1940": 32,
+"pre1980": 71,
+"pre2000": 83,
+"since2010": 9,
+"val": 723500,
+"yb": 1956
+},
 "waldorf|MD": {
 "geo": "2481175",
 "hu": 31417,
@@ -18096,6 +24233,18 @@
 "since2010": 20,
 "val": 407600,
 "yb": 1992
+},
+"walker|MI": {
+"geo": "2682960",
+"hu": 10861,
+"own": 65,
+"place": "Walker city",
+"pre1940": 5,
+"pre1980": 45,
+"pre2000": 79,
+"since2010": 5,
+"val": 295200,
+"yb": 1984
 },
 "walla-walla|WA": {
 "geo": "5375775",
@@ -18181,6 +24330,18 @@
 "val": 354600,
 "yb": 1961
 },
+"wasco|CA": {
+"geo": "0683542",
+"hu": 6763,
+"own": 58,
+"place": "Wasco city",
+"pre1940": 5,
+"pre1980": 48,
+"pre2000": 67,
+"since2010": 17,
+"val": 273600,
+"yb": 1983
+},
 "washington-dc|DC": {
 "geo": "1150000",
 "hu": 361014,
@@ -18192,6 +24353,30 @@
 "since2010": 16,
 "val": 737100,
 "yb": 1958
+},
+"washington|UT": {
+"geo": "4981960",
+"hu": 13751,
+"own": 75,
+"place": "Washington city",
+"pre1940": 0,
+"pre1980": 9,
+"pre2000": 28,
+"since2010": 45,
+"val": 570400,
+"yb": 2008
+},
+"watauga|TX": {
+"geo": "4876672",
+"hu": 8299,
+"own": 78,
+"place": "Watauga city",
+"pre1940": 0,
+"pre1980": 36,
+"pre2000": 86,
+"since2010": 3,
+"val": 250500,
+"yb": 1984
 },
 "waterbury|CT": {
 "geo": "0980000",
@@ -18254,6 +24439,30 @@
 "val": 158600,
 "yb": 1945
 },
+"watertown|SD": {
+"geo": "4669300",
+"hu": 11110,
+"own": 65,
+"place": "Watertown city",
+"pre1940": 17,
+"pre1980": 52,
+"pre2000": 72,
+"since2010": 14,
+"val": 229400,
+"yb": 1979
+},
+"watertown|WI": {
+"geo": "5583975",
+"hu": 9478,
+"own": 62,
+"place": "Watertown city",
+"pre1940": 31,
+"pre1980": 66,
+"pre2000": 84,
+"since2010": 4,
+"val": 222100,
+"yb": 1969
+},
 "watsonville|CA": {
 "geo": "0683668",
 "hu": 15790,
@@ -18314,6 +24523,18 @@
 "val": 339000,
 "yb": 1954
 },
+"waverly|MI": {
+"geo": "2684800",
+"hu": 11742,
+"own": 56,
+"place": "Waverly CDP",
+"pre1940": 3,
+"pre1980": 52,
+"pre2000": 90,
+"since2010": 3,
+"val": 234600,
+"yb": 1979
+},
 "waxahachie|TX": {
 "geo": "4876816",
 "hu": 16840,
@@ -18325,6 +24546,18 @@
 "since2010": 39,
 "val": 336500,
 "yb": 2004
+},
+"waynesboro|VA": {
+"geo": "5183680",
+"hu": 10510,
+"own": 60,
+"place": "Waynesboro city",
+"pre1940": 12,
+"pre1980": 62,
+"pre2000": 81,
+"since2010": 9,
+"val": 245500,
+"yb": 1969
 },
 "wayne|NJ": {
 "geo": "3403177840",
@@ -18350,6 +24583,30 @@
 "since2010": 27,
 "val": 312100,
 "yb": 1998
+},
+"webster-groves|MO": {
+"geo": "2978154",
+"hu": 9921,
+"own": 76,
+"place": "Webster Groves city",
+"pre1940": 35,
+"pre1980": 80,
+"pre2000": 95,
+"since2010": 3,
+"val": 387600,
+"yb": 1952
+},
+"wekiwa-springs|FL": {
+"geo": "1275725",
+"hu": 9931,
+"own": 78,
+"place": "Wekiwa Springs CDP",
+"pre1940": 0,
+"pre1980": 45,
+"pre2000": 91,
+"since2010": 4,
+"val": 453600,
+"yb": 1981
 },
 "wellesley|MA": {
 "geo": "2574210",
@@ -18472,6 +24729,18 @@
 "val": 426200,
 "yb": 1980
 },
+"west-carson|CA": {
+"geo": "0684144",
+"hu": 8623,
+"own": 71,
+"place": "West Carson CDP",
+"pre1940": 1,
+"pre1980": 67,
+"pre2000": 88,
+"since2010": 8,
+"val": 689700,
+"yb": 1973
+},
 "west-chicago|IL": {
 "geo": "1780060",
 "hu": 7745,
@@ -18592,6 +24861,42 @@
 "val": 770200,
 "yb": 1988
 },
+"west-melbourne|FL": {
+"geo": "1276500",
+"hu": 11713,
+"own": 73,
+"place": "West Melbourne city",
+"pre1940": 0,
+"pre1980": 19,
+"pre2000": 40,
+"since2010": 28,
+"val": 377100,
+"yb": 2003
+},
+"west-memphis|AR": {
+"geo": "0574540",
+"hu": 11152,
+"own": 46,
+"place": "West Memphis city",
+"pre1940": 2,
+"pre1980": 61,
+"pre2000": 86,
+"since2010": 5,
+"val": 120100,
+"yb": 1975
+},
+"west-mifflin|PA": {
+"geo": "4283512",
+"hu": 8972,
+"own": 80,
+"place": "West Mifflin borough",
+"pre1940": 13,
+"pre1980": 86,
+"pre2000": 95,
+"since2010": 1,
+"val": 151600,
+"yb": 1956
+},
 "west-milford|NJ": {
 "geo": "3403179460",
 "hu": 10142,
@@ -18617,6 +24922,18 @@
 "val": 465600,
 "yb": 1966
 },
+"west-odessa|TX": {
+"geo": "4877728",
+"hu": 13069,
+"own": 75,
+"place": "West Odessa CDP",
+"pre1940": 0,
+"pre1980": 26,
+"pre2000": 65,
+"since2010": 23,
+"val": 126300,
+"yb": 1990
+},
 "west-orange|NJ": {
 "geo": "3401379800",
 "hu": 17870,
@@ -18641,6 +24958,30 @@
 "since2010": 12,
 "val": 414200,
 "yb": 1988
+},
+"west-pensacola|FL": {
+"geo": "1276675",
+"hu": 10250,
+"own": 49,
+"place": "West Pensacola CDP",
+"pre1940": 3,
+"pre1980": 74,
+"pre2000": 86,
+"since2010": 5,
+"val": 116100,
+"yb": 1963
+},
+"west-puente-valley|CA": {
+"geo": "0684774",
+"hu": 5315,
+"own": 78,
+"place": "West Puente Valley CDP",
+"pre1940": 3,
+"pre1980": 93,
+"pre2000": 96,
+"since2010": 3,
+"val": 632300,
+"yb": 1956
 },
 "west-sacramento|CA": {
 "geo": "0684816",
@@ -18678,6 +25019,18 @@
 "val": 321500,
 "yb": 1958
 },
+"west-springfield|VA": {
+"geo": "5184976",
+"hu": 7833,
+"own": 85,
+"place": "West Springfield CDP",
+"pre1940": 1,
+"pre1980": 66,
+"pre2000": 96,
+"since2010": 1,
+"val": 637300,
+"yb": 1974
+},
 "west-valley-city|UT": {
 "geo": "4983470",
 "hu": 41433,
@@ -18689,6 +25042,30 @@
 "since2010": 10,
 "val": 419100,
 "yb": 1985
+},
+"west-whittier-los-nietos|CA": {
+"geo": "0684921",
+"hu": 6825,
+"own": 76,
+"place": "West Whittier-Los Nietos CDP",
+"pre1940": 6,
+"pre1980": 88,
+"pre2000": 97,
+"since2010": 1,
+"val": 638900,
+"yb": 1954
+},
+"westchase|FL": {
+"geo": "1276062",
+"hu": 10473,
+"own": 64,
+"place": "Westchase CDP",
+"pre1940": 0,
+"pre1980": 2,
+"pre2000": 49,
+"since2010": 19,
+"val": 559500,
+"yb": 2000
 },
 "westchester|FL": {
 "geo": "1276075",
@@ -18750,6 +25127,19 @@
 "val": 953400,
 "yb": 1953
 },
+"westford|MA": {
+"geo": "2501776135",
+"hu": 9241,
+"kind": "county subdivision",
+"own": 86,
+"place": "Westford town",
+"pre1940": 16,
+"pre1980": 45,
+"pre2000": 79,
+"since2010": 11,
+"val": 748500,
+"yb": 1983
+},
 "westlake|OH": {
 "geo": "3983622",
 "hu": 15559,
@@ -18798,6 +25188,18 @@
 "val": 532400,
 "yb": 1987
 },
+"westmont|IL": {
+"geo": "1780645",
+"hu": 11526,
+"own": 55,
+"place": "Westmont village",
+"pre1940": 5,
+"pre1980": 60,
+"pre2000": 85,
+"since2010": 3,
+"val": 379100,
+"yb": 1976
+},
 "weston|FL": {
 "geo": "1276582",
 "hu": 23227,
@@ -18809,6 +25211,18 @@
 "since2010": 2,
 "val": 695600,
 "yb": 1995
+},
+"westport|CT": {
+"geo": "0983586",
+"hu": 1260,
+"own": 83,
+"place": "Westport Village CDP",
+"pre1940": 29,
+"pre1980": 56,
+"pre2000": 86,
+"since2010": 8,
+"val": 1631500,
+"yb": 1964
 },
 "wethersfield|CT": {
 "geo": "0984970",
@@ -18882,6 +25296,18 @@
 "val": 146500,
 "yb": 1949
 },
+"white-bear-lake|MN": {
+"geo": "2769970",
+"hu": 11060,
+"own": 68,
+"place": "White Bear Lake city",
+"pre1940": 10,
+"pre1980": 62,
+"pre2000": 86,
+"since2010": 6,
+"val": 331800,
+"yb": 1969
+},
 "white-plains|NY": {
 "geo": "3681677",
 "hu": 27561,
@@ -18893,6 +25319,19 @@
 "since2010": 7,
 "val": 620800,
 "yb": 1961
+},
+"whitehall-township|PA": {
+"geo": "4207784528",
+"hu": 12069,
+"kind": "county subdivision",
+"own": 62,
+"place": "Whitehall township",
+"pre1940": 16,
+"pre1980": 70,
+"pre2000": 88,
+"since2010": 4,
+"val": 262100,
+"yb": 1967
 },
 "whittier|CA": {
 "geo": "0685292",
@@ -19003,6 +25442,18 @@
 "val": 286200,
 "yb": 2003
 },
+"willoughby|OH": {
+"geo": "3985484",
+"hu": 12393,
+"own": 63,
+"place": "Willoughby city",
+"pre1940": 10,
+"pre1980": 58,
+"pre2000": 84,
+"since2010": 8,
+"val": 216900,
+"yb": 1976
+},
 "wilmette|IL": {
 "geo": "1782075",
 "hu": 10679,
@@ -19027,6 +25478,18 @@
 "val": 231400,
 "yb": 1946
 },
+"wilmington|MA": {
+"geo": "2580195",
+"hu": 8077,
+"own": 88,
+"place": "Wilmington CDP",
+"pre1940": 8,
+"pre1980": 51,
+"pre2000": 80,
+"since2010": 8,
+"val": 680500,
+"yb": 1979
+},
 "wilmington|NC": {
 "geo": "3774440",
 "hu": 62836,
@@ -19038,6 +25501,18 @@
 "since2010": 18,
 "val": 383800,
 "yb": 1989
+},
+"wilsonville|OR": {
+"geo": "4182800",
+"hu": 11075,
+"own": 49,
+"place": "Wilsonville city",
+"pre1940": 1,
+"pre1980": 16,
+"pre2000": 54,
+"since2010": 25,
+"val": 615300,
+"yb": 1998
 },
 "wilson|NC": {
 "geo": "3774540",
@@ -19051,6 +25526,18 @@
 "val": 210700,
 "yb": 1983
 },
+"winchester|MA": {
+"geo": "2580545",
+"hu": 8521,
+"own": 82,
+"place": "Winchester CDP",
+"pre1940": 39,
+"pre1980": 78,
+"pre2000": 92,
+"since2010": 4,
+"val": 1215200,
+"yb": 1954
+},
 "winchester|VA": {
 "geo": "5186720",
 "hu": 12541,
@@ -19063,6 +25550,18 @@
 "val": 343000,
 "yb": 1968
 },
+"windham|CT": {
+"geo": "0971250",
+"hu": 523,
+"own": 80,
+"place": "South Windham CDP",
+"pre1940": 40,
+"pre1980": 87,
+"pre2000": 96,
+"since2010": 0,
+"val": 214100,
+"yb": 1945
+},
 "windsor|CA": {
 "geo": "0685922",
 "hu": 9650,
@@ -19074,6 +25573,18 @@
 "since2010": 2,
 "val": 801100,
 "yb": 1993
+},
+"windsor|CO": {
+"geo": "0885485",
+"hu": 15463,
+"own": 78,
+"place": "Windsor town",
+"pre1940": 3,
+"pre1980": 11,
+"pre2000": 29,
+"since2010": 47,
+"val": 604000,
+"yb": 2009
 },
 "windsor|CT": {
 "geo": "0987140",
@@ -19110,6 +25621,18 @@
 "since2010": 12,
 "val": 233800,
 "yb": 1981
+},
+"winter-gardens|CA": {
+"geo": "0685992",
+"hu": 8176,
+"own": 63,
+"place": "Winter Gardens CDP",
+"pre1940": 1,
+"pre1980": 63,
+"pre2000": 86,
+"since2010": 7,
+"val": 608600,
+"yb": 1977
 },
 "winter-garden|FL": {
 "geo": "1278250",
@@ -19171,6 +25694,18 @@
 "val": 673500,
 "yb": 1968
 },
+"woodburn|OR": {
+"geo": "4183750",
+"hu": 9894,
+"own": 64,
+"place": "Woodburn city",
+"pre1940": 7,
+"pre1980": 55,
+"pre2000": 79,
+"since2010": 9,
+"val": 331800,
+"yb": 1978
+},
 "woodbury|MN": {
 "geo": "2771428",
 "hu": 29990,
@@ -19195,6 +25730,18 @@
 "val": 548200,
 "yb": 1981
 },
+"woodlawn|VA": {
+"geo": "5187410",
+"hu": 7973,
+"own": 59,
+"place": "Woodlawn CDP",
+"pre1940": 1,
+"pre1980": 64,
+"pre2000": 95,
+"since2010": 2,
+"val": 367200,
+"yb": 1975
+},
 "woodridge|IL": {
 "geo": "1783245",
 "hu": 14000,
@@ -19218,6 +25765,18 @@
 "since2010": 31,
 "val": 436500,
 "yb": 2005
+},
+"woodstock|IL": {
+"geo": "1783349",
+"hu": 10846,
+"own": 72,
+"place": "Woodstock city",
+"pre1940": 15,
+"pre1980": 39,
+"pre2000": 68,
+"since2010": 7,
+"val": 245700,
+"yb": 1989
 },
 "woonsocket|RI": {
 "geo": "4480780",
@@ -19255,6 +25814,30 @@
 "val": 374400,
 "yb": 1951
 },
+"wright|FL": {
+"geo": "1278800",
+"hu": 12011,
+"own": 54,
+"place": "Wright CDP",
+"pre1940": 0,
+"pre1980": 32,
+"pre2000": 72,
+"since2010": 10,
+"val": 306100,
+"yb": 1989
+},
+"wyandotte|MI": {
+"geo": "2688900",
+"hu": 11471,
+"own": 74,
+"place": "Wyandotte city",
+"pre1940": 30,
+"pre1980": 90,
+"pre2000": 95,
+"since2010": 2,
+"val": 166900,
+"yb": 1951
+},
 "wylie|TX": {
 "geo": "4880356",
 "hu": 19511,
@@ -19279,6 +25862,18 @@
 "val": 225200,
 "yb": 1969
 },
+"xenia|OH": {
+"geo": "3986772",
+"hu": 11820,
+"own": 61,
+"place": "Xenia city",
+"pre1940": 16,
+"pre1980": 71,
+"pre2000": 84,
+"since2010": 3,
+"val": 162400,
+"yb": 1971
+},
 "yakima|WA": {
 "geo": "5380010",
 "hu": 37467,
@@ -19290,6 +25885,18 @@
 "since2010": 8,
 "val": 297600,
 "yb": 1972
+},
+"yarmouth|MA": {
+"geo": "2582595",
+"hu": 3404,
+"own": 92,
+"place": "Yarmouth Port CDP",
+"pre1940": 5,
+"pre1980": 51,
+"pre2000": 90,
+"since2010": 3,
+"val": 604900,
+"yb": 1980
 },
 "yonkers|NY": {
 "geo": "3684000",
@@ -19363,6 +25970,30 @@
 "val": 502100,
 "yb": 1978
 },
+"yucca-valley|CA": {
+"geo": "0687056",
+"hu": 10204,
+"own": 63,
+"place": "Yucca Valley town",
+"pre1940": 0,
+"pre1980": 55,
+"pre2000": 83,
+"since2010": 4,
+"val": 363400,
+"yb": 1978
+},
+"yukon|OK": {
+"geo": "4082950",
+"hu": 10061,
+"own": 69,
+"place": "Yukon city",
+"pre1940": 2,
+"pre1980": 53,
+"pre2000": 77,
+"since2010": 12,
+"val": 198900,
+"yb": 1979
+},
 "yuma|AZ": {
 "geo": "0485540",
 "hu": 44663,
@@ -19374,6 +26005,42 @@
 "since2010": 15,
 "val": 230000,
 "yb": 1990
+},
+"zanesville|OH": {
+"geo": "3988084",
+"hu": 12236,
+"own": 44,
+"place": "Zanesville city",
+"pre1940": 40,
+"pre1980": 75,
+"pre2000": 91,
+"since2010": 1,
+"val": 123700,
+"yb": 1950
+},
+"zionsville|IN": {
+"geo": "1886372",
+"hu": 12066,
+"own": 84,
+"place": "Zionsville town",
+"pre1940": 4,
+"pre1980": 24,
+"pre2000": 52,
+"since2010": 25,
+"val": 587800,
+"yb": 1999
+},
+"zion|IL": {
+"geo": "1784220",
+"hu": 9374,
+"own": 58,
+"place": "Zion city",
+"pre1940": 18,
+"pre1980": 64,
+"pre2000": 89,
+"since2010": 1,
+"val": 183800,
+"yb": 1971
 }
 },
 "nat_val": 332700,
