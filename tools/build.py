@@ -1289,6 +1289,11 @@ def inspection_html(r, c, cty):
     insp = [SVC_INSPECT[f] for f in fl if f in SVC_INSPECT][:3]
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
     local = citygen.join(insp) if insp else "wear, leaks and storm damage"
+    if r["pop"] < 60000:
+        d = census_for(c, r["st"])
+        when = (f"Since the median home here was built in {d['yb']}, " + ("most roofs are on at least their second round, so an inspection before buying or selling is especially worth it." if d["yb"] < 1995 else "many original roofs are reaching the age where a first inspection pays off.")) if d else "Book one before you buy or sell a home, after any big storm, or every couple of years once a roof is 10 to 15 years old."
+        return (f'<h2 id="inspection">Roof inspection in {c}: free, and what\'s checked</h2><p>Roof inspections through Bedrock Roof are free. Pick "Inspection" on the form and an independent roofer serving {where} will check the roof covering, flashing, gutters and attic, then give you a written summary and a quote if anything needs work, with no obligation. '
+                f'Around {c}, inspectors look closely at {local}. {when} See <a href="/roof-inspection/">what a roof inspection includes</a> and <a href="/free-roof-inspection/">free roof inspections</a>.</p>')
     return f"""<h2 id="inspection">Roof inspection in {c}: free, and what's checked</h2><p>Roof inspections through Bedrock Roof are free. Pick "Inspection" on the form and an independent roof inspection company or roofer serving {where} will set a time, look the roof over and give you a written report and, if anything needs fixing, a written quote. There is no obligation to hire them. Around {c}, inspectors look closely at {local}.</p>
 <p>A good roof inspection in {c} covers:</p><ul>
 <li><b>Roof covering</b>: missing, cracked, curling or hail-bruised shingles, granule loss, or splits and blisters on a flat roof membrane.</li>
@@ -1313,16 +1318,119 @@ def services_html(r, c, cty, sname="", ac=None):
     mshort = [citygen.MAT_SHORT[f] for f in fl if f in citygen.MAT_SHORT][:2]
     shing = (f"Around {c}, ask about {' and '.join(mshort)}." if mshort else f"Ask any roofer in {c} which shingle line and warranty they are quoting.")
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
+    _mt = [MAINT[f] for f in fl if f in MAINT][:3]
+    maint = ("Here, " + "; ".join(_mt) + ". " if _mt else "Clean gutters each fall and spring and check for missing or lifted shingles after big storms. ") + "Look for stains on ceilings and in the attic, and have an older roof inspected every couple of years."
+    if r["pop"] < 60000:
+        return (f'<h2>Roofing services in {c}</h2>'
+            f'<h3 id="emergency">Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos, then have the damaged area tarped until a permanent repair, and keep the receipts for your insurer. Pick "Repair or leak" or "Storm damage" on the form above. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>'
+            f'<h3 id="asphalt">Asphalt shingle roofers near {c}: cost and options</h3><p>An architectural asphalt shingle roof in {c} costs roughly <b>${ac["lo"]:.2f} to ${ac["hi"]:.2f} per square foot</b> installed with tear-off, about {ac["b_lo"]} to {ac["b_hi"]} for a 2,000-square-foot roof ({sname} prices). {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>'
+            f'<h3>Flat roof and rubber roofing (EPDM, TPO, PVC) in {c}</h3><p>For flat or low-slope roofs on porches, additions, garages and commercial buildings, pick "Flat roof" or "Commercial" on the form and we match you with a flat and rubber roofing contractor serving {c}. {flat} See <a href="/flat-roof-repair/">flat roof repair</a>.</p>'
+            f'<h3 id="insurance">Insurance claims and financing in {c}</h3><p>A roofer can photograph storm damage and write an estimate for your insurer (coverage is always the insurer\'s call; see <a href="/roof-insurance-claim/">how to file a roof insurance claim</a>), and many offer <a href="/roof-financing/">financing</a>: get the APR and total cost in writing.</p>'
+            f'<h3>Roof maintenance in {c}</h3><p>{maint}</p>')
     return f"""<h2>Roofing services in {c}</h2><p>Every request goes to an independent local roofer serving {where}. Here's what to expect for the most common jobs.</p>
 <h3 id="emergency">Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
 <h3 id="asphalt">Asphalt shingle roofers near {c}: cost and options</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. An architectural asphalt shingle roof in {c} costs roughly <b>${ac['lo']:.2f} to ${ac['hi']:.2f} per square foot</b> installed with tear-off, or about {ac['b_lo']} to {ac['b_hi']} for a typical 2,000-square-foot roof (national installed averages adjusted for {sname} prices). Basic 3-tab shingles cost a little less but usually last 15 to 20 years versus 25 to 30 for architectural, and carry lower wind ratings. {shing} To find an asphalt shingle roofer near you in {c}, pick "New roof" or "Repair or leak" on the <a href="#quote">free quote form</a>. See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
 <h3>Flat roof and rubber roofing (EPDM, TPO, PVC) in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. Not every roofer works on them, so pick "Flat roof" or "Commercial" on the form and we match you with a flat and rubber roofing contractor serving {c}. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
 <h3 id="insurance">Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many insurance claim roofing contractors will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how to file a roof insurance claim</a> and <a href="/insurance-roof-replacement/">does homeowners insurance cover roof replacement</a>.</p>
 <h3 id="financing">Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
-<h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. Clean gutters each fall and spring, check for missing or lifted shingles after big storms, look for stains on ceilings and in the attic, and have an older roof inspected every couple of years. Ask any roofer you meet whether they offer a yearly maintenance check.</p>"""
+<h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. {maint}</p>"""
 
 RECS = citygen.load()
 PAGE_KEYS = {(slug(r["n"]), r["st"]) for r in RECS}
+
+import bisect as _bis, zlib as _zl
+_HL = {}
+def _hl(key):
+    if key not in _HL: _HL[key] = sorted(v[key] for v in HAIL["cities"].values()) if HAIL else []
+    return _HL[key]
+def _pct(key, x):
+    lst = _hl(key)
+    return int(round(100 * _bis.bisect_left(lst, x) / len(lst))) if lst else 0
+IMPACT_DISCOUNT_ST = {"TX", "OK", "KS", "NE", "CO", "MN", "IA", "MO", "SD", "ND", "AL", "MS", "IL", "IN", "KY", "AR", "TN", "LA"}
+FORTIFIED_ST = {"AL", "LA", "MS", "SC", "NC", "GA", "OK"}
+
+def outlook_html(r, c, st, m, near):
+    """City-specific roof outlook built from this city's own numbers (Census, NOAA, climate, coast),
+    compared with its neighbors, so the advice differs from town to town."""
+    sname = STATES[st][0]; d = census_for(c, st); k = _hk(c, st); h = HAIL["cities"].get(k) if HAIL else None
+    out = []
+    if d and d.get("hu"):
+        b0009 = max(0, 100 - d["pre2000"] - d["since2010"])
+        due = round(d["hu"] / 22 / 10) * 10
+        if due >= 50:
+            out.append(f"With about {d['hu']:,} homes and apartments, and a shingle roof lasting roughly 20 to 25 years, we estimate that around <b>{due:,} roofs a year</b> in {c} reach replacement age.")
+        if b0009 >= 12:
+            out.append(f"About {b0009}% of homes here were built from 2000 to 2009. Most of those original roofs are now 17 to 26 years old, so that wave of houses is due for a first replacement now.")
+        if d.get("own") is not None and d["own"] < 50:
+            out.append(f"Only about {d['own']}% of homes in {c} are owner-occupied, so many roofs here are a landlord's job; our <a href=\"/rental-property-roofing/\">rental property roofing guide</a> covers repairs, tenants and taxes.")
+    if h:
+        n = HAIL["last"] - HAIL["first"] + 1; per = h["h1"] / n
+        hp = _pct("h1", h["h1"]); wp = _pct("w", h["w"])
+        if h["h1"] >= 1 and hp >= 60:
+            disc = f" In {sname}, many insurers discount premiums for a Class 4 (impact-rated) roof, so ask your agent before you choose shingles." if st in IMPACT_DISCOUNT_ST else ""
+            out.append(f"{c} averages about <b>{per:.1f} reports a year of hail an inch or larger</b> within {HAIL['radius_mi']} miles, more than {hp}% of the cities we cover. That makes <a href=\"/impact-resistant-shingles/\">impact-resistant (Class 4) shingles</a> worth pricing on any new roof here.{disc}")
+        elif h["h1"] >= 1:
+            out.append(f"Severe hail is less common in {c} than in much of the country ({h['h1']} reports of inch-plus hail nearby in {n} years; {100 - hp}% of the cities we cover had more), so standard architectural shingles are usually enough unless you want an insurance discount.")
+        else:
+            out.append(f"NOAA has no reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} in {n} years, so hail-rated shingles are rarely worth the extra cost here; sun, wind and water are the bigger concerns.")
+        if h["w"] and wp >= 70:
+            out.append(f"Damaging wind is more frequent here than in {wp}% of our cities ({h['w']} reports of 58 mph or stronger nearby), so ask for shingles rated for 110 to 130 mph and the manufacturer's high-wind nailing pattern.")
+    if r.get("coast_km") is not None and r["coast_km"] <= 8:
+        out.append(f"{c} is within about {max(1, citygen.km_mi(r['coast_km']))} miles of the {citygen.OCEAN.get(r.get('ocean'), 'ocean')}, where salt air corrodes standard steel flashing and fasteners. Ask for stainless or coated fasteners and aluminum or coated flashing.")
+    kg = r.get("kg") or ""
+    if kg.startswith("D"):
+        out.append(f"With {c}'s cold, snowy winters, the details that matter most are ice and water shield at the eaves and valleys and good attic ventilation, which together prevent most ice dams.")
+    elif kg.startswith("BW") or kg == "BSh":
+        out.append(f"In {c}'s dry, sunny climate, roofs wear from UV and heat more than from rain: lighter or reflective shingles, tile with a fresh underlayment, or a coated low-slope roof all hold up better.")
+    elif kg in ("Cfb", "Csb") and r["st"] in ("WA", "OR"):
+        out.append(f"{c}'s long wet season keeps roofs damp for months, so moss control (zinc strips or treated shingles) and clean gutters do more for roof life here than almost anything else.")
+    # compare with the nearest covered neighbor
+    if d and near:
+        nn, ns, nmi = near[0]; nd = census_for(nn, ns)
+        if nd and abs(nd["yb"] - d["yb"]) >= 6:
+            older = c if d["yb"] < nd["yb"] else nn
+            out.append(f"Homes in {c} are typically {'older' if older == c else 'newer'} than in nearby <a href=\"{city_path(nn, ns)}\">{nn}</a> ({nmi} miles away): median year built {d['yb']} versus {nd['yb']}.")
+    if len(out) < 2: return ""
+    return f'<h2 id="outlook">What this means for a roof in {c}</h2><ul>' + "".join(f"<li>{x}</li>" for x in out) + "</ul>"
+
+MAINT = {"snow": "after heavy snow, rake the first few feet of the roof from the ground and watch for icicles at the eaves (a sign of an ice dam)",
+ "ice": "after ice storms, look for split gutters and lifted shingles at the eaves",
+ "hail": "after any hailstorm with stones an inch or larger, have the roof checked even if nothing leaks, since claims have deadlines",
+ "hurricane": "before storm season, check that shingles are sealed down and flashing is tight, and trim limbs over the roof",
+ "noreaster": "after nor'easters, check flashing at chimneys and walls, where wind-driven rain gets in",
+ "salt": "every year or two, look for rust on flashing, vents and fasteners from the salt air",
+ "heat": "every few years, check sealants, pipe boots and flashing, which dry out and crack in strong sun",
+ "wildfire": "before fire season, clear needles and leaves from gutters, valleys and the roof",
+ "rain": "each fall and spring, clear moss and debris and keep gutters flowing",
+ "humid": "watch for algae streaks and soft spots at the eaves, and keep gutters clear for summer downpours",
+ "tropical": "check sealants and metal for rust after the wet season",
+ "severe": "after spring storms, walk around the house and look for missing shingles, dented vents and granules in the gutters"}
+
+GEN_FAQ_ROT = 2
+_BYNAME = {}
+def _dir(a, b):
+    import math
+    dy = b["lat"] - a["lat"]; dx = (b["lon"] - a["lon"]) * math.cos(math.radians(a["lat"]))
+    ang = (math.degrees(math.atan2(dx, dy)) + 360) % 360
+    return ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"][int((ang + 22.5) // 45) % 8]
+
+def where_html(r):
+    """Where the town sits relative to the nearest bigger city on the site, and its size rank in the state."""
+    if not r.get("lat"): return ""
+    c, st = r["n"], r["st"]
+    if not _BYNAME:
+        for x in RECS: _BYNAME[(x["n"], x["st"])] = x
+    big = [x for x in RECS if x["pop"] > max(2 * r["pop"], 100000) and x.get("lat") and x is not r]
+    if not big: return ""
+    b = min(big, key=lambda x: citygen.dist_km(r, x)); km = citygen.dist_km(r, b)
+    if km > 160: return ""
+    mi = citygen.km_mi(km); sname = STATES[st][0]
+    rk = r.get("rank")
+    rk_s = f" It is about the {rk}{'th' if 10 <= rk % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(rk % 10, 'th')}-largest place in {sname} by population." if rk and rk > 1 and r["pop"] < 100000 else ""
+    hub = f'<a href="{city_path(b["n"], b["st"])}">{b["n"]}</a>'
+    reach = (f"Many roofers based in and around {hub} also work in {c}, so you can often choose between a local company and a larger regional one." if mi <= 45
+             else f"{c} is far enough from {hub} that a roofer based in or near {c} is usually the better choice for repairs and warranty visits.")
+    return f"<p>{c} is about {mi} miles {_dir(b, r)} of {hub}.{rk_s} {reach}</p>"
 
 def city_page(r):
     c, st, clim = r["n"], r["st"], r["clim"]
@@ -1381,8 +1489,40 @@ def city_page(r):
      (f"Do roofers in {c} offer financing?", f"Many roofing companies offer payment plans or third-party financing. Ask for the APR, term and total cost in writing and compare it with your bank or credit union. Mention it on the form and the roofer can go over options."),
  (f"Do I need a permit to replace my roof in {c}?", f"Usually, yes. Your roofer should pull it with the {c} building department{f' or {cty}' if cty else ''} and show it to you before work starts."),
     ]
+    # Generic service questions: keep two per city (stable rotation) so the FAQ isn't the same on every page
+    _gen_q = ("Can I get emergency roof repair", "Is a roof inspection in", "Can a roofer in", "Do roofers in")
+    _gen = [x for x in fq if x[0].startswith(_gen_q)]
+    _keep = set()
+    if _gen:
+        _k0 = _zl.crc32(f"{c}|{st}".encode()) % len(_gen)
+        _keep = {_gen[(_k0 + i) % len(_gen)][0] for i in range(min(GEN_FAQ_ROT, len(_gen)))}
+    fq = [x for x in fq if not x[0].startswith(_gen_q) or x[0] in _keep]
+    _h = HAIL["cities"].get(_hk(c, st)) if HAIL else None
+    if _h:
+        _n = HAIL["last"] - HAIL["first"] + 1
+        fq.insert(3, (f"Does {c} get a lot of hail?", (f"Yes, more than most places: NOAA logged {_h['h1']} reports of hail an inch or larger within {HAIL['radius_mi']} miles of {c} from {HAIL['first']} to {HAIL['last']}, in {_h['yrs']} of {_n} years, with stones up to {_h['hmax']:.2f} inches. More than {_pct("h1", _h['h1'])}% of the cities we cover had fewer. Have the roof inspected after any big hailstorm." if _pct("h1", _h['h1']) >= 60 and _h['h1'] else
+            (f"Not much. NOAA logged {_h['h1']} reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} in {_n} years, fewer than most cities we cover. " if _h['h1'] else f"Rarely. NOAA has no reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} from {HAIL['first']} to {HAIL['last']}. ")
+            + (f"Damaging wind is the bigger risk: {_h['w']} reports of 58 mph or stronger nearby." if _h['w'] >= 20 else "Wear from sun, wind and rain is the bigger risk to roofs here."))))
+    _mt = [MAINT[f] for f in r["flags"] if f in MAINT][:2]
+    if _mt:
+        fq.append((f"How do I make a roof last longer in {c}?", f"Around {c}, " + "; and ".join(_mt) + ". Have an older roof inspected every couple of years, and fix small leaks before they reach the decking."))
+    if r["pop"] < 60000:  # these repeat sections already on the page for smaller towns
+        fq = [x for x in fq if not x[0].startswith(("How much does a commercial roof cost", "Do you help with flat", "How much does an asphalt shingle roof cost"))]
     if housing_faq(c, st): fq.insert(2, housing_faq(c, st))
     fq.insert(2, (f"Which roofing companies in {c}, {st} provide roof repair and replacement services?", f"Most established roofing companies serving {c}, {st} handle both roof repair and full roof replacement, and many also do emergency tarping, inspections, insurance claim estimates and flat or commercial roofs. Bedrock Roof doesn't rank or endorse companies; instead, a free request on this page goes to one independent roofing contractor serving {c} that does the type of job you pick. Before you hire any {c} roofer, check the {sname} license rules, ask for proof of liability and workers' comp insurance, and compare at least two written quotes."))
+    if r["pop"] >= 60000:
+        comp_html = f"""<h2 id="companies">Roofing companies in {c}, {st}: how to pick one for repair or replacement</h2><p>Most roofing companies in {c} do both roof repair and roof replacement, but they differ on flat and commercial roofs, metal, insurance claim work and how fast they answer emergencies. Shortlist two or three that:</p><ul><li>have a real local address and several years of work around {c}{f' or {cty}' if cty else ''};</li><li>meet {sname}'s licensing rules (see above) and show current liability and workers' comp insurance;</li><li>pull the permit and put the scope, materials, warranty and payment schedule in writing;</li><li>have recent reviews on more than one independent site, and no pressure to sign on the spot.</li></ul><p>Don't want to call around? <a href="#quote">Request a free quote</a> and we'll pass it to one independent roofing contractor serving {c} for the job you need, with no obligation. Already have a quote? <a href="#qcheck">Get a free second opinion</a>. More tips: <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams to avoid</a>.</p>"""
+    else:
+        _yrs = "a real local address and several years of work around " + c + (f" or {cty}" if cty else "")
+        comp_html = (f'<h2 id="companies">Roofing companies in {c}, {st}: how to pick one for repair or replacement</h2><p>In a town the size of {c}, many roofers also work the surrounding area, so shortlist two or three with {_yrs}, proof of liability and workers\' comp insurance, {sname}\'s licensing (see above), a written scope and warranty, and recent reviews on more than one site. '
+                     f'Or <a href="#quote">request a free quote</a> and we\'ll pass it to one independent roofing contractor serving {c}, with no obligation. Already have a quote? <a href="#qcheck">Get a free second opinion</a>. See <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams to avoid</a>.</p>')
+    if r["pop"] >= 60000:
+        com_html = f"""<h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or see <a href="/commercial-roofing/">commercial roofing costs and services</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
+{com_cost_html(c, sname, lvl, cm)}
+<h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
+<h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>"""
+    else:
+        com_html = small_com_html(r, c, sname, lvl, cm)
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
 <p class="sub">Roof replacement, roof repair, emergency tarping and inspections: get a free written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. No obligation.</p>
@@ -1394,22 +1534,20 @@ def city_page(r):
 <p class="links jump"><a href="#replacement">Roof replacement</a><a href="#repair">Roof repair</a><a href="#emergency">Emergency repair</a><a href="#inspection">Roof inspection</a><a href="#commercial">Commercial roofing</a><a href="#insurance">Insurance claims</a><a href="#financing">Financing</a></p>
 <p><a href="/roof-cost-calculator/">Estimate what a new roof could cost with our free calculator &rarr;</a></p>
 {recent_storms_html(c, st)}
-<h2>Roofing in {c}, {st}: what to know</h2><p>{r['local']}</p>
+<h2>Roofing in {c}, {st}: what to know</h2><p>{r['local']}</p>{where_html(r)}
 <h3>{c} roofing snapshot</h3>{table}
 {housing_html(c, st, m['avg'])}<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
-<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a {c} roofer.</p>
+{outlook_html(r, c, st, m, near)}
+<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a roofer in {c}.</p>
 <h2 id="repair">Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs around {c} should cost about {usd(m['rlo'])} to {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 {inspection_html(r, c, cty)}
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
 <h2>Best time to replace a roof in {c}</h2><p>{when_a}</p>
 <div class="callout"><b>Local tip:</b> {cl['tip']}</div>
 <h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]} Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
-<h2 id="companies">Roofing companies in {c}, {st}: how to pick one for repair or replacement</h2><p>Most roofing companies in {c} do both roof repair and roof replacement, but they differ on flat and commercial roofs, metal, insurance claim work and how fast they answer emergencies. Shortlist two or three that:</p><ul><li>have a real local address and several years of work around {c}{f' or {cty}' if cty else ''};</li><li>meet {sname}'s licensing rules (see above) and show current liability and workers' comp insurance;</li><li>pull the permit and put the scope, materials, warranty and payment schedule in writing;</li><li>have recent reviews on more than one independent site, and no pressure to sign on the spot.</li></ul><p>Don't want to call around? <a href="#quote">Request a free quote</a> and we'll pass it to one independent roofing contractor serving {c} for the job you need, with no obligation. Already have a quote? <a href="#qcheck">Get a free second opinion</a>. More tips: <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams to avoid</a>.</p>
+{comp_html}
 {services_html(r, c, cty, sname, ac)}
-<h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or see <a href="/commercial-roofing/">commercial roofing costs and services</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
-{com_cost_html(c, sname, lvl, cm)}
-<h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
-<h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
+{com_html}
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
 </div><div class="wrap narrow inform">{QCHECK}</div><div class="wrap narrow prose">
 <h2>Helpful guides</h2><p class="links">{city_guides(r)}</p>
@@ -1454,6 +1592,19 @@ def com_cost_html(c, sname, lvl, cm):
             f'These are 2026 national averages from <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations</a> '
             f'adjusted for {sname}\'s price level ({lvl}); TPO usually lands at the low end and PVC at the high end, and a roof coating often costs less. '
             f'A free commercial roof inspection gives you a real number for your building.</p>')
+
+def small_com_html(r, c, sname, lvl, cm):
+    """Shorter commercial section for towns under 60,000 people, tuned to the town's climate."""
+    fl = r["flags"]
+    tip = next((SVC_FLAT[f] for f in fl if f in SVC_FLAT), "Ponding water near drains is the most common cause of flat roof leaks, so ask how each roofer would fix drainage.")
+    d = census_for(r["n"], r["st"])
+    apt = f" About {100 - d['own']}% of homes in {c} are rented, so apartment and HOA roofs are a big share of the work here." if d and d.get("own") is not None and d["own"] < 55 else ""
+    return (f'<h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a store, office, church, warehouse, apartments or an HOA in {c}? '
+            f'We also connect property owners and managers with independent commercial roofers for TPO, EPDM, PVC and modified bitumen roofs, metal roofs and coatings.{apt} '
+            f'A single-ply roof in {c} runs roughly <b>${cm["tlo"]:.2f} to ${cm["thi"]:.2f} per square foot</b> with tear-off and insulation, or ${cm["rlo"]:.2f} to ${cm["rhi"]:.2f} as a recover, '
+            f'about ${cm["b_lo"]:,} to ${cm["b_hi"]:,} for a 10,000-square-foot building (2026 national averages adjusted for {sname}, {lvl}). '
+            f'Choose "Commercial" or "Apts / HOA" on the form, or see <a href="/commercial-roofing/">commercial roofing costs and services</a>, '
+            f'<a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace</a>.</p>')
 
 def price_level(rpp):
     if rpp >= 106: return "well above the national average"
