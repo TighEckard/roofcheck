@@ -1,48 +1,44 @@
 # Bedrock SEO direction
 
-Written by the weekly SEO manager task. The daily page task reads this first and follows it.
-Last updated: 2026-12-13 (v2: corrected plan from Riside, which gets nearly all signups from about 1,400 city pages).
+Written by the weekly SEO pace review. The daily page task reads this first and follows it.
+Last updated: 2026-12-14 (weekly review #1 under the Riside playbook).
 
-## Numbers this week
-- Google Search Console (28d, data thru 12-10): 15 clicks, 63.5K impressions, avg position 53.4.
-- Page indexing (12-13): 1.53K indexed, 139 discovered-not-indexed, 13 crawled-not-indexed. Manual actions: none.
-- Leads: 0 real quote requests. About 18 real visitors in 7 days.
+## Numbers this week (GSC data still only thru 12-10; Google has not refreshed in 4 days)
+- 7 days: 7 clicks (prev 7d: 4), 20.7K impressions (prev 18.2K), avg position 47.0 (prev 54.1). Clicks UP.
+- 28 days: 15 clicks, 63.5K impressions, avg position 53.4.
+- Page indexing (report dated 12-10): 1.54K indexed, 192 discovered-not-indexed, 12 crawled-not-indexed (~0.7%),
+  1 canonical alternate. Manual actions: none.
+- Spot-check (URL inspection, 12-14): 12-02 batch (30k-37k towns, 12 days old) 4/4 indexed. 12-12 and 12-13
+  batches (769 pages, 1-2 days old) 0/8 known to Google yet: too new to judge, not a warning sign.
+- Leads: 0 real quote requests. ~18 real visitors/7d.
+- Top pages 28d: denver-co 576 imp, storm-damage 577, roof-restoration 390, springfield-mo (2 clicks), severn-md (2 clicks).
 
-## What works (Riside, corrected 12-13)
-- Volume of local landing pages is the engine. Smaller towns have less competition, so cover every town with real demand.
-- Ship in batches of about 50 to 150 pages a day. Double while GSC shows new pages getting indexed. Slow down at the first drop.
-- Heavy effort on every page. Never one template with only the city name swapped.
+## Pace decision: DOUBLE to 100 pages/day
+- Why: older batches were fully indexed within ~7-10 days, crawled-not-indexed is 0.7% (well under 5%), clicks rose,
+  no manual action. The 12-12/12-13 batches are untested, so 100 (not 150) is the cap this week.
+- Batch size: 100 new pages per day (split across the types below). Next week's size is set by this file.
+- Rules for next week: go to 150 if most 12-12/12-13 city pages are indexed by ~12-21 and crawled-not-indexed stays
+  under 5%. Halve (min 10) if crawled-not-indexed passes 5%, clicks fall two weeks in a row, or one page type is mostly
+  "crawled - currently not indexed" (pause that type and improve it). Any manual action: stop new pages, improve only.
+- Note: no page-builder PR shipped on 12-14. If a day is missed, do not double up the next day; just keep the pace.
 
-## Assessment
-- 1,665 /roofers/ city pages live. About 72% of each page's text is shared with at least 30% of other city pages
-  (8-gram check, city name ignored). Google still indexes them, but new pages must be far more unique than that,
-  and existing pages should be brought down over time.
-
-## Pace (the daily task follows this)
-- Today's batch size: 50 pages. Next week's size is set by this file.
-- Double the batch (50 -> 100 -> 150 max) each week the last batches show mostly indexed in GSC within ~7 days and
-  crawled-not-indexed stays under 5% of all pages.
-- Halve the batch (minimum 10) if crawled-not-indexed rises above 5%, clicks drop two weeks in a row, or a page-type
-  shows mostly "crawled - currently not indexed". Stop and only improve existing pages on any manual action.
-
-## What to build, in order
-1. Remaining towns, biggest first: the ~97 noted-ready candidates 25k-26.5k, then towns down to ~15k (then 10k if indexing holds).
-   Method in memory bedrock-city-batches. Each new city needs: hand-written local note, Census housing/roof age, NOAA hail and wind,
-   state prices and licensing, nearby cities, hub link, local FAQ.
-2. Uniqueness work on every batch (new pages AND ~50 existing pages per day, biggest by GSC impressions first):
-   - Write city-specific sentences from the data instead of shared boilerplate: vary which services/sections appear
-     by climate, housing age, home value, hail count and coast distance; drop sections that don't fit the city.
-   - Add a researched "Local rules and costs" fact set where possible (building department, permit link or fee, local code
-     items like wind zone or ice barrier, historic districts) in a data file with source URLs. Never invent numbers.
-   - Local FAQ answers built from the city's own numbers, not generic text.
-   - Target: median shared-text share for a new batch under 50%, and falling for existing pages. Measure it every batch.
-3. When towns run out, other page types people search, linked into the city pages and back:
-   "roofing for <building type / audience>" (church, school, HOA, landlord, restaurant, warehouse, etc. beyond what exists),
-   "how to <specific task>" guides, and comparisons. Each one unique, with the inline form.
+## What to build (100/day), in order
+1. Towns 15k-20k, biggest first (~60/day). All 20k+ towns are live (2,234 /roofers/ pages). Method: memory
+   bedrock-city-batches (lower MIN_POP, raise SMALL_RELEASED). Each town needs a hand-written local note, Census housing/
+   roof age, NOAA hail/wind, state prices and licensing, nearby cities, hub link, local FAQ. Skip neighborhoods, bases,
+   duplicate names, stale-population places.
+2. New page types (~40/day), each unique, with the inline form, linked to and from matching city/guide pages:
+   - "Roofing for <building type / audience>" not on the site yet (church, school, HOA, landlord, restaurant,
+     warehouse, medical office, hotel, apartment complex, auto shop, farm/barn, etc.).
+   - "How to <task>" guides from real GSC queries (soffit repair 85 imp pos 14.6, new roof cost estimate pos 19).
+   - Comparisons (material vs material, repair vs replace by situation).
+3. Uniqueness on existing pages: ~50 city pages a day, biggest GSC impressions first (denver-co, springfield-mo,
+   st-louis-mo, grand-junction-co, severn-md): researched local permit/code facts with source URLs, city-number FAQs.
+   Never invent numbers. Target median shared-text share under 50% for new batches (60% now on city pages).
 
 ## Review passes (every batch)
-- Build PREVIEW=0. 0 broken links, 0 duplicate titles, no personal names. Spot-read at least 5 random new pages in full.
-- Shared-text check on the batch; rewrite anything that reads swapped-name.
+- Build PREVIEW=0: 0 broken links, 0 duplicate titles, no personal names. Spot-read 5 random new pages in full.
+- Shared-text check (8-gram, city name normalized); rewrite anything that reads swapped-name.
 
 ## Rules
 - Do not change URLs. Do not change titles of pages that have clicks or rank in the top 20.
@@ -50,4 +46,4 @@ Last updated: 2026-12-13 (v2: corrected plan from Riside, which gets nearly all 
 - Request GSC indexing for a few of the strongest new pages each day (quota ~10/day); IndexNow covers Bing.
 
 ## Watch next week
-- Indexing of the first 50-page batch, crawled-not-indexed count (13 now), median shared-text share.
+- Indexed share of the 12-12/12-13 city batches (spot-check 10), crawled-not-indexed count (12 now), clicks 7d (7 now).
