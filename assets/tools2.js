@@ -1,4 +1,4 @@
-/* Bedrock Roof lead tools: roof quote checker, roof damage claim letter generator and "is my roof due?" checker (tools/tools2.py).
+/* Bedrock Roof lead tools: roof quote checker, roof damage claim letter generator and "is my roof due?" checker and roof help finder (tools/tools2.py).
    Everything stays in the browser; only a short summary is attached if the visitor asks for a roofer. */
 (function(){
 var root=document.querySelector('[data-tool]');if(!root)return;
@@ -122,5 +122,47 @@ var full='Is my roof due -> '+res.h+' | '+city+', '+c[1]+' | home built '+yb+(us
 out3.querySelector('.qz-cta').addEventListener('click',function(e){ev('due:cta '+res.k);cl3('event','roofdue_to_quote');toQuote(need,note,full,e)})})}
 root.querySelector('[data-d-go]').addEventListener('click',go);
 root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();go()}});
+}
+if(kind==='help'){
+var H={};try{H=JSON.parse(root.querySelector('.t2-data').textContent)}catch(e){}
+var out4=root.querySelector('.h-out'),st4=false,hd=$('hd'),hx=$('hx');
+function cl4(a,b,c){try{if(window.RTcl)RTcl(a,b,c)}catch(e){}}
+root.addEventListener('focusin',function(){if(!st4){st4=true;ev('help:start');cl4('event','help_started')}});
+hd.onchange=function(){hx.disabled=hd.value==='no'};
+var qs=(location.search.match(/[?&]s=([A-Z]{2})/)||[])[1];if(qs&&H.st&&H.st[qs]){$('hs').value=qs;ev('help:from_state '+qs)}
+var X=' rel="nofollow noopener" target="_blank"';
+function L(u,t){return '<a href="'+u+'"'+(u.charAt(0)==='/'?'':X)+'>'+t+'</a>'}
+function go(){var s=$('hs').value,o=$('ho').value,a=$('ha').value,inc=$('hi').value,r=$('hr').value,d=hd.value,x=hd.value==='no'?'no':hx.value,p=$('hp').value;
+if(!s){out4.innerHTML='<p class="err">Choose your state.</p>';$('hs').focus();return}
+var sn=H.st[s]||s,own=o!=='renter',live=o==='own',low=inc==='vlow'||inc==='low'||inc==='ns',R=[];
+function add(k,tier,t,txt,links){R.push({k:k,tier:tier,t:t,x:txt,l:links})}
+if(d!=='no')add('insurance',d==='yes'?1:2,'Homeowners insurance claim',(d==='yes'?'Storm damage is usually covered':'If a storm caused it, it may be covered')+' by homeowners insurance, minus your deductible. Take dated photos, cover any openings, and file before you sign a repair contract. A roofer\'s written damage report helps the adjuster.',L('/roof-insurance-claim/','How a roof claim works')+' &middot; '+L('/roof-insurance-claim-letter/','Write your claim letter free'));
+if(d!=='no'&&x!=='no'&&live){add('fema',x==='yes'?1:2,'FEMA disaster assistance','After a presidentially declared disaster, FEMA\'s Individuals and Households Program can pay for home repairs that insurance doesn\'t cover.'+(x==='ns'?' Check whether your county is included first.':''),L('https://www.disasterassistance.gov/','DisasterAssistance.gov')+' &middot; FEMA Helpline 800-621-3362');
+add('sba',x==='yes'?1:2,'SBA disaster home loan','Homeowners in a declared disaster area can borrow up to $500,000 to repair their primary home, at low fixed rates (as low as 3% in recent disasters) for up to 30 years. You don\'t have to wait for your insurance settlement to apply.',L('https://legacy.sba.gov/article/2025/11/21/dont-wait-insurance-settlement-apply-low-interest-sba-loans','SBA disaster loans'))}
+var sp=H.p&&H.p[s];
+if(sp&&own){add('state_'+s,live?1:2,sp[0]+' ('+sn+')',sp[0]+' offers '+sp[1]+', for '+sp[2]+'.'+(live?'':' Most state roof grants require that you live in the home, so check the rules for rentals.')+' Apply before you sign a roofing contract.',L(sp[3],'Rules, amounts and how to apply in '+sn))}
+if(live&&(inc==='vlow'||inc==='ns')&&r!=='city'){var gr=a==='62';
+add('usda504',inc==='vlow'&&r==='rural'?1:2,'USDA Section 504 home repair '+(gr?'grant and loan':'loan'),(gr?'Because you\'re 62 or older, you may qualify for a grant of up to $10,000, plus a 1% loan of up to $40,000 (up to $50,000 combined). ':'You may qualify for a loan of up to $40,000 at a fixed 1% for 20 years. Grants of up to $10,000 are for owners 62 and older. ')+'It\'s for very-low-income homeowners in eligible rural areas, and a failing roof is a common reason to apply.'+(r==='ns'||inc==='ns'?' Check your address and county income limit on the USDA site.':''),L('https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants','USDA Rural Development'))}
+if(live&&low){add('local',2,'Local home repair programs','Many cities, counties and states use federal HOME and CDBG money for owner-occupied repair programs, often grants or deferred loans for households at or below 80% of area median income. Call your city or county housing or community development office and ask about emergency or roof repair help'+(a==='62'?'. As a senior, also ask your area agency on aging (Eldercare Locator: 800-677-1116).':'.'),L('https://www.everycrsreport.com/files/2026-01-30_R48544_b6d9c1009405013c3a8be3982b45caf8a7bc2d52.html','Federal home repair programs (CRS)'));
+add('wap',3,'Weatherization Assistance','For households up to 200% of the federal poverty level. It mainly pays for insulation and air sealing, not roofs, but ask your local provider what repairs they can do.',L('https://www.energy.gov/scep/wap/how-apply-weatherization-assistance','How to apply (Energy.gov)'))}
+if(own){add('title1',3,'FHA Title I home improvement loan','Up to $25,000 for a single-family home, with no income limit, through FHA-approved lenders. Loans over $7,500 are secured by your home.',L('https://www.everycrsreport.com/files/2026-01-30_R48544_b6d9c1009405013c3a8be3982b45caf8a7bc2d52.html','Program details (CRS)'));
+add('finance',3,'Roofer financing or a home equity line','Many roofers offer payment plans. Compare the APR and total cost with a home equity line from your bank or credit union.',L('/roof-financing/','Roof financing options'))}
+if(!own)add('landlord',1,'Ask your landlord','In most places the landlord is responsible for keeping the roof watertight. Report leaks in writing with photos and keep a copy. Your local housing or code enforcement office can help if repairs don\'t happen.','');
+R.sort(function(a,b){return a.tier-b.tier});
+var keys=R.map(function(z){return z.k}),n1=R.filter(function(z){return z.tier===1}).length;
+var need=d==='yes'?'storm':(p==='leak'?'repair':'replacement'),cta=!own?'Get a free roof inspection':(d==='yes'?'Get a free storm damage inspection':'Get the free written estimate programs ask for');
+var lab={1:'Strong match',2:'Worth checking',3:'Also an option'},cls={1:'good',2:'mid',3:''};
+var h='<div class="qz-res good"><p class="qz-tag">Your roof help in '+esc(sn)+'</p><h3>'+R.length+' option'+(R.length===1?'':'s')+' to look at'+(n1?', '+n1+' strong match'+(n1===1?'':'es'):'')+'</h3>'+
+(p==='leak'?'<p><b>Leaking now?</b> Cover it first so the damage doesn\'t spread: '+L('/emergency-roof-tarp/','emergency roof tarping')+'. Most programs and insurers expect you to prevent further damage.</p>':'')+
+'<ol class="hf-list">'+R.map(function(z){return '<li><p class="hf-t"><b>'+esc(z.t)+'</b> <span class="hf-b '+cls[z.tier]+'">'+lab[z.tier]+'</span></p><p>'+esc(z.x)+'</p>'+(z.l?'<p class="hf-l">'+z.l+'</p>':'')+'</li>'}).join('')+'</ol>'+
+(own?'<h4>Your next step</h4><p>Almost every program, lender and insurer asks for a written roofer\'s estimate. Get one free, with no obligation, from an independent roofer serving your ZIP code.</p>':'')+
+'<a class="btn full qz-cta" href="#quote">'+esc(cta)+' &rarr;</a>'+
+'<p class="qz-fine">General information from official program pages, not a promise of eligibility. Rules and funding change; confirm on each official site before you sign a contract.</p></div>';
+out4.innerHTML=h;var rr=out4.getBoundingClientRect();if(rr.top<0||rr.top>window.innerHeight*0.6)out4.scrollIntoView({behavior:'smooth',block:'start'});
+ev(('help:result '+s+' '+o+' '+keys.join(',')).slice(0,80));cl4('event','help_result');cl4('set','help_state',s);
+var note=('Help finder: '+keys.slice(0,4).join(',')).slice(0,45);
+var full='Roof help finder -> '+sn+' | '+o+' | age '+(a==='62'?'62+':'under 62')+' | income '+inc+' | area '+r+' | storm '+d+(d!=='no'?' (declared '+x+')':'')+' | need '+p+' | options: '+R.map(function(z){return z.t}).join('; ');
+out4.querySelector('.qz-cta').addEventListener('click',function(e){ev('help:cta '+need);cl4('event','help_to_quote');toQuote(need,note,full,e)})}
+root.querySelector('[data-h-go]').addEventListener('click',go);
 }
 })();
