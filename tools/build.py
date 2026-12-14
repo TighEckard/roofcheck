@@ -1099,6 +1099,11 @@ G2 = G2 + guides9a.G9A + guides9b.G9B
 import guides10
 CAT_OVERRIDE.update({g[0]: "Prices, hiring and paying for a roof" for g in guides10.G10})
 G2 = G2 + guides10.G10
+# Insurer roof-claim guides, state roof-help/grant pages and the FORTIFIED explainer (2026-12-14).
+import guides11
+CAT_OVERRIDE.update({g[0]: "Storms and insurance" for g in guides11.G11I})
+CAT_OVERRIDE.update({g[0]: "Prices, hiring and paying for a roof" for g in guides11.G11S + guides11.G11F})
+G2 = G2 + guides11.G11I + guides11.G11S + guides11.G11F
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -1316,6 +1321,8 @@ def services_html(r, c, cty, sname="", ac=None):
     em = next((SVC_EMERG[f] for f in fl if f in SVC_EMERG), "a storm")
     flat = next((SVC_FLAT[f] for f in fl if f in SVC_FLAT), "Ask how water drains off the roof, since ponding is the most common cause of flat roof leaks.")
     mshort = [citygen.MAT_SHORT[f] for f in fl if f in citygen.MAT_SHORT][:2]
+    _hs = r["st"]
+    help_ln = (f' Homeowners in {c} may also qualify for {STATES[_hs][0]}\'s roof grant program: see <a href="{guides11.help_path(_hs)}">roof replacement help and grants in {STATES[_hs][0]}</a>.' if _hs in guides11.HELP_STATES else "")
     shing = (f"Around {c}, ask about {' and '.join(mshort)}." if mshort else f"Ask any roofer in {c} which shingle line and warranty they are quoting.")
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
     _mt = [MAINT[f] for f in fl if f in MAINT][:3]
@@ -1325,14 +1332,14 @@ def services_html(r, c, cty, sname="", ac=None):
             f'<h3 id="emergency">Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos, then have the damaged area tarped until a permanent repair, and keep the receipts for your insurer. Pick "Repair or leak" or "Storm damage" on the form above. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>'
             f'<h3 id="asphalt">Asphalt shingle roofers near {c}: cost and options</h3><p>An architectural asphalt shingle roof in {c} costs roughly <b>${ac["lo"]:.2f} to ${ac["hi"]:.2f} per square foot</b> installed with tear-off, about {ac["b_lo"]} to {ac["b_hi"]} for a 2,000-square-foot roof ({sname} prices). {shing} See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>'
             f'<h3>Flat roof and rubber roofing (EPDM, TPO, PVC) in {c}</h3><p>For flat or low-slope roofs on porches, additions, garages and commercial buildings, pick "Flat roof" or "Commercial" on the form and we match you with a flat and rubber roofing contractor serving {c}. {flat} See <a href="/flat-roof-repair/">flat roof repair</a>.</p>'
-            f'<h3 id="insurance">Insurance claims and financing in {c}</h3><p>A roofer can photograph storm damage and write an estimate for your insurer (coverage is always the insurer\'s call; see <a href="/roof-insurance-claim/">how to file a roof insurance claim</a>), and many offer <a href="/roof-financing/">financing</a>: get the APR and total cost in writing.</p>'
+            f'<h3 id="insurance">Insurance claims and financing in {c}</h3><p>A roofer can photograph storm damage and write an estimate for your insurer (coverage is always the insurer\'s call; see <a href="/roof-insurance-claim/">how to file a roof insurance claim</a>), and many offer <a href="/roof-financing/">financing</a>: get the APR and total cost in writing.{help_ln}</p>'
             f'<h3>Roof maintenance in {c}</h3><p>{maint}</p>')
     return f"""<h2>Roofing services in {c}</h2><p>Every request goes to an independent local roofer serving {where}. Here's what to expect for the most common jobs.</p>
 <h3 id="emergency">Emergency roof repair and tarping in {c}</h3><p>If {em} leaves you with a leak or missing shingles, take photos first, then get the damaged area tarped to keep water out until a permanent repair. Most home insurance policies expect you to take reasonable steps to prevent more damage, so keep every receipt. Pick "Repair or leak" or "Storm damage" on the form above and a local roofer will call you back. See <a href="/emergency-roof-repair/">what to do in a roof emergency</a>.</p>
 <h3 id="asphalt">Asphalt shingle roofers near {c}: cost and options</h3><p>Asphalt shingles cover most U.S. homes because they're the most affordable option and any roofer can repair them. An architectural asphalt shingle roof in {c} costs roughly <b>${ac['lo']:.2f} to ${ac['hi']:.2f} per square foot</b> installed with tear-off, or about {ac['b_lo']} to {ac['b_hi']} for a typical 2,000-square-foot roof (national installed averages adjusted for {sname} prices). Basic 3-tab shingles cost a little less but usually last 15 to 20 years versus 25 to 30 for architectural, and carry lower wind ratings. {shing} To find an asphalt shingle roofer near you in {c}, pick "New roof" or "Repair or leak" on the <a href="#quote">free quote form</a>. See <a href="/asphalt-shingle-roofing/">asphalt shingle roofing</a> and our <a href="/roofing-materials/">roofing materials guide</a>.</p>
 <h3>Flat roof and rubber roofing (EPDM, TPO, PVC) in {c}</h3><p>Flat and low-slope roofs on homes (porches, additions, garages) and on commercial buildings are usually EPDM rubber, TPO, PVC or modified bitumen. Not every roofer works on them, so pick "Flat roof" or "Commercial" on the form and we match you with a flat and rubber roofing contractor serving {c}. {flat} Read more on <a href="/flat-roof-repair/">flat roof repair</a> and <a href="/flat-roof-types/">flat roof types</a>.</p>
 <h3 id="insurance">Roof insurance claim help in {c}</h3><p>After storm damage in {c}, many insurance claim roofing contractors will inspect the roof, photograph the damage and write an estimate you can send to your insurer, and some will meet the adjuster on site. Whether a claim is covered is always your insurer's decision, and nobody can promise approval. Don't sign over your claim or pay a large deposit to a door-knocker. See <a href="/roof-insurance-claim/">how to file a roof insurance claim</a> and <a href="/insurance-roof-replacement/">does homeowners insurance cover roof replacement</a>.</p>
-<h3 id="financing">Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.</p>
+<h3 id="financing">Roof financing in {c}</h3><p>Many roofing companies serving {where} offer payment plans or financing through third-party lenders. Get the APR, term, total cost and any promotional-rate rules in writing, and compare them with your bank, credit union or a home equity line before you sign. See <a href="/roof-financing/">roof financing options</a>.{help_ln}</p>
 <h3>Roof maintenance in {c}</h3><p>Most roof problems around {c} are cheaper to catch early. {maint}</p>"""
 
 RECS = citygen.load()
@@ -1431,6 +1438,16 @@ def where_html(r):
     reach = (f"Many roofers based in and around {hub} also work in {c}, so you can often choose between a local company and a larger regional one." if mi <= 45
              else f"{c} is far enough from {hub} that a roofer based in or near {c} is usually the better choice for repairs and warranty visits.")
     return f"<p>{c} is about {mi} miles {_dir(b, r)} of {hub}.{rk_s} {reach}</p>"
+
+CITYFACTS = {k: v for k, v in json.load(open(os.path.join(ROOT, "tools", "cityfacts.json"), encoding="utf-8")).items() if not k.startswith("_")}
+
+def permits_html(c, st):
+    """Researched permit/code facts for a city (tools/cityfacts.json), each set tied to an official source."""
+    f = CITYFACTS.get(f"{c}|{st}")
+    if not f: return ""
+    lis = "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in f["facts"])
+    return (f'<h2 id="permits">Roof permits and local rules in {c}</h2><p>Reroofs around {c} are handled by the {html.escape(f["office"])}. What its published rules say:</p><ul>{lis}</ul>'
+            f'<p class="small">Source: <a href="{html.escape(f["src"])}" rel="nofollow noopener">{html.escape(f["src_name"])}</a>. Rules change; confirm with the office before work starts, and make sure your roofer pulls the permit. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</p>')
 
 def city_page(r):
     c, st, clim = r["n"], r["st"], r["clim"]
@@ -1538,7 +1555,7 @@ def city_page(r):
 <h3>{c} roofing snapshot</h3>{table}
 {housing_html(c, st, m['avg'])}<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 {outlook_html(r, c, st, m, near)}
-<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a roofer in {c}.</p>
+{permits_html(c, st)}<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a roofer in {c}.</p>
 <h2 id="repair">Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs around {c} should cost about {usd(m['rlo'])} to {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
 {inspection_html(r, c, cty)}
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
@@ -1625,6 +1642,13 @@ def state_guides(clim, st):
         if u in t and u not in seen: seen.append(u)
     return "".join(f'<a href="{u}">{t[u]}</a>' for u in seen[:7])
 
+STATE_EXTRA = {st: f'<p><b>Help paying for a new roof:</b> {STATES[st][0]} has a state roof grant program. See <a href="{guides11.help_path(st)}">roof replacement help and grants in {STATES[st][0]}</a>.</p>' for st in guides11.HELP_STATES}
+STATE_EXTRA["TX"] = '<p>On the coast, wind and hail claims often go to TWIA instead of your homeowners insurer. See <a href="/twia-roof-claim/">TWIA roof claims</a> and <a href="/texas-fair-plan-roof-claim/">Texas FAIR Plan roof claims</a>.</p>'
+STATE_EXTRA["FL"] += ' Insured with Citizens? See <a href="/citizens-roof-claim/">Citizens roof claims</a>.</p>'
+STATE_EXTRA["FL"] = STATE_EXTRA["FL"].replace("</p> Insured", " Insured")
+for _st in STATES:
+    if _st not in STATE_EXTRA: STATE_EXTRA[_st] = '<p>Claim phone numbers and roof payout rules for the biggest insurers: <a href="/state-farm-roof-claim/">State Farm</a>, <a href="/allstate-roof-claim/">Allstate</a>, <a href="/usaa-roof-claim/">USAA</a>, <a href="/farmers-roof-claim/">Farmers</a> and <a href="/liberty-mutual-roof-claim/">Liberty Mutual</a>.</p>'
+
 def state_page(st):
     sname, clim = STATES[st]; cl = CLIMATES[clim]; path = state_path(st)
     N = STATE_NOTES[st]; m = state_money(N["rpp"]); lvl = price_level(N["rpp"])
@@ -1688,7 +1712,7 @@ def state_page(st):
 <h2>Weather and storm risks for {sname} roofs</h2><p>{N['wx']}</p><ul>{risks}</ul>
 <h2>Best roofing materials for {sname}</h2><p>{cl['materials']}</p>
 <div class="callout"><b>{sname} tip:</b> {cl['tip']}</div>
-<h2>Roof insurance claims in {sname}</h2><p>{N['ins']}</p><p>Whatever your policy, take dated photos of any damage, cover openings to prevent more damage, keep receipts, and get a written estimate before you call your insurer. Coverage is always your insurer's decision, and no roofer can promise a claim will be approved. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a> and <a href="/roofing-scams/">how to spot storm-chaser scams</a>.</p>
+<h2>Roof insurance claims in {sname}</h2><p>{N['ins']}</p>{STATE_EXTRA.get(st, '')}<p>Whatever your policy, take dated photos of any damage, cover openings to prevent more damage, keep receipts, and get a written estimate before you call your insurer. Coverage is always your insurer's decision, and no roofer can promise a claim will be approved. See <a href="/roof-insurance-claim/">how a roof insurance claim works</a> and <a href="/roofing-scams/">how to spot storm-chaser scams</a>.</p>
 <h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]}</p><p>Ask every contractor for their license or registration number, proof of liability and workers' compensation insurance, and a written contract, and check them before you sign. Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
 <h2>Best time to replace a roof in {sname}</h2><p>{N['when']}</p>
 <h2 id="commercial">Commercial roofing in {sname}</h2><p>{N['com']}</p><p>We connect owners and managers of offices, retail, warehouses, churches, apartments and HOAs across {sname} with independent commercial roofers, from a single leak repair to a full tear-off. A roofer can tell you whether a coating, a repair or a replacement makes the most sense for your building. Choose "Commercial" or "Apts / HOA" on the form, or read our <a href="/commercial-roofing/">commercial roofing guide</a> and <a href="/commercial-roof-replacement-cost/">commercial roof costs</a>.</p>
@@ -2273,6 +2297,16 @@ def guide_cities(path, n=8):
     chips = "".join(f'<a class="chip" href="{city_path(r["n"], r["st"])}">{lab} {r["n"]}, {r["st"]}</a>' for r in out)
     return f'<section class="cities wrap narrow"><h2>{h}</h2><p class="chips">{chips}</p><p><a href="/roofers/">All states and cities &rarr;</a></p></section>'
 
+# Hub pages that list the insurer claim guides and state roof-help pages (guides11, 2026-12-14).
+_INS_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace(" roof claim", "")}</a>' for g in guides11.G11I)
+_HELP_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace("Roof help in ", "")}</a>' for g in guides11.G11S)
+_INS_BLOCK = f'<h2>Roof claims by insurance company</h2><p>Claim phone numbers, filing steps and roof payout rules, sourced from each insurer and state regulators:</p><p class="chips">{_INS_CHIPS}</p>'
+_HELP_BLOCK = (f'<h2>Roof grants and help by state</h2><p>States with real roof grant programs, mostly for <a href="/fortified-roof/">FORTIFIED roofs</a>, plus USDA repair loans and grants:</p><p class="chips">{_HELP_CHIPS}</p>')
+EXTRA_BLOCKS = {u: _INS_BLOCK for u in ("/roof-insurance-claim/", "/insurance-roof-replacement/", "/roof-insurance-claim-letter/", "/roof-claim-denied/", "/storm-damage/", "/hail-damage-roof/")}
+EXTRA_BLOCKS.update({u: _HELP_BLOCK for u in ("/roof-repair-assistance/", "/roof-financing/", "/hurricane-roof-preparation/", "/wind-mitigation-inspection/")})
+for _g in guides11.G11I: EXTRA_BLOCKS[_g[0]] = _INS_BLOCK
+for _g in guides11.G11S: EXTRA_BLOCKS[_g[0]] = _HELP_BLOCK
+
 def fill_related(path, doc):
     if "TOPCITIES" in doc: doc = doc.replace("TOPCITIES", top_cities())
     if "NEARCITIES" in doc: doc = doc.replace("NEARCITIES", guide_cities(path))
@@ -2283,6 +2317,9 @@ def fill_related(path, doc):
         i = doc.index("</figure>"); j = doc.find("<h2>", i)
         if j > 0: doc = doc[:j] + tools2.promo(tools2.PROMOS[path]) + doc[j:]
     if "ROOFDUE_TABLE" in doc: doc = doc.replace("ROOFDUE_TABLE", roofdue_table())
+    if path in EXTRA_BLOCKS:
+        _m = '<div class="wrap narrow prose"><h2>Related guides</h2>'
+        if _m in doc: doc = doc.replace(_m, f'<div class="wrap narrow prose">{EXTRA_BLOCKS[path]}</div>\n' + _m, 1)
     if "RELATED" not in doc: return doc
     t = {u: x for u, x, _ in GUIDES}
     return doc.replace("RELATED", "".join(f'<a href="{u}">{t[u]}</a>' for u in RELATED.get(path, [])))
