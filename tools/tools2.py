@@ -198,3 +198,91 @@ PROMO_TEXT = {
 def promo(target):
     a, b = PROMO_TEXT[target]
     return f'<p class="toolpromo"><b>{a}</b> <a href="{target}">{b} &rarr;</a></p>'
+
+# ------------------------------------------------------------------ Roof help finder (2026-12-14): matches a visitor to real programs that help pay for a roof.
+# Every program and amount below is sourced on the page; state grants come from guides11.STATE_HELP (each with official sources).
+_CRS = "https://www.everycrsreport.com/files/2026-01-30_R48544_b6d9c1009405013c3a8be3982b45caf8a7bc2d52.html"
+_USDA = "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants"
+_SBA = "https://legacy.sba.gov/article/2025/11/21/dont-wait-insurance-settlement-apply-low-interest-sba-loans"
+_FEMA = "https://www.fema.gov/fact-sheet/individuals-and-households-program"
+_WAP = "https://www.energy.gov/scep/wap/how-apply-weatherization-assistance"
+HELP_STATE_PROGS = {
+ "AL": ("Strengthen Alabama Homes", "up to $10,000 toward a FORTIFIED roof", "owner-occupied single-family homes in eligible counties"),
+ "LA": ("Louisiana Fortify Homes Program", "up to $10,000 toward a FORTIFIED roof", "homes with a homestead exemption, through periodic grant lotteries"),
+ "OK": ("Strengthen Oklahoma Homes", "up to $10,000 toward a FORTIFIED roof with the Hail Supplement", "primary residences in any Oklahoma ZIP code, in rounds while funds last"),
+ "MS": ("Strengthen Mississippi Homes", "up to $10,000 toward a FORTIFIED roof", "owner-occupied single-family primary residences, in periodic rounds"),
+ "SC": ("SC Safe Home", "up to $7,500 for a FORTIFIED roof retrofit", "owner-occupied homes in designated coastal counties"),
+ "NC": ("Strengthen Your Coastal Roof", "up to $6,000 (up to $10,000 on the Outer Banks) toward a FORTIFIED roof", "NCIUA (Beach Plan) policyholders in coastal counties"),
+ "FL": ("My Safe Florida Home", "a free wind mitigation inspection and up to $10,000 for hurricane upgrades, including roof replacement", "full-time homeowners' site-built primary residences, when funding is open"),
+ "CA": ("Strengthen California Homes", "up to $12,000 to replace an older or fire-prone roof with a Class A roof", "insured homes in high fire hazard ZIP codes, through local governments once funds open"),
+}
+
+def _help_data():
+    import guides11
+    from places import STATES
+    st = {k: v[0] for k, v in sorted(STATES.items(), key=lambda kv: kv[1][0])}
+    prog = {k: list(v) + [guides11.help_path(k)] for k, v in HELP_STATE_PROGS.items()}
+    return json.dumps({"st": st, "p": prog}, separators=(",", ":"))
+
+def help_widget():
+    from places import STATES
+    opts = '<option value="">Choose your state</option>' + "".join(f'<option value="{k}">{v[0]}</option>' for k, v in sorted(STATES.items(), key=lambda kv: kv[1][0]))
+    return f"""<div class="card calc tool2" id="tool" data-tool="help">
+<link rel="stylesheet" href="/assets/tools.css?v=TOOLS_CSS_V">
+<h2>Find help paying for your roof</h2><p class="lead">Seven quick questions. We match you to real grant, loan and insurance options, each with its official link. Nothing you type is sent anywhere unless you ask for a roofer.</p>
+<label for="hs">Your state</label><select id="hs">{opts}</select>
+<div class="row"><div><label for="ho">Your home</label><select id="ho"><option value="own" selected>I own it and live in it</option><option value="rent_out">I own it and rent it out</option><option value="renter">I rent it</option></select></div>
+<div><label for="ha">Age of the oldest owner</label><select id="ha"><option value="u62" selected>Under 62</option><option value="62">62 or older</option></select></div></div>
+<div class="row"><div><label for="hi">Household income</label><select id="hi"><option value="vlow">Low (about half of local median or less)</option><option value="low">Below average</option><option value="avg" selected>Average or above</option><option value="ns">Not sure</option></select></div>
+<div><label for="hr">Where is the home?</label><select id="hr"><option value="rural">Rural area or small town</option><option value="city" selected>City or suburb</option><option value="ns">Not sure</option></select></div></div>
+<div class="row"><div><label for="hd">Did a storm damage the roof?</label><select id="hd"><option value="no" selected>No, it's old or worn out</option><option value="yes">Yes, a storm damaged it</option><option value="ns">Not sure</option></select></div>
+<div><label for="hx">Was it a federally declared disaster?</label><select id="hx" disabled><option value="ns" selected>Not sure</option><option value="yes">Yes</option><option value="no">No</option></select></div></div>
+<label for="hp">What does the roof need?</label><select id="hp"><option value="leak">It's leaking now</option><option value="old" selected>It's old and needs replacing soon</option><option value="strong">I want a stronger, storm-rated roof</option></select>
+<button class="btn full" type="button" data-h-go>Find my roof help</button>
+<div class="h-out" aria-live="polite"></div>
+<script type="application/json" class="t2-data">{_help_data()}</script>
+<script src="/assets/tools2.js?v=TOOLS2_JS_V" defer></script></div>"""
+
+def _s(url, name):
+    return f'<a href="{url}" rel="nofollow noopener" target="_blank">{name}</a>'
+
+HELP_BODY = f"""<div class="callout quick"><b>Quick answer:</b> Most help with a new roof comes from five places: <b>homeowners insurance</b> if a storm caused the damage, <b>FEMA and SBA disaster loans</b> after a federally declared disaster, <b>USDA Section 504</b> loans (1%, up to $40,000) and grants (up to $10,000, age 62+) for low-income rural homeowners, <b>state FORTIFIED roof grants</b> of $6,000 to $12,000 in eight states, and local housing repair programs. Everyone else can use an FHA Title I home improvement loan or roofer financing. Answer seven questions below to see which fit you.</div>
+WIDGET
+<h2>Every program the finder checks</h2>
+<table><thead><tr><th>Program</th><th>What it pays</th><th>Who it's for</th></tr></thead><tbody>
+<tr><td>Homeowners insurance</td><td>Repair or replacement of covered storm damage, minus your deductible</td><td>Anyone insured whose roof was damaged by a covered event like hail or wind</td></tr>
+<tr><td>FEMA Individuals and Households Program</td><td>Home repair grants for uninsured or underinsured damage (cap set yearly)</td><td>Homeowners in a presidentially declared disaster area</td></tr>
+<tr><td>SBA disaster home loans</td><td>Up to $500,000 to repair a primary home, low fixed rates (as low as 3% in recent disasters), up to 30 years</td><td>Homeowners in a declared disaster area; you don't have to wait for insurance to apply</td></tr>
+<tr><td>USDA Section 504 repair loans and grants</td><td>Loans up to $40,000 at 1% for 20 years; grants up to $10,000 (combined $50,000)</td><td>Very-low-income homeowners in eligible rural areas; grants need age 62+</td></tr>
+<tr><td>State FORTIFIED roof grants</td><td>$6,000 to $12,000 toward a stronger roof</td><td>Homeowners in AL, LA, OK, MS, SC, NC, FL and CA (rules vary)</td></tr>
+<tr><td>Local housing rehab (HOME and CDBG funds)</td><td>Varies; often grants or deferred loans</td><td>Households at or below 80% of area median income, run by cities, counties and states</td></tr>
+<tr><td>Weatherization Assistance</td><td>Energy repairs (mostly insulation and sealing, not roofs)</td><td>Households up to 200% of the federal poverty level</td></tr>
+<tr><td>FHA Title I property improvement loan</td><td>Up to $25,000 for a single-family home, no income limit</td><td>Homeowners who don't qualify for grants, through FHA-approved lenders</td></tr></tbody></table>
+<p class="small">Sources: {_s(_USDA, "USDA Rural Development")}, {_s(_FEMA, "FEMA")}, {_s(_SBA, "U.S. Small Business Administration")}, {_s(_CRS, "Congressional Research Service, federal home repair programs (Jan. 2026)")}, {_s(_WAP, "U.S. Department of Energy")} and the state programs linked on our <a href="/roof-repair-assistance/">roof repair assistance</a> page.</p>
+<h2>Free roof replacement: what's real</h2>
+<p>Ads promising a "free government roof" are almost always lead ads or scams. There is no federal program that replaces roofs for free for everyone. What's real is narrower: USDA grants for low-income rural seniors, state grants that pay most of a FORTIFIED roof, local repair programs for lower-income households, and insurance when a storm did the damage. If a roofer says your roof will be "free," ask exactly which program or claim pays for it, and never sign over your insurance check. See <a href="/roofing-scams/">common roofing scams</a>.</p>
+<h2>How to apply faster</h2>
+<ol><li><b>Get a written estimate first.</b> USDA, state grant programs, lenders and insurers all ask for one.</li>
+<li><b>Gather proof:</b> your deed or tax bill, ID, income documents and your insurance declarations page.</li>
+<li><b>For storm damage,</b> take dated photos and file the insurance claim before anything else. A <a href="/roof-insurance-claim-letter/">claim letter</a> helps.</li>
+<li><b>For grants,</b> apply before you sign a roofing contract. Most programs won't pay for work that already started.</li></ol>
+<h2>Get the estimate you need</h2>
+<p>Bedrock Roof can connect you with an independent local roofer for a <a href="#quote">free inspection and written quote</a> to apply with. Tell them which program you're applying to so the estimate covers what that program needs. It's free, and we pass your request to one roofer, not a list.</p>
+<p class="small">Program rules, amounts and funding change. Always confirm on the official site before you sign anything. Bedrock Roof is a free referral service and doesn't run any of these programs.</p>"""
+
+HELP_FAQ = [
+ ("Can I get a free roof from the government?", "Not as a general rule. Low-income rural homeowners 62 or older can get USDA Section 504 grants of up to $10,000, some states pay up to $10,000 or more toward a FORTIFIED roof, and local housing programs may help lower-income owners. Most other homeowners use insurance for storm damage or financing."),
+ ("Who qualifies for help with a new roof?", "It depends on the program: USDA Section 504 is for very-low-income homeowners in rural areas (grants need age 62+); state FORTIFIED grants are mostly for owner-occupied homes in AL, LA, OK, MS, SC, NC, FL and CA; local HOME and CDBG programs serve households at or below 80% of area median income."),
+ ("Are there roof grants for seniors?", "Yes. USDA Section 504 grants of up to $10,000 go to homeowners 62 or older with very low income in eligible rural areas. Many local senior home-repair programs also help; your area agency on aging can point you to them."),
+ ("What if my roof was damaged in a storm?", "File a homeowners insurance claim first. If the storm was a presidentially declared disaster, you can also apply to FEMA for uninsured damage and to the SBA for a low-interest disaster home loan of up to $500,000."),
+ ("Can I get a loan for a new roof with no income limit?", "Yes. FHA Title I property improvement loans go up to $25,000 for a single-family home with no income limit, through FHA-approved lenders. Many roofers also offer financing; compare the APR with a home equity line."),
+]
+
+TOOLS.append(("/roof-help-finder/", "Roof Help Finder: Grants & Loans to Pay for a New Roof | Bedrock Roof", "Roof help finder: grants and loans to pay for a new roof",
+  "Free roof help finder: answer 7 questions to see which roof grants, USDA repair loans, disaster aid, state FORTIFIED grants and loans you may qualify for.",
+  "Answer seven quick questions to see which real programs could help you pay for a roof repair or replacement, with official links for each.",
+  "Find roof grants, loans and aid you may qualify for.", "Roof help finder", "home3", HELP_BODY, HELP_FAQ,
+  ["/roof-repair-assistance/", "/roof-financing/", "/fortified-roof/", "/roof-insurance-claim/"], help_widget))
+PROMOS.update({"/roof-repair-assistance/": "/roof-help-finder/", "/new-roof-tax-deduction/": "/roof-help-finder/", "/fortified-roof/": "/roof-help-finder/",
+               "/mobile-home-roofing/": "/roof-help-finder/"})
+PROMO_TEXT["/roof-help-finder/"] = ("Need help paying for a roof?", "Find grants and loans you may qualify for")

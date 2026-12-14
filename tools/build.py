@@ -1322,7 +1322,7 @@ def services_html(r, c, cty, sname="", ac=None):
     flat = next((SVC_FLAT[f] for f in fl if f in SVC_FLAT), "Ask how water drains off the roof, since ponding is the most common cause of flat roof leaks.")
     mshort = [citygen.MAT_SHORT[f] for f in fl if f in citygen.MAT_SHORT][:2]
     _hs = r["st"]
-    help_ln = (f' Homeowners in {c} may also qualify for {STATES[_hs][0]}\'s roof grant program: see <a href="{guides11.help_path(_hs)}">roof replacement help and grants in {STATES[_hs][0]}</a>.' if _hs in guides11.HELP_STATES else "")
+    help_ln = (f' Homeowners in {c} may also qualify for {STATES[_hs][0]}\'s roof grant program: see <a href="{guides11.help_path(_hs)}">roof replacement help and grants in {STATES[_hs][0]}</a>.' if _hs in guides11.HELP_STATES else "") + f' Need help paying? The <a href="/roof-help-finder/?s={_hs}">roof help finder</a> shows grants, loans and disaster aid you may qualify for.'
     shing = (f"Around {c}, ask about {' and '.join(mshort)}." if mshort else f"Ask any roofer in {c} which shingle line and warranty they are quoting.")
     where = f"{c}{f' and the rest of {cty}' if cty else ''}"
     _mt = [MAINT[f] for f in fl if f in MAINT][:3]
@@ -1708,6 +1708,7 @@ def state_page(st):
 {city_block}
 <p>Don't see your city? Homeowners and businesses anywhere in {sname} can <a href="/get-quotes/">request a free quote</a>. If we can't find a roofer serving your ZIP code, we'll tell you.</p>
 <h2>How much does a new roof cost in {sname}?</h2><p>Nationally, Angi data reported by NerdWallet puts the average roof replacement near $9,500, with most jobs between about $5,800 and $46,000. {sname}'s overall price level is {lvl}, so a typical job here works out to roughly <b>{usd(m['avg'])}</b>, with most between about {usd(m['lo'])} and {usd(m['hi'])}. Roof repairs land around {usd(m['rlo'])} to {usd(m['rhi'])}, about {usd(m['rep'])} on average.</p>
+<p>Need help paying? Our free <a href="/roof-help-finder/?s={st}">roof help finder</a> matches {sname} homeowners to grants, USDA repair loans, disaster aid and loans they may qualify for.</p>
 <p>Treat these as starting points, not quotes. The size and pitch of the roof, the material, whether the old roof is torn off, decking repairs and local labor costs move the price most. <a href="/roof-cost-calculator/">Estimate your own roof with our free calculator &rarr;</a> or read the full <a href="/roof-replacement-cost/">roof replacement cost guide</a>.</p>
 <h2>Weather and storm risks for {sname} roofs</h2><p>{N['wx']}</p><ul>{risks}</ul>
 <h2>Best roofing materials for {sname}</h2><p>{cl['materials']}</p>
@@ -2208,7 +2209,7 @@ for _src, _extra in {
  "/architectural-vs-3-tab-shingles/": ["/gaf-vs-owens-corning/", "/gaf-vs-certainteed/"],
  "/questions-to-ask-a-roofer/": ["/roofer-certifications/"],
  "/old-roof-insurance/": ["/florida-roof-age-insurance-law/", "/four-point-inspection/"],
- "/roof-financing/": ["/roof-repair-assistance/"],
+ "/roof-financing/": ["/roof-repair-assistance/", "/roof-help-finder/"],
  "/selling-house-old-roof/": ["/roof-inspection-before-buying/"],
  "/residential-roofing/": ["/townhouse-roofing/", "/historic-home-roofing/"],
  "/slate-roof-cost/": ["/historic-home-roofing/"],
