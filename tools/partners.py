@@ -111,6 +111,7 @@ def build(b):
 <p>Add our <a href="/roof-cost-calculator/">roof replacement cost calculator</a> to a blog post, a buyer or seller resources page, or an HOA site. It shows a ballpark range by home size, pitch and material, and visitors who want a real price can request a free quote. Paste this code where you want it to appear:</p>
 <pre class="embed" id="embedcode">{html.escape(EMBED_SNIPPET)}</pre>
 <p><button type="button" class="btn sec" data-embed-copy>Copy embed code</button></p>
+<p>Writing about roofs, storms or housing? Our <a href="/roofing-data/">free roof risk data</a> (NOAA hail and wind reports and Census home age for every city we cover) is a CSV you can use with a credit link.</p>
 <h2>Questions or a bigger partnership?</h2>
 <p>Brokerages, inspection companies, management firms and associations: email <a href="mailto:hello@bedrockroof.com?subject=Partner%20with%20Bedrock%20Roof">hello@bedrockroof.com</a> and we'll set up links for your whole team, co-branded cards or a guide written for your clients.</p></div>
 {b.faq_block(PARTNER_FAQ, "Partner questions")}{SCRIPT}"""

@@ -75,6 +75,7 @@ _CL = ("(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(
 GA_TAG = f"<script>window.TRK=1;(function(){{{_OK}if(o)return;{_GA}{_CL}}})();</script>" if (GA_ID or CLARITY_ID) else ""
 JS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
+DATA_JS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "datahub.js"), "rb").read()).hexdigest()[:8]
 
 def short_title(t):
     """Search results cut titles near 60 characters; drop the brand suffix on long ones so the topic stays visible."""
@@ -1884,7 +1885,7 @@ def hail_rank_page():
 <li><b>Radius:</b> we count reports within {rad} miles of each city's center point.</li>
 <li><b>Source:</b> the <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a> ({HAIL["hail_file"]}, {HAIL["wind_file"]}). Updated yearly when NOAA adds the latest year.</li></ul>
 <h2>Use this data</h2>
-<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}).{f' See also <a href="/home-age-by-city/">home age by city</a>.' if CENSUS else ''}</p>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HAIL_PATH}). <a href="/roofing-data/">Download the full city data as CSV</a> (hail, wind and home age for every city).{f' See also <a href="/home-age-by-city/">home age by city</a>.' if CENSUS else ''}</p>
 <h2>Live in hail country?</h2>
 <p>Hail damage often isn't visible from the ground, and most policies have a deadline for claims. See <a href="/hail-damage-roof/">how to check for roof hail damage</a>, <a href="/impact-resistant-shingles/">impact-resistant shingles</a> and <a href="/roof-insurance-claim/">filing a roof claim</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
 <p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
@@ -2000,7 +2001,7 @@ def home_age_page():
 <li><b>Roof age is an estimate.</b> We assume an asphalt shingle roof lasts about 25 years; climate, ventilation, material and storms move that a lot.</li>
 <li><b>Source:</b> U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place (or, for townships and consolidated city-counties, its Census town, township or county).</li></ul>
 <h2>Use this data</h2>
-<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
+<p>Journalists, researchers and bloggers are welcome to cite or republish these rankings with a link to this page (bedrockroof.com{HOME_AGE_PATH}). <a href="/roofing-data/">Download the full city data as CSV</a> (home age, hail and wind for every city). See also our <a href="{HAIL_PATH}">hail risk by city</a> rankings.</p>
 <h2>Is your roof due?</h2>
 <p><a href="/is-my-roof-due/">Check if your roof is due with our free roof age checker</a>, which uses this Census data and NOAA storm records for your city. See also our <a href="/how-long-does-a-roof-last/">roof lifespan guide</a>, <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a> and <a href="/roof-cost-calculator/">roof cost calculator</a>, or get a <a href="#quote">free roof inspection</a> from a local roofer.</p>
 <p class="small">Updated <time datetime="@@MOD@@">@@MOD@@</time>.</p></div>
@@ -2053,6 +2054,10 @@ Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, 
 
 ## Quick answers (sourced, from our guides)
 {quick_answers()}
+
+## Open data
+- [U.S. roof risk data by city: hail, wind and home age]({SITE}/roofing-data/): free CSV downloads ({SITE}/roofing-data/roof-risk-by-city.csv, {SITE}/roofing-data/roof-risk-by-state.csv) of NOAA Storm Prediction Center hail and wind reports and U.S. Census home-age data for every city we cover. CC BY 4.0; cite Bedrock Roof.
+- [Hail risk by city]({SITE}/hail-risk-by-city/) and [home age by city]({SITE}/home-age-by-city/) rankings.
 
 ## Guides
 {g}
@@ -2356,6 +2361,8 @@ import es  # Spanish section (/es/)
 PAGES.extend(es.build(sys.modules[__name__]))
 import partners  # partner referral program (/partners/) + embeddable calculator (/embed/)
 PAGES.extend(partners.build(sys.modules[__name__]))
+import datahub  # open roof-risk data hub (/roofing-data/) + its CSV downloads (growth experiment 2026-12-14)
+PAGES.extend(datahub.build(sys.modules[__name__]))
 
 def main():
     for path, doc in LOC:
@@ -2368,6 +2375,7 @@ def main():
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     partners.write_extra(sys.modules[__name__], ROOT)
+    datahub.write_extra(sys.modules[__name__], ROOT)
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
     sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
