@@ -1105,6 +1105,10 @@ import guides11
 CAT_OVERRIDE.update({g[0]: "Storms and insurance" for g in guides11.G11I})
 CAT_OVERRIDE.update({g[0]: "Prices, hiring and paying for a roof" for g in guides11.G11S + guides11.G11F})
 G2 = G2 + guides11.G11I + guides11.G11S + guides11.G11F
+# More insurer roof-claim guides and state hail-claim guides (2026-12-15).
+import guides12
+CAT_OVERRIDE.update({g[0]: "Storms and insurance" for g in guides12.G12I + guides12.G12H})
+G2 = G2 + guides12.G12I + guides12.G12H
 GUIDES.insert(1, (guides3.CALC_PATH, guides3.CALC_H1[0].upper() + guides3.CALC_H1[1:], guides3.CALC_BLURB))
 calc = article(guides3.CALC_PATH, guides3.CALC_TITLE, guides3.CALC_H1, guides3.CALC_DESC,
  "Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.",
@@ -1649,6 +1653,8 @@ STATE_EXTRA["FL"] += ' Insured with Citizens? See <a href="/citizens-roof-claim/
 STATE_EXTRA["FL"] = STATE_EXTRA["FL"].replace("</p> Insured", " Insured")
 for _st in STATES:
     if _st not in STATE_EXTRA: STATE_EXTRA[_st] = '<p>Claim phone numbers and roof payout rules for the biggest insurers: <a href="/state-farm-roof-claim/">State Farm</a>, <a href="/allstate-roof-claim/">Allstate</a>, <a href="/usaa-roof-claim/">USAA</a>, <a href="/farmers-roof-claim/">Farmers</a> and <a href="/liberty-mutual-roof-claim/">Liberty Mutual</a>.</p>'
+for _st in guides12.HAIL_CLAIM_STATES:
+    STATE_EXTRA[_st] += f'<p><b>Hail damage?</b> See <a href="{guides12.hail_path(_st)}">hail damage roof claims in {STATES[_st][0]}</a>: state contractor rules, who to call and NOAA hail counts by city.</p>'
 
 def state_page(st):
     sname, clim = STATES[st]; cl = CLIMATES[clim]; path = state_path(st)
@@ -1850,7 +1856,7 @@ def hail_history_html(c, st):
                 + f". The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {HAIL['last'] - HAIL['first'] + 1} years.")
     wind = (f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {round(d['wmax'] * 1.151)} mph." if d["wmax"] else ".")) if d["w"] else ""
     rank = f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports." if sr and sn > 1 and d["h1"] else ""
-    tip = (" Hail an inch or larger can bruise and crack asphalt shingles without any damage you can see from the ground, so a roof inspection after a hailstorm is worth it. See <a href=\"/hail-damage-roof/\">what roof hail damage looks like</a>." if d["h1"] else "") + (f" If a storm hits {c}, here's <a href=\"/storm-damage/\">what to do about roof storm damage</a>." if d["w"] else "")
+    tip = (" Hail an inch or larger can bruise and crack asphalt shingles without any damage you can see from the ground, so a roof inspection after a hailstorm is worth it. See <a href=\"/hail-damage-roof/\">what roof hail damage looks like</a>." if d["h1"] else "") + (f" If a storm hits {c}, here's <a href=\"/storm-damage/\">what to do about roof storm damage</a>." if d["w"] else "") + (f" Filing a hail claim? Read <a href=\"{guides12.hail_path(st)}\">{STATES[st][0]} hail roof claim rules and contacts</a>." if d["h1"] and st in guides12.HAIL_CLAIM_STATES else "")
     return (f'<h2>Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
             f'<p class="small">Source: <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a>. '
             f'Counts are reports sent to the National Weather Service, so busier areas tend to report more. <a href="{HAIL_PATH}">Compare cities &rarr;</a></p>')
@@ -2283,6 +2289,11 @@ def guide_cities(path, n=8):
     import zlib
     fs = GUIDE_FLAGS.get(path)
     if path.startswith("/es/") or path.startswith("/roofers/"): return ""
+    _hst = {guides12.hail_path(x): x for x in guides12.HAIL_CLAIM_STATES}.get(path)
+    if _hst:
+        _cs = sorted([r for r in RECS if r["st"] == _hst], key=lambda r: -r["pop"])[:n]
+        _ch = "".join(f'<a class="chip" href="{city_path(r["n"], r["st"])}">Roofers in {r["n"]}, {r["st"]}</a>' for r in _cs)
+        return f'<section class="cities wrap narrow"><h2>Find a roofer in {STATES[_hst][0]}</h2><p class="chips">{_ch}</p><p><a href="{state_path(_hst)}">All {STATES[_hst][0]} cities &rarr;</a></p></section>'
     com = path.startswith("/commercial") or path in COM_EXTRA or path in ("/flat-roof-types/", "/tpo-vs-epdm/", "/hoa-roof-replacement/")
     recs = sorted(RECS, key=lambda r: -r.get("pop", 0))
     if fs:
@@ -2304,14 +2315,36 @@ def guide_cities(path, n=8):
     return f'<section class="cities wrap narrow"><h2>{h}</h2><p class="chips">{chips}</p><p><a href="/roofers/">All states and cities &rarr;</a></p></section>'
 
 # Hub pages that list the insurer claim guides and state roof-help pages (guides11, 2026-12-14).
-_INS_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace(" roof claim", "")}</a>' for g in guides11.G11I)
+_INS_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace(" roof claim", "")}</a>' for g in guides11.G11I + guides12.G12I)
+_HAILST_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace("Hail claims in ", "")}</a>' for g in guides12.G12H)
+_HAILST_BLOCK = f'<h2>Hail roof claims by state</h2><p>State contractor and claim rules, regulator contacts and NOAA hail counts:</p><p class="chips">{_HAILST_CHIPS}</p>'
 _HELP_CHIPS = "".join(f'<a class="chip" href="{g[0]}">{g[6].replace("Roof help in ", "")}</a>' for g in guides11.G11S)
 _INS_BLOCK = f'<h2>Roof claims by insurance company</h2><p>Claim phone numbers, filing steps and roof payout rules, sourced from each insurer and state regulators:</p><p class="chips">{_INS_CHIPS}</p>'
 _HELP_BLOCK = (f'<h2>Roof grants and help by state</h2><p>States with real roof grant programs, mostly for <a href="/fortified-roof/">FORTIFIED roofs</a>, plus USDA repair loans and grants:</p><p class="chips">{_HELP_CHIPS}</p>')
 EXTRA_BLOCKS = {u: _INS_BLOCK for u in ("/roof-insurance-claim/", "/insurance-roof-replacement/", "/roof-insurance-claim-letter/", "/roof-claim-denied/", "/storm-damage/", "/hail-damage-roof/")}
 EXTRA_BLOCKS.update({u: _HELP_BLOCK for u in ("/roof-repair-assistance/", "/roof-financing/", "/hurricane-roof-preparation/", "/wind-mitigation-inspection/")})
-for _g in guides11.G11I: EXTRA_BLOCKS[_g[0]] = _INS_BLOCK
+for _g in guides11.G11I + guides12.G12I: EXTRA_BLOCKS[_g[0]] = _INS_BLOCK
+for _g in guides12.G12H: EXTRA_BLOCKS[_g[0]] = _HAILST_BLOCK + _INS_BLOCK
+for _u in ("/hail-damage-roof/", "/hail-risk-by-city/", "/best-roof-for-hail/", "/impact-resistant-shingles/"): EXTRA_BLOCKS[_u] = _HAILST_BLOCK + EXTRA_BLOCKS.get(_u, "")
 for _g in guides11.G11S: EXTRA_BLOCKS[_g[0]] = _HELP_BLOCK
+
+def hail_state_html(st):
+    """Statewide NOAA SPC hail counts plus the state's city pages with the most nearby hail reports (hailstats.json)."""
+    if not HAIL: return ""
+    sname = STATES[st][0]; s = HAIL.get("states", {}).get(st, {})
+    rows = []
+    for r in RECS:
+        if r["st"] != st: continue
+        h = HAIL["cities"].get(_hk(r["n"], st))
+        if h and h["h1"]: rows.append((h["h1"], h["h2"], h["hmax"], r["n"]))
+    rows.sort(key=lambda x: (-x[0], x[3]))
+    yrs = f'{HAIL["first"]} to {HAIL["last"]}'
+    out = (f'<p>In NOAA Storm Prediction Center records for {yrs}, {sname} logged <b>{s.get("h1", 0):,}</b> reports of hail 1 inch or larger, including <b>{s.get("h2", 0):,}</b> of 2 inches or more. '
+           f'Reports come from spotters and the public, so busier areas report more. These are the {sname} cities on our site with the most severe hail reports within {HAIL["radius_mi"]} miles:</p>')
+    out += '<table><thead><tr><th>City</th><th>Hail reports 1"+</th><th>Hail 2"+</th><th>Largest hail</th></tr></thead><tbody>'
+    out += "".join(f'<tr><td><a href="{city_path(n, st)}">{n}</a></td><td>{a}</td><td>{b}</td><td>{m:g} in.</td></tr>' for a, b, m, n in rows[:8])
+    out += f'</tbody></table><p class="small">Source: NOAA Storm Prediction Center severe weather database, {yrs}. See <a href="/hail-risk-by-city/">hail risk by city</a>.</p>'
+    return out
 
 def fill_related(path, doc):
     if "TOPCITIES" in doc: doc = doc.replace("TOPCITIES", top_cities())
@@ -2322,6 +2355,9 @@ def fill_related(path, doc):
     elif path in tools2.PROMOS and "</figure>" in doc:
         i = doc.index("</figure>"); j = doc.find("<h2>", i)
         if j > 0: doc = doc[:j] + tools2.promo(tools2.PROMOS[path]) + doc[j:]
+    if "HAILSTATS_" in doc:
+        import re as _re
+        doc = _re.sub(r"HAILSTATS_([A-Z]{2})", lambda m: hail_state_html(m.group(1)), doc)
     if "ROOFDUE_TABLE" in doc: doc = doc.replace("ROOFDUE_TABLE", roofdue_table())
     if path in EXTRA_BLOCKS:
         _m = '<div class="wrap narrow prose"><h2>Related guides</h2>'
