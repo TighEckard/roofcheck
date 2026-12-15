@@ -1,0 +1,39 @@
+# Winter weather check: reads National Weather Service active Winter Storm, Ice Storm, Blizzard and
+# High Wind warnings, adds a page for each warning region that covers 3+ of our city pages, shows an
+# "Active winter weather" box on those city pages while the warning lasts (removed on the first run
+# after it ends), rebuilds and publishes. Logic lives in tools/winter.py and the winter section of tools/build.py.
+name: winter-warnings
+on:
+  schedule:
+    - cron: "10 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: site-bot
+  cancel-in-progress: false
+jobs:
+  winter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check, rebuild and publish
+        run: |
+          git config user.name "bedrockroof-weather-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/winter.py
+            PREVIEW=0 python3 tools/build.py
+            git add -A
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git commit -q -m "Winter warnings: $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push raced another commit; retrying"; sleep 20
+          done
+          exit 1
