@@ -126,7 +126,7 @@ Benicia,CA,28167,0,0,0,0,0,1981,45,92,2,810000,11571,69,https://bedrockroof.com/
 Berkeley,CA,120972,0,0,0,0,0,1944,81,89,7,1413900,53145,44,https://bedrockroof.com/roofers/berkeley-ca/
 Beverly Hills,CA,34869,0,0,0,0,0,1958,79,93,3,2000001,16552,41,https://bedrockroof.com/roofers/beverly-hills-ca/
 Bloomington,CA,23851,0,0,0,0,1,1975,57,84,4,469200,6771,69,https://bedrockroof.com/roofers/bloomington-ca/
-Blythe,CA,19208,0,0,0,0,7,,,,,,,,https://bedrockroof.com/roofers/blythe-ca/
+Blythe,CA,19208,0,0,0,0,7,1980,50,83,4,225000,4962,57,https://bedrockroof.com/roofers/blythe-ca/
 Brawley,CA,25897,0,0,0,0,3,1985,43,74,13,290700,8650,52,https://bedrockroof.com/roofers/brawley-ca/
 Brea,CA,41944,0,0,0,0,1,1978,55,75,16,922300,17373,60,https://bedrockroof.com/roofers/brea-ca/
 Brentwood,CA,58968,0,0,0,0,0,2003,10,36,23,836600,21756,82,https://bedrockroof.com/roofers/brentwood-ca/
@@ -171,7 +171,7 @@ Delano,CA,52733,0,0,0,0,0,1989,40,73,9,301900,12647,63,https://bedrockroof.com/r
 Desert Hot Springs,CA,28335,0,0,0,0,2,1990,33,65,6,354800,12474,51,https://bedrockroof.com/roofers/desert-hot-springs-ca/
 Diamond Bar,CA,56897,1,0,1.0,1,0,1980,50,95,1,902200,18969,77,https://bedrockroof.com/roofers/diamond-bar-ca/
 Dinuba,CA,23702,0,0,0,0,0,1983,46,71,17,275000,7138,58,https://bedrockroof.com/roofers/dinuba-ca/
-Dixon,CA,19390,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/dixon-ca/
+Dixon,CA,19390,0,0,0,0,0,1988,37,70,14,604800,7121,61,https://bedrockroof.com/roofers/dixon-ca/
 Downey,CA,114219,2,0,1.0,1,2,1959,83,95,2,796600,35919,51,https://bedrockroof.com/roofers/downey-ca/
 Duarte,CA,21990,2,0,1.0,1,0,1968,72,94,4,779400,7832,61,https://bedrockroof.com/roofers/duarte-ca/
 Dublin,CA,57721,0,0,0,0,0,2004,19,40,33,1317100,25157,66,https://bedrockroof.com/roofers/dublin-ca/
@@ -298,7 +298,7 @@ Ontario,CA,171214,0,0,0,0,0,1980,50,79,14,607600,55966,58,https://bedrockroof.co
 Orange,CA,140992,0,0,0,0,2,1973,64,87,6,945800,46952,57,https://bedrockroof.com/roofers/orange-ca/
 Orangevale,CA,33960,1,0,1.25,1,0,1976,60,88,5,565100,14184,75,https://bedrockroof.com/roofers/orangevale-ca/
 Orcutt,CA,28905,0,0,0,0,0,1981,48,85,8,624500,11507,77,https://bedrockroof.com/roofers/orcutt-ca/
-Orinda,CA,19279,0,0,0,0,3,,,,,,,,https://bedrockroof.com/roofers/orinda-ca/
+Orinda,CA,19279,0,0,0,0,3,1960,82,92,4,1863200,7475,91,https://bedrockroof.com/roofers/orinda-ca/
 Oxnard,CA,207254,0,0,0,0,2,1977,57,77,9,652700,56455,54,https://bedrockroof.com/roofers/oxnard-ca/
 Pacifica,CA,39260,0,0,0,0,5,1966,82,95,2,1249800,14665,68,https://bedrockroof.com/roofers/pacifica-ca/
 Palm Desert,CA,51869,2,0,1.0,2,2,1985,33,82,6,542000,37028,65,https://bedrockroof.com/roofers/palm-desert-ca/
@@ -312,7 +312,7 @@ Patterson,CA,21498,0,0,0,0,0,2000,16,50,12,450200,6898,71,https://bedrockroof.co
 Perris,CA,74971,1,0,1.0,1,5,2000,13,49,14,474700,20095,69,https://bedrockroof.com/roofers/perris-ca/
 Petaluma,CA,60438,0,0,0,0,0,1979,52,82,8,878600,25107,65,https://bedrockroof.com/roofers/petaluma-ca/
 Pico Rivera,CA,64218,2,0,1.0,1,2,1957,86,97,1,648600,17352,71,https://bedrockroof.com/roofers/pico-rivera-ca/
-Pinole,CA,19269,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/pinole-ca/
+Pinole,CA,19269,0,0,0,0,0,1970,70,92,1,718600,7056,79,https://bedrockroof.com/roofers/pinole-ca/
 Pittsburg,CA,69424,0,0,0,0,0,1983,44,75,10,597900,24482,62,https://bedrockroof.com/roofers/pittsburg-ca/
 Placentia,CA,52495,0,0,0,0,0,1976,60,86,6,921000,17890,64,https://bedrockroof.com/roofers/placentia-ca/
 Pleasant Hill,CA,34810,0,0,0,0,3,1972,62,91,4,1077100,13939,63,https://bedrockroof.com/roofers/pleasant-hill-ca/
@@ -456,7 +456,7 @@ Littleton,CO,46368,191,10,3.0,9,42,1982,46,79,10,630600,21606,61,https://bedrock
 Longmont,CO,92088,99,5,2.5,7,8,1991,37,66,17,572800,43528,62,https://bedrockroof.com/roofers/longmont-co/
 Louisville,CO,20396,136,12,3.0,10,19,1991,20,74,18,883900,8497,72,https://bedrockroof.com/roofers/louisville-co/
 Loveland,CO,75182,53,2,2.0,7,11,1993,34,62,18,479000,35143,62,https://bedrockroof.com/roofers/loveland-co/
-Montrose,CO,19062,0,0,0,0,9,,,,,,,,https://bedrockroof.com/roofers/montrose-co/
+Montrose,CO,19062,0,0,0,0,9,1994,36,59,16,387900,9805,71,https://bedrockroof.com/roofers/montrose-co/
 Northglenn,CO,39197,137,14,3.0,9,27,1974,60,79,6,462100,14914,61,https://bedrockroof.com/roofers/northglenn-co/
 Parker,CO,49550,120,8,2.75,9,28,2004,3,37,29,646300,22397,72,https://bedrockroof.com/roofers/parker-co/
 Pueblo,CO,109412,72,6,3.0,8,40,1965,72,85,6,247200,49813,61,https://bedrockroof.com/roofers/pueblo-co/
@@ -479,7 +479,7 @@ Glastonbury,CT,31876,7,0,1.75,3,61,1970,64,88,12,373300,3794,69,https://bedrockr
 Guilford,CT,22498,3,0,1.25,1,21,1963,71,89,10,582400,1345,58,https://bedrockroof.com/roofers/guilford-ct/
 Hamden,CT,59847,5,0,1.5,3,52,1964,68,88,6,298200,25639,62,https://bedrockroof.com/roofers/hamden-ct/
 Hartford,CT,124006,6,0,1.5,2,59,1951,80,93,4,228600,56435,26,https://bedrockroof.com/roofers/hartford-ct/
-Madison,CT,19100,2,0,1.25,1,18,,,,,,,,https://bedrockroof.com/roofers/madison-ct/
+Madison,CT,19100,2,0,1.25,1,18,1967,61,84,1,841800,1195,61,https://bedrockroof.com/roofers/madison-ct/
 Manchester,CT,30577,6,0,1.5,4,59,1951,86,97,1,223400,16774,56,https://bedrockroof.com/roofers/manchester-ct/
 Meriden,CT,59988,5,0,1.5,2,36,1960,75,93,2,241200,26585,60,https://bedrockroof.com/roofers/meriden-ct/
 Middletown,CT,46756,6,0,1.75,3,34,1972,62,88,4,295300,21644,53,https://bedrockroof.com/roofers/middletown-ct/
@@ -501,7 +501,7 @@ Stratford,CT,51384,2,0,1.0,2,34,1964,73,93,4,317500,756,70,https://bedrockroof.c
 Torrington,CT,34906,3,0,1.25,2,75,1960,74,92,1,215500,16874,66,https://bedrockroof.com/roofers/torrington-ct/
 Trumbull,CT,36018,2,0,1.0,2,47,1965,65,88,7,486000,3815,79,https://bedrockroof.com/roofers/trumbull-ct/
 Waterbury,CT,108802,2,0,1.5,1,44,1959,76,95,2,208500,49956,47,https://bedrockroof.com/roofers/waterbury-ct/
-Waterford,CT,19281,3,0,1.75,1,18,,,,,,,,https://bedrockroof.com/roofers/waterford-ct/
+Waterford,CT,19281,3,0,1.75,1,18,1968,58,85,7,282900,1676,67,https://bedrockroof.com/roofers/waterford-ct/
 West Hartford,CT,63268,4,0,1.0,2,56,1954,86,94,3,411000,27040,67,https://bedrockroof.com/roofers/west-hartford-ct/
 West Haven,CT,54927,3,0,1.0,3,43,1959,80,94,2,291700,21973,51,https://bedrockroof.com/roofers/west-haven-ct/
 Westport,CT,26391,1,0,1.0,1,60,1964,56,86,8,1631500,1260,83,https://bedrockroof.com/roofers/westport-ct/
@@ -509,7 +509,7 @@ Wethersfield,CT,26668,7,0,1.75,3,59,1960,81,95,1,324600,11747,81,https://bedrock
 Windham,CT,23072,3,0,1.0,3,55,1945,87,96,0,214100,523,80,https://bedrockroof.com/roofers/windham-ct/
 Windsor,CT,28778,9,1,2.5,4,72,1961,73,89,4,258800,5412,77,https://bedrockroof.com/roofers/windsor-ct/
 "Washington, D.C.",DC,601723,48,0,1.75,9,510,1958,69,76,16,737100,361014,42,https://bedrockroof.com/roofers/washington-dc-dc/
-Bear,DE,19371,12,0,1.5,4,159,,,,,,,,https://bedrockroof.com/roofers/bear-de/
+Bear,DE,19371,12,0,1.5,4,159,1996,16,61,22,304800,9094,65,https://bedrockroof.com/roofers/bear-de/
 Dover,DE,37522,3,0,1.0,2,51,1983,46,72,11,258900,16448,47,https://bedrockroof.com/roofers/dover-de/
 Middletown,DE,20372,3,0,1.5,3,80,2005,8,22,25,409600,9136,77,https://bedrockroof.com/roofers/middletown-de/
 Newark,DE,33817,4,0,1.25,3,169,1978,54,81,11,382500,9921,51,https://bedrockroof.com/roofers/newark-de/
@@ -596,7 +596,7 @@ Lealman,FL,21924,2,0,1.0,2,31,1968,73,88,7,196400,10591,63,https://bedrockroof.c
 Leesburg,FL,21993,6,0,1.0,5,18,1985,43,68,13,228600,14883,63,https://bedrockroof.com/roofers/leesburg-fl/
 Lehigh Acres,FL,86784,3,0,1.5,2,5,2003,16,37,13,292400,42286,70,https://bedrockroof.com/roofers/lehigh-acres-fl/
 Leisure City,FL,22655,3,0,1.75,1,11,1981,49,69,20,375100,8536,44,https://bedrockroof.com/roofers/leisure-city-fl/
-Lutz,FL,19344,5,0,1.25,4,7,,,,,,,,https://bedrockroof.com/roofers/lutz-fl/
+Lutz,FL,19344,5,0,1.25,4,7,1990,26,67,21,486500,10071,79,https://bedrockroof.com/roofers/lutz-fl/
 Lynn Haven,FL,20156,10,1,2.0,5,94,1998,19,54,19,320000,8820,64,https://bedrockroof.com/roofers/lynn-haven-fl/
 Margate,FL,57234,4,0,1.0,3,24,1978,59,91,4,316200,26356,77,https://bedrockroof.com/roofers/margate-fl/
 Meadow Woods,FL,25558,10,0,1.75,6,28,2006,6,32,40,401000,15823,73,https://bedrockroof.com/roofers/meadow-woods-fl/
@@ -662,7 +662,7 @@ Sebastian,FL,24007,5,0,1.0,4,5,1995,11,59,12,317000,12976,85,https://bedrockroof
 South Bradenton,FL,22178,2,0,1.0,1,16,1975,68,94,3,167200,15013,55,https://bedrockroof.com/roofers/south-bradenton-fl/
 Spring Hill,FL,98621,1,0,1.0,1,12,1993,13,63,9,288500,48996,80,https://bedrockroof.com/roofers/spring-hill-fl/
 St. Petersburg,FL,257083,2,0,1.0,2,28,1969,70,86,8,371100,141508,63,https://bedrockroof.com/roofers/st-petersburg-fl/
-Sun City Center,FL,19258,0,0,0,0,2,,,,,,,,https://bedrockroof.com/roofers/sun-city-center-fl/
+Sun City Center,FL,19258,0,0,0,0,2,1997,24,54,29,317000,19017,84,https://bedrockroof.com/roofers/sun-city-center-fl/
 Sunny Isles Beach,FL,22123,4,0,1.25,3,27,1983,47,69,10,549100,19666,54,https://bedrockroof.com/roofers/sunny-isles-beach-fl/
 Sunrise,FL,84439,6,0,1.5,4,26,1983,42,86,6,354500,40030,69,https://bedrockroof.com/roofers/sunrise-fl/
 Sweetwater,FL,20840,14,0,1.5,5,31,1981,48,92,4,294200,7080,42,https://bedrockroof.com/roofers/sweetwater-fl/
@@ -716,7 +716,7 @@ Duluth,GA,29193,14,0,1.5,7,73,1994,12,70,14,400800,13841,57,https://bedrockroof.
 Dunwoody,GA,48733,17,0,1.75,8,101,1984,44,74,7,602900,23491,56,https://bedrockroof.com/roofers/dunwoody-ga/
 East Point,GA,35467,16,0,1.75,5,101,1969,64,76,7,281600,18224,44,https://bedrockroof.com/roofers/east-point-ga/
 Evans,GA,29011,15,1,2.0,5,95,2000,12,51,21,366100,13398,88,https://bedrockroof.com/roofers/evans-ga/
-Forest Park,GA,19383,14,0,1.75,5,98,,,,,,,,https://bedrockroof.com/roofers/forest-park-ga/
+Forest Park,GA,19383,14,0,1.75,5,98,1965,78,86,2,143400,7290,40,https://bedrockroof.com/roofers/forest-park-ga/
 Gainesville,GA,38712,3,0,1.0,3,36,1994,28,56,24,382200,18001,39,https://bedrockroof.com/roofers/gainesville-ga/
 Griffin,GA,23211,6,0,1.25,4,78,1976,55,78,11,220900,10316,38,https://bedrockroof.com/roofers/griffin-ga/
 Hinesville,GA,33398,4,1,2.0,3,60,1993,24,70,18,196400,14998,47,https://bedrockroof.com/roofers/hinesville-ga/
@@ -798,14 +798,14 @@ Rexburg,ID,27663,8,0,1.75,3,40,2005,21,36,37,395100,10834,23,https://bedrockroof
 Twin Falls,ID,47468,5,0,1.5,2,6,1982,49,67,13,321300,21838,64,https://bedrockroof.com/roofers/twin-falls-id/
 Addison,IL,37208,49,0,1.75,9,211,1972,69,89,2,341300,13266,67,https://bedrockroof.com/roofers/addison-il/
 Algonquin,IL,30571,25,0,1.75,8,115,1994,20,71,9,351000,11151,88,https://bedrockroof.com/roofers/algonquin-il/
-Alsip,IL,19346,39,3,2.5,6,107,,,,,,,,https://bedrockroof.com/roofers/alsip-il/
+Alsip,IL,19346,39,3,2.5,6,107,1975,65,95,0,225000,7881,64,https://bedrockroof.com/roofers/alsip-il/
 Alton,IL,27003,9,0,1.5,7,33,1953,85,92,2,103700,12551,60,https://bedrockroof.com/roofers/alton-il/
 Arlington Heights,IL,75926,56,1,2.0,9,161,1974,64,91,2,414500,33005,74,https://bedrockroof.com/roofers/arlington-heights-il/
 Aurora,IL,200661,59,11,3.0,9,127,1987,42,75,5,274800,63763,66,https://bedrockroof.com/roofers/aurora-il/
 Bartlett,IL,41545,50,1,2.0,10,162,1992,29,78,2,375700,14481,89,https://bedrockroof.com/roofers/bartlett-il/
 Batavia,IL,26495,56,6,2.75,9,140,1985,44,78,5,387400,10840,77,https://bedrockroof.com/roofers/batavia-il/
 Belleville,IL,42034,25,1,2.5,8,54,1962,72,88,3,141300,20212,60,https://bedrockroof.com/roofers/belleville-il/
-Bellwood,IL,19308,37,0,1.75,10,234,,,,,,,,https://bedrockroof.com/roofers/bellwood-il/
+Bellwood,IL,19308,37,0,1.75,10,234,1955,87,94,4,230000,6340,78,https://bedrockroof.com/roofers/bellwood-il/
 Belvidere,IL,25132,23,1,2.0,8,43,1976,54,77,4,158900,9994,71,https://bedrockroof.com/roofers/belvidere-il/
 Berwyn,IL,56368,35,0,1.75,9,244,1938,93,97,1,299800,22027,61,https://bedrockroof.com/roofers/berwyn-il/
 Bloomingdale,IL,22254,51,1,2.0,8,175,1981,48,90,3,376500,9423,75,https://bedrockroof.com/roofers/bloomingdale-il/
@@ -857,12 +857,12 @@ Harvey,IL,25194,39,5,2.75,6,108,1960,83,94,0,88100,9857,58,https://bedrockroof.c
 Highland Park,IL,29743,25,0,1.75,5,45,1963,69,84,5,607300,12488,84,https://bedrockroof.com/roofers/highland-park-il/
 Hoffman Estates,IL,52138,53,2,2.0,9,162,1976,63,88,3,351900,19335,74,https://bedrockroof.com/roofers/hoffman-estates-il/
 Homer Glen,IL,24395,47,3,2.0,6,86,1989,27,79,7,418800,8403,95,https://bedrockroof.com/roofers/homer-glen-il/
-Homewood,IL,19373,32,5,2.75,6,91,,,,,,,,https://bedrockroof.com/roofers/homewood-il/
+Homewood,IL,19373,32,5,2.75,6,91,1961,89,96,2,221100,7468,82,https://bedrockroof.com/roofers/homewood-il/
 Huntley,IL,26005,19,1,2.5,8,78,2004,6,24,13,334300,12474,89,https://bedrockroof.com/roofers/huntley-il/
-Jacksonville,IL,19103,14,2,2.75,6,23,,,,,,,,https://bedrockroof.com/roofers/jacksonville-il/
+Jacksonville,IL,19103,14,2,2.75,6,23,1962,77,91,4,128200,7847,64,https://bedrockroof.com/roofers/jacksonville-il/
 Joliet,IL,147861,50,1,2.0,7,111,1985,47,70,6,265800,53814,74,https://bedrockroof.com/roofers/joliet-il/
 Kankakee,IL,26676,9,0,1.25,6,64,1956,92,97,1,104900,11049,51,https://bedrockroof.com/roofers/kankakee-il/
-Lake Forest,IL,19408,23,0,1.75,5,40,,,,,,,,https://bedrockroof.com/roofers/lake-forest-il/
+Lake Forest,IL,19408,23,0,1.75,5,40,1976,54,81,6,938300,7282,89,https://bedrockroof.com/roofers/lake-forest-il/
 Lake Zurich,IL,19993,37,1,2.0,8,92,1984,36,84,6,435300,7588,78,https://bedrockroof.com/roofers/lake-zurich-il/
 Lake in the Hills,IL,29024,20,1,2.5,8,89,1995,16,74,4,321900,9952,84,https://bedrockroof.com/roofers/lake-in-the-hills-il/
 Lansing,IL,28349,20,3,2.75,6,100,1964,85,97,1,177000,12007,72,https://bedrockroof.com/roofers/lansing-il/
@@ -872,7 +872,7 @@ Lockport,IL,25175,49,1,2.0,5,117,1998,32,54,9,316000,10212,85,https://bedrockroo
 Lombard,IL,43797,48,2,2.5,9,195,1971,66,82,8,335700,18467,71,https://bedrockroof.com/roofers/lombard-il/
 Loves Park,IL,23455,39,6,3.0,8,90,1986,42,74,7,160400,10675,61,https://bedrockroof.com/roofers/loves-park-il/
 Machesney Park,IL,22927,33,3,3.0,7,82,1978,54,82,4,173700,9118,80,https://bedrockroof.com/roofers/machesney-park-il/
-Matteson,IL,19195,21,3,2.0,5,63,,,,,,,,https://bedrockroof.com/roofers/matteson-il/
+Matteson,IL,19195,21,3,2.0,5,63,1996,32,55,13,250600,7631,77,https://bedrockroof.com/roofers/matteson-il/
 Maywood,IL,24012,36,0,1.75,10,240,1938,92,97,2,229800,8239,60,https://bedrockroof.com/roofers/maywood-il/
 McHenry,IL,26657,30,3,2.75,9,83,1988,39,73,6,266500,12095,74,https://bedrockroof.com/roofers/mchenry-il/
 Melrose Park,IL,25379,40,0,1.75,10,251,1956,81,90,1,275800,9072,57,https://bedrockroof.com/roofers/melrose-park-il/
@@ -965,7 +965,7 @@ Portage,IN,36738,26,0,1.75,7,58,1981,49,77,9,224200,15790,73,https://bedrockroof
 Richmond,IN,35854,9,0,1.25,3,41,1957,83,93,2,114400,17312,57,https://bedrockroof.com/roofers/richmond-in/
 Schererville,IN,28791,21,1,2.0,7,89,1989,33,73,7,314900,12868,80,https://bedrockroof.com/roofers/schererville-in/
 Seymour,IN,19478,14,0,1.75,7,20,1976,56,82,9,162800,9031,60,https://bedrockroof.com/roofers/seymour-in/
-Shelbyville,IN,19133,5,0,1.75,4,38,,,,,,,,https://bedrockroof.com/roofers/shelbyville-in/
+Shelbyville,IN,19133,5,0,1.75,4,38,1972,58,80,9,174700,9496,55,https://bedrockroof.com/roofers/shelbyville-in/
 South Bend,IN,101516,22,2,2.5,6,144,1955,79,90,5,140400,47775,60,https://bedrockroof.com/roofers/south-bend-in/
 Terre Haute,IN,60825,21,0,1.75,6,43,1957,71,85,9,115700,26372,52,https://bedrockroof.com/roofers/terre-haute-in/
 Valparaiso,IN,32626,23,0,1.75,7,69,1980,50,78,12,267300,15558,58,https://bedrockroof.com/roofers/valparaiso-in/
@@ -987,7 +987,7 @@ Leawood,KS,34579,97,6,2.5,8,172,1989,34,71,8,658800,13845,91,https://bedrockroof
 Lenexa,KS,52490,127,14,3.5,8,173,1992,28,60,21,394900,25751,57,https://bedrockroof.com/roofers/lenexa-ks/
 Liberal,KS,20746,37,4,3.0,10,39,1973,60,84,10,137100,7444,59,https://bedrockroof.com/roofers/liberal-ks/
 Manhattan,KS,56308,51,10,3.5,9,74,1983,47,69,17,246700,24403,43,https://bedrockroof.com/roofers/manhattan-ks/
-Newton,KS,19216,35,2,2.75,8,66,,,,,,,,https://bedrockroof.com/roofers/newton-ks/
+Newton,KS,19216,35,2,2.75,8,66,1965,66,85,4,156400,8254,68,https://bedrockroof.com/roofers/newton-ks/
 Olathe,KS,134305,103,12,2.85,9,119,1994,24,62,15,364700,54594,75,https://bedrockroof.com/roofers/olathe-ks/
 Overland Park,KS,186515,127,11,2.75,9,187,1989,34,71,16,413600,89079,61,https://bedrockroof.com/roofers/overland-park-ks/
 Pittsburg,KS,20409,26,0,1.75,8,57,1968,66,83,9,123200,9456,46,https://bedrockroof.com/roofers/pittsburg-ks/
@@ -1017,7 +1017,7 @@ Radcliff,KY,22387,12,1,2.75,5,46,1983,43,74,9,169600,10249,50,https://bedrockroo
 Richmond,KY,33533,12,2,2.5,3,64,1994,28,62,18,214900,16738,38,https://bedrockroof.com/roofers/richmond-ky/
 Alexandria,LA,47889,14,1,2.0,6,29,1971,65,82,9,183700,21100,52,https://bedrockroof.com/roofers/alexandria-la/
 Baton Rouge,LA,228590,22,7,3.75,8,68,1976,58,81,10,234700,106712,48,https://bedrockroof.com/roofers/baton-rouge-la/
-Bayou Cane,LA,19355,7,0,1.25,2,16,,,,,,,,https://bedrockroof.com/roofers/bayou-cane-la/
+Bayou Cane,LA,19355,7,0,1.25,2,16,1982,46,72,12,188700,9266,62,https://bedrockroof.com/roofers/bayou-cane-la/
 Bossier City,LA,68094,71,10,4.0,9,215,1980,51,74,12,202100,28591,53,https://bedrockroof.com/roofers/bossier-city-la/
 Central,LA,28295,15,0,1.5,6,69,1990,35,62,22,288700,12372,89,https://bedrockroof.com/roofers/central-la/
 Hammond,LA,20480,8,0,1.75,4,30,1984,43,71,15,221400,9855,46,https://bedrockroof.com/roofers/hammond-la/
@@ -1130,7 +1130,7 @@ Baltimore,MD,621849,32,0,1.75,7,201,1947,82,91,5,229600,295032,48,https://bedroc
 Bel Air South,MD,47709,5,0,1.5,3,231,1991,22,72,11,405900,22921,82,https://bedrockroof.com/roofers/bel-air-south-md/
 Bethesda,MD,60858,63,2,2.75,9,513,1970,61,74,16,1169900,30095,64,https://bedrockroof.com/roofers/bethesda-md/
 Bowie,MD,58025,15,0,1.75,7,156,1982,47,85,4,459300,22070,84,https://bedrockroof.com/roofers/bowie-md/
-Camp Springs,MD,19096,21,0,1.75,7,201,,,,,,,,https://bedrockroof.com/roofers/camp-springs-md/
+Camp Springs,MD,19096,21,0,1.75,7,201,1972,55,73,12,415000,8879,69,https://bedrockroof.com/roofers/camp-springs-md/
 Catonsville,MD,41567,27,0,1.75,7,224,1965,62,90,6,416900,16926,70,https://bedrockroof.com/roofers/catonsville-md/
 Clinton,MD,35970,11,0,1.75,6,147,1988,38,75,9,431400,14255,90,https://bedrockroof.com/roofers/clinton-md/
 Cockeysville,MD,20776,18,2,4.0,4,160,1978,56,86,5,419900,11098,36,https://bedrockroof.com/roofers/cockeysville-md/
@@ -1169,7 +1169,7 @@ Perry Hall,MD,28474,30,2,4.0,9,195,1985,37,92,2,349600,11441,77,https://bedrockr
 Potomac,MD,44965,55,3,2.75,10,403,1977,59,89,5,1157000,16796,85,https://bedrockroof.com/roofers/potomac-md/
 Reisterstown,MD,25968,8,0,1.25,5,125,1981,48,82,3,358700,11118,66,https://bedrockroof.com/roofers/reisterstown-md/
 Rockville,MD,66980,40,2,2.75,8,355,1979,51,66,15,682300,28289,53,https://bedrockroof.com/roofers/rockville-md/
-Rosedale,MD,19257,32,0,1.75,8,158,,,,,,,,https://bedrockroof.com/roofers/rosedale-md/
+Rosedale,MD,19257,32,0,1.75,8,158,1963,84,97,2,276200,7838,74,https://bedrockroof.com/roofers/rosedale-md/
 Saint Charles,MD,36376,22,1,2.75,8,110,,,,,,,,https://bedrockroof.com/roofers/saint-charles-md/
 Salisbury,MD,32899,3,0,1.0,2,60,1983,46,67,14,227300,14658,27,https://bedrockroof.com/roofers/salisbury-md/
 Severn,MD,44231,21,0,1.75,6,173,1997,25,54,28,479200,22332,71,https://bedrockroof.com/roofers/severn-md/
@@ -1186,7 +1186,7 @@ Bangor,ME,32391,3,0,1.0,2,46,1954,70,87,7,219600,16042,47,https://bedrockroof.co
 Biddeford,ME,21282,2,0,1.25,1,24,1952,74,89,5,396600,10502,48,https://bedrockroof.com/roofers/biddeford-me/
 Lewiston,ME,36202,10,0,1.75,4,35,1957,80,91,4,235100,17105,51,https://bedrockroof.com/roofers/lewiston-me/
 Portland,ME,66881,9,0,1.5,2,42,1946,76,89,6,489600,36559,47,https://bedrockroof.com/roofers/portland-me/
-Saco,ME,19078,2,0,1.25,1,24,,,,,,,,https://bedrockroof.com/roofers/saco-me/
+Saco,ME,19078,2,0,1.25,1,24,1982,47,75,13,413100,9869,73,https://bedrockroof.com/roofers/saco-me/
 Sanford,ME,20893,5,2,2.75,2,30,1975,59,86,4,280200,10246,71,https://bedrockroof.com/roofers/sanford-me/
 South Portland,ME,25556,7,0,1.5,2,34,1968,61,81,8,441200,12782,58,https://bedrockroof.com/roofers/south-portland-me/
 Adrian,MI,20691,2,0,1.0,1,23,1959,74,93,1,138000,9328,56,https://bedrockroof.com/roofers/adrian-mi/
@@ -1211,7 +1211,7 @@ Forest Hills,MI,25867,3,0,1.0,3,17,1988,41,69,12,498500,10465,94,https://bedrock
 Garden City,MI,26920,6,0,1.5,4,73,1956,92,98,0,168800,11438,79,https://bedrockroof.com/roofers/garden-city-mi/
 Grand Rapids,MI,195097,5,0,1.0,4,23,1953,76,89,6,244500,84894,54,https://bedrockroof.com/roofers/grand-rapids-mi/
 Hamtramck,MI,22002,7,0,1.5,6,44,1938,93,96,1,131000,8371,58,https://bedrockroof.com/roofers/hamtramck-mi/
-Haslett,MI,19220,3,0,1.0,3,19,,,,,,,,https://bedrockroof.com/roofers/haslett-mi/
+Haslett,MI,19220,3,0,1.0,3,19,1980,49,87,4,286100,9478,59,https://bedrockroof.com/roofers/haslett-mi/
 Holland,MI,33742,1,0,1.75,1,13,1966,63,87,7,252200,13998,68,https://bedrockroof.com/roofers/holland-mi/
 Holt,MI,23973,9,1,2.0,5,14,1989,42,66,12,226400,11354,65,https://bedrockroof.com/roofers/holt-mi/
 Inkster,MI,24672,5,0,1.5,4,80,1957,87,94,0,80400,11517,47,https://bedrockroof.com/roofers/inkster-mi/
@@ -1339,7 +1339,7 @@ Mehlville,MO,28380,44,4,2.5,8,72,1969,71,92,4,218400,13994,66,https://bedrockroo
 Nixa,MO,20984,72,7,2.5,10,166,2000,15,49,20,258700,9415,67,https://bedrockroof.com/roofers/nixa-mo/
 O'Fallon,MO,85040,25,2,3.0,8,51,2000,9,50,20,326200,36206,81,https://bedrockroof.com/roofers/o-fallon-mo/
 Oakville,MO,36143,36,2,2.5,7,55,1982,44,84,3,318600,14242,86,https://bedrockroof.com/roofers/oakville-mo/
-Ozark,MO,19120,51,7,2.5,9,126,,,,,,,,https://bedrockroof.com/roofers/ozark-mo/
+Ozark,MO,19120,51,7,2.5,9,126,2002,14,45,23,254800,8742,63,https://bedrockroof.com/roofers/ozark-mo/
 Raymore,MO,20374,24,4,3.0,8,77,2002,14,45,25,339100,9655,78,https://bedrockroof.com/roofers/raymore-mo/
 Raytown,MO,29401,75,2,2.0,8,168,1962,82,95,1,182900,13452,65,https://bedrockroof.com/roofers/raytown-mo/
 Rolla,MO,20019,29,0,1.75,8,41,1985,42,70,14,187000,9238,39,https://bedrockroof.com/roofers/rolla-mo/
@@ -1389,7 +1389,7 @@ Carrboro,NC,21156,14,0,1.75,5,97,1988,29,72,13,539400,10189,44,https://bedrockro
 Cary,NC,159769,67,7,2.0,8,139,1999,12,51,26,580200,73795,67,https://bedrockroof.com/roofers/cary-nc/
 Chapel Hill,NC,59568,16,0,1.75,5,105,1988,35,68,15,613700,23581,47,https://bedrockroof.com/roofers/chapel-hill-nc/
 Charlotte,NC,827097,14,0,1.75,7,77,1995,28,57,21,385700,399305,51,https://bedrockroof.com/roofers/charlotte-nc/
-Clayton,NC,19304,6,0,1.5,6,75,,,,,,,,https://bedrockroof.com/roofers/clayton-nc/
+Clayton,NC,19304,6,0,1.5,6,75,2006,10,29,37,329600,11529,63,https://bedrockroof.com/roofers/clayton-nc/
 Clemmons,NC,19844,12,0,1.75,6,90,1994,29,66,13,335800,9312,76,https://bedrockroof.com/roofers/clemmons-nc/
 Concord,NC,87696,19,2,2.75,8,60,1998,28,53,25,353700,43142,65,https://bedrockroof.com/roofers/concord-nc/
 Cornelius,NC,28092,19,0,1.75,9,46,2002,8,44,23,559400,14956,70,https://bedrockroof.com/roofers/cornelius-nc/
@@ -1411,7 +1411,7 @@ Jacksonville,NC,67357,8,0,1.5,3,40,1992,37,58,23,210100,25417,39,https://bedrock
 Kannapolis,NC,46144,15,0,1.75,8,67,1989,44,59,24,276400,25395,66,https://bedrockroof.com/roofers/kannapolis-nc/
 Kernersville,NC,23811,12,0,1.75,5,99,1995,26,59,20,290700,13134,60,https://bedrockroof.com/roofers/kernersville-nc/
 Kinston,NC,21337,3,0,1.0,2,29,1966,75,94,4,119300,10599,43,https://bedrockroof.com/roofers/kinston-nc/
-Lexington,NC,19326,12,1,2.0,5,73,,,,,,,,https://bedrockroof.com/roofers/lexington-nc/
+Lexington,NC,19326,12,1,2.0,5,73,1969,68,82,5,179900,8905,42,https://bedrockroof.com/roofers/lexington-nc/
 Lumberton,NC,21667,7,1,4.5,2,36,1976,57,84,8,152600,8322,44,https://bedrockroof.com/roofers/lumberton-nc/
 Matthews,NC,30678,10,0,1.0,6,55,1994,18,63,21,445100,12588,64,https://bedrockroof.com/roofers/matthews-nc/
 Mint Hill,NC,25627,6,1,2.75,4,49,1992,29,61,17,428900,10820,83,https://bedrockroof.com/roofers/mint-hill-nc/
@@ -1484,9 +1484,9 @@ Ewing,NJ,36559,19,0,1.75,4,141,1964,72,84,9,294400,14908,67,https://bedrockroof.
 Fair Lawn,NJ,33597,33,3,2.5,6,144,1953,88,93,4,564700,12500,78,https://bedrockroof.com/roofers/fair-lawn-nj/
 Fort Lee,NJ,36672,17,0,1.75,6,118,1971,65,85,10,448000,19679,55,https://bedrockroof.com/roofers/fort-lee-nj/
 Garfield,NJ,31802,25,3,2.5,6,148,1954,81,91,4,475500,11846,45,https://bedrockroof.com/roofers/garfield-nj/
-Glassboro,NJ,19216,6,0,1.25,2,135,,,,,,,,https://bedrockroof.com/roofers/glassboro-nj/
+Glassboro,NJ,19216,6,0,1.25,2,135,1986,43,70,21,314400,8331,60,https://bedrockroof.com/roofers/glassboro-nj/
 Hackensack,NJ,44834,26,3,2.5,7,145,1969,69,86,9,393700,21361,37,https://bedrockroof.com/roofers/hackensack-nj/
-Hawthorne,NJ,19074,31,3,2.5,6,140,,,,,,,,https://bedrockroof.com/roofers/hawthorne-nj/
+Hawthorne,NJ,19074,31,3,2.5,6,140,1953,82,93,3,533700,8046,69,https://bedrockroof.com/roofers/hawthorne-nj/
 Hillside,NJ,22155,6,0,1.75,2,156,1950,91,97,2,397400,7457,67,https://bedrockroof.com/roofers/hillside-nj/
 Hoboken,NJ,53635,10,0,1.75,4,125,1977,52,67,11,895100,30259,34,https://bedrockroof.com/roofers/hoboken-nj/
 Irvington,NJ,61323,4,0,1.75,2,157,1960,80,93,3,335600,25155,30,https://bedrockroof.com/roofers/irvington-nj/
@@ -1499,7 +1499,7 @@ Lodi,NJ,24835,26,3,2.5,6,143,1958,83,91,2,475000,10108,42,https://bedrockroof.co
 Long Branch,NJ,30941,8,0,1.75,3,73,1970,61,82,7,574000,15091,42,https://bedrockroof.com/roofers/long-branch-nj/
 Lyndhurst,NJ,19996,13,0,1.75,5,134,1956,77,87,7,524400,9704,60,https://bedrockroof.com/roofers/lyndhurst-nj/
 Mahwah,NJ,24062,26,3,2.5,7,88,1984,38,90,4,606000,10319,81,https://bedrockroof.com/roofers/mahwah-nj/
-Maple Shade,NJ,19077,39,1,2.5,6,476,,,,,,,,https://bedrockroof.com/roofers/maple-shade-nj/
+Maple Shade,NJ,19077,39,1,2.5,6,476,1969,83,93,2,250200,9784,49,https://bedrockroof.com/roofers/maple-shade-nj/
 Maplewood,NJ,25008,6,0,1.25,3,158,1938,83,91,7,720700,9051,75,https://bedrockroof.com/roofers/maplewood-nj/
 Marlboro,NJ,40191,8,0,1.75,3,110,1987,31,79,5,701200,14716,93,https://bedrockroof.com/roofers/marlboro-nj/
 Mercerville-Hamilton Square,NJ,26419,15,0,1.5,3,138,,,,,,,,https://bedrockroof.com/roofers/mercerville-hamilton-square-nj/
@@ -1530,7 +1530,7 @@ Ridgewood,NJ,25621,36,3,2.5,8,134,1950,89,94,5,891200,9191,83,https://bedrockroo
 Roselle,NJ,21670,13,0,1.75,4,170,1955,79,88,10,379900,8687,55,https://bedrockroof.com/roofers/roselle-nj/
 Sayreville,NJ,44920,17,0,1.75,4,118,1973,61,86,5,444100,17782,63,https://bedrockroof.com/roofers/sayreville-nj/
 Scotch Plains,NJ,23584,13,0,1.5,4,206,1960,81,92,4,718200,8840,79,https://bedrockroof.com/roofers/scotch-plains-nj/
-Secaucus,NJ,19104,14,0,1.75,6,124,,,,,,,,https://bedrockroof.com/roofers/secaucus-nj/
+Secaucus,NJ,19104,14,0,1.75,6,124,1981,49,67,22,571900,9286,51,https://bedrockroof.com/roofers/secaucus-nj/
 Sicklerville,NJ,42891,12,0,1.5,4,112,1990,27,73,8,278900,16635,83,https://bedrockroof.com/roofers/sicklerville-nj/
 Somerset,NJ,22083,11,0,1.75,2,148,1980,49,93,2,438800,9750,73,https://bedrockroof.com/roofers/somerset-nj/
 South Plainfield,NJ,24290,16,0,1.75,3,185,1964,71,82,8,470900,8530,86,https://bedrockroof.com/roofers/south-plainfield-nj/
@@ -1549,7 +1549,7 @@ West New York,NJ,53366,15,0,1.75,6,127,1966,64,79,9,465600,21736,23,https://bedr
 West Orange,NJ,48131,4,0,1.75,3,139,1956,77,90,4,557300,17870,69,https://bedrockroof.com/roofers/west-orange-nj/
 Westfield,NJ,30548,12,0,1.5,4,181,1953,79,88,7,953400,11192,81,https://bedrockroof.com/roofers/westfield-nj/
 Willingboro,NJ,31668,32,0,1.75,7,370,1964,90,95,3,270300,11314,84,https://bedrockroof.com/roofers/willingboro-nj/
-Woodbridge,NJ,19265,17,0,1.75,4,156,,,,,,,,https://bedrockroof.com/roofers/woodbridge-nj/
+Woodbridge,NJ,19265,17,0,1.75,4,156,1968,60,89,8,390000,8290,53,https://bedrockroof.com/roofers/woodbridge-nj/
 Alamogordo,NM,30753,14,0,1.75,5,15,1980,49,80,10,172900,15478,62,https://bedrockroof.com/roofers/alamogordo-nm/
 Albuquerque,NM,559121,15,0,1.5,5,37,1982,47,75,8,291500,258178,62,https://bedrockroof.com/roofers/albuquerque-nm/
 Carlsbad,NM,28957,30,4,2.0,8,28,1973,59,77,20,200000,14285,70,https://bedrockroof.com/roofers/carlsbad-nm/
@@ -1565,7 +1565,7 @@ South Valley,NM,40976,11,0,1.5,3,30,1970,66,89,4,224300,14132,74,https://bedrock
 Carson City,NV,54521,0,0,0,0,1,1981,49,83,6,453000,25156,62,https://bedrockroof.com/roofers/carson-city-nv/
 Elko,NV,20279,2,0,1.5,1,13,1988,32,74,18,309100,8589,63,https://bedrockroof.com/roofers/elko-nv/
 Enterprise,NV,108481,3,1,2.0,3,13,2007,3,16,34,475500,91326,64,https://bedrockroof.com/roofers/enterprise-nv/
-Fernley,NV,19418,0,0,0,0,1,,,,,,,,https://bedrockroof.com/roofers/fernley-nv/
+Fernley,NV,19418,0,0,0,0,1,2001,14,45,13,366700,9141,72,https://bedrockroof.com/roofers/fernley-nv/
 Henderson,NV,285667,1,0,1.0,1,19,2001,7,47,22,484900,141297,66,https://bedrockroof.com/roofers/henderson-nv/
 Las Vegas,NV,623747,2,1,2.0,1,20,1994,23,67,12,427900,267654,57,https://bedrockroof.com/roofers/las-vegas-nv/
 North Las Vegas,NV,234807,0,0,0,0,18,2003,12,38,20,404400,94470,64,https://bedrockroof.com/roofers/north-las-vegas-nv/
@@ -1575,7 +1575,7 @@ Reno,NV,241445,0,0,0,0,5,1990,37,64,17,548300,123756,50,https://bedrockroof.com/
 Sparks,NV,96094,0,0,0,0,5,1993,34,60,18,483800,45898,60,https://bedrockroof.com/roofers/sparks-nv/
 Spring Valley,NV,178395,3,1,2.0,2,12,1999,12,54,20,433800,94271,51,https://bedrockroof.com/roofers/spring-valley-nv/
 Summerlin South,NV,24085,4,1,2.0,3,9,2006,1,14,26,672400,14709,70,https://bedrockroof.com/roofers/summerlin-south-nv/
-Sun Valley,NV,19299,0,0,0,0,6,,,,,,,,https://bedrockroof.com/roofers/sun-valley-nv/
+Sun Valley,NV,19299,0,0,0,0,6,1990,33,84,6,349100,7177,76,https://bedrockroof.com/roofers/sun-valley-nv/
 Sunrise Manor,NV,189372,0,0,0,0,15,1991,22,76,6,320000,71174,52,https://bedrockroof.com/roofers/sunrise-manor-nv/
 Albany,NY,98469,20,1,2.0,6,260,1949,79,91,7,234700,50408,38,https://bedrockroof.com/roofers/albany-ny/
 Amherst,NY,122366,8,0,1.5,3,75,1971,66,86,7,311600,55811,70,https://bedrockroof.com/roofers/amherst-ny/
@@ -1595,7 +1595,7 @@ Copiague,NY,22993,2,0,1.5,2,51,1963,78,92,4,484500,7338,80,https://bedrockroof.c
 Coram,NY,39113,6,0,1.75,3,80,1979,52,83,4,452100,16304,69,https://bedrockroof.com/roofers/coram-ny/
 Deer Park,NY,27745,6,0,1.5,3,73,1964,84,95,1,543500,9315,84,https://bedrockroof.com/roofers/deer-park-ny/
 Dix Hills,NY,26892,6,0,1.5,3,69,1970,74,95,2,935800,8067,96,https://bedrockroof.com/roofers/dix-hills-ny/
-East Massapequa,NY,19069,4,0,1.5,3,55,,,,,,,,https://bedrockroof.com/roofers/east-massapequa-ny/
+East Massapequa,NY,19069,4,0,1.5,3,55,1958,79,85,6,625600,7113,90,https://bedrockroof.com/roofers/east-massapequa-ny/
 East Meadow,NY,38132,5,0,1.5,3,67,1957,80,92,4,631800,12240,89,https://bedrockroof.com/roofers/east-meadow-ny/
 East Northport,NY,20217,4,0,1.5,2,42,1959,90,95,3,623800,7574,89,https://bedrockroof.com/roofers/east-northport-ny/
 East Patchogue,NY,22469,4,0,1.25,2,46,1970,76,92,2,478700,8691,73,https://bedrockroof.com/roofers/east-patchogue-ny/
@@ -1625,13 +1625,13 @@ Lindenhurst,NY,27277,3,0,1.25,3,57,1957,86,93,2,521500,9117,88,https://bedrockro
 Lockport,NY,20624,11,0,1.5,3,23,1941,87,97,1,139900,10205,59,https://bedrockroof.com/roofers/lockport-ny/
 Long Beach,NY,33550,1,0,1.5,1,26,1961,77,91,5,696400,16630,66,https://bedrockroof.com/roofers/long-beach-ny/
 Lynbrook,NY,19558,2,0,1.5,2,50,1945,94,98,0,611900,7507,76,https://bedrockroof.com/roofers/lynbrook-ny/
-Mamaroneck,NY,19375,4,0,1.75,3,59,,,,,,,,https://bedrockroof.com/roofers/mamaroneck-ny/
+Mamaroneck,NY,19375,4,0,1.75,3,59,1953,78,92,5,717200,7858,57,https://bedrockroof.com/roofers/mamaroneck-ny/
 Manhattan,NY,1487536,13,0,1.75,6,118,1951,78,88,6,1090500,923472,25,https://bedrockroof.com/roofers/manhattan-ny/
 Massapequa,NY,21685,4,0,1.5,3,58,1956,92,95,3,693200,7393,97,https://bedrockroof.com/roofers/massapequa-ny/
 Medford,NY,24142,5,0,1.75,3,71,1975,71,87,5,476200,8433,88,https://bedrockroof.com/roofers/medford-ny/
 Merrick,NY,22097,4,0,1.5,3,59,1956,90,94,4,771900,7376,97,https://bedrockroof.com/roofers/merrick-ny/
 Middletown,NY,27812,2,0,1.0,1,44,1960,68,82,9,308600,10633,52,https://bedrockroof.com/roofers/middletown-ny/
-Mineola,NY,19139,5,0,1.75,3,81,,,,,,,,https://bedrockroof.com/roofers/mineola-ny/
+Mineola,NY,19139,5,0,1.75,3,81,1954,84,87,10,651200,9083,68,https://bedrockroof.com/roofers/mineola-ny/
 Mount Vernon,NY,68628,9,0,1.5,4,70,1953,82,94,4,484000,30080,43,https://bedrockroof.com/roofers/mount-vernon-ny/
 New City,NY,33559,16,1,2.5,7,68,1968,79,96,3,650700,10992,93,https://bedrockroof.com/roofers/new-city-ny/
 New Rochelle,NY,79846,6,0,1.75,3,66,1955,76,86,7,702500,32792,54,https://bedrockroof.com/roofers/new-rochelle-ny/
@@ -1652,7 +1652,7 @@ Queensbury,NY,27703,3,0,1.75,3,142,1983,45,77,9,311100,14463,75,https://bedrockr
 Rochester,NY,209802,2,0,1.0,2,79,1938,87,95,3,139600,104479,38,https://bedrockroof.com/roofers/rochester-ny/
 Rockville Centre,NY,24201,3,0,1.5,2,49,1945,88,92,3,818700,10332,75,https://bedrockroof.com/roofers/rockville-centre-ny/
 Rome,NY,32573,6,0,1.75,3,67,1955,81,92,5,154400,15300,57,https://bedrockroof.com/roofers/rome-ny/
-Ronkonkoma,NY,19082,7,0,1.75,3,82,,,,,,,,https://bedrockroof.com/roofers/ronkonkoma-ny/
+Ronkonkoma,NY,19082,7,0,1.75,3,82,1970,84,95,1,489100,6534,82,https://bedrockroof.com/roofers/ronkonkoma-ny/
 Rotterdam,NY,20652,17,0,1.75,9,198,1957,77,88,8,214400,10516,76,https://bedrockroof.com/roofers/rotterdam-ny/
 Saratoga Springs,NY,27765,26,0,1.75,8,152,1975,58,73,16,478100,14849,58,https://bedrockroof.com/roofers/saratoga-springs-ny/
 Schenectady,NY,65305,19,0,1.75,8,220,1941,85,92,6,168800,31417,46,https://bedrockroof.com/roofers/schenectady-ny/
@@ -1682,7 +1682,7 @@ Avon Lake,OH,23453,11,1,2.0,4,73,1989,39,66,14,368300,11289,83,https://bedrockro
 Barberton,OH,26234,20,2,2.5,4,78,1955,84,93,3,135200,11905,62,https://bedrockroof.com/roofers/barberton-oh/
 Beavercreek,OH,46277,27,3,2.5,8,116,1979,51,75,7,279600,20352,72,https://bedrockroof.com/roofers/beavercreek-oh/
 Boardman,OH,35376,12,0,1.5,5,80,1968,77,95,1,172100,19210,71,https://bedrockroof.com/roofers/boardman-oh/
-Broadview Heights,OH,19229,19,1,2.25,6,91,,,,,,,,https://bedrockroof.com/roofers/broadview-heights-oh/
+Broadview Heights,OH,19229,19,1,2.25,6,91,1984,43,76,3,316700,8582,83,https://bedrockroof.com/roofers/broadview-heights-oh/
 Brunswick,OH,34689,9,3,2.25,4,68,1979,52,77,9,249100,14840,75,https://bedrockroof.com/roofers/brunswick-oh/
 Canton,OH,71885,9,0,1.5,4,67,1947,87,94,2,97800,33836,49,https://bedrockroof.com/roofers/canton-oh/
 Centerville,OH,23882,16,1,2.5,6,108,1977,57,85,6,287200,12143,67,https://bedrockroof.com/roofers/centerville-oh/
@@ -1757,13 +1757,13 @@ Wadsworth,OH,21860,5,0,1.75,3,51,1978,53,73,9,247900,10909,68,https://bedrockroo
 Warren,OH,40245,9,0,1.75,3,86,1955,90,96,1,86400,19012,56,https://bedrockroof.com/roofers/warren-oh/
 Westerville,OH,38384,16,1,2.0,3,93,1982,46,80,10,374500,15912,72,https://bedrockroof.com/roofers/westerville-oh/
 Westlake,OH,32428,13,1,2.0,4,98,1983,44,84,7,368200,15559,73,https://bedrockroof.com/roofers/westlake-oh/
-White Oak,OH,19167,24,1,2.0,7,79,,,,,,,,https://bedrockroof.com/roofers/white-oak-oh/
+White Oak,OH,19167,24,1,2.0,7,79,1968,71,90,3,203700,8154,71,https://bedrockroof.com/roofers/white-oak-oh/
 Willoughby,OH,22631,4,0,1.25,2,89,1976,58,84,8,216900,12393,63,https://bedrockroof.com/roofers/willoughby-oh/
 Wooster,OH,26749,4,0,1.5,2,47,1972,61,81,7,214200,12114,65,https://bedrockroof.com/roofers/wooster-oh/
 Xenia,OH,25976,23,3,2.5,6,66,1971,71,84,3,162400,11820,61,https://bedrockroof.com/roofers/xenia-oh/
 Youngstown,OH,64628,12,0,1.5,5,86,1950,90,95,2,63300,29397,56,https://bedrockroof.com/roofers/youngstown-oh/
 Zanesville,OH,25498,14,3,2.0,5,61,1950,75,91,1,123700,12236,44,https://bedrockroof.com/roofers/zanesville-oh/
-Altus,OK,19214,53,8,2.5,9,94,,,,,,,,https://bedrockroof.com/roofers/altus-ok/
+Altus,OK,19214,53,8,2.5,9,94,1972,68,88,6,152200,9066,54,https://bedrockroof.com/roofers/altus-ok/
 Ardmore,OK,25176,37,5,2.75,9,27,1971,63,81,8,170000,11276,54,https://bedrockroof.com/roofers/ardmore-ok/
 Bartlesville,OK,36595,25,0,1.75,8,29,1969,69,86,6,167200,16672,68,https://bedrockroof.com/roofers/bartlesville-ok/
 Bethany,OK,19589,184,21,2.75,10,146,1967,84,94,4,171600,8564,53,https://bedrockroof.com/roofers/bethany-ok/
@@ -1814,7 +1814,7 @@ Portland,OR,632309,0,0,0,0,1,1966,63,76,13,581500,307719,52,https://bedrockroof.
 Redmond,OR,28654,2,0,1.25,2,1,2002,22,44,23,462500,14334,64,https://bedrockroof.com/roofers/redmond-or/
 Roseburg,OR,22114,0,0,0,0,0,1971,66,88,5,289800,10343,54,https://bedrockroof.com/roofers/roseburg-or/
 Salem,OR,164549,0,0,0,0,0,1980,50,74,12,416900,71124,56,https://bedrockroof.com/roofers/salem-or/
-Sherwood,OR,19283,0,0,0,0,1,,,,,,,,https://bedrockroof.com/roofers/sherwood-or/
+Sherwood,OR,19283,0,0,0,0,1,1997,17,60,11,602100,7055,72,https://bedrockroof.com/roofers/sherwood-or/
 Springfield,OR,60870,1,0,1.25,1,2,1976,60,83,7,358700,25905,55,https://bedrockroof.com/roofers/springfield-or/
 Tigard,OR,51253,0,0,0,0,1,1988,35,71,17,610500,23877,62,https://bedrockroof.com/roofers/tigard-or/
 Tualatin,OR,27154,0,0,0,0,1,1992,26,75,8,628200,11303,55,https://bedrockroof.com/roofers/tualatin-or/
@@ -1827,7 +1827,7 @@ Altoona,PA,45344,9,0,1.5,4,67,1944,91,97,1,119900,21295,64,https://bedrockroof.c
 Baldwin,PA,19819,40,0,1.75,9,285,1959,86,92,4,208400,9570,78,https://bedrockroof.com/roofers/baldwin-pa/
 Bethel Park,PA,32118,43,2,2.0,8,257,1965,74,93,4,273400,15672,76,https://bedrockroof.com/roofers/bethel-park-pa/
 Bethlehem,PA,74892,26,1,2.0,6,203,1957,79,92,4,260400,32348,50,https://bedrockroof.com/roofers/bethlehem-pa/
-Carlisle,PA,19143,1,0,1.0,1,48,,,,,,,,https://bedrockroof.com/roofers/carlisle-pa/
+Carlisle,PA,19143,1,0,1.0,1,48,1953,78,91,2,224100,9819,49,https://bedrockroof.com/roofers/carlisle-pa/
 Chambersburg,PA,20691,4,0,1.25,3,35,1963,64,81,7,215000,10329,43,https://bedrockroof.com/roofers/chambersburg-pa/
 Chester,PA,34092,10,0,1.5,4,205,1949,85,93,2,83100,14929,40,https://bedrockroof.com/roofers/chester-pa/
 Cranberry Township,PA,28098,28,2,2.0,7,165,1996,20,60,21,421300,14896,75,https://bedrockroof.com/roofers/cranberry-township-pa/
@@ -1855,7 +1855,7 @@ Reading,PA,87879,26,0,1.75,5,228,1938,90,97,2,121300,36032,41,https://bedrockroo
 Scranton,PA,77118,16,0,1.75,6,100,1938,88,95,2,158100,35512,50,https://bedrockroof.com/roofers/scranton-pa/
 Springfield,PA,23363,16,0,1.5,4,264,1955,92,96,1,414900,8912,94,https://bedrockroof.com/roofers/springfield-pa/
 State College,PA,42161,11,0,1.75,8,104,1971,67,92,5,437800,13261,26,https://bedrockroof.com/roofers/state-college-pa/
-Upper Saint Clair,PA,19229,50,3,2.0,8,254,,,,,,,,https://bedrockroof.com/roofers/upper-saint-clair-pa/
+Upper Saint Clair,PA,19229,50,3,2.0,8,254,1972,68,88,8,431800,7836,88,https://bedrockroof.com/roofers/upper-saint-clair-pa/
 West Chester,PA,19842,7,0,1.25,4,251,1954,75,84,12,490700,8087,35,https://bedrockroof.com/roofers/west-chester-pa/
 West Mifflin,PA,20075,28,0,1.5,9,284,1956,86,95,1,151600,8972,80,https://bedrockroof.com/roofers/west-mifflin-pa/
 Whitehall Township,PA,24896,27,0,1.75,7,189,1967,70,88,4,262100,12069,62,https://bedrockroof.com/roofers/whitehall-township-pa/
@@ -1863,7 +1863,7 @@ Wilkes-Barre,PA,40780,11,0,1.75,4,73,1943,86,96,2,117200,19781,51,https://bedroc
 Williamsport,PA,29201,2,1,3.0,2,60,1938,84,91,5,154300,13107,43,https://bedrockroof.com/roofers/williamsport-pa/
 York,PA,43992,7,0,1.5,5,92,1941,86,96,2,119700,19505,44,https://bedrockroof.com/roofers/york-pa/
 Bristol,RI,22795,4,0,1.25,2,23,1964,68,88,4,485000,9510,66,https://bedrockroof.com/roofers/bristol-ri/
-Central Falls,RI,19303,3,0,1.5,3,76,,,,,,,,https://bedrockroof.com/roofers/central-falls-ri/
+Central Falls,RI,19303,3,0,1.5,3,76,1944,74,86,9,352100,8426,26,https://bedrockroof.com/roofers/central-falls-ri/
 Coventry,RI,35525,3,0,1.75,3,37,1973,61,88,5,356200,15430,82,https://bedrockroof.com/roofers/coventry-ri/
 Cranston,RI,81073,6,0,1.75,3,72,1958,78,93,3,378300,33834,68,https://bedrockroof.com/roofers/cranston-ri/
 Cumberland,RI,34843,4,0,1.5,3,64,1979,52,87,6,394300,3445,83,https://bedrockroof.com/roofers/cumberland-ri/
@@ -1941,14 +1941,14 @@ Oak Ridge,TN,29302,7,0,1.5,2,48,1965,67,84,7,270200,15279,66,https://bedrockroof
 Shelbyville,TN,21317,5,1,2.0,3,82,1985,42,71,12,244000,9498,51,https://bedrockroof.com/roofers/shelbyville-tn/
 Smyrna,TN,46607,9,0,1.75,3,91,2000,21,49,25,358300,21051,57,https://bedrockroof.com/roofers/smyrna-tn/
 Spring Hill,TN,36055,11,0,1.75,4,55,2009,4,18,47,493800,20536,73,https://bedrockroof.com/roofers/spring-hill-tn/
-Tullahoma,TN,19128,3,0,1.25,2,102,,,,,,,,https://bedrockroof.com/roofers/tullahoma-tn/
+Tullahoma,TN,19128,3,0,1.25,2,102,1977,54,80,9,251900,9265,64,https://bedrockroof.com/roofers/tullahoma-tn/
 Abilene,TX,121721,76,9,3.0,9,70,1975,56,81,12,183700,53156,56,https://bedrockroof.com/roofers/abilene-tx/
-Alamo,TX,19246,14,1,2.0,6,34,,,,,,,,https://bedrockroof.com/roofers/alamo-tx/
-Alice,TX,19408,2,0,1.25,2,21,,,,,,,,https://bedrockroof.com/roofers/alice-tx/
+Alamo,TX,19246,14,1,2.0,6,34,1997,18,56,19,145100,7700,74,https://bedrockroof.com/roofers/alamo-tx/
+Alice,TX,19408,2,0,1.25,2,21,1974,64,88,8,131100,7016,57,https://bedrockroof.com/roofers/alice-tx/
 Allen,TX,98143,164,50,5.25,9,60,2003,7,40,27,464100,39094,69,https://bedrockroof.com/roofers/allen-tx/
 Alvin,TX,25791,7,2,2.0,4,25,1985,42,70,19,228700,12327,61,https://bedrockroof.com/roofers/alvin-tx/
 Amarillo,TX,198645,147,7,2.75,10,126,1973,60,79,11,196900,89188,60,https://bedrockroof.com/roofers/amarillo-tx/
-Angleton,TX,19429,8,2,2.5,2,28,,,,,,,,https://bedrockroof.com/roofers/angleton-tx/
+Angleton,TX,19429,8,2,2.5,2,28,1979,52,84,11,212900,8558,67,https://bedrockroof.com/roofers/angleton-tx/
 Arlington,TX,388125,126,16,3.25,9,64,1986,33,77,8,304700,153137,54,https://bedrockroof.com/roofers/arlington-tx/
 Atascocita,TX,65844,6,0,1.75,4,23,2006,9,34,38,307400,33878,83,https://bedrockroof.com/roofers/atascocita-tx/
 Austin,TX,931830,69,18,3.0,8,50,1994,28,57,26,555300,483071,43,https://bedrockroof.com/roofers/austin-tx/
@@ -1960,7 +1960,7 @@ Belton,TX,20547,58,12,5.68,9,20,1994,38,57,30,258700,8895,56,https://bedrockroof
 Benbrook,TX,22629,71,9,3.0,9,60,1983,43,76,9,296400,10702,67,https://bedrockroof.com/roofers/benbrook-tx/
 Big Spring,TX,28862,56,8,4.25,10,21,1963,80,90,6,140200,10462,65,https://bedrockroof.com/roofers/big-spring-tx/
 Brownsville,TX,183887,6,1,2.0,2,16,1995,29,58,19,139900,64878,62,https://bedrockroof.com/roofers/brownsville-tx/
-Brownwood,TX,19031,37,8,3.25,9,30,,,,,,,,https://bedrockroof.com/roofers/brownwood-tx/
+Brownwood,TX,19031,37,8,3.25,9,30,1972,70,91,6,144400,8671,55,https://bedrockroof.com/roofers/brownwood-tx/
 Brushy Creek,TX,21764,83,21,4.0,9,58,1995,8,69,5,499300,7147,73,https://bedrockroof.com/roofers/brushy-creek-tx/
 Bryan,TX,82118,36,3,3.0,8,60,1991,33,61,25,227800,37238,51,https://bedrockroof.com/roofers/bryan-tx/
 Burleson,TX,43625,46,3,4.0,7,24,2002,19,44,29,308200,19212,72,https://bedrockroof.com/roofers/burleson-tx/
@@ -2007,7 +2007,7 @@ Greenville,TX,26515,25,1,2.5,7,13,1979,53,77,14,219400,13090,53,https://bedrockr
 Haltom City,TX,44206,153,19,3.0,10,116,1978,53,85,6,218800,18943,51,https://bedrockroof.com/roofers/haltom-city-tx/
 Harker Heights,TX,29142,33,2,2.25,9,11,2001,21,47,26,287800,13168,62,https://bedrockroof.com/roofers/harker-heights-tx/
 Harlingen,TX,65774,14,4,3.01,2,25,1988,36,72,10,140600,29595,56,https://bedrockroof.com/roofers/harlingen-tx/
-Horizon City,TX,19288,9,0,1.75,5,3,,,,,,,,https://bedrockroof.com/roofers/horizon-city-tx/
+Horizon City,TX,19288,9,0,1.75,5,3,2004,19,37,32,170200,7325,85,https://bedrockroof.com/roofers/horizon-city-tx/
 Houston,TX,2296224,30,4,2.5,7,62,1982,47,70,17,277800,1040576,42,https://bedrockroof.com/roofers/houston-tx/
 Huntsville,TX,40938,13,3,3.5,5,39,1986,38,70,18,236600,18184,41,https://bedrockroof.com/roofers/huntsville-tx/
 Hurst,TX,39016,142,17,3.25,9,102,1975,60,88,5,315200,16790,58,https://bedrockroof.com/roofers/hurst-tx/
@@ -2043,7 +2043,7 @@ Nacogdoches,TX,33894,22,1,2.0,8,33,1981,48,78,9,186000,14192,38,https://bedrockr
 New Braunfels,TX,70543,33,2,2.0,8,21,2006,20,37,40,339400,44517,65,https://bedrockroof.com/roofers/new-braunfels-tx/
 North Richland Hills,TX,69204,158,22,3.25,10,112,1986,35,73,12,360700,28897,63,https://bedrockroof.com/roofers/north-richland-hills-tx/
 Odessa,TX,118968,112,28,5.0,8,51,1980,51,69,21,223100,49871,60,https://bedrockroof.com/roofers/odessa-tx/
-Orange,TX,19347,4,0,1.75,3,10,,,,,,,,https://bedrockroof.com/roofers/orange-tx/
+Orange,TX,19347,4,0,1.75,3,10,1973,64,84,9,164900,8974,59,https://bedrockroof.com/roofers/orange-tx/
 Paris,TX,24782,26,5,2.75,5,10,1980,50,79,9,150000,11531,48,https://bedrockroof.com/roofers/paris-tx/
 Pasadena,TX,153784,21,3,2.0,5,43,1977,57,83,7,209600,53756,54,https://bedrockroof.com/roofers/pasadena-tx/
 Pearland,TX,108821,17,0,1.75,7,42,2003,11,38,27,356300,47560,76,https://bedrockroof.com/roofers/pearland-tx/
@@ -2185,7 +2185,7 @@ Woodlawn,VA,20804,16,1,2.25,5,199,1975,64,95,2,367200,7973,59,https://bedrockroo
 Burlington,VT,42452,5,0,1.5,3,50,1957,72,88,7,444800,18079,42,https://bedrockroof.com/roofers/burlington-vt/
 Auburn,WA,77006,0,0,0,0,0,1991,33,64,15,547900,31800,61,https://bedrockroof.com/roofers/auburn-wa/
 Bainbridge Island,WA,23840,0,0,0,0,0,1989,36,71,12,1155900,10900,81,https://bedrockroof.com/roofers/bainbridge-island-wa/
-Battle Ground,WA,19407,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/battle-ground-wa/
+Battle Ground,WA,19407,0,0,0,0,0,2003,17,43,28,485100,7641,73,https://bedrockroof.com/roofers/battle-ground-wa/
 Bellevue,WA,139820,0,0,0,0,0,1982,47,73,15,1340300,66021,52,https://bedrockroof.com/roofers/bellevue-wa/
 Bellingham,WA,85146,0,0,0,0,0,1986,43,69,15,627500,43792,45,https://bedrockroof.com/roofers/bellingham-wa/
 Bonney Lake,WA,19903,0,0,0,0,0,2001,16,47,22,607900,7739,79,https://bedrockroof.com/roofers/bonney-lake-wa/
@@ -2194,14 +2194,14 @@ Bremerton,WA,39520,0,0,0,0,0,1969,64,82,12,439400,19735,48,https://bedrockroof.c
 Burien,WA,50467,0,0,0,0,0,1966,67,87,5,638800,21271,57,https://bedrockroof.com/roofers/burien-wa/
 Camas,WA,21846,0,0,0,0,0,2001,25,49,29,711700,9540,78,https://bedrockroof.com/roofers/camas-wa/
 Cottage Lake,WA,22494,0,0,0,0,0,1984,34,92,3,1230700,8040,91,https://bedrockroof.com/roofers/cottage-lake-wa/
-Covington,WA,19197,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/covington-wa/
+Covington,WA,19197,0,0,0,0,0,1994,29,61,16,637300,7622,79,https://bedrockroof.com/roofers/covington-wa/
 Eastmont,WA,20101,0,0,0,0,0,1989,32,65,14,784000,8425,89,https://bedrockroof.com/roofers/eastmont-wa/
 Edmonds,WA,41375,0,0,0,0,0,1974,61,86,5,890100,19479,71,https://bedrockroof.com/roofers/edmonds-wa/
 Everett,WA,108010,0,0,0,0,0,1981,48,79,9,565300,47689,49,https://bedrockroof.com/roofers/everett-wa/
-Fairwood,WA,19102,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/fairwood-wa/
+Fairwood,WA,19102,0,0,0,0,0,1982,46,84,5,733200,7240,74,https://bedrockroof.com/roofers/fairwood-wa/
 Federal Way,WA,95171,0,0,0,0,0,1984,40,81,9,552800,37479,55,https://bedrockroof.com/roofers/federal-way-wa/
 Graham,WA,23491,0,0,0,0,0,1999,15,53,23,516700,11541,82,https://bedrockroof.com/roofers/graham-wa/
-Hazel Dell,WA,19435,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/hazel-dell-wa/
+Hazel Dell,WA,19435,0,0,0,0,0,1989,38,67,16,455500,9903,52,https://bedrockroof.com/roofers/hazel-dell-wa/
 Inglewood-Finn Hill,WA,22707,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/inglewood-finn-hill-wa/
 Issaquah,WA,36081,0,0,0,0,0,2002,17,43,25,963000,17542,57,https://bedrockroof.com/roofers/issaquah-wa/
 Kenmore,WA,22030,0,0,0,0,0,1985,40,74,14,920800,9761,69,https://bedrockroof.com/roofers/kenmore-wa/
@@ -2227,7 +2227,7 @@ Olympia,WA,50302,0,0,0,0,0,1982,48,75,14,486200,26795,50,https://bedrockroof.com
 Orchards,WA,19556,0,0,0,0,0,1998,19,57,34,461700,10535,66,https://bedrockroof.com/roofers/orchards-wa/
 Pasco,WA,69451,0,0,0,0,2,2001,34,49,24,376300,25678,71,https://bedrockroof.com/roofers/pasco-wa/
 Picnic Point-North Lynnwood,WA,22953,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/picnic-point-north-lynnwood-wa/
-Port Angeles,WA,19448,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/port-angeles-wa/
+Port Angeles,WA,19448,0,0,0,0,0,1968,68,88,6,370200,10075,55,https://bedrockroof.com/roofers/port-angeles-wa/
 Pullman,WA,32816,1,0,1.0,1,10,1984,44,71,13,424800,15131,32,https://bedrockroof.com/roofers/pullman-wa/
 Puyallup,WA,39659,0,0,0,0,0,1987,39,73,13,551800,17460,52,https://bedrockroof.com/roofers/puyallup-wa/
 Redmond,WA,60598,0,0,0,0,0,1993,26,60,27,1167800,35104,43,https://bedrockroof.com/roofers/redmond-wa/
@@ -2239,14 +2239,14 @@ SeaTac,WA,28215,0,0,0,0,0,1972,63,81,11,519700,12886,46,https://bedrockroof.com/
 Seattle,WA,684451,0,0,0,0,0,1976,53,67,21,938600,393918,44,https://bedrockroof.com/roofers/seattle-wa/
 Shoreline,WA,55439,0,0,0,0,0,1969,65,83,12,811100,25289,66,https://bedrockroof.com/roofers/shoreline-wa/
 Silver Firs,WA,20891,0,0,0,0,0,1997,14,60,10,859900,7719,89,https://bedrockroof.com/roofers/silver-firs-wa/
-Silverdale,WA,19204,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/silverdale-wa/
+Silverdale,WA,19204,0,0,0,0,0,1992,21,79,9,555300,9279,52,https://bedrockroof.com/roofers/silverdale-wa/
 South Hill,WA,52431,0,0,0,0,0,1997,18,55,19,543600,23807,71,https://bedrockroof.com/roofers/south-hill-wa/
 Spanaway,WA,27227,0,0,0,0,0,1989,35,63,14,445700,12021,74,https://bedrockroof.com/roofers/spanaway-wa/
 Spokane,WA,213272,0,0,0,0,20,1961,68,84,8,363500,102834,59,https://bedrockroof.com/roofers/spokane-wa/
 Spokane Valley,WA,94919,1,1,2.75,1,12,1979,52,75,12,382300,45467,58,https://bedrockroof.com/roofers/spokane-valley-wa/
 Tacoma,WA,207948,0,0,0,0,0,1967,64,82,9,479600,97298,56,https://bedrockroof.com/roofers/tacoma-wa/
 Tukwila,WA,20018,0,0,0,0,0,1981,48,80,13,489000,8522,40,https://bedrockroof.com/roofers/tukwila-wa/
-Tumwater,WA,19190,0,0,0,0,0,,,,,,,,https://bedrockroof.com/roofers/tumwater-wa/
+Tumwater,WA,19190,0,0,0,0,0,1995,33,57,21,472200,11377,63,https://bedrockroof.com/roofers/tumwater-wa/
 University Place,WA,32842,0,0,0,0,0,1981,48,82,7,624800,14216,57,https://bedrockroof.com/roofers/university-place-wa/
 Vancouver,WA,172860,0,0,0,0,0,1988,40,73,14,462400,85421,51,https://bedrockroof.com/roofers/vancouver-wa/
 Walla Walla,WA,32237,0,0,0,0,7,1967,68,81,9,393600,14237,57,https://bedrockroof.com/roofers/walla-walla-wa/
@@ -2265,7 +2265,7 @@ Franklin,WI,36222,32,4,3.0,5,39,1990,34,70,10,364200,14540,77,https://bedrockroo
 Germantown,WI,19993,31,3,2.75,8,45,1988,37,72,11,373600,8771,77,https://bedrockroof.com/roofers/germantown-wi/
 Green Bay,WI,105207,11,0,1.75,6,57,1971,65,87,5,207200,45701,58,https://bedrockroof.com/roofers/green-bay-wi/
 Greenfield,WI,37349,32,2,3.0,7,58,1974,66,87,5,261100,17932,55,https://bedrockroof.com/roofers/greenfield-wi/
-Howard,WI,19250,11,0,1.75,6,57,,,,,,,,https://bedrockroof.com/roofers/howard-wi/
+Howard,WI,19250,11,0,1.75,6,57,1995,30,60,22,315700,9139,64,https://bedrockroof.com/roofers/howard-wi/
 Janesville,WI,64123,11,0,1.5,5,37,1972,63,85,5,223400,29330,67,https://bedrockroof.com/roofers/janesville-wi/
 Kenosha,WI,99858,11,0,1.5,4,21,1970,63,82,6,225200,42506,59,https://bedrockroof.com/roofers/kenosha-wi/
 La Crosse,WI,52306,34,1,2.0,6,59,1965,66,85,8,210100,24404,46,https://bedrockroof.com/roofers/la-crosse-wi/
@@ -2297,7 +2297,7 @@ Charleston,WV,49736,5,0,1.75,2,94,1957,79,93,3,203300,25544,63,https://bedrockro
 Huntington,WV,48638,17,0,1.75,7,66,1955,82,94,3,127200,23878,53,https://bedrockroof.com/roofers/huntington-wv/
 Morgantown,WV,30708,21,2,2.0,7,98,1966,64,79,11,259400,13879,44,https://bedrockroof.com/roofers/morgantown-wv/
 Parkersburg,WV,30991,16,3,2.75,6,54,1956,84,95,3,121600,15236,65,https://bedrockroof.com/roofers/parkersburg-wv/
-Weirton,WV,19175,13,2,2.0,7,97,,,,,,,,https://bedrockroof.com/roofers/weirton-wv/
+Weirton,WV,19175,13,2,2.0,7,97,1958,89,95,1,133500,9476,69,https://bedrockroof.com/roofers/weirton-wv/
 Wheeling,WV,27648,10,0,1.25,3,93,1949,84,93,4,146500,14569,60,https://bedrockroof.com/roofers/wheeling-wv/
 Casper,WY,60285,9,1,2.0,4,24,1975,60,76,13,260400,27746,70,https://bedrockroof.com/roofers/casper-wy/
 Cheyenne,WY,63335,147,15,4.25,9,34,1976,57,76,14,333700,30807,67,https://bedrockroof.com/roofers/cheyenne-wy/
