@@ -13,7 +13,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: storm-pages
+  group: site-bot
   cancel-in-progress: false
 jobs:
   storms:
