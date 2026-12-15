@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-14",
+  "n": "North Charleston",
+  "st": "SC",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 70,
+  "wind_n": 2,
+  "places": [
+   "2 Nw Daniel Island (Berkeley County)",
+   "Charleston Airport (Charleston County)"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "n": "Cypress",
   "st": "TX",
