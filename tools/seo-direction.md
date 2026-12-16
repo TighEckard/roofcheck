@@ -1,6 +1,21 @@
 # Bedrock SEO direction
 
 Written by the weekly SEO pace review. The daily page task reads this first and follows it.
+
+## 2026-12-16 OVERRIDE (macro manager): PAUSE NEW URLS. Google impressions fell ~99% on Dec 9.
+- GSC daily impressions: ~2.5K-6K/day through Dec 8, then 32, 45, 42, 26, 27, 42 (Dec 9-14). Clicks 0 since Dec 9.
+  Pages are still indexed (site: search works, index report 1.54K), no manual action. Timing matches Google's
+  December 2026 spam update (announced Dec 8, rollout up to a week). Most likely cause: an algorithmic
+  scaled-content / low-value signal on a 1-month-old domain that added ~2,000 near-template pages in 2 weeks.
+- Until this file says otherwise: 0 new city pages, 0 new programmatic page types. The 100/day pace below is SUSPENDED.
+- Do instead (daily task): quality work on EXISTING pages only, biggest past-impression pages first (albuquerque-nm,
+  las-vegas-nv, oklahoma-city-ok, raleigh-nc, denver-co, corvallis-or, houma-la, roof-restoration, metal-roof-cost,
+  storm-damage): cut the shared form/services/FAQ boilerplate, add sourced local facts, remove filler. Do not change
+  URLs or titles.
+- Build a thin-page audit (report only, no noindex yet): per page word count, shared-text share, GSC impressions
+  since Nov 15, inbound internal links. The manager decides on noindex/merge after reading it.
+- Resume adding pages only after daily impressions recover above ~1K for 5+ days.
+
 Last updated: 2026-12-14 (weekly review #1 under the Riside playbook).
 
 ## Numbers this week (GSC data still only thru 12-10; Google has not refreshed in 4 days)
