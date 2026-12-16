@@ -13,7 +13,13 @@ var q=new URLSearchParams(location.search),h='';
 try{h=d.referrer?new URL(d.referrer).hostname.replace(/^www\./,''):''}catch(e){}
 if(h===location.hostname.replace(/^www\./,''))h='';
 var src=(q.get('utm_source')||q.get('src')||'').toLowerCase();
+/* AI answer engines and non-Google search get their own source names (ChatGPT adds utm_source=chatgpt.com to links it cites). */
+var AIH={'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','openai.com':'chatgpt','perplexity.ai':'perplexity','copilot.microsoft.com':'copilot','gemini.google.com':'gemini','bard.google.com':'gemini','claude.ai':'claude','meta.ai':'meta-ai','you.com':'you','phind.com':'phind'};
+var SEH={'bing.com':'bing','cn.bing.com':'bing','duckduckgo.com':'duckduckgo','search.yahoo.com':'yahoo','yahoo.com':'yahoo','ecosia.org':'ecosia','search.brave.com':'brave','startpage.com':'startpage'};
+if(AIH[src])src=AIH[src];else if(SEH[src])src=SEH[src];
 if(!src&&q.get('fbclid'))src='facebook';
+if(!src&&q.get('msclkid'))src='bing';
+if(!src&&h&&(AIH[h]||SEH[h]))src=AIH[h]||SEH[h];
 if(!src&&h)src=/facebook\.com$|fb\.com$/.test(h)?'facebook':/instagram\.com$/.test(h)?'instagram':/google\./.test(h)?'google':/bing\.com$/.test(h)?'bing':/nextdoor\.com$/.test(h)?'nextdoor':/(^|\.)t\.co$|twitter\.com$|x\.com$/.test(h)?'x':/youtube\.com$/.test(h)?'youtube':/reddit\.com$/.test(h)?'reddit':h;
 src=('bedrock-'+(src||'direct')).slice(0,60);
 /* Lead attribution: kept on this device only and sent only with a quote request, so each lead says what brought it in. */
@@ -23,7 +29,12 @@ var nv=+(ls('v_n')||0);if(newS||!nv){nv++;ls('v_n',String(nv));ss('s_src',src.re
 var paths=[];try{paths=JSON.parse(ss('s_paths')||'[]')}catch(e){}if(paths[paths.length-1]!==location.pathname)paths.push(location.pathname);paths=paths.slice(-8);ss('s_paths',JSON.stringify(paths));
 w.RT={vid:vid,src:src,ft:ft,nv:nv,ssrc:ss('s_src')||src.replace(/^bedrock-/,''),land:ss('s_land')||location.pathname,paths:paths};
 function cl(){try{if(w.clarity)w.clarity.apply(null,arguments)}catch(e){}}
-w.RTcl=cl;cl('set','first_source',ft.s);cl('set','first_page',ft.l);cl('set','visit_number',String(nv>5?'6+':nv));
+w.RTcl=cl;cl('set','first_source',ft.s);
+/* Channel group for every visit (ai, search, alt_search, social, email, referral, direct) so the manager can compare Bing/AI traffic against Google. */
+var AIS={chatgpt:1,perplexity:1,copilot:1,gemini:1,claude:1,'meta-ai':1,you:1,phind:1},ALS={bing:1,duckduckgo:1,yahoo:1,ecosia:1,brave:1,startpage:1};
+function chan(s){return AIS[s]?'ai':ALS[s]?'alt_search':s==='google'?'search':/^(facebook|instagram|x|youtube|reddit|nextdoor|pinterest|quora|tiktok|linkedin|medium)$/.test(s)?'social':/mail|outreach|commercial/.test(s)?'email':s==='direct'?'direct':'referral'}
+w.RT.chan=chan(w.RT.ssrc);w.RT.fchan=chan(ft.s);cl('set','traffic_channel',w.RT.chan);cl('set','first_channel',w.RT.fchan);
+if(newS&&(w.RT.chan==='ai'||w.RT.chan==='alt_search')){cl('event','landing_'+w.RT.chan);cl('event','landing_from_'+w.RT.ssrc.replace(/[^a-z0-9]+/g,'_'))}cl('set','first_page',ft.l);cl('set','visit_number',String(nv>5?'6+':nv));
 if(/[?&]notrack/.test(location.search)){ls('no_track','1')}
 d.addEventListener('click',function(x){var a=x.target.closest&&x.target.closest('[data-optout]');if(a){x.preventDefault();ls('no_track','1');a.textContent='Tracking is off on this device.'}});
 if(w.TRK&&!ls('no_track')&&!ls('t_notice')&&!(nav.doNotTrack==='1'||nav.globalPrivacyControl)){w.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.className='tnote';b.setAttribute('role','region');b.setAttribute('aria-label','Analytics notice');b.innerHTML=d.documentElement.lang==='es'?'Usamos analítica. <a href="/privacy/">Privacidad</a> &middot; <a href="/privacy/?notrack" data-optout>No permitir</a> <button type="button" data-ok>OK</button>':'Analytics &amp; recordings on. <a href="/privacy/">Privacy</a> &middot; <a href="/privacy/?notrack" data-optout>Opt out</a> <button type="button" data-ok>OK</button>';d.body.appendChild(b);var y0=w.pageYOffset;w.addEventListener('scroll',function sc(){if(Math.abs(w.pageYOffset-y0)>120){ls('t_notice','1');if(b.parentNode)b.remove();w.removeEventListener('scroll',sc)}},{passive:true});d.addEventListener('focusin',function(e){if(e.target.closest&&e.target.closest('[data-form]')&&b.parentNode)b.remove()});b.querySelector('[data-ok]').onclick=function(){ls('t_notice','1');b.remove()};b.querySelector('[data-optout]').addEventListener('click',function(){ls('t_notice','1');setTimeout(function(){b.remove()},800)})})}
@@ -79,7 +90,7 @@ var nm=v('n'),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),zip=v('a')
 var bad=[];if(nm.length<2)bad.push(ES?'su nombre':'your name');if(ph.length!==10)bad.push(ES?'un celular de 10 dígitos':'a 10-digit mobile number');if(zip.length!==5)bad.push(ES?'un código postal de 5 dígitos':'a 5-digit ZIP code');if(f.elements.ref&&rf.length<2)bad.push('your name and company');
 if(bad.length){if(nx&&zip.length!==5){f.classList.remove('on2');var e1b=f.querySelector('.e1');e1b.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';e1b.hidden=false;f.elements.a.focus()}er.textContent=(ES?'Escriba ':'Please enter ')+bad.join(', ')+'.';er.hidden=false;if(RT.ev)RT.ev('form:invalid '+bad.length);return}
 er.hidden=true;if(RT.ev)RT.ev('form:submit_attempt');b.disabled=true;b.textContent=ES?'Enviando...':'Sending...';
-var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,'Tool answers':ta,Page:location.pathname,Source:RT.ssrc?'bedrock-'+RT.ssrc:RT.src,'First found us':ft?(ft.s+(ft.r&&ft.r!==ft.s?' ('+ft.r+')':'')+(ft.c?' campaign '+ft.c:'')+', landed on '+ft.l+', '+ft.d):'','This visit':(RT.ssrc||'')+', landed on '+(RT.land||'')+', visit #'+(RT.nv||1),'Pages this visit':(RT.paths||[]).join(' > '),Device:dv,Language:ES?'Spanish (prefers a Spanish-speaking roofer)':'English'})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
+var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead: '+need+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,ZIP:zip,Need:need,Note:note,'Tool answers':ta,Page:location.pathname,Source:RT.ssrc?'bedrock-'+RT.ssrc:RT.src,Channel:(window.RT&&RT.chan?RT.chan+(RT.fchan&&RT.fchan!==RT.chan?' (first visit: '+RT.fchan+')':''):''),'First found us':ft?(ft.s+(ft.r&&ft.r!==ft.s?' ('+ft.r+')':'')+(ft.c?' campaign '+ft.c:'')+', landed on '+ft.l+', '+ft.d):'','This visit':(RT.ssrc||'')+', landed on '+(RT.land||'')+', visit #'+(RT.nv||1),'Pages this visit':(RT.paths||[]).join(' > '),Device:dv,Language:ES?'Spanish (prefers a Spanish-speaking roofer)':'English'})}).then(function(r){if(!r.ok)throw 0;return r}).catch(function(){if(RT.ev)RT.ev('form:email_failed');throw 0});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
 body:JSON.stringify({name:(nm+' | ZIP '+zip+' | '+need+(note?' | '+note:'')).slice(0,100),email:ph+'@roofing.lead',slot:'roofing',source:((RT.ssrc?'bedrock-'+RT.ssrc:RT.src)+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
 Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;return {ok:true}}).then(function(r){if(!r.ok)throw 0;if(RT.ev){RT.ev('form:submitted');if(ft)RT.ev(('lead:first '+ft.s+' '+ft.l).slice(0,80))}try{localStorage.setItem('lead_sent','1')}catch(x){}if(window.RTcl){RTcl('event','quote_submitted');RTcl('set','lead','yes');RTcl('upgrade','lead')}if(window.RTga)window.RTga('generate_lead',{page:location.pathname,need:need});try{sessionStorage.removeItem('tool_ans')}catch(x){}f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
@@ -166,4 +177,22 @@ d.addEventListener('keydown',esc);m.querySelector('.xo-x').addEventListener('cli
 function go(){var z=(inp.value||'').replace(/\D/g,'');if(z.length!==5){er.textContent=ES?'Escriba un código postal de 5 dígitos.':'Please enter a 5-digit ZIP code.';er.hidden=false;return}
 ev('exit:next');close();var f=main.querySelector('.qsteps');f.elements.a.value=z;main.scrollIntoView({behavior:'smooth',block:'start'});var nx=f.querySelector('[data-next]');if(nx)nx.click()}
 m.querySelector('.btn').addEventListener('click',go);inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go()}})}
+})();
+
+/* AI-answer visitors: people who arrive from ChatGPT, Perplexity, Copilot, Gemini or Claude already have their answer and are
+   ready for the next step, so pages with a quote form show them a one-line nudge to it, once per visit. Clarity: ai_prompt_shown/click/closed. */
+(function(){
+var d=document,w=window,RT=w.RT;if(!RT||RT.chan!=='ai')return;
+var ES=d.documentElement.lang==='es',NM={chatgpt:'ChatGPT',perplexity:'Perplexity',copilot:'Copilot',gemini:'Gemini',claude:'Claude','meta-ai':'Meta AI',you:'You.com',phind:'Phind'};
+function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+function ls(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function cl(a,b,c){if(w.RTcl)w.RTcl(a,b,c)}
+function run(){var q=d.getElementById('quote');if(!q||!q.querySelector('[data-form]')||ls('lead_sent')||ss('aip'))return;
+var main=d.querySelector('main')||d.body,first=main.querySelector('h1');if(!first)return;
+var b=d.createElement('div');b.className='aip';b.setAttribute('role','note');var n=NM[RT.ssrc]||'an AI assistant';
+b.innerHTML=(ES?'<span>¿Vino desde '+n+'? El siguiente paso: compare precios de techadores locales. Gratis, 1 minuto.</span><a href="#quote" data-aip>Ver precios &rarr;</a>':'<span>Came here from '+n+'? Next step: get a free price from a local roofer. Takes 1 minute.</span><a href="#quote" data-aip>Get my price &rarr;</a>')+'<button type="button" aria-label="'+(ES?'Cerrar':'Close')+'">&times;</button>';
+first.parentNode.insertBefore(b,first.nextSibling);ss('aip','1');cl('event','ai_prompt_shown');cl('set','ai_prompt','shown');
+b.querySelector('[data-aip]').addEventListener('click',function(e){e.preventDefault();cl('event','ai_prompt_click');cl('set','ai_prompt','clicked');if(RT.ev)RT.ev('aip:click '+RT.ssrc);var t=d.querySelector('.hero [data-form],.phero [data-form]')||q;t.scrollIntoView({behavior:'smooth',block:'start'});var z=t.querySelector('input[name=a]');if(z)setTimeout(function(){z.focus({preventScroll:true})},400);b.remove()});
+b.querySelector('button').addEventListener('click',function(){cl('event','ai_prompt_closed');if(RT.ev)RT.ev('aip:closed');b.remove()})}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',run);else run();
 })();
