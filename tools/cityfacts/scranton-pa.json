@@ -1,0 +1,28 @@
+{
+ "key": "Scranton|PA",
+ "office": "City of Scranton building permits office, City Hall, 340 N. Washington Ave.",
+ "src": "https://scrantonpa.gov/construction-permits/",
+ "src_name": "City of Scranton, Building Permits and Contractor Information",
+ "facts": [
+  "No work may begin without a permit in hand; the city asks for applications 4 to 90 days before a project starts, and work done without a permit has its permit fee doubled.",
+  "Permits are issued on weekdays between 8:00 am and 3:30 pm, and residential permit decisions can take 15 business days (30 for commercial).",
+  "Work must be done by an insured, licensed contractor: residential jobs call for a city Home Improvement Contractor License ($150 to start, $125 to renew, renewals due by March 31), while buildings with three or more units need a General Contractors License.",
+  "Permit fees for jobs from $1,001 to $75,000 are $50 for the first $1,000 plus $15 for each additional thousand, plus a state fee, currently $4.50 under Act 45 of 1999.",
+  "City Hall is at 340 N. Washington Ave., Scranton, PA 18503, phone (570) 348-4100."
+ ],
+ "faq": "Plan on one. Scranton's permit rules say no work may start without a permit and list no exception for roofing, residential jobs must be done by an insured contractor with a city Home Improvement Contractor License, and starting without a permit doubles the fee.",
+ "notes": [
+  {
+   "h": "Scranton's snowiest day on record",
+   "p": "Heavy snow is the main load a Scranton roof has to carry. According to the Northeast Regional Climate Center, one of NOAA's regional climate centers, Scranton set an all-time record for its snowiest single day on March 14, 2017, when 22.1 inches fell. That broke the old mark of 18.7 inches set on March 13, 1993. Two of the city's heaviest snow days arrived in mid-March, well after many people assume winter is over. Wet late-season snow is dense, and when it melts and refreezes along the eaves it can build ice dams that push water under shingles. After a big Scranton snowfall, watch for sagging rooflines, cracked plaster or ceiling stains, and gutters pulling away, and clear snow from low-slope porch and rear-addition roofs first.",
+   "src": "https://www.nrcc.cornell.edu/services/blog/2017/03/17/index.html",
+   "src_name": "Northeast Regional Climate Center (NOAA), blog post of March 17, 2017"
+  },
+  {
+   "h": "Scranton's old housing stock",
+   "p": "Most Scranton homes are old, and that shapes almost every roof job in the city. The City of Scranton's five-year Consolidated Plan, which uses federal American Community Survey and HUD data, counts 13,055 owner-occupied homes, and 10,050 of them, or 77%, were built before 1950. Another 16% went up between 1950 and 1979, so 93% of owner-occupied homes in Scranton predate 1980. Rental housing is a little newer but still half pre-1950. The plan also says more than half of all units in the city were built before 1960, and that while Scranton has some housing rehabilitation programs, demand far exceeds the money available. For a roof on a house this age, expect to find multiple old layers, worn board sheathing, aging chimney flashing and gutters that need attention, and budget for repairs to the deck once the old roofing comes off.",
+   "src": "https://scrantonpa.gov/wp-content/uploads/2025/06/Scranton-Five-Year-Consolidated-Plan35.pdf",
+   "src_name": "City of Scranton, Five-Year Consolidated Plan"
+  }
+ ]
+}

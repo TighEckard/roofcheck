@@ -1,0 +1,33 @@
+{
+ "key": "Lancaster|PA",
+ "office": "City of Lancaster Bureau of Building Code Administration (Department of Community Planning & Economic Development)",
+ "src": "https://www.cityoflancasterpa.gov/wp-content/uploads/2025/10/CPED-0003_Residential-Building-Permit-Application_Oct2025.pdf",
+ "src_name": "City of Lancaster, Residential Building Permit Application (Oct 2025)",
+ "facts": [
+  "Roofing is one of the work types listed on the City of Lancaster residential building permit application, and no work may start until a permit has been approved and issued.",
+  "The application must include a signed copy of the contract, proposal or estimate, a scope of work, and the project cost including the fair market value of labor and materials.",
+  "The form asks for the contractor's Pennsylvania Home Improvement Contractor (HIC) registration number, which can be looked up at hicsearch.attorneygeneral.gov, and whether the contractor carries workers' compensation insurance.",
+  "Review of a residential permit can take up to 15 business days, projects may also need historic, zoning, engineering or stormwater review, and a $4.50 state fee is added to the city permit fee."
+ ],
+ "faq": "Yes. Roofing is listed as a permit work type on the City of Lancaster residential building permit application, and no work may begin until the permit is issued; plan for up to 15 business days of review and possible historic review.",
+ "notes": [
+  {
+   "h": "Historic district review for Lancaster roofs",
+   "p": "Lancaster has two layers of historic protection, and they treat roofs differently. In the local historic district overseen by the Historical Architectural Review Board (HARB), the city says any exterior alteration visible from a street or public alley goes through HARB review, and about 900 properties are covered this way. A roof you can see from the street is an exterior feature, so owners in this district should check with city preservation staff before changing roofing materials. The much larger Heritage Conservation District, created by City Council in 1999, works differently: its Historical Commission looks at new construction and demolition that affects the streetscape, and the city states plainly that it does not review maintenance or alterations such as roofing, siding, windows or masonry. Preservation staff can be reached at (717) 291-4724. Knowing which district your Lancaster home sits in helps you avoid delays on a reroof.",
+   "src": "https://www.cityoflancasterpa.gov/heritage-conservation-district/",
+   "src_name": "City of Lancaster, Heritage Conservation District"
+  },
+  {
+   "h": "The October 19, 2012 Lancaster County tornado",
+   "p": "On the evening of October 19, 2012, an EF1 tornado touched down in southern Lancaster County around 8:10 PM and lifted about ten minutes later, according to the National Weather Service in State College. It tracked 16 miles from Fern Glen in Drumore Township northeast to Paradise, with a path up to 200 yards wide and estimated winds of 100 to 110 mph. Roughly 50 structures were damaged, mostly roofs, several barns collapsed, and thousands of trees came down. A pavilion collapse at Paradise Park injured 15 people. The path stayed south and east of the City of Lancaster, but it shows that roof-damaging wind can reach this part of Pennsylvania even in the fall. Homeowners in and around Lancaster should look for lifted shingles, damaged flashing and missing ridge caps after any strong storm, since small gaps let water in long before a leak shows indoors.",
+   "src": "https://www.weather.gov/ctp/2012-10-19-Lancaster-County-Tornado",
+   "src_name": "National Weather Service State College, October 19, 2012 Lancaster County Tornado"
+  },
+  {
+   "h": "Hail in Lancaster on May 27, 2007",
+   "p": "Hail is less common in Lancaster than in the Plains, but it does happen. On the evening of May 27, 2007, thunderstorms moved across Lancaster County, and the National Weather Service in State College logged hail reports from the city itself. At 8:10 PM the public reported 1-inch hail in Lancaster, followed by 0.88-inch hail two minutes later. The same storms dropped 1-inch hail in Akron at 8:24 PM and in Ephrata at 8:41 PM, where a trained spotter measured the stones. No damage was listed for the Lancaster County reports, but hail around one inch is the size that can bruise older asphalt shingles and knock granules loose. If your Lancaster home has an aging roof, a quick look at gutters and downspouts for heavy granule loss after a hailstorm is a simple way to spot damage that may not be visible from the ground.",
+   "src": "https://www.weather.gov/ctp/2007-05-27-Hail-Storms",
+   "src_name": "National Weather Service State College, May 27, 2007 Hail Storms"
+  }
+ ]
+}

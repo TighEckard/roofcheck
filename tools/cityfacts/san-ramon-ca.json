@@ -1,0 +1,27 @@
+{
+ "key": "San Ramon|CA",
+ "office": "City of San Ramon Building and Safety Services",
+ "src": "https://sanramon.ca.gov/UserFiles/Servers/Server_10826046/File/Our%20City/Departments/Community%20Development/Building%20and%20Safety%20Services/Forms%20and%20Handouts/Reference%20Handouts/Roof%20Permit%20Requirements.pdf",
+ "src_name": "City of San Ramon Building and Safety Services, Roof Permit Requirements (effective Jan 1, 2026)",
+ "facts": [
+  "A permit is required whenever more than 200 square feet of roof covering is installed, repaired or replaced.",
+  "All roofing work must be done by a contractor holding a valid C-39 (Roofing) license from the California Contractors State License Board.",
+  "Only one existing layer may be roofed over; if two layers are already there, both must come off. Overlays are not allowed over wood shake, slate, clay, cement or asbestos-cement tile, or over water-soaked or deteriorated roofing.",
+  "Inspections include a tear-off inspection, a nailing inspection when new plywood sheathing goes on, an in-progress inspection and a final; Building and Safety Services is at 7000 Bollinger Canyon Rd, (925) 973-2580."
+ ],
+ "faq": "Yes, if more than 200 square feet of roofing is being installed, repaired or replaced. San Ramon also requires a C-39 licensed roofing contractor and a series of inspections from tear-off through final.",
+ "notes": [
+  {
+   "h": "Wildfire rules for San Ramon roofs",
+   "p": "San Ramon's roof permit guide, effective January 1, 2026, spells out extra wildfire rules for homes in the wildland-urban interface zone. In that zone, every new roof covering must carry a Class A fire rating, shown on the packaging for use in a tested assembly, under section R337.5.1 of the California Residential Code. Attic and eave vents must be ember-resistant and listed for wildland-urban interface use, and vents that do not comply have to be replaced as part of the job. Valleys with combustible roofing need mineral-surfaced roll roofing at least 36 inches wide or an equal noncombustible underlayment, and gutters need a way to keep debris out, such as gutter guards. The guide also warns that roofing heavier than 5 pounds per square foot may need structural review, so San Ramon homeowners switching to tile should have a spec sheet and framing details ready.",
+   "src": "https://sanramon.ca.gov/UserFiles/Servers/Server_10826046/File/Our%20City/Departments/Community%20Development/Building%20and%20Safety%20Services/Forms%20and%20Handouts/Reference%20Handouts/Roof%20Permit%20Requirements.pdf",
+   "src_name": "City of San Ramon Building and Safety Services, Roof Permit Requirements"
+  },
+  {
+   "h": "Reroofing in San Ramon's rainy season",
+   "p": "San Ramon has a special inspection procedure for reroofs done between October 15 and April 15 each year. During that window the city does not require a separate tear-off inspection before work continues. Instead, before new sheathing goes on, the contractor submits a signed letter on company letterhead stating whether dry rot or water damage was found and removed, along with a hand-drawn roof sketch marking any repairs. Once the sheathing is on, the roofer covers it with felt paper and half a square of roofing, then calls for the tear-off, nailing and in-progress inspections together. The inspector picks random spots where the felt is pulled back to check nailing. San Ramon contractors must also have a plan to contain and dispose of debris and must clean out gutters when the job is finished.",
+   "src": "https://sanramon.ca.gov/UserFiles/Servers/Server_10826046/File/Our%20City/Departments/Community%20Development/Building%20and%20Safety%20Services/Forms%20and%20Handouts/Reference%20Handouts/ReRoof%20Inclement%20Weather.pdf",
+   "src_name": "City of San Ramon Building and Safety Services, Re-Roof Inclement Weather Procedure"
+  }
+ ]
+}

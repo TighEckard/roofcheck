@@ -1,0 +1,28 @@
+{
+ "key": "Reston|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
+ "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "facts": [
+  "Re-roof/re-line and roof repair are both listed among the home projects that require a Residential Miscellaneous permit.",
+  "Applications are submitted online in PLUS under the Building tab, with a Fairfax coversheet and architectural or structural drawings when the scope calls for them.",
+  "Owners may pull permits in their own name, but the county strongly recommends that a properly licensed contractor pull them; a License Exemption Affidavit is required if no licensed contractor is listed, and a Permit Authorization form is required if the applicant is neither the owner nor a licensed contractor.",
+  "A Property Ownership Affidavit is needed if the owner information does not match current tax records.",
+  "Land Development Services is at 12055 Government Center Pkwy, Suite 120, Fairfax, VA 22035, 703-222-0801 (TTY 711), open Monday to Thursday 8 a.m. to 4 p.m. and Friday 9:15 a.m. to 4 p.m."
+ ],
+ "faq": "Yes. Reston is in unincorporated Fairfax County, and the county lists re-roofing and roof repair among home projects that need a Residential Miscellaneous permit from Land Development Services, applied for online through PLUS.",
+ "notes": [
+  {
+   "h": "The June 29, 2012 derecho",
+   "p": "One of the most damaging wind events to hit the Reston area came on the night of June 29, 2012, when a long-lived line of storms called a derecho swept across the Washington region. The National Weather Service office in Sterling recorded a gust of 71 mph at Washington Dulles International Airport at 10:23 PM EDT, with 70 mph at Reagan National and 66 mph at BWI. Most of the damage came from trees falling onto houses, cars and power lines, and the office received more than 300 separate damage reports. Media estimates in the days after put power losses at 3.5 to 4 million customers, about 1.2 million of them in the DC metro area. For Reston homes under large trees, this kind of storm is a real roof risk. After high winds, check for punctures from limbs, lifted or missing shingles and bent gutters, and document damage with photos before cleanup.",
+   "src": "https://www.weather.gov/lwx/20120629svrwx",
+   "src_name": "National Weather Service Baltimore/Washington, June 29, 2012 Derecho"
+  },
+  {
+   "h": "Fairfax County design loads for Reston roofs",
+   "p": "Fairfax County publishes the climate and site design criteria its reviewers apply to buildings in Reston and the rest of the county. Homes are designed for an ultimate wind speed of 115 mph, the figure used for residential and Risk Category II buildings, and for a ground snow load of 25 pounds per square foot. The county's table also answers yes to ice shield underlayment being required, which means a reroof should include an ice barrier at the eaves. Termite risk is rated moderate to heavy and decay risk slight to moderate, both worth keeping in mind when rotted fascia or sheathing turns up during a tear-off. Since January 18, 2025, all applications and plans in Fairfax County must meet the 2021 Virginia Uniform Statewide Building Code. Ask your contractor to confirm the underlayment and fastening plan meets these Reston-area numbers before work starts.",
+   "src": "https://www.fairfaxcounty.gov/landdevelopment/codes-and-standards",
+   "src_name": "Fairfax County Land Development Services, Codes and Standards"
+  }
+ ]
+}

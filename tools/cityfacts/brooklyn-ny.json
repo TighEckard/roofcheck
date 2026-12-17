@@ -1,0 +1,27 @@
+{
+ "key": "Brooklyn|NY",
+ "office": "NYC Department of Buildings",
+ "src": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf",
+ "src_name": "NYC Department of Buildings, 1 RCNY 101-14 (work not requiring a permit)",
+ "facts": [
+  "Roof repair or replacement limited to the roof membrane, roof coverings, cant strip and any insulation above the roof deck or sheathing is listed as work that does not need a DOB permit, as long as the NYC Energy Conservation Code does not require additional roof insulation.",
+  "Roof repair or replacement that includes replacing the roof deck or sheathing requires a permit.",
+  "Green roof systems no more than 4 inches deep do not need a permit when they are on buildings of noncombustible construction or buildings taller than 100 feet.",
+  "The permit exemptions do not excuse work that violates the building code, energy code, zoning resolution or other laws, and they do not remove the need to file related structural, electrical or plumbing work or to file with other agencies."
+ ],
+ "faq": "Often not for the covering alone: NYC Department of Buildings rules let you repair or replace the roof membrane, roof covering and above-deck insulation without a permit as long as the energy code does not call for more insulation, but any job that replaces the roof deck or sheathing needs a DOB permit.",
+ "notes": [
+  {
+   "h": "Solar or green roof rules when a Brooklyn roof deck is replaced",
+   "p": "New York City's Local Laws 92 and 94 of 2019 reach beyond new construction. According to the NYC Department of Buildings, they also apply to existing buildings that replace an entire existing roof deck or roof assembly, which can include a Brooklyn rowhouse or walk-up getting a full tear-off down to the deck. In those cases 100% of the roof's Sustainable Roofing Zone must be covered with a green roof, solar panels or a mix of both. Areas are left out of that zone for Fire Code access paths and setbacks, rooftop equipment, parapets and guardrails, stormwater features such as blue roofs, and setback terraces smaller than 25% of the largest floor plate. Sloped roofs steeper than 2:12 (17%) that could not hold at least 4 kW of solar, assuming panels of at least 15% efficiency, are also excluded. Before a Brooklyn deck replacement, ask whether the job triggers these rules.",
+   "src": "https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page",
+   "src_name": "NYC Department of Buildings, Local Laws 92/94: Solar & Green Roofs"
+  },
+  {
+   "h": "The August 8, 2007 Brooklyn tornado",
+   "p": "Tornadoes are rare in Brooklyn, but not impossible. On the morning of August 8, 2007, a tornado rated EF2 by the National Weather Service touched down at Bay Ridge Avenue, crossed Leif Ericson Park and tracked along 6th Avenue to 58th Street, according to the NYC Parks Department's Daily Plant newsletter published the next day. Northern Bay Ridge, Sunset Park, Midwood and parts of Shore Parkway took the worst of it. More than a third of the trees in Leif Ericson Park were lost, and Brooklyn Forestry fielded 512 emergency calls, including 212 for downed trees and 276 for trees with fallen limbs. Parks staff noted it was the first tornado to strike Brooklyn since 1889. For Brooklyn homeowners, the lesson is that flat roofs, parapets, cornices and rooftop equipment should be checked after any severe thunderstorm warning, not just after hurricanes.",
+   "src": "https://php1-84.nycgovparks.org/parks/leif-ericson-park/dailyplant/20165",
+   "src_name": "NYC Parks, Daily Plant (Aug. 9, 2007)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "Bethlehem|PA",
+ "office": "City of Bethlehem Bureau of Code Enforcement (Building Code Enforcement Office)",
+ "src": "https://www.bethlehem-pa.gov/CityOfBethlehem/media/DCED-Media-Library/CodeEnforcement/Forms/APP-FOR-BLDG-PERMIT_2.pdf",
+ "src_name": "City of Bethlehem, Application for Building Permit",
+ "facts": [
+  "Reroofing is listed as one of the work types on the City of Bethlehem's building permit application.",
+  "Contractors must submit a current certificate of workers' compensation insurance (or a sworn affidavit of exemption) with the application unless one is already on file with the city.",
+  "Contractors also need a current City of Bethlehem business privilege (mercantile) license."
+ ],
+ "faq": "Check with the city first: reroofing is one of the work types on the City of Bethlehem's building permit application, and any contractor you hire needs workers' compensation coverage on file and a current city business privilege license.",
+ "notes": [
+  {
+   "h": "Historic district review in Bethlehem",
+   "p": "Bethlehem has three special districts where exterior work needs a Certificate of Appropriateness before the city will issue a building permit: the Bethlehem Historic District north of the Lehigh River, the South Bethlehem Historic Conservation District, and the Mount Airy Historic District in West Bethlehem. The Historic Architectural Review Board looks at all exterior changes in the north side district and meets the first Wednesday of each month at 5:00 PM in Town Hall, with complete applications due four weeks ahead. The Historic Conservation Commission covers the South Side and Mount Airy, meeting the third Monday of each month at 6:00 PM, with applications due two weeks ahead. Both boards only make recommendations; City Council grants or denies the certificate. The city's page does not single out roofs, but if your Bethlehem home sits in one of these districts and you plan to change roofing material or appearance, build at least a month or two of review time into your schedule.",
+   "src": "https://bethlehem-pa.gov/Community-Economic-Development/Planning-Zoning/Historic-and-Conservation-Districts",
+   "src_name": "City of Bethlehem, Historic and Conservation Districts"
+  },
+  {
+   "h": "The January 2016 blizzard",
+   "p": "Heavy snow is a real roof load in Bethlehem. During the blizzard of January 22 to 24, 2016, the National Weather Service office in Mount Holly measured 30.0 inches of snow in Bethlehem by 7 PM on January 23. Nearby totals were just as deep: Forks Township reported 31.1 inches, Bushkill Township 30.4 inches, Easton 27.2 inches and Hellertown 27.0 inches, while Lehigh Valley International Airport logged 31.9 inches and Center Valley 32.0 inches. Winds across the region topped out between 30 and 50 mph, which drifts snow unevenly and piles it against chimneys, dormers and the low side of roof valleys. After a storm like this, Bethlehem homeowners should watch for ice dams at the eaves, sagging ceilings or doors that suddenly stick, and they should clear heavy drifts with a roof rake from the ground rather than climbing onto a snow-covered roof.",
+   "src": "https://www.weather.gov/media/phi/reports/01232016.pdf",
+   "src_name": "National Weather Service Mount Holly, January 22-24, 2016 Storm Summary"
+  },
+  {
+   "h": "Bethlehem's Housing Rehabilitation Program",
+   "p": "The City of Bethlehem runs a Housing Rehabilitation Program through its Division of Housing Rehabilitation at 10 East Church Street, phone (610) 865-7095. It is open to homeowners who own and live in a home inside Bethlehem city limits, and eligibility depends on the combined income of everyone in the household. Two kinds of help are offered. A Deferred Payment Loan of up to $16,000 forgives itself over time and only has to be repaid if the home is sold or changes hands before the 10-year term ends. A Direct Loan of up to $10,000 carries a 3 percent interest rate and monthly payments to the city over a term of up to 10 years, and some owners use both. The work starts with an inspection that identifies existing and potential city code deficiencies, along with weatherization and lead paint needs. Bethlehem owners with a failing roof on an older home can ask whether their repairs qualify.",
+   "src": "https://www.bethlehem-pa.gov/CityOfBethlehem/media/DCED-Media-Library/CommunityDevelopment/Housing_Rehabilitation_Guidelines.pdf",
+   "src_name": "City of Bethlehem, Housing Rehabilitation Guidelines"
+  }
+ ]
+}
