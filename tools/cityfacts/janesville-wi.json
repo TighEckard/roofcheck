@@ -1,0 +1,33 @@
+{
+ "key": "Janesville|WI",
+ "office": "City of Janesville Building Division (Public Works)",
+ "src": "https://janesvillewi.gov/home/showpublisheddocument/662/637502896233930000",
+ "src_name": "City of Janesville Building Division, Inspections, Permits and Zoning brochure",
+ "facts": [
+  "A reroof only needs a city permit when the roof or wall structural members will be altered; a reroof that leaves the structure unchanged does not need one.",
+  "Wisconsin's code allows no more than two layers of roofing on a house, and a second layer cannot go over wood shakes, slate, clay or cement tile.",
+  "Ice dam protection is required on roofs with a slope of 4:12 or less.",
+  "In the Courthouse Hill Historic District, a reroof needs both a permit and Historic Commission review because it changes the exterior appearance; questions go to the Building Division at (608) 755-3060."
+ ],
+ "faq": "Usually not, unless the job alters the roof or wall structure: Janesville only requires a permit for reroofing that changes structural members, but homes in the Courthouse Hill Historic District need a permit and Historic Commission review, and state code caps a house at two roof layers.",
+ "notes": [
+  {
+   "h": "The June 22, 2024 Janesville tornado",
+   "p": "On the evening of June 22, 2024, an EF2 tornado tracked across the south side of Janesville between 7:42 and 7:53 PM CDT, according to the National Weather Service office in Milwaukee/Sullivan. Its path ran 6.21 miles and reached 700 yards wide, with peak winds estimated at 115 mph. It began west of Murray Road near Bass Creek, passed near Loch Lomond park, crossed the Rock River and Highways 11 and 51, and ended in fields west of South Read Road. Northwest of Burbank Park one house lost its roof and part of its second story, and the roof landed more than a block away. The survey counted well over 1,000 trees snapped, uprooted or badly damaged, and several buildings lost shingles or roof decking, with some walls damaged after garage doors gave way. Most of the path was rated EF1, a reminder that even weaker tornadoes can strip decking from Janesville roofs.",
+   "src": "https://www.weather.gov/mkx/LateJune2024TornadoesSevereFlooding",
+   "src_name": "National Weather Service Milwaukee/Sullivan, Late June 2024 Tornadoes and Severe Flooding"
+  },
+  {
+   "h": "Layer limits and ice dam protection in Janesville",
+   "p": "Janesville's Building Division points homeowners to the Wisconsin Uniform Dwelling Code for roofing rules, and a few of them shape almost every reroof in the city. State code allows no more than two layers of roofing on a house, so a home that already has a second layer must be torn off to the deck before new shingles go on. A second layer is never allowed over wood shakes, slate, clay or cement tile. On low-slope roofs, meaning a pitch of 4:12 or less, ice dam protection is required, which matters in a city where snow sits on roofs through the winter. Homes in the Courthouse Hill Historic District carry an extra step: because new roofing changes how the house looks from the street, the job needs a permit and a review by the Historic Commission before work starts. Ask your installer to confirm your layer count and slope before pricing the job.",
+   "src": "https://janesvillewi.gov/home/showpublisheddocument/662/637502896233930000",
+   "src_name": "City of Janesville Building Division, Inspections, Permits and Zoning brochure"
+  },
+  {
+   "h": "Revive & Thrive loans for Janesville homeowners",
+   "p": "The City of Janesville runs the Revive & Thrive Homeowner Loan Program, a deferred loan with no interest and no monthly payments as long as the owner stays in compliance. Roofing is on the list of eligible repairs, including gutters and downspouts, along with windows, exterior doors, siding, trim, steps and railings. The loan is capped at the lowest of $24,999, the actual cost of the work, or the amount that keeps total debt on the home within 110 percent of its value. It is recorded as a mortgage and is repaid in full when the owner sells, transfers or moves out. Households must earn no more than 80 percent of the county median income, live in the home year-round, keep insurance in force, be current on taxes and the mortgage, and have a credit score of at least 620. Homes must sit in a city residential zone outside flood plains. Funding is limited and handed out first come, first qualified, so Janesville owners facing a worn-out roof should apply early.",
+   "src": "https://janesvillewi.gov/home/showpublisheddocument/12955/638599187282600000",
+   "src_name": "City of Janesville, Revive & Thrive Homeowner Loan Program flyer"
+  }
+ ]
+}

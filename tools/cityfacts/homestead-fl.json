@@ -1,0 +1,27 @@
+{
+ "key": "Homestead|FL",
+ "office": "City of Homestead Development Services, Building Division",
+ "src": "https://homesteadfl.gov/DocumentCenter/View/1066",
+ "src_name": "City of Homestead Development Services, Roofing Permit Checklist (rev. July 2024)",
+ "facts": [
+  "Reroof permit documents are submitted electronically to Permits@homesteadfl.gov, starting with a permit application signed by both the owner and the contractor, with signatures notarized, and showing the property's folio number.",
+  "The roofer must provide a current contractor's license and insurance; an owner-builder affidavit is allowed only for shingle roofs.",
+  "Every roofing system needs a Miami-Dade County Notice of Acceptance (NOA) plus the residential or commercial Roofing Appendix; commercial reroofs also need an asbestos survey and Miami-Dade County approval.",
+  "For jobs over $2,500, a Notice of Commencement must be provided by the first inspection at the job site."
+ ],
+ "faq": "Yes. The City of Homestead requires a reroof permit with a notarized application, the contractor's license and insurance, and a Miami-Dade County Notice of Acceptance for the roofing system; homeowners can pull their own permit only for a shingle roof.",
+ "notes": [
+  {
+   "h": "Hurricane Andrew and Homestead (1992)",
+   "p": "No storm shaped Homestead more than Hurricane Andrew. In the pre-dawn hours of Monday, August 24, 1992, Andrew made landfall on the mainland at Fender Point in Biscayne National Park, east-northeast of Homestead Air Force Base, at 5:05 a.m. as a Category 5 hurricane, according to the National Weather Service in Miami. Its maximum sustained winds were 165 mph and its central pressure fell to 922 millibars. Homestead was the hardest-hit community: 1,167 of the city's 1,176 mobile homes were completely destroyed, more than 99 percent. Across southern Dade County, about 49,000 homes were destroyed and about 108,000 were damaged. With that history, Homestead homeowners have good reason to treat roof condition seriously before every hurricane season, to keep permit and product approval records from their last reroof on file for insurance and resale, and to have the roof inspected after any major storm passes nearby.",
+   "src": "https://www.weather.gov/mfl/andrew",
+   "src_name": "National Weather Service Miami, Hurricane Andrew"
+  },
+  {
+   "h": "Homestead's emergency home repair help",
+   "p": "The City of Homestead's Community Development and Housing office runs an Emergency Rehabilitation Repair Program that gives money to income-qualified homeowners for urgent repairs, and roofing is one of the repairs it names, along with plumbing and electrical work. The focus is on immediate health and safety problems, so a leaking or failing roof over an occupied home is the kind of job it is meant for. The city funds its housing work with federal and state grants, including CDBG, HOME and SHIP dollars. When this was written, the city's page said it was not accepting applications, so Homestead homeowners should check the page or call City Hall at 100 Civic Court, 305-224-4400, to ask when the next round opens. In the meantime, a temporary repair to stop water from getting in can limit damage to ceilings and insulation.",
+   "src": "https://www.homesteadfl.gov/710/Community-Development-Housing",
+   "src_name": "City of Homestead, Community Development & Housing"
+  }
+ ]
+}

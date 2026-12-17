@@ -1,0 +1,28 @@
+{
+ "key": "Hartford|CT",
+ "office": "City of Hartford Development Services (Licenses & Inspections)",
+ "src": "https://www.hartfordct.gov/Government/Departments/DDS/DDS-Services/Building-and-Trades-Permit",
+ "src_name": "City of Hartford, Apply for a Building and Trades Permit",
+ "facts": [
+  "For a re-roof, Hartford's permit application must list the shingle weight per square foot so the city can check the roof's dead load limit; replacing rafters requires a drawing showing rafter size, spacing and attachment.",
+  "Flat roof work needs drawn information on the material for a new flat surface, or the manufacturer's product information when repairing an existing flat roof.",
+  "Applications must include the contractor's current license, a signed home improvement contract, a current workers' compensation certificate listing the City of Hartford as certificate holder, and an authorization letter if someone applies on the contractor's behalf.",
+  "Before applying online, owners should check whether Planning and Zoning review is needed and whether the property is in a historic district; the city has up to 30 days to respond to a complete application but typically issues permits within the first two weeks.",
+  "Development Services is at 260 Constitution Plaza, Hartford, CT 06103, phone (860) 757-9200."
+ ],
+ "faq": "Expect to. Hartford's building permit page spells out what a re-roof application needs, including shingle weight per square foot, the contractor's license and a signed home improvement contract, and you should also check whether your home is in a historic district.",
+ "notes": [
+  {
+   "h": "Roofing rules in Hartford's historic preservation guidelines",
+   "p": "Hartford has more than 4,000 buildings that the city counts as part of its architectural heritage, and its preservation guidelines cover styles from Greek Revival and Second Empire to Queen Anne, Colonial Revival, bungalows and the city's own Perfect 6 houses. For roofs on historic properties, the guidelines focus on the parts of a building visible from the street. They ask owners to repair before replacing, to reuse durable materials such as slate or tile whenever possible, and to replace roofing only with matching material. Asphalt shingles are accepted for most pitched roofs because they resist rot and fire and can look like wood or slate. Chimneys, cupolas and dormers should be kept and repaired rather than removed, and skylights or equipment should not go where the street can see them. The guidelines also name poor ventilation as a prime cause of roof deterioration in Hartford homes and recommend roof or gable vents.",
+   "src": "https://www.hartfordct.gov/files/assets/public/development-services/planning-zoning/pz-documents/historic-preservation/hartford-preservation-guidelines.pdf",
+   "src_name": "City of Hartford, Historic Preservation Guidelines"
+  },
+  {
+   "h": "The January 25-26, 2026 snowstorm",
+   "p": "Heavy snow is the bigger roof threat in Hartford than hail. According to the Northeast Regional Climate Center, a NOAA regional climate center, Hartford recorded 15.6 inches of snow on January 25, 2026, making it the second-snowiest January day on record at the city's weather station. Snow continued into January 26, and the two-day total ranked among the four greatest two-day January totals for Hartford. A load like that sitting on a roof for days can stress older framing, and freeze-thaw cycles afterward are what build ice dams along the eaves of many older Hartford houses. After a big storm, homeowners should watch for icicles forming at the gutters, water stains on top-floor ceilings and sagging rooflines, and use a roof rake from the ground rather than climbing onto a snow-covered roof.",
+   "src": "https://www.nrcc.cornell.edu/services/blog/2026/01/28/index.html",
+   "src_name": "Northeast Regional Climate Center, January 28, 2026 blog"
+  }
+ ]
+}

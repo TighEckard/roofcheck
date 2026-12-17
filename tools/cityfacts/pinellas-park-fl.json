@@ -1,0 +1,34 @@
+{
+ "key": "Pinellas Park|FL",
+ "office": "City of Pinellas Park Building Development Division",
+ "src": "https://www.pinellaspark.gov/m/faq?cat=20",
+ "src_name": "City of Pinellas Park, Permitting FAQs",
+ "facts": [
+  "Work done without a required permit gets a Stop Work Order, and the owner must then apply for the permit and pay double the original permit fee; covered work may have to be opened up for inspection.",
+  "Permits can be requested through the city's online permit portal or in person at the Building Development Division.",
+  "An application needs a description of the work, the owner's name, address and phone number, the project address, the square footage affected and the project valuation (what a contractor would charge).",
+  "Most permit applications are reviewed and issued within 10 business days once all documents are in.",
+  "Permits generally expire after 180 days with no inspections; to reactivate an expired permit or apply for a new one, call 727-369-5647."
+ ],
+ "faq": "In most cases yes: Pinellas Park requires a permit for major work such as a reroof, and starting without one brings a Stop Work Order and a permit fee doubled. Apply online or at the Building Development Division (727-369-5647); most permits are issued within 10 business days.",
+ "notes": [
+  {
+   "h": "Hurricane Milton's rain and wind in October 2024",
+   "p": "Hurricane Milton came ashore on the west-central Florida coast as a Category 3 storm, and the National Weather Service office in Tampa Bay tracked its effects on Pinellas County from October 8 to 10, 2024. A volunteer rain gauge 1.7 miles east-northeast of Pinellas Park caught 15.03 inches of rain, while a gauge south of St. Petersburg logged 20.40 inches, the highest total in the report. Nearby wind stations recorded an 88-knot gust at Albert Whitted Airport in St. Petersburg and a 78-knot gust at Clearwater Beach, and the weather service cautions that fixed stations likely missed the true peaks. That much wind-driven rain finds every weak spot, so after a storm like Milton Pinellas Park owners should look for lifted shingles, cracked tiles, failed flashing and ceiling stains, and keep photos and dates for any insurance claim.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL14_Milton_Summary.pdf",
+   "src_name": "National Weather Service Tampa Bay, Hurricane Milton Post-Tropical Cyclone Report"
+  },
+  {
+   "h": "The February 2020 Pinellas Park tornado",
+   "p": "Tornadoes do not need a hurricane to reach Pinellas Park. On the night of February 6, 2020, the National Weather Service confirmed an EF-0 tornado with peak winds of 85 mph that touched down in Pinellas Park at about 10:38 p.m., and forecasters also looked into a possible second touchdown near 66th Street North and 97th Avenue North a few minutes later, WUSF reported. The storm brought down trees, billboards and power lines and ripped roofs off houses, while signs and awnings were blown away nearby. Elsewhere in the region, gusts hit 62 mph on Anna Maria Island and 56 mph in St. Petersburg. Even a weak tornado can peel back roof edges and soffits, so after a night like this Pinellas Park homeowners should check the drip edge, ridge and soffit areas first, where wind usually starts tearing a roof apart.",
+   "src": "https://www.wusf.org/news/2020-02-07/meteorologists-confirm-tornado-in-pinellas-park-as-strong-winds-hammer-tampa-bay",
+   "src_name": "WUSF, Meteorologists Confirm Tornado In Pinellas Park"
+  },
+  {
+   "h": "Pinellas County's forgivable home repair loan",
+   "p": "Pinellas County runs a Home Repair Program that can pay for a new roof, including soffit and fascia, through a fully forgivable loan of up to $75,000, with nothing to repay as long as the house stays your primary residence. The county page excludes only Belleair Shore, Clearwater, Largo and St. Petersburg, so Pinellas Park homeowners are not on the excluded list, though it is worth confirming by phone at (727) 464-8251. Household income must be at or below 80 percent of area median income, listed as $53,500 for one person and $76,400 for a family of four, the home's assessed value cannot top $375,000, and the mortgage cannot be behind now or in the last six months. Work typically starts about 90 days after a complete application. The county has paused new applications before when demand ran high, so check whether the program is open before you plan around it.",
+   "src": "https://pinellas.gov/homerepair",
+   "src_name": "Pinellas County, Home Repair Program"
+  }
+ ]
+}
