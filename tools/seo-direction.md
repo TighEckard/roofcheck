@@ -2,6 +2,21 @@
 
 Written by the weekly SEO pace review. The daily page task reads this first and follows it.
 
+## 2026-12-17 RECOVERY PLAN (user: "make every page unique, writing pages is extremely cheap") - overrides everything below
+- Google impressions fell ~99% on Dec 9 (Dec 2026 spam update) after ~1,400 near-template town pages in two weeks.
+- Done 12-17: PR #100 hid 1,177 city pages from Google only (googlebot noindex,follow, out of sitemap; still live for
+  visitors/Bing/ChatGPT): towns under 50k with <10 Google impressions in 90 days and no research. PR #102 cut repeated
+  service text from all city pages (61% -> 46% shared, 2,645 -> 1,393 words). PR #103/#104: researched "local details"
+  section fed by one file per city in tools/cityfacts/ (format: tools/cityfacts/README.md).
+- MAIN SEO JOB NOW: research and rewrite city pages one by one, in tools/reports/research-queue.csv order (Google-indexed
+  pages by impressions first, then hidden towns by population). Each city gets tools/cityfacts/<slug>.json with permit
+  facts from the official page (if found) and 2-4 sourced notes written for that city only (named storms with dates,
+  local code/wind/snow/hurricane zones, historic districts, house styles and roof types, local programs). No invented facts.
+- A researched city returns to Google automatically: run python3 tools/indexing_plan.py before building.
+- Volume: page builder 40 cities/run + "Bedrock city research" task 25 cities/run x 6 runs/day = ~190 cities/day.
+- Still 0 new URLs until daily Google impressions recover above ~1K for 5+ days. Measure: GSC daily impressions
+  (breakdown=date), shared-text share (target under 35% once notes exist), researched-city count.
+
 ## 2026-12-16 OVERRIDE (macro manager): PAUSE NEW URLS. Google impressions fell ~99% on Dec 9.
 - GSC daily impressions: ~2.5K-6K/day through Dec 8, then 32, 45, 42, 26, 27, 42 (Dec 9-14). Clicks 0 since Dec 9.
   Pages are still indexed (site: search works, index report 1.54K), no manual action. Timing matches Google's
