@@ -194,7 +194,7 @@ def cta(t="Ready for a quote?", s="Tell us about your roof and a local roofer wi
 
 def faq_block(items, h="Frequently asked questions"):
     out = "".join(f'<details><summary>{q}</summary><div>{a}</div></details>' for q, a in items)
-    return f'<section class="faq wrap narrow"><h2>{h}</h2>{out}</section>'
+    return f'<section class="faq wrap narrow" id="faq"><h2>{h}</h2>{out}</section>'
 
 def faq_schema(items):
     import re
@@ -1456,6 +1456,25 @@ def permits_html(c, st):
             + (f'; <a href="{html.escape(f["src2"])}" rel="nofollow noopener">{html.escape(f["src2_name"])}</a>' if f.get("src2") else "")
             + f'. Rules change; confirm with the office before work starts, and if your job needs a permit, make sure your roofer pulls it. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</p>')
 
+def costs_html(r, c, st, sname, m, ac, cm, lvl, risk_phrase, lic1):
+    """One compact, numbers-first section instead of long service paragraphs that read the same in every city."""
+    usd = lambda n: f"${n:,}"
+    rows = [("New roof, typical home", f"About <b>{usd(m['avg'])}</b> (most {usd(m['lo'])} to {usd(m['hi'])})"),
+            ("Roof repair", f"About {usd(m['rep'])} ({usd(m['rlo'])} to {usd(m['rhi'])})"),
+            ("Architectural shingles, installed", f"${ac['lo']:.2f} to ${ac['hi']:.2f} per sq ft ({ac['b_lo']} to {ac['b_hi']} for 2,000 sq ft)"),
+            ("Commercial TPO/EPDM/PVC, tear-off", f"${cm['tlo']:.2f} to ${cm['thi']:.2f} per sq ft"),
+            ("Commercial recover", f"${cm['rlo']:.2f} to ${cm['rhi']:.2f} per sq ft")]
+    tbl = '<table class="snap"><tbody>' + "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows) + "</tbody></table>"
+    _hs = st
+    help_ln = (f' <a href="{guides11.help_path(_hs)}">{sname} roof grants</a>' if _hs in guides11.HELP_STATES else "")
+    return (f'<h2 id="replacement">Roof replacement and repair cost in {c}</h2>{tbl}'
+            f'<p id="repair" class="small">Angi and Roof Observations national averages adjusted for {sname} prices ({lvl}). Around {c}, most repair calls follow {risk_phrase}. '
+            f'For your roof, try the <a href="/roof-cost-calculator/">cost calculator</a> or ask for a free written quote above.</p>'
+            f'<p id="license"><b>Licensing:</b> {lic1} See the <a href="/choosing-a-roofer/">roofer checklist</a>.</p>'
+            f'<p class="links" id="commercial"><a href="/emergency-roof-repair/" id="emergency">Emergency repair</a><a href="/roof-inspection/" id="inspection">Free inspection</a>'
+            f'<a href="/flat-roof-repair/">Flat roofs</a><a href="/commercial-roofing/">Commercial roofing</a><a href="/roof-insurance-claim/" id="insurance">Insurance claims</a>'
+            f'<a href="/roof-financing/" id="financing">Financing</a><a href="/roof-help-finder/?s={_hs}">Help paying</a>{help_ln}</p>')
+
 def city_page(r):
     c, st, clim = r["n"], r["st"], r["clim"]
     sname = STATES[st][0]; cl = CLIMATES[clim]; path = city_path(c, st)
@@ -1522,6 +1541,9 @@ def city_page(r):
         _k0 = _zl.crc32(f"{c}|{st}".encode()) % len(_gen)
         _keep = {_gen[(_k0 + i) % len(_gen)][0] for i in range(min(GEN_FAQ_ROT, len(_gen)))}
     fq = [x for x in fq if not x[0].startswith(_gen_q) or x[0] in _keep]
+    # Lean pages (2026-12-17 Google recovery): drop service questions whose answers are the same in every city
+    fq = [x for x in fq if not x[0].startswith(_gen_q + ("Do you help with flat", "Will insurance pay", "How much does an asphalt shingle roof cost"))
+          and not (x[0].startswith("Do I need a permit") and not CITYFACTS.get(f"{c}|{st}", {}).get("faq"))]
     _h = HAIL["cities"].get(_hk(c, st)) if HAIL else None
     if _h:
         _n = HAIL["last"] - HAIL["first"] + 1
@@ -1532,47 +1554,27 @@ def city_page(r):
     if r["pop"] < 60000:  # these repeat sections already on the page for smaller towns
         fq = [x for x in fq if not x[0].startswith(("How much does a commercial roof cost", "Do you help with flat", "How much does an asphalt shingle roof cost"))]
     if housing_faq(c, st): fq.insert(2, housing_faq(c, st))
-    fq.insert(2, (f"Which roofing companies in {c}, {st} provide roof repair and replacement services?", f"Most established roofers here do both. We don't rank companies; a request on this page goes to one independent roofer serving {c}. See <a href=\"#companies\">how to pick one</a>."))
-    if r["pop"] >= 60000:
-        comp_html = f"""<h2 id="companies">Roofing companies in {c}, {st}: how to pick one for repair or replacement</h2><p>Most roofing companies in {c} do both roof repair and roof replacement, but they differ on flat and commercial roofs, metal, insurance claim work and how fast they answer emergencies. Shortlist two or three that:</p><ul><li>have a real local address and several years of work around {c}{f' or {cty}' if cty else ''};</li><li>meet {sname}'s licensing rules (see above) and show current liability and workers' comp insurance;</li><li>pull the permit and put the scope, materials, warranty and payment schedule in writing;</li><li>have recent reviews on more than one independent site, and no pressure to sign on the spot.</li></ul><p>Don't want to call around? <a href="#quote">Request a free quote</a> and we'll pass it to one independent roofing contractor serving {c} for the job you need, with no obligation. Already have a quote? <a href="#qcheck">Get a free second opinion</a>. More tips: <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams to avoid</a>.</p>"""
-    else:
-        _yrs = "a real local address and several years of work around " + c + (f" or {cty}" if cty else "")
-        comp_html = (f'<h2 id="companies">Roofing companies in {c}, {st}: how to pick one for repair or replacement</h2><p>In a town the size of {c}, many roofers also work the surrounding area, so shortlist two or three with {_yrs}, proof of liability and workers\' comp insurance, {sname}\'s licensing (see above), a written scope and warranty, and recent reviews on more than one site. '
-                     f'Or <a href="#quote">request a free quote</a> and we\'ll pass it to one independent roofing contractor serving {c}, with no obligation. Already have a quote? <a href="#qcheck">Get a free second opinion</a>. See <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams to avoid</a>.</p>')
-    if r["pop"] >= 60000:
-        com_html = f"""<h2 id="commercial">Commercial roofing in {c}</h2><p>Own or manage a commercial building, apartments, an HOA or several properties in {c}? We also connect property owners and managers with independent commercial roofers for flat and low-slope roofs (TPO, EPDM, PVC, modified bitumen), metal roofs and roof coatings. A roofer can tell you whether a coating, a repair or a tear-off makes the most sense. Choose "Commercial" or "Apts / HOA" on the form, or see <a href="/commercial-roofing/">commercial roofing costs and services</a> and <a href="/commercial-roof-coatings/">coating vs. replacement</a>.</p>
-{com_cost_html(c, sname, lvl, cm)}
-<h3>Commercial roof repair and inspection in {c}</h3><p>Most commercial leaks start at seams, flashing, penetrations and drains, and many can be repaired without replacing the roof. A commercial roof inspection in {c} each spring and fall, and after big storms, catches those early and gives you a written record for your insurer. See <a href="/commercial-roof-inspection/">commercial roof inspection</a> and <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
-<h3>Commercial roof replacement and installation in {c}</h3><p>For a full commercial roof replacement or a new roof on a building in {c}, ask each roofer for the membrane type and thickness, insulation and R-value, tear-off or recover, drainage fixes, and the manufacturer warranty in writing. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>"""
-    else:
-        com_html = small_com_html(r, c, sname, lvl, cm)
+
     body = f"""<section class="phero city">{pic(P[cl['photo']], f'Home in the {c} area', 1600, 0.45, 'bg', lazy=False, sizes='100vw')}<div class="wrap hgrid"><div class="hcopy">
 <p class="kick light"><a href="{state_path(st)}">{sname}</a> &rsaquo; {c}</p><h1>{c} roofers: free roof repair and replacement quotes</h1>
 <p class="sub">Roof replacement, roof repair, emergency tarping and inspections: get a free written quote from an independent roofing contractor serving {c}{near_sub}, for homes and commercial buildings. No obligation.</p>
 <ul class="ticks"><li>Free inspection and written quote</li><li>No obligation to hire</li><li>One local roofer, not a flood of calls</li></ul>
-<p class="qlink"><a href="#qcheck">Already have a quote? Get a free second opinion &rarr;</a><br><a href="/roof-quote-checker/">Or check if your quote is fair in 30 seconds &rarr;</a></p></div>
+<p class="qlink"><a href="/roof-quote-checker/">Already have a quote? Check if it&rsquo;s fair in 30 seconds &rarr;</a></p></div>
 {form(f'Free roof quote in {c}', 'c')}</div></section>
 <div class="wrap narrow prose">
 <div class="callout quick"><b>Quick answer:</b> {quick}</div>
-<p class="links jump"><a href="#replacement">Roof replacement</a><a href="#repair">Roof repair</a><a href="#emergency">Emergency repair</a><a href="#inspection">Roof inspection</a><a href="#commercial">Commercial roofing</a><a href="#insurance">Insurance claims</a><a href="#financing">Financing</a></p>
+<p class="links jump"><a href="#replacement">Costs in {c}</a>{'<a href="#homes">Home ages</a>' if _cd else ''}{'<a href="#hail">Hail history</a>' if HAIL and HAIL["cities"].get(_hk(c, st)) else ''}{'<a href="#permits">Permits</a>' if CITYFACTS.get(f"{c}|{st}") else ''}<a href="#faq">Questions</a></p>
 <p><a href="/roof-cost-calculator/">Estimate what a new roof could cost with our free calculator &rarr;</a></p>
 {winter_box_html(c, st)}{recent_storms_html(c, st)}
 <h2>Roofing in {c}, {st}: what to know</h2><p>{r['local']}</p>{where_html(r)}
 <h3>{c} roofing snapshot</h3>{table}
 {housing_html(c, st, m['avg'])}<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 {outlook_html(r, c, st, m, near)}
-{permits_html(c, st)}<h2 id="replacement">Roof replacement in {c}: cost and what's included</h2><p>A typical roof replacement in {c} runs about <b>{usd(m['avg'])}</b>, with most homes between about {usd(m['lo'])} and {usd(m['hi'])}. That's our estimate from the national Angi average, adjusted for {sname}'s price level ({lvl}). A larger or steeper roof, metal or tile, or rotted decking pushes the price up. A fair written quote should list the tear-off, underlayment, flashing, vents, drip edge, the permit, cleanup, and the shingle and workmanship warranties. Most home re-roofs take one to three days. Try the <a href="/roof-cost-calculator/">roof cost calculator</a> for a ballpark, see <a href="/roof-replacement-cost/">roof replacement cost</a>, or pick "New roof" on the form for a free quote from a roofer in {c}.</p>
-<h2 id="repair">Roof repair in {c}</h2><p>Not every problem needs a new roof. Most roof repairs around {c} should cost about {usd(m['rlo'])} to {usd(m['rhi'])}, roughly {usd(m['rep'])} on average (Angi survey data adjusted for {sname} prices). Around {c}, repairs usually follow {risk_phrase}. A local roofer can tell you whether a repair will hold or a replacement makes more sense. See <a href="/roof-repair-cost/">roof repair costs</a> and <a href="/roof-repair-or-replace/">repair or replace?</a></p>
-{inspection_html(r, c, cty)}
+{permits_html(c, st)}{costs_html(r, c, st, sname, m, ac, cm, lvl, risk_phrase, lic1)}
 <h2>Best roofing materials for {c}</h2><p>{mats}</p>
 <h2>Best time to replace a roof in {c}</h2><p>{when_a}</p>
-<div class="callout"><b>Local tip:</b> {cl['tip']}</div>
-<h2 id="license">Checking a roofer's license in {sname}</h2><p>{STATE_LICENSE[st]} Our <a href="/choosing-a-roofer/">roofer checklist</a> covers the rest.</p>
-{comp_html}
-{services_html(r, c, cty, sname, ac)}
-{com_html}
 <p class="small">Bedrock Roof is a free referral service, not a roofing contractor. Roofers may pay us for introductions. <a href="/how-it-works/">How it works</a>.</p>
-</div><div class="wrap narrow inform">{QCHECK}</div><div class="wrap narrow prose">
+
 <h2>Helpful guides</h2><p class="links">{city_guides(r)}</p>
 {f'<h2>Roofers in nearby cities</h2><p class="links">{near_html}</p>' if near_html else ''}
 {f'<h2>More {sname} cities</h2><p class="links">{more_html}</p>' if more_html else ''}
@@ -1933,10 +1935,10 @@ def hail_history_html(c, st):
                 + f". The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {HAIL['last'] - HAIL['first'] + 1} years.")
     wind = (f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {round(d['wmax'] * 1.151)} mph." if d["wmax"] else ".")) if d["w"] else ""
     rank = f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports." if sr and sn > 1 and d["h1"] else ""
-    tip = (" Hail an inch or larger can bruise and crack asphalt shingles without any damage you can see from the ground, so a roof inspection after a hailstorm is worth it. See <a href=\"/hail-damage-roof/\">what roof hail damage looks like</a>." if d["h1"] else "") + (f" If a storm hits {c}, here's <a href=\"/storm-damage/\">what to do about roof storm damage</a>." if d["w"] else "") + (f" Filing a hail claim? Read <a href=\"{guides12.hail_path(st)}\">{STATES[st][0]} hail roof claim rules and contacts</a>." if d["h1"] and st in guides12.HAIL_CLAIM_STATES else "")
-    return (f'<h2>Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
+    tip = (" See <a href=\"/hail-damage-roof/\">what roof hail damage looks like</a>." if d["h1"] else "") + (f" If a storm hits {c}, here's <a href=\"/storm-damage/\">what to do about roof storm damage</a>." if d["w"] else "") + (f" Filing a hail claim? Read <a href=\"{guides12.hail_path(st)}\">{STATES[st][0]} hail roof claim rules and contacts</a>." if d["h1"] and st in guides12.HAIL_CLAIM_STATES else "")
+    return (f'<h2 id="hail">Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
             f'<p class="small">Source: <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a>. '
-            f'Counts are reports sent to the National Weather Service, so busier areas tend to report more. <a href="{HAIL_PATH}">Compare cities &rarr;</a></p>')
+            f'<a href="{HAIL_PATH}">Compare cities &rarr;</a></p>')
 
 def hail_rank_page():
     yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
@@ -2009,13 +2011,10 @@ def housing_html(c, st, avg):
     if age < 18:
         life = f"That makes the typical home about {age} years old, so most {c} homes still have their first roof, and the oldest of those are getting close to their first replacement."
     elif age < 30:
-        life = (f"That makes the typical home about {age} years old. Asphalt shingle roofs usually last roughly 20 to 25 years (15 to 30 depending on climate and care), "
-                f"so many {c} homes are still on their <b>first roof</b>, and it is at or near the end of its life.")
+        life = f"At about {age} years old, the typical {c} home is likely still on its <b>first roof</b>, now at or near the end of its life."
     else:
-        life = (f"That makes the typical home about {age} years old. Asphalt shingle roofs usually last roughly 20 to 25 years (15 to 30 depending on climate and care), "
-                f"so the median {c} home is likely on its <b>{_ord(rnd)} roof</b> by now.")
-    p1 = (f"The median home in {c} was built in <b>{yb}</b>, {cmp}. {life} About <b>{d['pre2000']}%</b> of homes here were built before 2000, "
-          f"so they are 25 or more years old: any still on an original shingle roof is past due for an inspection.")
+        life = f"At about {age} years old, the median {c} home is likely on its <b>{_ord(rnd)} roof</b> by now."
+    p1 = f"The median home in {c} was built in <b>{yb}</b>, {cmp}. {life} About <b>{d['pre2000']}%</b> of homes here predate 2000."
     extra = []
     if d["pre1940"] >= 15:
         extra.append(f"About {d['pre1940']}% of {c}'s homes date from before 1940. Older houses often have board decking, several layers of old shingles, or slate and tile that needs a specialist, so ask for a tear-off quote that prices decking repairs per sheet.")
