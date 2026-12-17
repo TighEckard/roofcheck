@@ -1,0 +1,26 @@
+{
+ "key": "El Paso|TX",
+ "office": "City of El Paso Building Permit Division",
+ "src": "https://old.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/Applications/Building-Permit-Checklists/Reroofing-Permit.pdf",
+ "src_name": "City of El Paso, Reroofing Permit checklist",
+ "facts": [
+  "The city has a reroofing permit with separate submittal checklists for jobs with and without structural changes to the roof framing.",
+  "A reroof without structural changes needs a Building Permit Application and the complete property address.",
+  "A reroof with structural changes also needs two complete hardcopy plan sets and dimensioned scale drawings of the proposed roof framing."
+ ],
+ "faq": "El Paso issues a reroofing permit; for a job without structural changes the city's checklist asks only for a Building Permit Application and the property address.",
+ "notes": [
+  {
+   "h": "September 16, 2009: El Paso's costliest hailstorm",
+   "p": "Two supercell thunderstorms struck the El Paso area on Wednesday, September 16, 2009, and both produced golf ball-sized hail, according to the National Weather Service office in El Paso. The first formed a little after 2 PM over southern Otero County, New Mexico, and later moved over the area near the Hueco State Park headquarters. The second developed a little before 4 PM almost directly over El Paso International Airport, where the observer reported one-inch hail. That storm pounded the east side, including areas along Interstate 10, along with numerous residential areas and business districts and southern El Paso County. Damage was estimated at over $150 million, which the weather service called the costliest hailstorm in the city's history. Hail of that size can bruise asphalt shingles and crack tile without obvious signs from the street, so a close inspection after any large-hail storm is worth the trouble.",
+   "src": "https://weather.gov/epz/elpaso_hail_storm_2009",
+   "src_name": "National Weather Service El Paso, Summary of the September 16, 2009 El Paso County Hail Storms"
+  },
+  {
+   "h": "A city cool roof program for extreme heat",
+   "p": "El Paso's City Council took up a $1 million Cool Roof Program in early 2026, according to a city news release dated February 3, 2026. The partnership between the city, its electric utility and program partners is designed to install energy-efficient cool roofs on about 45 owner-occupied homes inside city limits over roughly 20 months. Households with income up to 150 percent of the federal poverty level qualify. The release says cool roofs can cut roof surface temperatures by as much as 50 degrees, lower peak cooling demand by 10 to 15 percent and save an estimated $100 to $300 a year per household, depending on home size and use. Funding comes from Low-Income Assistance Funds under the city's franchise agreement with its electric utility. Spots are limited, so check the city's Climate Action pages for current application details.",
+   "src": "https://www.elpasotexas.gov/assets/Press-Releases/2026.02.03-NEWS-RELEASE_City-Council-Advances-Cool-Roof-Program.pdf",
+   "src_name": "City of El Paso, City Council Advances Cool Roof Program (news release)"
+  }
+ ]
+}

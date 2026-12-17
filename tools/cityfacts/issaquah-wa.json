@@ -1,0 +1,32 @@
+{
+ "key": "Issaquah|WA",
+ "src": "https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf",
+ "src_name": "MyBuildingPermit.com, Permits Required and Not Required (TS-00)",
+ "facts": [
+  "The shared MyBuildingPermit chart lists Issaquah as not requiring a building permit for a re-roof overlay or for a tear-off and replace.",
+  "Without a permit, an overlay is limited to 2 total layers of roofing material.",
+  "A tear-off and replace qualifies only when the same type of roofing is used and the roof sheathing is not altered.",
+  "Even when no permit is required, the chart says the work must still be code compliant, and critical, shoreline or sensitive areas should be checked with the city."
+ ],
+ "faq": "According to the MyBuildingPermit chart, Issaquah does not require a building permit to tear off and replace a roof with the same type of roofing as long as the sheathing is not altered, though the work must still meet code.",
+ "notes": [
+  {
+   "h": "The November 2024 bomb cyclone in Issaquah",
+   "p": "Hurricane-force winds reached Issaquah on the night of Tuesday, November 19, 2024, and kept blowing into Wednesday morning, according to KOMO News. The station reported scattered downed trees and debris around town, power outages described as extensive, and downed lines blocking some of Issaquah's busiest arterials. One photo from the evening of November 19 showed a tree that had fallen onto a home. Eastside Fire & Rescue said it had answered four generator-related fires since Wednesday morning and warned that driving around Issaquah remained hazardous because of the risk of electrocution and crashes. A battalion chief cautioned that the danger lingers after the wind stops. For homeowners, the lesson is that tall evergreens near the house are the main roof threat in a Puget Sound windstorm. Once lines are cleared and it is safe, walk the property, photograph any limb strikes or missing shingles, and get a temporary cover on open spots before the next rain.",
+   "src": "https://komonews.com/newsletter-daily/issaquah-residents-hazards-powerlines-bomb-cyclone-weather-western-washington-eastside-fire-and-rescue-emergency-workers-downed-trees-debris",
+   "src_name": "KOMO News, Issaquah residents face hazards from downed powerlines, debris after 'bomb cyclone'"
+  },
+  {
+   "h": "Why that storm ranked among the worst in decades",
+   "p": "Meteorologists call a storm a bomb cyclone when its central pressure falls about 24 millibars in 24 hours. KOMO News noted that the November 19, 2024 system dropped 64 millibars in 24 hours, almost three times that benchmark, and that the rapid strengthening helped drive damaging winds. Gusts topped 70 mph in localized pockets, including 74 mph in nearby Enumclaw, and trees came down across the Eastside, the part of King County that includes Issaquah. KOMO described it as one of western Washington's most destructive windstorms in six decades, while noting that the 2006 Hanukkah Eve storm and the 1962 Columbus Day storm produced stronger peak gusts in some places. Big windstorms are not yearly events here, but they do recur. If your roof is nearing the end of its life, ask about shingles rated for higher wind speeds and proper nailing at the edges and ridge, where wind tends to lift material first.",
+   "src": "https://komonews.com/weather/weather-whys/story/two-years-ago-bomb-cyclone-tears-through-western-washington-november-19-2024-severe-weather-storm-damaging-winds-downed-trees-eastside",
+   "src_name": "KOMO News, Two years ago today: western Washington's bomb cyclone"
+  },
+  {
+   "h": "King County help for roof replacement",
+   "p": "Issaquah homeowners with limited incomes may want to look at the King County Housing Repair Program. The county's Department of Community and Human Services says the program helps low and moderate-income homeowners and renters with disabilities in most parts of King County. For single-family, owner-occupied homes, it funds repairs such as replacing a roof, installing a new septic system, and plumbing and electrical upgrades, along with emergency, health and safety, and major preservation work. Help comes as a Deferred Payment Loan or a Matching Funds Home Repair Loan, and the county also lists Manufactured Home Grants and Emergency Grants. The page does not list income limits or say which areas are excluded, so call Housing Repair at 206-263-9095 to confirm that your Issaquah address qualifies and to learn the current eligibility rules before you sign a contract for a new roof.",
+   "src": "https://cd.kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair",
+   "src_name": "King County Department of Community and Human Services, Housing Repair Program"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "Burbank|CA",
+ "office": "City of Burbank Building & Safety Division",
+ "src": "https://burbankca.gov/web/community-development/building-permits",
+ "src_name": "City of Burbank, Building Permits",
+ "facts": [
+  "Reroofing is listed as a Tier 1 permit, the repair and maintenance category that generally does not require plan check.",
+  "Tier 1 permits are usually obtained over the counter or online through the Burbank Online Permits portal.",
+  "The city states that building permits are required for repair and maintenance work."
+ ],
+ "faq": "Yes. The City of Burbank lists reroofing as a Tier 1 building permit, which is generally issued over the counter or online without plan check.",
+ "notes": [
+  {
+   "h": "Burbank's long phase-out of wood shake roofs",
+   "p": "Wood shake and shingle roofs have been on their way out in Burbank since 1992. According to the city's wildfire retrofitting page, Ordinance 3296 required exposed wood shake or shingle roofs inside the Fire Hazard Severity Zone to be removed by August 14, 2005, and wood roofs everywhere else in the city by August 12, 2012. The page also notes later extensions: August 14, 2014 for exposed wood shakes or shingles, and August 14, 2020 for wood roofs that had been re-roofed over with asphalt or composition shingles. The city calls the roof the most vulnerable part of a building in a wildfire and recommends composition, metal or tile, with gaps between the roof decking and covering blocked so embers cannot get in. If you are buying an older Burbank home, it is worth confirming that no wood shingles remain under a later layer of composition roofing.",
+   "src": "https://burbankca.gov/web/community-development/wildfire",
+   "src_name": "City of Burbank, Wildfire-Resistance: Home Retrofitting"
+  },
+  {
+   "h": "Vents, gutters and chimneys in the foothills",
+   "p": "The same city retrofitting guidance goes beyond the roof covering itself. Burbank advises covering vent openings with 1/16-inch metal mesh, not fiberglass or plastic, which can melt, and says eave or cornice vents need baffles because mesh alone is not enough. Under BMC 9-1-2-706A.2, gable end or dormer vents must be at least 10 feet from property lines. Rain gutters should be screened or enclosed so leaves and needles do not collect, and chimney screens should have openings no smaller than 3/8 inch and no larger than 1/2 inch. The city also allows homeowners to start voluntary fire retrofit work before a permit is issued during fire events, as long as a permit application goes to the Building and Safety Division or the online portal by the next working business day. A reroof is a natural time to upgrade vents and gutter guards at the same visit.",
+   "src": "https://burbankca.gov/web/community-development/wildfire",
+   "src_name": "City of Burbank, Wildfire-Resistance: Home Retrofitting"
+  },
+  {
+   "h": "The January 2025 windstorm",
+   "p": "Hollywood Burbank Airport recorded winds around 80 mph during the Santa Ana wind event of January 7 and 8, 2025, according to local news site myBurbank, while its own weather center logged gusts as high as 58 mph. Burbank fire units answered about 300 calls, roughly 100 of them for downed trees. Parkway trees blocked streets and damaged several vehicles, and some trees fell against houses, although the report said there was no significant damage and no homes had been red-tagged. Power outages were widespread at first, but by 3 pm Wednesday only three remained. Even when a storm spares the structure, strong offshore winds can loosen shingles, tiles and ridge caps, and a falling limb can crack tile or puncture underlayment. After a big wind event, a look at the roof from the ground and a check of the attic for daylight or water stains can catch problems before the next rain.",
+   "src": "https://myburbank.com/?p=147829",
+   "src_name": "myBurbank, Burbank Makes it Through Hurricane Winds With Minimal Damage"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "Naperville|IL",
+ "office": "City of Naperville Building Permits and Inspections",
+ "src": "https://www.naperville.il.us/buildingpermits/",
+ "src_name": "City of Naperville, Building Permits",
+ "facts": [
+  "For single-family homes, a building permit is not required to replace an asphalt composite shingle roof, as long as the existing roof sheathing stays in place.",
+  "A permit is required for other roofing materials, such as metal, wood, slate or sealed membranes.",
+  "The property owner remains responsible for code compliance, and any roofer hired to do the work must be licensed by the State of Illinois."
+ ],
+ "faq": "Not usually for asphalt shingles: the City of Naperville says no permit is needed to replace an asphalt composite shingle roof on a single-family home when the existing sheathing stays in place, but metal, wood, slate and sealed membrane roofs do need a permit.",
+ "notes": [
+  {
+   "h": "The June 20, 2021 EF-3 tornado",
+   "p": "Late on Sunday, June 20, 2021, a tornado touched down south of 75th Street at the Springbrook Prairie Forest Preserve and tore through south Naperville before moving on toward Woodridge and Willow Springs. The National Weather Service in Chicago rated it EF-3 and placed its peak intensity around Princeton Circle in Naperville, where a house was completely destroyed. The tornado began at about 11:02 PM and ended near Buffalo Woods at about 11:25 PM CDT. According to the weather service, at least 900 structures sustained some damage, at least 300 had significant damage, thousands of trees came down, and at least 11 people needed medical treatment. Damage was also noted along Modaff Road, Naper Boulevard and near the Greene Valley Forest Preserve. Homes outside a tornado's direct path can still be hit by flying debris, so if a storm passes near your neighborhood, walk the yard for shingle pieces and look for punctures or missing ridge caps.",
+   "src": "https://www.weather.gov/lot/2021jun2021",
+   "src_name": "National Weather Service Chicago, June 20-21, 2021 Tornadoes"
+  },
+  {
+   "h": "Roofs in the Historic District",
+   "p": "Owners of homes in Naperville's locally designated historic district, which includes part of the North Central College campus, go through the Historic Preservation Commission before changing a roof. The city's 2026 Certificate of Appropriateness application spells out the levels of review. Replacing a roof in kind with asphalt or the original material qualifies for an administrative, staff-level certificate. Any change in roof height or pitch, or a switch to a material other than asphalt or the original one, needs a full commission review. Solar panels and skylights on the main house also need commission approval, while gutters and downspouts do not require a certificate. There is no fee to file, though a $100 deposit covers the notification sign, and an approved certificate stays valid for three years. A building permit may be needed in addition to the certificate. If you live in the district and want slate, metal or a new roofline, build the commission meeting and its 15-day notice period into your schedule.",
+   "src": "https://www.naperville.il.us/globalassets/media/boards-and-commissions/historic-preservation-commission/2026-hpc-coa-application.pdf",
+   "src_name": "City of Naperville, 2026 Historic Preservation Commission COA Application"
+  },
+  {
+   "h": "Tree damage from the June 10, 2026 derecho",
+   "p": "On the afternoon of June 10, 2026, a derecho swept across northern Illinois and northwest Indiana. The National Weather Service in Chicago cited gusts of 80 to 85 mph in the event overview, with the strongest reports along the Chicago lakefront. In Naperville, the trouble came mostly from trees. Around 3:40 PM, power lines and 4-inch branches were reported down just north of the city, and by 3:42 PM there were numerous tree damage reports across Naperville, including a 20-year-old tree blocking an intersection and a large branch that fell on a car. Elsewhere in DuPage County, an employee of the weather service estimated gusts of 60 to 65 mph north of Bolingbrook. Mature trees shade many Naperville lots, and a falling limb can crack decking or tear shingles even when wind alone would not. Trimming branches that hang over the roof is one of the cheapest ways to protect it before the next line of storms.",
+   "src": "https://www.weather.gov/index.php/lot/2026_06_10_Derecho",
+   "src_name": "National Weather Service Chicago, June 10, 2026 Derecho"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Greenwood|IN",
+ "office": "City of Greenwood Building Commissioner",
+ "src": "https://www.greenwood.in.gov/division/blocks.php?structureid=199",
+ "src_name": "City of Greenwood, Building Commissioner",
+ "facts": [
+  "A permit is required for a complete roof replacement, meaning all decking is removed, using the residential or commercial remodel application packet.",
+  "Laying new shingles and patching unsound decking does not require a building permit.",
+  "Plan reviews and inspections for permitted projects follow current State of Indiana approved codes."
+ ],
+ "faq": "Greenwood requires a building permit only for a complete roof replacement where all of the decking is removed; new shingles with patching of unsound decking do not need one.",
+ "notes": [
+  {
+   "h": "The June 25, 2023 EF-2 in White River Township",
+   "p": "Neighborhoods in western Johnson County got a hard lesson on Sunday afternoon, June 25, 2023. WISH-TV, reporting the National Weather Service survey, said an EF-2 tornado with estimated peak winds of 115 mph was on the ground from 4:13 to 4:23 p.m. Its path stretched 5.4 miles and was 200 to 400 yards wide at its widest. It began just west of Travis Road and Mullinix Road in Bargersville, where it blew bricks off a house and damaged the roof, then crossed the Kensington Grove and Waters Edge areas and passed the former Marsh Supermarkets site on State Road 135. An apartment building under construction lost its roof and several windows before the tornado ended near County Road 600 North in Whiteland. No injuries were reported. Short-lived tornadoes like this leave narrow, patchy damage, so a home a few blocks off the path can still have loosened shingles or soffit damage worth checking.",
+   "src": "https://www.wishtv.com/weather/weather-stories/what-we-know-about-4-tornadoes-in-indiana-on-june-25-2023/",
+   "src_name": "WISH-TV, What we know about 4 tornadoes in Indiana on June 25, 2023"
+  },
+  {
+   "h": "Three tornadoes in one Johnson County year",
+   "p": "In a recap of 2023 from the National Weather Service in Indianapolis, the Daily Journal reported that Indiana recorded 54 tornadoes that year, the second most for any single year after 2011, when there were 72. Johnson County, home to Greenwood, was hit three times. On March 31, an EF-0 caused mild damage in rural Union Township, and an EF-3 damaged 179 homes and businesses in neighboring Whiteland. Then on June 25, an EF-2 struck White River Township, with damage reaching from Mullinix and Travis roads to Tracy Road in New Whiteland. The same year was unusually mild in winter, with Indianapolis ending 2023 as its third-least snowy on record. With tornadoes in both March and June that year, spring storm season deserves attention. Keeping your policy's wind and hail deductible in mind, and photographing your roof while it is in good shape, makes a claim easier if a storm does hit.",
+   "src": "https://dailyjournal.net/2024/01/04/nws-indy-area-saw-weather-extremes-in-2023/",
+   "src_name": "Daily Journal, NWS: Indy area saw weather extremes in 2023"
+  }
+ ]
+}

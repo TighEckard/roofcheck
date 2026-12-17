@@ -1,0 +1,32 @@
+{
+ "key": "Fayetteville|AR",
+ "office": "City of Fayetteville Building Safety",
+ "src": "https://fayetteville-ar.gov/FAQ.aspx?QID=382",
+ "src_name": "City of Fayetteville, FAQs: I need a new roof. Will I need a permit?",
+ "facts": [
+  "A permit is needed if you are replacing any or part of the roof decking.",
+  "Based on manufacturer specifications, a roof is limited to 3 sets of shingles.",
+  "Building Safety can be reached at 479-575-8238 with questions about exemptions or unclear cases."
+ ],
+ "faq": "In Fayetteville you need a permit when a roof replacement involves replacing any or part of the decking, according to the city's Building Safety FAQ.",
+ "notes": [
+  {
+   "h": "The EF2 tornado of May 19, 2025",
+   "p": "On the evening of May 19, 2025, an EF2 tornado touched down about 3 miles southwest of Fayetteville at 6:29 p.m. and stayed on the ground until 6:46 p.m., according to Storm Data from the National Weather Service office in Tulsa. Its path ran 13.6 miles long and up to 1,100 yards wide, with winds estimated at 115 to 125 mph. The report lists damage to industrial buildings, homes and businesses, and says hangars at Drake Field were hit, with damage estimated at $1 million. The same storms brought flash flooding to several Fayetteville streets, including parts of North Shiloh Drive, and other EF1 tornadoes touched down near Lincoln and West Fork. Tornado damage to a roof is often uneven, with one slope stripped and another untouched. After a storm like this, check decking as well as shingles, because replacing any decking in Fayetteville means a permit is required.",
+   "src": "https://www.weather.gov/media/tsa/stormdata/tsamay25.pdf",
+   "src_name": "National Weather Service Tulsa, Storm Data May 2025"
+  },
+  {
+   "h": "Two-inch hail just north of town in May 2025",
+   "p": "A day before that tornado, a hailstorm on Sunday, May 18, 2025, struck Springdale and the surrounding area, with the worst damage around Tontitown and Goshen. The University of Arkansas System Division of Agriculture reported hail up to 2 inches in diameter and wind gusts up to 70 miles per hour. Most of its report focused on fruit and vegetable growers whose season was wiped out, but it also described a farm where hail broke barn windows, damaged roofs and brought down about a dozen trees. Stones that size can crack asphalt shingles and bruise the mat underneath without leaving an obvious hole. Fayetteville sits in the same corridor of Northwest Arkansas, so homeowners here should treat storms like this one as a reason to look closely at their own roofs. Check gutters and downspouts for dents and piles of shingle granules, which are easier to spot from the ground than damage on the roof itself.",
+   "src": "https://uaex.uada.edu/media-resources/news/2025/june/06-09-2025-ark-nwa-fruit-crops-hailstorm.aspx",
+   "src_name": "University of Arkansas System Division of Agriculture, Fruit, vegetable growers in NWA try to recover from season-ending hailstorm"
+  },
+  {
+   "h": "Remembering the 2009 ice storm",
+   "p": "Ice, not wind, caused one of the region's worst power losses. In late January 2009, freezing rain coated Northwest Arkansas, and the Arkansas Democrat-Gazette reported that one of every two customers in the region lost power. Falling trees and limbs caused most of the failures, and Rogers' mayor described the downed trees as being like a war zone. The Red Cross opened overnight shelters in Fayetteville, FEMA trucks delivered generators to the city, and the University of Arkansas canceled classes for what the paper called its 19th full-day cancellation in 100 years. Ice adds a lot of weight to tree branches, and the limbs that fall often land on roofs. If your house has large hardwoods leaning over it, trimming them back before winter is cheaper than replacing decking after an ice storm, and it lowers the chance of a punctured roof while crews are stretched thin.",
+   "src": "https://www.arkansasonline.com/news/2009/jan/28/ice-storm-leaves-region-dark/",
+   "src_name": "Arkansas Democrat-Gazette, Ice storm leaves region in the dark"
+  }
+ ]
+}
