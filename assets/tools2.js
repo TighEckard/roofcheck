@@ -2,7 +2,8 @@
    Everything stays in the browser; only a short summary is attached if the visitor asks for a roofer. */
 (function(){
 var root=document.querySelector('[data-tool]');if(!root)return;
-var kind=root.getAttribute('data-tool');
+var kind=root.getAttribute('data-tool'),ES=document.documentElement.lang==='es';
+function T(a,b){return ES?b:a}
 function $(id){return document.getElementById(id)}
 function ev(n){try{if(window.RT&&RT.ev)RT.ev(n)}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -23,29 +24,30 @@ var qu=$('qu');qu.onchange=function(){root.querySelector('.qst').hidden=qu.value
 root.addEventListener('focusin',function(){if(!started){started=true;ev('qcheck:start')}});
 function go(){var price=num('qp'),sz=num('qs'),u=qu.value,st=num('qt')||1,mt=$('qm'),add=mt.value.split(',').map(parseFloat),
 mat=mt.options[mt.selectedIndex].getAttribute('data-k'),over=$('qj').value==='over',steep=$('qx').checked,z=($('qz').value||'').replace(/\D/g,'');
-if(!(price>=300)){out.innerHTML='<p class="err">Enter the total price on your quote.</p>';$('qp').focus();return}
-if(!(sz>0)){out.innerHTML='<p class="err">Enter the roof size from your quote, or your home\'s living space.</p>';$('qs').focus();return}
+if(!(price>=300)){out.innerHTML='<p class="err">'+T('Enter the total price on your quote.','Escriba el precio total de su cotización.')+'</p>';$('qp').focus();return}
+if(!(sz>0)){out.innerHTML='<p class="err">'+T('Enter the roof size from your quote, or your home\'s living space.','Escriba el tamaño del techo que dice la cotización, o los pies cuadrados de su casa.')+'</p>';$('qs').focus();return}
 var area=u==='sq'?sz*100:(u==='house'?sz/st*1.1*1.118:sz);
-if(area<200||area>60000){out.innerHTML='<p class="err">That roof size looks off. Check the number and the unit.</p>';return}
-prices(function(p){var s=z.length===5?zst(z):null,f=1,sn='the U.S.';if(p&&s&&p[s]){f=p[s][1]/9500;sn=p[s][0]}
+if(area<200||area>60000){out.innerHTML='<p class="err">'+T('That roof size looks off. Check the number and the unit.','Ese tamaño de techo no parece correcto. Revise el número y la unidad.')+'</p>';return}
+prices(function(p){var s=z.length===5?zst(z):null,f=1,sn=T('the U.S.','EE. UU.');if(p&&s&&p[s]){f=p[s][1]/9500;sn=p[s][0]}
 var lo=area*(4+add[0])*f+(steep?1000:0),hi=area*(11+add[1])*f+(steep?3000:0);if(over){lo*=0.8;hi*=0.85}
 var mid=lo+(hi-lo)*0.4,res;
-if(price<lo*0.8)res={k:'Low',cls:'mid',h:'Lower than typical for '+sn,p:'That can be a good deal, but quotes this low often leave out tear-off, new underlayment, flashing, permits or decking repairs, or come from an uninsured crew. Make sure the full scope is in writing, and compare it with a second quote.',cta:'Get a second quote to compare'};
-else if(price<=mid)res={k:'Fair',cls:'good',h:'Looks fair for '+sn,p:'Your quote sits in the low to middle part of the typical range for this roof. Before you sign, check that it itemizes tear-off, underlayment, flashing, ventilation, decking and warranty, so there are no surprise charges later.',cta:'Get a second quote to be sure'};
-else if(price<=hi)res={k:'Upper',cls:'mid',h:'On the high side of normal for '+sn,p:'Your quote is within the typical range but toward the top. That can be justified by premium shingles, a long workmanship warranty, a complicated roof or decking work. If it isn\'t itemized, ask why, and get a second quote for the same scope.',cta:'Get a second quote to compare'};
-else if(price<=hi*1.25)res={k:'High',cls:'low',h:'Higher than typical for '+sn,p:'Your quote is above the usual range for a roof this size and material. Ask the roofer to itemize it, and get at least one more written quote for the same scope before you sign. Prices also run high right after big storms.',cta:'Get a second quote before you sign'};
-else res={k:'Very high',cls:'low',h:'Much higher than typical for '+sn,p:'This is well above what roofs like yours usually cost. It may include work that isn\'t on other quotes, but don\'t sign until you\'ve seen a second written quote for the same scope.',cta:'Get a second quote before you sign'};
+var en=T('for ','en ');
+if(price<lo*0.8)res={k:'Low',cls:'mid',h:T('Lower than typical','Más baja de lo normal')+' '+en+sn,p:T('That can be a good deal, but quotes this low often leave out tear-off, new underlayment, flashing, permits or decking repairs, or come from an uninsured crew. Make sure the full scope is in writing, and compare it with a second quote.','Puede ser una buena oferta, pero las cotizaciones así de bajas muchas veces no incluyen quitar el techo viejo, la membrana nueva, los tapajuntas, el permiso o el cambio de madera podrida, o vienen de una cuadrilla sin seguro. Pida que todo el trabajo quede por escrito y compárela con una segunda cotización.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
+else if(price<=mid)res={k:'Fair',cls:'good',h:T('Looks fair','Parece justa')+' '+en+sn,p:T('Your quote sits in the low to middle part of the typical range for this roof. Before you sign, check that it itemizes tear-off, underlayment, flashing, ventilation, decking and warranty, so there are no surprise charges later.','Su cotización está en la parte baja o media del rango normal para este techo. Antes de firmar, revise que detalle por separado quitar el techo viejo, la membrana, los tapajuntas, la ventilación, la madera y la garantía, para que no haya cobros sorpresa después.'),cta:T('Get a second quote to be sure','Pida una segunda cotización para estar seguro')};
+else if(price<=hi)res={k:'Upper',cls:'mid',h:T('On the high side of normal','En la parte alta de lo normal')+' '+en+sn,p:T('Your quote is within the typical range but toward the top. That can be justified by premium shingles, a long workmanship warranty, a complicated roof or decking work. If it isn\'t itemized, ask why, and get a second quote for the same scope.','Su cotización está dentro del rango normal, pero cerca del tope. Eso se puede justificar por tejas de mejor calidad, una garantía de mano de obra larga, un techo complicado o cambio de madera. Si no viene detallada, pregunte por qué y pida una segunda cotización por el mismo trabajo.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
+else if(price<=hi*1.25)res={k:'High',cls:'low',h:T('Higher than typical','Más alta de lo normal')+' '+en+sn,p:T('Your quote is above the usual range for a roof this size and material. Ask the roofer to itemize it, and get at least one more written quote for the same scope before you sign. Prices also run high right after big storms.','Su cotización está por encima del rango normal para un techo de este tamaño y material. Pídale al techero que la detalle y consiga al menos otra cotización por escrito por el mismo trabajo antes de firmar. Los precios también suben justo después de las tormentas grandes.'),cta:T('Get a second quote before you sign','Pida otra cotización antes de firmar')};
+else res={k:'Very high',cls:'low',h:T('Much higher than typical','Mucho más alta de lo normal')+' '+en+sn,p:T('This is well above what roofs like yours usually cost. It may include work that isn\'t on other quotes, but don\'t sign until you\'ve seen a second written quote for the same scope.','Está muy por encima de lo que suele costar un techo como el suyo. Puede incluir trabajo que otras cotizaciones no tienen, pero no firme hasta ver una segunda cotización por escrito por el mismo trabajo.'),cta:T('Get a second quote before you sign','Pida otra cotización antes de firmar')};
 var sq=area/100,pos=Math.max(2,Math.min(98,Math.round((price-lo*0.8)/(hi*1.25-lo*0.8)*100)));
-var h='<div class="qz-res '+res.cls+'"><p class="qz-tag">Your result</p><h3>'+esc(res.h)+'</h3>'+
-'<p class="qz-big">'+money(price)+'</p><p class="qz-sub">is about <b>'+'$'+Math.round(price/sq).toLocaleString('en-US')+' per square</b> ($'+(price/area).toFixed(2)+' per sq ft) for about '+Math.round(area).toLocaleString('en-US')+' sq ft of roof.</p>'+
+var h='<div class="qz-res '+res.cls+'"><p class="qz-tag">'+T('Your result','Su resultado')+'</p><h3>'+esc(res.h)+'</h3>'+
+'<p class="qz-big">'+money(price)+'</p><p class="qz-sub">'+T('is about <b>','son unos <b>')+'$'+Math.round(price/sq).toLocaleString('en-US')+T(' per square</b> ($',' por square</b> ($')+(price/area).toFixed(2)+T(' per sq ft) for about ',' por pie cuadrado) para unos ')+Math.round(area).toLocaleString('en-US')+T(' sq ft of roof.',' pies cuadrados de techo.')+'</p>'+
 '<div class="qz-meter q-scale" aria-hidden="true"><span class="'+res.cls+'" style="width:'+pos+'%"></span></div>'+
-'<p class="qz-sub">Typical range here for this job: <b>'+money(lo)+' to '+money(hi)+'</b>.</p><p>'+esc(res.p)+'</p>'+
-'<a class="btn full qz-cta" href="#quote">'+esc(res.cta)+' (free) &rarr;</a>'+
-'<p class="qz-fine">A rule of thumb from national price data adjusted for your state, not an appraisal. Storm demand, access and decking repairs can move a fair price.</p></div>';
+'<p class="qz-sub">'+T('Typical range here for this job: <b>','Rango normal para este trabajo en su zona: <b>')+money(lo)+T(' to ',' a ')+money(hi)+'</b>.</p><p>'+esc(res.p)+'</p>'+
+'<a class="btn full qz-cta" href="#quote">'+esc(res.cta)+T(' (free) &rarr;',' (gratis) &rarr;')+'</a>'+
+'<p class="qz-fine">'+T('A rule of thumb from national price data adjusted for your state, not an appraisal. Storm demand, access and decking repairs can move a fair price.','Es una regla general basada en precios nacionales ajustados a su estado, no un avalúo. La demanda después de una tormenta, el acceso y el cambio de madera pueden mover un precio justo.')+'</p></div>';
 out.innerHTML=h;var rr=out.getBoundingClientRect();if(rr.top<0||rr.top>window.innerHeight*0.6)out.scrollIntoView({behavior:'smooth',block:'start'});
 ev(('qcheck:result '+res.k+' '+mat+' '+Math.round(sq)+'sq').slice(0,80));
 var note='Quote check: $'+Math.round(price/1000)+'k '+Math.round(sq)+'sq '+mat+' '+res.k;
-var full='Roof quote checker -> '+res.h+' | quote $'+Math.round(price)+' | '+Math.round(area)+' sq ft roof | '+mat+(over?' overlay':' tear-off')+(steep?' steep':'')+' | typical '+money(lo)+'-'+money(hi)+(z?' | ZIP '+z:'');
+var full=(ES?'[Spanish speaker] ':'')+'Roof quote checker -> '+res.h+' | quote $'+Math.round(price)+' | '+Math.round(area)+' sq ft roof | '+mat+(over?' overlay':' tear-off')+(steep?' steep':'')+' | typical '+money(lo)+'-'+money(hi)+(z?' | ZIP '+z:'');
 out.querySelector('.qz-cta').addEventListener('click',function(e){ev('qcheck:cta '+res.k);toQuote('replacement',note,full,e)})})}
 root.querySelector('[data-q-go]').addEventListener('click',go);
 root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'){e.preventDefault();go()}});
@@ -55,9 +57,10 @@ if(kind==='letter'){
 var lo2=root.querySelector('.l-out'),st2=false;
 root.addEventListener('focusin',function(){if(!st2){st2=true;ev('letter:start')}});
 function v(id){return ($(id).value||'').trim()}
-function make(){var cs=$('lc'),cause=cs.options[cs.selectedIndex].text.toLowerCase(),ck=cs.value,d=v('ld'),ds='[date of the storm]';
-if(d){var p=d.split('-');ds=new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}
-var seen=[].slice.call(root.querySelectorAll('input[name=ls]:checked')).map(function(x){return x.value.toLowerCase()});
+function fd(d,loc){var p=d.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(loc,{year:'numeric',month:'long',day:'numeric'})}
+function make(){var cs=$('lc'),op=cs.options[cs.selectedIndex],cause=(op.getAttribute('data-en')||op.text).toLowerCase(),causeEs=op.text.toLowerCase(),ck=cs.value,d=v('ld'),ds='[date of the storm]',dsE='[fecha de la tormenta]';
+if(d){ds=fd(d,'en-US');dsE=fd(d,'es-US')}
+var box=[].slice.call(root.querySelectorAll('input[name=ls]:checked')),seen=box.map(function(x){return x.value.toLowerCase()}),seenEs=box.map(function(x){return (x.getAttribute('data-es')||x.value).toLowerCase()});
 var nm=v('ln')||'[Your name]',ins=v('li')||'[Insurance company]',ad=v('la')||'[Property address]',pol=v('lp')||'[Policy number]',t=v('lt'),ph=v('lph'),em=v('le');
 var today=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
 var L=today+'\n\n'+ins+'\nClaims Department\n\nRE: Notice of roof damage claim\nPolicyholder: '+nm+'\nPolicy number: '+pol+'\nProperty address: '+ad+'\nDate of loss: '+ds+'\n\nTo whom it may concern,\n\n'+
@@ -66,18 +69,31 @@ var L=today+'\n\n'+ins+'\nClaims Department\n\nRE: Notice of roof damage claim\n
 (t?'To prevent further damage, I have made temporary repairs ('+t+'). I have kept the receipts and photos and will provide them with my claim.\n\n':'')+
 'Please open a claim under the policy above and assign an adjuster to inspect the roof. I would like to be present for the inspection and may have my roofing contractor attend as well. Please also send me a complete copy of my policy, including the declarations page, and confirm in writing the claim number, the adjuster\'s contact information and any deadlines I need to meet.\n\n'+
 'I have dated photos of the damage and will share them, along with a written estimate, as part of the claim.\n\n'+
+(ES?'My preferred language is Spanish. If possible, please assign a Spanish-speaking adjuster or provide an interpreter.\n\n':'')+
 'You can reach me'+(ph?' at '+ph:'')+(ph&&em?' or':'')+(em?' by email at '+em:'')+(ph||em?'.':' at [phone] or [email].')+'\n\nThank you,\n\n'+nm;
-var h='<div class="qz-res good"><p class="qz-tag">Your letter</p><label class="vh" for="ltx">Your claim letter</label><textarea id="ltx" class="ltx" rows="16">'+esc(L)+'</textarea>'+
-'<div class="row"><div><button type="button" class="btn full" data-copy>Copy letter</button></div><div><button type="button" class="btn full ghost" data-print>Print</button></div></div>'+
-'<h4>Before you send it</h4><p>Adjusters look for a roofer\'s dated photos and written estimate. A free inspection also tells you whether the damage is bigger than your deductible, before the claim goes on your record.</p>'+
-'<a class="btn full qz-cta" href="#quote">Get a free roof damage inspection &rarr;</a>'+
-'<p class="qz-fine">Send it by email or certified mail and keep a copy. General information, not legal advice.</p></div>';
+var LE='';if(ES){var nmE=v('ln')||'[Su nombre]',insE=v('li')||'[Compañía de seguros]',adE=v('la')||'[Dirección de la propiedad]',polE=v('lp')||'[Número de póliza]',todayE=new Date().toLocaleDateString('es-US',{year:'numeric',month:'long',day:'numeric'});
+LE=todayE+'\n\n'+insE+'\nDepartamento de reclamos\n\nAsunto: Aviso de reclamo por daños en el techo\nAsegurado: '+nmE+'\nNúmero de póliza: '+polE+'\nDirección de la propiedad: '+adE+'\nFecha del daño: '+dsE+'\n\nA quien corresponda:\n\n'+
+'Le escribo para reportar daños en el techo de mi propiedad en '+adE+'. Creo que los daños fueron causados por '+(ck==='other'?'un evento repentino de tormenta':causeEs)+' alrededor del '+dsE+'.'+
+(seenEs.length?' Desde entonces he notado lo siguiente: '+seenEs.join('; ')+'.':'')+'\n\n'+
+(t?'Para evitar más daños, hice reparaciones temporales ('+t+'). Guardé los recibos y las fotos y los entregaré con mi reclamo.\n\n':'')+
+'Por favor abran un reclamo bajo la póliza indicada y asignen un ajustador para inspeccionar el techo. Quisiera estar presente en la inspección y es posible que mi contratista de techos también asista. Por favor envíenme una copia completa de mi póliza, incluida la página de declaraciones, y confirmen por escrito el número de reclamo, los datos de contacto del ajustador y cualquier plazo que deba cumplir.\n\n'+
+'Tengo fotos fechadas de los daños y las compartiré, junto con un estimado por escrito, como parte del reclamo.\n\n'+
+'Mi idioma preferido es el español. Si es posible, por favor asignen un ajustador que hable español o un intérprete.\n\n'+
+'Pueden comunicarse conmigo'+(ph?' al '+ph:'')+(ph&&em?' o':'')+(em?' por correo electrónico a '+em:'')+(ph||em?'.':' al [teléfono] o [correo].')+'\n\nGracias,\n\n'+nmE}
+var h='<div class="qz-res good"><p class="qz-tag">'+T('Your letter','Su carta')+'</p>'+
+(ES?'<p class="qz-sub">La carta está en inglés porque casi todas las aseguradoras de EE. UU. tramitan los reclamos en inglés. La carta también pide un ajustador que hable español. Abajo puede leer lo que dice en español.</p>':'')+
+'<label class="vh" for="ltx">'+T('Your claim letter','Su carta de reclamo')+'</label><textarea id="ltx" class="ltx" rows="16">'+esc(L)+'</textarea>'+
+'<div class="row"><div><button type="button" class="btn full" data-copy>'+T('Copy letter','Copiar carta')+'</button></div><div><button type="button" class="btn full ghost" data-print>'+T('Print','Imprimir')+'</button></div></div>'+
+(ES?'<details class="les"><summary>Ver la carta en español</summary><label class="vh" for="ltxe">Su carta en español</label><textarea id="ltxe" class="ltx" rows="16">'+esc(LE)+'</textarea></details>':'')+
+'<h4>'+T('Before you send it','Antes de enviarla')+'</h4><p>'+T('Adjusters look for a roofer\'s dated photos and written estimate. A free inspection also tells you whether the damage is bigger than your deductible, before the claim goes on your record.','Los ajustadores buscan fotos fechadas y un estimado por escrito de un techero. Una inspección gratis también le dice si el daño es mayor que su deducible, antes de que el reclamo quede en su historial.')+'</p>'+
+'<a class="btn full qz-cta" href="#quote">'+T('Get a free roof damage inspection','Pida una inspección gratis de los daños')+' &rarr;</a>'+
+'<p class="qz-fine">'+T('Send it by email or certified mail and keep a copy. General information, not legal advice.','Envíela por correo electrónico o por correo certificado y guarde una copia. Información general, no es asesoría legal.')+'</p></div>';
 lo2.innerHTML=h;lo2.scrollIntoView({behavior:'smooth',block:'start'});ev('letter:made '+ck);
-lo2.querySelector('[data-copy]').onclick=function(){var ta=$('ltx'),b=this;ta.select();var ok=function(){b.textContent='Copied';ev('letter:copy')};
+lo2.querySelector('[data-copy]').onclick=function(){var ta=$('ltx'),b=this;ta.select();var ok=function(){b.textContent=T('Copied','Copiada');ev('letter:copy')};
 if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(ta.value).then(ok,function(){document.execCommand('copy');ok()});else{document.execCommand('copy');ok()}};
 lo2.querySelector('[data-print]').onclick=function(){var w=window.open('','_blank');if(!w)return;w.document.write('<pre style="font:15px/1.5 Georgia,serif;white-space:pre-wrap;max-width:680px;margin:40px auto">'+esc($('ltx').value)+'</pre>');w.document.close();w.focus();w.print();ev('letter:print')};
 var need=(ck==='other'||ck==='ice')?'repair':'storm';
-lo2.querySelector('.qz-cta').addEventListener('click',function(e){ev('letter:cta '+ck);toQuote(need,'Claim letter: '+ck+(d?' '+d:''),'Claim letter generator -> cause '+ck+(d?' on '+d:'')+(seen.length?' | noticed: '+seen.join('; '):'')+(t?' | temp repairs: '+t:''),e)})}
+lo2.querySelector('.qz-cta').addEventListener('click',function(e){ev('letter:cta '+ck);toQuote(need,(ES?'Carta de reclamo: ':'Claim letter: ')+ck+(d?' '+d:''),(ES?'[Spanish speaker] ':'')+'Claim letter generator -> cause '+ck+(d?' on '+d:'')+(seen.length?' | noticed: '+seen.join('; '):'')+(t?' | temp repairs: '+t:''),e)})}
 root.querySelector('[data-l-go]').addEventListener('click',make);
 }
 if(kind==='due'){

@@ -127,8 +127,8 @@ function r(x){return Math.round(x/100)*100}function m(x){return '$'+r(x).toLocal
 var out=c.querySelector('.calc-out'),last='';
 function go(ev){var sz=n('ksz'),st=n('kst')||1,pi=document.getElementById('kpi'),pf=parseFloat(pi.value),steep=pi.options[pi.selectedIndex].hasAttribute('data-steep');
 var mt=document.getElementById('kmt'),add=mt.value.split(',').map(parseFloat),ar=n('kar');
-var area=ar>0?ar:sz/st*1.1*pf;if(!(area>100)){out.hidden=false;out.querySelector('[data-lo]').textContent='Enter';out.querySelector('[data-hi]').textContent='your home size';return}
-area=Math.min(area,60000);var lo=area*(4+add[0])+(steep?1000:0),hi=area*(11+add[1])+(steep?3000:0);
+var area=ar>0?ar:sz/st*1.1*pf;if(!(area>100)){out.hidden=false;var es=document.documentElement.lang==='es',to=out.querySelector('[data-to]');if(to)to.hidden=true;out.querySelector('[data-lo]').textContent=es?'Escriba el tamaño':'Enter';out.querySelector('[data-hi]').textContent=es?'de su casa':'your home size';return}
+area=Math.min(area,60000);var to2=out.querySelector('[data-to]');if(to2)to2.hidden=false;var lo=area*(4+add[0])+(steep?1000:0),hi=area*(11+add[1])+(steep?3000:0);
 out.querySelector('[data-lo]').textContent=m(lo);out.querySelector('[data-hi]').textContent=m(hi);
 out.querySelector('[data-area]').textContent=Math.round(area).toLocaleString('en-US');out.querySelector('[data-sq]').textContent=Math.round(area/100);
 out.querySelector('[data-steepnote]').hidden=!steep;out.hidden=false;
