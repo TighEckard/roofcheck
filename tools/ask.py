@@ -1,7 +1,7 @@
 """/ask/ one-step help page (growth experiment 2026-12-17).
 
 Why: our only real lead conversations come from Facebook, and the full quote form is too heavy for someone mid-chat.
-Social replies link bedrockroof.com/ask/?src=fb-tanner (or fb-page, pinterest, quora). One screen, one submit:
+Social replies link bedrockroof.com/ask/?src=<channel> (e.g. fb-page, pinterest, quora). One screen, one submit:
 ZIP, phone or email, and what's going on. Saves as a normal lead (same Supabase signups row + FormSubmit email as the
 quote form, see assets/ask.js) with source "bedrock-<src>|<visitor>|/ask/" (src defaults to "ask").
 
