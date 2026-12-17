@@ -32,7 +32,9 @@ def main():
         for r in csv.DictReader(f):
             gsc[r["url"]] = int(r["impressions_90d"])
     facts = json.load(open(os.path.join(HERE, "cityfacts.json")))
-    researched = {f"/roofers/{slug(k.split('|')[0])}-{k.split('|')[1].lower()}/" for k in facts if "|" in k}
+    import glob
+    keys = [k for k in facts if "|" in k] + [json.load(open(f))["key"] for f in glob.glob(os.path.join(HERE, "cityfacts", "*.json"))]
+    researched = {f"/roofers/{slug(k.split('|')[0])}-{k.split('|')[1].lower()}/" for k in keys}
     audit = os.path.join(HERE, "reports", "thin-audit-2026-12-16.csv")
     with open(audit) as f:
         urls = [r["url"] for r in csv.DictReader(f)]
@@ -43,6 +45,16 @@ def main():
         if pop[u] >= KEEP_POP or gsc.get(u, 0) >= KEEP_IMPRESSIONS or u in researched:
             continue
         out.append(u)
+    # Research queue: pages Google still indexes first (most impressions first), then hidden pages
+    # (biggest towns first). Research runs take the next unresearched rows from the top.
+    rows = []
+    for u in urls:
+        if not (u.startswith("/roofers/") and u.count("/") == 3) or u not in pop or u in researched: continue
+        rows.append((0 if u not in out else 1, -gsc.get(u, 0), -pop[u], u))
+    rows.sort()
+    with open(os.path.join(HERE, "reports", "research-queue.csv"), "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["url", "google", "impressions_90d", "population"])
+        for hidden, imp, p, u in rows: w.writerow([u, "hidden" if hidden else "indexed", -imp, -p])
     out.sort()
     with open(os.path.join(HERE, "noindex.json"), "w") as f:
         json.dump({"_about": "City pages hidden from Google only (googlebot noindex,follow) during the Dec 2026 recovery. Made by tools/indexing_plan.py.",

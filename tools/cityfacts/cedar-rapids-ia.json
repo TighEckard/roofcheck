@@ -1,0 +1,27 @@
+{
+ "key": "Cedar Rapids|IA",
+ "office": "City of Cedar Rapids Building Services",
+ "src": "https://www.cedar-rapids.org/local_government/departments_a_-_f/building_services/faqs.php",
+ "src_name": "City of Cedar Rapids, Building Services FAQs",
+ "facts": [
+  "A permit is required for roofing.",
+  "No more than two layers of shingles are allowed on a roof. If two layers are already there, both must be torn off before a new roof goes on.",
+  "Contractors must be licensed to pull a permit and work in Cedar Rapids; an Iowa-licensed contractor can pull the permit as the owner's agent.",
+  "A final inspection is required. Work done without a permit is charged a doubled fee of at least $250."
+ ],
+ "faq": "Yes. Cedar Rapids requires a permit for roofing, allows at most two layers of shingles, and requires a final inspection.",
+ "notes": [
+  {
+   "h": "The 2020 derecho still shapes Cedar Rapids roofs",
+   "p": "On August 10, 2020, a derecho crossed Cedar Rapids with straight-line winds the city puts at up to 140 mph, lasting more than 45 minutes. Up to 100,000 trees, over 65% of the city's canopy, were damaged or destroyed, and crews spent weeks tarping roofs. If your roof was replaced in the months after the storm, when roofers from all over were working fast, it is worth having the flashing and nailing checked even though it is young. With far fewer mature trees, many roofs now also get more sun and wind than they used to.",
+   "src": "https://cedar-rapids.org/derecho/",
+   "src_name": "City of Cedar Rapids, the 2020 derecho"
+  },
+  {
+   "h": "What the weather service measured",
+   "p": "The National Weather Service in the Quad Cities found damage consistent with 130 to 140 mph winds at homes, apartment complexes and businesses in southwest Cedar Rapids. The Cedar Rapids weather station recorded a 68 mph gust at 12:30 PM, and a trained spotter measured 73 mph minutes later. Wind ratings on shingles (often 110 to 130 mph with the right nailing pattern) matter here, so ask any roofer which rating and nailing pattern they are quoting.",
+   "src": "https://www.weather.gov/dvn/summary_081020",
+   "src_name": "NWS Quad Cities, August 10, 2020 derecho summary"
+  }
+ ]
+}
