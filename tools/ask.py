@@ -1,0 +1,75 @@
+"""/ask/ one-step help page (growth experiment 2026-12-17).
+
+Why: our only real lead conversations come from Facebook, and the full quote form is too heavy for someone mid-chat.
+Social replies link bedrockroof.com/ask/?src=<channel> (e.g. fb-page, pinterest, quora). One screen, one submit:
+ZIP, phone or email, and what's going on. Saves as a normal lead (same Supabase signups row + FormSubmit email as the
+quote form, see assets/ask.js) with source "bedrock-<src>|<visitor>|/ask/" (src defaults to "ask").
+
+Landing page only: noindex, not in the sitemap, no nav links above the form. Clarity events: ask_view, ask_started,
+ask_invalid, ask_submit_attempt, ask_submitted, ask_failed (plus quote_submitted on success), tag ask_src.
+"""
+import hashlib, os
+
+PATH = "/ask/"
+
+NEEDS = [("leak", "repair", "A leak"), ("storm", "storm", "Storm or hail damage"), ("shingles", "repair", "Missing or loose shingles"),
+         ("old", "replacement", "Old roof, may need a new one"), ("commercial", "COMMERCIAL", "A business or commercial roof"),
+         ("other", "inspection", "Something else")]
+
+CSS = """body{background:#f3f5f8}.ask{max-width:520px;margin:0 auto;padding:18px 14px 40px}
+.ask .top1{display:flex;align-items:center;gap:8px;margin:0 0 14px}.ask .top1 span{font-weight:800;font-size:18px;color:#12294a}.ask .top1 b{color:#c98a12}
+.ask h1{font-size:26px;line-height:1.2;margin:0 0 6px}.ask .sub{margin:0 0 16px;color:#4a5566;font-size:16px}
+.ask form{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:18px 16px}
+.ask label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}.ask label:first-child{margin-top:0}.ask .opt{font-weight:400;color:#5f6a7a}
+.ask input[type=text],.ask input[type=tel],.ask input[type=email],.ask textarea{width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;border:1px solid #cfd6e0;border-radius:9px;background:#fff;color:#0c1c33}
+.ask textarea{min-height:96px;resize:vertical}.ask input:focus,.ask textarea:focus{outline:0;border-color:#1c3a66;box-shadow:0 0 0 3px rgba(28,58,102,.15)}
+.ask .chips{display:flex;flex-wrap:wrap;gap:8px}.ask .chips label{margin:0;font-weight:600;font-size:14px}
+.ask .chips input{position:absolute;opacity:0;pointer-events:none}.ask .chips span{display:inline-block;padding:9px 12px;border:1px solid #cfd6e0;border-radius:99px;background:#fff;cursor:pointer}
+.ask .chips input:checked+span{border-color:#1c3a66;background:#eef3fa;color:#12294a;box-shadow:inset 0 0 0 1px #1c3a66}.ask .chips input:focus-visible+span{outline:2px solid #1c3a66;outline-offset:2px}
+.ask .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ask .or{font-size:13px;color:#5f6a7a;margin:6px 0 0}
+.ask .btn{width:100%;margin-top:18px;padding:16px;font-size:17px}.ask .okbox{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:26px 18px;text-align:center}
+.ask .trust{list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:#4a5566}.ask .trust li{margin:6px 0}.ask .trust li:before{content:"\\2713  ";color:#1f7a4d;font-weight:800}
+.ask .foot2{margin-top:22px;font-size:12.5px;color:#5f6a7a;text-align:center}.ask .foot2 a{color:#5f6a7a}"""
+
+
+def body(b):
+    chips = "".join(f'<label><input type="radio" name="k" value="{k}" data-need="{n}"><span>{t}</span></label>' for k, n, t in NEEDS)
+    return f"""<div class="ask"><div class="top1">{b.LOGO}<span>Bedrock<b>Roof</b></span></div>
+<h1>Tell us what's wrong with your roof</h1>
+<p class="sub">One short form. We'll pass it to one independent local roofer who can look at it, free. No account, no flood of calls.</p>
+<form id="askf" novalidate data-tool="ask" data-clarity-mask="true">
+<label>What's going on? <span class="opt">(tap one)</span></label><div class="chips" role="radiogroup">{chips}</div>
+<label for="ak_m">Tell us a little more <span class="opt">(optional)</span></label>
+<textarea id="ak_m" name="m" maxlength="600" placeholder="e.g. Water stain on the bedroom ceiling after last week's storm"></textarea>
+<label for="ak_z">ZIP code</label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201">
+<label for="ak_p">Mobile number <span class="opt">or email below</span></label><input type="tel" id="ak_p" name="p" autocomplete="tel" placeholder="(555) 555-0123">
+<label for="ak_e">Email <span class="opt">(if you'd rather not give a number)</span></label><input type="email" id="ak_e" name="e" autocomplete="email" placeholder="you@example.com">
+<label for="ak_n">First name <span class="opt">(optional)</span></label><input type="text" id="ak_n" name="n" autocomplete="given-name" maxlength="40">
+<p class="err" role="alert" hidden></p>
+<button class="btn" type="submit">Send to a local roofer</button>
+<p class="fine">Free, no obligation. By sending, you agree that one local roofer may call, text or email you about this request. See our <a href="/privacy/">privacy policy</a>.</p>
+</form>
+<div class="okbox" hidden><h2>Got it, thank you!</h2><p>We're passing your request to a local roofer now. Expect a call or text from them soon (usually within one business day). If water is coming in, put a bucket under the drip and move valuables away from it.</p><p><a href="/emergency-roof-tarp/">How to tarp a roof until the roofer arrives</a></p></div>
+<ul class="trust"><li>Free for homeowners and businesses</li><li>One local roofer, not a lead auction</li><li>Anywhere in the U.S.</li></ul>
+<p class="foot2"><a href="/">bedrockroof.com</a> &middot; <a href="/how-it-works/">How it works</a> &middot; <a href="/privacy/">Privacy</a></p></div>"""
+
+
+def ask_page(b):
+    js_v = hashlib.md5(open(os.path.join(b.ROOT, "assets", "ask.js"), "rb").read()).hexdigest()[:8]
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tell us what's wrong with your roof | Bedrock Roof</title>
+<meta name="description" content="Describe your roof problem and get a call from one independent local roofer. Free, no obligation.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{b.SITE}/get-quotes/">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v={b.CSS_V}"><style>{CSS}</style><script>document.documentElement.className+=" js"</script>{b.GA_TAG}
+</head><body><main>{body(b)}</main>
+<script src="/assets/site.js?v={b.JS_V}" defer></script><script src="/assets/ask.js?v={js_v}" defer></script></body></html>
+"""
+
+
+def write_extra(b, root):
+    d = os.path.join(root, PATH.strip("/"))
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(b.rebase(ask_page(b)))
