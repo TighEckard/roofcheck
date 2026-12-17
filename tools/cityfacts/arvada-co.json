@@ -1,0 +1,29 @@
+{
+ "key": "Arvada|CO",
+ "office": "City of Arvada Building Permits",
+ "src": "https://www.arvadaco.gov/417/Reroofing-permit",
+ "src_name": "City of Arvada, Reroofing permit",
+ "facts": [
+  "A reroofing permit is required for both residential and commercial properties in Arvada.",
+  "Small repairs that count as routine maintenance need no permit: replacing up to 25 percent of the roofing material, not to exceed 100 square feet (one roofing square), with a maximum of 100 square feet per year.",
+  "If damage is limited to one face of the roof, only that portion may be replaced when the manufacturer's installation instructions allow it and all code requirements are met.",
+  "Permits are applied for online through the city's eTRAKiT permit site using the Roofing permit type; fees include the permit fee plus use tax, and processing takes one day outside wildfire zones and no more than four days for applications needing extra review.",
+  "Properties in Class 1 or Class 2 of the city's wildfire map must meet new material and defensible-space requirements for roofing permits submitted after July 1, 2026, and may need plan review.",
+  "Every reroof needs a mid-roof and a final inspection; the owner or contractor must provide a properly rated ladder extending at least 3 feet above the roof edge, set at least 3 feet from any roof corner."
+ ],
+ "faq": "Yes: the City of Arvada requires a reroofing permit for any roof replacement beyond routine repairs of up to 25 percent of the roof (no more than 100 square feet a year), and every reroof gets a mid-roof and a final inspection.",
+ "notes": [
+  {
+   "h": "The May 8, 2017 hailstorm",
+   "p": "On the afternoon of May 8, 2017, a supercell formed in the foothills west of Denver and moved across the western suburbs, and the National Weather Service office in Boulder listed Arvada among the communities hit alongside Lakewood and Wheat Ridge. Hail was reported in Arvada at 3:00 PM, while nearby Wheat Ridge measured 1.75-inch stones a few minutes later, and the weather service noted reports of 2 to 2.75-inch hail between Wheat Ridge and Golden, where radar underestimated the size. The swath of golf-ball or larger hail stretched 9 miles wide from north to south. The storm became Colorado's most expensive insured catastrophe at around $2.3 billion, with an estimated 50,000 homeowner insurance claims and more than 150,000 auto claims. For Arvada homeowners, that storm is a reminder that a single afternoon can total roofs across whole neighborhoods, and that it pays to photograph your roof's condition before hail season each spring.",
+   "src": "https://www.weather.gov/bou/May8_2017_Hailstorm",
+   "src_name": "National Weather Service Boulder, May 8, 2017 Hailstorm"
+  },
+  {
+   "h": "Arvada's impact, wind and underlayment rules",
+   "p": "Arvada's 2026 roofing customer guide spells out several requirements that go beyond a basic shingle job. Under the city's own code amendments (Sec. 18-191), roofing in Arvada must be Class 4 impact-resistant. Design wind speed depends on location: 136 mph (ultimate) east of Highway 93 and 150 mph west of it, closer to the foothills. Ice barrier, often called ice and water shield, is required under the updated code, and roofs pitched between 2:12 and 4:12 need a double layer of underlayment. In wildfire zones, open valleys need at least a 36-inch-wide cap sheet underlayment meeting ASTM D3909. A new covering may go over an old one only where the 2024 International Residential Code allows it. Mid-roof inspections are required on all properties once about 25 percent of the final cover is on, so plan the job so the inspector can see the underlayment and flashing details before they are buried.",
+   "src": "https://www.arvadaco.gov/DocumentCenter/View/8178/Roofing-and-Reroofing-Customer-Guide-2026",
+   "src_name": "City of Arvada, Roofing and Reroofing Customer Guide 2026"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "key": "Arcadia|CA",
+ "office": "City of Arcadia Building Services",
+ "src": "https://www.arcadiaca.gov/government/development_services/building_services/faqs.php",
+ "src_name": "City of Arcadia, Building Services Frequently Asked Questions",
+ "facts": [
+  "Arcadia requires building permits for the construction or renovation of most buildings and structures; the exemptions the city lists, such as painting, replacing light fixtures and repairing plumbing leaks, do not include roofing.",
+  "Under state law a permit must be taken out by a licensed contractor or the property owner; contractors also need a City of Arcadia business license, a workers' compensation certificate naming the city and proof of a current state contractor's license.",
+  "Work must be inspected before one phase of construction is covered by the next, and the final inspection is scheduled with the Building Division; next-day inspection requests are due by 4:30 p.m. the day before.",
+  "Fees can include a plan check fee and a building permit fee and depend on the scope of work.",
+  "A permit is valid for one year from issuance and expires if work stops for more than 180 days."
+ ],
+ "faq": "Almost certainly yes: the City of Arcadia requires permits for most construction and renovation work and roofing is not on its list of exempt jobs, so have a licensed contractor (or you, as owner) pull a permit and call Building Services at (626) 574-5416 to confirm the details.",
+ "notes": [
+  {
+   "h": "Class A roofs in Arcadia's foothill fire zone",
+   "p": "The northern part of Arcadia sits in the city's Wildland-Urban Interface fire area, which the city's building handout describes as running from the western city limit north of Sierra Madre Boulevard east to Santa Anita Avenue, plus the east side of Santa Anita Avenue north of Sycamore Avenue, the 1200 block of Valencia Way and all of Hillcrest Boulevard. In that area roofs must carry at least a Class A fire rating or be noncombustible, and wood shakes or shingles, treated or not, are not allowed. The Class A rule kicks in for a reroof when the roof work done over the previous 12 months adds up to 25 percent or more of the original roof area. Gutters need a way to keep leaves from collecting, and vents need noncombustible mesh with openings no larger than 1/8 inch. The handout dates from 2011, so confirm current rules with the city before you choose materials.",
+   "src": "https://www.arcadiaca.gov/Document Center/Government/Development Services/Building Services/Applications and Forms/Building and Construction/Construction Requirements in Wildland-Urban Interface Fire Area.pdf",
+   "src_name": "City of Arcadia, Construction Requirements in Wildland-Urban Interface Fire Area"
+  },
+  {
+   "h": "The January 2025 windstorm and Eaton Fire",
+   "p": "On January 7, 2025, winds of up to 100 mph swept across Los Angeles County, and by that night the Eaton Fire was moving quickly toward Arcadia, according to the city's February 2025 community newsletter. Arcadia opened its Emergency Operations Center, issued an evacuation order and sent 31 of its own fire personnel to the Eaton Fire and local recovery. The city reported that no homes in Arcadia were damaged by the fire, but the windstorm left widespread damage: uprooted trees, debris-covered streets, broken sidewalks and dead traffic signals at intersections such as Huntington Drive and Colorado Boulevard, with cleanup expected to take weeks. The city also warned that homes near the hillside face a risk of debris flow in major storms over the following two years. For Arcadia homeowners, wind events like this one are a good reason to check for lifted or missing roofing and for branch damage before the rainy season.",
+   "src": "https://www.arcadiaca.gov/Document Center/Government/City Managers Office/CommunityNews/February2025.pdf",
+   "src_name": "City of Arcadia, Community News, February 2025"
+  },
+  {
+   "h": "The November 30, 2011 windstorm",
+   "p": "A severe windstorm struck Arcadia from late on November 30, 2011, into the early morning of December 1. At the Los Angeles County Arboretum and Botanic Garden in Arcadia, hurricane-force winds shredded trees, shrubs and perennials; the garden lost 235 trees, and more than 700 others needed hazard pruning. Roads, paths and sidewalks through the grounds were nearly impassable afterward, although no Arboretum buildings were damaged. Winds strong enough to topple that many mature trees in one night can also tear roofing loose and drop heavy limbs onto houses, and many Arcadia neighborhoods are lined with large, old trees. If tall trees overhang your roof, keeping them trimmed back and having the roof checked after any strong wind event can head off leaks once the winter rains arrive, when a small lifted section is easiest and cheapest to fix.",
+   "src": "https://arboretum.org/ten-years-after-the-windstorm/",
+   "src_name": "Los Angeles County Arboretum and Botanic Garden, Ten Years After the Windstorm"
+  }
+ ]
+}

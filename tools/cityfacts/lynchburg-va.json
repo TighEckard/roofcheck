@@ -1,0 +1,25 @@
+{
+ "key": "Lynchburg|VA",
+ "office": "City of Lynchburg Inspections, Permitting Center",
+ "src": "https://www.lynchburgva.gov/264/What-Requires-a-Building-Permit",
+ "src_name": "City of Lynchburg, What Requires a Building Permit",
+ "facts": [
+  "The city's building permit list names re-roofing as requiring a building permit for commercial buildings only.",
+  "Permits are handled by Inspections at the Permitting Center, 900 Church Street, 1st Floor, Lynchburg, VA 24504, phone 434-455-3910."
+ ],
+ "faq": "The City of Lynchburg's building permit list names re-roofing as needing a permit only for commercial buildings, so homeowners should confirm with Inspections at 434-455-3910 before work starts, especially in a local historic district where roof changes go through design review.",
+ "notes": [
+  {
+   "h": "Roofs in Lynchburg's historic districts",
+   "p": "Lynchburg has six neighborhoods that are both on the National Register and locally designated: Daniel's Hill, Garland Hill, Federal Hill, Diamond Hill, Court House Hill and Rivermont. The city's residential design review guidelines treat replacing roof materials to match what is already there as a minor change that staff can approve administratively, and re-roofing with the same materials counts as routine maintenance. The houses span Federal styles from about 1780 through Craftsman bungalows built up to about 1930, and Queen Anne homes in these districts often have slate or standing seam metal roofs. The guidelines ask owners to repair and keep historic slate, standing seam metal and clay tile, and to replace standing seam metal with panels matching the original seam spacing and crimping. Slate can be patched with salvaged slate from rear slopes, and faux slate may be considered if full removal is needed, but asphalt or fiberglass imitation slate is not acceptable in Lynchburg's historic districts.",
+   "src": "https://www.lynchburgva.gov/DocumentCenter/View/344/Residential-Design-Review-Guidelines-PDF",
+   "src_name": "City of Lynchburg, Residential Design Review Guidelines"
+  },
+  {
+   "h": "The December 9, 2018 snowstorm",
+   "p": "Heavy, wet snow is a real roof load in Lynchburg. A winter storm that ran from late December 8 into early December 10, 2018, dropped most of its snow on Sunday, December 9, according to the National Weather Service office in Blacksburg. A report from 1 mile west-southwest of Lynchburg measured 11.7 inches by 8 AM on December 10, while observers near Forest in Bedford County recorded 11.0 and 12.4 inches. The weather service noted that the snow was heavy enough in some places to cause power outages and made travel extremely hazardous, with brief sleet and light freezing rain at the end of the storm farther south. For Lynchburg homeowners, a storm like this is a good time to watch for ice dams along gutters, sagging on low-slope porch roofs and limbs bending toward the house, and to have any leaks that show up during the melt checked once the roof is clear.",
+   "src": "https://weather.gov/rnk/2018_12_9_10_Winter",
+   "src_name": "National Weather Service Blacksburg, December 9-10, 2018 Winter Storm"
+  }
+ ]
+}

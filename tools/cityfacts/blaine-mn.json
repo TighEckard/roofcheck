@@ -1,0 +1,28 @@
+{
+ "key": "Blaine|MN",
+ "office": "City of Blaine Building Inspections",
+ "src": "https://www.blainemn.gov/538/RoofingSidingStucco",
+ "src_name": "City of Blaine, Roofing/Siding/Stucco permits",
+ "facts": [
+  "A building permit is required for roofing projects in Blaine, as it is for siding, stucco and adhered veneer work.",
+  "Roofing permits are applied for online through the city's iMS system, and review can take up to 15 business days; the city then emails the cost and payment instructions, and work and inspections can be scheduled after payment.",
+  "If a homeowner hires a contractor, the contractor must pull the permit and needs an iMS PRO account; homeowners doing their own work need only an iMS user account.",
+  "Roofing inspections include a photo inspection of the ice and water barrier followed by a final inspection.",
+  "Inspections should be scheduled three to four business days ahead through the iMS dashboard or by calling 763-785-6170, option 1, with the permit number, address, inspection type and contractor name."
+ ],
+ "faq": "Yes: the City of Blaine requires a building permit for roofing, applied for online through its iMS system, and the job gets a photo inspection of the ice and water barrier plus a final inspection.",
+ "notes": [
+  {
+   "h": "The June 29, 2015 hailstorm",
+   "p": "On the evening of June 29, 2015, thunderstorms crossing the north metro dropped hail on Blaine for most of an hour, according to the reports compiled by the Minnesota State Climatology Office. The first Blaine report came at 6:57 PM, when a trained spotter near County Road 14 and Radisson Boulevard measured 1.25-inch stones. More reports followed at 7:04 PM (1.25 inches), 7:06 PM (0.75 inch near 109th and Radisson Road) and 7:10 PM, when a spotter in southern Blaine logged 1-inch hail that kept falling for 15 minutes. At 7:41 PM another spotter near Highway 65 and 117th Avenue reported 1.25-inch hail and damage to vehicles in a store parking lot. Hail around an inch and larger is the size that can bruise or crack asphalt shingles, so a Blaine roof that went through a storm like this deserves a close look, especially on the slopes that faced the storm.",
+   "src": "https://www.dnr.state.mn.us/climate/journal/150629_hail.html",
+   "src_name": "Minnesota DNR State Climatology Office, Metro Area Hail Reports: June 29, 2015"
+  },
+  {
+   "h": "Wind and big hail on August 5, 2019",
+   "p": "Severe storms rolled across the Twin Cities on Monday, August 5, 2019, and the National Weather Service office in Chanhassen documented wind gusts up to 58 mph and tree damage in Blaine. The same storm had produced large hail in the northwest metro before tracking northeast, and the weather service recorded hail 2 to 3 inches across from Maple Grove to Forest Lake, a band that passes Blaine. Elsewhere that day stones reached tennis-ball size in Watertown and up to 4 inches near Delano, where hail damaged cars. For Blaine homeowners, a day like this is a reminder that wind and hail often arrive together: gusts near 60 mph can lift and crease shingle tabs and drop branches on the roof, while hail can strip granules. After a storm, check for missing shingles, dents in vents and gutters, and granules collecting at downspouts before small damage turns into a leak.",
+   "src": "https://weather.gov/mpx/05August2019_SevereWeather",
+   "src_name": "National Weather Service Twin Cities, August 5, 2019 Severe Weather"
+  }
+ ]
+}

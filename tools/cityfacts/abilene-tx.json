@@ -1,0 +1,33 @@
+{
+ "key": "Abilene|TX",
+ "office": "City of Abilene Building Inspections (Planning & Development Services)",
+ "src": "https://abilenetx.gov/faq.aspx?TID=54",
+ "src_name": "City of Abilene, Building Inspections FAQs",
+ "facts": [
+  "A building permit is required when replacing more than 5 squares of roofing (one square is 100 square feet, about three bundles of shingles).",
+  "Work started without a permit gets a Stop Work Order and an investigation fee equal to the required permit fee; a second violation within 12 months carries a fee ten times the permit fee, plus a Stop Work Order Release Fee.",
+  "Roofing contractors must hold a City of Abilene credential, which requires a bond form with proof of at least a $75,000 bond, a driver's license copy and a credential request on MyGov.",
+  "Homeowners can check whether a contractor is registered on the MyGov website or by calling 325-676-6273; permits and inspection scheduling go through Planning & Development Services at 555 Walnut Street, 325-676-6232."
+ ],
+ "faq": "Yes, if you are replacing more than 5 squares (500 square feet) of roofing: the City of Abilene requires a building permit for larger reroofs, and the roofer must hold a city contractor credential backed by a $75,000 bond.",
+ "notes": [
+  {
+   "h": "The Easter Sunday 2011 hailstorm",
+   "p": "On Easter Sunday, April 24, 2011, a hail-producing thunderstorm crossed Abilene just after 4:30 PM CDT, according to the National Weather Service office in San Angelo. The heaviest hail fell across southern Abilene, from near the Mall of Abilene to the airport, with stones up to softball size and photos of baseball and tennis ball size hail. Streets hit included Industrial Road, Hollis Drive near South 27th, Plover Lane, Pheasant Drive, Lone Star Drive, San Miguel Drive and Chimney Rock Road, and the storm also reached Dyess Air Force Base. The weather service reported countless broken windows, dented vehicles and dented roofs, and 60 to 80 vehicles at the mall had their windows shattered. Solar panels were broken as well, though no injuries were reported. A storm like this is why many south Abilene homeowners file roof claims after spring storms and why impact-rated shingles are worth asking about when you reroof.",
+   "src": "https://www.weather.gov/sjt/severewx_042411",
+   "src_name": "National Weather Service San Angelo, April 24, 2011 Severe Weather"
+  },
+  {
+   "h": "Damaging winds on June 8, 2025",
+   "p": "Hail is not the only threat to Abilene roofs. In its review of 2025 weather highlights, the National Weather Service office in San Angelo lists June 8, 2025, when winds of 90 mph struck northern Abilene. The storm did considerable damage to the KTXS Channel 12 station, caused widespread tree damage, destroyed a drive-in movie screen, heavily damaged a home's roof and partially collapsed a brick wall at the Hardin-Simmons University football stadium. Earlier that spring, on April 3, 2025, winds estimated at 85 mph hit about 3 miles southeast of Lawn in southern Taylor County, tearing the door and roof off a large metal barn and flipping an air conditioner compressor off its pad. After a wind event, check for lifted or missing shingles, loose ridge caps and damaged flashing, and remember that the city requires a permit once a repair goes past 5 squares.",
+   "src": "https://www.weather.gov/media/sjt/pdf/Year2025Highlights.pdf",
+   "src_name": "National Weather Service San Angelo, 2025 Weather Highlights"
+  },
+  {
+   "h": "Abilene's local changes to the residential code",
+   "p": "Abilene builds under the 2021 International Residential Code with a set of local amendments that touch roofing directly. The city added an exemption to the permit section so that re-roofing 5 squares or less does not need a permit, written to make common roof repairs easier. For heavier roof coverings, the amendments require both wood shingles and wood shakes in Abilene to be installed over solid wood sheathing rather than spaced boards. The city also struck the 3/8-inch option from the roof and subfloor sheathing table, so thinner panels are not allowed, and rafters spaced up to 24 inches on center must be fastened to the walls following the code's fastening table to resist uplift. If you want a wood shingle or shake roof on an older home that still has spaced board decking, plan for new solid sheathing as part of the job.",
+   "src": "https://abilenetx.gov/DocumentCenter/View/3229/2021-International-Residential-Building-Code-PDF",
+   "src_name": "City of Abilene, Amendments to the 2021 International Residential Code"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Spokane|WA",
+ "office": "City of Spokane Building Department",
+ "src": "https://static.spokanecity.org/documents/business/resources/guidesheets/construction/roofing-permit-guidelines.pdf",
+ "src_name": "City of Spokane, Roofing Permit Guidelines",
+ "facts": [
+  "A roof may have no more than two layers once the new roof is finished; if there are already two or more layers, all of them must be torn off before a new layer goes on.",
+  "At least two inspections are required: for a simple recover over one existing roof the first comes before any work starts, and for a tear-off it comes after the ice shield is installed but before new shingles go on, followed by a final inspection.",
+  "The applicant must request inspections and keep the work accessible until it is approved; otherwise a $75 re-inspection fee can be charged and roof sections may have to be removed at the applicant's expense.",
+  "The ice barrier must be at least two layers of underlayment cemented together or a self-adhering polymer modified bitumen sheet, running from the eave edge to at least 24 inches inside the exterior wall line.",
+  "Inspectors check deck condition, the two-layer limit, ice shield, attic ventilation, and require an engineering report for membrane roofs applied over an existing roof.",
+  "Roofing without a permit can bring penalties ranging from a double permit fee to a $257 civil infraction; work must be done by a licensed and bonded contractor if not by the property owner."
+ ],
+ "faq": "Yes: the City of Spokane issues roofing permits, working without one can cost a double permit fee or a $257 civil infraction, and every reroof needs at least two inspections, including a final.",
+ "notes": [
+  {
+   "h": "The November 17, 2015 windstorm",
+   "p": "The National Weather Service office in Spokane calls the windstorm of November 17, 2015 a historic event that stands out for eastern Washington and north Idaho. The office's storm page lists a maximum gust of 71 mph at Geiger, and it notes that manually recorded gusts later that evening likely understated the wind. About 238,000 customers lost power, the typical customer was out for three to five days, and 83 percent of customers in the hardest-hit part of Spokane went five days without electricity. Spokane Public Schools canceled classes for five days, and the day after the storm 36 of the district's 54 schools had no power, no phone service, or neither. Falling trees were the big story: roughly 28 trees were downed or badly damaged in Riverfront Park and 30 were lost in Comstock Park. For Spokane homeowners with large trees over the house, a storm like this is a reminder to check limbs above the roof before winter.",
+   "src": "https://www.weather.gov/otx/historicnov2015windstorm",
+   "src_name": "National Weather Service Spokane, The Historic Wind Storm of November 17, 2015"
+  },
+  {
+   "h": "Spokane's strongest recorded wind gusts",
+   "p": "The National Weather Service keeps a list of the strongest gusts measured at Spokane Airport since 1984, and it shows that damaging wind comes in every season here. The top reading is 77 mph on June 21, 2005, in early summer. Two events tie for second at 71 mph: the November 17, 2015 windstorm and January 13, 2021. Next come 67 mph on July 23, 2014, 66 mph on March 15, 2009, and 63 mph on December 12, 1995. Gusts of 62 mph were logged on April 17, 1987 and October 16, 1991, followed by 59 mph on May 3, 2010 and 58 mph on February 28, 2011. Gusts in that range can lift shingle tabs and peel back edges, especially on older roofs where the sealant strips have weakened. After any big Spokane wind event, it is worth walking around the house to look for missing shingles, lifted ridge caps, or loose flashing before the next rain or snow.",
+   "src": "https://www.weather.gov/otx/Spokane_Wind_Records",
+   "src_name": "National Weather Service Spokane, Spokane Wind Records"
+  },
+  {
+   "h": "Home repair help for Spokane owners",
+   "p": "The City of Spokane points owner-occupants with lower incomes to repair programs it supports with a local nonprofit partner. The Single Family Rehabilitation program offers loans of $10,000 to $50,000, with some grant money available, and roof repair is listed among its typical projects. Households must own and live in the home and earn less than 80 percent of the area median income. The nonprofit manages the projects while the city's Community, Housing and Human Services Department services the loans. A separate Essential Home Repair program provides grants of up to $6,000, or direct repairs, for urgent health and safety hazards such as no heat, no water or plumbing failures, under the same income limit. The city also runs a Utility Pipe Rehabilitation Program with low-interest loans for water and sewer line work, repaid through the monthly utility bill. A Spokane homeowner facing an aging roof on a tight budget can start with the rehabilitation loan program.",
+   "src": "https://my.spokanecity.org/news/releases/2024/11/25/home-repair-assistance-programs-available-as-winter-weather-approaches/",
+   "src_name": "City of Spokane, Home repair assistance programs available as winter weather approaches"
+  }
+ ]
+}

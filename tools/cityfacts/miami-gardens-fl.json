@@ -1,0 +1,34 @@
+{
+ "key": "Miami Gardens|FL",
+ "office": "City of Miami Gardens Development Services, Building Division",
+ "src": "https://miamigardens-fl.gov/DocumentCenter/View/133/Roofing-Permit-Fee-Sheet-updated-2020-PDF",
+ "src_name": "City of Miami Gardens, Roofing Permit Fee Sheet (revised 12/03/2020)",
+ "facts": [
+  "Roofing permits cover new roofs, re-roofs, repairs and recovers; the minimum permit fee is $138.25.",
+  "Fees are $0.14 per square foot of roof coverage for low-slope (flat) and shingle roofs and $0.17 per square foot for tile and metal roofs.",
+  "A Miami-Dade Notice of Acceptance (product approval) must be provided with the application and posted at the jobsite.",
+  "Shingle roofs need a minimum 2:12 pitch, No. 30 ASTM D-226 underlayment, six nails per shingle and Miami-Dade approved shingles; inspections are tin cap, shingle in progress and final.",
+  "Tile roofs add a mop-in-progress inspection, mortar-set tile adds a sheathing inspection and requires a pull test before final, and metal roofs follow Chapter 34 of the Florida Building Code."
+ ],
+ "faq": "Yes: the City of Miami Gardens requires a roofing permit for re-roofs, repairs and recovers, with a minimum fee of $138.25, a Miami-Dade product approval posted on site, and in-progress and final inspections.",
+ "notes": [
+  {
+   "h": "Hurricane Irma's winds in September 2017",
+   "p": "Hurricane Irma made landfall in the Florida Keys at Cudjoe Key at 9:10 AM on September 10, 2017, and again at Marco Island that afternoon, and its outer bands raked Miami-Dade County all day. The National Weather Service office in Miami recorded a gust of 85 mph at the Opa-locka airport weather station, just next to Miami Gardens, at 10:39 AM, with sustained winds there reaching 64 mph. Elsewhere in the county gusts hit 96 mph in Doral and 72 mph at Miami International Airport. Rain totals were mostly 6 to 10 inches. In Miami-Dade, 1,585 structures were damaged, about 1,000 of them significantly, though no homes were destroyed, and 55,012 insurance claims were filed. Most damage was to trees and fences, which is a reminder for Miami Gardens homeowners to trim limbs over the roof and check for loose shingles or cracked tiles after every tropical storm.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "High Velocity Hurricane Zone roofing rules",
+   "p": "Miami Gardens, like the rest of Miami-Dade County, builds under the High Velocity Hurricane Zone sections of the Florida Building Code. Under the 2023 Florida Building Code rules that took effect on January 1, 2024, Miami-Dade requires shingles to go on with at least six nails, with the starter course, eaves, rakes, valleys and gable ends set in an 8-inch bed of cement or adhesive. Underlayment on slopes of 2:12 and steeper can be a full self-adhered membrane, taped deck joints, or two layers of felt fastened 12 inches apart between laps and 6 inches at laps, and metal caps are required where design wind speed is 170 mph or more. Drip edge needs at least a 1.5-inch vertical flange. If your roof was built under the 2007 code or later and you replace 25 percent or more, only that portion must meet the current code.",
+   "src": "https://www.miamidade.gov/building/library/2023-fbc-roofing-code-changes.pdf",
+   "src_name": "Miami-Dade County, HVHZ Roofing Code Changes, Florida Building Code 2023"
+  },
+  {
+   "h": "The city's Minor Rehabilitation Program",
+   "p": "The City of Miami Gardens runs a Minor Rehabilitation Program that has listed roof repair and replacement among the types of help it offers, paid through deferred payment loans. To qualify, you must own and live in a homesteaded home inside Miami Gardens, have lived there at least 3 years, be current on your mortgage, property taxes and HOA dues, and have no more than one unsatisfied mortgage or lien. Household income can be no more than 120 percent of the area median, which the city lists as $104,160 for one person and $148,680 for a household of four. The city's page now says the program is no longer taking applications, so it cannot help with an urgent leak today. If you already applied, you can check your status with the city by email, and it is worth watching the page for a new funding round.",
+   "src": "https://miamigardens-fl.gov/1015/Minor-Rehabilitation-Program",
+   "src_name": "City of Miami Gardens, Minor Rehabilitation Program"
+  }
+ ]
+}
