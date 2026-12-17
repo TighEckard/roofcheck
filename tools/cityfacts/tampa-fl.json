@@ -1,0 +1,34 @@
+{
+ "key": "Tampa|FL",
+ "office": "City of Tampa Construction Services Division",
+ "src": "https://www.tampa.gov/construction-services/how-do-i",
+ "src_name": "City of Tampa, Construction Services FAQ",
+ "facts": [
+  "Installing a new roof covering, or recovering, re-roofing or repairing an existing roof covering, is exempt from permits when the work is 500 square feet or less.",
+  "Roofing is listed among projects that usually do not need plan review and can be permitted through the Express Permits service.",
+  "All contractors in regulated categories must be licensed by the local jurisdiction or the State of Florida, and must show a state license or Hillsborough County local competency card when asked.",
+  "A residential owner may do work personally on their own residence under a homeowner permit.",
+  "Any construction work that requires a permit must also be inspected by the City of Tampa and receive final approval; inspections can be scheduled online through the Accela portal."
+ ],
+ "faq": "Yes, if the roof work covers more than 500 square feet; Tampa exempts re-roofing and roof repairs of 500 square feet or less, and permitted work must pass city inspection.",
+ "notes": [
+  {
+   "h": "What Hurricane Milton measured in Tampa",
+   "p": "The National Weather Service office for Tampa Bay summarized Hurricane Milton's local impact across October 8 to 10, 2024, when the storm made landfall on the west-central Florida coast as a Category 3 hurricane. At Tampa International Airport, the official weather station recorded sustained winds of 53 knots and a peak gust of 83 knots, or about 96 mph. Out on the water, a buoy in Middle Tampa Bay logged a gust of 85 knots. Rain was just as notable: a volunteer gauge about five miles south of Tampa collected 16.51 inches. The agency also noted 12 tornadoes before landfall in its area and warned that the station readings likely missed the highest values. For a Tampa homeowner, a storm with that much wind and rain tests every weak spot at once, from lifted shingles to tired flashing around vents and chimneys.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL14_Milton_Summary.pdf",
+   "src_name": "National Weather Service Tampa Bay, Post Tropical Cyclone Report: Hurricane Milton"
+  },
+  {
+   "h": "Tampa's post-hurricane roof permit rules",
+   "p": "After a declared emergency, the City of Tampa uses a post-hurricane permitting guide that changes some of the usual steps. Once the Mayor uses emergency powers, the guide says new roof coverings, recovering, re-roofing and repairs to an existing roof covering do not need a building permit if the work is 500 square feet or less. Larger jobs still need a Residential Roof Trade permit, but the fee is waived, and only for damage caused by the storm. Homeowners who do the work themselves rather than hiring a licensed contractor must fill out the city's Owner-Builder Acknowledgement Form. Questions go to Construction Services at City Center at Hanna Avenue. In practice, this means a small storm patch can often start right away, while a full replacement still goes through permitting. Keep photos of the storm damage, since the fee waiver applies only to storm-related work.",
+   "src": "https://www.tampa.gov/sites/default/files/document/2026/post-hurricane-permitting-guide_ada.pdf",
+   "src_name": "City of Tampa, Post-Hurricane Permitting Guide"
+  },
+  {
+   "h": "Virtual inspections for Tampa re-roof permits",
+   "p": "Tampa sorts many smaller jobs into trade permits that skip full plan review, and roofing is one of them. The city's trade permit limits list a single item under its re-roof category: roof covering replacement. Work that stays within those limits is eligible for virtual inspections through the VuSpex system, so an inspector can review the job remotely instead of making a site visit. If a project goes beyond those limits, for example by adding structural changes, it moves to a regular building permit that requires an application and plan review. The same document places rooftop air conditioning stands, curbs and unit placement tied to a roof replacement under mechanical trade permits. For homeowners, the takeaway is to describe the full scope up front: a straightforward covering replacement is the simplest path, and anything involving the HVAC equipment on the roof may need its own permit.",
+   "src": "https://www.tampa.gov/sites/default/files/document/2026/trade-permit-limitations-by-discipline-accessible.pdf",
+   "src_name": "City of Tampa, Trade Permit Limitations by Discipline"
+  }
+ ]
+}

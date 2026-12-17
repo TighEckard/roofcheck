@@ -1,0 +1,29 @@
+{
+ "key": "Delray Beach|FL",
+ "office": "City of Delray Beach Development Services, Building",
+ "src": "https://www.delraybeachfl.gov/government/city-departments/development-services/building/re-roofing",
+ "src_name": "City of Delray Beach, Re-Roof of Existing Structure",
+ "facts": [
+  "Re-roof permits are express permits when all documents are uploaded up front; most are issued within three business days.",
+  "Required documents include a scope of work with a cost breakdown (labor, materials, equipment), Florida product approvals or NOAs with installation instructions, and a Notice of Commencement.",
+  "Condo or HOA properties need association approval.",
+  "A Roof Mitigation Form and proof of value are required only if the building was built before March 2002 and the value exceeds $300,000.",
+  "Truss straps, A/C removal or replacement, and solar panel removal or replacement need separate sub-permits tied to the main permit number.",
+  "Inspections are scheduled online through eServices; re-nailing affidavits and roof uplift tests are uploaded to the inspection rather than inspected in the field."
+ ],
+ "faq": "Yes, Delray Beach issues re-roofs as express permits, and most are issued within three business days when the application is complete.",
+ "notes": [
+  {
+   "h": "Hurricane Wilma and Palm Beach County roofs",
+   "p": "Hurricane Wilma is a useful benchmark for what Delray Beach roofs can face. After landfall in southwest Florida, Wilma crossed the peninsula in about four hours and left the east coast near Palm Beach Gardens around 11 a.m. on October 24, 2005, as a Category 2 hurricane with sustained winds near 105 mph. The National Weather Service in Miami reports that the eye covered all of Palm Beach County and that hurricane-force sustained winds reached the county. Palm Beach International Airport recorded sustained winds of 82 mph and a peak gust of 101 mph. Structural damage was worst in Broward and Palm Beach counties, including roof damage and downed power poles. For Delray homes, gusts like these are the reason to take the city's re-roof paperwork seriously: approved products, proper nailing and documented uplift tests are what keep shingles and tiles in place when a storm of that strength returns.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "NWS Miami, Hurricane Wilma"
+  },
+  {
+   "h": "Delray re-roof paperwork for older homes",
+   "p": "Delray Beach treats a re-roof as an express permit, and most are issued within three business days when the file is complete. Complete means a scope of work with a cost breakdown covering labor, materials and equipment, product approvals with the installation instructions, a Notice of Commencement, and association approval if you live in a condo or HOA community. Older homes carry an extra step. If the building was built before March 2002 and the value exceeds $300,000, the city also wants a Roof Mitigation Form plus proof of value, such as an insurance summary, a recent tax bill or the property appraiser's record. Related work is permitted separately: truss straps, moving or replacing the A/C unit, and taking down or reinstalling solar panels each need a sub-permit tied to the main permit number. Re-nailing affidavits and uplift test results are uploaded to the inspection request instead of being checked in person.",
+   "src": "https://www.delraybeachfl.gov/government/city-departments/development-services/building/re-roofing",
+   "src_name": "City of Delray Beach, Re-Roof of Existing Structure"
+  }
+ ]
+}

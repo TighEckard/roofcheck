@@ -1,0 +1,29 @@
+{
+ "key": "Ann Arbor|MI",
+ "office": "City of Ann Arbor Building Department, 301 E. Huron St., Ann Arbor, MI 48104",
+ "src": "https://www.a2gov.org/media/ttfj0jm3/expedited20residential20permits20website.pdf",
+ "src_name": "City of Ann Arbor Building Department, Expedited Residential Permits",
+ "facts": [
+  "Sloped asphalt-shingle and metal roofs do not require a permit.",
+  "Reroofing or re-covering an existing flat roof is handled as an expedited Flat Roof permit.",
+  "A flat-roof application needs a site plan or aerial diagram plus a description of the membrane, parapet condition, roof slope and drainage direction, and the R-value of replacement insulation.",
+  "Fees include a $15 expedited plan review fee, a $15 base application fee, a permit fee based on the job valuation, and a plan review fee equal to 20% of the permit fee.",
+  "A licensed builder must have a STREAM account with a registered, linked license; homeowner permits are allowed only for owner-occupied property.",
+  "Exterior work on properties in historic districts must be approved before the permit application."
+ ],
+ "faq": "In Ann Arbor, replacing a sloped asphalt-shingle or metal roof does not require a building permit, but reroofing a flat roof does, and any roof work on a property in a historic district needs approval before you apply.",
+ "notes": [
+  {
+   "h": "The February 22, 2023 ice storm",
+   "p": "On February 22, 2023, a band of freezing rain coated much of southeast Michigan, with the heaviest precipitation from late afternoon into the evening. National Weather Service Detroit/Pontiac reports from Washtenaw County included ice accumulations of 0.30 and 0.65 inch in Ann Arbor and 0.64 inch four miles northeast of Saline. Ice of a quarter to a half inch was widespread south of I-69, and DTE reported nearly 3,000 downed wires, with close to half a million customers losing power. The NWS compared the event to the ice storms of December 2013 and April 2003. For a roof, ice storms do most of their harm indirectly: heavy, ice-laden limbs snap onto shingles, gutters tear loose under the weight, and debris can puncture the deck. After a storm like this, look for crushed shingles, bent gutters and fresh water stains on ceilings, and have overhanging branches trimmed before the next one.",
+   "src": "https://www.weather.gov/dtx/2023-02-22-Winter-Storm",
+   "src_name": "National Weather Service Detroit/Pontiac, February 22, 2023 Winter Storm"
+  },
+  {
+   "h": "Replacing a roof in an Ann Arbor historic district",
+   "p": "Ann Arbor's historic preservation office treats a roof replacement as an exterior change that needs a Certificate of Appropriateness from the Historic District Commission if your home sits in one of the city's historic districts. That applies even though an ordinary sloped shingle roof elsewhere in the city needs no building permit, so it is easy to miss. Some projects can be signed off by preservation staff instead of going to a full Commission meeting, and the city lists the fee for any staff approval at $35; Commission applications carry different fees depending on the type of work. Before collecting bids, check whether your address is in a district, then contact the historic preservation office to find out whether your project qualifies for staff approval and what material information they will want. Building that step into your schedule avoids delays, and it helps make sure the new roof keeps the look the district is meant to protect.",
+   "src": "https://www.a2gov.org/planning/historic-preservation/frequently-asked-questions/",
+   "src_name": "City of Ann Arbor, Historic Preservation Frequently Asked Questions"
+  }
+ ]
+}

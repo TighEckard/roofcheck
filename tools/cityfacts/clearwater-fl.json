@@ -1,0 +1,30 @@
+{
+ "key": "Clearwater|FL",
+ "office": "City of Clearwater Planning & Development Department",
+ "src": "https://coclearwaterfl.prelive.opencities.com/files/sharedassets/public/v/1/planning-amp-development/documents/zoning-approval/roofing_permit_and_inspect.pdf",
+ "src_name": "City of Clearwater Planning & Development, Roofing Permit and Inspection Requirements (PDF)",
+ "facts": [
+  "A permit is required for roofing jobs over $500.",
+  "Permits must be obtained before work starts; in an emergency, notify the department and apply for an after-the-fact permit, with no penalty fee if done within three work days.",
+  "Residential applications need documentation of the structure's value (excluding land), the roofing material type and number of squares, and Florida product approval numbers or NOAs for the roof covering and underlayment with installation instructions.",
+  "Contractor license information is required unless the homeowner is doing the work.",
+  "Two inspections must pass: an in-progress inspection (917) and a final (901), with in-progress photos posted with the permit.",
+  "Hot-mop roofing also needs a hot work permit and fire inspection.",
+  "The permit, plans and specifications must be posted at the site until final inspection passes."
+ ],
+ "faq": "Yes, Clearwater requires a permit for any roofing job over $500, obtained before work starts, with an in-progress and a final inspection.",
+ "notes": [
+  {
+   "h": "What Hurricane Helene measured in Clearwater",
+   "p": "Hurricane Helene made landfall in Florida's Big Bend as a Category 4 storm in late September 2024, well north of Pinellas County, but its winds and water still reached Clearwater. The National Weather Service Tampa Bay summary for September 25-27, 2024 lists the Clearwater Beach station with sustained winds of 48 knots and a gust of 64 knots, about 74 mph, and a lowest pressure of 989.2 mb. The Clearwater Beach tide gauge reached 6.67 feet above mean higher high water. Nearby, St. Pete-Clearwater International Airport recorded a 62-knot gust and the Dunedin Causeway 59 knots. The weather service also notes that point stations probably missed the true peaks. For local homeowners, the takeaway is that a storm passing offshore can still bring hurricane-strength gusts and flooding, so roof repairs after such an event may also bring up flood-zone rules for the whole house.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL09_Helene_Summary.pdf",
+   "src_name": "NWS Tampa Bay, Post-Tropical Cyclone Report: Hurricane Helene"
+  },
+  {
+   "h": "The 50% rule and roof work after a storm",
+   "p": "In Clearwater's flood hazard areas, big repair bills can trigger much bigger obligations. Under the city's substantial damage rule, if the cost to repair a home equals or exceeds 50% of the structure's market value before the damage, the house must be brought into compliance with flood rules, which can mean elevating it. The same applies to improvements costing 50% or more of the building's value. Roof work counts: the city lists re-shingling or retiling a roof and replacing wood or concrete decking among the items that must be reported. Market value excludes land and comes from an independent appraisal or the Pinellas County Property Appraiser's adjusted Just Value. Splitting work into several smaller projects is not allowed, because all costs are added together. Repairs go on the city's Application for Non-Substantial Damage/Improvement Review. If your home is in a flood zone, include the roof in the total when you add up storm repairs.",
+   "src": "https://myclearwater.com/My-Government/0-City-Departments/Planning-Development/Construction-Services/Rebuilding-After-Storm-Damage",
+   "src_name": "City of Clearwater, What is Substantial Damage? (Rebuilding After Storm Damage)"
+  }
+ ]
+}

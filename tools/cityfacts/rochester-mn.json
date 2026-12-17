@@ -1,0 +1,29 @@
+{
+ "key": "Rochester|MN",
+ "office": "City of Rochester, 201 4th Street SE, Rochester, MN 55904, 507-328-2311",
+ "src": "https://www.rochestermn.gov/business-development/building-renovating/building-permits/",
+ "src_name": "City of Rochester, Building Permits",
+ "facts": [
+  "Since May 1, 2025, the City of Rochester requires a building permit and inspections for all residential re-roofing projects.",
+  "Re-roof permits use a simplified roof plan and a fixed permit fee.",
+  "Required inspections are roof sheathing, underlayment, and final.",
+  "Roofing contractors must hold a state-issued roofing contractor license, which is verified when the permit is submitted.",
+  "Homeowners doing their own work do not need a state license or registration.",
+  "A permit is considered expired after 180 days without an inspection or update."
+ ],
+ "faq": "Yes: since May 1, 2025, every residential re-roof in Rochester needs a building permit with sheathing, underlayment and final inspections, and the contractor must hold a Minnesota roofing license unless the homeowner does the work.",
+ "notes": [
+  {
+   "h": "The May 19, 2022 hailstorms",
+   "p": "On May 19, 2022, rounds of severe thunderstorms crossed southern Minnesota, and the Minnesota DNR's State Climatology Office notes that Rochester was hit squarely, along with Minneapolis and St. Paul. Hail began falling in Rochester by early afternoon, and most of the stones reported there ranged from half-dollar to ping-pong-ball size. The climatology office says damage across the three cities was heavy, with the overall estimate reaching about $2.6 billion as of October 2023. Hail in that size range can bruise or crack asphalt shingles and strip off the protective granules, which shortens a roof's life even when no leak appears right away. If your neighborhood was hit, a professional inspection and dated photos help support an insurance claim. Keep in mind that a storm replacement in Rochester now needs a city permit and inspections, so build that into the timeline.",
+   "src": "https://dnr.state.mn.us/climate/journal/southern-minnesota-hailstorms-may-19-2022.html",
+   "src_name": "Minnesota DNR State Climatology Office, Southern Minnesota Hailstorms, May 19, 2022"
+  },
+  {
+   "h": "A 0% city loan for roof repairs",
+   "p": "The City of Rochester partners with the Olmsted County Housing and Redevelopment Authority on a Single Family Rehabilitation Loan program, and roofing is one of the eligible repairs. The loan is up to $24,999 at 0 percent interest over 30 years, repaid at the end of the term, when the home is sold, or when it stops being the owner's main residence. Household income must be at or below 80 percent of area median income, listed as $100,500 for a family of four, and liquid assets cannot exceed $25,000. The home must be owner-occupied and homesteaded, have no more than two units, and have been owned for at least six months, with taxes and city utility bills current. The program currently has a waitlist, but the city asks owners facing emergencies such as severe roof damage to call 507-328-2311 or email Community Development directly.",
+   "src": "https://www.rochestermn.gov/departments/community-development/construction-development-resources/residential-development/single-family-rehabilitation-loan-program",
+   "src_name": "City of Rochester, Single Family Rehabilitation Loan"
+  }
+ ]
+}

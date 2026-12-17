@@ -1,0 +1,28 @@
+{
+ "key": "Cincinnati|OH",
+ "office": "City of Cincinnati Department of Buildings & Inspections",
+ "src": "https://www.cincinnati-oh.gov/buildings/old-apply-for-a-building-permit/permit-guide/residential-permit-guide/",
+ "src_name": "City of Cincinnati Buildings & Inspections, Residential Permit Guide",
+ "facts": [
+  "Roof coverings on 1, 2 and 3 family dwellings do not need a building permit as long as there are no more than two layers of roofing material.",
+  "If the property is locally designated historic, a Certificate of Appropriateness from the Urban Conservator is required before work starts, even for permit-exempt work.",
+  "Contractors must be registered with the City before starting work; homeowners who personally do the work on their own 1-3 family home and will live there at least one year are exempt.",
+  "Each phase of permitted construction must be inspected, with 24-48 hours' notice to schedule.",
+  "Questions on contractor registration or permit costs: (513) 352-3271."
+ ],
+ "faq": "Usually not for a 1-3 family home, since Cincinnati exempts roof coverings with no more than two layers of roofing material, but a locally designated historic property still needs a Certificate of Appropriateness before work starts.",
+ "notes": [
+  {
+   "h": "The 2008 Hurricane Ike windstorm",
+   "p": "Cincinnati is far from the coast, yet one of its worst wind events came from a hurricane. On Sunday, September 14, 2008, the remnants of Hurricane Ike swept through the region. The National Weather Service logged a record 74 mph gust at CVG, with sustained winds above 50 mph, and unofficial gusts reached 84 mph in West Chester. About 782,000 of Duke Energy's roughly 900,000 regional customers lost power, around 90 percent, and some waited a week or more for it to come back. Five people were killed by falling trees, three of them in the Cincinnati area. Ohio's insured losses were later put at $1.255 billion, at the time the costliest natural disaster in state history. Homeowners spent days patching roofs afterward. The lesson for local roofs is that strong straight-line winds, not only tornadoes, can lift shingles and drop large limbs, so secure loose tabs and trim overhanging trees before storm season.",
+   "src": "https://www.wcpo.com/news/our-community/from-the-vault/from-the-vault-wind-storm-from-hurricane-ike-hit-cincinnati-with-knockout-punch",
+   "src_name": "WCPO, From the Vault: Wind storm from Hurricane Ike hit Cincinnati with knockout punch"
+  },
+  {
+   "h": "Historic districts: approval even without a permit",
+   "p": "If your Cincinnati home is in a locally designated historic district or is an individual landmark, the roofing rules change. The city's Historic Conservation Office reviews exterior work on these properties, and a roof is about as exterior as it gets. The key point is easy to miss: even when a job is exempt from a building permit, it still needs a Certificate of Appropriateness if the property is historic. Minor alterations are usually approved by staff for a fee of $158.55. Major alterations go to the Historic Conservation Board, which costs $658.55, made up of a $500 hearing fee plus the certificate fee, payable when you submit. If a building permit is filed, it is sent to the Historic Conservation Office automatically. Before ordering materials for an older home, confirm whether your address is designated and leave time in the schedule for review.",
+   "src": "https://cincinnati-oh.gov/planning/historic-conservation/certificate-of-appropriateness",
+   "src_name": "City of Cincinnati Department of City Planning, Certificate of Appropriateness"
+  }
+ ]
+}
