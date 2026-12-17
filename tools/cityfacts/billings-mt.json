@@ -1,0 +1,28 @@
+{
+ "key": "Billings|MT",
+ "office": "City of Billings Building Division, City Hall 5th floor, 316 N. 26th Street",
+ "src": "https://billingsmt.gov/521/FAQs",
+ "src_name": "City of Billings, Building Division FAQs",
+ "facts": [
+  "A building permit is required for almost any type of construction on private property, and roofing is on the list.",
+  "Residential and commercial roofing permits are submitted through the City View online portal.",
+  "Some projects, such as re-roofing, may not require a plan.",
+  "Fees are based on the valuation assigned to each project.",
+  "Staff perform inspections during construction; inspection requests go to 406-657-8270."
+ ],
+ "faq": "Yes, the City of Billings lists roofing among the work that needs a building permit, though a re-roof may not need a plan.",
+ "notes": [
+  {
+   "h": "The June 20, 2010 Billings Heights tornado",
+   "p": "The National Weather Service in Billings ranks the Heights tornado of June 20, 2010 as the top weather event of the 2010s in its area. At about 4:24 p.m., an EF-2 tornado touched down near Lake Elmo Drive and Main Street in the Heights. It was on the ground for about 12 minutes, with winds estimated at 111 to 135 mph, a path about 120 yards wide and half a mile long. It blew the roofs off three structures, knocked down power poles, and tore away much of the roof of the Metra arena. The same storm also dropped large hail around Billings. Even without a tornado, storms like this one bring hail and straight-line wind that can damage roofs across the city. After a severe storm, look for missing shingles, dented vents and flashing, and lifted edges, and photograph any damage before repairs.",
+   "src": "https://www.weather.gov/media/byz/Top10_Events_of_the_Decade_2010-2019.pdf",
+   "src_name": "National Weather Service Billings, Top 10 Weather Events of the Decade 2010-2019"
+  },
+  {
+   "h": "Two damaging hailstorms in August 2019",
+   "p": "Billings took two severe hailstorms less than two weeks apart in August 2019. On August 11, storms dropped golf ball to baseball size hail and the Billings airport measured a 71 mph gust. Damage included downed large trees, dented vehicles and damaged homes, hail-damaged airliners at the airport, and a power outage for about 1,500 residents. On August 22, a second storm brought hail up to golf ball size and a 67 mph gust at the airport. Wind-driven hail broke windows and damaged cars, roofs and siding, and very heavy rain flooded streets, especially in the Heights. The airport set a daily rainfall record of 0.97 inch. Hail pushed sideways by strong wind hits siding and the windward side of a roof harder than straight-falling hail. After a storm like these, inspect every side of the house, not just the top, and file insurance claims promptly.",
+   "src": "https://www.weather.gov/media/byz/2019_Top5WeatherEvents.pdf",
+   "src_name": "National Weather Service Billings, Top 5 Weather Events of 2019"
+  }
+ ]
+}

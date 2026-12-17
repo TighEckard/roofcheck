@@ -1,0 +1,26 @@
+{
+ "key": "Irvine|CA",
+ "office": "City of Irvine permit counter (irvinepermits@cityofirvine.org, 949-724-6000)",
+ "src": "https://cityofirvine.gov/node/2711",
+ "src_name": "City of Irvine, Minor Residential Automated Permits",
+ "facts": [
+  "A residential reroof is a minor residential permit that must be obtained through the city's same-day automated self-service portal.",
+  "Applicants first set up an account on the city's online permit portal.",
+  "Contractors must email the permit office their portal username with a City of Irvine business license, a workers' compensation insurance certificate, and an image of their Contractors State License Board pocket card."
+ ],
+ "faq": "Yes; the City of Irvine requires a residential reroof permit, which is issued the same day through its automated online permit portal.",
+ "notes": [
+  {
+   "h": "Class A roofing under Irvine's local amendments",
+   "p": "Irvine adds its own fire safety amendments to the California Building Standards Code. Under the city's local amendments to the 2025 code, which apply to plan review applications submitted on or after January 1, 2026, every new roof must use a Class A roof covering tested under UL 790 or ASTM E 108. The rule also covers partial jobs. If less than half of a roof covering is replaced within one year, the new material must still be Class A, unless the existing roofing that remains is rated Class B or lower, in which case Class B is allowed. Buildings inside any fire hazard severity zone must also follow the special provisions of the 2025 California Wildland-Urban Interface Code. The full rules are in Division 9 of Title 5 of the Irvine Municipal Code. Before you sign a contract, even for a repair, ask the contractor to confirm in writing that the roof covering they plan to install is Class A rated.",
+   "src": "https://www.cityofirvine.gov/node/2156",
+   "src_name": "City of Irvine, Local Amendments to the 2025 California Building Standards Code"
+  },
+  {
+   "h": "Irvine's 2025 fire hazard zone map",
+   "p": "In March 2025, the Office of the State Fire Marshal released updated fire hazard severity zone maps for local responsibility areas, and Irvine adopted the new map without changes by ordinance in June 2025. It replaced the city's 2012 map and took effect on July 23, 2025. The map sorts land into moderate, high and very high zones. Neighborhoods the city names as newly included are Orchard Hills, Woodbury, Portola Springs, Quail Hill, Turtle Rock, Laguna Altura, Los Olivos and Irvine Spectrum. New construction and major renovations in mapped areas must meet the related building and fire code rules when the permit application is dated after July 23, 2025, while projects submitted before then stay under the 2012 map. If you live in one of these neighborhoods and are planning a large roof project, look up your parcel on the city's map first, and ask the permit counter which wildfire-related building rules apply to your job.",
+   "src": "https://cityofirvine.gov/node/89633",
+   "src_name": "City of Irvine, New Fire Hazard Severity Zone Maps"
+  }
+ ]
+}

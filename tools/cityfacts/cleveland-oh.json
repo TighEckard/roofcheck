@@ -1,0 +1,27 @@
+{
+ "key": "Cleveland|OH",
+ "office": "City of Cleveland Department of Building & Housing",
+ "src": "https://www.clevelandohio.gov/sites/clevelandohio/files/permitreq.pdf",
+ "src_name": "City of Cleveland Department of Building & Housing, Permit Requirements",
+ "facts": [
+  "Permits are required for the alteration and repair of buildings.",
+  "Minor repairs, such as patching a leaking roof covering, can be made without applying to or notifying the Building Department.",
+  "Shingle replacement without a permit is limited to 10% of the roof and must use the same material.",
+  "Contractors must be registered with the City of Cleveland in their trade to obtain permits."
+ ],
+ "faq": "Yes. Cleveland requires a permit for roof replacement; only minor patching with the same material, limited to 10% of the roof, can be done without one.",
+ "notes": [
+  {
+   "h": "The March 13, 2026 wind storm",
+   "p": "On Friday, March 13, 2026, a powerful wind storm hit northern Ohio. The National Weather Service in Cleveland measured an 85 mph gust at Burke Lakefront Airport at 3:01 p.m. and 77 mph at Cleveland Hopkins Airport at 3:10 p.m. Gusts of 62 mph were logged at Fairview High School and 61 mph in Parma. The weather service called damage to trees, power lines and roofs extensive, and more than 600,000 people in Ohio lost power. Photos from around Cuyahoga County showed a large tree on a house in Seven Hills and snapped utility poles in Shaker Heights and Bedford Heights. Winds at this level can lift and tear shingles, strip flashing and send heavy limbs into a roof. After a storm like this, check your attic for daylight or wet spots, note any missing shingles, and keep in mind that replacing more than a small patch will need a city permit.",
+   "src": "https://www.weather.gov/cle/event_20260313_wind",
+   "src_name": "National Weather Service Cleveland, March 13, 2026 Wind Storm"
+  },
+  {
+   "h": "Roof rules for Cleveland landmarks and districts",
+   "p": "If your home is a designated Cleveland landmark or sits in a landmark district, the Cleveland Landmarks Commission reviews roof work in addition to the building permit. Staff can sign off on simpler jobs, such as replacing architectural shingles or a flat roof with the same or better material in a similar color, shape and size, or replacing original slate with slate, synthetic slate or a slate-look architectural shingle. Swapping original tile or wood shingles for asphalt, or putting metal on a house, goes to the full Commission, and the guide says metal is not currently recommended for landmark homes. Basic three-tab shingles are not recommended either. The guide lists slate as lasting 50 to 150 years and clay or concrete tile 150 to 200 years, so repair is usually the first step. Look up whether your address is designated before getting bids, and keep photos of the existing roof to support your application.",
+   "src": "https://www.clevelandohio.gov/sites/clevelandohio/files/planning/landmarks/Roof_Treatment_Guide_2026.pdf",
+   "src_name": "Cleveland Landmarks Commission, Roof Treatment Guidelines"
+  }
+ ]
+}

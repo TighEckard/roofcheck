@@ -1,0 +1,27 @@
+{
+ "key": "Odenton|MD",
+ "office": "Anne Arundel County Department of Inspections and Permits, Permit Center",
+ "src": "https://www.aacounty.org/inspections-and-permits/permits/do-i-need-permit",
+ "src_name": "Anne Arundel County Inspections and Permits, Do I Need a Permit?",
+ "facts": [
+  "Residential roof replacement and repair is listed as requiring a permit, but replacing shingles only does not require one.",
+  "Replacing both the sheathing and the shingles, or replacing trusses, requires a building permit.",
+  "Roof work that needs a permit is filed as a Residential Single Family Dwelling Permit.",
+  "Other permits or licensing may be needed depending on the details of the project; questions go to the Permit Center at (410) 222-7730."
+ ],
+ "faq": "In unincorporated Anne Arundel County, including Odenton, replacing shingles alone does not need a permit, but a roof job that also replaces the sheathing or trusses needs a building permit.",
+ "notes": [
+  {
+   "h": "A brief tornado in Odenton",
+   "p": "Odenton is not immune to tornadoes. In June 2025, Patch reported that the National Weather Service confirmed a brief EF-0 tornado that touched down in Odenton at about 2:15 p.m. on a Wednesday afternoon. The NWS estimated peak winds of 80 mph along a path only 0.1 mile long and 75 yards wide. Damage was minor and centered on a neighborhood along Sunny Chapel Road, a few blocks from GORC Park. Several houses had siding torn off near the roofline, and some snapped or uprooted trees fell onto homes. No homes were destroyed. Even a short, weak tornado like this can pull at the edges of a roof, where wind pressure is highest, and a falling tree can crack rafters or punch through the deck. After any severe thunderstorm warning, check the eaves, rakes and ridge for lifted shingles or loose trim, and look in the attic for daylight or wet sheathing so small problems get fixed before they leak.",
+   "src": "https://patch.com/maryland/odenton/tornado-damages-homes-snaps-trees-odenton-see-photos",
+   "src_name": "Patch, Tornado Damages Homes, Snaps Trees In Odenton"
+  },
+  {
+   "h": "County design values for roofs",
+   "p": "Anne Arundel County publishes the climate design values its plan reviewers and inspectors use for houses, and they apply in Odenton. The county lists a ground snow load of 25 pounds per square foot and a design wind speed of 115 mph, and it notes that the area is not a special wind region or a wind-borne debris zone. Weathering is rated severe, the frost line is 30 inches deep, and the air freezing index is above 1,500. For roofing, the key line is that ice barrier underlayment is required. In practice that means a new roof should have a self-adhering membrane along the eaves to keep water from ice dams from backing up under the shingles. When you compare bids for a full tear-off, ask each contractor to spell out the ice barrier, underlayment and shingle wind rating they plan to use, and confirm whether replacing any sheathing will require a county building permit.",
+   "src": "https://aacounty.org/departments/inspections-and-permits/ip-archive/permit-center/building-codes/residential-code-requirements",
+   "src_name": "Anne Arundel County Inspections and Permits, Residential Code Requirements"
+  }
+ ]
+}

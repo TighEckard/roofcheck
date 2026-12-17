@@ -1,0 +1,29 @@
+{
+ "key": "Rockford|IL",
+ "office": "City of Rockford Community & Economic Development Department, Construction and Development Services, 425 East State Street, Rockford, IL 61104",
+ "src": "https://cdn.rockfordil.gov/DocumentCenter/View/1057/Roofing-Permit-Application-PDF",
+ "src_name": "City of Rockford, Roofing Permit Application",
+ "facts": [
+  "The roofing permit application covers a complete tear-off and re-roof, repairs, overlays, sheeting replacement and other roof work.",
+  "The applicant gives a state roofing license number, marked Limited or Unlimited; anyone exempt from the state license must complete the Affidavit for Roofing Permit.",
+  "Residential roofing requires a final inspection.",
+  "Commercial new roofs and tear-offs also need an insulation inspection to confirm compliance with the latest International Energy Code.",
+  "All inspections are scheduled by calling 779-348-7158.",
+  "A dumpster placed on a public street needs a separate Right of Way permit from Public Works (779-348-7174)."
+ ],
+ "faq": "Yes. Rockford requires a roofing permit for tear-offs, overlays, repairs and sheeting replacement, applied for by a state-licensed roofer or with an exemption affidavit, and a final inspection when the job is done.",
+ "notes": [
+  {
+   "h": "The September 14, 1928 Rockford tornado",
+   "p": "On the afternoon of September 14, 1928, a tornado rated F3 or stronger touched down in south Rockford around 3:20 p.m. and stayed on the ground until about 4:05 p.m. The National Weather Service in Chicago traces a path about 25.8 miles long and up to 325 yards wide, crossing from Winnebago County through northern Boone County to near the McHenry County line. Fourteen people died and at least 100 were hurt. Houses were destroyed or pushed off their foundations, including two in the Rockview area. Damage was estimated at $500,000 to at least $2 million at the time, about $40 million in 2024 dollars. Rockford has many older homes from that era and earlier. When one of them gets a new roof, it is a good time to have rafters, sheathing and connections checked, since old framing is often the weak point in high wind.",
+   "src": "https://www.weather.gov/lot/1928_09_14_severe_weather",
+   "src_name": "National Weather Service Chicago, September 14, 1928 Severe Weather"
+  },
+  {
+   "h": "The July 15, 2024 derecho",
+   "p": "On July 15, 2024, a derecho swept across northern Illinois with widespread winds of 60 to locally 100 mph, and the National Weather Service in Chicago counted 32 tornadoes in its area. Around Rockford, straight-line winds were estimated at 70 to locally 90 mph across southern Winnebago County. Trees were snapped or uprooted, crops were flattened, outbuildings were damaged, and empty shipping containers were tossed around at Rockford Airport. An EF0 tornado tracked about 1.2 miles along Montague Road southwest of the city, and drone video showed a strip of tree damage along Baxter Road near I-39 where another funnel likely touched down briefly. Winds like these peel back shingles, lift edges and drop limbs onto roofs. After a big wind event, walk around the house and look for missing tabs, lifted flashing and dented gutters, and get small problems fixed before they let water in.",
+   "src": "https://www.weather.gov/lot/2024_07_15_Derecho",
+   "src_name": "National Weather Service Chicago, July 15, 2024 Derecho"
+  }
+ ]
+}

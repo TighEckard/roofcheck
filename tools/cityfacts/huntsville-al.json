@@ -1,0 +1,33 @@
+{
+ "key": "Huntsville|AL",
+ "office": "City of Huntsville Inspection Department, 305 Fountain Circle, Huntsville, AL 35801",
+ "src": "https://www.huntsvilleal.gov/inspections-faqs/",
+ "src_name": "City of Huntsville, Inspections - FAQs",
+ "facts": [
+  "A building permit is required when the cost of material and labor is more than $250, or when any structural work is involved.",
+  "Painting, wallpapering, fencing and floor covering are exempt from permits.",
+  "Only a properly licensed contractor may build a one- or two-family dwelling; an owner may build their own residence if they hold title and will not sell it for at least one year.",
+  "When unsure whether a permit is needed, the city advises calling the Inspection Department at 256-427-5331."
+ ],
+ "faq": "Almost always: Huntsville requires a building permit for any job whose material and labor cost exceeds $250 or that involves structural work, so check with the Inspection Department before replacing a roof.",
+ "notes": [
+  {
+   "h": "The April 27, 2011 tornado across north Huntsville",
+   "p": "On the morning of April 27, 2011, an EF-1 tornado crossed the northern part of the Huntsville area. The National Weather Service in Huntsville found it touched down at 11:50 a.m. near Drake Mountain by Pulaski Pike, then traveled 7.6 miles east in 15 minutes, with peak winds near 105 mph and a path up to 500 yards wide. Surveyors noted roof and gutter damage along Cedar Point Drive and Green Meadow Road, roof damage in the Mount Charron and Valley View Estates neighborhoods below Smithers Mountain, and the most notable damage near Moores Mill Road north of Winchester Road, including tree and roof damage on Henson Drive, Trailwood Drive and Bradford Lane. A tornado this weak still peels shingles, bends gutters and drops limbs across a wide swath. After any spring storm, check the edges and ridge of your roof, where wind damage usually starts.",
+   "src": "https://weather.gov/hun/4272011_madison_winchester_mooresmill",
+   "src_name": "National Weather Service Huntsville, April 27, 2011 Winchester Road / Moores Mill tornado survey"
+  },
+  {
+   "h": "Roof work in Huntsville's historic districts",
+   "p": "Huntsville has four locally designated historic districts: Twickenham, Old Town, Five Points, and the Alabama A&M University district. Every property in them is subject to design review by the Huntsville Historic Preservation Commission for any exterior change, and that review comes before a Certificate of Appropriateness or a building permit is issued. A new roof changes the outside of the house, so plan for this step if your home is in one of these districts. The Commission meets on the second Monday of each month, and applications are due on or before the last Monday of each month, so a project that misses a deadline can wait weeks for a hearing. Call the Historic Preservation Office early, before you sign a contract, to ask what roofing materials and colors are acceptable for your house and whether your project can be handled at staff level. Having that answer up front keeps the job on schedule.",
+   "src": "https://www.huntsvilleal.gov/development/building-construction/historic-preservation/about/",
+   "src_name": "City of Huntsville, Historic Preservation - About"
+  },
+  {
+   "h": "Faster approvals for small historic changes",
+   "p": "On March 8, 2021, the Huntsville Historic Preservation Commission voted unanimously to change how it handles Certificates of Appropriateness. Two changes matter to homeowners planning roof work in a historic district. First, staff can now give expedited approval for minor work, and the city named changing roof colors as one example, along with simple repairs, removing synthetic siding and adding handrails. These requests use the same form as a regular certificate, but they do not have to wait for a monthly Commission meeting. Larger projects, such as additions and new construction, still go before the full Commission. Second, certificates now expire 12 months after they are issued if work has not started. You can ask in writing for a renewal, and staff may grant one extension of up to six months. If you get approval for a new roof, schedule the work within the year so you do not have to apply again.",
+   "src": "https://www.huntsvilleal.gov/historic-preservation-commission-approves-amendments-to-regulations/",
+   "src_name": "City of Huntsville, Historic Preservation Commission approves amendments to regulations"
+  }
+ ]
+}

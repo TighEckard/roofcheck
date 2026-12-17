@@ -1,0 +1,30 @@
+{
+ "key": "Greenacres City|FL",
+ "office": "City of Greenacres Building Division, 5800 Melaleuca Lane, Greenacres, FL 33463",
+ "src": "https://greenacresfl.gov/sites/default/files/fileattachments/building/page/671/re_roof_package.pdf",
+ "src_name": "City of Greenacres Building Division, Re-Roof Package",
+ "facts": [
+  "A re-roof permit needs a building permit application signed by both the owner and the contractor, the applicable roof-type worksheet, marked-up product approvals or NOAs (expired NOAs are not accepted), and an aerial view of the property.",
+  "Single-family homes use the city's simplified uplift chart; commercial buildings and condominiums need engineer-sealed wind pressures.",
+  "A recorded Notice of Commencement is required for work valued at $5,000 or more.",
+  "For existing homes with wood roof decks whose permit was applied for before February 28, 2002 and that are valued at $300,000 or more, enhanced roof-to-wall connections are required under the Florida Building Code-Existing Building, 8th Edition (2023), Section 706.8, unless the work would exceed 15% of the roof replacement cost or a Florida design professional's analysis applies.",
+  "Retrofit straps need a minimum uplift capacity of 500 pounds each unless designed by a Florida professional engineer; a roofing contractor may add fasteners to existing straps, but new straps or anchors require a CGC, CBC or CRC contractor.",
+  "Inspections are requested individually.",
+  "If an approved solar system is on the roof, an electrical sub-permit may be needed to remove and reinstall the panels."
+ ],
+ "faq": "Yes; the City of Greenacres Building Division requires a re-roof permit, with an application signed by the owner and contractor, current product approvals and the roof-type worksheet.",
+ "notes": [
+  {
+   "h": "Hurricane Wilma, October 24, 2005",
+   "p": "Hurricane Wilma is the storm many Greenacres homeowners still use as a yardstick. According to the National Weather Service in Miami, Wilma crossed the Florida peninsula and left the east coast over northeastern Palm Beach County, near Palm Beach Gardens, at about 11 a.m. on October 24, 2005, as a Category 2 hurricane with top sustained winds near 105 mph. The eye covered the whole county. Palm Beach International Airport measured sustained winds of 82 mph at 9:10 a.m. and a peak gust of 101 mph four minutes later. The NWS noted that structural damage, including roof damage and downed power poles, was heaviest in Broward and Palm Beach counties, and more than 3 million customers across South Florida lost power. Many roofs in the area have been replaced since then, but older ones may not have been. If your roof is near the end of its life, plan the replacement before hurricane season rather than after a storm, when contractors and materials are in short supply.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "National Weather Service Miami, Hurricane Wilma"
+  },
+  {
+   "h": "My Safe Florida Home grants",
+   "p": "Florida's My Safe Florida Home program helps homeowners pay for wind-hardening work, including roof upgrades, and Greenacres homes can qualify. When the program reopened in August 2025, WUSF reported about $352 million in funding, enough for up to 33,000 grants. Every applicant starts with a free home inspection that identifies wind mitigation upgrades. Low-income households, at or below 80% of the county median income, could receive up to $10,000 for roof items, doors or windows recommended in that report. Moderate-income households, below 120% of the county median, could receive a matching grant of up to $2 for every $1 they spend, so the full $10,000 required a $5,000 contribution. All applicants now must show proof of homeowners insurance. Work must be inspected by the local building department and checked by program inspectors before reimbursement, so a Greenacres roof job still needs a city permit. Check the current funding and application windows before planning a project around a grant.",
+   "src": "https://www.wusf.org/weather/2025-08-11/my-safe-florida-home-reopens-with-352m-in-funds-and-new-eligibility-requirements",
+   "src_name": "WUSF, My Safe Florida Home reopens with $352M in funds and new eligibility requirements"
+  }
+ ]
+}
