@@ -1,0 +1,27 @@
+{
+ "key": "Miami|FL",
+ "office": "City of Miami Building Department",
+ "src": "https://miami.gov/Permits-Construction/Permit-Catalog/Get-a-Roofing-Permit",
+ "src_name": "City of Miami, Get a Roofing Permit",
+ "facts": [
+  "A building permit is required for all roofing work on both residential and commercial properties in the City of Miami.",
+  "All roofing materials must have a Miami-Dade Notice of Acceptance (NOA) or a Florida Product Approval, which you upload or present with the application.",
+  "Residential owners may qualify to pull an owner-builder permit for shingle roofs only, and this requires an exam and an interview.",
+  "The upfront fee is based on total project cost, and residential projects under $2,500 have no upfront fee; re-review fees must be paid before the permit is pulled."
+ ],
+ "faq": "Yes. The City of Miami Building Department requires a building permit for all roofing work on residential and commercial properties, and every roofing material needs a Miami-Dade NOA or Florida Product Approval.",
+ "notes": [
+  {
+   "h": "What Hurricane Irma did in Miami-Dade",
+   "p": "Irma never made landfall in Miami, yet the city still felt hurricane-force gusts on September 10, 2017. The storm's eye came ashore at Cudjoe Key that morning as a Category 4 and later at Marco Island as a Category 3. According to the National Weather Service in Miami, almost all of Miami-Dade County saw peak gusts of Category 1 strength, 80 to 95 mph. Measured gusts included 101 mph on Virginia Key, 99 mph at an FAA sensor in Miami, 96 mph in Doral, 93 mph in West Miami and 90 mph in Coral Gables. Along Biscayne Bay, storm surge flooded 3 to 5 feet deep from Homestead to Downtown Miami and Brickell, with isolated spots in Coconut Grove and Brickell slightly above 6 feet. No Miami-Dade homes were completely destroyed, but 1,585 were damaged, about 1,000 of them significantly, and 55,012 insurance claims were filed in the county. Even a storm passing to the west can loosen tiles and shingles here, so an inspection after any close hurricane is worth scheduling.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "My Safe Florida Home matching grants",
+   "p": "Florida runs a state program that helps homeowners pay for wind upgrades, and Miami residents can apply. CBS News Miami reported in July 2024 that My Safe Florida Home reopened after new legislation added $200 million, enough to help nearly 20,000 Floridians. The grants are matching and go up to $10,000 for storm-related improvements. Examples named in the report include reinforcing roof-to-wall connections, upgrading roof coverings, and upgrading doors and windows. That year, applications opened in waves: low-income homeowners 60 and older could apply first starting July 1, followed by low-income homeowners of any age, then moderate-income groups, with all other eligible Florida homeowners able to apply from August 31. Funding rounds, priority windows and eligibility rules have changed from year to year, so read the current guidelines at MySafeFLHome.com before planning a roof project around a grant, and keep in mind that the City of Miami still requires a roofing permit for the work.",
+   "src": "https://www.cbsnews.com/miami/news/ready-to-strengthen-your-home-my-safe-florida-home-grant-program-reopens/",
+   "src_name": "CBS News Miami, My Safe Florida Home grant program reopens"
+  }
+ ]
+}

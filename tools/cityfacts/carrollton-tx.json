@@ -1,0 +1,27 @@
+{
+ "key": "Carrollton|TX",
+ "office": "City of Carrollton Building Inspection",
+ "src": "https://cityofcarrollton.com/departments/departments-a-f/building-inspection/faqs",
+ "src_name": "City of Carrollton, Building Inspection FAQs",
+ "facts": [
+  "Roofing permits are required only when structural members supporting the roofing system are being replaced.",
+  "Replacement roof decking may match the existing thickness, regardless of how much decking is replaced.",
+  "For emergency repairs, a permit application must be submitted to Building Inspection within the next working day.",
+  "Inspections are scheduled online through the CityServe Portal."
+ ],
+ "faq": "Usually not: Carrollton requires a roofing permit only when structural members that support the roof are being replaced.",
+ "notes": [
+  {
+   "h": "Baseball-size hail on June 6, 2018",
+   "p": "Western Carrollton took a direct hit in the early hours of June 6, 2018, when a storm dropped hail the size of baseballs. CBS Texas reported that Carrollton police confirmed significant property damage along Hebron Parkway and State Highway 121, and news crews found smashed windows across several blocks between Interstate 35E and the Sam Rayburn Tollway. Windows and skylights were shattered, tree branches came down, and at one apartment complex on Old Denton Road at least 10 cars were damaged. The damage path ran from Carrollton through Coppell to Arlington. Citing the Insurance Council of Texas, the station reported an estimated 20,000 structures and 25,000 vehicles damaged, with total insured losses of $425 million. After a storm like this, photograph any dents on gutters, vents and outdoor equipment, and have the roof itself checked before you file a claim.",
+   "src": "https://www.cbsnews.com/dfw/news/severe-storms-baseball-size-hail-hit-north-texas/",
+   "src_name": "CBS Texas, Storms drop baseball-sized hail on North Texas"
+  },
+  {
+   "h": "Minor Home Repair Program grants",
+   "p": "Carrollton's Community Development office runs a Minor Home Repair Program, funded through the federal Community Development Block Grant, for low-income homeowners who live in their homes. The city says eligible owners can receive up to $15,000 for repairs to the exterior of the home. Roof repair or replacement is on the list of eligible work, along with siding, fascia, trim, exterior painting, accessibility changes and emergency plumbing or electrical repairs. There is a catch for roofs: if your homeowner's policy covers the damage, you must file an insurance claim first, and the program steps in only if you are uninsured or your deductible is over $1,500. Foundation work, fences, tree removal, walkways and rental homes are not covered. Income limits and application steps come from Community Development, which can be reached at 972-466-4299 or communitydevelopment@cityofcarrollton.com. If a hail claim leaves you facing a large deductible, it is worth a call to see whether you qualify.",
+   "src": "https://www.cityofcarrollton.com/departments/departments-a-f/community-development/grants-incentives-impact/minor-home-repair-program",
+   "src_name": "City of Carrollton, Minor Home Repair Program"
+  }
+ ]
+}

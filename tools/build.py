@@ -1370,9 +1370,15 @@ def outlook_html(r, c, st, m, near):
         b0009 = max(0, 100 - d["pre2000"] - d["since2010"])
         due = round(d["hu"] / 22 / 10) * 10
         if due >= 50:
-            out.append(f"With about {d['hu']:,} homes and apartments, and a shingle roof lasting roughly 20 to 25 years, we estimate that around <b>{due:,} roofs a year</b> in {c} reach replacement age.")
+            out.append(_pick(c, st, "due", [
+                f"With about {d['hu']:,} homes and apartments, and a shingle roof lasting roughly 20 to 25 years, we estimate that around <b>{due:,} roofs a year</b> in {c} reach replacement age.",
+                f"Roughly <b>{due:,} {c} roofs a year</b> hit replacement age by our estimate ({d['hu']:,} housing units, shingles lasting 20 to 25 years), so local roofers stay busy and booking a few weeks ahead is normal.",
+                f"Spread {d['hu']:,} housing units over a 20 to 25 year shingle life and about <b>{due:,} roofs a year</b> in {c} come due."]))
         if b0009 >= 12:
-            out.append(f"About {b0009}% of homes here were built from 2000 to 2009. Most of those original roofs are now 17 to 26 years old, so that wave of houses is due for a first replacement now.")
+            out.append(_pick(c, st, "b09", [
+                f"About {b0009}% of homes here were built from 2000 to 2009. Most of those original roofs are now 17 to 26 years old, so that wave of houses is due for a first replacement now.",
+                f"{c} added a lot of housing in the 2000s (about {b0009}% of today's homes). If yours is one of them and still has its first shingles, it is at the age when most get replaced.",
+                f"Homes from 2000 to 2009 make up about {b0009}% of {c}; their builder-installed roofs are now 17 to 26 years old."]))
         if d.get("own") is not None and d["own"] < 50:
             out.append(f"Only about {d['own']}% of homes in {c} are owner-occupied, so many roofs here are a landlord's job; our <a href=\"/rental-property-roofing/\">rental property roofing guide</a> covers repairs, tenants and taxes.")
     if h:
@@ -1380,9 +1386,15 @@ def outlook_html(r, c, st, m, near):
         hp = _pct("h1", h["h1"]); wp = _pct("w", h["w"])
         if h["h1"] >= 1 and hp >= 60:
             disc = f" In {sname}, many insurers discount premiums for a Class 4 (impact-rated) roof, so ask your agent before you choose shingles." if st in IMPACT_DISCOUNT_ST else ""
-            out.append(f"{c} averages about <b>{per:.1f} reports a year of hail an inch or larger</b> within {HAIL['radius_mi']} miles, more than {hp}% of the cities we cover. That makes <a href=\"/impact-resistant-shingles/\">impact-resistant (Class 4) shingles</a> worth pricing on any new roof here.{disc}")
+            out.append(_pick(c, st, "olH", [
+                f"{c} averages about <b>{per:.1f} reports a year of hail an inch or larger</b> within {HAIL['radius_mi']} miles, more than {hp}% of the cities we cover. That makes <a href=\"/impact-resistant-shingles/\">impact-resistant (Class 4) shingles</a> worth pricing on any new roof here.{disc}",
+                f"Hail is the main roof risk in {c}: about {per:.1f} inch-plus reports a year nearby puts it ahead of {hp}% of our cities. Get a price on <a href=\"/impact-resistant-shingles/\">Class 4 impact-resistant shingles</a> next to standard ones.{disc}",
+                f"Expect hail. With roughly {per:.1f} severe reports a year within {HAIL['radius_mi']} miles (more than {hp}% of the places we cover), many {c} owners choose <a href=\"/impact-resistant-shingles/\">impact-resistant shingles</a> so the next storm is less likely to total the roof.{disc}"]))
         elif h["h1"] >= 1:
-            out.append(f"Severe hail is less common in {c} than in much of the country ({h['h1']} reports of inch-plus hail nearby in {n} years; {100 - hp}% of the cities we cover had more), so standard architectural shingles are usually enough unless you want an insurance discount.")
+            out.append(_pick(c, st, "olh", [
+                f"Severe hail is less common in {c} than in much of the country ({h['h1']} reports of inch-plus hail nearby in {n} years; {100 - hp}% of the cities we cover had more), so standard architectural shingles are usually enough unless you want an insurance discount.",
+                f"Because {100 - hp}% of the cities we track see more severe hail than {c}, impact-rated shingles are optional here; buy them for an insurance discount, not out of necessity.",
+                f"Hail is not the top roof risk in {c} ({h['h1']} inch-plus reports nearby in {n} years). Good architectural shingles usually suffice; check whether your insurer discounts Class 4 before paying extra."]))
         else:
             out.append(f"NOAA has no reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} in {n} years, so hail-rated shingles are rarely worth the extra cost here; sun, wind and water are the bigger concerns.")
         if h["w"] and wp >= 70:
@@ -1457,7 +1469,7 @@ def permits_html(c, st):
     f = CITYFACTS.get(f"{c}|{st}")
     if not f or not f.get("facts"): return ""
     lis = "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in f["facts"])
-    return (f'<h2 id="permits">Roof permits and local rules in {c}</h2><p>Reroofs around {c} are handled by the {html.escape(f["office"])}. What its published rules say:</p><ul>{lis}</ul>'
+    return (f'<h2 id="permits">Roof permits and local rules in {c}</h2><p>{("Reroofs around " + c + " are handled by the " + html.escape(f["office"]) + ". What its published rules say:") if f.get("office") else ("What " + html.escape(f["src_name"]) + " says about reroofs in " + c + ":")}</p><ul>{lis}</ul>'
             f'<p class="small">Source: <a href="{html.escape(f["src"])}" rel="nofollow noopener">{html.escape(f["src_name"])}</a>'
             + (f'; <a href="{html.escape(f["src2"])}" rel="nofollow noopener">{html.escape(f["src2_name"])}</a>' if f.get("src2") else "")
             + f'. Rules change; confirm with the office before work starts, and if your job needs a permit, make sure your roofer pulls it. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</p>')
@@ -1947,13 +1959,33 @@ def hail_history_html(c, st):
     yrs = f'{HAIL["first"]}&ndash;{HAIL["last"]}'; rad = HAIL["radius_mi"]
     sr, sn = HAIL_SRANK.get(k, (0, 0))
     if d["h1"] == 0:
-        lead = f"NOAA's storm database has no reports of hail an inch or larger within {rad} miles of {c} from {yrs}."
+        lead = _pick(c, st, "hl0", [f"NOAA's storm database has no reports of hail an inch or larger within {rad} miles of {c} from {yrs}.",
+                                    f"Damaging hail is rare here: from {yrs}, NOAA recorded no hail an inch or larger within {rad} miles of {c}."])
     else:
-        lead = (f"From {yrs}, the NOAA Storm Prediction Center logged <b>{d['h1']} reports of hail an inch or larger</b> within {rad} miles of {c}"
-                + (f", including <b>{d['h2']} of hail 2 inches or larger</b>" if d["h2"] else "")
-                + f". The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {HAIL['last'] - HAIL['first'] + 1} years.")
-    wind = (f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {round(d['wmax'] * 1.151)} mph." if d["wmax"] else ".")) if d["w"] else ""
-    rank = f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports." if sr and sn > 1 and d["h1"] else ""
+        _ny = HAIL['last'] - HAIL['first'] + 1; _hp = _pct("h1", d["h1"])
+        _big = f", including <b>{d['h2']} of hail 2 inches or larger</b>" if d["h2"] else ""
+        if _hp >= 60:
+            lead = _pick(c, st, "hl", [
+                f"{c} is in real hail country. From {yrs}, the NOAA Storm Prediction Center logged <b>{d['h1']} reports of hail an inch or larger</b> within {rad} miles{_big}, and stones reached {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail fell in {d['yrs']} of the {_ny} years.",
+                f"Severe hail showed up near {c} in {d['yrs']} of the {_ny} years from {yrs}: NOAA's Storm Prediction Center has <b>{d['h1']} reports of inch-plus hail</b> within {rad} miles{_big}, topping out at {d['hmax']:.2f} inches ({hail_name(d['hmax'])}).",
+                f"The biggest stone NOAA logged within {rad} miles of {c} from {yrs} was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}), one of <b>{d['h1']} reports of hail an inch or larger</b>{_big}. Hail that size was reported in {d['yrs']} of {_ny} years."])
+        elif d["h1"] <= 10:
+            lead = _pick(c, st, "hl", [
+                f"Hail damage is occasional rather than routine around {c}: NOAA's Storm Prediction Center logged {d['h1']} reports of hail an inch or larger within {rad} miles from {yrs}, the largest {d['hmax']:.2f} inches ({hail_name(d['hmax'])}).",
+                f"From {yrs}, NOAA has just {d['h1']} reports of inch-plus hail within {rad} miles of {c}, in {d['yrs']} of {_ny} years. The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])})."])
+        else:
+            lead = _pick(c, st, "hl", [
+                f"From {yrs}, the NOAA Storm Prediction Center logged <b>{d['h1']} reports of hail an inch or larger</b> within {rad} miles of {c}{_big}. The largest was {d['hmax']:.2f} inches ({hail_name(d['hmax'])}). Severe hail was reported in {d['yrs']} of those {_ny} years.",
+                f"Severe hail reached the {c} area in {d['yrs']} of the {_ny} years from {yrs}, with <b>{d['h1']} NOAA reports of inch-plus stones</b> within {rad} miles{_big}; the biggest measured {d['hmax']:.2f} inches ({hail_name(d['hmax'])}).",
+                f"NOAA storm reports put {d['h1']} hail events of an inch or more within {rad} miles of {c} from {yrs}{_big.replace('<b>', '').replace('</b>', '')}. Stones topped out at {d['hmax']:.2f} inches ({hail_name(d['hmax'])})."])
+    _g = f"{round(d['wmax'] * 1.151)} mph" if d.get("wmax") else ""
+    wind = (_pick(c, st, "wd", [
+        f" The same database has {d['w']} reports of damaging wind (58 mph or more) nearby" + (f", with gusts measured or estimated up to {_g}." if _g else "."),
+        f" Wind matters too: {d['w']} reports of 58 mph-plus gusts nearby" + (f", the strongest about {_g}." if _g else "."),
+        f" Over the same years there were {d['w']} damaging-wind reports (58 mph or stronger) within {rad} miles" + (f", peaking near {_g}." if _g else ".")])) if d["w"] else ""
+    rank = _pick(c, st, "rk", [f" That ranks {c} <b>#{sr} of {sn}</b> {STATES[st][0]} cities on our site for severe hail reports.",
+                               f" Among the {sn} {STATES[st][0]} cities we cover, {c} is <b>#{sr}</b> for severe hail reports.",
+                               f" ({STATES[st][0]} rank on our site: <b>{sr} of {sn}</b> cities for severe hail.)"]) if sr and sn > 1 and d["h1"] else ""
     tip = (" See <a href=\"/hail-damage-roof/\">what roof hail damage looks like</a>." if d["h1"] else "") + (f" If a storm hits {c}, here's <a href=\"/storm-damage/\">what to do about roof storm damage</a>." if d["w"] else "") + (f" Filing a hail claim? Read <a href=\"{guides12.hail_path(st)}\">{STATES[st][0]} hail roof claim rules and contacts</a>." if d["h1"] and st in guides12.HAIL_CLAIM_STATES else "")
     return (f'<h2 id="hail">Hail and wind history near {c}</h2><p>{lead}{wind}{rank}{tip}</p>'
             f'<p class="small">Source: <a href="{HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a>. '
@@ -2015,6 +2047,11 @@ NOW_YEAR = int((os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat())[:
 def census_for(c, st):
     return CENSUS["cities"].get(_hk(c, st)) if CENSUS else None
 
+def _pick(c, st, salt, opts):
+    """Stable per-city choice between phrasings, so the same data reads differently from town to town."""
+    import zlib
+    return opts[zlib.crc32(f"{c}|{st}|{salt}".encode()) % len(opts)]
+
 def _ord(n): return {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth"}.get(n, f"{n}th")
 
 def roof_round(yb):
@@ -2033,20 +2070,57 @@ def housing_html(c, st, avg):
         life = f"At about {age} years old, the typical {c} home is likely still on its <b>first roof</b>, now at or near the end of its life."
     else:
         life = f"At about {age} years old, the median {c} home is likely on its <b>{_ord(rnd)} roof</b> by now."
-    p1 = f"The median home in {c} was built in <b>{yb}</b>, {cmp}. {life} About <b>{d['pre2000']}%</b> of homes here predate 2000."
+    if yb <= 1960:
+        p1 = _pick(c, st, "h1", [
+            f"{c} is an old-house town. Half its homes were built in <b>{yb}</b> or earlier ({cmp}), and {d['pre2000']}% went up before 2000. {life}",
+            f"Census records put the median build year for {c} homes at <b>{yb}</b>, {cmp}. {life} Only about {100 - d['pre2000']}% of the housing here is from 2000 or later.",
+            f"Most {c} homes have been through several roofs already: the median house dates to <b>{yb}</b> ({cmp}), and <b>{d['pre2000']}%</b> were standing before 2000. {life}"])
+    elif yb <= 1985:
+        p1 = _pick(c, st, "h1", [
+            f"Much of {c} was built in the postwar and 1970s growth years: the median home dates to <b>{yb}</b>, {cmp}. {life} About <b>{d['pre2000']}%</b> of homes predate 2000.",
+            f"{life} That estimate comes from the median build year of <b>{yb}</b> for {c} homes, {cmp}; <b>{d['pre2000']}%</b> of the housing predates 2000.",
+            f"A typical {c} house was built around <b>{yb}</b> ({cmp}). {life} Roughly {d['pre2000']} in 100 homes here were built before 2000."])
+    elif yb <= 2004:
+        p1 = _pick(c, st, "h1", [
+            f"{c} grew fast in the 1980s and 1990s, and its median home was built in <b>{yb}</b>, {cmp}. {life} {d['pre2000']}% of homes predate 2000.",
+            f"With a median build year of <b>{yb}</b> ({cmp}), {c} has a lot of houses whose original shingles are wearing out at the same time. {life}",
+            f"{life} The median {c} home was built in <b>{yb}</b>, {cmp}, and about {d['pre2000']}% of homes went up before 2000."])
+    else:
+        p1 = _pick(c, st, "h1", [
+            f"{c} is one of the newer places we cover: the median home was built in <b>{yb}</b>, {cmp}. {life}",
+            f"Most of {c} is recent construction, with a median build year of <b>{yb}</b> ({cmp}); only {d['pre2000']}% of homes predate 2000. {life}"])
     extra = []
     if d["pre1940"] >= 15:
-        extra.append(f"About {d['pre1940']}% of {c}'s homes date from before 1940. Older houses often have board decking, several layers of old shingles, or slate and tile that needs a specialist, so ask for a tear-off quote that prices decking repairs per sheet.")
+        extra.append(_pick(c, st, "pre40", [
+            f"About {d['pre1940']}% of {c}'s homes date from before 1940. Older houses often have board decking, several layers of old shingles, or slate and tile that needs a specialist, so ask for a tear-off quote that prices decking repairs per sheet.",
+            f"Pre-1940 houses make up about {d['pre1940']}% of {c}'s housing. On a house that old, expect plank (board) decking under the shingles, sometimes two or three old layers, and chimneys that need new flashing; a fair quote lists a per-sheet price for any decking that has to be replaced.",
+            f"{c} still has a large share of prewar homes (about {d['pre1940']}% built before 1940). Steep roofs, dormers, slate or tile and plank decking are common on houses of that age, and they take more labor than a simple ranch roof, so get the tear-off and decking prices in writing."]))
     elif d["pre1980"] >= 50:
-        extra.append(f"About {d['pre1980']}% of homes here were built before 1980. Many of those have undersized attic ventilation, so a re-roof is a good time to fix it, which helps the new shingles last longer.")
+        extra.append(_pick(c, st, "pre80", [
+            f"About {d['pre1980']}% of homes here were built before 1980. Many of those have undersized attic ventilation, so a re-roof is a good time to fix it, which helps the new shingles last longer.",
+            f"Houses built before 1980 are {d['pre1980']}% of {c}'s stock. Attics from that era were often vented for a different roof and less insulation, so ask the roofer to check intake and exhaust vents when the old shingles come off.",
+            f"In {c}, {d['pre1980']} of every 100 homes predate 1980. If yours is one of them, a replacement is the cheapest moment to add ridge and soffit venting, since a hot, damp attic shortens shingle life."]))
     if d["since2010"] >= 25:
-        extra.append(f"About {d['since2010']}% of {c}'s homes were built in 2010 or later. Newer subdivisions often have builder-grade shingles, so have them checked after a hailstorm even if the roof is young; insurance claims have deadlines.")
+        extra.append(_pick(c, st, "s2010", [
+            f"About {d['since2010']}% of {c}'s homes were built in 2010 or later. Newer subdivisions often have builder-grade shingles, so have them checked after a hailstorm even if the roof is young; insurance claims have deadlines.",
+            f"Roughly {d['since2010']}% of homes in {c} are from 2010 or later. A young roof can still be totaled by one storm, and most policies give you a limited time to report damage, so do not skip an inspection just because the house is new.",
+            f"New construction is a big part of {c}: about {d['since2010']}% of homes date from 2010 on. Builders usually install entry-level shingles, so owners of newer houses here often upgrade to impact- or wind-rated shingles at the first replacement."]))
     money = []
     if d.get("val"):
         pct = round(100 * avg / d["val"], 1)
-        money.append(f"The median owner-occupied home in {c} is worth about <b>${d['val']:,}</b>, so a typical roof replacement here (about ${avg:,}) costs roughly {pct}% of a home's value.")
+        if pct >= 6:
+            money.append(f"Against a median home value of about <b>${d['val']:,}</b>, a typical {c} roof (about ${avg:,}) is a big expense, roughly {pct}% of what the house is worth, so repair-versus-replace and financing questions matter more here than in pricier markets.")
+        elif pct <= 2.5:
+            money.append(f"{c} homes are expensive (median owner-occupied value about <b>${d['val']:,}</b>), so a typical roof at about ${avg:,} is only around {pct}% of a home's value, and buyers here notice an old or patched roof.")
+        else:
+            money.append(_pick(c, st, "val", [
+                f"The median owner-occupied home in {c} is worth about <b>${d['val']:,}</b>, so a typical roof replacement here (about ${avg:,}) costs roughly {pct}% of a home's value.",
+                f"A new roof at about ${avg:,} works out to roughly {pct}% of the <b>${d['val']:,}</b> median home value in {c}.",
+                f"With {c}'s median home worth about <b>${d['val']:,}</b>, the typical replacement (about ${avg:,}) runs near {pct}% of the house's value."]))
     own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
-    money.append(f"{c} has about {d['hu']:,} homes and apartments.{own}")
+    money.append(_pick(c, st, "hu", [f"{c} has about {d['hu']:,} homes and apartments.{own}",
+                                     f"Housing units in {c}: about {d['hu']:,}.{own}",
+                                     f"The Census counts roughly {d['hu']:,} housing units in {c}.{own}"]))
     due = f'<p class="toolpromo"><b>Is your {c} roof due?</b> <a href="{ROOFDUE_PATH}?c={slug(c)}-{st.lower()}" data-due-link>Check your roof&rsquo;s age against {c} homes and storm records &rarr;</a></p>'
     return (f'<h2 id="homes">Homes and roof age in {c}</h2><p>{p1}</p>' + due + "".join(f"<p>{x}</p>" for x in extra) + f'<p>{" ".join(money)}</p>'
             f'<p class="small">Source: U.S. Census Bureau, <a href="{CENSUS["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({CENSUS["acs"]}), Census {d.get("kind", "place")} "{html.escape(d["place"])}". '

@@ -1,0 +1,17 @@
+{
+ "key": "Enterprise|NV",
+ "notes": [
+  {
+   "h": "Clark County wind design and the ban on wood roofs",
+   "p": "Enterprise is an unincorporated town, so roof work there falls under Clark County Building and Fire Prevention and the Southern Nevada amendments to the 2024 International Residential Code. In the county's amended table of design criteria, the design wind speed is 98 mph for every elevation band below 3,900 feet, and above that elevation the table defers to the International Building Code. Exposure category C applies unless an applicant justifies a different one under the code. Roofs must be designed for whichever is greater, the code's roof live load or the ground snow load. The amendments also take a firm line on wood: section R905.7 states that the installation of wood shingles is not permitted, and section R905.8 says the same about wood shakes. For an Enterprise homeowner planning a replacement, that rules out cedar from the start. When you compare bids, ask each installer to confirm in writing that the fastening method meets the county's current wind design values for your home.",
+   "src": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:1bb5e7a7-96e5-4940-82c6-d6903f7c5695/original/as/2024-IRC-Southern-NV-Amendments---Clark-County-Amended.pdf",
+   "src_name": "Clark County, 2024 IRC Southern Nevada Amendments (Clark County Amended)"
+  },
+  {
+   "h": "The July 1, 2025 valley windstorm",
+   "p": "Desert thunderstorms can turn violent with little notice, and the evening of Tuesday, July 1, 2025, showed how quickly it happens in the Las Vegas Valley. FOX Weather reported that an intense windstorm kicked up a dust storm across Clark County, with a 60 mph gust measured at Harry Reid International Airport and gusts of at least 70 mph at observation stations around Henderson. More than 30,000 NV Energy customers lost power, and multiple power poles snapped, mainly in the western and northern suburbs. The National Weather Service warning issued for the storm cautioned that the winds could damage roofs, trees and other structures. Storms like this one tend to strike in summer, when many households are focused on heat rather than wind. After a gusty evening, walk around the house and look for cracked or shifted roof tiles, lifted shingle edges, and debris on the roof or in the yard. Photograph anything you find before cleaning up, since those dated pictures help if you file a claim.",
+   "src": "https://www.foxweather.com/weather-news/clark-county-damage-nevada",
+   "src_name": "FOX Weather, Intense windstorm sweeps through Las Vegas, creating dust storm and knocking out power"
+  }
+ ]
+}

@@ -33,7 +33,8 @@ def main():
             gsc[r["url"]] = int(r["impressions_90d"])
     facts = json.load(open(os.path.join(HERE, "cityfacts.json")))
     import glob
-    keys = [k for k in facts if "|" in k] + [json.load(open(f))["key"] for f in glob.glob(os.path.join(HERE, "cityfacts", "*.json"))]
+    # A per-city file counts as researched only with 2+ sourced notes; thinner files stay in the queue for another pass.
+    keys = [k for k in facts if "|" in k] + [d["key"] for d in (json.load(open(f)) for f in glob.glob(os.path.join(HERE, "cityfacts", "*.json"))) if len(d.get("notes", [])) >= 2]
     researched = {f"/roofers/{slug(k.split('|')[0])}-{k.split('|')[1].lower()}/" for k in keys}
     audit = os.path.join(HERE, "reports", "thin-audit-2026-12-16.csv")
     with open(audit) as f:

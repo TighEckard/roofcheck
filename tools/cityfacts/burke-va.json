@@ -1,0 +1,26 @@
+{
+ "key": "Burke|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County Land Development Services, When Is a Permit Required",
+ "facts": [
+  "Fairfax County lists replacement of roof shingles on residential buildings as work that does not require a permit.",
+  "Replacing less than 256 square feet (9 boards) of roof plywood does not need a permit, unless the plywood must be fire rated, such as on townhomes.",
+  "The county lists roof repairs among residential miscellaneous work that does require a permit, and refers questions to Land Development Services at 703-222-0801."
+ ],
+ "faq": "According to Fairfax County Land Development Services, simply replacing roof shingles on a Burke home does not require a permit, but roof repairs and replacing 256 square feet or more of roof plywood (or any fire-rated plywood, such as on townhomes) do.",
+ "notes": [
+  {
+   "h": "The June 22, 2026 Burke microburst",
+   "p": "A severe storm on June 22, 2026, hit Fairfax County hardest in the Burke area. The National Weather Service determined that a strong downburst struck about one mile northwest of Burke, with estimated peak winds of 90 mph around Lake Royal. Many trees were snapped midway, uprooted or stripped of large branches, and they fell onto cars, power lines, roads and homes, causing substantial damage. Fairfax County said FEMA individual assistance was not available because the impacts did not meet federal criteria, which left recovery largely to homeowners and their insurers. Land Development Services inspected damaged homes and posted color-coded placards, and the county noted that rebuilding may require permits even for the same structure. It also warned about contractor solicitation, insurance and charity scams in the storm's wake. If a tree lands on your house, record the damage in photos and video before cleanup, keep every receipt, call your insurer promptly and verify that anyone you hire holds a Virginia license.",
+   "src": "https://www.fairfaxcounty.gov/emergency/burke-microburst-incident",
+   "src_name": "Fairfax County Emergency Information, National Weather Service Determines Microburst Hit Burke"
+  },
+  {
+   "h": "Snowmageddon and Fairfax County's snow records",
+   "p": "Burke residents who lived through February 2010 have seen how much snow a Northern Virginia roof can be asked to hold. Fairfax County's one-day snowfall record is 25.5 inches, set on February 6, 2010, during the storm known as Snowmageddon, according to a Patch review of government weather data. The county's three-day record of 33.5 inches was recorded the following day. Nearby Alexandria picked up 14.4 inches on that same February 6, and Virginia's statewide one-day record, 36.6 inches, fell in Loudoun County on January 24, 2016. Big storms like these are not an every-winter event here, which is exactly why they catch homeowners off guard. When a major snowfall is forecast, clear gutters and downspouts ahead of time so meltwater has somewhere to go. Afterward, watch for ice building up along the eaves and for water stains on upstairs ceilings, and use a roof rake from the ground rather than climbing onto a snow-covered roof.",
+   "src": "https://patch.com/virginia/vienna/snowiest-day-record-day-fairfax-co-saw-25-5-inches-fall",
+   "src_name": "Patch, Snowiest Day On Record: Fairfax Co. Saw 25.5 Inches Fall"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Madera|CA",
+ "office": "City of Madera Building Division",
+ "src": "https://www.madera.gov/media/bc3j3be2/bdp25-03-reroofs-procedures-and-inspections.pdf",
+ "src_name": "City of Madera, Building Division Policy BDP 25-03: Reroofs Procedures and Inspections",
+ "facts": [
+  "A residential permit is required when 100 square feet (1 square) or more of an existing roof is re-roofed in any 12-month period; less than that is treated as a repair.",
+  "Overlays need a permit and prior approval, and a maximum of two layers of composition shingles is allowed.",
+  "Four inspections are listed: pre-roof, roof deck nailing, felt and batten, and final roof.",
+  "The submittal includes a permit application, the city's Re-Roof Packet with energy compliance and attic ventilation forms, and copies of the product's ICC-ES report."
+ ],
+ "faq": "Yes, the City of Madera requires a permit when 100 square feet or more of a home's roof is re-roofed within any 12-month period.",
+ "notes": [
+  {
+   "h": "Madera's four reroof inspections",
+   "p": "The City of Madera Building Division spells out its reroof process in policy BDP 25-03, effective 12/08/25. Work begins with a pre-roof inspection that checks for water damage or deterioration and, on an overlay, confirms that only one existing layer is in place. Next comes a roof deck nailing check: for 7/16 inch OSB or 1/2 inch plywood, the policy calls for 8d common nails at 6 inches on center at the edges and 12 inches in the field, with sheathing gapped 1/8 inch. A felt and batten inspection follows, looking at underlayment at valleys and batten spacing. The final covers flashing, drip edge, attic ventilation, sealed penetrations and cool roof paperwork, and the inspector also needs to get inside to verify smoke and carbon monoxide alarms. An engineering analysis is required if the total roof covering weight exceeds 7 psf or the framing's capacity cannot be determined. Plan for someone to be home on final inspection day so the alarm check does not hold up sign-off.",
+   "src": "https://www.madera.gov/media/bc3j3be2/bdp25-03-reroofs-procedures-and-inspections.pdf",
+   "src_name": "City of Madera, Building Division Policy BDP 25-03: Reroofs Procedures and Inspections"
+  },
+  {
+   "h": "Cool roof rules under California's energy code",
+   "p": "Madera's Building Division posts California Energy Commission guidance on cool roofs for low-rise homes, and its reroof policy asks for cool roof documentation at final inspection. In that guidance, the cool roof requirements for an existing home kick in when more than fifty percent of the roof is replaced. The rules treat low-sloped roofs, with a rise to run of 2:12 or less, differently from steep-sloped roofs above 2:12. Only aged solar reflectance and thermal emittance values listed in the Cool Roof Rating Council's Rated Products Directory may be used, and qualifying products carry a CRRC label showing those numbers. Steep-sloped roofs have several exceptions, among them R-38 ceiling insulation, a radiant barrier in the attic, no ducts in the attic, or R-2 or greater insulation above the roof deck. Before choosing a shingle or tile color, check its CRRC label and ask whether your attic setup qualifies for one of the exceptions.",
+   "src": "https://www.madera.gov/media/q0ffkahz/2019_low-rise_residential_cool_roof.pdf",
+   "src_name": "California Energy Commission (hosted by City of Madera), Low-Rise Residential Cool Roof"
+  },
+  {
+   "h": "CalHome repair help for Madera owners",
+   "p": "Owners who live in their homes within the City of Madera may be able to get help with repairs through the CalHome Owner Occupied Rehabilitation Program. The city runs it with the California Department of Housing and Community Development and offers grants and low-interest loans for rehabilitation or repair of owner-occupied homes, including health, safety and energy-efficiency upgrades and accessibility changes for residents with disabilities. Repayment may be deferred or forgiven under certain income and occupancy conditions. To qualify, the home must be your primary residence, your household must meet income limits set by HCD, and you must be a City of Madera resident. Funding is limited and awarded on a first-come or prioritized basis under the program rules. The city's Grants Department handles applications, eligibility checklists and timelines, and can be reached at City Hall, 205 W 4th Street, or (559) 661-5400. If an aging roof is a safety concern, ask whether it fits the program before you sign a contract.",
+   "src": "https://www.madera.gov/living-in-madera/housing-grants-assistance-programs/calhome-owner-occupied-rehabilitation-program/",
+   "src_name": "City of Madera, CalHome Owner Occupied Rehabilitation Program"
+  }
+ ]
+}
