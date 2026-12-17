@@ -1445,6 +1445,12 @@ def where_html(r):
     return f"<p>{c} is about {mi} miles {_dir(b, r)} of {hub}.{rk_s} {reach}</p>"
 
 CITYFACTS = {k: v for k, v in json.load(open(os.path.join(ROOT, "tools", "cityfacts.json"), encoding="utf-8")).items() if not k.startswith("_")}
+# One file per city in tools/cityfacts/ (key "City|ST" inside), so parallel research runs never collide.
+# Same fields as cityfacts.json; a per-city file adds to (and overrides fields of) any entry there.
+import glob as _glob
+for _f in sorted(_glob.glob(os.path.join(ROOT, "tools", "cityfacts", "*.json"))):
+    _d = json.load(open(_f, encoding="utf-8"))
+    CITYFACTS.setdefault(_d["key"], {}).update({k: v for k, v in _d.items() if k != "key"})
 
 def permits_html(c, st):
     """Researched permit/code facts for a city (tools/cityfacts.json), each set tied to an official source."""
