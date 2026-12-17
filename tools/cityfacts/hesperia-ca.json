@@ -1,0 +1,27 @@
+{
+ "key": "Hesperia|CA",
+ "office": "City of Hesperia Building & Safety / Community Development, 9700 Seventh Ave, Hesperia, CA 92345",
+ "src": "http://www.hesperiaca.gov/92/Building-SafetyCommunity-Development",
+ "src_name": "City of Hesperia, Building & Safety / Community Development",
+ "facts": [
+  "A building permit is required for re-roofing more than 25% of a roof.",
+  "Building & Safety can be reached at (760) 947-1311 or building@hesperiaca.gov.",
+  "The office is open Monday to Thursday 7:30 a.m. to 5:30 p.m. and Friday 7:30 a.m. to 4:30 p.m.; on the 2nd and 4th Wednesday it opens at 9:00 a.m.",
+  "The department offers consumer guides on hiring a contractor, including one written for seniors."
+ ],
+ "faq": "Yes, the City of Hesperia requires a building permit when you re-roof more than 25% of your roof.",
+ "notes": [
+  {
+   "h": "Hesperia's roof design numbers",
+   "p": "Hesperia's Building & Safety division publishes the design values it uses with the 2025 California codes, and a few of them matter directly for roofs. For ordinary homes, which fall under Risk Category II, the design wind speed is 105 mph as a 3-second gust, and the city says most areas can be treated as wind exposure category C, the more open-terrain setting. The ground snow load is just 5 pounds per square foot, so wind, not snow, is usually the bigger concern on a High Desert roof. Gutters and drains are sized for rainfall of 3 inches per hour. The city sits in California energy climate zone 14, which shapes insulation and energy rules when a roof is replaced. The adopted package also includes the California Wildland-Urban Interface Code. For a homeowner, the practical point is to choose shingles or tiles rated for at least the local wind speed and to make sure edges and ridges are fastened to match.",
+   "src": "https://www.hesperiaca.gov/101/Building-Codes",
+   "src_name": "City of Hesperia, Building Codes"
+  },
+  {
+   "h": "How old Hesperia's homes are",
+   "p": "Hesperia's housing element draft, based on 2015 to 2019 Census survey data, shows a housing stock built mostly in the 1970s and 1980s. Of about 29,100 homes counted, 30.5% were built in the 1970s and 25.7% in the 1980s, while another 15% date from the 1990s and 16.1% from 2000 to 2009. Roughly 40% of homes were built before 1980, and almost none predate 1940. Single-family detached houses make up about 81% of all units, and mobile homes about 5%. A city survey of 454 homes led staff to estimate that about 1,396 units need some rehabilitation. The same plan names an Owner-Occupied Housing Rehabilitation Program for lower- and moderate-income owners. Many Hesperia houses are now roughly 35 to 55 years old. If your home dates from that era, ask for a deck inspection when the old roof comes off.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/hesperia-6th-draft040522.pdf",
+   "src_name": "California HCD, City of Hesperia 6th Cycle Housing Element Draft"
+  }
+ ]
+}

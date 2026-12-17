@@ -1,0 +1,28 @@
+{
+ "key": "Houston|TX",
+ "office": "City of Houston, Houston Public Works (Houston Permitting Center), 1002 Washington Ave., Houston, TX 77002",
+ "src": "https://www.houstonpermittingcenter.org/hpwcode1140",
+ "src_name": "Houston Permitting Center, Residential Roofing Permit",
+ "facts": [
+  "A Residential Roofing Permit covers a re-roof or a roofing overlay on a home.",
+  "Plan review and inspection are both required, and the permit and worksheet must stay on site until final approval.",
+  "The base fee follows the City of Houston fee schedule, plus a $33.56 administrative fee.",
+  "The permit is valid for 6 months, does not need renewal, and processing takes about 10 business days.",
+  "Applications go through an iPermits account; inspections can be scheduled online or by phone at 713-222-9922, with reinspection requests to 832-394-8840."
+ ],
+ "faq": "Yes; the City of Houston requires a Residential Roofing Permit for a re-roof or roofing overlay on a home, with plan review and an inspection before final approval.",
+ "notes": [
+  {
+   "h": "The May 16, 2024 derecho",
+   "p": "On the evening of May 16, 2024, a line of severe thunderstorms raced across the Houston area. A National Weather Service Houston/Galveston report of measured wind gusts from that night lists 78 mph at the San Jacinto River at I-10 at 7:01 p.m., 74 mph at a Houston Ship Channel station a minute later, and 71 mph at a University of Houston site at 6:55 p.m. A station in Cypress recorded 65 mph at 6:15 p.m., and several other stations around the city logged gusts of 40 to 57 mph between about 6:00 and 6:45 p.m. The NWS notes that these readings come from a mix of equipment and are not all official, and point sensors often miss the strongest gusts. Winds like these can peel back shingles at the edges and ridge, lift flashing, and throw branches onto roofs. After a fast storm, walk the property, look for missing shingle pieces or heavy granule loss in the gutters, and photograph any damage before you file an insurance claim.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202405170246-KHGX-NOUS44-PNSHGX",
+   "src_name": "National Weather Service Houston/Galveston, Public Information Statement on peak wind gusts, May 16, 2024 (Iowa Environmental Mesonet archive)"
+  },
+  {
+   "h": "Hurricane Beryl, July 8, 2024",
+   "p": "Hurricane Beryl came ashore on the upper Texas coast early on July 8, 2024. The National Weather Service Houston/Galveston post-storm report lists a peak gust of 73 knots, about 84 mph, at Houston Hobby Airport and 72 knots, about 83 mph, at Bush Intercontinental, with sustained winds of 47 and 51 knots at those sites. The report warns that these station readings probably did not catch the true peak winds. Rain was heavy too: several gauges in and around Houston collected more than 13 inches, led by 14.88 inches east of Hilshire Village. Falling trees and power lines caused widespread outages, and the NWS counted seven direct deaths, five of them from falling trees. For Houston homeowners, the lesson is that trees and wind-driven rain do as much harm to roofs as wind alone. Trim limbs that hang over the house before hurricane season, keep gutters clear, and if a storm opens up the roof, cover it with a tarp quickly to limit water damage inside.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Post-Tropical Cyclone Report, Hurricane Beryl"
+  }
+ ]
+}

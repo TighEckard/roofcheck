@@ -1,0 +1,29 @@
+{
+ "key": "Coeur d'Alene|ID",
+ "office": "City of Coeur d'Alene Customer Service Center, City Hall, 710 E. Mullan Avenue, Coeur d'Alene, ID",
+ "src": "https://www.cdaid.org/government/departments/building-services/faq/",
+ "src_name": "City of Coeur d'Alene Building Services, Frequently Asked Questions",
+ "facts": [
+  "On most re-roof applications, a permit can be obtained over the counter.",
+  "Re-roofing requires replacing any dry rot or fungus-damaged wood, plus new roofing, flashing, and ventilation of enclosed spaces.",
+  "Re-roofs require at least Class A or B, 25-year roofing.",
+  "The city's design criteria are a roof snow load of 40 pounds per square foot and a ground snow load of 60 pounds per square foot.",
+  "Contractor registration is required for all work, and the city will not accept a permit application without proof of registration under Idaho Code 54-5209 unless the applicant is exempt.",
+  "Property owners may work on their own property but must meet all codes and ordinances and complete an Owner-Builder statement."
+ ],
+ "faq": "Yes; the City of Coeur d'Alene issues re-roof permits, usually over the counter at City Hall, and requires proof of Idaho contractor registration unless the owner does the work under an Owner-Builder statement or is otherwise exempt.",
+ "notes": [
+  {
+   "h": "What Coeur d'Alene inspects on a reroof",
+   "p": "The City of Coeur d'Alene's reroof permit application, revised at the end of 2022, shows what inspectors expect on a roof job. The form asks how many layers of roofing are already on the house and whether the roof will be stripped down to the sheathing. It then lists the inspections that may apply: the existing roof covering before any re-cover, any new roof sheathing, the underlayment after the old roof comes off and before the new roof goes on, and a final inspection when the work is done. Each inspection must be scheduled 24 hours ahead by calling (208) 769-2391. The form also says roof decks must be solidly sheathed, ice barrier underlayment must be installed per the IRC or IBC, and the installer must tell the building department about any dry rot or structural problems found. The permit includes a non-refundable $40 processing fee. Make sure your contractor books each inspection before the work is covered up.",
+   "src": "https://www.cdaid.org/files/Building/Commerical/Reroof_Permit_Application_update_Dec_2022.pdf",
+   "src_name": "City of Coeur d'Alene, Reroof Permit Application"
+  },
+  {
+   "h": "The November 17, 2015 windstorm",
+   "p": "On November 17, 2015, a powerful windstorm swept across north Idaho and eastern Washington. The Coeur d'Alene Press reported that gusts in Coeur d'Alene had reached 60 mph by 5 p.m. that day, while the National Weather Service recorded a 74 mph gust at the Spokane airport. A local meteorologist quoted in the story pointed out that 74 mph is the sustained wind speed of a Category 1 hurricane. Wind of that strength can lift shingle tabs, loosen ridge caps and flashing, and drop heavy limbs onto roofs. Because storms like this often arrive in late fall, damage can go unnoticed until snow and ice sit on the roof and water starts finding its way in. After a big wind event, scan the roof from the ground, look for shingle pieces in the yard, and check the attic for daylight or damp spots. Fix loose or missing shingles before winter sets in, when repairs are harder and leaks get worse.",
+   "src": "https://cdapress.com/news/2015/nov/17/wind-speeds-clocked-at-60-mph-in-cda-5",
+   "src_name": "Coeur d'Alene Press, Wind speeds clocked at 60 mph in CdA"
+  }
+ ]
+}

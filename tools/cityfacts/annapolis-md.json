@@ -1,0 +1,25 @@
+{
+ "key": "Annapolis|MD",
+ "office": "City of Annapolis Department of Planning and Zoning",
+ "src": "https://www.annapolis.gov/1064/Building-Permit-Information",
+ "src_name": "City of Annapolis, Building Permit Information",
+ "facts": [
+  "Anyone who plans to alter or repair a building must first apply to the Director for any permit the City Code requires.",
+  "Exterior projects in the Historic District need a certificate of approval under City Code Chapter 21.56, whether or not they are exempt from a building permit.",
+  "Applicable permit fees must be paid, and permits can be applied for through the City's online permit services."
+ ],
+ "notes": [
+  {
+   "h": "Roofs in the Annapolis Historic District",
+   "p": "Much of downtown Annapolis lies in a protected historic district. The colonial core became a National Historic Landmark District in 1965, an enlarged district was listed on the National Register in 1984, and the city passed its first local historic district ordinance in 1968. The Historic Preservation Commission's design manual says it reviews the replacement of building parts such as roofs, and it reviews all exterior changes, even ones that cannot be seen from the street. The manual notes that the gable roof is the main roof form in the district. For new or rebuilt gables it calls for a pitch of no less than 7-in-12 and generally no more than 10-in-12, unless matching a steeper existing roof, and it does not allow modern simplified mansard roofs. Shed roofs covered with sheet metal may be low-pitched. If you own a house in the district, contact the Commission's staff before choosing materials, because even a like-for-like reroof is subject to review.",
+   "src": "https://www.annapolis.gov/DocumentCenter/View/2157/Historic-District-Design-Manual-PDF",
+   "src_name": "City of Annapolis, Historic District Design Manual"
+  },
+  {
+   "h": "The September 1, 2021 tornado",
+   "p": "On September 1, 2021, the remnants of Hurricane Ida produced an EF-2 tornado that crossed Anne Arundel County and ended about a mile north of Annapolis. The National Weather Service in Sterling estimated peak winds of 125 mph, a path 11.5 miles long, and a maximum width of 200 yards; it reached its peak strength in western Annapolis around 2:20 p.m. Several homes near Forest Drive and Parole Street had roof damage, and one house lost its entire roof. Near West Street and Lee Street a warehouse lost most of its metal-truss roof and another commercial building lost its roof and upper walls. More residential roof damage was found on Bowman Court, and trees were snapped near Weems Creek and Rowe Boulevard. Nobody was killed or hurt. The event is a reminder that a weakened tropical storm can still bring tornado-strength wind. After a wind event, check for lifted shingles, loose flashing and damaged edges before the next rain.",
+   "src": "https://weather.gov/lwx/IdaTors",
+   "src_name": "National Weather Service Baltimore/Washington, Tornadoes from the Remnants of Ida"
+  }
+ ]
+}

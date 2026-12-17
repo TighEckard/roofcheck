@@ -1,0 +1,37 @@
+{
+ "key": "McKinney|TX",
+ "office": "City of McKinney Building Inspections Department, 401 E Virginia St, McKinney, Texas 75069",
+ "src": "https://www.mckinneytexas.org/DocumentCenter/View/7376/Roof-Packet",
+ "src_name": "City of McKinney Building Inspections, Re-Roofing Requirements (Roof Permit Packet)",
+ "facts": [
+  "A permit is required for all roofing projects, and the permit must be posted where it can be clearly seen from the street.",
+  "The residential re-roof permit is a flat fee of $200.",
+  "All existing layers must be torn off before a new roof covering goes on when, among other conditions, the roof already has two or more layers of any type of covering.",
+  "Only a building final inspection is required unless the permit says otherwise; it checks shingles, flashing, moldings, re-attached and flashed plumbing and gas vents, and debris removal.",
+  "Drip edge is required on all asphalt shingle roofing projects.",
+  "Exhaust vents must have dampers and screens, clothes dryer vents must not be screened, and damaged vents and flashing must be replaced.",
+  "If solar panels are removed and reinstalled, a separate electrical permit is also needed.",
+  "The packet notes that Texas does not license roofing contractors and does not require them to carry insurance."
+ ],
+ "faq": "Yes. McKinney requires a permit for every roofing project, with a $200 flat fee for a residential re-roof and a final inspection when the work is done.",
+ "notes": [
+  {
+   "h": "The April 3, 2014 hailstorm",
+   "p": "On the evening of April 3, 2014, severe storms crossed North Texas and dropped large hail across Collin County. The National Weather Service in Fort Worth logged hail 2 inches across about 3 miles northwest of McKinney, near Highway 380 and Lake Forest Drive, and 1.75-inch hail near Bloomdale Road and US 75. Craig Ranch reported hail from ping-pong to golf-ball size, about 1.5 inches. Nearby Allen and Frisco also saw 2-inch stones, and a brief EF0 tornado in Princeton tore shingles and some roof decking off homes. Hail this size can crack or bruise asphalt shingles, knock granules loose, and dent vents and gutters, even when nothing looks wrong from the ground. After a storm like this, have the roof checked up close, take dated photos, and file any insurance claim promptly, since damage that is not obvious can still shorten the life of the roof.",
+   "src": "https://www.weather.gov/fwd/storms040314",
+   "src_name": "National Weather Service Fort Worth, April 3, 2014 Severe Weather"
+  },
+  {
+   "h": "Roof work in the McKinney Historic Overlay District",
+   "p": "If your home is in McKinney's historic district, exterior changes may need a Certificate of Appropriateness, a letter from the city that approves the work or approves it with conditions. The city charges no fee for it, and you apply through the Customer Self-Service portal. The application asks you to describe building elements, including the roof, along with the type and color of the materials. The city reviews changes against its Unified Development Code, which follows the Secretary of the Interior's Standards for Rehabilitation. Ordinary maintenance and in-kind replacement, such as swapping cedar shingles for new cedar shingles, is allowed. Changing to a different look or material is the kind of change that gets a closer review. Some properties in the Historic Neighborhood Improvement Zone may also qualify for city property tax exemptions. Before you sign a contract, call the Historic Preservation Office at 972-547-2000 to confirm what your project needs, so approval does not hold up your roof permit.",
+   "src": "https://www.mckinneytexas.org/faq.aspx?TID=50",
+   "src_name": "City of McKinney, Historic Preservation - Certificate of Appropriateness FAQs"
+  },
+  {
+   "h": "McKinney moved to the 2024 building codes",
+   "p": "On October 1, 2025, McKinney adopted the 2024 editions of the International Building Code and International Residential Code, along with the 2024 energy, plumbing, mechanical, fuel gas, fire, pool and property maintenance codes. The city made local amendments, which are published in its adopting ordinance and in Chapter 122 of the city code. The 2026 National Electrical Code took effect under state law on September 1, 2026. The city's re-roof packet, which still references the 2021 residential code, has its own rules on tear-offs, drip edge and vents, so ask the Building Inspections Department which version your permit will be reviewed under. For a homeowner, the practical point is that today's rules may differ from those your house was built under. Make sure your bid is written for current requirements so you are not surprised by extra items at the final inspection.",
+   "src": "https://www.mckinneytexas.org/256/Codes-Ordinances",
+   "src_name": "City of McKinney, Building Inspections - Codes & Ordinances"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Ames|IA",
+ "office": "City of Ames Inspections, 515 Clark Ave., Ames, IA 50010",
+ "src": "https://www.cityofames.org/My-Government/Departments/Inspections/Building-Codes/Permitting-and-Inspections",
+ "src_name": "City of Ames, Permitting and Inspections",
+ "facts": [
+  "Replacement of siding or roof coverings is listed among projects that do not require a permit.",
+  "Owners of a primary residence that is not a registered rental may pull permits without a contractor.",
+  "Contractors must be licensed with the State Division of Labor and carry general liability insurance of at least $500,000.",
+  "Permit fees are set in Appendix L and Appendix U of the Ames Municipal Code, and a fee estimator is available on the city's online permit portal."
+ ],
+ "faq": "No, the City of Ames lists replacement of roof coverings among projects that do not require a building permit.",
+ "notes": [
+  {
+   "h": "The August 10, 2020 derecho in Ames",
+   "p": "The derecho of August 10, 2020 hit Ames in the late morning. National Weather Service storm reports from Story County show a 62 mph gust measured three miles east-northeast of town at 11:10 a.m., trained spotters estimating gusts of 70 mph or more just north of Ames and in Gilbert, and a 70 mph gust on the Iowa State campus, where observers described tree damage throughout the city and no power. A tall research tower near Zearing in the same county recorded 104 mph at 10 meters above the ground. In Slater, part of a house roof was blown off. Across the Des Moines office's area, the highest official gust was 99 mph at the Marshalltown airport. Winds like these lift and tear shingles, strip gutters and throw large limbs onto roofs. After any big wind event, check for missing or creased shingles and damaged flashing, and photograph everything before cleanup.",
+   "src": "https://weather.gov/dmx/2020derecho",
+   "src_name": "National Weather Service Des Moines, August 10, 2020 Derecho"
+  },
+  {
+   "h": "The May 2, 2012 north Ames windstorm",
+   "p": "Not every damaging wind in Ames comes from a famous storm. In the early morning of May 2, 2012, at about 1:50 a.m., a thunderstorm pushed straight-line winds of around 85 mph through the north side of the city. The National Weather Service office in Des Moines reviewed the damage and radar data, with survey help from Story County Emergency Management and Iowa State University meteorologists, and concluded the damage came from wind rather than a tornado. The damage path was half a mile wide or less and three to five miles long across north Ames. No one was hurt. Short, narrow bursts like this can damage one block and skip the next, so a neighbor's undamaged roof is no proof that yours is fine. After a night storm, check your roof and attic in daylight and have any loose shingles fixed quickly.",
+   "src": "https://www.weather.gov/media/dmx/SigEvents/2012-05-01_Ames_Wind.pdf",
+   "src_name": "National Weather Service Des Moines, May 2, 2012 Ames Wind Event Summary"
+  }
+ ]
+}

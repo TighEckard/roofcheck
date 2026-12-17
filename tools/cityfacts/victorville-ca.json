@@ -1,0 +1,26 @@
+{
+ "key": "Victorville|CA",
+ "office": "City of Victorville Development Services, Building Division",
+ "src": "https://www.victorvilleca.gov/files/assets/city/v/1/building/documents/fees/stand_alone_fees_2026.pdf",
+ "src_name": "City of Victorville Development Services, Stand Alone Permits Fee Calculation Chart (updated 01/08/2026)",
+ "facts": [
+  "A residential re-roof is a stand-alone permit with a fee of $298.",
+  "Commercial re-roof permits are $595 up to 10,000 square feet, $892 for 10,000 to 50,000 square feet, and $1,190 over 50,000 square feet.",
+  "A technology fee of 4.6% of the subtotal, plus seismic and green fees, is added to the permit fee, and the chart notes that additional fees may apply."
+ ],
+ "faq": "Yes. Victorville issues re-roofs as a stand-alone permit, with a $298 base fee for a home plus technology, seismic and green fees.",
+ "notes": [
+  {
+   "h": "Victorville's wind, snow and code numbers",
+   "p": "Victorville builds to the 2025 California codes, including the California Residential Code, Green Building Standards, Energy Code and the Wildland Urban Interface Code. The Building Division publishes its local design figures. Wind design speeds run from 100 to 115 mph depending on the building's use, with most buildings at 110 mph and exposure C, which means open terrain. The ground snow load is 5 pounds per square foot, and roof drains are sized for 2.5 inches of rain per hour. The city sits in climate zone 14, and residential seismic design category E. For roofing, the city lists a minimum slope of 2:12 for asphalt shingles, or the maker's specification, and a quarter inch per foot for rolled roofing. In the high desert, wind matters more than snow, so ask your installer to follow the shingle maker's high-wind nailing and starter strip instructions, and secure ridge caps and flashing well.",
+   "src": "https://www.victorvilleca.gov/Government/City-Departments/Building/Building-Codes",
+   "src_name": "City of Victorville, Building Codes"
+  },
+  {
+   "h": "Victorville's new fire hazard map",
+   "p": "Victorville adopted an updated Fire Hazard Severity Zone map for the areas the city is responsible for on July 30, 2025. The map comes from the State Fire Marshal, and the city took it without changes after public comment opened April 1, 2025 and hearings were held on May 20 and June 3, 2025. State areas around the city were mapped in 2024. Under state law, the city may raise a zone rating but cannot lower one the State Fire Marshal set. The city posts the map online in a viewer and as a PDF, and a copy is kept at City Hall, 14343 Civic Drive. Before planning a new roof, look up your address on the map. If your lot falls in a mapped zone, ask the Building Division at (760) 955-5100 whether that limits which roof coverings, vents or gutters you can use, and choose materials that meet those rules from the start.",
+   "src": "https://www.victorvilleca.gov/Government/City-Departments/Fire-Prevention/Fire-Hazard-Severity-Zones",
+   "src_name": "City of Victorville, Fire Hazard Severity Zones"
+  }
+ ]
+}

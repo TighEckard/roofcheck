@@ -1,0 +1,30 @@
+{
+ "key": "Colorado Springs|CO",
+ "office": "Pikes Peak Regional Building Department",
+ "src": "https://www.pprbd.org/Information/Disasters",
+ "src_name": "Pikes Peak Regional Building Department, Hail & Disaster Information",
+ "facts": [
+  "A permit must be obtained before roof, siding or stucco replacement.",
+  "The roofing contractor must be licensed with the Pikes Peak Regional Building Department.",
+  "A homeowner may buy a homeowner permit and schedule the inspection only if the homeowner is doing the work personally.",
+  "A permit is valid for 180 days and can be extended once for another 180 days at no fee.",
+  "The contractor who pulled the permit must request the reroof inspection after the work is done; the homeowner cannot schedule it for the contractor.",
+  "Because of volume, reroof inspections are not done the same day or the next day.",
+  "If no one answers the door at the inspection, the inspector leaves a door hanger explaining how to get the results, and the contractor gets the results by automated email."
+ ],
+ "faq": "Yes, the Pikes Peak Regional Building Department requires a permit before a roof is replaced, pulled by a contractor licensed with the department unless you are doing the work yourself on a homeowner permit.",
+ "notes": [
+  {
+   "h": "The August 6, 2018 hailstorm",
+   "p": "On the afternoon of August 6, 2018, a supercell formed over the mountains west of the city, moved through Teller County and then tracked across the south side of Colorado Springs. The National Weather Service office in Pueblo issued the first severe thunderstorm warning at 1:19 p.m. The storm passed over the Cheyenne Mountain Zoo around 2:20 p.m., where hail broke windows. Spotters reported hail of 2.75 inches at several Colorado Springs locations, 2.5 inches in Fountain and up to 4 inches near Security. Radar estimated stones of about 2.6 inches. Hail that size can crack shingles, split tiles, dent metal and break skylights. If your roof took hail, have it checked even if nothing leaks yet, because bruised shingles often fail a season or two later. Impact-rated shingles are worth asking about at replacement time.",
+   "src": "https://www.weather.gov/pub/20180806_ElPasoHail",
+   "src_name": "National Weather Service Pueblo, August 6, 2018 El Paso County Hail"
+  },
+  {
+   "h": "Class A roofs and the wildland-urban interface",
+   "p": "Colorado Springs has its own wildfire rules for roofs, adopted as Appendix K of the fire code through Ordinance 23-14. Since January 1, 2003, any permitted roofing or reroofing job on a home anywhere in city limits must use a Class A roof covering, the highest fire rating, and solid wood shakes or shingles do not qualify. Other building types need at least Class B. Separate, stricter hardening rules apply inside the wildland-urban interface, the higher-risk area mapped by the Colorado Springs Fire Department. There, homes built or rebuilt after January 15, 2013 must have a Class A covering without solid wood, and the ordinance counts a home as rebuilt when 50 percent or more of its exterior covering is replaced. Before you sign a contract, confirm the product carries a Class A rating, and check whether your lot falls in the mapped interface area, since other exterior work may be affected too.",
+   "src": "https://Parks.Coloradosprings.gov/system/files/2024-04/appendix_k_wildland_urban_interface_requirements_ordinance_23-14.pdf",
+   "src_name": "City of Colorado Springs, Appendix K Wildland Urban Interface Requirements (Ordinance 23-14)"
+  }
+ ]
+}
