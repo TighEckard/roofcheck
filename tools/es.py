@@ -6,6 +6,7 @@ same lead destinations as the English form (site.js reads <html lang="es"> for S
 import html, json
 from es_guides import ES_GUIDES
 from es_cities import ES_LOCAL, ES_LICENSE, ES_STATE, ES_NAME
+import es_tools
 
 ALT = {}      # Spanish path -> English path
 ALT_EN = {}   # English path -> Spanish path
@@ -152,7 +153,7 @@ def build(b):
 <p>Un servicio gratuito de referencias que conecta a dueños de casa en todo Estados Unidos con contratistas de techos locales e independientes.</p>
 <p class="disc"><b>Bedrock Roof no es un contratista de techos</b> y no realiza, garantiza ni respalda ningún trabajo de techos. Los contratistas son negocios independientes y pueden pagarnos por las referencias. Verifique siempre la licencia, el seguro y las referencias de un contratista antes de firmar.</p></div>
 <div><h2 class="fh">Dueños de casa</h2><a href="/es/cotizacion/">Cotización gratis</a><a href="/es/inspeccion-de-techo-gratis/">Inspección de techo gratis</a><a href="/es/como-funciona/">Cómo funciona</a><a href="/es/techos/">Techeros por ciudad</a><a href="/es/techos-comerciales/">Techos comerciales</a></div>
-<div><h2 class="fh">Guías</h2><a href="/es/costo-de-techo-nuevo/">Costo de un techo nuevo</a><a href="/es/costo-de-reparacion-de-techo/">Costo de reparación</a><a href="/es/reclamo-al-seguro-por-el-techo/">Reclamo al seguro</a><a href="/es/danos-de-tormenta-en-el-techo/">Daños de tormenta</a><a href="/es/danos-por-granizo-en-el-techo/">Daños por granizo</a><a href="/es/goteras-en-el-techo/">Goteras</a><a href="/es/fraudes-de-techos/">Fraudes de techos</a><a href="/es/guias/">Todas las guías</a></div>
+<div><h2 class="fh">Guías</h2><a href="/es/calculadora-costo-de-techo/">Calculadora de costo</a><a href="/es/revisar-cotizacion-de-techo/">¿Es justa su cotización?</a><a href="/es/carta-de-reclamo-al-seguro-techo/">Carta de reclamo al seguro</a><a href="/es/costo-de-techo-nuevo/">Costo de un techo nuevo</a><a href="/es/costo-de-reparacion-de-techo/">Costo de reparación</a><a href="/es/reclamo-al-seguro-por-el-techo/">Reclamo al seguro</a><a href="/es/danos-de-tormenta-en-el-techo/">Daños de tormenta</a><a href="/es/danos-por-granizo-en-el-techo/">Daños por granizo</a><a href="/es/goteras-en-el-techo/">Goteras</a><a href="/es/fraudes-de-techos/">Fraudes de techos</a><a href="/es/guias/">Todas las guías</a></div>
 <div><h2 class="fh">Empresa</h2><a href="/about/" hreflang="en">Sobre nosotros (inglés)</a><a href="/privacy/" hreflang="en">Privacidad (inglés)</a><a href="/terms/" hreflang="en">Términos (inglés)</a><a href="/" hreflang="en" lang="en">English site</a><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div><div class="wrap legal">&copy; 2026 {BRAND}. Fotos de <a href="https://unsplash.com" rel="nofollow">Unsplash</a>, solo como ilustración.</div></footer>
 <a class="mbar" href="/es/cotizacion/" data-mbar>Cotización gratis de techo</a>
@@ -250,9 +251,9 @@ def build(b):
                ' Un techero local puede revisarlo y darle una cotización por escrito gratis.</p><a class="btn" href="#quote">Cotización gratis</a></div>')
         body = g["body"]
         if body.lstrip().startswith('<div class="callout'):
-            i = body.index("</div>") + 6; body = body[:i] + bar + body[i:]
+            i = body.index("</div>") + 6; body = body[:i] + bar + es_tools.promo(path) + body[i:]
         else:
-            body = bar + body
+            body = bar + es_tools.promo(path) + body
         bd = f"""<section class="phero"><div class="wrap narrow"><p class="kick">{"Techos comerciales" if com else "Guía para dueños de casa"}</p><h1>{h1}</h1><p class="sub">{g['intro']}</p><p class="meta">Actualizado <time datetime="@@MOD@@">@@MOD@@</time> &middot; Por el equipo de {BRAND} &middot; <a href="{g['en']}" hreflang="en" lang="en">English</a></p></div></section>
 <div class="wrap narrow prose"><figure class="lead-img">{pic(P[g['photo']], h1, 1200, 0.5, lazy=False, sizes="(min-width:760px) 720px, 100vw")}</figure>{body}</div>
 <div class="wrap narrow inform">{form("Hable con un techero comercial" if com else "Pida su cotización gratis a un techero local", "a", "commercial" if com else "home")}</div>
@@ -294,6 +295,10 @@ def build(b):
 <div><h3>No repartimos su número</h3><p>Buscamos compartir su solicitud con un solo techero que atiende su código postal, no con una docena.</p></div>
 <div><h3>Sepa qué revisar</h3><p>Nuestras guías gratis en español le enseñan a verificar la licencia y el seguro, leer una cotización y reconocer señales de alerta.</p></div></div></section>
 <section class="cities wrap"><p class="kick">Techeros cerca de usted</p><h2>Ciudades populares</h2><p class="chips">{chips}</p><p><a href="/es/techos/">Todas las ciudades &rarr;</a></p></section>
+<section class="wrap narrow"><p class="kick">Herramientas gratis</p><h2>Calcule, compare y reclame</h2><div class="feat">
+<div><h3><a href="/es/calculadora-costo-de-techo/">Calculadora de costo de techo</a></h3><p>Vea en 20 segundos cuánto podría costar un techo nuevo según el tamaño de su casa y el material.</p></div>
+<div><h3><a href="/es/revisar-cotizacion-de-techo/">¿Es justa su cotización?</a></h3><p>Escriba el precio de su cotización y vea si es justa, alta o baja para su estado.</p></div>
+<div><h3><a href="/es/carta-de-reclamo-al-seguro-techo/">Carta de reclamo al seguro</a></h3><p>Llene unos datos y reciba su carta de reclamo por daños en el techo, lista para enviar.</p></div></div></section>
 <section class="guides wrap"><p class="kick">Guías gratis en español</p><h2>Infórmese antes de contratar</h2><div class="gcards">
 <a class="gcard" href="/es/costo-de-techo-nuevo/">{pic(P['tearoff'], 'Quitando tejas viejas', 720, 0.6)}<h3>¿Cuánto cuesta un techo nuevo?</h3><p>Precios promedio en EE. UU. y cómo comparar cotizaciones.</p></a>
 <a class="gcard" href="/es/reclamo-al-seguro-por-el-techo/">{pic(P['roofsky'], 'Techo bajo un cielo azul', 720, 0.6)}<h3>Reclamo al seguro paso a paso</h3><p>Fotos, deducible, ajustador y cómo cobrar todo lo que le corresponde.</p></a>
@@ -327,7 +332,7 @@ def build(b):
 
     gl = "".join(f'<li><a href="{g["path"]}">{g["h1"]}</a>: {g["desc"]}</li>' for g in ES_GUIDES)
     guias = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Guías</p><h1>Guías de techos en español</h1><p class="sub">Guías gratis y claras para dueños de casa: costos, seguro, tormentas, goteras y cómo elegir un techero.</p></div></section>
-<div class="wrap narrow prose"><ul>{gl}</ul><p>¿Busca un techero en su ciudad? Vea <a href="/es/techos/">techeros por ciudad</a>. ¿Prefiere leer en inglés? Tenemos <a href="/guides/" hreflang="en" lang="en">más de 100 guías en inglés</a>.</p></div>{cta()}"""
+<div class="wrap narrow prose"><h2>Herramientas gratis</h2><ul>{"".join(f'<li><a href="{u}">{t}</a></li>' for u, t in es_tools.LINKS)}</ul><h2>Guías</h2><ul>{gl}</ul><p>¿Busca un techero en su ciudad? Vea <a href="/es/techos/">techeros por ciudad</a>. ¿Prefiere leer en inglés? Tenemos <a href="/guides/" hreflang="en" lang="en">más de 100 guías en inglés</a>.</p></div>{cta()}"""
     out.append(("/es/guias/", page("/es/guias/", "Guías de Techos en Español | Bedrock Roof",
         "Guías gratis en español sobre techos: cuánto cuesta un techo nuevo, reclamos al seguro, daños por granizo y tormentas, goteras y cómo elegir un techero.",
         guias, None, [("Guías", "/es/guias/")], en="/guides/"), "0.6"))
@@ -342,6 +347,7 @@ def build(b):
         "Encuentre techeros en Los Ángeles, Houston, San Antonio, Chicago, Phoenix, Miami y más ciudades. Cotización de techo gratis, sin compromiso, en español.",
         cidx, None, [("Techeros por ciudad", "/es/techos/")], en="/roofers/"), "0.7"))
 
+    out += es_tools.build(b, page, form, faq_block, cta)
     out += [(p, d, "0.6") for p, d in guide_pages]
     out += [(p, d, "0.6") for p, d in city_pages]
     return out

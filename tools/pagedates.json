@@ -310,13 +310,23 @@
 "pub": "2026-12-14"
 },
 "/es/": {
-"h": "1a346e4dc9151b3c",
-"mod": "2026-12-02",
+"h": "5172023ed2104673",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
+"/es/calculadora-costo-de-techo/": {
+"h": "a892af5fa4cbf257",
+"mod": "2026-12-17",
+"pub": "2026-12-17"
+},
+"/es/carta-de-reclamo-al-seguro-techo/": {
+"h": "ff31cb5778671258",
+"mod": "2026-12-17",
+"pub": "2026-12-17"
+},
 "/es/como-elegir-un-techero/": {
-"h": "212d5393fd429f36",
-"mod": "2026-12-02",
+"h": "76f9c7f8ae4fc8f0",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/como-funciona/": {
@@ -325,13 +335,13 @@
 "pub": "2026-12-02"
 },
 "/es/costo-de-reparacion-de-techo/": {
-"h": "845be0ff78fbeb40",
-"mod": "2026-12-02",
+"h": "b5021ae05bb841b3",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/costo-de-techo-nuevo/": {
-"h": "96a52ed6df1c92d2",
-"mod": "2026-12-02",
+"h": "df22a96eb24eb6c3",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/cotizacion/": {
@@ -340,23 +350,23 @@
 "pub": "2026-12-02"
 },
 "/es/danos-de-tormenta-en-el-techo/": {
-"h": "3dd8994301972663",
-"mod": "2026-12-02",
+"h": "22d722fa36b3f7cf",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/danos-por-granizo-en-el-techo/": {
-"h": "50e78417dfe29f64",
-"mod": "2026-12-02",
+"h": "9a847dee24654e3b",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/financiamiento-de-techos/": {
-"h": "51bdb6cac57a3202",
-"mod": "2026-12-02",
+"h": "2d8bf948f69a9119",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/fraudes-de-techos/": {
-"h": "c586c402ee0bfe56",
-"mod": "2026-12-02",
+"h": "8c714afef80cdc7a",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/goteras-en-el-techo/": {
@@ -365,13 +375,13 @@
 "pub": "2026-12-02"
 },
 "/es/guias/": {
-"h": "66a6275386c4c34f",
-"mod": "2026-12-02",
+"h": "f4f63a5d8d321ebb",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/huracanes-y-su-techo/": {
-"h": "ed0030739d654885",
-"mod": "2026-12-02",
+"h": "66528bf0740a685e",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/inspeccion-de-techo-gratis/": {
@@ -380,18 +390,23 @@
 "pub": "2026-12-02"
 },
 "/es/reclamo-al-seguro-por-el-techo/": {
-"h": "e219cdbc6b3f1963",
-"mod": "2026-12-02",
+"h": "43f1275a59da7a04",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
+"/es/revisar-cotizacion-de-techo/": {
+"h": "1ad247d2a0d55d92",
+"mod": "2026-12-17",
+"pub": "2026-12-17"
+},
 "/es/seguro-cubre-techo-nuevo/": {
-"h": "3ff7c95b64d11c0e",
-"mod": "2026-12-02",
+"h": "cb116ab1a208083b",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/senales-de-que-necesita-techo-nuevo/": {
-"h": "c572ae7082ca3cfb",
-"mod": "2026-12-02",
+"h": "d50074e3e3e036eb",
+"mod": "2026-12-17",
 "pub": "2026-12-02"
 },
 "/es/techos-comerciales/": {
@@ -955,8 +970,8 @@
 "pub": "2026-11-26"
 },
 "/is-my-roof-due/": {
-"h": "0b8f7150ed298f0b",
-"mod": "2026-12-14",
+"h": "8b795371269c6f17",
+"mod": "2026-12-17",
 "pub": "2026-12-13"
 },
 "/lemonade-roof-claim/": {
@@ -1185,8 +1200,8 @@
 "pub": "2026-11-26"
 },
 "/roof-help-finder/": {
-"h": "3206a916bfd208c6",
-"mod": "2026-12-14",
+"h": "9a5cfad022a6cf41",
+"mod": "2026-12-17",
 "pub": "2026-12-14"
 },
 "/roof-inspection-before-buying/": {
@@ -1205,8 +1220,8 @@
 "pub": "2026-12-02"
 },
 "/roof-insurance-claim-letter/": {
-"h": "fcc536d85741d882",
-"mod": "2026-12-15",
+"h": "3f80c7cd11d9ff3e",
+"mod": "2026-12-17",
 "pub": "2026-12-10"
 },
 "/roof-insurance-claim/": {
@@ -1260,8 +1275,8 @@
 "pub": "2026-12-06"
 },
 "/roof-quote-checker/": {
-"h": "a3044d7b972ac432",
-"mod": "2026-12-14",
+"h": "f912e254d2fc0979",
+"mod": "2026-12-17",
 "pub": "2026-12-10"
 },
 "/roof-repair-assistance/": {
