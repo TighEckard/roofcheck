@@ -1,0 +1,32 @@
+{
+ "key": "Sioux Falls|SD",
+ "office": "City of Sioux Falls Building Services",
+ "src": "https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs",
+ "src_name": "City of Sioux Falls, Building Permit FAQs",
+ "facts": [
+  "Re-shingling and re-siding are on the city's list of projects that require a building permit.",
+  "Permit fees start at $40, and the total rises with the value of the construction project.",
+  "Work must begin, and an inspection must be requested, within 180 days of the permit being issued."
+ ],
+ "faq": "Yes: the City of Sioux Falls lists re-shingling among the projects that require a building permit, with fees starting at $40 and rising with the value of the job.",
+ "notes": [
+  {
+   "h": "Three EF-2 tornadoes on September 10, 2019",
+   "p": "Late on September 10, 2019, a severe line of thunderstorms produced three brief tornadoes inside Sioux Falls, and the National Weather Service in Sioux Falls rated all three EF-2. Two touched down between 11:24 and 11:25 PM in the Lincoln County part of the city: one near the Avera Heart Hospital with estimated peak winds of 130 mph that injured eight people, and another near 69th Street and Western Avenue with peak winds near 125 mph that caused EF-2 damage to several single-family homes. A third, with winds around 125 mph, struck near the Western Mall and the 41st Street commercial corridor at about 11:28 PM. Each path was short, between 0.6 and 0.9 miles long and no more than 75 yards wide. Straight-line winds of 80 to 100 mph outside the tornado paths also caused considerable tree damage. Storms like this are a reminder that wind damage is not limited to the funnel, so check shingles, flashing and gutters after any strong line passes through town.",
+   "src": "https://www.weather.gov/fsd/20190910-tornado-siouxfalls",
+   "src_name": "National Weather Service Sioux Falls, Sioux Falls Tornadoes - September 10, 2019"
+  },
+  {
+   "h": "Wind and snow in the city's weather history",
+   "p": "The National Weather Service office in Sioux Falls keeps a list of the city's biggest weather events of the 20th century, and several are hard on roofs. On July 6, 1982, a downburst brought winds of up to 125 mph and destroyed many large trees. On September 7, 1971, thunderstorm winds of 70 to 90 mph caused extensive damage in southwest Sioux Falls, and on June 27, 1990, a storm with 71 mph winds hit mainly the west side. A small tornado on July 17, 1989, extensively damaged 6 houses in western Sioux Falls. Winter adds weight: the February 16-18, 1962 storm dropped 32.2 inches of snow, including 26.0 inches in 24 hours, and the November 15-16, 1996 ice storm delivered 2 to 3 inches of melted precipitation as freezing rain, sleet and snow. Heavy snow and ice dams are why a sound underlayment and good attic ventilation matter on homes here.",
+   "src": "https://www.weather.gov/fsd/20thcentury",
+   "src_name": "National Weather Service Sioux Falls, Big Weather Events of the 20th Century at Sioux Falls, SD"
+  },
+  {
+   "h": "Who can shingle a house in Sioux Falls",
+   "p": "The City of Sioux Falls requires a Residential Roofing and Repair Contractor License for contractors doing shingling, as well as siding and window or door replacement that involves no structural changes. To get the license, a contractor passes a timed, open-book exam drawn from the city's handbook, scoring at least 80 percent on 40 questions, with a $75 exam fee. Within 90 days of passing, the contractor must apply and provide a $20,000 compliance bond written specifically for the City of Sioux Falls and at least $300,000 in general liability insurance, with the city listed as a certificate holder. License holders complete at least one hour of continuing education per cycle, and licenses renew every three years. Because work that needs a building permit requires this license, homeowners hiring someone after a hailstorm can ask to see the city license before signing.",
+   "src": "https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor",
+   "src_name": "City of Sioux Falls, Residential Roofing & Repair Contractor"
+  }
+ ]
+}

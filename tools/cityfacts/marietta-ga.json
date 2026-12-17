@@ -1,0 +1,27 @@
+{
+ "key": "Marietta|GA",
+ "office": "City of Marietta Building Division",
+ "src": "https://mariettaga.gov/443/Building-Permits",
+ "src_name": "City of Marietta, Building Permits",
+ "facts": [
+  "The City of Marietta requires a permit whenever an owner or contractor intends to construct, enlarge, alter, repair, move or demolish a building or structure.",
+  "Residential permit fees are $5 per $1,000 of total construction cost (labor plus materials) plus a $50 base fee, with a $50 minimum.",
+  "The first inspection is free; the first disapproved reinspection costs $50, rising to $100 for each failed reinspection after the third.",
+  "A contractor's application must include a copy of the general contractor's state license, and homeowners may act as their own contractor under the conditions of O.C.G.A. 43-41-17(h) by notarized affidavit."
+ ],
+ "faq": "Plan on it: the City of Marietta says a permit is required whenever an owner or contractor will alter or repair a building, with residential fees of $5 per $1,000 of construction cost plus a $50 base fee.",
+ "notes": [
+  {
+   "h": "Roofs in the Church-Cherokee Streets Historic District",
+   "p": "Just north of Marietta Square, the Church-Cherokee Streets Historic District holds about 124 properties and has been on the National Register of Historic Places since 1985. Its houses span the mid-1800s to the mid-1900s, from Greek Revival and Italianate homes to Queen Anne, Colonial Revival, Craftsman and Tudor designs, so roofs range from steep, irregular Queen Anne gables to low Craftsman pitches with wide eaves. The city's design guidelines make routine reroofing fairly simple: repairing or replacing a roof in the original color, or in gray, black or white, does not need a Certificate of Appropriateness, and neither does a roof that can't be seen from the street and keeps its character. What the guidelines discourage is changing the roof's shape or pitch, choosing a material that dramatically alters the house's look, adding dormers on the front slope, and putting skylights or solar collectors where the street can see them. They also warn against covering old brick chimneys with stucco or cement, which traps moisture.",
+   "src": "https://www.mariettaga.gov/DocumentCenter/View/559/Church-Cherokee-Streets-Historic-District---Design-Guidelines-PDF",
+   "src_name": "City of Marietta, Church-Cherokee Streets Historic District Design Guidelines"
+  },
+  {
+   "h": "Golf-ball hail and an East Cobb tornado, March 2, 2012",
+   "p": "On the night of March 2, 2012, a supercell crossed northwest Georgia and dropped two tornadoes, according to the National Weather Service office in Peachtree City. The first, an EF-3 with winds up to 165 mph, cut a 29-mile path through Haralson and Paulding counties. The same storm then reached Cobb County, where hail up to the size of golf balls fell. At 9:14 PM an EF-1 tornado with peak winds of 100 mph touched down in East Cobb Park, a short drive east of Marietta, and followed Roswell Road (Highway 120) for 1.4 miles, about 150 yards wide, before lifting near the Indian Ridge subdivision a minute later. It damaged a daycare and a house near Providence and Roswell roads, with trees and roofs hit along the way, though no one was hurt. Golf-ball hail is big enough to bruise or crack asphalt shingles, so after a spring storm it pays to check gutters and downspouts for heavy granule loss.",
+   "src": "https://www.weather.gov/ffc/20120302_svr_tstorms",
+   "src_name": "National Weather Service Peachtree City, Severe Storms across north and central Georgia, March 3, 2012"
+  }
+ ]
+}

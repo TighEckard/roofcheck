@@ -1,0 +1,32 @@
+{
+ "key": "Escondido|CA",
+ "office": "City of Escondido Building Division",
+ "src": "https://escondido.gov/215/Building",
+ "src_name": "City of Escondido, Building Division",
+ "facts": [
+  "Residential re-roof permits must be applied for through the City's online portal rather than at the front counter.",
+  "Building inspections are requested through the City Portal; they are no longer scheduled by phone or through the website.",
+  "For one- and two-family homes, the roofing contractor completes and signs a Roof Covering Installation Certification and posts it with the inspection record card before final inspection; for re-roofs it certifies that a pre-roofing inspection found the existing roof met California Residential Code Chapter 9."
+ ],
+ "faq": "Yes: the City of Escondido issues residential re-roof permits through its online portal, inspections are requested through the same portal, and the roofer must post a signed Roof Covering Installation Certification before the final inspection.",
+ "notes": [
+  {
+   "h": "New fire hazard maps for Escondido",
+   "p": "On Monday, March 24, 2025, Cal Fire released updated Fire Hazard Severity Zone maps for Southern California, sorting land into moderate, high and very high wildfire hazard. State law gives the Escondido City Council 120 days to adopt the maps by ordinance, and the city says it will begin applying ignition-resistant building standards no sooner than 30 days after adoption. In high and very high zones, new construction has to meet those ignition-resistant standards, and sellers must disclose the designation and arrange a fire department inspection. Cal Fire has said the maps are not expected to change insurance coverage. Because the zone lines moved, a house that was outside a hazard area a few years ago may now be inside one. Before choosing a new roof covering or adding vents or skylights, look up your address on the city's fire hazard map so you know which rules apply to your property.",
+   "src": "https://escondido.gov/528/Fire-Severity-Zone",
+   "src_name": "City of Escondido Fire Department, Fire Severity Zone"
+  },
+  {
+   "h": "Roofs in the Old Escondido Historic District",
+   "p": "The City of Escondido created the Old Escondido Historic District in 1989. It covers roughly 900 homes built from the mid-1880s onward, bounded by 4th Avenue on the north, 13th on the south, Escondido Boulevard on the west and Chestnut on the east. The housing mix runs from small Craftsman bungalows to larger Victorian homes. Inside the district, every homeowner needs a certificate of appropriateness before starting exterior improvements or changes, whether or not the individual house is on the historical register. The city's examples are painting, replacing windows and putting up fences. Roofing is exterior work too, so ask the Planning Department at City Hall whether your project needs a certificate before you order materials. Owners in the district can also look into the Mills Act program, which the city describes on the same page.",
+   "src": "https://escondido.gov/382/Old-Escondido-Historic-District",
+   "src_name": "City of Escondido, Old Escondido Historic District"
+  },
+  {
+   "h": "What the historic design guidelines say about roofing",
+   "p": "Escondido's design guidelines for owners of historic homes ask that a replacement roof stay watertight and match the color, form and materials of the house's style. On the most significant buildings, owners with wood shingles or shakes are encouraged to consider original wood, while architectural asphalt shingles can suit less significant houses, and the guidelines suggest talking with the fire department about fire-retardant shakes. They also set layering limits: new wood shingles or shakes can go over only one old roof, asphalt can go over two layers, and once there are three layers all three must come off. For clay tile, try to match the original, using salvaged tile or tile from hidden areas when an exact match is unavailable, and never patch Spanish tile by dumping mortar on cracked pieces. Solar panels should be integrated into the roof or hidden from street view, and satellite dishes are not allowed on roofs.",
+   "src": "https://www.escondido.org/Data/Sites/1/media/pdfs/Planning/Historic/DesignGuidelinesForHomeowners.pdf",
+   "src_name": "City of Escondido, Design Guidelines for Homeowners (Historic Preservation)"
+  }
+ ]
+}

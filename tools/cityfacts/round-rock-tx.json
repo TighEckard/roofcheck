@@ -1,0 +1,27 @@
+{
+ "key": "Round Rock|TX",
+ "office": "City of Round Rock Building Inspection Division",
+ "src": "https://www.roundrocktexas.gov/city-departments/planning-and-development-services/building-inspection/homeowner-projects",
+ "src_name": "City of Round Rock, Homeowner Projects",
+ "facts": [
+  "The City of Round Rock does not require a building permit for residential re-roofing.",
+  "If the project modifies the roof beyond replacing the existing roofing materials, a Residential Remodel Permit is required; the city lists a $500 fee for that permit, and all issued permits require inspections.",
+  "The city requires drip edge to be installed, citing Section R905.2.8.5 of the International Residential Code.",
+  "Questions go to the Building Inspection Division at 512-218-5550."
+ ],
+ "faq": "No, not for a straight replacement: the City of Round Rock does not require a building permit for residential re-roofing, though changes to the roof beyond replacing the roofing materials need a Residential Remodel Permit, and drip edge is required.",
+ "notes": [
+  {
+   "h": "Baseball-size hail, September 24, 2023",
+   "p": "Late on Sunday, September 24, 2023, thunderstorms rolled across Williamson and Travis counties and kept going into the early hours of September 25. Hail the size of baseballs was reported around Round Rock, Georgetown and Austin, and the National Weather Service had warned of wind gusts up to 60 mph with the storms that evening. In Round Rock, many of the city's own fleet vehicles were dented, and the city was still tallying damage to its vehicles and other property the next day. Residents across the area reported damage to homes and cars and branches torn from trees. The weather service then flagged the chance of more hail and damaging gusts on the afternoon of September 25, with 1 to 3 inches of rain possible into the 26th. Hail that large can fracture shingles and crack the mat underneath even when the roof looks fine from the yard, so after a storm like this a close inspection is worth more than a glance from the driveway.",
+   "src": "https://communityimpact.com/austin/round-rock/weather/2023/09/25/thunderstorm-brings-baseball-sized-hail-to-austin-georgetown-round-rock",
+   "src_name": "Community Impact, Thunderstorm brings baseball-sized hail to Austin, Georgetown, Round Rock (Sept. 25, 2023)"
+  },
+  {
+   "h": "Dryline hail on March 28, 2014",
+   "p": "Storms that fire along the dryline can bring hail to Round Rock. On March 28, 2014, storms that formed around midday in Lampasas and Comanche counties moved south and east toward Austin, and the National Weather Service office in Austin/San Antonio issued its first severe thunderstorm warning of the day, for north central Williamson County, at 3:37 PM. At 4:15 PM, half-inch hail was reported 3 miles northwest of Round Rock. Nearby parts of the county saw much bigger stones: 1.75-inch hail fell near Jarrell, northeast of Cedar Park and at Jollyville, and 1.5-inch hail hit Cedar Park. The storm watch for the day had warned of hail up to 3 inches and gusts to 70 mph, although the largest hail actually reported was 1.75 inches. Warnings continued across the region until 8:00 PM. Because hail size can change from one side of town to the other, it helps to check your own roof rather than going by a neighbor's report.",
+   "src": "https://www.weather.gov/media/ewx/wxevents/ewx-20140328.pdf",
+   "src_name": "National Weather Service Austin/San Antonio, March 28, 2014 Dryline Hail Event"
+  }
+ ]
+}

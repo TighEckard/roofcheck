@@ -1,0 +1,32 @@
+{
+ "key": "Columbia|SC",
+ "office": "City of Columbia Planning and Development Services",
+ "src": "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2021/01/DC_APP_ROOFING_Form.pdf",
+ "src_name": "City of Columbia, Roofing Permit Application",
+ "facts": [
+  "The City of Columbia uses a dedicated roofing permit application, with the scope marked either as a tear-off and reroof or as a reroof (shingle install only).",
+  "The application asks the owner to state whether the property lies within a flood hazard area, and city staff record the parcel's zoning district and complete a zoning review.",
+  "The contractor's South Carolina license number and the job value go on the application, and the city notes that an approved permit does not allow any violation of the Building Code or Zoning Ordinance."
+ ],
+ "faq": "Yes, generally: the City of Columbia handles roof replacements through its own roofing permit application, which covers both tear-off reroofs and shingle-only reroofs and asks for the contractor's South Carolina license number.",
+ "notes": [
+  {
+   "h": "The March 3, 2019 tornado near Riverbanks Zoo",
+   "p": "On the evening of March 3, 2019, a tornado touched down near the Saluda River, just south of the I-26 and I-126 interchange and north of Riverbanks Zoo, at about 7:13 PM. The National Weather Service office in Columbia gave it a preliminary EF1 rating with estimated peak winds of 105 mph. It moved east for about 1.46 miles, reaching a maximum width of 150 yards, and crossed I-126, Janice Drive, Betsy Drive, Saluda River Road, Timothy Drive and Greystone Boulevard before fading near West Shawnee Road. Straight-line wind damage reached east to near Bull Street. Large numbers of hardwood and softwood trees were snapped or uprooted, many landing on cars and houses, and several homes suffered major structural damage, though no one was hurt. In a city with this many mature trees, a fallen trunk is often what breaks a roof, so have decking and rafters checked, not just shingles, after a limb comes down.",
+   "src": "https://www.weather.gov/cae/ColumbiaTornado",
+   "src_name": "National Weather Service Columbia, March 3, 2019 Columbia Tornado"
+  },
+  {
+   "h": "Hurricane Helene, September 26-27, 2024",
+   "p": "Helene's remnants raked the Midlands on September 26 and 27, 2024. The National Weather Service post-storm summary lists Columbia Metropolitan Airport with sustained winds of 38 knots and a peak gust of 58 knots, while McEntire Air National Guard Base in Richland County recorded sustained winds of 31 knots and a gust of 46 knots. Rain was just as notable: a CoCoRaHS observer 2.1 miles north-northwest of Columbia measured 10.76 inches, and one near Dentsville reported 9.35 inches. Across the region the weather service described widespread damage to trees and power poles, hundreds of structures with secondary damage, and long outages for hundreds of thousands of residents. Heavy rain driven by strong gusts finds every lifted shingle and weak flashing seam, so after a tropical system it is worth checking the attic for damp insulation or stained decking, even when the roof looks fine from the street.",
+   "src": "https://www.weather.gov/media/cae/TropicalEventSummary/PSHCAE_2024AL09_Helene_Summary.pdf",
+   "src_name": "National Weather Service Columbia, Post-Tropical Cyclone Report for Helene"
+  },
+  {
+   "h": "Roof work in the Elmwood Park Historic District",
+   "p": "Elmwood Park, one of Columbia's first suburbs, was platted from eight tracts between 1891 and 1919, and most of its houses were built by the 1940s. The city created the local district in 1988, it joined the National Register in 1991, and its boundary grew in 2002. The streets are lined with two-story wood-sided homes from the 1900s and 1910s, Craftsman bungalows from the 1920s, and Colonial Revival, Queen Anne and Dutch Colonial Revival houses. American Foursquares there usually carry hip roofs with dormers, gabled ells have intersecting gable wings, and some Colonial Revival homes have gambrel fronts. The city's design guidelines ask that roof shapes, pitches and materials stay visually compatible with neighboring buildings, and that worn historic features be repaired before they are replaced, with any replacement matching the original in design, color and texture. Routine repairs with matching materials are generally handled by staff, while changes to a contributing building's exterior appearance go to the design review commission.",
+   "src": "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2022/02/ElmwoodGuidelines_Updated2022.pdf",
+   "src_name": "City of Columbia, Elmwood Park Design Guidelines"
+  }
+ ]
+}

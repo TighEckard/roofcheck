@@ -1,0 +1,27 @@
+{
+ "key": "Baton Rouge|LA",
+ "office": "City of Baton Rouge / Parish of East Baton Rouge Permits & Inspections",
+ "src": "https://www.brla.gov/DocumentCenter/View/21917/Roof-Permits--Installations",
+ "src_name": "City of Baton Rouge / Parish of East Baton Rouge, Roof Permits & Installations",
+ "facts": [
+  "Under Louisiana Act 239, permits and inspections are required for reroofs as well as new construction, on both residential and commercial buildings.",
+  "Reroof permits are applied for online through MGOCONNECT.ORG, where the contractor submits a roofing information form.",
+  "Inspections can be satisfied with geotagged, location-verified photos (allowed under Louisiana HB393, effective August 1, 2025); a reroof needs 16 photos in all.",
+  "Decking, underlayment and roofing must be installed to the 2021 International Residential Code with state amendments."
+ ],
+ "faq": "Yes: under Louisiana Act 239, the City of Baton Rouge and East Baton Rouge Parish require a permit and inspections for a residential reroof, applied for through MGOCONNECT.ORG.",
+ "notes": [
+  {
+   "h": "Hurricane Gustav, September 1, 2008",
+   "p": "On Labor Day morning, September 1, 2008, Hurricane Gustav came ashore near Cocodrie, about 70 miles southwest of New Orleans, as a strong Category 2 storm with sustained winds of 110 mph. It then pushed inland toward Baton Rouge, where the National Weather Service in New Orleans/Baton Rouge recorded a peak wind of about 91 mph at Ryan Field. Wind damage was significant across greater Baton Rouge, with numerous trees brought down and power out for days in some neighborhoods and even longer in others. In East Baton Rouge Parish, a large tree fell onto a house, killing two people and injuring one, and a tree that fell on a mobile home in neighboring Livingston Parish killed a woman. From August 31 through September 3, 11.22 inches of rain fell in Brusly, just across the river in West Baton Rouge Parish. Gustav showed that a hurricane does not have to make landfall nearby to damage Baton Rouge roofs, and that large trees near a house can be as dangerous as the wind itself.",
+   "src": "https://www.weather.gov/lix/gustavsummary",
+   "src_name": "National Weather Service New Orleans/Baton Rouge, Hurricane Gustav Summary"
+  },
+  {
+   "h": "How photo inspections work on a Baton Rouge reroof",
+   "p": "Baton Rouge now lets roofing inspections be done largely through photographs. Under a state law, HB393, that took effect August 1, 2025, the city-parish accepts geotagged, location-verified photos in place of some site visits, and the contractor gathers them into a single PDF with the roofing information form when applying on MGOCONNECT.ORG. A reroof calls for 16 photos: 2 of the existing roof, 4 of the decking, 4 of the underlayment and 6 of the new roofing material, each shot in landscape orientation with the location showing. The form itself asks whether any part of the roof is flatter than a 4:12 pitch, what the old and new materials and manufacturers are, whether the old material is still made, the decking material and thickness, and the type, size and spacing of fasteners at the edges and in the field. All of it has to meet the 2021 International Residential Code with Louisiana amendments. Homeowners can ask their contractor for a copy of the photo set, which also makes a useful record of what went under the shingles.",
+   "src": "https://www.brla.gov/DocumentCenter/View/21917/Roof-Permits--Installations",
+   "src_name": "City of Baton Rouge / Parish of East Baton Rouge, Roof Permits & Installations"
+  }
+ ]
+}

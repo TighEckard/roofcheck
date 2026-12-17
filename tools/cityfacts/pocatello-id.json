@@ -1,0 +1,17 @@
+{
+ "key": "Pocatello|ID",
+ "notes": [
+  {
+   "h": "Pocatello's snow load and roof design criteria",
+   "p": "The City of Pocatello sets its own climate values for the residential building code's design table, and several of them bear directly on roofs. The city's code lists a ground snow load of 45 pounds, a design wind speed of 90 mph, seismic design category C, severe weathering, and a frost line depth of 36 inches. Notably, the table marks ice shield underlayment as not required, even though the city records about 7,131 heating degree days a year. That means an ice barrier at the eaves is not a code minimum in Pocatello, but many homeowners still choose one on low-slope sections, north-facing eaves and areas where snow slides off a higher roof and piles up below. When you get bids, ask each contractor whether underlayment at the eaves and valleys is included, and if you are adding a heavier material such as tile or a second layer, have someone confirm the existing framing can carry the design snow load.",
+   "src": "https://codelibrary.amlegal.com/codes/pocatelloid/latest/pocatello_id/0-0-0-5823",
+   "src_name": "Pocatello City Code, Climatic and Geographic Design Criteria (Table R301.2(1))"
+  },
+  {
+   "h": "The September 7-8, 2020 windstorm",
+   "p": "On Monday, September 7, 2020, a strong cold front swept across eastern Idaho and reached Pocatello by about 5 PM. The National Weather Service office in Pocatello reported that the city's airport weather station measured a gust of 55 knots, or 63 mph, as the front passed, and a traffic light came down at Gould and Main. Across the region, gusts of 50 to 75 mph were recorded in every eastern Idaho county except Teton, Caribou and Bear Lake. A second surge of wind arrived just after midnight, and the damaging winds did not ease until around sunrise on September 8. Thousands of customers were still without power a full day later. Long-duration wind events like this one work at shingle edges, ridge caps and loose flashing for hours. After a big blow, look for creased or missing tabs along the rakes and ridge, since a small lifted section can let in water during the next storm.",
+   "src": "https://www.weather.gov/pih/September_7-8_Damaging_Wind_Event",
+   "src_name": "National Weather Service Pocatello, September 7-8, 2020 Damaging Wind Event"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "Land O' Lakes|FL",
+ "office": "Pasco County Building Construction Services",
+ "src": "https://www.pascocountyfl.gov/services/building_construction/permits_and_forms.php",
+ "src_name": "Pasco County, Building Construction Services Permits and Forms",
+ "facts": [
+  "The county's Permits and Forms page publishes a residential Roofing permit package, a Roofing Compliance Affidavit and Re-Roof Guidelines.",
+  "Homeowners acting as their own contractor use the county's Owner Builder Disclosure and Owner is Contractor registration form, and contractor licenses can be checked through the state license search linked from the page."
+ ],
+ "faq": "Plan on it: Land O' Lakes is in unincorporated Pasco County, and Pasco County Building Construction Services publishes a residential Roofing permit package, a Roofing Compliance Affidavit and Re-Roof Guidelines for re-roofing work.",
+ "notes": [
+  {
+   "h": "Hurricane Milton in Pasco County, October 2024",
+   "p": "Hurricane Milton made landfall on the west-central Florida coast as a Category 3 hurricane in October 2024, and the National Weather Service in Tampa Bay documented its effects county by county. In Pasco County, peak gusts generally ran between 55 and 65 mph, and the highest measured gust was 59 mph near Zephyrhills at 10:56 PM EST on October 9. Rain did more lasting harm than wind for many inland homes: totals across the county generally ran from 8 to 12 inches, with an isolated maximum of 14.94 inches near Dade City. Mandatory evacuations were ordered for zones A, B and C and for mobile and manufactured homes and RVs. Even away from the coast, heavy rain can find weak flashing, cracked pipe boots and aging shingles, so after a storm like Milton check ceilings and the attic for fresh stains before they turn into rot or mold.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL14_Milton_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Tampa Bay, Hurricane Milton Impact Narratives"
+  },
+  {
+   "h": "County loans for a leaking roof",
+   "p": "Pasco County's Community Development Department runs an Owner Occupied Rehab program that can pay to fix a leaking or failed roof system, along with failing plumbing, hazardous wiring, missing heat or air conditioning and accessibility improvements. The help comes as a zero-interest loan recorded as a mortgage on the home, and repayment can be deferred until the house is sold or the owner dies, as long as it stays the owner's homestead and main residence. Money comes from the State Housing Initiative Partnership (SHIP) and U.S. HUD funds. To qualify, you must have owned the home for at least 3 years, the home's value cannot exceed $275,000, and household income must fall within limits tied to area median income and household size. Single-family homes, villas, condos and townhomes qualify; homes with unpermitted structures or repeated flood or sinkhole losses do not. The department is at 8610 Galen Wilson Blvd. in Port Richey and can be reached at 727-834-3447.",
+   "src": "https://cms1files.revize.com/pasco/Documents/Services/Community%20Development/Programs/Owner%20Occupied%20Rehab/Owner%20Occupied%20Rehab%20Program%20Brochure%20(PDF).pdf",
+   "src_name": "Pasco County Community Development, Owner Occupied Rehab Program Brochure"
+  }
+ ]
+}
