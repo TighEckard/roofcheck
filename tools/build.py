@@ -2587,6 +2587,8 @@ def main():
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     partners.write_extra(sys.modules[__name__], ROOT)
     datahub.write_extra(sys.modules[__name__], ROOT)
+    import ask  # /ask/ one-step help page for social conversations (growth experiment 2026-12-17; noindex, not in sitemap)
+    ask.write_extra(sys.modules[__name__], ROOT)
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
     sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES if p not in google_noindex)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
