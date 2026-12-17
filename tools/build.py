@@ -1449,7 +1449,7 @@ CITYFACTS = {k: v for k, v in json.load(open(os.path.join(ROOT, "tools", "cityfa
 def permits_html(c, st):
     """Researched permit/code facts for a city (tools/cityfacts.json), each set tied to an official source."""
     f = CITYFACTS.get(f"{c}|{st}")
-    if not f: return ""
+    if not f or not f.get("facts"): return ""
     lis = "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in f["facts"])
     return (f'<h2 id="permits">Roof permits and local rules in {c}</h2><p>Reroofs around {c} are handled by the {html.escape(f["office"])}. What its published rules say:</p><ul>{lis}</ul>'
             f'<p class="small">Source: <a href="{html.escape(f["src"])}" rel="nofollow noopener">{html.escape(f["src_name"])}</a>'
@@ -1474,6 +1474,18 @@ def costs_html(r, c, st, sname, m, ac, cm, lvl, risk_phrase, lic1):
             f'<p class="links" id="commercial"><a href="/emergency-roof-repair/" id="emergency">Emergency repair</a><a href="/roof-inspection/" id="inspection">Free inspection</a>'
             f'<a href="/flat-roof-repair/">Flat roofs</a><a href="/commercial-roofing/">Commercial roofing</a><a href="/roof-insurance-claim/" id="insurance">Insurance claims</a>'
             f'<a href="/roof-financing/" id="financing">Financing</a><a href="/roof-help-finder/?s={_hs}">Help paying</a>{help_ln}</p>')
+
+def local_notes_html(c, st):
+    """Researched, city-specific roofing notes (tools/cityfacts.json "notes"): each paragraph written for this
+    city only and tied to its own source. This is what makes a city page different from every other one."""
+    f = CITYFACTS.get(f"{c}|{st}") or {}
+    notes = f.get("notes") or []
+    if not notes: return ""
+    out = []
+    for n in notes:
+        src = f' <span class="small">(Source: <a href="{html.escape(n["src"])}" rel="nofollow noopener">{html.escape(n["src_name"])}</a>)</span>' if n.get("src") else ""
+        out.append((f'<h3>{html.escape(n["h"])}</h3>' if n.get("h") else "") + f'<p>{html.escape(n["p"], quote=False)}{src}</p>')
+    return f'<h2 id="local">Roofing in {c}: local details</h2>' + "".join(out)
 
 def city_page(r):
     c, st, clim = r["n"], r["st"], r["clim"]
@@ -1563,10 +1575,11 @@ def city_page(r):
 {form(f'Free roof quote in {c}', 'c')}</div></section>
 <div class="wrap narrow prose">
 <div class="callout quick"><b>Quick answer:</b> {quick}</div>
-<p class="links jump"><a href="#replacement">Costs in {c}</a>{'<a href="#homes">Home ages</a>' if _cd else ''}{'<a href="#hail">Hail history</a>' if HAIL and HAIL["cities"].get(_hk(c, st)) else ''}{'<a href="#permits">Permits</a>' if CITYFACTS.get(f"{c}|{st}") else ''}<a href="#faq">Questions</a></p>
+<p class="links jump"><a href="#replacement">Costs in {c}</a>{'<a href="#homes">Home ages</a>' if _cd else ''}{'<a href="#hail">Hail history</a>' if HAIL and HAIL["cities"].get(_hk(c, st)) else ''}{'<a href="#local">Local details</a>' if (CITYFACTS.get(f"{c}|{st}") or {}).get("notes") else ''}{'<a href="#permits">Permits</a>' if (CITYFACTS.get(f"{c}|{st}") or {}).get("facts") else ''}<a href="#faq">Questions</a></p>
 <p><a href="/roof-cost-calculator/">Estimate what a new roof could cost with our free calculator &rarr;</a></p>
 {winter_box_html(c, st)}{recent_storms_html(c, st)}
 <h2>Roofing in {c}, {st}: what to know</h2><p>{r['local']}</p>{where_html(r)}
+{local_notes_html(c, st)}
 <h3>{c} roofing snapshot</h3>{table}
 {housing_html(c, st, m['avg'])}<h2>What wears out roofs around {c}</h2><ul>{risks}</ul>{hail_history_html(c, st)}
 {outlook_html(r, c, st, m, near)}

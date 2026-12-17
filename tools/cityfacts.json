@@ -1,103 +1,692 @@
 {
- "_about": "Researched city roofing rules (permits, inspections, code items) with official source URLs. Read by build.py permits_html(). Added 2026-12-14; only facts stated on the cited page.",
- "Grand Junction|CO": {"office": "Mesa County Building Department", "src": "https://www.mesacounty.us/news/building/permits-and-inspections-are-required-roof-replacements", "src_name": "Mesa County, permits and inspections are required for roof replacements (Aug. 1, 2025)",
-   "facts": ["A permit is required before any roofing work starts.", "A mid-roof inspection must happen when 10% to 40% of the roof is complete. If the roof is finished without it, part of the roof may have to be removed for inspection.", "Inside Grand Junction city limits, roofing contractors must hold a City license.", "Questions: Mesa County Building Department, 970-244-1631 or mccomdev@mesacounty.us."]},
- "Clifton|CO": {"office": "Mesa County Building Department", "src": "https://www.mesacounty.us/news/building/permits-and-inspections-are-required-roof-replacements", "src_name": "Mesa County, permits and inspections are required for roof replacements (Aug. 1, 2025)",
-   "facts": ["Mesa County requires a permit before any roofing work starts, and the county issued that reminder after the 2025 hailstorms in the Grand Valley.", "A mid-roof inspection is required when 10% to 40% of the roof is done. Skipping it can mean tearing part of the new roof back open for the inspector.", "Ask your roofer to pull the permit and schedule the inspections. Mesa County Building Department: 970-244-1631."]},
- "St. Louis|MO": {"office": "City of St. Louis Building Division", "src": "https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/building-permits/residential-permit-criteria.cfm", "src_name": "City of St. Louis, when a residential building permit is needed",
-   "facts": ["A building permit is needed when the new roof isn't a like-for-like replacement, or when more than 25% of the roof sheathing is removed and replaced.", "A like-for-like reroof that replaces 25% or less of the sheathing usually doesn't need a building permit.", "In a City Historic District or on a City Landmark, exterior work can need Cultural Resources Office approval, which often comes with a permit even when the building code alone wouldn't require one."]},
- "Oklahoma City|OK": {"office": "City of Oklahoma City Development Services", "src": "https://www.okc.gov/News-articles/Spring-is-re-roofing-season-in-OKC-don\u2019t-forget-your-permit", "src_name": "City of Oklahoma City, re-roofing permit news (Apr. 29, 2026)",
-   "facts": ["Since an ordinance adopted June 17, 2025, a re-roofing permit is required before significant roof removal, repair or replacement on single-family homes and duplexes in city limits.", "Maintenance work on 500 square feet or less doesn't need one.", "The permit fee is $94.50 and is typically issued the same day, online at okc.gov/access or at 420 W. Main St.", "After the work, the permit holder uploads photos and requests an inspection; inspectors check flashing, drainage, installation and code compliance."]},
- "Arlington|TX": {"office": "City of Arlington Planning and Development Services", "src": "https://www.arlingtontx.gov/files/assets/city/v/2/planning-and-development-services/documents/permitting-amp-inspections/roofing-replacement-permits-inspections.pdf", "src_name": "City of Arlington, roofing replacement permits and inspections",
-   "facts": ["A building permit is required to re-roof unless the replacement is 10% or less of the roof area, and it must be posted at the job site before work starts.", "All contractors must be registered with the City of Arlington.", "All existing layers must be removed down to the sheathing before reroofing, and underlayment must be replaced when re-shingling.", "A final inspection is required; requests received before 7 a.m. are usually done the same day."]},
- "Richardson|TX": {"office": "City of Richardson Building Inspection", "src": "https://cor.net/departments/building-inspection/residential/permit-types/roof-repair-replacement", "src_name": "City of Richardson, roof repair and replacement permits",
-   "facts": ["A permit is required for any roof replacement, re-cover or repair over 25% of the total roof area.", "Inspections are required after new roof deck is installed (if any) and at completion.", "All contractors must be registered with the City of Richardson, and the permit must be posted before work starts.", "Building Inspection: 972-744-4180."]},
- "College Station|TX": {"office": "City of College Station Planning & Development Services", "src": "https://www.cstx.gov/living-here/building-and-renovating/building-permits/roofing-and-re-roofing/", "src_name": "City of College Station, roofing and re-roofing",
-   "facts": ["A permit is required to re-roof a home, whether replacing shingles or decking and shingles.", "Homeowners may do the work on their own homestead without registering, but must get the permit first; contractors must be registered with the city.", "Re-roofing materials need at least a Class C fire rating, and an inspection is required when the work is complete."]},
- "Grand Prairie|TX": {"office": "City of Grand Prairie Building Inspections", "src": "https://www.gptx.org/Departments/Building-Inspections/Residential-Information/Residential-Re-Roof", "src_name": "City of Grand Prairie, residential re-roof permit",
-   "facts": ["A permit is required for any roof replacement, re-cover or repair, applied for through the city's online Customer Self-Service portal.", "Contractors must be registered as a General Contractor with the city.", "Permits typically take about 5 to 10 business days, and work follows the 2021 International Residential Code."]},
- "Amarillo|TX": {"office": "City of Amarillo Building Safety", "src": "https://amarillo.gov/departments/building-safety/roofing-information", "src_name": "City of Amarillo, roofing information",
-   "facts": ["All roofing projects require a permit, and every contractor must register with the city before working in city limits.", "Asphalt shingle roofs need drip edge, existing roof layers must be removed, and damaged vents and flashing must be replaced.", "Unpermitted work carries a $250 penalty plus the permit fee the first time, and $500 plus triple the fee after that. Building Safety: 806-378-3041."]},
- "New Orleans|LA": {"office": "City of New Orleans One Stop Shop", "src": "https://nola.gov/reroofing-permit/", "src_name": "City of New Orleans, reroofing permit",
-   "facts": ["A residential re-roofing permit is required when the work covers 50% or more of the roof on a single- or two-family home.", "The base fee is $60, plus $30 in HDLC or Vieux Carré Commission historic districts, which also get extra review.", "Inspections are done by photo: 16 geotagged photos covering tear-off, underlayment, drip edge and flashing, and the new shingles or metal."]},
- "Norman|OK": {"office": "City of Norman Development Services", "src": "https://www.normanok.gov/sites/default/files/documents/2023-07/roofing_faqs.pdf", "src_name": "City of Norman, roofing FAQs",
-   "facts": ["Norman doesn't require a permit for roofing work, but the work must still meet all adopted codes.", "Roofing contractors must be registered with the Oklahoma Construction Industries Board to do roofing work in the state.", "Norman follows the 2018 I-Codes with state and local amendments, including a one-layer limit for asphalt shingles."]},
- "Centennial|CO": {"office": "City of Centennial Building Services", "src": "https://www.centennialco.gov/Government/Departments/Building/Residential-Roof-Repairs-and-Re-Roofing", "src_name": "City of Centennial, residential roof repairs and re-roofing",
-   "facts": ["Repairs over 100 square feet need a permit, and repairs over 25% of the roof require a full tear-off and reroof.", "Every reroof permit needs a mid-roof inspection (tear-off and underlayment done, 25% to 75% of new material on) and a final.", "Drip edge on all edges and ice barrier underlayment on all roofs are required, and all old layers come off down to the deck."]},
- "Longmont|CO": {"office": "City of Longmont Building Inspection", "src": "https://longmontcolorado.gov/departments/departments-a-d/building-inspection/roofing", "src_name": "City of Longmont, roofing guidelines",
-   "facts": ["Repairs under 100 square feet don't need a permit; once more than that needs repair, the whole roof must be replaced.", "Asphalt shingles must be rated for 110 mph winds, and plain 3-tab shingles are generally not allowed on homes.", "Ice and water shield and drip edge at eaves and rakes are required, and overlays aren't allowed. Building Inspection: 303-651-8332."]},
- "Universal City|TX": {"office": "City of Universal City Development Services", "src": "https://www.universalcitytexas.gov/DocumentCenter/View/4068", "src_name": "City of Universal City, residential re-roofing minimum requirements",
-   "facts": ["A permit is required for any roofing project of 1 square (100 square feet) or more, posted where it's visible from the street.", "Contractors must register with the city, and all old layers come off down to the deck. Damaged decking is replaced with at least 5/8-inch sheathing.", "The city patrols daily for unpermitted roofing, with fines of $200 to $2,000 per day. Development Services: (210) 659-0333."]},
- "Westminster|CO": {"office": "City of Westminster Building Division", "src": "https://www.westminsterco.gov/DocumentCenter/View/6245/Roofing-Policy-r82625", "src_name": "City of Westminster, roofing policy (effective Aug. 26, 2025)",
-   "facts": ["Re-roof permits are required for full replacement, and full replacement is required once cumulative damage passes one square (100 square feet).", "Westminster is in a special wind region, so asphalt shingles need high-wind nailing.", "Switching to concrete or clay tile, or to heavier tile, needs an engineer's letter. Photo inspections are preferred."]},
- "Yukon|OK": {"office": "City of Yukon", "src": "https://cityofyukonok.gov/DocumentCenter/View/126/Updated-Residential-Roofing-Guidelines-PDF", "src_name": "City of Yukon, residential roofing guidelines (Feb. 2021)",
-   "facts": ["Anyone hired to roof must have City of Yukon contractor registration and a State of Oklahoma license, and must get the roof permit before starting.", "Asphalt shingles need a solidly sheathed deck, meaning no gaps over 1/4 inch.", "Missing, damaged or rusted headwall and sidewall flashing, roof jacks and storm collars must be replaced."]},
- "Coral Springs|FL": {"office": "City of Coral Springs Community Development", "src": "https://www.coralsprings.gov/Government/Departments/Community-Development/Property-Guidelines/Property-Guidelines-old/Roofs", "src_name": "City of Coral Springs, roof guidelines",
-   "facts": ["Check with your HOA first, then apply for a roof or re-roof permit online, by email or in person.", "The city keeps a list of pre-approved roof tile colors and styles for single-family homes; tiles with antiquing, dark colors and contrasting blends generally aren't allowed.", "Zoning questions: 954-344-1160."]},
- "Lakewood|CO": {"office": "City of Lakewood", "src": "https://www.lakewoodco.gov/files/assets/public/v/6/public-works/pdfs/engineering/2026-roof-or-reroof-2.pdf", "src_name": "City of Lakewood, residential roof or reroof (2026)",
-   "facts": ["A roofing permit is required before tear-off; repairs under 100 square feet don't need one.", "Anyone hired must have City of Lakewood contractor registration; homeowners can pull a permit for an owner-occupied home they roof themselves.", "Roof coverings must be Class A fire rated, and tile or metal roofs (other than standing seam) need a mid-roof inspection."]},
- "Wheeling|IL": {"office": "Village of Wheeling", "src": "https://wheelingil.gov/358/Residential-Roofing-Replacement", "src_name": "Village of Wheeling, residential roofing replacement",
-   "facts": ["A reroofing permit needs an application, a residential reroofing affidavit, the contract and the roofer's Illinois State Roofing License.", "Proof of liability and workers' compensation insurance must be on file before a permit is issued.", "Three inspections are required: sheathing, ice and water barrier, and final."]},
- "Lewisville|TX": {"office": "City of Lewisville Building Services", "src": "https://cityoflewisville.com/home/showdocument?id=11299", "src_name": "City of Lewisville, roof permit requirements (updated Nov. 2020)",
-   "facts": ["Lewisville requires a building permit for all re-roofing projects, issued before work starts.", "Contractors must be registered with the city.", "The final inspection covers the attic (vent pipes and appliance vents) and the exterior; homeowners can waive the attic part with a notarized form."]},
- "Denver|CO": {"office": "City and County of Denver Community Planning and Development", "src": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Plan-Review-Permits-and-Inspections/Single-Family-and-Duplex-Projects/Homeowner-Permits", "src_name": "Denver Community Planning and Development, applying for permits as a homeowner",
-   "facts": ["Homeowners who own and live in a single-family home can pull a roofing permit themselves, and no exam is needed for roofing or siding permits. Permits can't be issued to trusts, LLCs or corporations this way.", "If you pull the permit as the homeowner, you do the work yourself unless you ask in writing to act as your own general contractor; then anyone you hire must be licensed in the City and County of Denver.", "Homes that are local landmarks or in a historic district need a Certificate of Appropriateness before exterior work, which can include a new roof."]},
- "Seattle|WA": {"office": "Seattle Department of Construction and Inspections", "src": "https://seattle.gov/sdci/permits/permits-we-issue-%28a-z%29/re-roof-permit", "src_name": "Seattle SDCI, re-roof permit",
-   "facts": ["One- and two-family homes and townhouses don't need a re-roof permit if nothing changes in the building envelope except adding or replacing insulation at the same or better value.", "Where a permit is needed, it's applied for online through the Seattle Services Portal and issued the same day; the fee is half the base fee plus the state surcharge and a technology fee.", "No on-site inspection is required for a re-roof permit. It's closed by emailing the Affidavit-Roof Replacement to SDCI.", "If roof sheathing or insulation is exposed, or the roof cavities aren't insulated, insulation must be brought up to the current energy code."]},
- "Bellevue|WA": {"office": "City of Bellevue Development Services", "src": "https://bellevuewa.gov/city-government/departments/development/permits/faqs/permit-energy-code-requirements-roofing-projects", "src_name": "City of Bellevue, permit and energy code requirements for roofing projects",
-   "facts": ["A new layer over an existing roof needs no building permit unless it adds more than 5% to the roof's total weight.", "On a house, a tear-off needs no permit if replacement sheathing is limited to five 4x8 sheets."]},
- "Kirkland|WA": {"office": "City of Kirkland Development Services", "src": "https://www.kirklandwa.gov/files/sharedassets/public/development-services/pdfs/building-pdfs/re-roof-permit-checklist.pdf", "src_name": "City of Kirkland, re-roof permit checklist",
-   "facts": ["Plan review is required if the job changes the roof pitch, raises the roof or parapet, adds or moves rooftop units or skylights, or adds foam insulation on top of the sheathing.", "Existing roofing must be fully removed before re-roofing, unless only one existing layer stays or a structural engineer shows the framing can carry the extra weight.", "Plywood sheathing is required when switching from cedar shake to composition roofing.", "Torch-down or hot-mop work needs a separate fire code permit, and a new rooftop mechanical unit needs its own mechanical permit."]},
- "Tukwila|WA": {"office": "City of Tukwila Department of Community Development", "src": "https://tukwilawa.gov/wp-content/uploads/REROOF_RES_CKLST-2024.pdf", "src_name": "City of Tukwila, residential reroof checklist (6/7/2024)",
-   "facts": ["A residential reroof application needs the contractor's Washington Labor and Industries registration (or an owner affidavit) and a current City of Tukwila business license.", "A tear-off is required if the roof is water-soaked or deteriorated, already has two or more layers, or is wood shake, slate, clay, cement or asbestos-cement tile.", "If new roofing goes over wood shingles or shakes and leaves a concealed combustible space, the whole surface must first be covered with gypsum board, mineral fiber, glass fiber or another approved material."]},
- "Covington|WA": {"office": "City of Covington Community Development", "src": "https://cms2.revize.com/revize/cityofcovington/covington/Reroof___Residential_03_15.pdf", "src_name": "City of Covington, residential re-roof permit",
-   "facts": ["A building permit is required to re-roof (replace or repair) any one- or two-family home or townhouse, including like-for-like replacements.", "No permit is needed to patch less than one square (100 sq ft) of roofing, replace individual shingles, or re-roof with no change, removal or overlay of the existing sheathing.", "The application needs a scope-of-work narrative, the construction value and a copy of the contractor's current Washington registration card.", "Old layers must come off if the roof is water-soaked or deteriorated, has two or more layers, or is wood shake, slate, clay or cement tile."]},
- "Lynnwood|WA": {"office": "City of Lynnwood Development and Business Services", "src": "https://lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/re-roof-permit-checklist-2024.06.pdf", "src_name": "City of Lynnwood, re-roof submittal checklist (2024)",
-   "facts": ["Residential in-kind re-roofing is exempt from a permit if no roof sheathing is removed or replaced.", "A residential overlay is exempt if the roof ends up with no more than two total layers.", "A change to roofing that weighs more than 10 pounds per square foot, like going from shingles to tile, needs a permit, and engineered plans if roof loads increase.", "Torch-down or hot-tar roofing requires a separate Hot Works fire permit."]},
- "Shoreline|WA": {"office": "City of Shoreline Planning and Community Development", "src": "https://shorelinewa.gov/home/showpublisheddocument/2436/637740528107330000", "src_name": "City of Shoreline, re-roofing handout",
-   "facts": ["A building permit is generally required for re-roofing, so the city can confirm the framing and sheathing can carry the new roof.", "No permit is needed if replaced sheathing is no more than 200 square feet or 15% of the roof area, whichever is greater, or if the new roofing adds less than 5 pounds per square foot.", "A progress inspection is required before replaced framing is covered and to check sheathing nailing; the owner provides safe ladder access.", "Replaced plywood is nailed with 8d common nails or 16-gauge staples at 6 inches on center at edges and 12 inches in the field."]},
- "Bend|OR": {"office": "City of Bend Permit Center", "src": "https://bendoregon.gov/services/permits-licenses/property-owners/reroofing/", "src_name": "City of Bend, reroofing permitting guide",
-   "facts": ["Bend is in a Wildfire Hazard Zone, so reroofing there requires a permit.", "A permit is also required to change roofing material (for example, shingles to metal) or make structural changes.", "The re-roof permit fee is $330, and processing typically takes 3 to 4 days.", "A final inspection is required, and it can be done by drone if the Re-Roof Worksheet authorizes it. Adding solar during the reroof needs an electrical permit."]},
- "Corvallis|OR": {"office": "City of Corvallis Development Services", "src": "https://www.corvallisoregon.gov/node/67443", "src_name": "City of Corvallis, re-roof permit",
-   "facts": ["One- and two-family homes are generally exempt from a re-roof permit; commercial, industrial and multifamily buildings need one under the Oregon Structural Specialty Code.", "Where a permit applies, a like-for-like re-roof usually pays only the building permit fee plus a 12% state surcharge and qualifies for a 2-day rapid review.", "Two inspections are required on permitted re-roofs: one during installation of the new covering and a final.", "Oregon contractors must be registered with the Construction Contractors Board."]},
- "Englewood|CO": {"office": "City of Englewood Building Department", "src": "https://www.englewoodco.gov/home/showpublisheddocument/35802/639173879607700000", "src_name": "City of Englewood, one- and two-family re-roof requirements and FAQs",
-   "facts": ["A permit is required to re-roof a house; replacing up to 100 square feet a year counts as maintenance.", "A maximum of two layers is allowed.", "Ice and water shield is required and must extend 24 inches inside the exterior wall line.", "Roof coverings must meet a 105 mph wind rating, and a signed mid-roof compliance form plus a final inspection are both required. Building Department: 303-762-2357."]},
- "Boulder|CO": {"office": "City of Boulder Planning and Development Services", "src": "https://bouldercolorado.gov/roof-inspection-guide", "src_name": "City of Boulder, roof inspection process",
-   "facts": ["A mid-roof inspection is required if the roof pitch is less than 4/12 or the roof is anything other than asphalt shingles.", "The city's mid-roof inspection also verifies the roof's Class A fire rating.", "Inspections are requested through the Customer Self-Service portal, and documentation is due by 2 p.m. on the inspection day or the inspection fails."]},
- "Lincoln|NE": {"office": "City of Lincoln Building and Safety", "src": "https://lincoln.ne.gov/City/Departments/PDS/Building-Safety/Residential-Charts-and-Diagrams/Re-Roof-Policy", "src_name": "City of Lincoln, re-roof policy",
-   "facts": ["A building permit is required if there's rot in the roof sheathing or rafters, or if 7/16-inch plywood or OSB is installed over the existing sheathing.", "If the roof already has two or more layers, all layers must be removed.", "Ice barrier is required and must extend 24 inches inside the exterior wall line.", "Valley flashing must be at least 24 inches wide, and attic ventilation must meet 1 sq ft per 150 sq ft of attic (or 1 per 300 with upper and lower vents)."]},
- "Lenexa|KS": {"office": "City of Lenexa Community Development", "src": "https://www.lenexa.com/files/sharedassets/city/v/3/business-development/design-construction/documents/reroof-code-summary-2020.pdf", "src_name": "City of Lenexa, residential asphalt roofing code summary (rev. 11/2024)",
-   "facts": ["A roofer hired by a homeowner needs a Johnson County Contractor License, a City of Lenexa business license and a current Kansas roofer registration.", "Existing layers must come off when the roof already has two or more layers.", "Ice barrier must reach at least 24 inches inside the exterior wall, and at least 36 inches up from the eave on roofs 8:12 or steeper.", "An in-progress inspection must be scheduled during the reroof."]},
- "Evans|CO": {"office": "City of Evans building division (SAFEbuilt)", "src": "https://evanscolorado.gov/media/knuhkkwp/reroof_requirements.pdf", "src_name": "Residential asphalt shingle re-roofing requirements for Evans, Colorado (07/31/2020)",
-   "facts": ["Ice and water shield is required from the eaves to 24 inches inside the warm wall.", "Double underlayment is required on pitches from 2:12 up to 4:12, and 2:12 is the minimum pitch for shingles.", "If the roof already has two or more layers, all old roofing must be removed.", "The contractor must set and secure a ladder for the inspection."]},
- "Louisville|CO": {"office": "City of Louisville Community Development", "src": "https://louisvilleco.gov/home/showpublisheddocument/22702/638097258685900000", "src_name": "City of Louisville, re-roofing building guide",
-   "facts": ["Permits are required for all re-roofing and must be issued and on site before work starts, with the permit card visible from the street.", "A maximum of two layers of any roof covering is allowed.", "Every permit needs a mid-roof inspection at 10% to 50% complete and a final; a missed mid-roof inspection carries a $100 re-inspection fee.", "Shingles must be rated ASTM D3161 Class F or ASTM D7158 Class G or H, with at least 6 nails per shingle, and ice barrier must reach 24 inches inside the exterior wall."]},
- "Bozeman|MT": {"office": "City of Bozeman Building Division", "src": "https://www.bozemanmt.gov/home/showpublisheddocument/15997/639118605450270000", "src_name": "City of Bozeman, residential roof/reroof handout",
-   "facts": ["Building permits are required for roofing and reroofing, and the permit must be posted on the job site.", "Work stops after underlayment, ice barrier and flashing go on for a roof dry-in inspection.", "Where ice dams have occurred, ice barrier must extend at least 24 inches inside the exterior wall (36 inches from the eave on roofs 8:12 or steeper).", "Roof replacement includes removing existing layers down to the deck, and the permit expires if the final isn't approved within a year of issuance."]},
- "Chicago|IL": {"office": "City of Chicago Department of Buildings", "src": "https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/ROOF.html", "src_name": "City of Chicago, Express Permit Program: roofing",
-   "facts": ["Roof repairs qualify for an express permit only if limited to 25% of the roof area.", "A single recover over one existing layer is eligible; going over two or more existing layers needs drawings or calculations from an Illinois-licensed architect or structural engineer.", "The roofer must hold a valid Illinois Roofing Contractor license, or the project isn't eligible.", "Every application needs at least one photo of the existing roof."]},
- "Junction City|KS": {"office": "City of Junction City Building Inspections", "src": "https://junctioncity-ks.gov/DocumentCenter/View/956/New-Letter-to-Roofers---December-2021", "src_name": "City of Junction City, letter to roofers on roof permits and inspections (Dec. 2021)",
-   "facts": ["A permit and inspections are required for any repair, replacement or alteration of roof coverings.", "Every roof permit needs at least two inspections: a mid-roof inspection after the old covering is off, and a final. Inspections: 785-210-2951.", "Residential roofers must show proof of Kansas roofer registration.", "The permit has to be posted where it's visible from the street; fines run $25, $50, then $100 with revocation and a stop-work order."]},
- "Highlands Ranch|CO": {"office": "Douglas County Building Division", "src": "https://www.douglasco.gov/documents/2025-roofing-permit-app.pdf/", "src_name": "Douglas County, roofing permit application (4/17/2026)",
-   "facts": ["Minor repairs or replacing less than one square (100 sq ft) of roofing don't need a permit.", "Only one layer is allowed: asphalt shingle roofs can't be overlaid with more asphalt shingles, and replacements go down to the deck.", "Ice barrier at the eaves is required only above 7,000 feet elevation.", "A mid-roof inspection is required only on roof systems with battens; schedule it at 303-660-7497."]},
- "Albuquerque|NM": {"office": "City of Albuquerque Building Safety Division", "src": "https://documents.cabq.gov/planning/BuildingSafety/BuildSafe-ResidentialRe-roof.pdf", "src_name": "City of Albuquerque, Residential re-roof permit requirements and fee information", "src2": "https://www.cabq.gov/planning/documents/MinimumRoofSlopesperMaterials.pdf/@@download/file/MinimumRoofSlopesperMaterials.pdf", "src2_name": "City of Albuquerque, Minimum roof slopes by material", "faq": "Yes. Albuquerque requires a re-roof permit, and starting without one can bring a stop-work notice and a double fee. A New Mexico licensed contractor must pull it; homeowners can only pull one for a single-family home they own and live in.", "facts": ["A re-roof permit is required. Starting work without one can bring a stop-work notice and a double permit fee.", "The city's residential re-roof fee sheet lists a $15 administrative fee plus a $20 inspection fee ($35 total) for houses. The sheet is from 2013, so confirm the current fee.", "A New Mexico licensed contractor hired for the job must get the permit. Homeowners may pull one only for a single-family home they own and live in.", "Call for the inspection once the job is at least 50% done (505-924-3320, one day's notice). The inspector may take a core sample to count how many roofs are already on the house.", "If you change roof types, the city's minimum slopes apply: built-up or membrane roofs need at least 1/4 inch per foot, asphalt shingles 2 inches per foot, and clay or concrete tile 2 1/2 inches per foot."]},
- "Las Vegas|NV": {"office": "City of Las Vegas Department of Building & Safety", "src": "https://files.lasvegasnevada.gov/building-safety/WHEN-DO-I-NEED-A-PERMIT.pdf", "src_name": "City of Las Vegas, When do I need a permit? A homeowner's guide", "faq": "It depends on the roof. Inside Las Vegas city limits, swapping a non-tile roof covering with no structural repairs and no more than 64 square feet of new sheathing is exempt. Any tile roof, new roofing, or more than 64 square feet of sheathing needs a permit.", "facts": ["Any tile roof needs a permit, whether the tile replaces the old covering or goes on top of it.", "Replacing a non-tile roof covering is exempt only when no structural parts are repaired or replaced and no more than 64 square feet of roof sheathing is replaced.", "New roofing, or new sheathing over 64 square feet, requires a permit, and the city notes that re-roofs may come with special conditions.", "Inspections can be scheduled online at LasVegasNevada.gov/ScheduleInspection."]},
- "Raleigh|NC": {"office": "City of Raleigh's permit office, under North Carolina's state building code", "src": "https://ncosfm.gov/media/2931/open", "src_name": "NC Office of State Fire Marshal, Guidance paper on G.S. 160D-1110(c) permit exceptions (Oct. 19, 2023)", "faq": "Often not for a plain shingle swap. North Carolina's permit exception (G.S. 160D-1110(c)) covers replacing roofing plus up to 15% of the roof deck when the project costs $40,000 or less. Bigger jobs, more decking or structural work need a permit from the City of Raleigh.", "facts": ["North Carolina law (G.S. 160D-1110(c)) exempts replacing roofing, plus up to 15% of the existing roof deck, from a building permit when the project costs $40,000 or less.", "Replacing more than 15% of the deck, or a project over $40,000, falls outside that exception. Structural repairs to rafters or trusses are not covered by it either.", "No permit does not mean no code: the work still has to meet the North Carolina Residential Code's roof replacement rules (R908.3), so ask your roofer how they handle tear-off, underlayment and flashing.", "When no permit is pulled there is no city inspection, so get the scope, the price per sheet of replaced decking and the warranty in writing."]},
- "Fayetteville|NC": {"office": "City of Fayetteville building inspections", "src": "https://fayettevillenc.gov/home/showpublisheddocument/19611/637859744593370000", "src_name": "City of Fayetteville, Permit required list (rev. Oct. 10, 2021)", "faq": "Often not. Fayetteville's permit list follows North Carolina's $40,000 exception for roof covering replacements on existing buildings, while structural roof work, new roofs and additions need a permit. Confirm your job with the city before work starts.", "facts": ["The city's permit list addresses residential roof covering replacements with a total project cost of $40,000 or less (not new construction or an addition) under North Carolina's $40,000 exception; confirm your job with the city.", "For commercial buildings the list is explicit: replacing roof covering with a total construction cost of $40,000 or less needs no permit.", "Any work on a load-bearing or structural part of the roof needs a permit, and inspections follow the North Carolina Administrative Code.", "With no permit there is no city inspection, so get the decking price, underlayment and warranty in writing before work starts."]},
- "Greenville|NC": {"office": "City of Greenville Inspections Division", "src": "https://greenvillenc.gov/Home/ShowDocument?id=8380", "src_name": "City of Greenville, Permit and inspections manual (re-roofing section)", "faq": "When a permit is pulled, Greenville wants the roofing material (rated for 110 mph wind), the number of existing layers and whether decking will be replaced, then decking and final inspections. North Carolina's $40,000 exception covers many simple shingle swaps; ask the Inspections Division about yours.", "facts": ["Greenville's re-roof permit asks for the type of roofing material and confirmation that it meets 110 mph wind standards.", "The application also lists how many roofing layers are on the house and whether the roof decking will be replaced.", "Inspections on a permitted re-roof: roof decking (if replaced), insulation (if applicable) and a final building inspection.", "Projects of $30,000 and over also need an Appointment of Lien Agent and the NC workers' compensation form."]},
- "Apex|NC": {"office": "Town of Apex Building Inspections", "src": "https://apexnc.org/DocumentCenter/View/42996/When-is-a-permit-needed", "src_name": "Town of Apex, When is a permit needed", "faq": "Re-roofing projects costing over $40,000 need a permit in Apex. A smaller replacement with the same type of material and no structural work generally falls under North Carolina's $40,000 exception; anything touching load-bearing parts needs a permit at any cost.", "facts": ["Apex requires a permit for re-roofing projects costing over $40,000.", "The town lists roof replacements up to $40,000 that use the same type of material, with no structural work, separately from the permit-required jobs; confirm with the town for your job.", "Work on load-bearing members needs a permit whatever it costs, so rotten rafters or a changed roof structure mean a permitted job."]},
- "San Francisco|CA": {"office": "San Francisco Department of Building Inspection", "src": "https://sf.gov/apply-reroofing-permit", "src_name": "City of San Francisco, Apply for a reroofing permit", "faq": "Yes. San Francisco requires a permit before installing, repairing or removing roofing, with a few exemptions in Building Code section 106A.2. Fees start at $514 for single-family homes and duplexes.", "facts": ["A permit is required before installing, repairing or removing roofing material, except for the exemptions in SF Building Code section 106A.2.", "Reroofing permit fees start at $514 for single-family homes and duplexes and $714 for other buildings.", "Online permits are only for jobs with no plans and no structural work; replacing framing or decking means an over-the-counter permit. A licensed C-39 roofing contractor must apply online.", "Landmark buildings need a Planning approval letter (or confirmation none is needed) and photos of the existing roof.", "Commercial buildings replacing more than half the roof or 2,000 square feet must provide cool roof information."]},
- "Kansas City|MO": {"office": "City of Kansas City, Missouri, City Planning and Development", "src": "https://kcmo.gov/city-hall/departments/city-planning-development/code-question-hotline", "src_name": "City of Kansas City, Missouri, Code question FAQs", "faq": "Not for a plain re-roof. In Kansas City, Missouri, replacing the roofing, underlayment and up to 32 square feet of decking needs no permit. More decking needs a building permit and a contractor with a current KCMO business license, and structural work needs plan review.", "facts": ["Replacing the roofing material, underlayment and no more than 32 square feet of decking does not require a permit, but the city still expects the work to meet code.", "Replacing more than 32 square feet of decking requires a building permit, and the contractor must hold a current KCMO business license.", "Repairing or replacing rafters or other structural parts requires a scope-of-work review or plans, and a contractor with a Residential Contractors license."]},
- "Fort Collins|CO": {"office": "City of Fort Collins Community Development & Neighborhood Services", "src": "https://www.fcgov.com/building/files/roof-covering-requirements.pdf", "src_name": "City of Fort Collins, Roof covering and re-roofing requirements (rev. Dec. 2, 2021)", "faq": "Yes, for any repair or replacement over one square (100 square feet). Fort Collins also requires Class 4 impact-resistant shingles when 50% or more of the roof is redone, and a final inspection with a Letter of Completion.", "facts": ["A permit is required for any roof repair or replacement over one square (100 square feet).", "Asphalt shingle re-roofs must use Class 4 impact-resistant shingles (UL 2218). Partial work on 49% or less of the roof may match the existing shingles.", "No more than two total layers of roof covering are allowed; with two or more existing layers, the roof comes off down to the deck.", "Ice barrier is required at all eaves, at least 24 inches past the inside of the exterior wall (36 inches upslope on 8:12 and steeper roofs), and drip edge is required on shingle roofs.", "Every roofing permit needs a final inspection by a City building inspector and a Letter of Completion."]},
- "Minneapolis|MN": {"office": "City of Minneapolis Construction Code Services", "src": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Roofing.pdf", "src_name": "City of Minneapolis, Roofing and re-roofing with asphalt shingles", "faq": "Yes. Minneapolis requires a building permit for all re-roofing except repairs using less than one bundle of shingles (about 33 square feet). Roof framing repairs need an extra permit, and a final inspection is required.", "facts": ["A building permit is required for all re-roofing work, except repairs using less than one bundle of shingles (33 1/3 square feet of roof).", "Ice barrier is required (except on unheated detached buildings), from the eave edge to at least 24 inches inside the exterior wall line.", "A new layer can go over one existing layer only if the old roof isn't water-soaked or deteriorated, and never over wood shakes, slate, clay or cement tile.", "A final inspection is required; framing repairs need their own permit and inspection. Questions: Minneapolis 311 (612-673-3000 from outside the city)."]},
- "Saint Paul|MN": {"office": "City of Saint Paul Department of Safety and Inspections", "src": "https://www.stpaul.gov/sites/default/files/Media%20Root/Safety%20%26%20Inspections/DSI.Bldg_Reroofing.pdf", "src_name": "City of Saint Paul DSI, Reroofing: asphalt or fiberglass shingles", "faq": "Yes. Saint Paul re-roofs are permitted, and you must call the building inspector before starting so flashing and underlayment can be checked. The inspector's name and number are on the permit card.", "facts": ["Before work starts, call the building inspector so the flashing and underlayment can be checked; the inspector's name and number are on the permit and inspection card.", "The city asks for those calls between 7:30 and 9:00 AM. General line: 651-266-9002.", "Ice barrier (two cemented layers of underlayment or a self-adhering sheet) must run from the lowest roof edges to at least 24 inches inside the exterior wall line.", "Overlays are only allowed under code section R908.3.1 and with the building inspector's prior approval."]},
- "Wichita|KS": {"office": "Metropolitan Area Building and Construction Department (MABCD)", "src": "https://www.sedgwickcounty.org/media/58907/mabcd-form-62-roofing-and-siding-permit-application.pdf", "src_name": "MABCD Form 62, Roofing and siding permit application", "src2": "https://sedgwickcounty.org/mabcd/do-i-need-a-permit", "src2_name": "MABCD, Do I need a permit?", "faq": "Re-roofs in Wichita go through MABCD on its roofing and siding permit (Form 62), which asks for the contractor's license number and Kansas roofer registration. If a roofer asks you to pull the permit yourself, MABCD says to refuse.", "facts": ["Wichita and Sedgwick County share one building department, MABCD, at 271 W. 3rd St. N., Suite 101 (316-660-1840).", "MABCD's roofing permit form asks for the contractor's license number and the contractor's Kansas roofer registration number.", "The form also records how many layers come off: one, two, or a full re-deck.", "If a contractor asks you to pull the permit, MABCD says to refuse and to call 316-660-1840 to check that the contractor is licensed and insured."]},
- "Bloomington|MN": {"office": "City of Bloomington Building and Inspection", "src": "https://www.bloomingtonmn.gov/sites/default/files/2023-08/Reroofing.pdf", "src_name": "City of Bloomington, Reroofing information sheet (06/23)", "faq": "Yes. Bloomington requires a permit to re-roof a home, and for repairs larger than 10 by 10 feet (one square). The homeowner or a contractor licensed by the Minnesota Department of Labor and Industry can pull it.", "facts": ["A permit is required to re-roof a home, and for any repair larger than 10 by 10 feet (one square of roofing).", "Permits can be pulled by the homeowner or by a contractor licensed by the Minnesota Department of Labor and Industry.", "Ice barrier must run from the lowest roof edges to at least 24 inches inside the exterior wall line; most shingle makers require at least two rows.", "A house can have up to two layers of asphalt shingles in total before a tear-off is required."]},
- "Aurora|IL": {"office": "City of Aurora Building and Permits Division", "src": "https://www.aurora.il.us/Property-Business/Permits/Permit-List/Roofing", "src_name": "City of Aurora, Illinois, Roofing permits", "faq": "Roofing work in Aurora goes through Building and Permits (630-256-3130), and every general and roofing contractor must be licensed with the City of Aurora and carry workers' comp. Flat, commercial, historic-district and structural jobs get extra review.", "facts": ["All general and roofing contractors working in Aurora must be licensed with the City of Aurora and carry workers' compensation coverage.", "Extra plan review applies to cathedral ceilings, flat roofs, commercial roofs, the Historic and Foxwalk districts, structural framing replacement, replacing all the sheathing, and new power vents.", "An attic inspection feeds a ventilation calculation worksheet, and each separate attic space needs its own worksheet.", "Building and Permits: 630-256-3130, weekdays 8 a.m. to 5 p.m."]},
- "Broomfield|CO": {"office": "City and County of Broomfield Building Division", "src": "https://www.broomfield.org/DocumentCenter/View/2536", "src_name": "City and County of Broomfield, Reroofing requirements and application", "faq": "Yes. Broomfield re-roofs need a permit, a mid-roof inspection at 25% to 50% complete and a final inspection. Shingles must carry a Class F or Class H/G wind rating.", "facts": ["A mid-roof inspection is required when the roof is 25% to 50% complete, and a final inspection when it is done. Ladders must be set and secured by 8:00 a.m. on inspection day (schedule at 303-438-6376).", "Permit valuation must include all materials and labor, and Broomfield charges use tax (4.15%) on an assumed 50% of the valuation as materials.", "Asphalt shingles must be wind-rated ASTM D3161 Class F or ASTM D7158 Class H or G.", "Broomfield does not require ice and water shield at the eaves, because the city has no history of ice damming."]},
- "Brooklyn Park|MN": {"office": "City of Brooklyn Park Building Inspections Division", "src": "https://www.brooklynpark.org/wp-content/uploads/2019/11/Reroof-guide.pdf", "src_name": "City of Brooklyn Park, Residential reroofing guide", "faq": "Yes. Brooklyn Park requires a building permit to re-roof homes and accessory buildings, photos of the ice barrier and underlayment before shingles go on, and a final inspection.", "facts": ["A building permit is required for re-roofing homes and accessory structures. Contractors can apply and pay right away; homeowners apply through the city portal.", "Before shingles go on, the city wants photos of the ice barrier and all underlayment at the eaves, valleys and crickets, showing which house it is.", "A new ice barrier must run from the eave edge to at least 24 inches inside the exterior wall line. An existing ice barrier stuck to the deck can stay and be covered with a new layer.", "A final building inspection is required when the re-roof is complete."]},
- "Plymouth|MN": {"office": "City of Plymouth building inspections, under the Minnesota Residential Code", "src": "https://www.plymouthmn.gov/home/showpublisheddocument/4719/639136619403370000", "src_name": "Minnesota Dept. of Labor and Industry handout, Asphalt shingle roofing and the 2020 Minnesota Residential Code (posted by the City of Plymouth)", "faq": "Yes. Re-roofing an existing home in Minnesota requires a building permit, and the City of Plymouth sets the fee and inspection stages.", "facts": ["Re-roofing an existing home requires a building permit; the city sets the fee and the inspection stages.", "All old layers must come off if the roof is water-soaked or deteriorated, if it is wood shake, slate, clay, cement or asbestos-cement tile, or if it already has two or more layers.", "Ice barrier is required at the eaves, from the edge to at least 24 inches inside the exterior wall line.", "The state advises hiring a state-licensed contractor or roofer."]},
- "Houma|LA": {"office": "Terrebonne Parish Consolidated Government Planning & Zoning Permits Division", "src": "https://new.tpcg.org/files/Permits/Residential-Permit.pdf", "src_name": "Terrebonne Parish, Residential permit application requirements", "src2": "https://tpcg.org/permits/building", "src2_name": "Terrebonne Parish, Building permits", "faq": "Ask the Terrebonne Parish Permits Division (985-868-5050) before work starts. Parish rules call for a Louisiana Home Improvement Registration on jobs from $7,500 to $75,000 and a Residential Contractor's license above $75,000.", "facts": ["Houma has no separate city building office: Terrebonne Parish handles permits and inspections. Main line: 985-868-5050; inspections: 985-873-6568.", "Parish rules require a Louisiana Home Improvement Registration for work from $7,500 to $75,000, and a Residential Contractor's license above $75,000.", "Homeowners doing their own work must sign an affidavit claiming exemption from licensure.", "Permit fees are paid in full at application, and applications are accepted in person (8 a.m. to 4 p.m. weekdays) or online."]},
- "Chula Vista|CA": {"office": "City of Chula Vista Development Services", "src": "https://chulavistaca.gov/departments/development-services/city-permits/reroof", "src_name": "City of Chula Vista, Reroof permits", "faq": "Usually. Chula Vista requires a reroof permit unless, on a single-family home or duplex, the work is under 500 square feet or under 50% of the roof covering.", "facts": ["Reroofing requires a permit. Single-family homes, duplexes and their accessory buildings are exempt only when the work is under 500 square feet or under 50% of the roof covering.", "Switching to clay or concrete tile heavier than 6 pounds per square foot requires structural calculations, since the framing has to carry the extra weight."]},
- "Olathe|KS": {"office": "City of Olathe Building Codes Division", "src": "https://www.olatheks.gov/government/building-codes/licenses-permits/residential-building-and-development", "src_name": "City of Olathe, Residential building and development permits", "faq": "No. Olathe does not require roofing installation, repair or re-roofing permits for one- and two-family homes, and the city does not inspect them.", "facts": ["Olathe does not require roofing, roof repair or re-roofing permits for one- and two-family homes.", "The city does not inspect those re-roofs either, so nobody checks the underlayment, flashing or ventilation unless you ask for it.", "Get the scope, materials, decking price and warranty in writing, and ask for photos of the deck and underlayment before shingles go on."]}
+ "_about": "Researched city roofing rules (permits, inspections, code items) with official source URLs. Read by build.py permits_html(). Added 2026-12-14; only facts stated on the cited page. Optional \"notes\": researched paragraphs written for one city only, each with its own source (rendered by local_notes_html, added 2026-12-17).",
+ "Grand Junction|CO": {
+  "office": "Mesa County Building Department",
+  "src": "https://www.mesacounty.us/news/building/permits-and-inspections-are-required-roof-replacements",
+  "src_name": "Mesa County, permits and inspections are required for roof replacements (Aug. 1, 2025)",
+  "facts": [
+   "A permit is required before any roofing work starts.",
+   "A mid-roof inspection must happen when 10% to 40% of the roof is complete. If the roof is finished without it, part of the roof may have to be removed for inspection.",
+   "Inside Grand Junction city limits, roofing contractors must hold a City license.",
+   "Questions: Mesa County Building Department, 970-244-1631 or mccomdev@mesacounty.us."
+  ]
+ },
+ "Clifton|CO": {
+  "office": "Mesa County Building Department",
+  "src": "https://www.mesacounty.us/news/building/permits-and-inspections-are-required-roof-replacements",
+  "src_name": "Mesa County, permits and inspections are required for roof replacements (Aug. 1, 2025)",
+  "facts": [
+   "Mesa County requires a permit before any roofing work starts, and the county issued that reminder after the 2025 hailstorms in the Grand Valley.",
+   "A mid-roof inspection is required when 10% to 40% of the roof is done. Skipping it can mean tearing part of the new roof back open for the inspector.",
+   "Ask your roofer to pull the permit and schedule the inspections. Mesa County Building Department: 970-244-1631."
+  ]
+ },
+ "St. Louis|MO": {
+  "office": "City of St. Louis Building Division",
+  "src": "https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/building-permits/residential-permit-criteria.cfm",
+  "src_name": "City of St. Louis, when a residential building permit is needed",
+  "facts": [
+   "A building permit is needed when the new roof isn't a like-for-like replacement, or when more than 25% of the roof sheathing is removed and replaced.",
+   "A like-for-like reroof that replaces 25% or less of the sheathing usually doesn't need a building permit.",
+   "In a City Historic District or on a City Landmark, exterior work can need Cultural Resources Office approval, which often comes with a permit even when the building code alone wouldn't require one."
+  ]
+ },
+ "Oklahoma City|OK": {
+  "office": "City of Oklahoma City Development Services",
+  "src": "https://www.okc.gov/News-articles/Spring-is-re-roofing-season-in-OKC-don’t-forget-your-permit",
+  "src_name": "City of Oklahoma City, re-roofing permit news (Apr. 29, 2026)",
+  "facts": [
+   "Since an ordinance adopted June 17, 2025, a re-roofing permit is required before significant roof removal, repair or replacement on single-family homes and duplexes in city limits.",
+   "Maintenance work on 500 square feet or less doesn't need one.",
+   "The permit fee is $94.50 and is typically issued the same day, online at okc.gov/access or at 420 W. Main St.",
+   "After the work, the permit holder uploads photos and requests an inspection; inspectors check flashing, drainage, installation and code compliance."
+  ]
+ },
+ "Arlington|TX": {
+  "office": "City of Arlington Planning and Development Services",
+  "src": "https://www.arlingtontx.gov/files/assets/city/v/2/planning-and-development-services/documents/permitting-amp-inspections/roofing-replacement-permits-inspections.pdf",
+  "src_name": "City of Arlington, roofing replacement permits and inspections",
+  "facts": [
+   "A building permit is required to re-roof unless the replacement is 10% or less of the roof area, and it must be posted at the job site before work starts.",
+   "All contractors must be registered with the City of Arlington.",
+   "All existing layers must be removed down to the sheathing before reroofing, and underlayment must be replaced when re-shingling.",
+   "A final inspection is required; requests received before 7 a.m. are usually done the same day."
+  ]
+ },
+ "Richardson|TX": {
+  "office": "City of Richardson Building Inspection",
+  "src": "https://cor.net/departments/building-inspection/residential/permit-types/roof-repair-replacement",
+  "src_name": "City of Richardson, roof repair and replacement permits",
+  "facts": [
+   "A permit is required for any roof replacement, re-cover or repair over 25% of the total roof area.",
+   "Inspections are required after new roof deck is installed (if any) and at completion.",
+   "All contractors must be registered with the City of Richardson, and the permit must be posted before work starts.",
+   "Building Inspection: 972-744-4180."
+  ]
+ },
+ "College Station|TX": {
+  "office": "City of College Station Planning & Development Services",
+  "src": "https://www.cstx.gov/living-here/building-and-renovating/building-permits/roofing-and-re-roofing/",
+  "src_name": "City of College Station, roofing and re-roofing",
+  "facts": [
+   "A permit is required to re-roof a home, whether replacing shingles or decking and shingles.",
+   "Homeowners may do the work on their own homestead without registering, but must get the permit first; contractors must be registered with the city.",
+   "Re-roofing materials need at least a Class C fire rating, and an inspection is required when the work is complete."
+  ]
+ },
+ "Grand Prairie|TX": {
+  "office": "City of Grand Prairie Building Inspections",
+  "src": "https://www.gptx.org/Departments/Building-Inspections/Residential-Information/Residential-Re-Roof",
+  "src_name": "City of Grand Prairie, residential re-roof permit",
+  "facts": [
+   "A permit is required for any roof replacement, re-cover or repair, applied for through the city's online Customer Self-Service portal.",
+   "Contractors must be registered as a General Contractor with the city.",
+   "Permits typically take about 5 to 10 business days, and work follows the 2021 International Residential Code."
+  ]
+ },
+ "Amarillo|TX": {
+  "office": "City of Amarillo Building Safety",
+  "src": "https://amarillo.gov/departments/building-safety/roofing-information",
+  "src_name": "City of Amarillo, roofing information",
+  "facts": [
+   "All roofing projects require a permit, and every contractor must register with the city before working in city limits.",
+   "Asphalt shingle roofs need drip edge, existing roof layers must be removed, and damaged vents and flashing must be replaced.",
+   "Unpermitted work carries a $250 penalty plus the permit fee the first time, and $500 plus triple the fee after that. Building Safety: 806-378-3041."
+  ]
+ },
+ "New Orleans|LA": {
+  "office": "City of New Orleans One Stop Shop",
+  "src": "https://nola.gov/reroofing-permit/",
+  "src_name": "City of New Orleans, reroofing permit",
+  "facts": [
+   "A residential re-roofing permit is required when the work covers 50% or more of the roof on a single- or two-family home.",
+   "The base fee is $60, plus $30 in HDLC or Vieux Carré Commission historic districts, which also get extra review.",
+   "Inspections are done by photo: 16 geotagged photos covering tear-off, underlayment, drip edge and flashing, and the new shingles or metal."
+  ]
+ },
+ "Norman|OK": {
+  "office": "City of Norman Development Services",
+  "src": "https://www.normanok.gov/sites/default/files/documents/2023-07/roofing_faqs.pdf",
+  "src_name": "City of Norman, roofing FAQs",
+  "facts": [
+   "Norman doesn't require a permit for roofing work, but the work must still meet all adopted codes.",
+   "Roofing contractors must be registered with the Oklahoma Construction Industries Board to do roofing work in the state.",
+   "Norman follows the 2018 I-Codes with state and local amendments, including a one-layer limit for asphalt shingles."
+  ]
+ },
+ "Centennial|CO": {
+  "office": "City of Centennial Building Services",
+  "src": "https://www.centennialco.gov/Government/Departments/Building/Residential-Roof-Repairs-and-Re-Roofing",
+  "src_name": "City of Centennial, residential roof repairs and re-roofing",
+  "facts": [
+   "Repairs over 100 square feet need a permit, and repairs over 25% of the roof require a full tear-off and reroof.",
+   "Every reroof permit needs a mid-roof inspection (tear-off and underlayment done, 25% to 75% of new material on) and a final.",
+   "Drip edge on all edges and ice barrier underlayment on all roofs are required, and all old layers come off down to the deck."
+  ]
+ },
+ "Longmont|CO": {
+  "office": "City of Longmont Building Inspection",
+  "src": "https://longmontcolorado.gov/departments/departments-a-d/building-inspection/roofing",
+  "src_name": "City of Longmont, roofing guidelines",
+  "facts": [
+   "Repairs under 100 square feet don't need a permit; once more than that needs repair, the whole roof must be replaced.",
+   "Asphalt shingles must be rated for 110 mph winds, and plain 3-tab shingles are generally not allowed on homes.",
+   "Ice and water shield and drip edge at eaves and rakes are required, and overlays aren't allowed. Building Inspection: 303-651-8332."
+  ]
+ },
+ "Universal City|TX": {
+  "office": "City of Universal City Development Services",
+  "src": "https://www.universalcitytexas.gov/DocumentCenter/View/4068",
+  "src_name": "City of Universal City, residential re-roofing minimum requirements",
+  "facts": [
+   "A permit is required for any roofing project of 1 square (100 square feet) or more, posted where it's visible from the street.",
+   "Contractors must register with the city, and all old layers come off down to the deck. Damaged decking is replaced with at least 5/8-inch sheathing.",
+   "The city patrols daily for unpermitted roofing, with fines of $200 to $2,000 per day. Development Services: (210) 659-0333."
+  ]
+ },
+ "Westminster|CO": {
+  "office": "City of Westminster Building Division",
+  "src": "https://www.westminsterco.gov/DocumentCenter/View/6245/Roofing-Policy-r82625",
+  "src_name": "City of Westminster, roofing policy (effective Aug. 26, 2025)",
+  "facts": [
+   "Re-roof permits are required for full replacement, and full replacement is required once cumulative damage passes one square (100 square feet).",
+   "Westminster is in a special wind region, so asphalt shingles need high-wind nailing.",
+   "Switching to concrete or clay tile, or to heavier tile, needs an engineer's letter. Photo inspections are preferred."
+  ]
+ },
+ "Yukon|OK": {
+  "office": "City of Yukon",
+  "src": "https://cityofyukonok.gov/DocumentCenter/View/126/Updated-Residential-Roofing-Guidelines-PDF",
+  "src_name": "City of Yukon, residential roofing guidelines (Feb. 2021)",
+  "facts": [
+   "Anyone hired to roof must have City of Yukon contractor registration and a State of Oklahoma license, and must get the roof permit before starting.",
+   "Asphalt shingles need a solidly sheathed deck, meaning no gaps over 1/4 inch.",
+   "Missing, damaged or rusted headwall and sidewall flashing, roof jacks and storm collars must be replaced."
+  ]
+ },
+ "Coral Springs|FL": {
+  "office": "City of Coral Springs Community Development",
+  "src": "https://www.coralsprings.gov/Government/Departments/Community-Development/Property-Guidelines/Property-Guidelines-old/Roofs",
+  "src_name": "City of Coral Springs, roof guidelines",
+  "facts": [
+   "Check with your HOA first, then apply for a roof or re-roof permit online, by email or in person.",
+   "The city keeps a list of pre-approved roof tile colors and styles for single-family homes; tiles with antiquing, dark colors and contrasting blends generally aren't allowed.",
+   "Zoning questions: 954-344-1160."
+  ]
+ },
+ "Lakewood|CO": {
+  "office": "City of Lakewood",
+  "src": "https://www.lakewoodco.gov/files/assets/public/v/6/public-works/pdfs/engineering/2026-roof-or-reroof-2.pdf",
+  "src_name": "City of Lakewood, residential roof or reroof (2026)",
+  "facts": [
+   "A roofing permit is required before tear-off; repairs under 100 square feet don't need one.",
+   "Anyone hired must have City of Lakewood contractor registration; homeowners can pull a permit for an owner-occupied home they roof themselves.",
+   "Roof coverings must be Class A fire rated, and tile or metal roofs (other than standing seam) need a mid-roof inspection."
+  ]
+ },
+ "Wheeling|IL": {
+  "office": "Village of Wheeling",
+  "src": "https://wheelingil.gov/358/Residential-Roofing-Replacement",
+  "src_name": "Village of Wheeling, residential roofing replacement",
+  "facts": [
+   "A reroofing permit needs an application, a residential reroofing affidavit, the contract and the roofer's Illinois State Roofing License.",
+   "Proof of liability and workers' compensation insurance must be on file before a permit is issued.",
+   "Three inspections are required: sheathing, ice and water barrier, and final."
+  ]
+ },
+ "Lewisville|TX": {
+  "office": "City of Lewisville Building Services",
+  "src": "https://cityoflewisville.com/home/showdocument?id=11299",
+  "src_name": "City of Lewisville, roof permit requirements (updated Nov. 2020)",
+  "facts": [
+   "Lewisville requires a building permit for all re-roofing projects, issued before work starts.",
+   "Contractors must be registered with the city.",
+   "The final inspection covers the attic (vent pipes and appliance vents) and the exterior; homeowners can waive the attic part with a notarized form."
+  ]
+ },
+ "Denver|CO": {
+  "office": "City and County of Denver Community Planning and Development",
+  "src": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Plan-Review-Permits-and-Inspections/Single-Family-and-Duplex-Projects/Homeowner-Permits",
+  "src_name": "Denver Community Planning and Development, applying for permits as a homeowner",
+  "facts": [
+   "Homeowners who own and live in a single-family home can pull a roofing permit themselves, and no exam is needed for roofing or siding permits. Permits can't be issued to trusts, LLCs or corporations this way.",
+   "If you pull the permit as the homeowner, you do the work yourself unless you ask in writing to act as your own general contractor; then anyone you hire must be licensed in the City and County of Denver.",
+   "Homes that are local landmarks or in a historic district need a Certificate of Appropriateness before exterior work, which can include a new roof."
+  ]
+ },
+ "Seattle|WA": {
+  "office": "Seattle Department of Construction and Inspections",
+  "src": "https://seattle.gov/sdci/permits/permits-we-issue-%28a-z%29/re-roof-permit",
+  "src_name": "Seattle SDCI, re-roof permit",
+  "facts": [
+   "One- and two-family homes and townhouses don't need a re-roof permit if nothing changes in the building envelope except adding or replacing insulation at the same or better value.",
+   "Where a permit is needed, it's applied for online through the Seattle Services Portal and issued the same day; the fee is half the base fee plus the state surcharge and a technology fee.",
+   "No on-site inspection is required for a re-roof permit. It's closed by emailing the Affidavit-Roof Replacement to SDCI.",
+   "If roof sheathing or insulation is exposed, or the roof cavities aren't insulated, insulation must be brought up to the current energy code."
+  ]
+ },
+ "Bellevue|WA": {
+  "office": "City of Bellevue Development Services",
+  "src": "https://bellevuewa.gov/city-government/departments/development/permits/faqs/permit-energy-code-requirements-roofing-projects",
+  "src_name": "City of Bellevue, permit and energy code requirements for roofing projects",
+  "facts": [
+   "A new layer over an existing roof needs no building permit unless it adds more than 5% to the roof's total weight.",
+   "On a house, a tear-off needs no permit if replacement sheathing is limited to five 4x8 sheets."
+  ]
+ },
+ "Kirkland|WA": {
+  "office": "City of Kirkland Development Services",
+  "src": "https://www.kirklandwa.gov/files/sharedassets/public/development-services/pdfs/building-pdfs/re-roof-permit-checklist.pdf",
+  "src_name": "City of Kirkland, re-roof permit checklist",
+  "facts": [
+   "Plan review is required if the job changes the roof pitch, raises the roof or parapet, adds or moves rooftop units or skylights, or adds foam insulation on top of the sheathing.",
+   "Existing roofing must be fully removed before re-roofing, unless only one existing layer stays or a structural engineer shows the framing can carry the extra weight.",
+   "Plywood sheathing is required when switching from cedar shake to composition roofing.",
+   "Torch-down or hot-mop work needs a separate fire code permit, and a new rooftop mechanical unit needs its own mechanical permit."
+  ]
+ },
+ "Tukwila|WA": {
+  "office": "City of Tukwila Department of Community Development",
+  "src": "https://tukwilawa.gov/wp-content/uploads/REROOF_RES_CKLST-2024.pdf",
+  "src_name": "City of Tukwila, residential reroof checklist (6/7/2024)",
+  "facts": [
+   "A residential reroof application needs the contractor's Washington Labor and Industries registration (or an owner affidavit) and a current City of Tukwila business license.",
+   "A tear-off is required if the roof is water-soaked or deteriorated, already has two or more layers, or is wood shake, slate, clay, cement or asbestos-cement tile.",
+   "If new roofing goes over wood shingles or shakes and leaves a concealed combustible space, the whole surface must first be covered with gypsum board, mineral fiber, glass fiber or another approved material."
+  ]
+ },
+ "Covington|WA": {
+  "office": "City of Covington Community Development",
+  "src": "https://cms2.revize.com/revize/cityofcovington/covington/Reroof___Residential_03_15.pdf",
+  "src_name": "City of Covington, residential re-roof permit",
+  "facts": [
+   "A building permit is required to re-roof (replace or repair) any one- or two-family home or townhouse, including like-for-like replacements.",
+   "No permit is needed to patch less than one square (100 sq ft) of roofing, replace individual shingles, or re-roof with no change, removal or overlay of the existing sheathing.",
+   "The application needs a scope-of-work narrative, the construction value and a copy of the contractor's current Washington registration card.",
+   "Old layers must come off if the roof is water-soaked or deteriorated, has two or more layers, or is wood shake, slate, clay or cement tile."
+  ]
+ },
+ "Lynnwood|WA": {
+  "office": "City of Lynnwood Development and Business Services",
+  "src": "https://lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/re-roof-permit-checklist-2024.06.pdf",
+  "src_name": "City of Lynnwood, re-roof submittal checklist (2024)",
+  "facts": [
+   "Residential in-kind re-roofing is exempt from a permit if no roof sheathing is removed or replaced.",
+   "A residential overlay is exempt if the roof ends up with no more than two total layers.",
+   "A change to roofing that weighs more than 10 pounds per square foot, like going from shingles to tile, needs a permit, and engineered plans if roof loads increase.",
+   "Torch-down or hot-tar roofing requires a separate Hot Works fire permit."
+  ]
+ },
+ "Shoreline|WA": {
+  "office": "City of Shoreline Planning and Community Development",
+  "src": "https://shorelinewa.gov/home/showpublisheddocument/2436/637740528107330000",
+  "src_name": "City of Shoreline, re-roofing handout",
+  "facts": [
+   "A building permit is generally required for re-roofing, so the city can confirm the framing and sheathing can carry the new roof.",
+   "No permit is needed if replaced sheathing is no more than 200 square feet or 15% of the roof area, whichever is greater, or if the new roofing adds less than 5 pounds per square foot.",
+   "A progress inspection is required before replaced framing is covered and to check sheathing nailing; the owner provides safe ladder access.",
+   "Replaced plywood is nailed with 8d common nails or 16-gauge staples at 6 inches on center at edges and 12 inches in the field."
+  ]
+ },
+ "Bend|OR": {
+  "office": "City of Bend Permit Center",
+  "src": "https://bendoregon.gov/services/permits-licenses/property-owners/reroofing/",
+  "src_name": "City of Bend, reroofing permitting guide",
+  "facts": [
+   "Bend is in a Wildfire Hazard Zone, so reroofing there requires a permit.",
+   "A permit is also required to change roofing material (for example, shingles to metal) or make structural changes.",
+   "The re-roof permit fee is $330, and processing typically takes 3 to 4 days.",
+   "A final inspection is required, and it can be done by drone if the Re-Roof Worksheet authorizes it. Adding solar during the reroof needs an electrical permit."
+  ]
+ },
+ "Corvallis|OR": {
+  "office": "City of Corvallis Development Services",
+  "src": "https://www.corvallisoregon.gov/node/67443",
+  "src_name": "City of Corvallis, re-roof permit",
+  "facts": [
+   "One- and two-family homes are generally exempt from a re-roof permit; commercial, industrial and multifamily buildings need one under the Oregon Structural Specialty Code.",
+   "Where a permit applies, a like-for-like re-roof usually pays only the building permit fee plus a 12% state surcharge and qualifies for a 2-day rapid review.",
+   "Two inspections are required on permitted re-roofs: one during installation of the new covering and a final.",
+   "Oregon contractors must be registered with the Construction Contractors Board."
+  ]
+ },
+ "Englewood|CO": {
+  "office": "City of Englewood Building Department",
+  "src": "https://www.englewoodco.gov/home/showpublisheddocument/35802/639173879607700000",
+  "src_name": "City of Englewood, one- and two-family re-roof requirements and FAQs",
+  "facts": [
+   "A permit is required to re-roof a house; replacing up to 100 square feet a year counts as maintenance.",
+   "A maximum of two layers is allowed.",
+   "Ice and water shield is required and must extend 24 inches inside the exterior wall line.",
+   "Roof coverings must meet a 105 mph wind rating, and a signed mid-roof compliance form plus a final inspection are both required. Building Department: 303-762-2357."
+  ]
+ },
+ "Boulder|CO": {
+  "office": "City of Boulder Planning and Development Services",
+  "src": "https://bouldercolorado.gov/roof-inspection-guide",
+  "src_name": "City of Boulder, roof inspection process",
+  "facts": [
+   "A mid-roof inspection is required if the roof pitch is less than 4/12 or the roof is anything other than asphalt shingles.",
+   "The city's mid-roof inspection also verifies the roof's Class A fire rating.",
+   "Inspections are requested through the Customer Self-Service portal, and documentation is due by 2 p.m. on the inspection day or the inspection fails."
+  ]
+ },
+ "Lincoln|NE": {
+  "office": "City of Lincoln Building and Safety",
+  "src": "https://lincoln.ne.gov/City/Departments/PDS/Building-Safety/Residential-Charts-and-Diagrams/Re-Roof-Policy",
+  "src_name": "City of Lincoln, re-roof policy",
+  "facts": [
+   "A building permit is required if there's rot in the roof sheathing or rafters, or if 7/16-inch plywood or OSB is installed over the existing sheathing.",
+   "If the roof already has two or more layers, all layers must be removed.",
+   "Ice barrier is required and must extend 24 inches inside the exterior wall line.",
+   "Valley flashing must be at least 24 inches wide, and attic ventilation must meet 1 sq ft per 150 sq ft of attic (or 1 per 300 with upper and lower vents)."
+  ]
+ },
+ "Lenexa|KS": {
+  "office": "City of Lenexa Community Development",
+  "src": "https://www.lenexa.com/files/sharedassets/city/v/3/business-development/design-construction/documents/reroof-code-summary-2020.pdf",
+  "src_name": "City of Lenexa, residential asphalt roofing code summary (rev. 11/2024)",
+  "facts": [
+   "A roofer hired by a homeowner needs a Johnson County Contractor License, a City of Lenexa business license and a current Kansas roofer registration.",
+   "Existing layers must come off when the roof already has two or more layers.",
+   "Ice barrier must reach at least 24 inches inside the exterior wall, and at least 36 inches up from the eave on roofs 8:12 or steeper.",
+   "An in-progress inspection must be scheduled during the reroof."
+  ]
+ },
+ "Evans|CO": {
+  "office": "City of Evans building division (SAFEbuilt)",
+  "src": "https://evanscolorado.gov/media/knuhkkwp/reroof_requirements.pdf",
+  "src_name": "Residential asphalt shingle re-roofing requirements for Evans, Colorado (07/31/2020)",
+  "facts": [
+   "Ice and water shield is required from the eaves to 24 inches inside the warm wall.",
+   "Double underlayment is required on pitches from 2:12 up to 4:12, and 2:12 is the minimum pitch for shingles.",
+   "If the roof already has two or more layers, all old roofing must be removed.",
+   "The contractor must set and secure a ladder for the inspection."
+  ]
+ },
+ "Louisville|CO": {
+  "office": "City of Louisville Community Development",
+  "src": "https://louisvilleco.gov/home/showpublisheddocument/22702/638097258685900000",
+  "src_name": "City of Louisville, re-roofing building guide",
+  "facts": [
+   "Permits are required for all re-roofing and must be issued and on site before work starts, with the permit card visible from the street.",
+   "A maximum of two layers of any roof covering is allowed.",
+   "Every permit needs a mid-roof inspection at 10% to 50% complete and a final; a missed mid-roof inspection carries a $100 re-inspection fee.",
+   "Shingles must be rated ASTM D3161 Class F or ASTM D7158 Class G or H, with at least 6 nails per shingle, and ice barrier must reach 24 inches inside the exterior wall."
+  ]
+ },
+ "Bozeman|MT": {
+  "office": "City of Bozeman Building Division",
+  "src": "https://www.bozemanmt.gov/home/showpublisheddocument/15997/639118605450270000",
+  "src_name": "City of Bozeman, residential roof/reroof handout",
+  "facts": [
+   "Building permits are required for roofing and reroofing, and the permit must be posted on the job site.",
+   "Work stops after underlayment, ice barrier and flashing go on for a roof dry-in inspection.",
+   "Where ice dams have occurred, ice barrier must extend at least 24 inches inside the exterior wall (36 inches from the eave on roofs 8:12 or steeper).",
+   "Roof replacement includes removing existing layers down to the deck, and the permit expires if the final isn't approved within a year of issuance."
+  ]
+ },
+ "Chicago|IL": {
+  "office": "City of Chicago Department of Buildings",
+  "src": "https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/ROOF.html",
+  "src_name": "City of Chicago, Express Permit Program: roofing",
+  "facts": [
+   "Roof repairs qualify for an express permit only if limited to 25% of the roof area.",
+   "A single recover over one existing layer is eligible; going over two or more existing layers needs drawings or calculations from an Illinois-licensed architect or structural engineer.",
+   "The roofer must hold a valid Illinois Roofing Contractor license, or the project isn't eligible.",
+   "Every application needs at least one photo of the existing roof."
+  ]
+ },
+ "Junction City|KS": {
+  "office": "City of Junction City Building Inspections",
+  "src": "https://junctioncity-ks.gov/DocumentCenter/View/956/New-Letter-to-Roofers---December-2021",
+  "src_name": "City of Junction City, letter to roofers on roof permits and inspections (Dec. 2021)",
+  "facts": [
+   "A permit and inspections are required for any repair, replacement or alteration of roof coverings.",
+   "Every roof permit needs at least two inspections: a mid-roof inspection after the old covering is off, and a final. Inspections: 785-210-2951.",
+   "Residential roofers must show proof of Kansas roofer registration.",
+   "The permit has to be posted where it's visible from the street; fines run $25, $50, then $100 with revocation and a stop-work order."
+  ]
+ },
+ "Highlands Ranch|CO": {
+  "office": "Douglas County Building Division",
+  "src": "https://www.douglasco.gov/documents/2025-roofing-permit-app.pdf/",
+  "src_name": "Douglas County, roofing permit application (4/17/2026)",
+  "facts": [
+   "Minor repairs or replacing less than one square (100 sq ft) of roofing don't need a permit.",
+   "Only one layer is allowed: asphalt shingle roofs can't be overlaid with more asphalt shingles, and replacements go down to the deck.",
+   "Ice barrier at the eaves is required only above 7,000 feet elevation.",
+   "A mid-roof inspection is required only on roof systems with battens; schedule it at 303-660-7497."
+  ]
+ },
+ "Albuquerque|NM": {
+  "office": "City of Albuquerque Building Safety Division",
+  "src": "https://documents.cabq.gov/planning/BuildingSafety/BuildSafe-ResidentialRe-roof.pdf",
+  "src_name": "City of Albuquerque, Residential re-roof permit requirements and fee information",
+  "src2": "https://www.cabq.gov/planning/documents/MinimumRoofSlopesperMaterials.pdf/@@download/file/MinimumRoofSlopesperMaterials.pdf",
+  "src2_name": "City of Albuquerque, Minimum roof slopes by material",
+  "faq": "Yes. Albuquerque requires a re-roof permit, and starting without one can bring a stop-work notice and a double fee. A New Mexico licensed contractor must pull it; homeowners can only pull one for a single-family home they own and live in.",
+  "facts": [
+   "A re-roof permit is required. Starting work without one can bring a stop-work notice and a double permit fee.",
+   "The city's residential re-roof fee sheet lists a $15 administrative fee plus a $20 inspection fee ($35 total) for houses. The sheet is from 2013, so confirm the current fee.",
+   "A New Mexico licensed contractor hired for the job must get the permit. Homeowners may pull one only for a single-family home they own and live in.",
+   "Call for the inspection once the job is at least 50% done (505-924-3320, one day's notice). The inspector may take a core sample to count how many roofs are already on the house.",
+   "If you change roof types, the city's minimum slopes apply: built-up or membrane roofs need at least 1/4 inch per foot, asphalt shingles 2 inches per foot, and clay or concrete tile 2 1/2 inches per foot."
+  ]
+ },
+ "Las Vegas|NV": {
+  "office": "City of Las Vegas Department of Building & Safety",
+  "src": "https://files.lasvegasnevada.gov/building-safety/WHEN-DO-I-NEED-A-PERMIT.pdf",
+  "src_name": "City of Las Vegas, When do I need a permit? A homeowner's guide",
+  "faq": "It depends on the roof. Inside Las Vegas city limits, swapping a non-tile roof covering with no structural repairs and no more than 64 square feet of new sheathing is exempt. Any tile roof, new roofing, or more than 64 square feet of sheathing needs a permit.",
+  "facts": [
+   "Any tile roof needs a permit, whether the tile replaces the old covering or goes on top of it.",
+   "Replacing a non-tile roof covering is exempt only when no structural parts are repaired or replaced and no more than 64 square feet of roof sheathing is replaced.",
+   "New roofing, or new sheathing over 64 square feet, requires a permit, and the city notes that re-roofs may come with special conditions.",
+   "Inspections can be scheduled online at LasVegasNevada.gov/ScheduleInspection."
+  ]
+ },
+ "Raleigh|NC": {
+  "office": "City of Raleigh's permit office, under North Carolina's state building code",
+  "src": "https://ncosfm.gov/media/2931/open",
+  "src_name": "NC Office of State Fire Marshal, Guidance paper on G.S. 160D-1110(c) permit exceptions (Oct. 19, 2023)",
+  "faq": "Often not for a plain shingle swap. North Carolina's permit exception (G.S. 160D-1110(c)) covers replacing roofing plus up to 15% of the roof deck when the project costs $40,000 or less. Bigger jobs, more decking or structural work need a permit from the City of Raleigh.",
+  "facts": [
+   "North Carolina law (G.S. 160D-1110(c)) exempts replacing roofing, plus up to 15% of the existing roof deck, from a building permit when the project costs $40,000 or less.",
+   "Replacing more than 15% of the deck, or a project over $40,000, falls outside that exception. Structural repairs to rafters or trusses are not covered by it either.",
+   "No permit does not mean no code: the work still has to meet the North Carolina Residential Code's roof replacement rules (R908.3), so ask your roofer how they handle tear-off, underlayment and flashing.",
+   "When no permit is pulled there is no city inspection, so get the scope, the price per sheet of replaced decking and the warranty in writing."
+  ]
+ },
+ "Fayetteville|NC": {
+  "office": "City of Fayetteville building inspections",
+  "src": "https://fayettevillenc.gov/home/showpublisheddocument/19611/637859744593370000",
+  "src_name": "City of Fayetteville, Permit required list (rev. Oct. 10, 2021)",
+  "faq": "Often not. Fayetteville's permit list follows North Carolina's $40,000 exception for roof covering replacements on existing buildings, while structural roof work, new roofs and additions need a permit. Confirm your job with the city before work starts.",
+  "facts": [
+   "The city's permit list addresses residential roof covering replacements with a total project cost of $40,000 or less (not new construction or an addition) under North Carolina's $40,000 exception; confirm your job with the city.",
+   "For commercial buildings the list is explicit: replacing roof covering with a total construction cost of $40,000 or less needs no permit.",
+   "Any work on a load-bearing or structural part of the roof needs a permit, and inspections follow the North Carolina Administrative Code.",
+   "With no permit there is no city inspection, so get the decking price, underlayment and warranty in writing before work starts."
+  ]
+ },
+ "Greenville|NC": {
+  "office": "City of Greenville Inspections Division",
+  "src": "https://greenvillenc.gov/Home/ShowDocument?id=8380",
+  "src_name": "City of Greenville, Permit and inspections manual (re-roofing section)",
+  "faq": "When a permit is pulled, Greenville wants the roofing material (rated for 110 mph wind), the number of existing layers and whether decking will be replaced, then decking and final inspections. North Carolina's $40,000 exception covers many simple shingle swaps; ask the Inspections Division about yours.",
+  "facts": [
+   "Greenville's re-roof permit asks for the type of roofing material and confirmation that it meets 110 mph wind standards.",
+   "The application also lists how many roofing layers are on the house and whether the roof decking will be replaced.",
+   "Inspections on a permitted re-roof: roof decking (if replaced), insulation (if applicable) and a final building inspection.",
+   "Projects of $30,000 and over also need an Appointment of Lien Agent and the NC workers' compensation form."
+  ]
+ },
+ "Apex|NC": {
+  "office": "Town of Apex Building Inspections",
+  "src": "https://apexnc.org/DocumentCenter/View/42996/When-is-a-permit-needed",
+  "src_name": "Town of Apex, When is a permit needed",
+  "faq": "Re-roofing projects costing over $40,000 need a permit in Apex. A smaller replacement with the same type of material and no structural work generally falls under North Carolina's $40,000 exception; anything touching load-bearing parts needs a permit at any cost.",
+  "facts": [
+   "Apex requires a permit for re-roofing projects costing over $40,000.",
+   "The town lists roof replacements up to $40,000 that use the same type of material, with no structural work, separately from the permit-required jobs; confirm with the town for your job.",
+   "Work on load-bearing members needs a permit whatever it costs, so rotten rafters or a changed roof structure mean a permitted job."
+  ]
+ },
+ "San Francisco|CA": {
+  "office": "San Francisco Department of Building Inspection",
+  "src": "https://sf.gov/apply-reroofing-permit",
+  "src_name": "City of San Francisco, Apply for a reroofing permit",
+  "faq": "Yes. San Francisco requires a permit before installing, repairing or removing roofing, with a few exemptions in Building Code section 106A.2. Fees start at $514 for single-family homes and duplexes.",
+  "facts": [
+   "A permit is required before installing, repairing or removing roofing material, except for the exemptions in SF Building Code section 106A.2.",
+   "Reroofing permit fees start at $514 for single-family homes and duplexes and $714 for other buildings.",
+   "Online permits are only for jobs with no plans and no structural work; replacing framing or decking means an over-the-counter permit. A licensed C-39 roofing contractor must apply online.",
+   "Landmark buildings need a Planning approval letter (or confirmation none is needed) and photos of the existing roof.",
+   "Commercial buildings replacing more than half the roof or 2,000 square feet must provide cool roof information."
+  ]
+ },
+ "Kansas City|MO": {
+  "office": "City of Kansas City, Missouri, City Planning and Development",
+  "src": "https://kcmo.gov/city-hall/departments/city-planning-development/code-question-hotline",
+  "src_name": "City of Kansas City, Missouri, Code question FAQs",
+  "faq": "Not for a plain re-roof. In Kansas City, Missouri, replacing the roofing, underlayment and up to 32 square feet of decking needs no permit. More decking needs a building permit and a contractor with a current KCMO business license, and structural work needs plan review.",
+  "facts": [
+   "Replacing the roofing material, underlayment and no more than 32 square feet of decking does not require a permit, but the city still expects the work to meet code.",
+   "Replacing more than 32 square feet of decking requires a building permit, and the contractor must hold a current KCMO business license.",
+   "Repairing or replacing rafters or other structural parts requires a scope-of-work review or plans, and a contractor with a Residential Contractors license."
+  ]
+ },
+ "Fort Collins|CO": {
+  "office": "City of Fort Collins Community Development & Neighborhood Services",
+  "src": "https://www.fcgov.com/building/files/roof-covering-requirements.pdf",
+  "src_name": "City of Fort Collins, Roof covering and re-roofing requirements (rev. Dec. 2, 2021)",
+  "faq": "Yes, for any repair or replacement over one square (100 square feet). Fort Collins also requires Class 4 impact-resistant shingles when 50% or more of the roof is redone, and a final inspection with a Letter of Completion.",
+  "facts": [
+   "A permit is required for any roof repair or replacement over one square (100 square feet).",
+   "Asphalt shingle re-roofs must use Class 4 impact-resistant shingles (UL 2218). Partial work on 49% or less of the roof may match the existing shingles.",
+   "No more than two total layers of roof covering are allowed; with two or more existing layers, the roof comes off down to the deck.",
+   "Ice barrier is required at all eaves, at least 24 inches past the inside of the exterior wall (36 inches upslope on 8:12 and steeper roofs), and drip edge is required on shingle roofs.",
+   "Every roofing permit needs a final inspection by a City building inspector and a Letter of Completion."
+  ]
+ },
+ "Minneapolis|MN": {
+  "office": "City of Minneapolis Construction Code Services",
+  "src": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Roofing.pdf",
+  "src_name": "City of Minneapolis, Roofing and re-roofing with asphalt shingles",
+  "faq": "Yes. Minneapolis requires a building permit for all re-roofing except repairs using less than one bundle of shingles (about 33 square feet). Roof framing repairs need an extra permit, and a final inspection is required.",
+  "facts": [
+   "A building permit is required for all re-roofing work, except repairs using less than one bundle of shingles (33 1/3 square feet of roof).",
+   "Ice barrier is required (except on unheated detached buildings), from the eave edge to at least 24 inches inside the exterior wall line.",
+   "A new layer can go over one existing layer only if the old roof isn't water-soaked or deteriorated, and never over wood shakes, slate, clay or cement tile.",
+   "A final inspection is required; framing repairs need their own permit and inspection. Questions: Minneapolis 311 (612-673-3000 from outside the city)."
+  ]
+ },
+ "Saint Paul|MN": {
+  "office": "City of Saint Paul Department of Safety and Inspections",
+  "src": "https://www.stpaul.gov/sites/default/files/Media%20Root/Safety%20%26%20Inspections/DSI.Bldg_Reroofing.pdf",
+  "src_name": "City of Saint Paul DSI, Reroofing: asphalt or fiberglass shingles",
+  "faq": "Yes. Saint Paul re-roofs are permitted, and you must call the building inspector before starting so flashing and underlayment can be checked. The inspector's name and number are on the permit card.",
+  "facts": [
+   "Before work starts, call the building inspector so the flashing and underlayment can be checked; the inspector's name and number are on the permit and inspection card.",
+   "The city asks for those calls between 7:30 and 9:00 AM. General line: 651-266-9002.",
+   "Ice barrier (two cemented layers of underlayment or a self-adhering sheet) must run from the lowest roof edges to at least 24 inches inside the exterior wall line.",
+   "Overlays are only allowed under code section R908.3.1 and with the building inspector's prior approval."
+  ]
+ },
+ "Wichita|KS": {
+  "office": "Metropolitan Area Building and Construction Department (MABCD)",
+  "src": "https://www.sedgwickcounty.org/media/58907/mabcd-form-62-roofing-and-siding-permit-application.pdf",
+  "src_name": "MABCD Form 62, Roofing and siding permit application",
+  "src2": "https://sedgwickcounty.org/mabcd/do-i-need-a-permit",
+  "src2_name": "MABCD, Do I need a permit?",
+  "faq": "Re-roofs in Wichita go through MABCD on its roofing and siding permit (Form 62), which asks for the contractor's license number and Kansas roofer registration. If a roofer asks you to pull the permit yourself, MABCD says to refuse.",
+  "facts": [
+   "Wichita and Sedgwick County share one building department, MABCD, at 271 W. 3rd St. N., Suite 101 (316-660-1840).",
+   "MABCD's roofing permit form asks for the contractor's license number and the contractor's Kansas roofer registration number.",
+   "The form also records how many layers come off: one, two, or a full re-deck.",
+   "If a contractor asks you to pull the permit, MABCD says to refuse and to call 316-660-1840 to check that the contractor is licensed and insured."
+  ]
+ },
+ "Bloomington|MN": {
+  "office": "City of Bloomington Building and Inspection",
+  "src": "https://www.bloomingtonmn.gov/sites/default/files/2023-08/Reroofing.pdf",
+  "src_name": "City of Bloomington, Reroofing information sheet (06/23)",
+  "faq": "Yes. Bloomington requires a permit to re-roof a home, and for repairs larger than 10 by 10 feet (one square). The homeowner or a contractor licensed by the Minnesota Department of Labor and Industry can pull it.",
+  "facts": [
+   "A permit is required to re-roof a home, and for any repair larger than 10 by 10 feet (one square of roofing).",
+   "Permits can be pulled by the homeowner or by a contractor licensed by the Minnesota Department of Labor and Industry.",
+   "Ice barrier must run from the lowest roof edges to at least 24 inches inside the exterior wall line; most shingle makers require at least two rows.",
+   "A house can have up to two layers of asphalt shingles in total before a tear-off is required."
+  ]
+ },
+ "Aurora|IL": {
+  "office": "City of Aurora Building and Permits Division",
+  "src": "https://www.aurora.il.us/Property-Business/Permits/Permit-List/Roofing",
+  "src_name": "City of Aurora, Illinois, Roofing permits",
+  "faq": "Roofing work in Aurora goes through Building and Permits (630-256-3130), and every general and roofing contractor must be licensed with the City of Aurora and carry workers' comp. Flat, commercial, historic-district and structural jobs get extra review.",
+  "facts": [
+   "All general and roofing contractors working in Aurora must be licensed with the City of Aurora and carry workers' compensation coverage.",
+   "Extra plan review applies to cathedral ceilings, flat roofs, commercial roofs, the Historic and Foxwalk districts, structural framing replacement, replacing all the sheathing, and new power vents.",
+   "An attic inspection feeds a ventilation calculation worksheet, and each separate attic space needs its own worksheet.",
+   "Building and Permits: 630-256-3130, weekdays 8 a.m. to 5 p.m."
+  ]
+ },
+ "Broomfield|CO": {
+  "office": "City and County of Broomfield Building Division",
+  "src": "https://www.broomfield.org/DocumentCenter/View/2536",
+  "src_name": "City and County of Broomfield, Reroofing requirements and application",
+  "faq": "Yes. Broomfield re-roofs need a permit, a mid-roof inspection at 25% to 50% complete and a final inspection. Shingles must carry a Class F or Class H/G wind rating.",
+  "facts": [
+   "A mid-roof inspection is required when the roof is 25% to 50% complete, and a final inspection when it is done. Ladders must be set and secured by 8:00 a.m. on inspection day (schedule at 303-438-6376).",
+   "Permit valuation must include all materials and labor, and Broomfield charges use tax (4.15%) on an assumed 50% of the valuation as materials.",
+   "Asphalt shingles must be wind-rated ASTM D3161 Class F or ASTM D7158 Class H or G.",
+   "Broomfield does not require ice and water shield at the eaves, because the city has no history of ice damming."
+  ]
+ },
+ "Brooklyn Park|MN": {
+  "office": "City of Brooklyn Park Building Inspections Division",
+  "src": "https://www.brooklynpark.org/wp-content/uploads/2019/11/Reroof-guide.pdf",
+  "src_name": "City of Brooklyn Park, Residential reroofing guide",
+  "faq": "Yes. Brooklyn Park requires a building permit to re-roof homes and accessory buildings, photos of the ice barrier and underlayment before shingles go on, and a final inspection.",
+  "facts": [
+   "A building permit is required for re-roofing homes and accessory structures. Contractors can apply and pay right away; homeowners apply through the city portal.",
+   "Before shingles go on, the city wants photos of the ice barrier and all underlayment at the eaves, valleys and crickets, showing which house it is.",
+   "A new ice barrier must run from the eave edge to at least 24 inches inside the exterior wall line. An existing ice barrier stuck to the deck can stay and be covered with a new layer.",
+   "A final building inspection is required when the re-roof is complete."
+  ]
+ },
+ "Plymouth|MN": {
+  "office": "City of Plymouth building inspections, under the Minnesota Residential Code",
+  "src": "https://www.plymouthmn.gov/home/showpublisheddocument/4719/639136619403370000",
+  "src_name": "Minnesota Dept. of Labor and Industry handout, Asphalt shingle roofing and the 2020 Minnesota Residential Code (posted by the City of Plymouth)",
+  "faq": "Yes. Re-roofing an existing home in Minnesota requires a building permit, and the City of Plymouth sets the fee and inspection stages.",
+  "facts": [
+   "Re-roofing an existing home requires a building permit; the city sets the fee and the inspection stages.",
+   "All old layers must come off if the roof is water-soaked or deteriorated, if it is wood shake, slate, clay, cement or asbestos-cement tile, or if it already has two or more layers.",
+   "Ice barrier is required at the eaves, from the edge to at least 24 inches inside the exterior wall line.",
+   "The state advises hiring a state-licensed contractor or roofer."
+  ]
+ },
+ "Houma|LA": {
+  "office": "Terrebonne Parish Consolidated Government Planning & Zoning Permits Division",
+  "src": "https://new.tpcg.org/files/Permits/Residential-Permit.pdf",
+  "src_name": "Terrebonne Parish, Residential permit application requirements",
+  "src2": "https://tpcg.org/permits/building",
+  "src2_name": "Terrebonne Parish, Building permits",
+  "faq": "Ask the Terrebonne Parish Permits Division (985-868-5050) before work starts. Parish rules call for a Louisiana Home Improvement Registration on jobs from $7,500 to $75,000 and a Residential Contractor's license above $75,000.",
+  "facts": [
+   "Houma has no separate city building office: Terrebonne Parish handles permits and inspections. Main line: 985-868-5050; inspections: 985-873-6568.",
+   "Parish rules require a Louisiana Home Improvement Registration for work from $7,500 to $75,000, and a Residential Contractor's license above $75,000.",
+   "Homeowners doing their own work must sign an affidavit claiming exemption from licensure.",
+   "Permit fees are paid in full at application, and applications are accepted in person (8 a.m. to 4 p.m. weekdays) or online."
+  ]
+ },
+ "Chula Vista|CA": {
+  "office": "City of Chula Vista Development Services",
+  "src": "https://chulavistaca.gov/departments/development-services/city-permits/reroof",
+  "src_name": "City of Chula Vista, Reroof permits",
+  "faq": "Usually. Chula Vista requires a reroof permit unless, on a single-family home or duplex, the work is under 500 square feet or under 50% of the roof covering.",
+  "facts": [
+   "Reroofing requires a permit. Single-family homes, duplexes and their accessory buildings are exempt only when the work is under 500 square feet or under 50% of the roof covering.",
+   "Switching to clay or concrete tile heavier than 6 pounds per square foot requires structural calculations, since the framing has to carry the extra weight."
+  ]
+ },
+ "Olathe|KS": {
+  "office": "City of Olathe Building Codes Division",
+  "src": "https://www.olatheks.gov/government/building-codes/licenses-permits/residential-building-and-development",
+  "src_name": "City of Olathe, Residential building and development permits",
+  "faq": "No. Olathe does not require roofing installation, repair or re-roofing permits for one- and two-family homes, and the city does not inspect them.",
+  "facts": [
+   "Olathe does not require roofing, roof repair or re-roofing permits for one- and two-family homes.",
+   "The city does not inspect those re-roofs either, so nobody checks the underlayment, flashing or ventilation unless you ask for it.",
+   "Get the scope, materials, decking price and warranty in writing, and ask for photos of the deck and underlayment before shingles go on."
+  ]
+ },
+ "Cedar Rapids|IA": {
+  "office": "City of Cedar Rapids Building Services",
+  "src": "https://www.cedar-rapids.org/local_government/departments_a_-_f/building_services/faqs.php",
+  "src_name": "City of Cedar Rapids, Building Services FAQs",
+  "facts": [
+   "A permit is required for roofing.",
+   "No more than two layers of shingles are allowed on a roof. If two layers are already there, both must be torn off before a new roof goes on.",
+   "Contractors must be licensed to pull a permit and work in Cedar Rapids; an Iowa-licensed contractor can pull the permit as the owner's agent.",
+   "A final inspection is required. Work done without a permit is charged a doubled fee of at least $250."
+  ],
+  "faq": "Yes. Cedar Rapids requires a permit for roofing, allows at most two layers of shingles, and requires a final inspection.",
+  "notes": [
+   {
+    "h": "The 2020 derecho still shapes Cedar Rapids roofs",
+    "p": "On August 10, 2020, a derecho crossed Cedar Rapids with straight-line winds the city puts at up to 140 mph, lasting more than 45 minutes. Up to 100,000 trees, over 65% of the city's canopy, were damaged or destroyed, and crews spent weeks tarping roofs. If your roof was replaced in the months after the storm, when roofers from all over were working fast, it is worth having the flashing and nailing checked even though it is young. With far fewer mature trees, many roofs now also get more sun and wind than they used to.",
+    "src": "https://cedar-rapids.org/derecho/",
+    "src_name": "City of Cedar Rapids, the 2020 derecho"
+   },
+   {
+    "h": "What the weather service measured",
+    "p": "The National Weather Service in the Quad Cities found damage consistent with 130 to 140 mph winds at homes, apartment complexes and businesses in southwest Cedar Rapids. The Cedar Rapids weather station recorded a 68 mph gust at 12:30 PM, and a trained spotter measured 73 mph minutes later. Wind ratings on shingles (often 110 to 130 mph with the right nailing pattern) matter here, so ask any roofer which rating and nailing pattern they are quoting.",
+    "src": "https://www.weather.gov/dvn/summary_081020",
+    "src_name": "NWS Quad Cities, August 10, 2020 derecho summary"
+   }
+  ]
+ }
 }
