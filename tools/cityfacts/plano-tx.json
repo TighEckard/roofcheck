@@ -1,0 +1,38 @@
+{
+ "key": "Plano|TX",
+ "office": "City of Plano Building Inspections",
+ "src": "https://content.civicplus.com/api/assets/tx-plano/0569d14b-21e6-4de5-b30b-910fc33fdfd6?cache=1800",
+ "src_name": "City of Plano Building Inspections, Re-Roof Residential Permit Requirements (PDF)",
+ "facts": [
+  "Re-roofing less than 25% of the roof does not require a permit.",
+  "Submit one copy of the permit application; fees follow the city's fee schedule.",
+  "Existing wood shake, slate, clay, cement or asbestos-cement tile must be removed before a new covering goes on, with limited code exceptions.",
+  "Unpackaged 'seconds' shingles are not allowed, and individual replacement shingles or shakes must be at least Class C.",
+  "Rotten decking or rafters must be replaced as needed; wood shingle and shake roofs need solid wood decking.",
+  "Two inspections: a partial final for underlayment on metal, concrete and clay tile roofs, and a final that includes an attic check of vent piping, rafters, and water heater and A/C exhaust vents.",
+  "A homeowner doing the work on their own homestead does not need to register as a general contractor.",
+  "A homeowner can have the roofing contractor perform and certify the final inspection on the city's form.",
+  "Check with your HOA for deed restrictions and covenants."
+ ],
+ "faq": "Yes, unless you are re-roofing less than 25% of the roof; a full replacement in Plano needs a permit from Building Inspections and passes a final inspection that includes an attic check.",
+ "notes": [
+  {
+   "h": "What Plano inspectors look for on a re-roof",
+   "p": "Plano's re-roof handout goes further than many cities. If your house still has wood shakes, slate, clay or concrete tile, or asbestos-cement tile, that old layer generally has to come off before new roofing goes on, so you should not expect a lay-over on those roofs. Shingles must come in sealed packages, since unpackaged seconds are banned, and any single replacement shingle must carry at least a Class C fire rating. Soft or rotten decking and rafters have to be replaced, and a wood shake roof needs solid wood decking underneath. Metal, concrete tile and clay tile roofs need a non-combustible underlayment, which is checked at a partial inspection before the covering hides it. The final inspection is not just a look from the street: since June 2003 it has included an attic check of vent piping, rafters, and the water heater and A/C exhaust vents. Ask your contractor to plan for that attic visit and to keep the vents connected and clear.",
+   "src": "https://content.civicplus.com/api/assets/tx-plano/0569d14b-21e6-4de5-b30b-910fc33fdfd6?cache=1800",
+   "src_name": "City of Plano Building Inspections, Re-Roof Residential Permit Requirements (PDF)"
+  },
+  {
+   "h": "The April 2017 hailstorm in Plano",
+   "p": "In late April 2017, a Friday evening storm sent hail of different shapes and sizes across Plano, CBS Texas reported on April 24. The damage to the city's own fleet shows how hard it hit: 36 windshields were broken on about 20 city vehicles, and 15 new police cars that had not yet gone into service were also struck. The following Monday, six of Plano's 15 trash routes ran late, mostly recycling pickups, because of the damaged trucks. The city said it is self-insured and would cover the vehicle repairs itself. For homeowners, a storm that can break windshields on a city fleet can also bruise or crack shingles, dent metal vents and flashing, and knock granules loose, even when nothing looks wrong from the ground. After a spring hail event in Plano, it is worth having the roof checked, photographing any damage for your insurer, and remembering that a replacement of 25% or more of the roof needs a city permit.",
+   "src": "https://cbsnews.com/texas/news/hail-damage-to-city-vehicles-causes-trash-delays-in-plano",
+   "src_name": "CBS Texas, Hail Damage To City Vehicles Causes Trash Delays In Plano"
+  },
+  {
+   "h": "Plano's Great Update Rebate for older homes",
+   "p": "Plano runs a Great Update Rebate that pays back part of the cost of fixing up older, owner-occupied houses. Under changes reported by Community Impact in July 2024, which apply to applications filed on or after October 1, 2024, the house must be at least 30 years old (down from 35) and its appraised value cannot exceed $478,975. The homeowner has to invest at least $20,000, and the rebate tops out at $5,000. Rentals do not qualify. The program covers exterior renovations and mobility or accessibility improvements; the examples given were door and window replacements, water line and pipe replacements, and wider hallways for wheelchairs. The article does not say whether a roof replacement counts on its own, so if you own an older Plano home and are planning a roof along with other exterior work, check the current rules with the city before you sign a contract, since caps and thresholds can change from year to year.",
+   "src": "https://communityimpact.com/dallas-fort-worth/plano-north/government/2024/07/26/what-you-need-to-know-about-planos-great-update-rebate-changes",
+   "src_name": "Community Impact, What you need to know about Plano's Great Update Rebate changes"
+  }
+ ]
+}

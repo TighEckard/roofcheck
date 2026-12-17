@@ -1,0 +1,31 @@
+{
+ "key": "Austin|TX",
+ "office": "City of Austin Development Services Department",
+ "src": "https://www.austintexas.gov/development-services/express-permits",
+ "src_name": "City of Austin Development Services, Express Permits",
+ "facts": [
+  "Some roof repairs and replacements, including asphalt shingle jobs, may be exempt from a permit. The city's Work Exempt from Building Permit list has the details.",
+  "An Express Permit is needed for roof repairs that replace more than 128 sq. ft. of decking boards.",
+  "An Express Permit is needed when more than 50% of the roofing is replaced on a property in the Wildland-Urban Interface (WUI) Code Area.",
+  "WUI properties have extra limits on which roofing materials can be used.",
+  "A registered general contractor must be linked to the permit. A homeowner can act as the general contractor after registering, and the contractor needs an AB+C Portal account.",
+  "Fees are invoiced and paid on the AB+C Portal.",
+  "Most Express Permits are issued in one business day. Floodplain or historic district properties may take longer.",
+  "After the permit is printed and posted, the required inspections must be completed."
+ ],
+ "faq": "Often not: Austin exempts like-for-like asphalt shingle and other roof covering replacements that don't affect the structure, but you need an Express Permit if you replace more than 128 sq. ft. of decking or more than half the roof on a property in the Wildland-Urban Interface Code Area.",
+ "notes": [
+  {
+   "h": "Which Austin roof jobs can skip a permit",
+   "p": "Austin's list of residential work that doesn't need a building permit includes three roofing items. Replacing old asphalt shingles with new asphalt shingles is on it. So is replacing any roof covering, as long as the job doesn't harm the roof structure. Repairing or replacing roof decking is also exempt if the area stays at or under 128 square feet. Homes in the Wildland-Urban Interface, the area the city maps for wildfire risk, have an important exception: if 50 percent or more of the roof is replaced there, the shingle and roof covering exemptions no longer apply. The city also says a property in a floodplain may still need a permit, and exempt work must still meet building codes and other city rules. Before you assume a reroof needs no paperwork, check whether your lot is in the wildfire interface area or a floodplain. Measure any decking repair so you know which side of the 128-square-foot line it falls on.",
+   "src": "https://www.austintexas.gov/development-services/work-exempt-building-permits",
+   "src_name": "City of Austin Development Services, Work Exempt from Building Permits"
+  },
+  {
+   "h": "Using an Express Permit for roof work",
+   "p": "When an Austin roof job needs a permit, it usually goes through the city's Express Permit process instead of full residential plan review. A roof project qualifies when more than 128 square feet of decking is replaced, or when more than half of the roofing is replaced on a property in the Wildland-Urban Interface Code Area. Homes in that wildfire area have extra limits on roofing materials, and the city points owners to its WUI construction guide for the details. A registered general contractor must be tied to the permit. A homeowner can take that role after registering, and whoever is listed needs an account on the city's AB+C Portal, where fees are invoiced and paid. The city says most Express Permits are issued in one business day, but properties in a floodplain or historic district can take longer. Once the permit is printed and posted at the site, the remaining step is passing the required inspections. If the work goes beyond what an Express Permit covers, a full residential permit application is required.",
+   "src": "https://www.austintexas.gov/development-services/express-permits",
+   "src_name": "City of Austin Development Services, Express Permits"
+  }
+ ]
+}

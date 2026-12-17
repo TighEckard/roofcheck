@@ -1,0 +1,29 @@
+{
+ "key": "Louisville|KY",
+ "office": "Louisville Metro Government, Construction Review",
+ "src": "https://louisvilleky.gov/government/construction-review/reroofing",
+ "src_name": "Louisville Metro Government, Reroofing",
+ "facts": [
+  "Reroofing generally does not require a building permit, so a standard reroof has no building department inspections.",
+  "A building permit is required if structural parts of the roof, such as the roof deck or rafters, are being replaced.",
+  "A roof recover (a new layer over the old one) is not allowed if the roof already has two or more layers of roofing.",
+  "For a full replacement, all old roofing layers must be removed down to the roof deck.",
+  "If structural repairs are needed during a roof recover, a building permit is required.",
+  "Existing roofing materials that don't meet current code don't have to be replaced unless they are damaged."
+ ],
+ "faq": "Usually not: Louisville Metro says reroofing generally does not need a building permit, but you do need one if structural parts such as the roof deck or rafters are being replaced.",
+ "notes": [
+  {
+   "h": "The Hurricane Ike windstorm, September 2008",
+   "p": "Louisville is far from the coast, but a hurricane still caused one of its worst wind events. On September 14, 2008, the remnants of Hurricane Ike, which had made landfall the day before, crossed the region as a fast-moving windstorm. A National Weather Service Louisville summary of the event lists four deaths, about 6,500 downed power lines and more than 300,000 people without electricity, some for over a week. Debris blocked 130 roads in Louisville, and I-65 and I-264 were shut down for a time. A dry windstorm like Ike damages roofs through uplift and falling limbs rather than flooding rain. Shingles that have lost their seal, loose ridge caps and worn flashing usually fail first, and large trees close to the house can break through decking. If your home came through 2008 with an older roof that has since been patched rather than replaced, it is worth having the shingle seal, nailing and overhanging limbs checked before the next strong system.",
+   "src": "https://www.weather.gov/media/lmk/pdf/posters/HurricaneIke2008Poster.pdf",
+   "src_name": "National Weather Service Louisville, Hurricane Ike 2008 poster"
+  },
+  {
+   "h": "Louisville Metro Cool Roof Incentive",
+   "p": "Louisville Metro's Office of Advanced Planning and Sustainability has run a Cool Roof Incentive Program to reduce urban heat and help residents save on energy. Under the program description posted in 2022, owners could receive $1 per square foot of qualifying cool roof, capped at $2,000 for residential properties, including multi-family. The roofing product had to be certified by the Cool Roof Rating Council or ENERGY STAR, the roof had to cover air-conditioned space and have been installed within three years before applying, and the installer had to be a licensed contractor in good standing with the Kentucky Secretary of State. The property had to be in Jefferson County, owned by the applicant, free of Metro liens and current on property taxes. Council Districts 1, 3, 4, 5, 6, 12, 14 and 15, identified as heat island areas in a 2016 study, got priority. Funding was first-come, first-served, and rebates over $600 generate a 1099 form. Because funding and terms can change, confirm the program is still open before you choose materials.",
+   "src": "https://content.govdelivery.com/attachments/KYLOUISVILLE/2022/03/24/file_attachments/2112711/Cool%20Roof%20Incentive%20Program_Description%20and%20Eligibility.pdf",
+   "src_name": "Louisville Metro Office of Advanced Planning and Sustainability, Cool Roof Incentive Program Description and Eligibility"
+  }
+ ]
+}

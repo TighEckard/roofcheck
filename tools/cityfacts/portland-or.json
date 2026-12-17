@@ -1,0 +1,28 @@
+{
+ "key": "Portland|OR",
+ "office": "Portland Permitting & Development",
+ "src": "https://www.portland.gov/ppd/residential-permitting/do-you-need-permit/residential-permits",
+ "src_name": "City of Portland, Do you need a permit for your home project?",
+ "facts": [
+  "Reroofing with a roofing material of similar weight does not need a building permit, including replacing some or all of the existing roof sheathing.",
+  "A permit is required to reroof a dwelling in a Wildfire Zone.",
+  "A permit is required to reroof a townhouse.",
+  "Installing building-integrated solar (photovoltaic) roof panels or other photovoltaic roof coverings requires a permit.",
+  "Even when no building permit is needed, the work must still meet Building and Zoning Code requirements."
+ ],
+ "faq": "Usually not: Portland says reroofing with a material of similar weight needs no building permit, but you do need one if the home is in a Wildfire Zone, is a townhouse, or is getting a solar roof covering.",
+ "notes": [
+  {
+   "h": "The January 2024 ice storm",
+   "p": "Portland roofs face ice far more often than hurricanes. In mid-January 2024, a winter storm brought freezing rain and bitter cold to the metro area. OPB reported at least eight deaths across Oregon linked to the cold or falling trees. Portland General Electric said it had restored power to more than 100,000 customers since the storm began, with more than 25,000 still out on the afternoon of January 16. Ahead of the ice, ODOT warned that Portland and the Columbia River Gorge could see up to half an inch of ice. A photo from the Mt. Tabor area showed a tree that had crushed part of a home. Ice storms cause roof trouble in two ways: heavy, ice-loaded limbs fall onto the roof, and ice that builds along the eaves can push meltwater back under shingles. After a freeze, check gutters and eaves for ice buildup, look for broken branches resting on the roof, and watch ceilings for new stains once the thaw starts.",
+   "src": "https://www.opb.org/article/2024/01/16/portland-oregon-willamette-valley-ice-storm/",
+   "src_name": "OPB, Portland and Willamette Valley ice storm (January 16, 2024)"
+  },
+  {
+   "h": "Wildfire hazard areas and roofing",
+   "p": "Some Portland properties sit in wildfire hazard areas, and the city treats the roof as the most vulnerable part of a house in a wildfire. Its guidance for residential structures says fire-resistant roofing materials are required on a structure in a fire hazard area. It recommends nonflammable roofing and notes that a treated wood shake roof gives the least protection. Materials the city lists as especially resistant to fires spread by burning vegetation include aluminum, steel, concrete, clay, slate and composition asphalt. Simple roof shapes, such as a hip roof or a straight gable, are also recommended because they give embers fewer places to collect. If you are planning a replacement, check your address on Portland Maps first. If you are in a hazard area, choose a fire-resistant material, and if you still have an older shake roof, consider replacing it with something less combustible.",
+   "src": "https://www.portland.gov/ppd/residential-projects/wildfire-hazard-areas-residential",
+   "src_name": "City of Portland, Portland Permitting & Development, Wildfire Hazard Areas - Residential Structures and Landscaping"
+  }
+ ]
+}

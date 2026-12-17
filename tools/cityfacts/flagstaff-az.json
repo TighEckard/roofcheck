@@ -1,0 +1,27 @@
+{
+ "key": "Flagstaff|AZ",
+ "office": "City of Flagstaff",
+ "src": "https://www.flagstaff.az.gov/DocumentCenter/View/14750/When-is-a-building-permit-needed",
+ "src_name": "City of Flagstaff, When is a building permit needed?",
+ "facts": [
+  "A permit is required for re-roofing a building.",
+  "Re-roofing must include an ice barrier or ice dam membrane, following IRC Section R905.2.7.1 and IBC Section 1507.2.8.2.",
+  "All roofing material must be Class A or Class B rated under the City of Flagstaff amendments.",
+  "Wood shakes and wood shingles are prohibited, including fire-rated shakes and shingles."
+ ],
+ "faq": "Yes, the City of Flagstaff requires a permit for any re-roof, and the new roof must use Class A or B rated material with an ice barrier, with wood shakes and shingles not allowed.",
+ "notes": [
+  {
+   "h": "Flagstaff's snow and wind design numbers",
+   "p": "Flagstaff's local amendments to its building code set demanding requirements for roofs. The design ground snow load is 60 pounds per square foot for both commercial and residential buildings, the design wind speed is 115 mph, and the frost line sits at 30 inches. The residential climate table marks ice barrier underlayment as required. The amendments also require every roof covering to be Class A or Class B fire-rated, demand that rolled roofing be a self-adhering polymer-modified bitumen product, and strike wood shakes and wood shingles from the code entirely. Over-the-counter re-roofing permits are valid for no more than 180 days, so plan to finish and pass inspection within that window. For homeowners, this means a new roof here has to handle heavy snow, keep meltwater from backing up under shingles at the eaves, and meet a fire rating all at once.",
+   "src": "https://www.flagstaff.az.gov/DocumentCenter/View/61147/2019-AMENDMENTS-TO-FLAGSTAFF-CITY-CODE-TITLE-4-BUILDING-REGULATIONS-FINAL?bidId=",
+   "src_name": "City of Flagstaff, 2019 Amendments to Flagstaff City Code Title 4, Building Regulations"
+  },
+  {
+   "h": "The record snow of February 21, 2019",
+   "p": "Flagstaff's snowiest day on record came during a storm that started the evening of February 20, 2019. According to the National Weather Service in Flagstaff, 14.3 inches fell at Flagstaff Airport between 5 and 11 AM on February 21 alone, and by around midnight the 24-hour total reached 35.9 inches, a new one-day record. Higher terrain such as the Mogollon Rim picked up two to more than three feet. Schools and Northern Arizona University closed for two days, every county declared a state of emergency, and parts of I-17 and I-40 were shut down. Storms like this are why roofs here are built to carry heavy snow. Afterward, it pays to look for sagging rooflines, cracked rafters in the attic, ice dams along the eaves and gutters pulled loose by sliding snow, and to clear heavy drifts from low-slope sections safely or with professional help.",
+   "src": "https://www.weather.gov/fgz/HistoricSnowfallFeb2019",
+   "src_name": "National Weather Service Flagstaff, Historic Snowfall February 2019"
+  }
+ ]
+}
