@@ -1,0 +1,26 @@
+{
+ "key": "Kenner|LA",
+ "office": "City of Kenner Permits and Licensing",
+ "src": "https://www.kenner.la.us/303/Permits-Licensing",
+ "src_name": "City of Kenner, Permits and Licensing",
+ "facts": [
+  "The City of Kenner says a building permit is necessary on all construction.",
+  "For Hurricane Francine repairs, the city waived permit fees, but residents were still required to obtain a permit for any repair work on their homes.",
+  "The permits office is at 1926 18th Street, Kenner, LA 70062, and can be reached at (504) 468-4062, Option 1, from 8:30 AM to 4:30 PM, Monday through Friday."
+ ],
+ "faq": "Yes: the City of Kenner says a building permit is necessary on all construction, and even when it waived permit fees for Hurricane Francine repairs, residents still had to get a permit for repair work on their homes.",
+ "notes": [
+  {
+   "h": "Hurricane Francine, September 2024",
+   "p": "Hurricane Francine came ashore in southwestern Terrebonne Parish as a Category 2 storm with estimated maximum sustained winds of 100 mph, and the National Weather Service in New Orleans covered its effects from September 10 to 12, 2024. The automated weather station at New Orleans International Airport logged sustained winds of 43 knots and a peak gust of 68 knots. Rain was the bigger story locally: a volunteer CoCoRaHS gauge 0.8 miles northeast of Kenner caught 8.77 inches, and one near Metairie caught 9.48 inches, the second-highest total in the weather service's report. Flash flooding spread across a swath through the New Orleans metro area, and wind damage ranged from scattered to widespread across the region, with no tornadoes reported. After a slow, soaking storm like Francine, check attic decking and ceilings for stains even if the shingles look intact, since wind-driven rain can work in under lifted tabs and flashing.",
+   "src": "https://weather.gov/media/lix/TropicalEventSummary/PSHLIX_2024AL06_Francine_Summary.pdf",
+   "src_name": "National Weather Service New Orleans/Baton Rouge, Post-Tropical Cyclone Report for Hurricane Francine"
+  },
+  {
+   "h": "Flood rules and the 50 percent threshold",
+   "p": "The City of Kenner says most of the city lies in a floodplain, and any development, wherever it is, needs a permit to build, fill or carry out other work. That matters for roof jobs that are part of a bigger repair. Under Kenner's floodplain rules, when improvements to a building equal or exceed 50% of its fair market value, the building has to meet the same finished floor elevation required of new construction. The same applies after a disaster: if the cost of all repairs equals or exceeds 50% of the building's fair market value, the structure is treated as substantially damaged and must meet the new-construction elevation. For new homes, Kenner sets the finished floor above the FEMA Base Flood Elevation as a higher local standard. If storm damage to your house goes beyond the roof, add up every repair, not just the roofing bill, and talk to the city's floodplain manager before work starts.",
+   "src": "https://www.kenner.la.us/198/Floodplain-Development-Permits",
+   "src_name": "City of Kenner, Floodplain Development Permits"
+  }
+ ]
+}

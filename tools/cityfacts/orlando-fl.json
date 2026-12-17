@@ -1,0 +1,34 @@
+{
+ "key": "Orlando|FL",
+ "office": "City of Orlando Permitting Services Division",
+ "src": "https://www.orlando.gov/Building-Development/Permits-Inspections/Other/Apply-for-a-Residential-Roof-Permit",
+ "src_name": "City of Orlando, Apply for a Residential Roof Permit",
+ "facts": [
+  "Replacing or repairing the roof on a home requires a building permit from the City of Orlando.",
+  "Homeowners doing the work themselves must sign an Owner/Builder Declaration in person at the Permitting office.",
+  "A recorded Notice of Commencement is required when the value of the work exceeds $5,000, and the application includes a residential re-roofing form covering cost, underlayment, roof covering and fastener details.",
+  "Since January 1, 2020, residential and commercial re-roofs require a dry-in/in-progress inspection (code 125), and a completed inspection affidavit verifying deck nailing and the secondary water barrier is required for the final inspection.",
+  "The city reviews applications and contacts the applicant within three business days; permits without the dry-in inspection may be disapproved at final, which can mean removing roof covering so the work can be inspected."
+ ],
+ "faq": "Yes: the City of Orlando requires a building permit to replace or repair a home's roof, and re-roofs must pass a dry-in inspection during the job as well as a final inspection.",
+ "notes": [
+  {
+   "h": "Hurricane Irma's winds over Orlando, September 10-11, 2017",
+   "p": "Hurricane Irma blew through Central Florida overnight on September 10-11, 2017, and the National Weather Service in Melbourne's post-storm report shows how hard Orlando was hit. Orlando International Airport recorded a peak gust of 69 knots and a maximum sustained wind of 51 knots, while Orlando Executive Airport near downtown logged a 68-knot gust and 49-knot sustained winds. Higher-mounted sensors caught even stronger bursts, including a 79-knot gust from a sensor 106 feet up at Walt Disney World. Rain added to the damage: a spotter near Christmas measured 17.44 inches, a station 4.9 miles north of Orlando reported 10.51 inches, and Orlando Executive Airport finished with 7.76 inches. Fire crews and the National Guard rescued residents from flooded homes in Orange County. Gusts in that range can lift shingle tabs and peel back edges, and long rain afterward finds any opening so a well-sealed underlayment is the roof's last line of defense.",
+   "src": "https://www.weather.gov/media/mlb/surveys/Irma_Survey_102617.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Irma Post-Storm Survey"
+  },
+  {
+   "h": "What the city's re-roof form asks for",
+   "p": "The City of Orlando's residential re-roofing form, which goes in with every home roof permit application, shows what inspectors will look for. Roof slope determines the materials allowed: shingles cannot be used on roofs with a slope less than 2:12, and slopes between 2:12 and 4:12 need multi-layered underlayment. Every product on the job must be listed with its Florida product approval number, and installation instructions or site-specific engineering are required for each one. The permit calls for two inspections, an exterior dry-in inspection while the work is in progress and a final inspection, plus an extra inspection if damaged decking has to be replaced. The form also asks for ventilation details such as turbines and ridge vent length, and the permit documents have to be posted on site where they can be seen from the street. Plumbing, electrical and mechanical work tied to the roof job needs separate permits.",
+   "src": "https://www.orlando.gov/files/sharedassets/public/departments/edv/permitting-services-division/bld/resi.reroof-042023.pdf",
+   "src_name": "City of Orlando, Residential Re-Roofing Form"
+  },
+  {
+   "h": "Homes in Orlando's historic districts",
+   "p": "Orlando has six historic districts, including Lake Copeland, Lake Lawsona and Colonialtown South, along with almost 50 individual landmarks. According to the city's Historic Preservation FAQs, any change to the exterior of a property in a district or a landmark requires a Certificate of Appropriateness and must follow Chapter 62 of the Land Development Code. The city's guidance follows a clear order: repair original features first, replace them in kind if they cannot be repaired, and use substitute materials only when the original is unavailable, matching composition, design, color, texture and overall look. Most exterior projects go through minor review, and staff has up to 10 business days to review a minor application, while major review is for work that adds or removes square footage. If your house is in one of these districts, contact the city's historic preservation staff before choosing a new roofing material, and allow time for that review before the building permit.",
+   "src": "https://www.orlando.gov/Our-Government/Records-and-Documents/Citizen-Advisory-Boards/Historic-Preservation-Board/Historic-Preservation-FAQs",
+   "src_name": "City of Orlando, Historic Preservation FAQs"
+  }
+ ]
+}

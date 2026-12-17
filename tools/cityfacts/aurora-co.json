@@ -1,0 +1,33 @@
+{
+ "key": "Aurora|CO",
+ "office": "City of Aurora Building Division",
+ "src": "https://auroragov.org/UserFiles/Servers/Server_1881137/File/Business%20Services/Forms/2015%20Code%20Reroof%20Building%20Guide.pdf",
+ "src_name": "City of Aurora, Reroof Building Guide (2015 Code)",
+ "facts": [
+  "A permit is required to reroof, and the permit holder is responsible for scheduling the inspections the jurisdiction requires.",
+  "Tile, metal and other special roofs may also need a mid-roof inspection, and a roof covering heavier than 7.5 pounds per square foot requires an engineered structural analysis.",
+  "On a full tear-off, the guide calls for at least 15-pound asphalt-saturated felt over a dry deck, with fasteners penetrating at least 3/4 inch into the decking.",
+  "A cricket or saddle is required on the ridge side of any chimney wider than 30 inches."
+ ],
+ "faq": "Yes: the City of Aurora's reroof guide says a permit is required to reroof, and the permit holder must schedule the required inspections, including a possible mid-roof inspection for tile, metal and other special roofs.",
+ "notes": [
+  {
+   "h": "The May 30, 2024 hailstorm across northern Aurora",
+   "p": "Late on the evening of May 30, 2024, a severe thunderstorm formed in eastern Boulder County near Niwot and tracked across the northern and eastern Denver metro between about 9:30 and 11 PM. According to the National Weather Service office in Boulder, it moved through northeast Broomfield, Thornton and Northglenn, into Commerce City, and exited through Green Valley Ranch and northern Aurora. The storm laid down a swath of hail 1 to 2 inches across, with the largest stones, baseball size, in the Northfield area. Across the metro, the weather service reported hail of 1.50 to 2.25 inches, along with dented vehicles, broken windshields and roof damage, and said losses would likely run into the hundreds of millions of dollars. Hail this size can bruise or fracture shingles without knocking them loose, so damage is easy to miss from the ground. A close inspection soon after a storm helps when filing an insurance claim.",
+   "src": "https://www.weather.gov/media/bou/Climate_Summary_May2024.pdf",
+   "src_name": "National Weather Service Boulder, May 2024 Climate Summary"
+  },
+  {
+   "h": "Aurora's snow, wind and ice design criteria",
+   "p": "The City of Aurora publishes the climate and geographic criteria it uses with the 2021 International Codes, and several apply directly to roofs. The ground snow load is set at 40 pounds per square foot, and roof snow loads are calculated from that figure; the city's example for a pergola is 20 pounds per square foot. Design wind speeds range from 105 to 110 mph for Risk Category I and II buildings, which include most houses, up to 115 to 120 mph for Risk Category IV, with exposure category B and no special wind region. The weathering rating is severe, the frost depth is 36 inches, the winter design temperature is 1 degree Fahrenheit, and the air freezing index is 712. Aurora also marks ice barrier underlayment as required, so a reroof here should include an ice barrier along the eaves. Ask your roofer to confirm that the bid includes it before you sign.",
+   "src": "https://auroraver2.hosted.civiclive.com//Userfiles/DBFiles/server_1881137/202305/19512599/engineering_design_criteria.pdf",
+   "src_name": "City of Aurora, Engineering Design Criteria (2021 I-Codes)"
+  },
+  {
+   "h": "City home repair programs, and what they exclude",
+   "p": "Aurora runs three home repair programs for income-qualified homeowners: the Home Repair Loan Program, the Minor Home Repair Program and the Essential Home Repair Program. All three are paid for through the city's Community Development Block Grant money from HUD, focus on necessary health and safety repairs, and accept applicants first come, first served until the funds run out. Income limits follow HUD figures that took effect June 1, 2025, ranging from 72,950 for a one-person household to 104,200 for a household of four and 137,550 for eight. One important limit for roof owners: these programs do not cover disaster-related repairs, and the city specifically names leaking roofs caused by disasters, along with structural flooding and sewer backups. For storm damage of that kind, the city points residents to FEMA instead. If your roof is simply worn out, ask the city whether it fits one of the three programs.",
+   "src": "https://www.auroragov.org/housingrehabilitationprograms",
+   "src_name": "City of Aurora, Housing Rehabilitation Programs"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Arlington|VA",
+ "office": "Arlington County Permit Arlington Center",
+ "src": "https://www.arlingtonva.us/Government/Programs/Building/Permits/Residential/Requirements",
+ "src_name": "Arlington County, Residential Building Permit: Residential Roof Covering Replacement",
+ "facts": [
+  "Replacing a roof covering such as shingles does not need a building permit when no roof decking is changed.",
+  "No permit is needed when less than 256 square feet of decking is replaced along with the covering; replacing more than 256 square feet of decking requires a permit.",
+  "If fire-retardant-treated lumber was required when the house was built, as in some townhouses, a permit is required no matter how much decking is replaced.",
+  "For new plywood laid over existing decking, the county asks owners to call the Permit Arlington Center at 703-228-3800; the roof-covering guidance does not apply to a roof being installed for the first time."
+ ],
+ "faq": "Often not: Arlington County says replacing shingles with no decking work, or with less than 256 square feet of decking replaced, needs no building permit, but replacing more than 256 square feet of decking, or any decking where fire-retardant-treated lumber was originally required, does need one.",
+ "notes": [
+  {
+   "h": "The June 29, 2012 derecho",
+   "p": "Late on Friday, June 29, 2012, a fast-moving derecho reached the Washington area. The National Weather Service office for Baltimore and Washington shows the line crossing the western suburbs around 10:38 PM, and Reagan National Airport, on Arlington's southeastern edge, recorded a peak gust of 70 mph at 10:48 PM. Dulles measured 71 mph and BWI 66 mph. The weather service received more than 300 individual damage reports, and media estimates put power outages at 3.5 to 4 million customers along the storm's path, about 1.2 million of them in the Washington metro area. The storm killed at least 20 people across its full track. Even 70 mph gusts are enough to tear shingles and bring down limbs onto houses. After any strong summer line, check the roof for punctures, lifted shingles and debris in the gutters before the next rain.",
+   "src": "https://www.weather.gov/lwx/20120629svrwx",
+   "src_name": "National Weather Service Baltimore/Washington, June 29, 2012 Derecho"
+  },
+  {
+   "h": "Roof work in a local historic district",
+   "p": "Arlington County requires a Certificate of Appropriateness for exterior alterations, new construction and demolition on properties in its Local Historic Districts. Routine maintenance, repairs and replacements that use the same materials are exempt, so replacing a roof with matching materials generally does not need a certificate, while switching materials would. When a certificate is needed, the process involves two public meetings: one with the Design Review Committee, which gives advice but does not vote, and one with the Historical Affairs and Landmark Review Board, which approves or denies the application. Applications go in online through Permit Arlington by 5:00 p.m. on the third Wednesday of the month, and complete applications are reviewed the following month. The county asks for photos, a site plan, drawings and samples or specifications of the materials. An owner whose application is denied can appeal to the County Board. Plan for at least a month of review if you want a different roofing material on a historic house.",
+   "src": "https://arlingtonva.us/Government/Projects/Plans-Studies/Historic-Preservation/Making-Changes-Historic-Building",
+   "src_name": "Arlington County, Making Changes to Your Historic Building"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Chandler|AZ",
+ "office": "City of Chandler Development Services, Building Safety",
+ "src": "https://www.chandleraz.gov/sites/default/files/departments/development-services/City-of-Chandler-Home-Owners-Building-Permit-Manual-April-2024.pdf",
+ "src_name": "City of Chandler, Home Owners Building Permit Manual",
+ "facts": [
+  "Replacing a roof covering like-for-like is exempt from a permit as long as it does not add load to the structural frame.",
+  "A permit is required when the existing roofing is replaced with a different material, such as concrete tile, and an engineering analysis must show the existing roof assembly can carry the added load.",
+  "A permit is also required when roofing is replaced with the same material but the existing roof already has more than two layers.",
+  "Permit fees are based on project valuation, with a $50 minimum for valuations of $500 or less, and work done without a required permit may be charged double the permit fee.",
+  "Work that needs a permit must be done by a licensed contractor unless the owner-applicant does it, and owners who rent out their homes must use a licensed contractor."
+ ],
+ "faq": "Not for a like-for-like re-roof: Chandler's homeowner permit manual exempts roof coverings replaced with the same material when no load is added, but switching to a heavier material such as concrete tile, or re-roofing over more than two existing layers, requires a permit.",
+ "notes": [
+  {
+   "h": "The August 19, 2026 monsoon outflow",
+   "p": "On the evening of August 19, 2026, a cluster of thunderstorms east and southeast of the Phoenix area sent an outflow boundary racing west-northwest across the metro. The National Weather Service in Phoenix measured straight-line gusts mostly between 55 and 65 mph, with some locations topping 60 mph, and blowing dust cut visibility to under a quarter mile in parts of the East Valley. Gauges recorded 0.50 to 1.30 inches of rain, heaviest in the Central and East Valley. In Chandler, the weather service documented a large uprooted tree near Dobson and Warner Road, and nearby in Tempe several roof sections were damaged at a high school. Most of the damage that night came from downed trees, with partial roof damage in scattered spots. After a monsoon outflow like this one, look for lifted or cracked concrete tiles, displaced ridge caps, and debris or dust packed into valleys and around roof drains on flat sections.",
+   "src": "https://www.weather.gov/psr/August192026",
+   "src_name": "National Weather Service Phoenix, August 19-20, 2026 Event Summary"
+  },
+  {
+   "h": "City help for emergency roof repairs",
+   "p": "Chandler's Housing Rehabilitation division runs an Emergency Repair Program that can pay for urgent fixes on owner-occupied homes. The program offers a grant of up to $10,000 for minor repairs that city staff judge to be a serious and immediate threat to health, safety or welfare, and roofing is one of the listed repair types, alongside HVAC, plumbing, electrical work, broken glass and doors or windows that no longer work. Single-family houses, condos and townhouses can qualify. Applicants must live in Chandler, show at least one year of homeownership, have household income within HUD's low to moderate guidelines, report income and assets for every occupant over 18, be current on mortgage and property tax payments, and have a home that complies with City Code. If a leak is getting into living space and you cannot afford a roofer, the Housing Rehabilitation Hotline at 480-782-4323 can explain how to apply.",
+   "src": "https://www.chandleraz.gov/residents/neighborhood-resources/community-development/housing-rehabilitation-programs/emergency-repair-program",
+   "src_name": "City of Chandler, Emergency Repair Program"
+  }
+ ]
+}
