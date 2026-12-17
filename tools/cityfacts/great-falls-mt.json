@@ -1,0 +1,32 @@
+{
+ "key": "Great Falls|MT",
+ "office": "City of Great Falls Planning and Community Development, Building Division",
+ "src": "https://greatfallsmt.net/new-roof",
+ "src_name": "City of Great Falls, Planning and Community Development answer on new roof permits",
+ "facts": [
+  "A building permit is not needed for residential roofing unless the roof is being torn off all the way down to the trusses.",
+  "Changing the pitch of the roof does require a building permit.",
+  "Questions about whether a roofing job needs a permit go to the Building office at 455-8430."
+ ],
+ "faq": "Usually not: the City of Great Falls says residential re-roofing does not need a building permit unless the roof is stripped down to the trusses or the pitch of the roof is being changed.",
+ "notes": [
+  {
+   "h": "The August 18, 2016 hailstorm",
+   "p": "Just after midnight on August 18, 2016, a supercell thunderstorm moved south-southeast directly over Great Falls. The National Weather Service office in Great Falls issued a severe thunderstorm warning at 12:33 AM MDT, as the first severe hail report came in, and severe hail reports kept coming in until about 12:50 AM. Stones reached ping pong ball size, about 1.5 inches across, and the local newspaper reported that the hail damaged many homes and vehicles in the city. The weather service later studied the storm and found that a warning issued about nine minutes earlier, for quarter- to half-dollar-size hail, would have given residents at least eight minutes of lead time. Hail of that size can bruise asphalt shingles without leaving obvious holes, so it is worth having a roof inspected after a storm like this.",
+   "src": "https://www.weather.gov/media/wrh/online_publications/TAs/TA1803.pdf",
+   "src_name": "National Weather Service, Technical Attachment on the 18 August 2016 Great Falls hailstorm"
+  },
+  {
+   "h": "Great Falls snow load and wind design",
+   "p": "The City of Great Falls publishes the design criteria its Building Division uses. One- and two-family homes are designed under the 2021 International Residential Code, with Montana amendments, and larger buildings follow the 2021 International Building Code. The minimum design roof snow load, after allowed reductions, is 30 pounds per square foot. Wind loads follow Chapter 26 of ASCE 7, and the city lists 107 as the basic design value for Risk Category II buildings. Great Falls is in seismic zone B, and footings must reach 42 inches to get below the frost line. These numbers matter if you are switching to a heavier roofing material, adding a layer over existing shingles, or building a new porch or addition roof, because the framing has to carry that snow load. Ask the city's Building Division whether your project needs plans before you begin.",
+   "src": "https://greatfallsmt.net/planning/building-construction-guide-what-you-need-know",
+   "src_name": "City of Great Falls, Building & Construction Guide -- What You Need to Know"
+  },
+  {
+   "h": "Zero-interest rehab loans from the City of Great Falls",
+   "p": "The City of Great Falls uses Community Development Block Grant money for its Housing Rehabilitation Loan Program, which offers zero-interest loans to low-income homeowners. To qualify, the house must be inside Great Falls city limits and must be your primary residence for the life of the loan. You must also carry property insurance and be current on property taxes and utilities. A residential improvement loan runs from $5,000 to $25,000 per home, and the home must have a code deficiency or a system expected to fail within two years. An aging roof could fit that test. Emergency loans of up to $25,000 cover urgent needs. Income limits start at $48,100 for one person and reach $68,700 for four and $90,700 for eight. The full balance is due if the title is transferred. Applications are accepted year-round and go to the city's Loan Committee.",
+   "src": "https://greatfallsmt.net/finance/city-great-falls-housing-rehabilitation-loan-program",
+   "src_name": "City of Great Falls, Housing Rehabilitation Loan Program"
+  }
+ ]
+}

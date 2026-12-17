@@ -1,0 +1,17 @@
+{
+ "key": "Port Orange|FL",
+ "notes": [
+  {
+   "h": "Hurricane Nicole, November 10, 2022",
+   "p": "Hurricane Nicole's strongest winds reached the Port Orange area in the early morning of November 10, 2022. The National Weather Service office in Melbourne published preliminary peak gusts along the Volusia County coast that morning. Daytona Beach, just north of Port Orange, recorded a 70 mph gust at 5:37 AM. A station 4 miles southeast of Ponce Inlet measured 52 mph at 8:25 AM, Spruce Creek reached 45 mph at 3:55 AM, and New Smyrna Beach reached 56 mph. Inland, DeLand gusted to 54 mph. Gusts like these can lift shingle edges, peel back loose ridge caps and loosen flashing. If your Port Orange roof rode out Nicole, have it inspected for broken seals and lifted tabs, even if nothing leaked.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202211110116-KMLB-NOUS42-PNSMLB",
+   "src_name": "National Weather Service Melbourne, Preliminary Highest Wind Gust Reports from Hurricane Nicole (Nov. 10, 2022)"
+  },
+  {
+   "h": "Hurricane Milton in Volusia County, October 2024",
+   "p": "Hurricane Milton crossed Central Florida in October 2024 and brought hurricane-force gusts to the coast near Port Orange. The National Weather Service office in Melbourne reported gusts of 50 to 60 mph inland in Volusia County and 70 to 90 mph east of I-95. A site near Ponce Inlet, just south of Port Orange, recorded a 99 mph gust. Rainfall across the county ran from 7 to 15 inches and reached 16 inches in spots, causing widespread freshwater flooding. A preliminary assessment counted 3,158 structures affected in Volusia County: 1,606 with minor damage, 332 with major damage and 6 destroyed. Losses totaled roughly $267.5 million. In Port Orange, a resident was killed when a tree fell on her home. Port Orange homeowners should trim trees that hang over the roof before hurricane season and photograph the roof's condition so they have a record ready for an insurance claim.",
+   "src": "https://www.weather.gov/media/mlb/TropicalEventSummary/PSHMLB_2024AL14_Milton_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Milton Impact Narratives"
+  }
+ ]
+}

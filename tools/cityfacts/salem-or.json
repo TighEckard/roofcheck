@@ -1,0 +1,27 @@
+{
+ "key": "Salem|OR",
+ "office": "City of Salem Building Department",
+ "src": "https://cityofsalem.net/business/building-in-salem/help/work-exempt-from-permit-guidelines",
+ "src_name": "City of Salem, Guidelines Regarding Work Exempt from Permit",
+ "facts": [
+  "Reroofing is listed as work exempt from a building permit when it does not exceed 30 percent of the required live load design capacity of the roof.",
+  "A permit is required when more than 30 percent of the roofing and the sheathing are being replaced.",
+  "Reroofing always needs a permit on structures in wildfire hazard zones, on townhouses because of their fire-rated roof construction, and when installing integrated solar shingles that serve as the roof covering.",
+  "An exemption from the building permit does not exempt any electrical, plumbing or mechanical permits the job may need."
+ ],
+ "faq": "Often not for a simple reroof, but the City of Salem requires a permit when more than 30 percent of the roofing and sheathing is replaced, and always for townhouses, homes in wildfire hazard zones, and integrated solar shingle roofs.",
+ "notes": [
+  {
+   "h": "The February 2021 ice storm",
+   "p": "From February 11 to February 14, 2021, a long freezing rain event coated the northern Willamette Valley in ice. The Weather Prediction Center's storm summary lists 0.30 inch of ice at its Salem reporting site, with far heavier glaze just outside the city: 1.10 inches at Hubbard, 1.00 inch at Dallas, 0.75 inch at Mount Angel and 0.50 inch at Aumsville. Portland measured 0.70 inch, and the Portland airport also picked up 9.5 inches of snow during the same stretch. Even a modest coat of ice adds real weight to tree limbs, and the heavier totals in nearby Marion and Polk County towns show how quickly conditions changed across short distances. For Salem homeowners, the bigger roof risk in an ice storm is often the trees over the house rather than the shingles themselves. Trimming large limbs that hang over the roof, and checking gutters and flashing after any ice event, can prevent a falling branch or ice dam from turning into an indoor leak.",
+   "src": "https://www.wpc.ncep.noaa.gov/storm_summaries/2021/storm4/stormsum_2.html",
+   "src_name": "NOAA Weather Prediction Center, Storm Summary Number 2 for February 2021 Winter Storm"
+  },
+  {
+   "h": "Historic districts and design review",
+   "p": "Salem has more than 150 individually listed historic properties and four National Register historic districts. Two are residential neighborhoods: the Gaiety Hill/Bush's Pasture Park Residential District, listed in 1986, and the Court-Chemeketa Historic District, listed in 1987. The others are a seven-block downtown commercial core, listed in 2001 with buildings from 1867 to 1950, and the 130-acre Oregon State Hospital, listed in 2008. In Salem, exterior repairs or remodeling on a historic structure or anything inside a district must go through review by city staff or the Historic Landmarks Commission, while interior work and ordinary maintenance such as painting do not. The city's code table in SRC 230.020 spells out which review a given project needs, so owners planning a new roof on a listed house should check it or call the city before choosing materials. The city also offers a Residential Toolbox Grant to help maintain or restore designated residential properties, with two grant cycles each year.",
+   "src": "https://cityofsalem.net/business/land-use-zoning/historic-review-rules/owning-historic-properties",
+   "src_name": "City of Salem, Owning Historic Properties"
+  }
+ ]
+}
