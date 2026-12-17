@@ -2482,15 +2482,21 @@ def main():
         PAGES.append((path, doc, "0.6" if path.count("/") > 3 or "-" in path.split("/")[2] else "0.7"))
     filled = [(path, fill_related(path, doc)) for path, doc, _ in PAGES]
     DATES.update(page_dates(filled))
+    try: google_noindex = set(json.load(open(os.path.join(ROOT, "tools", "noindex.json")))["paths"])
+    except FileNotFoundError: google_noindex = set()
+    if PREVIEW: google_noindex = set()
+    gb = '<meta name="robots" content="index,follow,max-image-preview:large">'
     for path, doc in filled:
         doc = stamp(es.alt_links(path, doc), DATES[path])
+        if path in google_noindex:  # Google recovery plan (tools/indexing_plan.py): hidden from Google only
+            doc = doc.replace(gb, gb + '\n<meta name="googlebot" content="noindex,follow">', 1)
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     partners.write_extra(sys.modules[__name__], ROOT)
     datahub.write_extra(sys.modules[__name__], ROOT)
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
-    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES)
+    sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES if p not in google_noindex)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot"]
     rb = "User-agent: *\nDisallow: /\n" if PREVIEW else "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n"
