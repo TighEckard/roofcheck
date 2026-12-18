@@ -1,0 +1,25 @@
+{
+ "key": "Gresham|OR",
+ "office": "City of Gresham Permit Services, 1333 NW Eastman Parkway, Gresham, OR 97030",
+ "src": "https://www.greshamoregon.gov/residential-building-projects",
+ "src_name": "City of Gresham, Residential Building Projects",
+ "facts": [
+  "Permits are generally required to construct, enlarge, alter, repair, convert, replace or move a building.",
+  "Under 'Projects Requiring a Permit', the city lists applying roofing material when all of the old roofing material is removed and new sheathing is installed."
+ ],
+ "faq": "You need a permit in Gresham when the job removes all of the old roofing and installs new sheathing before the new roofing goes on, according to the city's list of projects requiring a permit.",
+ "notes": [
+  {
+   "h": "The January 2024 ice storm in east metro Portland",
+   "p": "Gresham and the rest of east metro Portland went through a damaging ice storm in mid-January 2024. On January 18, KPTV reported that east Portland, east of Interstate 205, was stuck at 28 to 30 degrees while rain fell, with up to an inch of precipitation that day and another quarter to half inch of ice glazing expected. East metro wind gusts were likely 30 to 50 mph, though many wind sensors had lost power. Portland General Electric outages climbed from about 5,000 customers in the afternoon to about 45,000 by evening, mostly in Multnomah and northern Clackamas counties, as falling trees and downed lines spread. Troutdale and Gresham were forecast to warm only into the upper 30s that weekend. Ice adds heavy weight to trees and gutters. After a freeze like this, look for limbs on the roof, bent gutters and lifted shingles.",
+   "src": "https://www.kptv.com/2024/01/19/east-portland-ice-storm-continues-this-evening-whats-ahead-heading-toward-weekend/",
+   "src_name": "KPTV FOX 12, East Portland ice storm continues Thursday evening"
+  },
+  {
+   "h": "What Gresham checks during a roof tear-off",
+   "p": "The City of Gresham uses a re-roof pre-inspection report that an inspector fills out while the old roof is being torn off. The form points to Chapter 15 of the 2019 Oregon Structural Specialty Code and says a pre-roof inspection is required during tear-off. The inspector notes whether water is ponding or moisture is present. If moisture turns up, the extra repair work has to be added to the permit through a field change that lists the material, how it will be fastened and its added cost, and that work also gets inspected. The form also records whether the roof deck is combustible, the minimum roof class required (A, B or C), whether roof and overflow drains are adequate, whether insulation is present and wet, and whether product listings and installation instructions were provided. A final inspection is required when the job is done. Plan the schedule so the inspector can see the bare deck before new material goes down.",
+   "src": "https://www.greshamoregon.gov/globalassets/services/building-permits-and-inspections/re-roof-pre-inspection-form.pdf",
+   "src_name": "City of Gresham, Re-roof Pre-Inspection Report"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Bloomington|IL",
+ "office": "City of Bloomington Economic & Community Development Department, Building Safety Division, 115 E. Washington St. Ste 201, Bloomington, IL 61701",
+ "src": "https://cityblm.forms.govos.com/f/webformroofwindowsidingapp",
+ "src_name": "City of Bloomington, Roof/Window/Siding Permit Application",
+ "facts": [
+  "Roof work uses the city's Roof/Window/Siding Permit Application, submitted through the city's digital form system, and the permit must be obtained before work begins.",
+  "Processing and approval can take up to 5 business days; after approval, staff contact the applicant for payment by credit card over the phone or by mailed check, and the permit is issued once payment is received.",
+  "The fee is based on the total cost of work, materials and labor combined: $32 minimum up to $1,000; $32 plus $0.86 per hundred over $1,000 (max $75) for $1,001 to $5,000; $75 plus $0.58 per hundred over $5,000 (max $104) for $5,001 to $10,000; and $104 plus $0.47 per hundred over $10,000 (max $292) for $10,001 to $50,000.",
+  "A permit is void if work does not start within 6 months of issuance, and starting work before the permit is issued can lead to further fees, fines or legal action.",
+  "A Certificate of Appropriateness must be uploaded with the application when applicable."
+ ],
+ "faq": "Yes, the City of Bloomington requires a Roof/Window/Siding permit for roof work, and it must be obtained before work begins.",
+ "notes": [
+  {
+   "h": "The June 29, 2023 derecho in McLean County",
+   "p": "On June 29, 2023, several rounds of severe storms crossed central Illinois, including a derecho, which is a long-lived and widespread windstorm. The National Weather Service office in Lincoln logged a string of reports from McLean County in the early afternoon. Around 12:41 p.m., the public reported several large tree branches down throughout Normal. At 12:50 p.m., a gust of 60 mph was measured at Heyworth, south of Bloomington, with trees down. At 12:58 p.m., Le Roy reported an estimated 60 mph gust and broken limbs. Just south of Bloomington, heavy rain caused creek overflow and yard and basement flooding. Across the whole region that day, the highest gust was 101 mph and the largest hail was 3.25 inches, in Tuscola. A storm like this shows how wind and water can hit the same house at once. After it passes, look for lifted shingles, branch damage and any water stains in the attic or on ceilings.",
+   "src": "https://www.weather.gov/ilx/june29_derecho",
+   "src_name": "National Weather Service Lincoln, June 29, 2023 Derecho"
+  },
+  {
+   "h": "The June 11, 2026 evening storms",
+   "p": "On the evening of June 11, 2026, a line of strong storms pushed through Bloomington and Normal. National Weather Service Lincoln storm reports show the worst of it between about 6:30 and 6:45 p.m. In Bloomington, large trees fell on an apartment building on Clinton Street and near the old courthouse, and a semi-truck was blown over near the I-74 and I-55 interchange. In Normal, a photo showed a tree four to five feet across blown down. The airport weather station recorded a measured gust of 59 mph at 6:42 p.m., and personal weather stations near Le Roy measured gusts of 78 mph a few minutes later. In Carlock, large limbs about two feet thick landed on a house and caused structural damage. Falling trees are a leading cause of serious roof damage in older, tree-lined neighborhoods. Keep large limbs trimmed back from the roof, and after a storm have any dents, punctures or sagging areas checked before the next rain.",
+   "src": "https://www.weather.gov/ilx/2026_06_10-11_EventReview",
+   "src_name": "National Weather Service Lincoln, June 10-11, 2026 Event Review"
+  }
+ ]
+}

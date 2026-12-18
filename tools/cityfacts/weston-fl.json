@@ -1,0 +1,27 @@
+{
+ "key": "Weston|FL",
+ "office": "City of Weston Building Code Services, Administrative Services Center, 17250 Royal Palm Boulevard, Weston, FL 33326",
+ "src": "https://www.westonfl.org/government/building-code-services/building-permit-exemptions-for-residential-properties",
+ "src_name": "City of Weston, Building Permit Exemptions for Residential Properties",
+ "facts": [
+  "Roofing is listed as structural work that is not covered by the city's exemption for small residential jobs under $7,500, so it still needs a permit.",
+  "Building Code Services can be reached at building@westonfl.org or 954-385-0500 during business hours.",
+  "The city's quick permit list includes a Re-Roof/Roof and Gas Vent Affidavit, which is a Weston Building Code Services form.",
+  "Rooftop-mounted equipment uses a separate Rooftop Mounted Equipment Affidavit."
+ ],
+ "faq": "Yes, the City of Weston treats roofing as structural work that is excluded from its small-job permit exemption, so a roof replacement needs a permit.",
+ "notes": [
+  {
+   "h": "Hurricane Wilma, October 24, 2005",
+   "p": "Hurricane Wilma came ashore on Florida's southwest coast as a Category 3 storm shortly before 7 a.m. on Monday, October 24, 2005, and then crossed the peninsula toward Broward and Palm Beach counties. The National Weather Service office in Miami reports that Fort Lauderdale measured sustained winds of 70 mph at 8:11 a.m. and a peak gust of 99 mph at 8:30 a.m. A station in Pompano Beach logged a 98 mph gust before its instruments failed, so its record is incomplete. The weather service says structural damage was heaviest in Broward and Palm Beach counties, with roof damage and broken power poles in some areas. Southern parts of the peninsula received roughly 2 to 4 inches of rain. Wilma is a reminder that a storm landing on the Gulf side can still bring damaging wind to western Broward. After a hurricane passes, look for lifted or missing tiles and shingles, bent flashing and water stains on ceilings, and take photos before any cleanup.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "National Weather Service Miami, Hurricane Wilma"
+  },
+  {
+   "h": "Broward County hurricane-zone roofing forms",
+   "p": "Weston sits in Broward County, which is part of Florida's High Velocity Hurricane Zone, and the county publishes a standard roofing package for this zone. The permit application asks whether the job is a new roof, a repair, maintenance, a reroof or a recover, and it calls for a roof plan that shows drains and scuppers. The contractor must list the product maker and its Notice of Acceptance number, plus the minimum design wind pressures for each roof zone, taken from RAS 127 or from calculations. The package also includes an owner notice that the contractor explains and the owner initials item by item, including a rule that existing attic ventilation may not be reduced. For wood roof decks, the forms cover roof-to-wall connection retrofits, which must be finished before the final building inspection and may need a separate structural sub-permit. A notarized hurricane mitigation affidavit lets the contractor either install new fasteners or verify existing straps, with photos either way.",
+   "src": "https://www.broward.org/Building/Elevators/Documents/2020%20Roof%20Package.pdf",
+   "src_name": "Broward County, HVHZ Roof Permit Package (FBC 7th Edition, 2020)"
+  }
+ ]
+}

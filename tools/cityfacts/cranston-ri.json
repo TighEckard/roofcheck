@@ -1,0 +1,28 @@
+{
+ "key": "Cranston|RI",
+ "office": "City of Cranston Building Inspections & Zoning, 155 Gansett Avenue (rear), Cranston, RI",
+ "src": "https://cranstonri.gov/departments/building-and-public-works/building-inspection/",
+ "src_name": "City of Cranston, Building Inspection",
+ "facts": [
+  "A permit is required to construct, enlarge, alter, remove or demolish a structure.",
+  "Ordinary repairs do not need an application, but roofing repairs greater than 100 square feet are excluded from ordinary repairs and must follow City of Cranston permit rules.",
+  "The department enforces the Rhode Island State Building Code.",
+  "Any contractor who works on another person's home must be licensed or registered by the State of Rhode Island.",
+  "Permit fees follow the Rhode Island statewide permit fee schedule, which the city links from its Building Inspection page."
+ ],
+ "faq": "Yes, in most cases: Cranston treats roofing work over 100 square feet as more than an ordinary repair, so a roof replacement falls under the city's building permit rules.",
+ "notes": [
+  {
+   "h": "The 1938 hurricane at the head of Narragansett Bay",
+   "p": "Cranston sits on the upper part of Narragansett Bay, right next to Providence, and the Great New England Hurricane of September 21, 1938 showed how hard a storm can hit this area. The National Weather Service office in Boston records sustained winds of 100 mph in Providence with a gust of 125 mph. Storm surge in Narragansett Bay reached 12 to 15 feet and wiped out most coastal homes, marinas and yacht clubs along the bay. Water in downtown Providence rose close to 20 feet. Across the region the storm killed 564 people, hurt more than 1,700, destroyed about 8,900 homes and buildings, and damaged more than 15,000 others. A storm of that size is rare, but it shows what the area can face. Before hurricane season, it is worth checking that shingles are well fastened, flashing is sound and the roof deck is solid, especially on older homes.",
+   "src": "https://www.weather.gov/box/1938hurricane",
+   "src_name": "National Weather Service Boston/Norton, The Great New England Hurricane of 1938"
+  },
+  {
+   "h": "Roof work in Cranston's local historic districts",
+   "p": "Some Cranston homes sit inside a locally zoned historic district, and that adds a step before any outside work. The city's Historic District Commission reviews changes to properties in these districts and checks them against its standards for rehabilitation. In a local historic district, the commission must review and approve all exterior alterations and new construction, so a change of roofing material or roof shape on one of these houses should go through the commission before work starts. The city's historic locations pages include the Pawtuxet Village Historic District. To find out if a property is covered, open the city's GIS map and turn on the zoning and Historic Overlay District layers; districts appear as areas outlined in red with red diagonal lines. The commission posts an application form and a guidebook online, and questions go to the City Planning Department. Plan for the review time when you schedule a roof replacement, since commission meetings are not held every week.",
+   "src": "https://www.cranstonri.gov/government/boards-and-commissions/historic-district-commission",
+   "src_name": "City of Cranston, Historic District Commission"
+  }
+ ]
+}

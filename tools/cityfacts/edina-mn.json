@@ -1,0 +1,27 @@
+{
+ "key": "Edina|MN",
+ "office": "City of Edina Building Inspections Division, 4801 W. 50th St., Minneapolis, MN 55424",
+ "src": "https://www.edinamn.gov/204/Building-Inspections",
+ "src_name": "City of Edina, Building Inspections",
+ "facts": [
+  "A building permit is required for work on a permanent weather-resistive surface, which includes siding, roofing and windows.",
+  "Permits are issued to homeowners who homestead the property or to contractors licensed by the State of Minnesota.",
+  "The permit holder is responsible for scheduling all required inspections, by phone on weekdays from 7:30 a.m. to 4:30 p.m. or online.",
+  "Edina uses electronic permit applications and plan review through its online ePermits portal."
+ ],
+ "faq": "Yes, the City of Edina requires a building permit for work on a home's permanent weather-resistive surface, which includes roofing.",
+ "notes": [
+  {
+   "h": "Roofs of the Country Club District",
+   "p": "Edina's Country Club District is a planned neighborhood listed on the National Register of Historic Places, and its houses show the range of roof styles found in older parts of the city. According to its National Register nomination, the area was laid out starting in 1922, lots went on sale in June 1924, and by 1940 about 494 houses, roughly nine in ten of the final total, had been built. Nearly all follow historic revival styles. English Cottage homes are the most common, with 180 counted, followed by 158 American Colonial and 67 Mediterranean houses, plus some Tudor, Norman, French Provincial and Italian Renaissance designs. Each style brings its own roof. Mediterranean and Italian Renaissance houses tend to have low hip roofs, often with barrel tile. English Cottages use steep gables, Colonial houses have gabled roofs, often with dormers, and French Provincial homes have deep hip roofs. Replacing a roof on these houses means matching steep pitches, dormers and in some cases tile.",
+   "src": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82002958_text",
+   "src_name": "National Park Service, National Register nomination for the Country Club District, Edina"
+  },
+  {
+   "h": "Hail on May 31, 2013",
+   "p": "Even modest hailstorms can leave marks on Edina roofs. On the afternoon of May 31, 2013, thunderstorms moved across the Twin Cities area and the National Weather Service in Chanhassen logged hail reports across Hennepin County. In Edina, a trained spotter reported three-quarter-inch hail at 2:50 p.m., and a ham radio operator reported one-inch hail near 76th and North Avenue at about 3:00 p.m. Nearby, Bloomington saw three-quarter-inch hail for about three minutes and Richfield also had one-inch stones. The largest hail statewide that day was 1.25 inches in Roseville, according to the Minnesota climate office's summary of the storm. Hail around one inch across can bruise asphalt shingles and knock off their granules, even when the damage is hard to see from the ground. After a hail report in your area, check gutters and downspouts for granules and dents, and have the roof looked at before filing a claim.",
+   "src": "https://www.dnr.state.mn.us/climate/journal/130531_severe_storm.html",
+   "src_name": "Minnesota DNR State Climatology Office, Severe Storms: May 31, 2013"
+  }
+ ]
+}

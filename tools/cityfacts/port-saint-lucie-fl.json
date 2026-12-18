@@ -1,0 +1,34 @@
+{
+ "key": "Port Saint Lucie|FL",
+ "office": "City of Port St. Lucie Building Department, Building B, 121 SW Port St. Lucie Blvd, Port St. Lucie, FL 34984",
+ "src": "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Building/Post-Storm-Recovery-Permitting-Guide",
+ "src_name": "City of Port St. Lucie, Post-Storm Recovery Permitting Guide",
+ "facts": [
+  "Roof replacements and substantial roof repairs are listed among repairs that require a permit.",
+  "Temporary roof tarping is listed among repairs that do not require a permit.",
+  "Roof permits are listed among the permit types that get expedited review after a storm.",
+  "Fees are set by the city's Residential Fee Schedule, and contractors can apply online through the Contractor E-Permits Portal.",
+  "Homeowners pulling their own permit use the city's Homeowner Builder Affidavit."
+ ],
+ "faq": "Yes, the City of Port St. Lucie lists roof replacements and substantial roof repairs among the repairs that require a building permit.",
+ "notes": [
+  {
+   "h": "Hurricane Jeanne, September 25-26, 2004",
+   "p": "Hurricane Jeanne came ashore on Florida's east coast as a Category 3 storm on the night of September 25-26, 2004, and St. Lucie County was close to the landfall area. National Weather Service records from the Melbourne office show a peak gust of 74 knots, about 85 mph, at Port St. Lucie, and 76 knots at Fort Pierce, where the airport weather station failed during the storm. A public report just north of the Fort Pierce Inlet gave a gust of 111 knots. Fort Pierce collected just over 7 inches of rain, and early storm tide estimates along St. Lucie beaches were 8 to 10 feet. The preliminary damage estimate for St. Lucie County was 1.2 billion dollars. Jeanne arrived only about three weeks after Hurricane Frances hit the same stretch of coast, so homes that had not been fully repaired faced a second strong storm. Keep photos of your roof before storm season to help with any later insurance claim.",
+   "src": "https://www.weather.gov/mlb/jeanne",
+   "src_name": "National Weather Service Melbourne, Hurricane Jeanne"
+  },
+  {
+   "h": "Hurricane Frances, September 4-5, 2004",
+   "p": "Hurricane Frances hit the Treasure Coast on September 4-5, 2004, and the National Weather Service in Melbourne called St. Lucie County one of the hardest hit counties. At Fort Pierce, the one-minute sustained wind reached 70 knots, about 80 mph, with a gust of 94 knots, about 108 mph. The St. Lucie Lock recorded a low pressure of 962.1 millibars and a water level of 5.89 feet. Early reports put public and private damage in the county at about 2.5 billion dollars. Most hangars at the Fort Pierce airport were destroyed, the Fort Pierce marina was lost, and 16 mobile home communities were closed for checks. Strong wind can break shingle seals and loosen tiles without obvious signs from the street, so a roof that looks fine may still leak later. Have a full inspection done after any hurricane.",
+   "src": "https://www.weather.gov/mlb/frances",
+   "src_name": "National Weather Service Melbourne, Hurricane Frances"
+  },
+  {
+   "h": "Port St. Lucie home repair help, including roofs",
+   "p": "The City of Port St. Lucie runs a Homeowner Repair and Rehabilitation Assistance Program through its Neighborhood Services Department. For 2026 the city received 1.7 million dollars from the State Housing Initiatives Partnership program, funded by the Florida Housing Finance Corporation. Roof replacement is one of the listed repairs, along with code violations, plumbing, electrical, septic and weatherization work. Qualified owners can receive up to 50,000 dollars as a zero percent deferred loan with no monthly payments, forgiven over 15 years. To qualify, a household must meet low to moderate income limits, have owned and lived in the home inside city limits for at least a year, have an assessed value of 560,154 dollars or less, and be current on the mortgage and property taxes. Manufactured homes are not eligible. Demand is high: the 2026 pre-application list closed after 100 submissions on its first morning, so watch the city's housing page for the next opening.",
+   "src": "https://www.cityofpsl.com/News-Stories/2026/Applications-for-City-of-PSL’s-2026-home-repair-program-open-Feb-18",
+   "src_name": "City of Port St. Lucie, Applications for City of PSL's 2026 home repair program open Feb. 18"
+  }
+ ]
+}
