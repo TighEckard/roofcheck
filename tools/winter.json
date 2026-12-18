@@ -1,5 +1,153 @@
 [
  {
+  "slug": "2026-12-20-high-wind-warning-reno-nv",
+  "event": "High Wind Warning",
+  "office": "Reno, NV",
+  "start": "2026-12-20T04:00:00-08:00",
+  "end": "2026-12-21T04:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST MONDAY",
+  "counties": [
+   "Greater Reno-Carson City-Minden Area",
+   "Surprise Valley California",
+   "Lassen-Eastern Plumas-Eastern Sierra Counties",
+   "Northern Washoe County",
+   "Mineral and Southern Lyon Counties",
+   "Western Nevada Basin and Range including Pyramid Lake",
+   "Greater Lake Tahoe Area"
+  ],
+  "cities": [
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "Carson City",
+    "NV"
+   ],
+   [
+    "Reno",
+    "NV"
+   ],
+   [
+    "Sparks",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.003.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.005.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.002.2"
+  ]
+ },
+ {
+  "slug": "2026-12-18-winter-storm-warning-seattle-wa",
+  "event": "Winter Storm Warning",
+  "office": "Seattle, WA",
+  "start": "2026-12-18T03:03:00-08:00",
+  "end": "2026-12-20T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST SUNDAY FOR ELEVATIONS ABOVE 3,500 FEET.",
+  "counties": [
+   "Cascades of Whatcom and Skagit Counties",
+   "Cascades of Snohomish and Northern King Counties",
+   "Cascades of Southern King County",
+   "Cascades of Pierce and Lewis Counties"
+  ],
+  "cities": [
+   [
+    "Auburn",
+    "WA"
+   ],
+   [
+    "Bellevue",
+    "WA"
+   ],
+   [
+    "Bellingham",
+    "WA"
+   ],
+   [
+    "Bothell",
+    "WA"
+   ],
+   [
+    "Burien",
+    "WA"
+   ],
+   [
+    "Edmonds",
+    "WA"
+   ],
+   [
+    "Everett",
+    "WA"
+   ],
+   [
+    "Federal Way",
+    "WA"
+   ],
+   [
+    "Kent",
+    "WA"
+   ],
+   [
+    "Kirkland",
+    "WA"
+   ],
+   [
+    "Lakewood",
+    "WA"
+   ],
+   [
+    "Marysville",
+    "WA"
+   ],
+   [
+    "Redmond",
+    "WA"
+   ],
+   [
+    "Renton",
+    "WA"
+   ],
+   [
+    "Sammamish",
+    "WA"
+   ],
+   [
+    "Seattle",
+    "WA"
+   ],
+   [
+    "Shoreline",
+    "WA"
+   ],
+   [
+    "South Hill",
+    "WA"
+   ],
+   [
+    "Tacoma",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.859c80f220bd1b93c00bd14fe6f9424181cf8a9e.001.1"
+  ]
+ },
+ {
   "slug": "2026-12-17-winter-storm-warning-seattle-wa",
   "event": "Winter Storm Warning",
   "office": "Seattle, WA",
