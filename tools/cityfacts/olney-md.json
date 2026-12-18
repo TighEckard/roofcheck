@@ -1,0 +1,32 @@
+{
+ "key": "Olney|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://www.montgomerycountymd.gov/DPS/Resources/Files/RCI/Permits%20Required%20No%20Permits%20Required_2024.pdf",
+ "src_name": "Montgomery County DPS, Permits Required / No Permits Required",
+ "facts": [
+  "The county's homeowner guide lists \"Roof (covering only)\" under work that most likely does not need a permit.",
+  "Permit-exempt work must still meet the building code and other laws, and municipal and homeowners association rules still apply.",
+  "Permit questions go to MC 311 at 240-777-0311 or the DPS lobby at 2425 Reedie Drive, 7th Floor, Wheaton, open 7:30 a.m. to 4 p.m. on weekdays."
+ ],
+ "faq": "Usually not for the covering alone: Montgomery County DPS lists replacing a roof covering among work that most likely needs no permit, though the work must still meet code and any HOA rules.",
+ "notes": [
+  {
+   "h": "The 2022 Olney tornado",
+   "p": "On the afternoon of Friday, May 27, 2022, the National Weather Service confirmed a brief EF-0 tornado in Olney with estimated peak winds of 80 mph, according to local reporting by MoCo Show. The track began in the 3600 block of Toddsbury Lane, where large limbs came down and cars parked in a driveway were damaged. Near the cul de sac at the end of that street, roughly 12 to 15 trees were snapped or pulled out of the ground, some about two feet across, and they fell across the walking path toward Queen Elizabeth Drive. The rear sides of homes along Queen Elizabeth Drive and several vehicles were also hit. Olney's mature tree canopy is a big part of its appeal, but this event shows how quickly a short burst of wind can turn large trees into a hazard for roofs. After any strong storm, look for missing shingles, dented gutters and limbs resting on the roof, and have large trees close to the house checked by an arborist.",
+   "src": "https://mocoshow.com/blog/tornado-confirmed-friday-afternoon-in-olney/",
+   "src_name": "MoCo Show, Tornado Confirmed Friday Afternoon in Olney"
+  },
+  {
+   "h": "The June 2012 derecho across the Washington region",
+   "p": "The fast-moving windstorm of June 29, 2012 remains a benchmark for wind damage in the suburbs around Olney. The National Weather Service office in Sterling reported gusts of 71 mph at Dulles Airport at 10:23 p.m., 70 mph at Reagan National at 10:48 p.m. and 66 mph at BWI at 11:02 p.m. as the line of storms swept east. The office logged more than 300 damage reports, and media accounts cited 3.5 to 4 million customers without power, about 1.2 million of them in the Washington metro area. The storm was blamed for at least 20 deaths along its full path. For Montgomery County homeowners, the lesson is that damaging straight-line winds can arrive at night with little warning in summer. A roof with well-sealed shingles, proper nailing at the edges, and secure flashing is much more likely to ride out winds in the 60 to 70 mph range without losing tabs or letting rain in.",
+   "src": "https://www.weather.gov/lwx/20120629svrwx",
+   "src_name": "National Weather Service Baltimore/Washington, June 29, 2012 Derecho"
+  },
+  {
+   "h": "County rehab loans that cover roofing",
+   "p": "Montgomery County's Department of Housing and Community Affairs has run a Single-Family Rehabilitation Loan Program since January 1985, and roofing is first on its list of eligible repairs. Loans carry low interest, terms of up to 20 years and monthly payments based on the owner's ability to repay, with the amount set by a DHCA specialist after looking at the needed work. To qualify, you must own and live in the home, have held it for at least two years, and the house must have a housing deficiency or code violation. The latest tax assessment cannot exceed $450,000, and household income limits run from $45,100 for one person to $64,400 for a family of four. The county currently lists the program as closed to new applications until further notice, so Olney homeowners planning ahead should check the DHCA page for reopening news or call MC311 at 240-777-0311 with questions.",
+   "src": "https://montgomerycountymd.gov/DHCA/housing/singlefamily/singlefamily_rehab",
+   "src_name": "Montgomery County DHCA, Single-Family Rehabilitation Loan Program"
+  }
+ ]
+}

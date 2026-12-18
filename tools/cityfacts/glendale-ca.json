@@ -1,0 +1,25 @@
+{
+ "key": "Glendale|CA",
+ "office": "City of Glendale Building and Safety, Permit Services Center",
+ "src": "https://glendaleca.gov/government/departments/community-development/building-safety/permit-services-center/re-roof",
+ "src_name": "City of Glendale, Re-Roof",
+ "facts": [
+  "The city has a specific Roofing Permit (All Structures) that you apply for through the GlendalePermits portal.",
+  "If the roofing material is changing, the city asks for product information on the new material, including the manufacturer, material, color and an image."
+ ],
+ "faq": "Yes: Glendale's Permit Services Center issues a Roofing Permit for all structures, applied for through the GlendalePermits portal.",
+ "notes": [
+  {
+   "h": "Defensible space rules that reach the roof",
+   "p": "The Glendale Fire Department enforces defensible space rules in the city's high and very high fire hazard areas, where homes back up to brush covered hillsides. Clearance extends 100 feet from buildings, split into Zone 1 from 0 to 30 feet and Zone 2 from 30 to 100 feet, and the department can require up to 200 feet in certain extreme hazard spots with the Fire Marshal's approval. Several rules point straight at the roof. In Zone 1, owners should clear dead leaves and pine needles from the roof and rain gutters, remove dead branches hanging over the roof, and keep trees at least 10 feet from the chimney. The city's general guidance says the roof should be free of built up leaf litter, needles and fallen branches, gutters should be cleaned out, and no branches should rest on the roof surface. Gutter guards, a clean roof valley and trimmed trees help a fire resistant roof do its job when embers fly.",
+   "src": "https://glendaleca.gov/government/departments/fire-department/fire-prevention/vegetation-management-and-brush-abatement/defensible-space",
+   "src_name": "City of Glendale Fire Department, Defensible Space"
+  },
+  {
+   "h": "Period Revival roofs in the Rossmoyne Historic District",
+   "p": "Glendale has several historic districts, and when owners in a district apply for work, the Historic Preservation Commission reviews the proposal instead of the Design Review Board. The largest example is the Rossmoyne Historic District, which the city says consists of 503 homes. Building there began in 1923 and the area was largely built out by 1950. The houses are a mix of Period Revival styles, mainly Spanish Colonial Revival and Tudor Revival, plus some French inspired designs. Those styles depend heavily on the roof for their character: clay tile on many Spanish houses, and steep, often complex roof lines on Tudor and French designs. If you own a home in Rossmoyne or another district, check its contributing status in the city's historic report and call the Historic Preservation Planner at (818) 548-2140 before choosing a new roof material. Matching the original look early can save a redesign after review.",
+   "src": "https://www.glendaleca.gov/government/departments/community-development/development-services/historic-preservation/rossmoyne-historic-district",
+   "src_name": "City of Glendale, Rossmoyne Historic District"
+  }
+ ]
+}

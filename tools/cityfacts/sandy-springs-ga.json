@@ -1,0 +1,33 @@
+{
+ "key": "Sandy Springs|GA",
+ "office": "City of Sandy Springs Community Development Department",
+ "src": "https://up.sandyspringsga.gov/node/1111",
+ "src_name": "City of Sandy Springs, When is a Residential Building Permit required?",
+ "facts": [
+  "The city lists a residential roofing permit for flat roof replacement projects.",
+  "The city says no permit is required to replace individual shingles on a pitched roof.",
+  "A permit can be pulled by a licensed contractor or by a property owner who lives in the home as a permanent residence.",
+  "Questions go to the Community Development Department at 770-730-5600, and applications are filed online through Build Sandy Springs."
+ ],
+ "faq": "For a flat roof, yes: Sandy Springs requires a roofing permit for flat roof replacement, while swapping individual shingles on a pitched roof needs none, so call Community Development at 770-730-5600 about a full pitched-roof job.",
+ "notes": [
+  {
+   "h": "Tropical Storm Irma's winds in September 2017",
+   "p": "When Irma reached north Georgia as a tropical storm on September 11, 2017, it brought an unusual amount of wind to metro Atlanta for a storm so far inland. The National Weather Service office in Peachtree City noted frequent gusts between 50 and 65 mph at Hartsfield-Jackson Airport, and rainfall in its area topped out around 5 inches. About 1.5 million Georgia customers lost power, many thousands of trees came down, and at least two people in north Georgia were killed by falling trees. Sandy Springs sits under a dense canopy of oaks and pines, so tropical systems that hold together inland pose a real risk of tree strikes and blown-off shingles here. Before hurricane season, trim limbs that hang over the roof, make sure gutters and downspouts are clear for heavy rain, and look for loose or curling shingles along the edges where wind tends to get underneath first.",
+   "src": "https://www.weather.gov/ffc/2017_Irma",
+   "src_name": "National Weather Service Peachtree City, Tropical Storm Irma 2017"
+  },
+  {
+   "h": "Summer thunderstorms and falling trees",
+   "p": "Severe thunderstorms swept across metro Atlanta overnight into Wednesday, July 29, 2026, and a large tree fell at an apartment complex in Sandy Springs, landing on four vehicles and the building next to them, Atlanta News First reported. A resident said the building shook as if in an earthquake, and the American Red Cross helped residents who had to leave, though no injuries were reported. At the peak, more than 60,000 Georgia Power customers were without power, with large outages across north Fulton and DeKalb counties. Storms like this one do not need hurricane strength to cause roof damage, because a single saturated, top-heavy tree can do the job. Homeowners in Sandy Springs can lower the risk by having an arborist look at large trees within falling distance of the house, and by getting a roof inspection after any storm that drops limbs in the yard, since small punctures often show up later as ceiling stains.",
+   "src": "https://www.atlantanewsfirst.com/2026/07/29/thousands-without-power-across-metro-atlanta-after-strong-storms-topple-trees/?outputType=amp",
+   "src_name": "Atlanta News First, Thousands without power across metro Atlanta after strong storms topple trees"
+  },
+  {
+   "h": "Fulton County's home repair program",
+   "p": "Fulton County's Department of Community Development runs a Home Rehabilitation Program, with Meals on Wheels Atlanta handling eligibility, inspections and oversight of the work. Roof repair or replacement is on the list of covered repairs, along with electrical, heating and cooling, plumbing, water heaters, weatherization and accessibility, with priority given to health and safety problems and code violations. Damage from storms or disasters is not covered. Homes must be owner occupied, single family and detached, with clear title and current property taxes, and household income must fall under HUD limits. Projects over $25,000 are handled as a deferred loan that is forgiven if the owner keeps the home for five years, and help is available only once in five years. The county allocated about $812,400 for 2024, and the waiting list closed on July 26, 2024. The county's page does not say whether Sandy Springs addresses qualify, so ask before counting on it.",
+   "src": "https://fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Community-Development/Home-Repair-Services",
+   "src_name": "Fulton County, Home Repair Services"
+  }
+ ]
+}

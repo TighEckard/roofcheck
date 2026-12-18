@@ -1,0 +1,34 @@
+{
+ "key": "Charleston|SC",
+ "office": "City of Charleston Building Inspections",
+ "src": "https://charleston-sc.gov/DocumentCenter/View/31255/Guideline---Permit-Requirements---Roof-Repair---Residential",
+ "src_name": "City of Charleston, Guideline: Permit Requirements, Roof Repair, Residential",
+ "facts": [
+  "Re-roofing a single-family home, duplex or townhome is permitted as a roofing alteration and repair permit, and no sub-permits are needed.",
+  "The application calls for the city's residential alterations form and the roof covering type; asphalt shingles must be Type H unless otherwise specified, and metal or elastomeric roofs need manufacturer specifications.",
+  "Fees include an application fee, a plan review fee and a building permit fee based on the cost of the work.",
+  "Homeowners may pull the permit themselves, while contractors must hold a South Carolina contractor license; if the work is worth more than $5,000 the permit must be filed with the County Register of Deeds.",
+  "A residential building final inspection is required, and Board of Architectural Review approval applies only to properties inside a designated district or purview."
+ ],
+ "faq": "Yes: the City of Charleston treats re-roofing a house, duplex or townhome as permitted work, with a final building inspection required.",
+ "notes": [
+  {
+   "h": "What Hurricane Hugo did to Charleston roofs in 1989",
+   "p": "Hurricane Hugo came ashore at Sullivan's Island, just north of the city, around midnight on September 22, 1989, as a Category 4 storm. The National Weather Service office in Charleston estimates its maximum sustained winds at 135 to 140 mph, with a central pressure of 934 millibars. Gauges recorded a 108 mph gust downtown, 107 mph at Folly Beach and 98 mph at the North Charleston airport. Water was just as destructive: the storm tide reached 10.4 feet above mean sea level in downtown Charleston, 13 feet at Sullivan's Island, 15 feet on the Isle of Palms and 19.8 feet at Bulls Bay. Rainfall topped 10 inches on Edisto Island and 8.1 inches in Mount Pleasant. Hugo is the benchmark local homeowners and builders still plan around. A roof here should be fastened for high wind from the deck up, with sealed underlayment, strong edge metal and secure connections to the walls, so one storm does not peel it away and let rain into the house.",
+   "src": "https://www.weather.gov/chs/HurricaneHugo-Sep1989",
+   "src_name": "National Weather Service Charleston, Hurricane Hugo, September 1989"
+  },
+  {
+   "h": "Historic district roofing rules",
+   "p": "Large parts of the peninsula fall in the Old and Historic and Old City Districts, where the Board of Architectural Review sets roofing policy. Its roofing policy statement favors repair over replacement, and a historic roof can be fully replaced only when it is documented as beyond reasonable repair. Replacements are expected to be in kind, matching the original materials and building methods. The board treats slate, wood shingle and tile roofs as historically significant features to keep. Standing seam metal roofs must use traditional hand-crimped seams; snap-lock panels and commercial-grade metal systems are considered inappropriate and will not be approved. Where terne metal can no longer be found, staff may approve aluminum or coated copper as a substitute, and uncoated copper may stand in for standing seam terne except on the highest-ranked Category 1 and 2 buildings. Artificial slate and tile are generally not accepted. If your house is in a district, check with the city before ordering materials.",
+   "src": "https://www.charleston-sc.gov/DocumentCenter/View/32859/BAR-Policy-Statement-for-Roofing",
+   "src_name": "City of Charleston, BAR Policy Statement for Roofing"
+  },
+  {
+   "h": "City help paying for a roof replacement",
+   "p": "The City of Charleston Department of Housing and Community Development runs a Roof Replacement Program for owner-occupants with household income at or below 80 percent of the area median. It covers code-related roofing items, including the roof covering, flashing, sheathing, roof framing, soffits and gutters. Applicants need clear title, with no liens or judgments on the property. The homeowner pays back half of the roof cost through a 10-year loan at 3 percent interest. Monthly payments run only during the first five years, nothing is owed in years six through ten, and whatever balance remains is forgiven at the end. For bigger needs, the city's Substantial Rehabilitation Program can put up to $80,000 of city money toward major repairs for low- to moderate-income owner-occupants who contribute at least 20 percent of construction costs from private funds, repaid over 20 to 30 years. Both programs rely mainly on federal CDBG and HOME dollars, so funding can be limited.",
+   "src": "https://www.charleston-sc.gov/241/Homeowner-Rehabilitation",
+   "src_name": "City of Charleston, Homeowner Rehabilitation"
+  }
+ ]
+}

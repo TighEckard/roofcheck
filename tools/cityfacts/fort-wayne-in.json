@@ -1,0 +1,26 @@
+{
+ "key": "Fort Wayne|IN",
+ "office": "Allen County Building Department",
+ "src": "https://www.allencounty.in.gov/DocumentCenter/View/13579/Residential-Permit-Guide-PDF",
+ "src_name": "Allen County, Residential Permit Guide",
+ "facts": [
+  "The county's residential permit guide lists roofing and siding among the alterations that require a permit, and notes that changes to roof area also need one.",
+  "The guide notes that Fort Wayne Historic Preservation may also need to approve work on some properties.",
+  "The Building Department is at 200 E Berry St., Suite 180, Fort Wayne, IN 46802, phone (260) 449-7131, and accepts applications online through its Accela portal."
+ ],
+ "faq": "Yes: the Allen County Building Department's residential permit guide lists roofing among the alterations that require a permit.",
+ "notes": [
+  {
+   "h": "The June 2022 derecho and Fort Wayne's record 98 mph gust",
+   "p": "On the night of June 13, 2022, a derecho raced across northern Indiana after several rounds of severe storms that began in the afternoon. The National Weather Service office in northern Indiana reports that the automated station at Fort Wayne International Airport measured a 98 mph gust at 10:39 PM EDT. That is the strongest gust on record at the airport, beating the old mark of 91 mph set on June 30, 2012. A trained spotter near Yoder measured 76 mph about a minute later. The storms caused significant structural damage to a building at the airport, damaged or destroyed several homes in Arcola, where 10 homes were evacuated, and left roads blocked by downed wires. Winds like these peel shingles from the edges first, then work under the rest. After any big wind event, check for missing tabs, lifted ridge caps and debris on the roof, and when you reroof, ask about starter strips, the full nail pattern and high wind ratings for the shingle you choose.",
+   "src": "https://www.weather.gov/iwx/Derecho_20220613",
+   "src_name": "National Weather Service Northern Indiana, June 13, 2022 Derecho"
+  },
+  {
+   "h": "Roof work in Fort Wayne's local historic districts",
+   "p": "Fort Wayne has local historic districts overseen by the city's Historic Preservation Commission. According to the city's community development site, a Certificate of Appropriateness is generally needed before most exterior work in a local historic district, and before a building permit is issued there. The listed work includes alteration, reconstruction, major maintenance and demolition, along with items like fences, exterior color changes and lighting. There is no charge to file for a certificate, and requests are approved either by staff or by the full commission, depending on the project. The commission has also adopted separate policies on slate roofs and on metal roofs, a sign that roofing material choices get attention in these neighborhoods. If your house is in a district, check those policies and contact the commission at (260) 427-8311 before you sign a roofing contract, so the review fits into your schedule and the material you pick is one the commission will accept.",
+   "src": "https://www.fwcommunitydevelopment.org/historic-preservation/hpc-guidelines-and-applications",
+   "src_name": "City of Fort Wayne Community Development, HPC Guidelines and Applications"
+  }
+ ]
+}
