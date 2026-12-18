@@ -1,0 +1,33 @@
+{
+ "key": "Jackson|MS",
+ "office": "City of Jackson Permitting Office",
+ "src": "https://jacksonms.gov/residents/residential-building-and-permits/",
+ "src_name": "City of Jackson, Residential Building and Permits",
+ "facts": [
+  "The City of Jackson lists roofing permits among its common permit types, alongside building and electrical permits.",
+  "Property owners or licensed contractors are responsible for getting the required permits before work begins.",
+  "Inspections take place at several stages of a project, and a project is not considered complete until it receives final approval.",
+  "Permit questions go to the city's permitting office at Jackson City Hall, 219 S. President Street, Jackson, MS 39201; the city's non-emergency number is (601) 960-0794, with hours Monday to Friday, 8:00 am to 5:00 pm."
+ ],
+ "faq": "Yes: the City of Jackson lists roofing permits among its common permit types, and the owner or a licensed contractor must get the permit before work starts and pass inspections through final approval.",
+ "notes": [
+  {
+   "h": "Reroofing in the Belhaven historic districts",
+   "p": "Belhaven and Belhaven Heights, just north of downtown Jackson, are locally designated historic districts with their own design guidelines published by the city. Belhaven grew as a streetcar suburb in the early 1900s, and its housing runs from Queen Anne and bungalow homes to Colonial Revival, Tudor Revival, Mission and Spanish Eclectic houses, with hipped, gable and gambrel roofs. The guidelines ask owners to match the original roofing material as closely as they can and specifically warn against swapping clay tile for asphalt shingles. Where the exact material is no longer made, the pattern, color and size should be matched. Visible new vents and skylights on main elevations are discouraged, and solar panels should go on roof slopes that do not define the house's character. Most exterior changes visible from the street need a Certificate of Appropriateness through the Jackson Planning Department, so check with that office before replacing a roof in either district.",
+   "src": "https://jacksonms.gov/wp-content/uploads/2026/01/Belhaven-DG.pdf",
+   "src_name": "City of Jackson, Belhaven Design Guidelines"
+  },
+  {
+   "h": "The February 2021 sleet and ice storms",
+   "p": "In February 2021, two back-to-back winter storms hit central Mississippi between February 11 and 20, according to the National Weather Service office in Jackson. During the storm that began February 15, up to three inches of sleet piled up from the Natchez area through Jackson to Starkville and points west, and temperatures in Jackson fell to around 19 degrees. A second round on February 17 coated trees and power lines with up to an inch of ice across southwestern and central Mississippi. The weather service reports that the weight of snow, ice and rain caused several homes and businesses to collapse, that downed trees and lines blocked roads, and that Jackson's water system was badly damaged by the cold. Ice storms load a roof heavily and bring down limbs, so after a freeze it is worth checking for broken branches on the roof, cracked shingles, sagging gutters and any interior leaks once things thaw.",
+   "src": "https://www.weather.gov/jan/feb2021winterweather",
+   "src_name": "National Weather Service Jackson, February 2021 Winter Weather"
+  },
+  {
+   "h": "Straight-line winds on April 4, 2008",
+   "p": "Not every damaging storm in Jackson is a tornado. On April 4, 2008, a line of severe storms moved along the Interstate 20 corridor from northeast Louisiana through the Jackson metro area and on toward Meridian, according to the National Weather Service office in Jackson. The weather service found swaths of wind damage with speeds estimated at 80 mph or more, concentrated around Vicksburg, Bolton, Jackson, the Reservoir area of Rankin County and the Hillsboro area of Scott County. At least five tornadoes were also confirmed, and survey teams covered Warren, Hinds and Rankin counties. Several thousand trees were snapped or uprooted, and several dozen homes were damaged when trees fell on them. In a city with as many mature trees as Jackson, falling limbs are one of the most common causes of roof damage, so trimming branches that hang over the house is cheap protection before storm season.",
+   "src": "https://www.weather.gov/jan/2008_04_04_svr",
+   "src_name": "National Weather Service Jackson, April 4 Severe Weather Event"
+  }
+ ]
+}

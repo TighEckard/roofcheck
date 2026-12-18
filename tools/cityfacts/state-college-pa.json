@@ -1,0 +1,25 @@
+{
+ "key": "State College|PA",
+ "office": "Centre Region Code Administration",
+ "src": "https://statecollegepa.us/permits",
+ "src_name": "State College Borough, Permits",
+ "facts": [
+  "Building permits in State College are handled separately from the Borough by Centre Region Code Administration (CRCA), 2643 Gateway Dr, Suite 1, State College, PA 16801, phone 814-231-3056.",
+  "Zoning approval from the Borough Planning Department is a prerequisite before a residential building permit can be submitted.",
+  "The Borough Planning Department is at 243 S Allen Street and can be reached at (814) 234-7100 during business hours."
+ ],
+ "notes": [
+  {
+   "h": "The April 29, 2025 windstorm",
+   "p": "On the evening of April 29, 2025, a long-lived line of storms that formed over southern Ohio swept across central Pennsylvania, and the National Weather Service in State College said it could be classified as a derecho. Gusts topped 80 mph in places along the path. In Centre County, the weather service office itself recorded a 65 mph gust at 6:52 PM, a trained spotter south of Park Forest reported 66 mph, and Penn State's Beaver Stadium weather station logged 52 mph. Damage reports came in over about ten minutes. In the borough, large trees fell on Hillcrest Avenue and a tree landed on a home near South Patterson and South Sparks streets, while in Park Forest trees and wires came down on houses and an apartment building. Roof and structural damage was reported northeast of Houserville. Some power outages across the region lasted two days. After a storm like this, check for tree-strike damage and lifted shingles.",
+   "src": "https://weather.gov/ctp/Derecho_04_29_2025",
+   "src_name": "National Weather Service State College, April 29, 2025 Derecho"
+  },
+  {
+   "h": "Historic neighborhoods and older homes",
+   "p": "State College has two neighborhoods listed in the National Register of Historic Places: College Heights and Holmes-Foster/Highlands. The borough publishes district maps and self-guided walking tour brochures for these areas, along with a downtown historic markers map. It has also surveyed homes built between 1945 and 1960, and owners of houses from that era can ask the Planning Department to include their home by sending in a form. The borough has a Design and Historic Review Board, but its web page on historic districts does not explain what that board reviews. If you live in one of these neighborhoods and plan a roof replacement, especially a change in material or color, call the Planning Department at 814-234-7109 first to ask whether any review applies. That check, together with the CRCA building permit, helps avoid delays once the job is scheduled.",
+   "src": "https://statecollegepa.us/historic-districts-walking-tours-markers",
+   "src_name": "State College Borough, Historic Districts, Walking Tours & Markers"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Evanston|IL",
+ "office": "City of Evanston Office of Building & Development Services",
+ "src": "https://cityofevanston.org/departments/community_development/building_development_services/building_permits/residential_permits.php",
+ "src_name": "City of Evanston, Residential Permits",
+ "facts": [
+  "Evanston residential permit applications are filed online only, through the city's Citizen Portal, with electronic plans; exterior work also requires a current Plat of Survey.",
+  "All contractors must be registered with the City of Evanston.",
+  "Permit fees are calculated after all required information is submitted, and a $70 re-inspection fee applies to same-day cancellations, missed inspections and failed inspections.",
+  "Inspections are scheduled by calling (847) 448-8207, option 5, with the permit number and address, and the registered contractor responsible for the work must be present.",
+  "The Office of Building & Development Services is at Lorraine H. Morton City Hall, 909 Davis Street, Evanston, IL 60201; general questions go to 311 or (847) 448-4311."
+ ],
+ "notes": [
+  {
+   "h": "Historic districts and landmark homes",
+   "p": "Many Evanston homes sit under some form of historic protection. According to the city's historic preservation office, Evanston has five National Register historic districts and four local historic districts, with the local districts mostly overlapping the National Register ones; named districts include Lakeshore, Ridge, Northeast and Oakton. On top of that, the city counts more than 850 individual local landmarks, about 430 of them outside any local district. For a landmark or a property inside a local district, work that needs a permit and can be seen from a street, alley or sidewalk requires a Certificate of Appropriateness from the Preservation Commission. The city does not list roofing specifically on that page, so homeowners in these areas should ask the preservation staff early whether a reroof or a change in roofing material will need review. The city also notes that repairing existing historic materials is often cheaper than replacing them.",
+   "src": "https://www.cityofevanston.org/government/departments/community-development/planning-zoning/historic-preservation",
+   "src_name": "City of Evanston, Historic Preservation"
+  },
+  {
+   "h": "Evanston's housing rehabilitation loans",
+   "p": "The City of Evanston runs a Housing Rehabilitation Program paid for with federal Community Development Block Grant money from HUD. It offers loans at below-market rates to keep homes occupied by low- and moderate-income households in good repair. Eligible work falls into three groups: health, safety and accessibility items; work that extends the useful life of the building; and energy conservation. Owner-occupants who meet the income limits can apply, as can owners of rental property occupied mainly by income-eligible households. The 2025 limits, set at 80 percent of area median income, range from $67,150 for one person to $95,900 for a household of four and $126,600 for eight. The program page does not name roofing as a specific item, so ask the city's Housing Rehabilitation Specialist whether a failing roof qualifies under the useful-life category. The first step is the program's pre-application, available on the city website.",
+   "src": "https://www.cityofevanston.org/government/departments/community-development/building-inspection-services/housing-rehab-loans",
+   "src_name": "City of Evanston, Housing Rehab Loans"
+  }
+ ]
+}

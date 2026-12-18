@@ -1,0 +1,28 @@
+{
+ "key": "Logan|UT",
+ "office": "Logan City Building Safety Division",
+ "src": "https://cms9files.revize.com/loganut/departments/comdev/building/Roof-Windows-Siding%20Permit%202025.pdf",
+ "src_name": "Logan City, Reroof - Windows - Siding Miscellaneous Permit Application",
+ "facts": [
+  "Logan uses a miscellaneous permit application for re-roofs, tear-offs and sheathing replacement or repair; re-cover jobs must list the number of existing layers, and any change in roof pitch must be discussed with an inspector.",
+  "Two inspections are required: one after the shingles are removed and sheathing, flashing, ice protection or paper and venting are in place (work cannot be covered before it), and a final inspection.",
+  "Attic venting must meet a ratio of 1/300 of the area with cross venting, or 1/150 without cross venting.",
+  "The residential re-roof permit fee is $50, with or without structural sheathing, plus a plan check fee of 65% of the permit fee; commercial fees are based on project value.",
+  "The permit becomes void if work does not start within 180 days, and inspections need 24-hour notice; the Building Safety Division is at 290 North 100 West, 435-716-9030."
+ ],
+ "faq": "Yes, Logan requires a re-roof permit (the residential fee is $50 plus plan check), with an inspection after tear-off and before the new roof covers the deck, and a final inspection.",
+ "notes": [
+  {
+   "h": "Snow load, wind and ice barrier rules in Logan",
+   "p": "Logan City publishes a one-page summary of the building codes and design values it uses, effective July 2023. The city builds under the 2021 International Residential Code and 2021 International Building Code. For roofs, the key number is the ground snow load of 43 pounds per square foot, and the city notes that snow loads change with elevation and points builders to Utah State University's online snow load tool for site-specific figures, so a home at a higher elevation may need a larger value. The design wind speed is 104 mph as a 3-second gust with Exposure C, and the seismic design category is listed as D1. Residential footings must reach 30 inches below grade, and commercial footings 36 inches. The sheet also states that ice barrier underlayment is required, so a new roof in Logan should have an ice and water barrier along the eaves to guard against ice dams during Cache Valley winters.",
+   "src": "https://cms9files.revize.com/loganut/departments/comdev/building/Current%20Building%20Codes%202023.pdf",
+   "src_name": "Logan City, Current Building Codes 2023"
+  },
+  {
+   "h": "The Center Street Historic District and its expansion",
+   "p": "Central Logan has a locally regulated historic area, the Center Street Historic District, which was listed on the National Register of Historic Places in December 1978. Properties inside the city's historic district overlay go through an added layer of review for exterior work, handled by the Historic Preservation Committee, which issues Certificates of Appropriateness under design standards the city adopted in 2018. According to a 2025 city staff report, these rules cover only building exteriors and mostly front facades, and how closely a project is reviewed depends on how visible the house is from the street. In 2025 the city studied expanding the district around the Logan Temple neighborhood; the full option covered 289 resources, 235 of them contributing, and the committee voted 4 to 1 in August 2025 to recommend it to the City Council. If your home is in or near this area, check with the city before changing roofing materials or rooflines on a visible elevation.",
+   "src": "https://cms9files.revize.com/loganut/departments/comdev/PC%20Projects/PC%2025-049%20Historic%20District%20Overlay%20Zone%20Amendment.pdf",
+   "src_name": "Logan City, PC 25-049 Historic District Overlay Zone Amendment"
+  }
+ ]
+}

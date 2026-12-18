@@ -1,0 +1,30 @@
+{
+ "key": "Knoxville|TN",
+ "office": "City of Knoxville Plans Review and Inspections",
+ "src": "https://permits.knoxvilletn.gov/Policies-Fast-Facts/Fast-Fact-Guides",
+ "src_name": "City of Knoxville, Fast Fact Guides",
+ "facts": [
+  "Under State of Tennessee requirements listed by the city, a qualified registrant (licensed architect or engineer) is required for roof replacements or reroofs on buildings of 5,000 square feet or more, or more than two stories.",
+  "Normal maintenance or repair of an existing roof is exempt from that design-professional requirement, unless the city decides otherwise, as long as the roof's weight, drainage and fire protection are not changed."
+ ],
+ "notes": [
+  {
+   "h": "The Karns EF2 tornado of August 7, 2023",
+   "p": "On the afternoon of August 7, 2023, a line of storms pushed winds of more than 80 mph into Knox and Loudon counties, and the National Weather Service office in Morristown reported widespread wind damage across Knoxville. Inside that storm, an EF2 tornado with peak winds estimated at 130 mph touched down at 2:17 PM about 4 miles south-southwest of Karns. It traveled 3.8 miles in about six minutes and was up to 200 yards wide. The tornado tore significant parts of the roofs off homes in Lovell Cove and damaged several buildings at the Lovell Crossing apartments, where a garage or storage building fell in completely. Farther southwest, reports from Farragut described trees and power lines down. No one was killed or hurt. Homes around Lovell Cove that were patched after this storm are worth a careful inspection before a full roof replacement.",
+   "src": "https://weather.gov/mrx/August_7_Tornado_Wind",
+   "src_name": "National Weather Service Morristown, August 7, 2023 Tornado and Wind Damage"
+  },
+  {
+   "h": "Roofs in the Fourth and Gill historic district",
+   "p": "Fourth and Gill is one of Knoxville's historic overlay districts, with guidelines adopted by the Historic Zoning Commission and City Council in 1999. Its more than 280 homes, mostly wood frame, date from about the 1880s to the 1940s, and Queen Anne and Craftsman houses are the most common. Roofs there are typically complex, with several gables, hip-and-gable combinations and dormers, and main pitches are usually steeper than 7/12. Original roofs used standing seam or metal shingles, slate, patterned asphalt or asbestos shingles, and tile, but almost all are asphalt today. The guidelines accept asphalt or fiberglass shingles in colors close to the originals, such as dark green, charcoal, black or dark reddish brown, ask owners to keep the roof's shape and decorative trim, and limit street-facing skylights and solar panels. They also say to strip old layers when reroofing and to repair built-in gutters rather than cover them. Talk with commission staff before starting work.",
+   "src": "https://knoxplanning.org/resources/historic/guidelines/city/Fourth and Gill.pdf",
+   "src_name": "Knoxville Historic Zoning Commission, Fourth and Gill Design Guidelines"
+  },
+  {
+   "h": "Knoxville builds to the 2024 codes",
+   "p": "The City of Knoxville's Inspections Bureau lists the codes in force inside city limits, and for most building work they are the 2024 editions of the International Code Council's books. That includes the 2024 International Residential Code, which covers one- and two-family homes, and the 2024 International Existing Building Code, which deals with repairs and alterations to buildings that are already standing. Commercial work falls under the 2024 International Building Code. Not everything is that new: the city still uses the 2018 International Energy Conservation Code and the 2018 International Property Maintenance Code, and it applies the 2023 National Electrical Code with local amendments. The city's code page does not list any local amendments on roofing, wind speed or snow load, so roofing requirements come from the model codes as published. If you are comparing bids, it is fair to ask each roofer whether the work is planned to meet the 2024 residential code that Knoxville enforces.",
+   "src": "https://www.knoxvilletn.gov/government/city_departments_offices/plans_review_inspections/current_codes",
+   "src_name": "City of Knoxville, Current Codes"
+  }
+ ]
+}

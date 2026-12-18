@@ -1,0 +1,26 @@
+{
+ "key": "Hemet|CA",
+ "office": "City of Hemet Building & Safety (Community Development)",
+ "src": "https://hemetca.gov/977/Permit-Issuance",
+ "src_name": "City of Hemet, Permit Issuance",
+ "facts": [
+  "Hemet Building & Safety asks applicants to complete a permit application before a building permit is issued.",
+  "A city permit technician processes the application and calculates the permit fees.",
+  "After the fees are paid, the permit and approved plans are sent to the applicant by email.",
+  "Licensed contractors can apply online; first-time portal access requires the contractor's CSLB pocket card and ID, plus a letter of authorization where applicable."
+ ],
+ "notes": [
+  {
+   "h": "Fire hazard zones and Hemet roofs",
+   "p": "Hemet lies in the San Jacinto Valley, and parts of the area can fall within fire hazard severity zones mapped by CAL FIRE's Office of the State Fire Marshal. The City of Hemet notes that the state released updated maps in 2025 and that the city did not draw them and cannot change them. Where a property lands in a Very High Fire Hazard Severity Zone, the city points out several consequences: owners are expected to keep 100 feet of defensible space around structures, new construction has to follow wildland-urban interface building codes, and sellers must disclose the zone status when a home changes hands. Before planning a roof replacement, Hemet homeowners should check the city's posted map to see whether their lot is inside a zone, since that can shape which roofing materials, vents, and edge details make sense and what a building official will look for during review.",
+   "src": "https://hemetca.gov/1305/Very-High-Fire-Hazard-Severity-Zone",
+   "src_name": "City of Hemet, Very High Fire Hazard Severity Zone"
+  },
+  {
+   "h": "The 1918 San Jacinto earthquake",
+   "p": "Hemet shares its valley with the San Jacinto fault, and the area has felt strong shaking before. On the afternoon of Sunday, April 21, 1918, at about 3:32 pm, an earthquake estimated at roughly magnitude 6.8 struck with its epicenter near the town of San Jacinto, just north of Hemet. According to the Southern California Earthquake Data Center at Caltech, the worst damage hit the business districts of San Jacinto and Hemet, where large masonry buildings collapsed. One person was killed and several were hurt; because it was a Sunday, the commercial streets were mostly empty, which likely kept the toll low. For homeowners, the event is a reminder that a roof is part of the whole structure. Heavy roof coverings add mass that the framing has to carry during shaking, so when switching between lightweight shingles and heavier tile, it is worth confirming that the rafters and connections are rated for the new load.",
+   "src": "https://scedc.caltech.edu/earthquake/sanjacinto1918.html",
+   "src_name": "Southern California Earthquake Data Center, 1918 San Jacinto Earthquake"
+  }
+ ]
+}

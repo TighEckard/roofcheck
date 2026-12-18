@@ -1,0 +1,34 @@
+{
+ "key": "Harlingen|TX",
+ "office": "City of Harlingen Building Permits and Inspections Division",
+ "src": "https://harlingentx.gov/departments/building_inspections/permit_guide.php",
+ "src_name": "City of Harlingen, Permit Guide",
+ "facts": [
+  "Roof replacements are listed among the projects that usually need a city permit.",
+  "Harlingen lies in the Texas Department of Insurance windstorm inspection area, so roof replacements may also need windstorm inspections and a Certificate of Compliance, which is separate from the city permit.",
+  "Contractors working in the city must keep a current yearly registration with the Building Permits and Inspections Division, and a property owner acting as their own general contractor must register as a general contractor before getting a permit.",
+  "Fees depend on project type, size, valuation and scope and are due after reviews are approved; reinspection fees and extra fees for work started without a permit may apply.",
+  "The division is at 118 E. Tyler Ave, Harlingen, TX 78550, open Monday to Friday 8 AM to 5 PM; the city's main number is (956) 216-5000."
+ ],
+ "faq": "Usually yes: Harlingen lists roof replacements among projects that need a city permit, and because the city is in the state windstorm area the roof may also need TDI windstorm inspections and a Certificate of Compliance.",
+ "notes": [
+  {
+   "h": "Hurricane Dolly, July 2008",
+   "p": "Hurricane Dolly came ashore on South Padre Island near the Cameron and Willacy county line on July 23, 2008. The National Weather Service in Brownsville describes a band of significant damage that ran northwest from the island through Port Isabel and San Benito into Harlingen. Across that swath, the weather service reported roofs blown down and shingles, siding and wall cladding stripped off, with peak gusts estimated near or above 100 mph on South Padre Island. Flooding followed the heavy rain, and one photo shows the swollen Arroyo Colorado along Loop 499 in Harlingen. More than 250,000 customers in the Lower Rio Grande Valley lost power at first, including most of Cameron County at one point. An October update put insured losses at $525 million and estimated total wind and flood damage likely above $2 billion. For Harlingen homeowners, Dolly is the clearest recent reminder of why shingle fastening and windstorm inspections matter.",
+   "src": "https://www.weather.gov/bro/2008event_dollyreport",
+   "src_name": "National Weather Service Brownsville, Hurricane Dolly Report"
+  },
+  {
+   "h": "Windstorm certificates for re-roofs",
+   "p": "Cameron County is one of the counties served by the Texas Department of Insurance windstorm program, through its Corpus Christi field office. TDI says re-roofs need a windstorm inspection, done either by a TDI inspector or by a Texas-licensed engineer that TDI has appointed. TDI inspectors handle most re-roofs and repairs and charge no fee, while appointed engineers set their own rates. A notice form called the WPI-1 should be filed before work starts, and inspections must happen while the job is under way, because TDI inspectors cannot inspect before work begins or after it is done. Once everything passes, TDI issues a Certificate of Compliance known as the WPI-8. That certificate matters: TDI says a building needs it to be eligible for wind and hail coverage through the Texas Windstorm Insurance Association. Ask your roofer who is filing the paperwork, and talk to your insurance agent before the old roof comes off.",
+   "src": "https://www.tdi.texas.gov/Wind/inspectionproc.html",
+   "src_name": "Texas Department of Insurance, Windstorm Inspection Process"
+  },
+  {
+   "h": "Hail across Harlingen, May 12, 2012",
+   "p": "Hurricanes are not the only roof threat in Harlingen. On the evening of May 12, 2012, thunderstorms that began in northern Willacy County pushed south over the Valley, and the National Weather Service in Brownsville logged a string of hail reports in and around Harlingen between about 5:10 and 5:32 PM. Spotters reported penny and nickel size hail at several spots, and quarter size stones, one inch across, near Harrison Street and Highway 77, Alta Palmas and Highway 83, and the west side of town along Highway 83, where hail broke a car windshield. The weather service noted many vehicles left with jagged dents as drivers raced to park under gas station canopies, car washes and underpasses. Lightning also set five palm trees on fire in Palm Valley just west of the city. Hail of this size can bruise or crack older shingles, so it is worth having a roof checked after a storm like this.",
+   "src": "https://www.weather.gov/bro/2012event_may12storms",
+   "src_name": "National Weather Service Brownsville, May 12, 2012 Storms"
+  }
+ ]
+}

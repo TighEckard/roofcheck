@@ -1,0 +1,34 @@
+{
+ "key": "Syracuse|NY",
+ "office": "City of Syracuse Central Permit Office",
+ "src": "https://syr.gov/Departments/Central-Permit-Office/Permits/Residential-Construction-Permits",
+ "src_name": "City of Syracuse, Residential Construction Permits",
+ "facts": [
+  "The City of Syracuse lists roof work under residential projects that require a permit, and applications are filed through the city's online portal or at the Central Permit Office kiosk.",
+  "A base filing fee is paid up front; additional fees are calculated after review based on project type and estimated construction cost for labor and materials, and checks must be paid in person to the Commissioner of Finance.",
+  "Applicants are commonly asked for proof of liability, disability and workers' compensation insurance; those exempt from workers' comp or disability coverage can submit form CE-200.",
+  "Once issued, the permit placard must be posted at the site, the work must be finished within one year, and every construction permit needs a city inspection after the work is done, scheduled with the Division of Code Enforcement at 315-448-8695.",
+  "The Central Permit Office is at One Park Place, 300 South State Street, 1st Floor (entrance on East Onondaga Street); phone 315-448-8600, email permits@syr.gov."
+ ],
+ "faq": "Yes: the City of Syracuse lists roofs among residential projects that need a permit, with a base filing fee, proof of insurance and a city inspection once the work is finished.",
+ "notes": [
+  {
+   "h": "The Labor Day derecho of September 7, 1998",
+   "p": "In the early morning of September 7, 1998, a derecho, a long-lived line of violent straight-line winds, tore across Onondaga County, reaching the city of Syracuse between about 1:25 and 1:35 AM, according to the National Weather Service in Binghamton. Hancock International Airport recorded an official gust of 75 mph, and peak gusts in the county were estimated near 115 mph. Many thousands of trees in the city were knocked down or damaged, with Thornden Park among the hardest-hit areas, and one woman there died after a tree crashed through her roof. Student housing near Syracuse University lost windows and roofing, a textile factory had its roof almost entirely torn off, and St. Lucy's Church lost its western steeple. Hundreds of thousands of people lost power, and damage came to nearly $100 million. The storm is a reminder that tree limbs over the house can be as much of a roofing risk as the wind itself.",
+   "src": "https://www.weather.gov/bgm/pastSevereSeptember071998",
+   "src_name": "National Weather Service Binghamton, September 7, 1998 Labor Day Derecho"
+  },
+  {
+   "h": "The Blizzard of 1993",
+   "p": "Syracuse is known for heavy snow, and the March 1993 blizzard set the bar. Over March 13 and 14, 1993, about 43 inches of snow fell on the city, which local station CNYCentral describes as more snow in a single event than any other on record for Syracuse. Lake-effect bands off Lake Ontario piled on more snow late on the second day, and the region effectively shut down through the weekend and into Monday. Blizzard warnings went out two days ahead of time. A storm like this is why roofs in Syracuse need to carry real snow weight and shed water well during the melt that follows. After a big snowfall, watch for sagging ceilings, doors that suddenly stick and icicles or ice dams along the eaves, and clear snow from low-slope roofs and porch roofs with a roof rake from the ground rather than climbing up.",
+   "src": "https://cnycentral.com/news/local/30-years-since-blizzard-93-buried-cny-in-43-inches-of-snow",
+   "src_name": "CNYCentral, 30 years since Blizzard '93 buried CNY in 43 inches of snow"
+  },
+  {
+   "h": "City renovation grants that can cover a roof",
+   "p": "The City of Syracuse runs a Homeowner Renovation Program through its SYRneighborhoods housing effort, administered by the city's housing staff. The program reimburses part of the cost of interior and exterior improvements, and roofing is eligible, but only as part of a project with at least two exterior components, such as a roof combined with siding or windows. A roof by itself does not qualify. Projects must cost at least $10,000. The baseline reimbursement is 40 percent of eligible costs, rising to 50 percent for households at 121 to 200 percent of area median income and 60 percent for those at or below 120 percent, with a maximum award of $90,000. The money is a forgivable, interest-free conditional grant secured by a note and mortgage during a monitoring period. For now the program is limited to the Tipperary Hill and Far Westside and Salt Springs neighborhoods. Contact the program at 315-448-8621 or SHSC@syr.gov.",
+   "src": "https://www.syr.gov/Departments/NBD/NBD-Initiatives/SYRneighborhoods/Homeowner-Renovation-Program",
+   "src_name": "City of Syracuse, Homeowner Renovation Program"
+  }
+ ]
+}
