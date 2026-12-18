@@ -1,0 +1,28 @@
+{
+ "key": "Norfolk|VA",
+ "office": "City of Norfolk Development Services Center",
+ "src": "https://norfolk.gov/m/faq?cat=82",
+ "src_name": "City of Norfolk, FAQs: Planning, Building Safety",
+ "facts": [
+  "The city's building safety FAQ states that building permits are not required for re-roofs on one- and two-family homes.",
+  "A permit is required to change the pitch of a residential roof, and commercial re-roofing also needs a permit.",
+  "Permit prices vary with the nature of the project; the Development Services Center can be reached at 757-664-6565.",
+  "Inspections are requested through the city's online portal using the permit number and PIN, and results are emailed to up to three addresses named by the applicant.",
+  "Class A, B or C contractors licensed in Virginia may only obtain permits within their own trade."
+ ],
+ "faq": "No, not for a straight replacement: Norfolk's building safety FAQ says permits are not required for re-roofs on one- and two-family homes, though changing the roof pitch does need a permit.",
+ "notes": [
+  {
+   "h": "Roof work in Norfolk's historic districts",
+   "p": "Even though a simple re-roof on a house does not need a building permit in Norfolk, homes in a local historic district face a separate review. The city's brochure names four local historic districts, Ghent, East Freemason, West Freemason and Hodges House, plus two historic overlay districts, Downtown and Norfolk and Western. In those areas, any exterior change that can be seen from the public right of way must be approved through a Certificate of Appropriateness, and the Architectural Review Board reviews exterior alterations. That can matter for a roof if you plan to switch materials or colors on a visible slope. The application fee listed is $15, but work done without approval carries an after-the-fact fee of $840. The brochure says the process usually takes 2 to 6 weeks depending on project size, so owners in these neighborhoods should contact the Department of City Planning before ordering materials and refer to the city's Local Historic District Guidelines for design questions.",
+   "src": "https://www.norfolk.gov/DocumentCenter/View/21150/Historic-Districts-Brochure-COA",
+   "src_name": "City of Norfolk, Historic Districts Brochure: Certificate of Appropriateness"
+  },
+  {
+   "h": "Hurricane Isabel's winds over Norfolk in 2003",
+   "p": "Hurricane Isabel made landfall near Ocracoke Inlet, North Carolina, on September 18, 2003, as a Category 2 storm, yet its winds still raked Norfolk. The National Weather Service office in Wakefield recorded a gust of 83 mph at Norfolk Naval Station, 74 mph at Norfolk International Airport and 73 mph at Sewells Point. At Sewells Point the water peaked at 7.9 feet above mean lower low water, a storm surge of 5 feet, and Norfolk Naval Station measured 4.21 inches of rain. A tornado was also reported in the Oceanview section of the city that evening. Statewide, more than 2 million Dominion Virginia Power customers lost electricity and preliminary damage topped $700 million. Isabel is a reminder that Norfolk roofs do not need a direct hit to be tested. Sealed shingle tabs, solid edge metal and well-fastened ridge caps are what keep a roof intact when strong tropical gusts sweep across Hampton Roads.",
+   "src": "https://www.weather.gov/akq/isabel_2003",
+   "src_name": "NWS Wakefield, Hurricane Isabel (2003)"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Olympia|WA",
+ "office": "City of Olympia Permit Center",
+ "src": "https://www.olympiawa.gov/services/building_permits___land_use_review/what_do_i_need.php",
+ "src_name": "City of Olympia, What Do I Need?",
+ "facts": [
+  "The city's permit guide lists reroofing among the types of work that need a building permit.",
+  "Applications go through the city's Online Permit Portal.",
+  "The city notes that even work that does not need a permit must still meet all code requirements and development standards.",
+  "The Permit Center can be reached at 360.753.8314 or cpdinfo@ci.olympia.wa.us; Olympia City Hall is at 601 4th Ave E."
+ ],
+ "faq": "Yes: the City of Olympia lists reroofing among projects that need a building permit, applied for through the city's Online Permit Portal.",
+ "notes": [
+  {
+   "h": "Bungalows, ranches and the roofs on them",
+   "p": "A 2015 historic context study prepared for the City of Olympia traces how the city's single-family housing grew up to 1975. It says the Craftsman bungalow was the leading style in Olympia from the 1910s to the 1930s, with a wide, shallow-pitched roof and broad overhanging eaves. After World War II the ranch became by far the most common style, described as hugely popular locally, with a low-pitched hip or gable roof and overhanging eaves. The study also notes that postwar roof trusses lowered roof pitches, and it lists split-levels, Northwest Regional homes and A-frames among the later types. Queen Anne and other Victorian houses were more often built on the east side of town, and the South Capitol Neighborhood near the Capitol is singled out for its concentration of homes. For a reroof, those low slopes and deep eaves matter in a wet climate: low-pitch sections need careful underlayment choices, and long overhangs mean more eave and fascia to inspect for rot.",
+   "src": "https://cms7files.revize.com/olympia/Document_center/Community/Arts,%20Cultures%20&%20Heritage/Historic%20Preservation/Featured%20Links/history-residential-development.pdf",
+   "src_name": "City of Olympia, Single-Family Residential Development in Olympia, Washington up to 1975 Context Statement"
+  },
+  {
+   "h": "Heritage Review for listed homes",
+   "p": "If your house is on the Olympia Heritage Register, a roof project can trigger an extra step. The city explains that Heritage Review applies whenever a building permit or other city approval is needed for work on a Register property, and that it starts automatically once the permit application is filed. The review looks only at changes to the outside of the building and checks that they will not harm its historic character, using the U.S. Secretary of the Interior's Standards for Rehabilitation as the yardstick. Because the roof is one of the most visible parts of an older house, owners of listed homes should expect questions about materials, color and details such as eaves and trim before they commit to a product. The city's Historic Preservation Officer offers free advice on how the standards apply, so it is worth calling before you sign a contract or order materials for a listed property.",
+   "src": "https://www.olympiawa.gov/community/arts,_culture___heritage/historic_preservation/caring_for_historic_properties.php",
+   "src_name": "City of Olympia, Caring for Historic Properties"
+  }
+ ]
+}

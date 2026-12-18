@@ -1,0 +1,28 @@
+{
+ "key": "Tallahassee|FL",
+ "office": "City of Tallahassee Growth Management, Building Inspection",
+ "src": "https://2ww.talgov.com/Uploads/Public/Documents/growth/forms/re-roofing.pdf",
+ "src_name": "City of Tallahassee, Questions/Answers About New Re-Roofing Regulations (F.S. 553.844)",
+ "facts": [
+  "The city's re-roofing Q&A explains that permits applied for after October 1, 2007 must meet the state re-roofing rules for existing single-family homes built before March 1, 2002.",
+  "A re-cover over an existing roof is allowed when the old covering is suitable as a base, and a re-cover is not treated as a roof replacement under those rules; the city makes an in-progress inspection to check the existing covering.",
+  "For roof replacements, inspection code 115 requests a roof deck nailing inspection and code 116 requests the secondary water barrier inspection; the city asks for at least 2 hours' notice and suggests scheduling the day before through dispatch at 891-7040.",
+  "The Q&A states Tallahassee is not in a wind-borne debris region, and describes re-nailing the whole deck with 8D ring shank nails and a secondary water barrier option such as a self-adhering tape strip at least 4 inches wide.",
+  "Gable end bracing must be done by a residential, building or general contractor rather than a roofing contractor."
+ ],
+ "faq": "Yes: the City of Tallahassee's re-roofing guidance treats roof replacement as permitted work with roof deck nailing and secondary water barrier inspections through Growth Management.",
+ "notes": [
+  {
+   "h": "The May 10, 2024 tornadoes in Tallahassee",
+   "p": "Early on May 10, 2024, three tornadoes crossed Leon County within about half an hour, according to the National Weather Service in Tallahassee. The first, rated EF2 with peak winds near 115 mph, ran 19.58 miles from Gadsden County through the west side of the city, Tallahassee Community College, the Florida State University campus, Gaines Street, Railroad Square and Cascades Park. A second EF2, also near 115 mph, traveled 27.22 miles and reached 1,400 yards wide, passing through Seminole Manor, Mabry Manor, Florida A&M University and Indian Head Acres. A third tornado, rated EF1 at 110 mph, tracked 31.69 miles toward Woodville. The survey notes roof and siding damage to a hotel and shopping center, roof damage to at least two FAMU buildings, and homes hit by falling trees. In Tallahassee's heavily wooded neighborhoods, the biggest roof threat in events like this is often a falling limb, so trimming trees over the house is part of protecting the roof.",
+   "src": "https://www.weather.gov/tae/2024_05_Tornadoes",
+   "src_name": "NWS Tallahassee, May 10, 2024 Tornadoes"
+  },
+  {
+   "h": "Hurricane Michael and the capital city",
+   "p": "Hurricane Michael struck the Florida Panhandle on October 10, 2018, and the National Weather Service in Tallahassee describes it as an unprecedented high-end Category 4 storm with maximum sustained winds of 155 mph and a minimum pressure of 919 millibars. Before its instruments stopped reporting, Tyndall Air Force Base near the coast measured a gust of 139 mph. Tallahassee sits well inland from that landfall, but the storm still knocked out power to more than 110,000 customers in the City of Tallahassee alone, and outages spread across the Panhandle, the Big Bend and southwest Georgia. For local homeowners, Michael showed that a city outside the state's wind-borne debris region can still see long outages and tree damage from a strong Gulf hurricane. A roof with a sound deck, well-sealed shingles and a secondary water barrier gives a house a better chance of staying dry while repair crews work through the backlog after a major storm.",
+   "src": "https://www.weather.gov/tae/20181010_Michael",
+   "src_name": "NWS Tallahassee, Hurricane Michael (October 10, 2018)"
+  }
+ ]
+}

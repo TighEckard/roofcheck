@@ -1,0 +1,25 @@
+{
+ "key": "Salisbury|MD",
+ "src": "https://salisbury.md/wp-content/uploads/2017/04/Roofing-Guidelines.pdf",
+ "src_name": "City of Salisbury, Roofing Guidelines",
+ "facts": [
+  "New roofing cannot go over the existing covering if that covering is wood shake, slate, clay or asbestos tile.",
+  "A full tear-off is required when the roof already has two or more applications of any type of roof covering.",
+  "A tear-off is also required when the existing roof or covering is water soaked or deteriorated enough that it is not an adequate base for new roofing.",
+  "The guidelines note these rules are both state and city law; questions go to 410-548-3130."
+ ],
+ "notes": [
+  {
+   "h": "The August 7, 2017 tornado near Salisbury University",
+   "p": "On August 7, 2017, a tornado touched down near Salisbury University along Route 13 and Dogwood Drive at about 1:40 p.m. The Wakefield weather office rated it EF1 with estimated peak winds of 105 mph, a path 1.5 miles long and a maximum width of 100 to 150 yards. It damaged several businesses at touchdown, tossed vehicles in a strip mall parking lot on Route 13, and collapsed a concrete building after wind got in through open bay doors. From there it moved northeast across the east side of the university, crossing Bateman Street and East College Drive, damaged a home on Rogers Street, and lifted before reaching Snow Hill Road near the Elks Club golf course. No one was hurt. The building collapse is a good reminder that wind getting inside a structure is what does the worst damage, so well fastened roof edges, drip edge and soffits are worth the attention.",
+   "src": "https://www.weather.gov/akq/StormDamageAug7-2017",
+   "src_name": "National Weather Service Wakefield, Storm Damage August 7, 2017"
+  },
+  {
+   "h": "Tropical Storm Isaias tornadoes, August 4, 2020",
+   "p": "Tropical systems can bring tornadoes to Wicomico County as well as rain and wind. On the morning of August 4, 2020, Tropical Storm Isaias produced three radar-indicated tornadoes on the Lower Eastern Shore. One touched down at 6:01 a.m. near Vienna in Mardela Springs, where a home was lifted off its foundation, a house across the road was destroyed and debris was strewn along Main Street. A second was seen on radar around 7 a.m. near Delmar, just north of Salisbury, with winds estimated at 70 to 80 mph. A third touched down near Girdletree heading toward Snow Hill. One person was injured. Because tropical storm tornadoes tend to be brief and arrive with little warning, homeowners here benefit from tying down loose items early, checking that shingles are sealed and flashing is tight before hurricane season, and documenting the roof's condition in case an insurance claim follows.",
+   "src": "https://www.cbsnews.com/baltimore/news/tornados-lower-eastern-shore-tropical-storm-isaias",
+   "src_name": "CBS Baltimore, 3 Radar-Indicated Tornadoes Reported Tuesday In Maryland's Lower Eastern Shore"
+  }
+ ]
+}

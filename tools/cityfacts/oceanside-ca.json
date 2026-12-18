@@ -1,0 +1,27 @@
+{
+ "key": "Oceanside|CA",
+ "office": "City of Oceanside Development Services, Building Division",
+ "src": "https://oceanside1.prod-as.govaccess.org/government/development-services/building/building-permits",
+ "src_name": "City of Oceanside, Building Permits",
+ "facts": [
+  "The city lists Residential Roof Replacement and Residential Roof Recover among single-family permits that are applied for online through eTRAKiT.",
+  "Online eTRAKiT applications are open to California licensed contractors of the appropriate classification, and to owners of residential properties who have owned the property for the last 12 months.",
+  "The page lists a $100 fee for permit extensions; it does not state roof permit fees.",
+  "Help with web submittals is available at development_services_technicians@oceansideca.org; non-eTRAKiT applications go to buildingpermits@oceansideca.org."
+ ],
+ "faq": "Yes: the City of Oceanside lists residential roof replacement and roof recover as permit types, applied for online through eTRAKiT by a licensed contractor or a qualifying owner.",
+ "notes": [
+  {
+   "h": "Oceanside's 2025 fire hazard map",
+   "p": "On June 4, 2025, the Oceanside City Council voted unanimously to adopt a new fire hazard severity zone map prepared by Cal Fire, according to The Coast News. It was the city's first update since 2007. The old map showed only very high hazard zones, while the new one has three tiers: moderate, high and very high. Fire officials said the update generally adds parcels to the zones, though some in the southern part of the city came off the map, and the article names Wanis View Estates near Oceanside Airport as a high hazard area. The city cannot lower the ratings Cal Fire assigns. Future development in high and very high zones must use fire-resistant building materials and comes with real estate hazard disclosures, and homes in very high zones must keep 100 feet of defensible space from wildland areas. If you live near open canyons or slopes, look up your parcel before choosing a new roof.",
+   "src": "https://thecoastnews.com/oceanside-updates-map-of-citys-hazardous-fire-zones/",
+   "src_name": "The Coast News, Oceanside updates map of city's hazardous fire zones"
+  },
+  {
+   "h": "How roof permits work in Oceanside",
+   "p": "Oceanside handles most single-family roof permits online. The city's Building Division lists two separate permit types for this work, Residential Roof Replacement and Residential Roof Recover, and both go through the eTRAKiT portal rather than a counter visit. The city limits who can file these online: California licensed contractors holding the appropriate license classification, or owners of residential property who have owned it for the last 12 months. That ownership rule matters if you just bought a house and planned to handle the reroof yourself. The page lists a $100 fee to extend a permit but does not post roof permit fees, so confirm the cost when you apply. Questions about web submittals go to the development services technicians by email, and applications that cannot go through eTRAKiT are sent to the city's building permits inbox. Ask your contractor for the permit number before work begins.",
+   "src": "https://oceanside1.prod-as.govaccess.org/government/development-services/building/building-permits",
+   "src_name": "City of Oceanside, Building Permits"
+  }
+ ]
+}

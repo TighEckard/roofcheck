@@ -1,0 +1,34 @@
+{
+ "key": "Des Moines|IA",
+ "office": "City of Des Moines Permit & Development Center",
+ "src": "https://cms2.revize.com/revize/desmoines/document_center/Development%20Services/Permit%20Development%20Center/Residential/City%20of%20Des%20Moines%20Roof%20Shingle%20Requirements.pdf",
+ "src_name": "City of Des Moines Permit & Development Center, Roof Shingle Requirements",
+ "facts": [
+  "The city's handout states that reroofing does not require a building permit, but repairing or replacing roof sheathing or rafters does.",
+  "Residential roofing on one- and two-family homes follows Chapter 9 of the 2021 International Residential Code.",
+  "A new layer cannot go over an existing roof that is water-soaked or deteriorated, that is wood shake, slate, clay, cement or asbestos-cement tile, that already has two or more coverings, or where the shingle maker prohibits it.",
+  "An ice barrier is required with asphalt shingles, from the eave edge to at least 24 inches inside the exterior wall line.",
+  "Permit & Development Center, 602 Robert D Ray Drive, Des Moines, IA 50309; phone 515-283-4200."
+ ],
+ "faq": "Usually not: the City of Des Moines says reroofing does not need a building permit, but a permit is required if roof sheathing or rafters are repaired or replaced.",
+ "notes": [
+  {
+   "h": "Ice barrier and underlayment rules in Des Moines",
+   "p": "Des Moines builds homes under Chapter 9 of the 2021 International Residential Code, and the city's shingle handout spells out what that means on a typical house. An ice barrier is required under asphalt shingles. It can be two cemented layers of underlayment or a self-adhering polymer-modified bitumen sheet, and it must run from the lowest roof edge to at least 24 inches inside the exterior wall line. On slopes of 8:12 or steeper it has to reach at least 36 inches up from the eave. Low slopes get extra care too: between 2:12 and 4:12 the underlayment goes on in two layers, starting with a 19-inch strip at the eave and then 36-inch sheets lapped 19 inches. Asphalt shingles are not allowed below 2:12. Since no building permit is needed for a straight reroof, no city inspector checks this work, so ask your contractor to show you the ice barrier before shingles cover it.",
+   "src": "https://cms2.revize.com/revize/desmoines/document_center/Development%20Services/Permit%20Development%20Center/Residential/City%20of%20Des%20Moines%20Roof%20Shingle%20Requirements.pdf",
+   "src_name": "City of Des Moines Permit & Development Center, Roof Shingle Requirements"
+  },
+  {
+   "h": "Tear-off or overlay: Des Moines layer limits",
+   "p": "The city's roofing handout lists the cases where a new layer of shingles cannot be laid over the old one. A recover is not allowed if the existing roof is water-soaked or deteriorated, if it is wood shake, slate, clay, cement or asbestos-cement tile, if it already has two or more coverings, or if the shingle manufacturer forbids it. Shingles also need solid decking: wood boards, plywood at least 3/8 inch thick, OSB at least 7/16 inch, or boards with gaps no wider than 1/4 inch. Each strip shingle needs at least four fasteners, using corrosion-resistant roofing nails of at least 12 gauge with a 3/8-inch head that reach 3/4 inch into the sheathing or go through it. A chimney or penetration wider than 30 inches needs a cricket on its upslope side. Keep in mind that while a reroof needs no permit here, replacing rotted sheathing or rafters found during tear-off does, so plan for that possibility.",
+   "src": "https://cms2.revize.com/revize/desmoines/document_center/Development%20Services/Permit%20Development%20Center/Residential/City%20of%20Des%20Moines%20Roof%20Shingle%20Requirements.pdf",
+   "src_name": "City of Des Moines Permit & Development Center, Roof Shingle Requirements"
+  },
+  {
+   "h": "The August 10, 2020 derecho in the Des Moines metro",
+   "p": "On August 10, 2020, a derecho crossed Iowa during the day, and the National Weather Service in Des Moines says the strongest winds in central Iowa ran along the Highway 30 to Interstate 80 corridor, which includes the Des Moines metro. The automated station at Des Moines International Airport measured a 75 mph gust at 11:04 a.m., and nearby readings reached 78 mph at the Ankeny airport and 85 mph near Elkhart. Near West Des Moines, winds of 55 to 70 mph lasted close to 20 minutes, which is far longer than a typical thunderstorm gust. Reported damage included part of an arena roof torn off in Windsor Heights and roof damage and downed trees in Urbandale. The storm's path across the region was more than 750 miles long, and 585,000 Iowa customers lost power. Long-lasting straight-line winds like these lift shingle tabs and peel back edges, so check sealing and starter rows after any major wind event.",
+   "src": "https://weather.gov/dmx/2020derecho",
+   "src_name": "National Weather Service Des Moines, August 10, 2020 Derecho"
+  }
+ ]
+}
