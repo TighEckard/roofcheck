@@ -1,0 +1,27 @@
+{
+ "key": "Riverside|CA",
+ "office": "City of Riverside Building & Safety Division (Community & Economic Development Department)",
+ "src": "https://riversideca.gov/cedd/node/2781",
+ "src_name": "City of Riverside, Building & Safety Inspections",
+ "facts": [
+  "The city runs a Re-roof Self Certification Program that lets approved licensed roofing contractors inspect and certify their own reroof projects once registered with the Building & Safety Division.",
+  "To join, a contractor must hold a current California C-39 Roofing Contractor license, show working knowledge of the code and the city's reroof procedures, and register as a City Deputy Reroof Inspector.",
+  "Registration is done with a Building & Safety plan checker at the public counter, who verifies the C-39 license and collects a $63 registration fee before issuing a registration card and ID number.",
+  "Inspections can be scheduled and checked through the Automated Inspection Request Line at (951) 826-5361."
+ ],
+ "faq": "Reroofs in Riverside are handled as inspected work by the city's Building & Safety Division, either by a city inspector or by a roofer registered in the Re-roof Self Certification Program, so confirm the permit with Building & Safety before work starts.",
+ "notes": [
+  {
+   "h": "Roof rules in Riverside's historic districts",
+   "p": "Riverside has nine designated historic districts, and the city's Citywide Residential Historic District Design Guidelines, dated July 2002, give specific direction on roofs. The historic roof form should always be kept, along with the original eave depth and details such as exposed rafter tails, vents and built-in gutters. Replacement roofing should match the original in scale, texture and color, and earthy reds, greens and browns generally fit. Asphalt shingles are an accepted replacement when a wood shingle roof is replaced entirely, but very light asphalt shingles are generally not appropriate. Historic tile or slate should be kept or replaced in kind, and plastic or concrete imitations of clay tile are not appropriate. That matters for the districts' Spanish Colonial Revival and Mission Revival homes with terra-cotta tile, where both two-piece barrel and one-piece S tile appear. Craftsman bungalows have shallow gables with deep eaves, and Victorians have steep, often shingled roofs. Rooftop additions and equipment belong toward the rear.",
+   "src": "https://corweb.riversideca.gov/cedd/sites/riversideca.gov.cedd/files/pdf/planning/historic-preservation/Citywide_Residential_HD_DG.pdf",
+   "src_name": "City of Riverside, Citywide Residential Historic District Design Guidelines"
+  },
+  {
+   "h": "Southern Riverside's very high fire hazard zone",
+   "p": "When CAL FIRE released its updated statewide fire hazard severity zone maps, southern Riverside was identified as a very high fire hazard severity zone, the Raincross Gazette reported in April 2025. The city posted the map on its website so residents can type in an address and see whether their home is in or near a designated zone. Statewide, the article noted, high and very high zones cover 3,626 square miles with about 3.7 million people living in them, and these zones have grown 168% since 2011. Riverside's fire chief told the paper the areas will be somewhat regulated and that residents should understand defensible space, such as clearing vegetation away from homes, trash cans and fences. For roofing, the takeaway is that homes in southern Riverside face more ember exposure than the rest of the city. Check your address on the city map before reroofing, keep gutters and roof valleys free of dry leaves, and ask about fire-rated roof coverings and ember-resistant vents.",
+   "src": "https://raincrossgazette.com/fire-maps-riverside-identifies-very-high-hazard-zones",
+   "src_name": "Raincross Gazette, Fire maps: Riverside identifies very high hazard zones"
+  }
+ ]
+}

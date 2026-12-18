@@ -1,0 +1,34 @@
+{
+ "key": "Miramar|FL",
+ "office": "City of Miramar Building, Planning & Zoning Department (Building Division)",
+ "src": "https://miramarfl.gov/files/assets/public/v/3/buildingplanningzoning/documents/application-and-forms/roofing-package-fbc-2023-dec.-2024.pdf",
+ "src_name": "City of Miramar, Roofing Permit Package (FBC 2023, Dec. 2024)",
+ "facts": [
+  "Roofing permits are applied for with the city's roofing package, which includes the permit application, a job valuation covering total materials and labor, a roofing uniform application, a product approval or Notice of Acceptance for the roof system and a Broward County asbestos certificate.",
+  "The package also requires signed affidavits covering HOA awareness, roof underlayment, roof-to-wall connections, rooftop equipment and debris removal.",
+  "A recorded Notice of Commencement is required when the work is over $5,000, and it must be available at the first inspection.",
+  "Contractors must be registered with the Building Division with current license and insurance; if a contractor is hired, the contractor must pull the permit. Owner-builder permits are allowed for residential work with photo ID, proof of ownership and homestead verification.",
+  "Roofing debris must be removed by the hauler named in the package under City Code Section 18-7, and violations may bring fines."
+ ],
+ "faq": "Yes: Miramar issues roofing permits through its Building Division using a roofing permit package that requires product approvals, several affidavits and, for jobs over $5,000, a recorded Notice of Commencement.",
+ "notes": [
+  {
+   "h": "What Miramar's roofing package asks for",
+   "p": "Miramar sits in Broward County's High-Velocity Hurricane Zone, and its roofing permit package reflects that. Tile roofs need uplift calculations submitted with the application, using one of three methods described in the package, with design pressures taken from the RAS 127 or 128 standards or from calculations. For shingle and metal roofs, the underlayment affidavit lists three options: a full layer of self-adhering polymer-modified bitumen membrane, a 3 3/4-inch strip over the deck joints, or two layers of Type II felt. On wood decks, a renailing affidavit confirms the sheathing is fastened no more than 6 inches apart at panel edges. Homeowners also sign a roof-to-wall connection affidavit, which can claim an exemption when the home's just value or insured value is under $300,000 or when the retrofit would cost more than 15% of the roof replacement. Ask your roofer which underlayment option and exemption apply before you sign.",
+   "src": "https://miramarfl.gov/files/assets/public/v/3/buildingplanningzoning/documents/application-and-forms/roofing-package-fbc-2023-dec.-2024.pdf",
+   "src_name": "City of Miramar, Roofing Permit Package (FBC 2023, Dec. 2024)"
+  },
+  {
+   "h": "Hurricane Wilma's roof damage across Broward",
+   "p": "Hurricane Wilma crossed South Florida on October 24, 2005, after making landfall as a Category 3 storm on the southwest coast shortly before 7 AM. According to the National Weather Service office in Miami, the eye passed over most of Broward County, the county Miramar belongs to. Gauges recorded a peak gust of 99 mph in Fort Lauderdale and 98 mph in Pompano Beach, with sustained winds of 70 and 83 mph, and the weather service notes the records are incomplete because some instruments failed. Structural damage was heaviest in Broward and Palm Beach counties, where roof damage and split or downed power poles were reported, and more than 3 million customers lost power across the region. Wilma is a reminder that Broward roofs take hurricane-force winds even from storms that come ashore on the opposite coast, which is why the local code focuses so heavily on underlayment and uplift.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "National Weather Service Miami, Hurricane Wilma"
+  },
+  {
+   "h": "The May 2025 wind and hail storm",
+   "p": "In late May 2025 a fast-moving storm swept through Miramar overnight, bringing strong winds and hail, according to WPLG Local 10. By Saturday residents were cleaning up downed trees that blocked roads, damaged fences and a back patio roof that was torn off one home and landed in the front yard. Some homes lost power while crews worked on repairs. The same storm system lifted a small plane at nearby North Perry Airport and set it on a truck. The National Weather Service had not confirmed a tornado at the time of the report. Storms like this are a good reason to check attached patio and screen roofs, not just the main roof, after severe weather, since lighter add-on structures are often the first to fail. Hail can also crack tiles and bruise shingles in ways that are hard to see from the ground.",
+   "src": "https://www.local10.com/weather/2025/05/24/cleanup-underway-after-fast-moving-storm-leaves-trail-of-destruction-in-miramar",
+   "src_name": "WPLG Local 10, Cleanup underway after fast-moving storm leaves trail of destruction in Miramar"
+  }
+ ]
+}

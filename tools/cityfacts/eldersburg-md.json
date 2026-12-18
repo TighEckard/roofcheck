@@ -1,0 +1,27 @@
+{
+ "key": "Eldersburg|MD",
+ "office": "Carroll County Department of Public Works, Permits and Inspections",
+ "src": "https://www.carrollcountymd.gov/government/directory/public-works/permits-inspections/frequently-asked-questions/",
+ "src_name": "Carroll County Government, Permits and Inspections Frequently Asked Questions",
+ "facts": [
+  "Carroll County's Permits and Inspections FAQ states that re-roofing and re-siding do not require a permit.",
+  "The new roof must still meet the county's currently adopted code for a new installation and follow the manufacturer's requirements.",
+  "Properties inside an incorporated town are told to contact that municipality directly for any requirements within town limits.",
+  "Carroll County Government is at 225 North Center Street, Westminster, MD 21157, 410-386-2400."
+ ],
+ "faq": "No: Carroll County, which handles permits for unincorporated Eldersburg, says re-roofing does not require a permit, though the new roof must meet the currently adopted code and the manufacturer's installation requirements.",
+ "notes": [
+  {
+   "h": "The Eldersburg tornado of June 5, 2024",
+   "p": "On the evening of June 5, 2024, the National Weather Service office in Sterling, Virginia, confirmed an EF-1 tornado that began about 2 miles north-northwest of Eldersburg at 7:59 PM and ran 4.4 miles to roughly a mile northeast of Gamber, lifting at 8:11 PM. Peak winds were estimated at 110 mph and the path was up to 100 yards wide. Most of the damage was to trees, including snapped trunks near Liberty Reservoir and in the Lakeland Heights area, but a large uprooted tree fell onto a house on Bartholow Road, and a home near Sun Berry Court and Lake Forest Court lost a small section of roof along with siding and shingles. Nobody was hurt. Earlier the same evening a brief EF-0 with 80 mph winds touched down at Carroll County Regional Airport near Westminster. For Eldersburg homeowners with mature trees around the house, storms like this make it worth checking for limb strikes, creased shingles and damaged gutters after high winds.",
+   "src": "https://weather.gov/lwx/June052024Tornado",
+   "src_name": "National Weather Service Baltimore/Washington, June 5, 2024 Tornadoes"
+  },
+  {
+   "h": "Carroll County's design loads for roofs",
+   "p": "Carroll County's residential code compliance guidelines spell out the local design numbers that apply in Eldersburg. Roofs are designed for a 40 psf ground snow load and a 115 mph ultimate wind speed, and the frost depth is 30 inches. For roof coverings, the guidelines call for one ply of underlayment on slopes steeper than 4:12 and two plies on slopes from 4:12 down to 2:12, and an ice barrier is required under IRC section R905.1.2. Shingles and valley, wall and other flashing must be fastened and installed according to the manufacturer's printed instructions. Attic ventilation needs 1 square foot of net free vent area for every 150 square feet of space, supplied by soffit and ridge vents or gable vents. Chimneys must rise at least 3 feet above where they pass through the roof, and a cricket is required behind wider chimneys that do not meet the ridge. Even though re-roofing needs no county permit, a new roof is expected to meet these rules.",
+   "src": "https://ccgprod2.carrollcountymd.gov/media/10899/residential-code-compliance-guidelines-modified-1-3-20.pdf",
+   "src_name": "Carroll County Government, Residential Code Compliance Guidelines"
+  }
+ ]
+}

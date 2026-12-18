@@ -1,0 +1,23 @@
+{
+ "key": "Pearland|TX",
+ "notes": [
+  {
+   "h": "Design wind speeds depend on which county you are in",
+   "p": "The city's adopted building code page lists separate design criteria for the parts of Pearland in Brazoria, Harris and Fort Bend counties. For the Brazoria County portion, the page lists a wind load of 110 mph as a 3-second gust, citing the Texas Department of Insurance Inland II designation. For the Harris County and Fort Bend County portions, it lists an ultimate design wind speed of 150 mph. All three areas share a rain load of 4.5 inches per hour. The city currently builds under the 2021 International Residential Code and 2021 International Existing Building Code, along with local amendments. Because the wind numbers on your permit depend on which side of the county line your house sits, ask your roofer which criteria apply to your address and make sure the shingles and fastening pattern they propose are rated to match.",
+   "src": "https://www.pearlandtx.gov/departments/community-development/permits/adopted-building-codes",
+   "src_name": "City of Pearland, Adopted Building Codes"
+  },
+  {
+   "h": "The January 24, 2023 tornado in southwest Pearland",
+   "p": "On January 24, 2023, at 2:10 PM, an EF0 tornado touched down in southwest Pearland, according to the National Weather Service office in Houston and its Storm Data report. Starting about 3.8 miles west-southwest of Pearland and 4.4 miles north-northwest of Manvel, it traveled 2.45 miles on a path 50 yards wide. Weather service surveyors found a trail of damaged trees and fences from the intersection of County Road 90 and Bailey Avenue running northeast toward Magnolia Parkway. The worst damage was along Crescent Drive, where nearly ten homes had minor roof and window damage. No one was hurt. The same report covers a separate tornado that struck Pasadena, Deer Park and Baytown that day. Even a weak tornado can lift shingles and break their seal, so homes along a path like this one are worth having inspected even when the damage looks minor from the street.",
+   "src": "https://www.weather.gov/media/hgx/stormdata/jan23hgx.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Storm Data January 2023"
+  },
+  {
+   "h": "Hurricane Beryl in Brazoria County",
+   "p": "When Hurricane Beryl came ashore in Southeast Texas in July 2024, Brazoria County, one of the counties Pearland spans, saw numerous wind gusts of 70 to 80 mph, according to the National Weather Service office in Houston/Galveston. The strongest gust in the county, 97 mph, was recorded near State Highway 36 at the Brazos River. Between 6 and 10 inches of rain fell across most of the county, with a high of 11.76 inches near Brookside. The weather service reported widespread tree damage that knocked out power to a large share of the county, fallen trees that closed roads and damaged buildings, and home damage in coastal towns such as Freeport and Surfside Beach. Long periods of wind-driven rain like Beryl's can push water under lifted shingles and flashing, so after a tropical storm it pays to check the attic for leaks as well as the roof surface.",
+   "src": "https://weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Hurricane Beryl Impact Narratives"
+  }
+ ]
+}

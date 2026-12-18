@@ -1,0 +1,26 @@
+{
+ "key": "Meridian|ID",
+ "office": "City of Meridian Community Development, Building Services",
+ "src": "https://cms.meridiancity.org/media/o1wpyc4q/do-i-need-a-permit.pdf",
+ "src_name": "City of Meridian, Residential Projects: Do I Need a Permit?",
+ "facts": [
+  "The city's residential permit guide lists roof replacement and repair under projects that need a permit.",
+  "Applications are submitted online through the city's Citizen Access portal.",
+  "Building Services is at 33 E Broadway Ave, Suite 102, open 7:30 a.m. to 5 p.m. Monday through Friday except holidays; phone (208) 887-2211, email BuildingServices@meridiancity.org."
+ ],
+ "faq": "Yes: the City of Meridian lists roof replacement and repair among residential projects that need a permit, applied for online through the Citizen Access portal.",
+ "notes": [
+  {
+   "h": "Snow loads and ice barriers in Meridian",
+   "p": "Meridian's building design criteria, in effect since January 1, 2021, set the ground snow load at 20 pounds per square foot and require roofs to be designed for a uniform snow load of at least 25 pounds per square foot. One difference from many colder cities is that the criteria state roof ice barriers are not required, so a self-adhering ice and water membrane along the eaves is a choice rather than a code item here. The city lists a winter design temperature of 10 degrees Fahrenheit, an air freezing index of 294 and a mean annual temperature of 51.1 degrees, and footings must reach at least 24 inches to get below the frost line. Even without a mandate, many homeowners add an eave membrane over living spaces or low-slope sections where snow can melt and refreeze, so it is worth discussing with your roofer when you price a replacement.",
+   "src": "https://dir.meridiancity.org/media/mlrenb4c/design-criteria-january-1-2021.pdf",
+   "src_name": "City of Meridian, Design Criteria (January 1, 2021)"
+  },
+  {
+   "h": "Wind, weathering and the codes Meridian builds under",
+   "p": "According to the same city design criteria, Meridian homes are designed for a basic wind speed of 100 mph, rising to 115 mph for buildings in higher risk categories, with Exposure B. The city rates its weathering potential as severe, places itself in seismic design category C and lists termite risk as slight to moderate. These values went into effect on January 1, 2021, along with the 2018 editions of the International Residential Code, International Building Code and International Existing Building Code, the 2017 Idaho State Plumbing Code and the 2017 National Electrical Code, plus local amendments. For a reroof, the wind speed matters most: shingles should be installed with the manufacturer's high-wind nailing pattern where needed so the warranty and wind rating hold up, and older roofs with worn seal strips are the most likely to lose tabs in strong Treasure Valley wind.",
+   "src": "https://dir.meridiancity.org/media/mlrenb4c/design-criteria-january-1-2021.pdf",
+   "src_name": "City of Meridian, Design Criteria (January 1, 2021)"
+  }
+ ]
+}
