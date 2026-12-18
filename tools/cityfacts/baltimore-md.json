@@ -1,0 +1,32 @@
+{
+ "key": "Baltimore|MD",
+ "office": "Baltimore City Department of Housing & Community Development, Permits and Inspections",
+ "src": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-03/Work%20Exempt%20From%20Permit.pdf",
+ "src_name": "Baltimore City DHCD, Work Exempt From Permit",
+ "facts": [
+  "The city's list of work exempt from permit includes replacing roof shingles and replacing roof tarring, for one- and two-family homes and for other buildings.",
+  "As a general rule, alterations require a permit, while ordinary repairs generally do not.",
+  "An exemption does not authorize work that violates the Baltimore City Building, Fire, and Related Codes (2024), which reference the 2021 IBC and IRC."
+ ],
+ "faq": "Usually not for a like-for-like reshingle: Baltimore lists replacing roof shingles and roof tarring as work exempt from permit, but alterations generally need a permit and the work must still meet the city code.",
+ "notes": [
+  {
+   "h": "Historic districts add a CHAP step",
+   "p": "Baltimore's Commission for Historical and Architectural Preservation (CHAP) oversees local historic districts, landmarks, potential landmark properties and city-owned properties. CHAP reviews applications together with the city's building permit process: if a permit is filed first, it is put on hold until CHAP issues an Authorization to Proceed and signs off in the permit system. Minor work can be approved by CHAP staff, but only if it does not significantly change the building's overall appearance or remove significant undamaged historic fabric, and it must clearly meet the Baltimore City Historic Preservation Design Guidelines. Substantial alterations go to a public hearing, with materials due at least 25 calendar days before the hearing date. Practical takeaway: if your house is in a CHAP district, check whether your roof project needs an Authorization to Proceed before you schedule the crew, and keep the visible materials as close to the original as you can to stay on the staff-review track.",
+   "src": "https://www.baltimorecity.gov/chap/our-work/review-procedures",
+   "src_name": "Baltimore City CHAP, Review Procedures"
+  },
+  {
+   "h": "February 2010: Baltimore's snowiest month on record",
+   "p": "Two back-to-back storms in February 2010 put more snow on Baltimore's roofs than any month before. The National Weather Service office in Sterling recorded 25.0 inches at BWI on February 5 and 6, the second-largest two-day total on record for Baltimore, then another 19.5 inches on February 9 and 10. February ended with 50.0 inches at BWI, beating the old February record of 40.5 inches from 2003, and the 2009-10 season reached 77.0 inches by March 1, well past the previous record of 62.5 inches from 1995-96. The first storm brought heavy, wet snow, and the second came with near-zero visibility. On flat and low-slope roofs, snow that deep sits for days and finds every weak seam as it melts. Practical takeaway: keep scuppers and downspouts clear going into winter, and after a big storm look for ceiling stains along party walls, where many leaks first show up.",
+   "src": "https://www.weather.gov/media/lwx/reporter/winter_spring_2010.pdf",
+   "src_name": "NWS Baltimore/Washington, Winter-Spring 2010 newsletter"
+  },
+  {
+   "h": "Hurricane Isabel's surge in Fells Point and the Inner Harbor",
+   "p": "Hurricane Isabel reached the Chesapeake Bay in September 2003 and pushed severe storm surge flooding into Fells Point and the Inner Harbor. NOAA's Chesapeake Bay buoy program records the Baltimore water level crest at 8.34 feet at 7:06 a.m. on September 19. Out on the bay off Annapolis, Thomas Point Lighthouse measured 42 knots sustained with a gust of 58 knots. Across the region, NOAA puts property damage at an estimated $3.37 billion, and about 6 million customers lost power. For homes near the harbor, Isabel showed that the worst damage can come from water rising below rather than wind tearing at the roof, though long hours of wind-driven rain also test old flashing and parapet caps. Practical takeaway: if you own a waterfront rowhouse, keep mechanical equipment and electrical service as high as practical, and after any tropical storm have the parapet coping and roof-to-wall flashing checked.",
+   "src": "https://buoybay.noaa.gov/news/ten-years-later-memories-and-lessons-learned-hurricane-isabel",
+   "src_name": "NOAA Chesapeake Bay Interpretive Buoy System, Ten Years Later: Hurricane Isabel"
+  }
+ ]
+}

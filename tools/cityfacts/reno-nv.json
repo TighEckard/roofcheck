@@ -8,5 +8,24 @@
   "Permit applications are filed through the OneNV portal at www.onenv.us.",
   "The application's contractor section asks for a Nevada contractor's license number and classification."
  ],
- "notes": []
+ "notes": [
+  {
+   "h": "Embers, not flames, are the main threat to Reno roofs",
+   "p": "Reno Fire Department guidance on living in the wildland urban interface says embers blowing ahead of a fire cause 60 to 90 percent of home losses. That makes the roof and gutters the first line of defense. The department's Zone 0 covers the first 5 feet out from any structure, horizontally and vertically, and calls for clearing dead leaves and pine needles off the roof and out of the gutters and for removing all branches within 10 feet of any chimney, stovepipe or roof. No combustible bark or mulch should sit against the house. Zone 1 runs from 5 to 30 feet, where annual grass should be kept at 4 inches or less. Neighborhoods with at least 8 single-family homes can organize as a Firewise USA community. Practical takeaway: before fire season, clean the gutters and valleys, trim limbs back 10 feet from the roof, and ask your roofer about ember-resistant vents and gutter guards when you reroof.",
+   "src": "https://www.reno.gov/government/departments/fire-department/fire-prevention/wildfires-and-living-in-the-wildland-urban-interface",
+   "src_name": "City of Reno Fire Department, Wildfires and Living in the Wildland Urban Interface"
+  },
+  {
+   "h": "The Pinehaven Fire put 20,000 homes at risk",
+   "p": "On November 17, 2020, the State of Nevada asked FEMA for fire management assistance for the Pinehaven Fire in Washoe County, and FEMA approved the request the same day. FEMA's release said the fire threatened approximately 20,000 homes and around 500 businesses in and around Caughlin Ranch, Skyline and Riverview, along with power lines, telecommunications lines and the Galena River watershed. FEMA approved the grant because the fire threatened to become a major incident. A fire that threatened that many homes in mid-November is a reminder that Reno's wildfire season does not end when summer does. Practical takeaway: if you live in or near Caughlin Ranch, Skyline or other neighborhoods that back onto open land, treat roof material and attic vents as fire decisions, not just looks and price, and get any wood shakes or worn, curling shingles replaced before they become a weak point.",
+   "src": "https://www.fema.gov/press-release/20210318/fema-fire-management-assistance-granted-pinehaven-fire",
+   "src_name": "FEMA, Fire Management Assistance Granted for the Pinehaven Fire"
+  },
+  {
+   "h": "A January 2023 winter of repeated snow and deep cold",
+   "p": "The National Weather Service office in Reno logged a busy January in 2023. Snow fell around Reno several times: about 1 inch on January 2 and 3, 4 to 8 inches across the Reno-Carson metro on January 15 and 16, 1 to 3 inches around Reno-Sparks on January 18 and 19, and 1 to 4 inches on January 29. By 4 PM on January 14, Reno had already passed its average water-year precipitation of 7.35 inches. The month ended with a 4 degree low at the Reno airport on January 30 and 31, the coldest reading there since December 10, 2013, and a 98 mph gust was measured at the Galena Creek Bridge on January 8. Repeated snow followed by a hard freeze is when ice dams and cracked flashing show up. Practical takeaway: after a winter like that, check the attic for damp insulation and look along the eaves for lifted shingles or rusted drip edge.",
+   "src": "https://www.weather.gov/media/rev/Climate/MonthlyReports/2023/Jan23_NWS_RenoClimateReport.pdf",
+   "src_name": "NWS Reno, January 2023 Reno Climate Report"
+  }
+ ]
 }

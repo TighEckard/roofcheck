@@ -1,0 +1,34 @@
+{
+ "key": "Port Charlotte|FL",
+ "office": "Charlotte County Community Development, Building Construction Services",
+ "src": "https://www.charlottecountyfl.gov/departments/community-development/building-construction/permits/residential-permits/residential-roof.stml",
+ "src_name": "Charlotte County, Residential roof permit (replace, repair or re-cover)",
+ "facts": [
+  "Port Charlotte is unincorporated, so roof permits come from Charlotte County. The county's residential roof permit covers replacing, repairing or re-covering a roof on an existing home.",
+  "Roof repairs under 100 square feet (one square) that do not involve trusses or rafters do not need a permit.",
+  "Owner-builders may pull the permit but must not rent or sell the property within one year of completion. Certified or registered roofing contractors can apply; general contractors must subcontract the work to a roofing contractor.",
+  "A signed and recorded Notice of Commencement is required when the direct contract price is greater than $5,000, and must be submitted before the first inspection is scheduled. A completed Re-Roof Inspection Affidavit must be available at the job site.",
+  "For valuations of $50,000 or more, the building fee is 0.004 times the ICC valuation, plus a surcharge of 0.025 times the building fee. Required inspections depend on location and scope and are listed on the job card."
+ ],
+ "faq": "Yes. Charlotte County issues the permit for Port Charlotte homes and requires one to replace, repair or re-cover a roof, except small repairs under 100 square feet that do not touch trusses or rafters.",
+ "notes": [
+  {
+   "h": "Charley's eyewall went straight over Port Charlotte",
+   "p": "The National Weather Service office in Tampa Bay wrote in its preliminary survey that Hurricane Charley came ashore at Cayo Costa at 3:45 PM EDT as a Category 4 storm with winds around 140 mph, then carried its eyewall across Punta Gorda, Port Charlotte and Cleveland. In Port Charlotte the survey found significant structural damage across a large majority of the area, with numerous structures totally destroyed and many manufactured homes, RVs and mobile homes lost. Thousands of trees and power lines came down. The worst damage ran south of Toledo Blade Boulevard and reached northeast past Interstate 75. If your roof was put on during the rebuilding that followed, it may be nearing the end of its service life now. Get a written condition report before storm season instead of waiting for a leak.",
+   "src": "https://www.weather.gov/media/tbw/HurricaneCharley/text/charleylocalsummary2.pdf",
+   "src_name": "NWS Tampa Bay, Hurricane Charley preliminary local summary"
+  },
+  {
+   "h": "Ian made landfall just south of Punta Gorda",
+   "p": "At 4:35 PM EDT on September 28, 2022, the National Hurricane Center reported that the eye of Hurricane Ian had made landfall on the southwest Florida mainland just south of Punta Gorda near Pirate Harbor, with maximum sustained winds estimated at 145 mph and a minimum central pressure of 942 mb. A WeatherFlow station at Grove City, on the western side of Charlotte Harbor, recorded sustained winds of 85 mph and a gust of 128 mph. That put Port Charlotte, across the harbor, in the path of a second major hurricane within a generation. Shingle and tile roofs that came through Ian with only a few missing pieces can still have lifted seal strips, cracked tiles or loosened flashing that let water in during the next tropical rain. If you never had a full inspection after Ian, schedule one and keep the photos with your insurance records.",
+   "src": "https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09282035.shtml",
+   "src_name": "National Hurricane Center, Hurricane Ian tropical cyclone update, September 28, 2022"
+  },
+  {
+   "h": "Paperwork Charlotte County checks on a re-roof",
+   "p": "Charlotte County's roof permit asks for more than a signature. Each roofing product has to be listed by its Florida product approval number, found at floridabuilding.org, or its Miami-Dade Notice of Acceptance number, and the county wants the complete number including the digit after the decimal, such as 251.1, not a revision letter. A Re-Roof Inspection Affidavit must be filled out and kept at the job site; photos are not required with it. If the contract price is above $5,000, a recorded Notice of Commencement has to be filed before the first inspection can be scheduled. Homeowners acting as their own builder can pull the permit, but they agree not to rent or sell the home for one year after the work is finished. Before work starts, ask to see the product approval numbers on the application and confirm they match the materials delivered to your driveway.",
+   "src": "https://www.charlottecountyfl.gov/departments/community-development/building-construction/permits/residential-permits/residential-roof.stml",
+   "src_name": "Charlotte County, Residential roof permit"
+  }
+ ]
+}

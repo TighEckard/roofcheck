@@ -1,0 +1,28 @@
+{
+ "key": "Newport Beach|CA",
+ "office": "City of Newport Beach Building Division",
+ "src": "https://newportbeachca.gov/home/showpublisheddocument/14304/639038056444300000",
+ "src_name": "City of Newport Beach, Express Online Reroof Permit and Reroof Inspection Requirements (updated January 8, 2026)",
+ "facts": [
+  "Express reroof permits are available online through the City's Civic Portal for one- or two-family dwellings when the new roofing weighs 6 lbs per square foot or less; other projects must be submitted for review.",
+  "Roof coverings must be listed Class B or greater; in High or Very High fire hazard zones they must be listed Class A per ASTM E108 or UL 790.",
+  "Only one existing layer may be recovered.",
+  "Underlayment is 30 lb felt; in wildfire zones a 72-pound mineral-surfaced, non-perforated cap sheet complying with ASTM D3909 is required.",
+  "A tear-off/sheathing inspection is required with the sheathing exposed and all materials on site, and a final inspection once the work is complete and spark arresters are installed."
+ ],
+ "faq": "Yes. Newport Beach requires a reroof permit, offers an express online permit for one- and two-family homes with roofing of 6 lbs per square foot or less, and requires sheathing and final inspections.",
+ "notes": [
+  {
+   "h": "Canyon neighborhoods in the wildland-urban interface",
+   "p": "Newport Beach's wildland-urban interface follows its canyons and hillsides: Upper, Middle and Lower Buck Gully, Big Canyon, Morning Canyon, Newport Coast, and Pelican Crest I and II. The fire department says those areas are defined either as a Very High Fire Hazard Severity Zone or a Hazard Reduction Zone, and certain building code rules apply to new, rebuilt or significantly remodeled structures there. The city counts about 260 parcels designated as Hazard Reduction Zones, 82 properties in its weed abatement program, and 24 developments or communities required to keep fuel modification zones, which typically extend 170 feet from the rear property line. Hazard Reduction Zone inspections begin the first week of June. If your home backs onto one of these canyons, schedule roof work so it is finished well before inspection season, and have the crew clear leaves and debris from gutters and valleys at the same time, since that is where wind-blown embers tend to settle.",
+   "src": "https://newportbeachca.gov/government/departments/fire/fire-prevention-division/wildland-urban-interface",
+   "src_name": "Newport Beach Fire Department, Wildland-Urban Interface"
+  },
+  {
+   "h": "The 2025 fire hazard map update",
+   "p": "On March 24, 2025, the Office of the State Fire Marshal issued recommended Local Responsibility Area fire hazard severity zone maps for Newport Beach. The city's fire department opened the maps for public review, held a community presentation on May 19, 2025, and gathered comments through a survey that has since closed. Residents can check an interactive map to see how their own parcel is rated, and the Fire Prevention Division answers questions at 949-644-3106. The rating matters for a roof: the city's reroof handout calls for a Class A roof covering and a heavier cap-sheet underlayment in High and Very High zones, rather than the Class B covering and 30 lb felt allowed elsewhere. Before you sign a roofing contract in Newport Beach, look up your parcel on the current map yourself instead of relying on an old disclosure or a bidder's assumption, so the quote is written to the right standard from the start.",
+   "src": "https://newportbeachca.gov/government/departments/fire/fire-prevention-division/new-lra-fhsz-maps-for-public-comments",
+   "src_name": "Newport Beach Fire Department, New LRA FHSZ Maps for Public Comment"
+  }
+ ]
+}
