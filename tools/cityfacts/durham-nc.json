@@ -1,0 +1,26 @@
+{
+ "key": "Durham|NC",
+ "office": "City-County Building & Safety",
+ "src": "https://durhamnc.gov/293/Building-Permits",
+ "src_name": "City of Durham, City-County Building & Safety: Building Permits",
+ "facts": [
+  "The department's permit page does not list roofing as its own permit type.",
+  "It says a building permit is required for any project that includes load-bearing work or any project exceeding $40,000 in market value.",
+  "The department is at 101 City Hall Plaza, Durham, and can be reached at 919-560-1200."
+ ],
+ "faq": "It depends on the job: Durham City-County Building & Safety requires a building permit for any project that involves load-bearing work or exceeds $40,000 in market value, so call 919-560-1200 to confirm for your reroof.",
+ "notes": [
+  {
+   "h": "Hurricane Fran's run through the Triangle",
+   "p": "Hurricane Fran came ashore near Cape Fear just after 8 p.m. on Thursday, September 5, 1996, with estimated top winds of 115 mph, and its eye tracked just west of Interstate 40 from Wilmington toward Raleigh, according to the North Carolina State Climate Office. The Raleigh-Durham airport recorded 8.80 inches of rain. Across the state, about 1.7 million customers lost power, some for two to three weeks, and 24 people died, half of them from falling trees. Damage in Raleigh and Wake County alone came to almost $900 million, and the office compared the downed trees and wind-damaged buildings in the Triangle to scenes from Hurricane Hugo. Durham's older neighborhoods are thick with tall hardwoods and pines, which is exactly the setup that turned Fran into a roof disaster inland. Keeping limbs trimmed back from the roofline and making sure shingles are rated and fastened for high winds are practical steps before hurricane season.",
+   "src": "https://climate.ncsu.edu/blog/2016/09/then-and-now-fran-a-standard-bearer-for-hurricane-destruction",
+   "src_name": "North Carolina State Climate Office, Then and Now: Fran a Standard-Bearer for Hurricane Destruction"
+  },
+  {
+   "h": "Durham's Minor Repair Program for older homeowners",
+   "p": "The City of Durham funds a Minor Repair Program, run with Habitat for Humanity of Durham, to fix conditions that pose an immediate threat to life, safety or accessibility. Roofing is on the list of eligible work, along with gutters and downspouts, framing and exterior trim, plumbing, electrical, heating and cooling, porches and ramps. The home must be inside both city and Durham County limits, and manufactured homes are not eligible. The owner must be 62 or older, or disabled and receiving SSI or SSDI, and must have lived in the house as a primary residence for at least a year without owning any other residential property. Combined household income must fall below 50 percent of the HUD area median, which for fiscal 2026 means $44,500 for one person or $63,550 for a household of four. Applications come from Habitat for Humanity of Durham at 1823 Chapel Hill Road, phone 919-682-0516.",
+   "src": "https://www.durhamnc.gov/489/Homeowner-Repair-Rehabilitation",
+   "src_name": "City of Durham, Repair & Rehabilitation Program"
+  }
+ ]
+}

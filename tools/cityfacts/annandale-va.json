@@ -1,0 +1,28 @@
+{
+ "key": "Annandale|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
+ "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "facts": [
+  "Annandale is unincorporated, so roof permits come from Fairfax County, which lists re-roof and roof repair work among the projects that need a Residential Miscellaneous (MISCR) permit.",
+  "The permit is requested online through the county's PLUS system under the Building tab, and reviewers check the work against the building code and county ordinances.",
+  "Property owners may pull the permit in their own name, though the county strongly recommends that a properly licensed contractor obtain it.",
+  "The county must be notified when the work reaches each stage that requires an inspection, and fees follow the county's published fee schedule.",
+  "Questions go to Land Development Services at 703-222-0801 (TTY 711)."
+ ],
+ "faq": "Yes: Fairfax County, which handles permits for unincorporated Annandale, requires a Residential Miscellaneous permit for re-roof and roof repair work.",
+ "notes": [
+  {
+   "h": "The June 2012 derecho and Northern Virginia roofs",
+   "p": "On the night of June 29, 2012, a derecho, a long-lived line of violent thunderstorms, raced across the Washington suburbs at about 10:38 PM. The National Weather Service office for Baltimore and Washington measured a 71 mph gust at Dulles at 10:23 PM and a 70 mph gust at Reagan National at 10:48 PM, two airports that bracket Annandale. The office logged more than 300 separate damage reports and issued 15 severe thunderstorm warnings that night. Early media estimates put 3.5 to 4 million customers without power across the region, about 1.2 million of them in the D.C. area, and the storm briefly knocked out a Northern Virginia 911 service. Most of the harm came from straight-line wind and falling trees rather than tornadoes; only two were confirmed. For Annandale, with its mature tree canopy over older homes, the takeaway is to keep large limbs trimmed back from the roof and to make sure shingles are sealed and nailed to resist wind lifting at the edges.",
+   "src": "https://www.weather.gov/lwx/20120629svrwx",
+   "src_name": "National Weather Service Baltimore/Washington, June 29, 2012 Derecho"
+  },
+  {
+   "h": "County help with small repairs, and what it leaves out",
+   "p": "Fairfax County Housing and Community Development runs the Home Repair for the Elderly Program, which sends a county crew to fix small problems for free in homes owned and lived in by people 62 or older, people with a disability, or households that include someone with a disability. Income limits apply, starting at $66,750 for one person and $95,300 for a household of four, and monthly housing costs must exceed 25 percent of income for most applicants. The program covers up to a week of labor and up to $1,000 in materials. Roof-related help is limited: the crew can repair gutters and downspouts on one-story homes, but it does not clean or replace them. Roof replacement is not on the list, and the program excludes emergency repairs, anything that needs more than a six-foot ladder, and any job that needs a building permit or a licensed trade. That makes it useful for keeping water flowing off a low roof, but not for a full reroof.",
+   "src": "https://www.fairfaxcounty.gov/housing/home-repair-elderly-program",
+   "src_name": "Fairfax County Housing and Community Development, Home Repair for the Elderly Program"
+  }
+ ]
+}

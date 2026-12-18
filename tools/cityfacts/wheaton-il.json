@@ -1,0 +1,35 @@
+{
+ "key": "Wheaton|IL",
+ "office": "City of Wheaton Building & Code Enforcement Department",
+ "src": "https://wheaton.il.us/972/Roofing---Residential",
+ "src_name": "City of Wheaton, Roofing - Residential",
+ "facts": [
+  "The city's residential roofing page sets out permit requirements for reroofing, with applications filed through the city's online Mainstar portal.",
+  "Work is reviewed under the 2024 International Residential Code, the Illinois Energy Conservation Code and the Illinois State Roofing Law, and an energy code form verifying insulation must be submitted.",
+  "Contractors need at least a Limited State of Illinois Roofing License for homes of eight units or fewer; owners may roof their own home without registering.",
+  "The page states that no inspections are required for re-roofing.",
+  "If materials or equipment will be staged in the city right-of-way, a separate Street Occupancy Permit is required.",
+  "Questions go to the Building & Code Enforcement Department at 630-260-2050, 303 W. Wesley Street."
+ ],
+ "faq": "Yes: the City of Wheaton requires a permit for residential reroofing, applied for online through its Building & Code Enforcement Department.",
+ "notes": [
+  {
+   "h": "The July 14, 2023 tornado that crossed Wheaton",
+   "p": "On the evening of July 14, 2023, the National Weather Service in Chicago confirmed an EF-0 tornado that started near Fermilab west of Warrenville just before 9 p.m., tracked into Wheaton and lifted in Glen Ellyn near the College of DuPage. The survey put peak winds at about 75 mph, with a path 8.8 miles long and up to 400 yards wide. Most of the damage was downed trees and large branches, and DuPage Airport measured a 53 mph gust a few minutes later. A weak tornado like this rarely tears off a whole roof, but falling limbs can puncture decking, and strong gusts can lift and crease shingle tabs so they no longer seal. After a storm like this one, walk the yard for shingle pieces, look for creased or missing tabs from the ground, and have any spot where a branch landed checked for cracked decking before it starts to leak.",
+   "src": "https://weather.gov/lot/2023_07_14_SevereWeather",
+   "src_name": "National Weather Service Chicago, July 14, 2023 Severe Weather"
+  },
+  {
+   "h": "Roof rules in the Northside Residential Overlay District",
+   "p": "Wheaton's older north side has its own design guidelines as part of the city zoning ordinance. The Northside Residential Overlay District runs roughly from Prairie Avenue south to Wesley Street and from Ellis Avenue east to Irving Avenue, and its houses span the 1830s to the 1970s: Greek Revival, Italianate, Queen Anne, American Foursquare, Tudor Revival, Colonial and Dutch Colonial Revival, bungalows and ranches. The guidelines note that gable and hipped roofs covered in asphalt shingles are the most common, with some gambrel and mansard roofs. They ask owners not to change a roof's profile during additions or remodeling unless it moves the house back toward a more historic form, and to keep new roof shapes and pitches in line with neighboring homes. Dormers should stay below the ridge and back from the roof edge, skylights should sit flat and low, and solar panels should not be visible from the street.",
+   "src": "https://www.wheaton.il.us/DocumentCenter/View/319/Northside-Residential-Overlay-District-Design-Guidelines-PDF",
+   "src_name": "City of Wheaton, Northside Residential Overlay District Design Guidelines"
+  },
+  {
+   "h": "Replacing a roof that has solar panels",
+   "p": "Wheaton has a specific process for reroofing a house with a solar array. The permit application must name both a solar installation company holding an active electrical license and an Illinois state licensed roofer, and it must include the manufacturer's removal and reinstallation instructions plus the installer's written certification with a diagram of the current panel layout. The solar contractor disconnects the system, removes and stores the panels, and later reinstalls them in the same layout that was originally approved. The roofer handles only the roofing under the city's adopted codes, which include the 2024 International Residential Code and the 2023 National Electrical Code. If the old layout no longer meets current code, the owner must ask in writing to put it back as it was, and the Building Official has to approve that first. After reinstallation the installer submits a new certification, and the city performs a final electrical inspection.",
+   "src": "https://wheaton.il.us/1367/Roof-Replacement-with-Solar-Panels",
+   "src_name": "City of Wheaton, Roof Replacement with Solar Panels"
+  }
+ ]
+}
