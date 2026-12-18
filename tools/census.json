@@ -2685,16 +2685,17 @@
 "yb": 1996
 },
 "branford|CT": {
-"geo": "0907345",
-"hu": 3358,
-"own": 41,
-"place": "Branford Center CDP",
-"pre1940": 20,
-"pre1980": 67,
-"pre2000": 90,
-"since2010": 4,
-"val": 330600,
-"yb": 1967
+"geo": "0917007310",
+"hu": 14254,
+"kind": "county subdivision",
+"own": 69,
+"place": "Branford town",
+"pre1940": 19,
+"pre1980": 62,
+"pre2000": 92,
+"since2010": 3,
+"val": 401200,
+"yb": 1972
 },
 "brawley|CA": {
 "geo": "0608058",
@@ -2793,16 +2794,17 @@
 "yb": 1956
 },
 "bridgewater|NJ": {
-"geo": "3407728",
-"hu": 2004,
-"own": 89,
-"place": "Bridgewater Center CDP",
-"pre1940": 2,
-"pre1980": 72,
-"pre2000": 93,
-"since2010": 1,
-"val": 703700,
-"yb": 1968
+"geo": "3403507720",
+"hu": 16975,
+"kind": "county subdivision",
+"own": 85,
+"place": "Bridgewater township",
+"pre1940": 5,
+"pre1980": 48,
+"pre2000": 92,
+"since2010": 3,
+"val": 605500,
+"yb": 1981
 },
 "brighton|CO": {
 "geo": "0808675",
@@ -4262,16 +4264,17 @@
 "yb": 1941
 },
 "cherry-hill|NJ": {
-"geo": "3412385",
-"hu": 5810,
-"own": 71,
-"place": "Cherry Hill Mall CDP",
-"pre1940": 6,
-"pre1980": 82,
-"pre2000": 94,
-"since2010": 3,
-"val": 341200,
-"yb": 1966
+"geo": "3400712280",
+"hu": 30775,
+"kind": "county subdivision",
+"own": 76,
+"place": "Cherry Hill township",
+"pre1940": 4,
+"pre1980": 73,
+"pre2000": 90,
+"since2010": 6,
+"val": 386300,
+"yb": 1968
 },
 "chesapeake|VA": {
 "geo": "5116000",
@@ -4286,16 +4289,17 @@
 "yb": 1989
 },
 "cheshire|CT": {
-"geo": "0914200",
-"hu": 2715,
-"own": 72,
-"place": "Cheshire Village CDP",
-"pre1940": 19,
-"pre1980": 76,
-"pre2000": 93,
-"since2010": 3,
-"val": 424100,
-"yb": 1962
+"geo": "0914014160",
+"hu": 10813,
+"kind": "county subdivision",
+"own": 87,
+"place": "Cheshire town",
+"pre1940": 9,
+"pre1980": 59,
+"pre2000": 88,
+"since2010": 4,
+"val": 440000,
+"yb": 1974
 },
 "chesterfield|MO": {
 "geo": "2913600",
@@ -5645,16 +5649,17 @@
 "yb": 1943
 },
 "cumberland|RI": {
-"geo": "4420260",
-"hu": 3445,
-"own": 83,
-"place": "Cumberland Hill CDP",
-"pre1940": 4,
-"pre1980": 52,
-"pre2000": 87,
-"since2010": 6,
-"val": 394300,
-"yb": 1979
+"geo": "4400720080",
+"hu": 14918,
+"kind": "county subdivision",
+"own": 76,
+"place": "Cumberland town",
+"pre1940": 14,
+"pre1980": 59,
+"pre2000": 85,
+"since2010": 7,
+"val": 431000,
+"yb": 1972
 },
 "cupertino|CA": {
 "geo": "0617610",
@@ -5849,16 +5854,17 @@
 "yb": 1995
 },
 "darien|CT": {
-"geo": "0918936",
-"hu": 654,
-"own": 69,
-"place": "Darien Downtown CDP",
-"pre1940": 39,
-"pre1980": 48,
-"pre2000": 73,
-"since2010": 16,
-"val": 915400,
-"yb": 1981
+"geo": "0919018850",
+"hu": 7675,
+"kind": "county subdivision",
+"own": 82,
+"place": "Darien town",
+"pre1940": 27,
+"pre1980": 70,
+"pre2000": 78,
+"since2010": 11,
+"val": 1822400,
+"yb": 1956
 },
 "darien|IL": {
 "geo": "1718628",
@@ -9133,16 +9139,17 @@
 "yb": 1986
 },
 "glastonbury|CT": {
-"geo": "0931270",
-"hu": 3794,
-"own": 69,
-"place": "Glastonbury Center CDP",
-"pre1940": 11,
-"pre1980": 64,
-"pre2000": 88,
-"since2010": 12,
-"val": 373300,
-"yb": 1970
+"geo": "0911031240",
+"hu": 14606,
+"kind": "county subdivision",
+"own": 83,
+"place": "Glastonbury town",
+"pre1940": 8,
+"pre1980": 57,
+"pre2000": 87,
+"since2010": 7,
+"val": 445200,
+"yb": 1976
 },
 "glen-burnie|MD": {
 "geo": "2432650",
@@ -9759,16 +9766,17 @@
 "yb": 1995
 },
 "guilford|CT": {
-"geo": "0935020",
-"hu": 1345,
-"own": 58,
-"place": "Guilford Center CDP",
-"pre1940": 32,
-"pre1980": 71,
-"pre2000": 89,
-"since2010": 10,
-"val": 582400,
-"yb": 1963
+"geo": "0917034950",
+"hu": 9839,
+"kind": "county subdivision",
+"own": 84,
+"place": "Guilford town",
+"pre1940": 12,
+"pre1980": 60,
+"pre2000": 90,
+"since2010": 4,
+"val": 515800,
+"yb": 1974
 },
 "gulfport|MS": {
 "geo": "2829700",
@@ -14100,16 +14108,17 @@
 "yb": 2001
 },
 "madison|CT": {
-"geo": "0944630",
-"hu": 1195,
-"own": 61,
-"place": "Madison Center CDP",
-"pre1940": 34,
-"pre1980": 61,
-"pre2000": 84,
-"since2010": 1,
-"val": 841800,
-"yb": 1967
+"geo": "0917044560",
+"hu": 7949,
+"kind": "county subdivision",
+"own": 90,
+"place": "Madison town",
+"pre1940": 12,
+"pre1980": 57,
+"pre2000": 87,
+"since2010": 3,
+"val": 583900,
+"yb": 1976
 },
 "madison|MS": {
 "geo": "2844520",
@@ -14294,16 +14303,17 @@
 "yb": 1982
 },
 "mansfield|MA": {
-"geo": "2538230",
-"hu": 3341,
-"own": 63,
-"place": "Mansfield Center CDP",
-"pre1940": 33,
-"pre1980": 64,
-"pre2000": 82,
-"since2010": 7,
-"val": 480000,
-"yb": 1965
+"geo": "2500538225",
+"hu": 9315,
+"kind": "county subdivision",
+"own": 73,
+"place": "Mansfield town",
+"pre1940": 16,
+"pre1980": 49,
+"pre2000": 85,
+"since2010": 5,
+"val": 603500,
+"yb": 1980
 },
 "mansfield|OH": {
 "geo": "3947138",
@@ -14945,16 +14955,16 @@
 "yb": 1969
 },
 "melbourne|FL": {
-"geo": "1244075",
-"hu": 383,
-"own": 89,
-"place": "Melbourne Village town",
-"pre1940": 0,
-"pre1980": 79,
-"pre2000": 91,
-"since2010": 3,
-"val": 385000,
-"yb": 1963
+"geo": "1243975",
+"hu": 41217,
+"own": 60,
+"place": "Melbourne city",
+"pre1940": 1,
+"pre1980": 39,
+"pre2000": 77,
+"since2010": 9,
+"val": 306400,
+"yb": 1985
 },
 "melrose-park|IL": {
 "geo": "1748242",
@@ -15137,15 +15147,16 @@
 "yb": 1979
 },
 "merrimack|NH": {
-"geo": "3321780",
-"hu": 2784,
-"own": 70,
-"place": "East Merrimack CDP",
-"pre1940": 5,
-"pre1980": 30,
-"pre2000": 83,
-"since2010": 6,
-"val": 291500,
+"geo": "3301147540",
+"hu": 11145,
+"kind": "county subdivision",
+"own": 89,
+"place": "Merrimack town",
+"pre1940": 4,
+"pre1980": 33,
+"pre2000": 84,
+"since2010": 8,
+"val": 458600,
 "yb": 1985
 },
 "merritt-island|FL": {
@@ -15293,16 +15304,17 @@
 "yb": 1982
 },
 "middleborough|MA": {
-"geo": "2540885",
-"hu": 3557,
-"own": 53,
-"place": "Middleborough Center CDP",
-"pre1940": 35,
-"pre1980": 70,
-"pre2000": 81,
-"since2010": 14,
-"val": 424900,
-"yb": 1955
+"geo": "2502340850",
+"hu": 10233,
+"kind": "county subdivision",
+"own": 77,
+"place": "Middleborough town",
+"pre1940": 22,
+"pre1980": 51,
+"pre2000": 74,
+"since2010": 12,
+"val": 468700,
+"yb": 1979
 },
 "middletown|CT": {
 "geo": "0947290",
@@ -17473,16 +17485,17 @@
 "yb": 1975
 },
 "norton|MA": {
-"geo": "2550005",
-"hu": 364,
-"own": 88,
-"place": "Norton Center CDP",
-"pre1940": 22,
-"pre1980": 52,
-"pre2000": 99,
-"since2010": 0,
-"val": 543500,
-"yb": 1977
+"geo": "2500549970",
+"hu": 6791,
+"kind": "county subdivision",
+"own": 84,
+"place": "Norton town",
+"pre1940": 11,
+"pre1980": 46,
+"pre2000": 81,
+"since2010": 8,
+"val": 501400,
+"yb": 1982
 },
 "norwalk|CA": {
 "geo": "0652526",
@@ -18012,18 +18025,6 @@
 "since2010": 6,
 "val": 945800,
 "yb": 1973
-},
-"orange|NJ": {
-"geo": "3419390",
-"hu": 29921,
-"own": 31,
-"place": "East Orange city",
-"pre1940": 32,
-"pre1980": 76,
-"pre2000": 90,
-"since2010": 4,
-"val": 365900,
-"yb": 1956
 },
 "orange|TX": {
 "geo": "4854132",
@@ -23888,16 +23889,17 @@
 "yb": 1979
 },
 "stratford|CT": {
-"geo": "0974303",
-"hu": 756,
-"own": 70,
-"place": "Stratford Downtown CDP",
-"pre1940": 25,
-"pre1980": 73,
-"pre2000": 93,
-"since2010": 4,
-"val": 317500,
-"yb": 1964
+"geo": "0912074190",
+"hu": 21663,
+"kind": "county subdivision",
+"own": 82,
+"place": "Stratford town",
+"pre1940": 20,
+"pre1980": 84,
+"pre2000": 96,
+"since2010": 3,
+"val": 372200,
+"yb": 1958
 },
 "streamwood|IL": {
 "geo": "1773157",
@@ -24791,15 +24793,16 @@
 "yb": 1972
 },
 "trumbull|CT": {
-"geo": "0977278",
-"hu": 3815,
-"own": 79,
-"place": "Trumbull Center CDP",
-"pre1940": 8,
-"pre1980": 65,
-"pre2000": 88,
-"since2010": 7,
-"val": 486000,
+"geo": "0912077200",
+"hu": 12800,
+"kind": "county subdivision",
+"own": 90,
+"place": "Trumbull town",
+"pre1940": 10,
+"pre1980": 73,
+"pre2000": 91,
+"since2010": 3,
+"val": 547300,
 "yb": 1965
 },
 "trussville|AL": {
@@ -26610,16 +26613,17 @@
 "yb": 1995
 },
 "westport|CT": {
-"geo": "0983586",
-"hu": 1260,
-"own": 83,
-"place": "Westport Village CDP",
-"pre1940": 29,
-"pre1980": 56,
-"pre2000": 86,
-"since2010": 8,
-"val": 1631500,
-"yb": 1964
+"geo": "0919083500",
+"hu": 10363,
+"kind": "county subdivision",
+"own": 89,
+"place": "Westport town",
+"pre1940": 19,
+"pre1980": 62,
+"pre2000": 77,
+"since2010": 13,
+"val": 1405200,
+"yb": 1967
 },
 "wethersfield|CT": {
 "geo": "0984970",
@@ -26972,16 +26976,17 @@
 "yb": 1968
 },
 "windham|CT": {
-"geo": "0971250",
-"hu": 523,
-"own": 80,
-"place": "South Windham CDP",
-"pre1940": 40,
-"pre1980": 87,
-"pre2000": 96,
-"since2010": 0,
-"val": 214100,
-"yb": 1945
+"geo": "0918086790",
+"hu": 9822,
+"kind": "county subdivision",
+"own": 47,
+"place": "Windham town",
+"pre1940": 36,
+"pre1980": 81,
+"pre2000": 93,
+"since2010": 2,
+"val": 209800,
+"yb": 1956
 },
 "windsor|CA": {
 "geo": "0685922",
@@ -27008,16 +27013,17 @@
 "yb": 2009
 },
 "windsor|CT": {
-"geo": "0987140",
-"hu": 5412,
-"own": 77,
-"place": "Windsor Locks CDP",
-"pre1940": 14,
-"pre1980": 73,
+"geo": "0911087000",
+"hu": 12071,
+"kind": "county subdivision",
+"own": 82,
+"place": "Windsor town",
+"pre1940": 17,
+"pre1980": 67,
 "pre2000": 89,
-"since2010": 4,
-"val": 258800,
-"yb": 1961
+"since2010": 5,
+"val": 305200,
+"yb": 1970
 },
 "winona|MN": {
 "geo": "2771032",
@@ -27320,16 +27326,17 @@
 "yb": 1972
 },
 "yarmouth|MA": {
-"geo": "2582595",
-"hu": 3404,
-"own": 92,
-"place": "Yarmouth Port CDP",
-"pre1940": 5,
-"pre1980": 51,
-"pre2000": 90,
+"geo": "2500182525",
+"hu": 17542,
+"kind": "county subdivision",
+"own": 82,
+"place": "Yarmouth town",
+"pre1940": 7,
+"pre1980": 68,
+"pre2000": 93,
 "since2010": 3,
-"val": 604900,
-"yb": 1980
+"val": 551800,
+"yb": 1974
 },
 "yonkers|NY": {
 "geo": "3684000",
