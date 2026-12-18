@@ -1,0 +1,32 @@
+{
+ "key": "Lowell|MA",
+ "office": "City of Lowell Division of Development Services",
+ "src": "https://lowellma.gov/813/Building-Permit",
+ "src_name": "City of Lowell, Apply for a Building Permit",
+ "facts": [
+  "Roofing is listed among the types of work that need a building permit in Lowell, and permits are also required to repair or alter structures generally.",
+  "Online permitting is currently unavailable; applications can be downloaded or picked up, and completed original applications must be submitted in person or by mail.",
+  "Development Services is at 375 Merrimack Street, 2nd Floor, Lowell, MA 01852; building permit questions go to 978-674-4144."
+ ],
+ "faq": "Yes. Lowell lists roofing among the work that requires a building permit, and the application must be submitted in person or by mail to Development Services at City Hall.",
+ "notes": [
+  {
+   "h": "The January 25-27, 2026 snowstorm",
+   "p": "The storm that buried eastern Massachusetts from Sunday January 25 into Tuesday January 27, 2026 left about a foot and a half of snow in Lowell. A cooperative weather observer in Lowell reported 18 inches on the morning of January 27, and a volunteer station just east-northeast of the city measured 17 inches. Statewide, the heaviest reported total was 27 inches near Gloucester, according to National Weather Service figures. Snow loads this heavy can stress aging rafters on older Lowell houses and push meltwater under shingles when ice dams form at the eaves. After a storm of this size, Lowell homeowners should look for water stains on top-floor ceilings and icicles along gutters, and should use a roof rake from the ground instead of climbing onto a snow-covered roof.",
+   "src": "https://www.boston.com/weather/snow/2026/01/27/massachusetts-town-snow-totals/",
+   "src_name": "Boston.com, Massachusetts town-by-town snow totals, January 27, 2026"
+  },
+  {
+   "h": "Lowell's deferred loan for home repairs",
+   "p": "Lowell's Department of Planning and Development runs an Owner-Occupied Housing Rehabilitation Program that lends money to fix substandard conditions that threaten health or safety. The loan carries 0 percent interest and needs no monthly payments; it comes due when the property is sold, refinanced, transferred or rented, or if program rules are broken. To qualify, the owner must live in the home, be on the title, have owned it for at least three years, and meet the city's income limits. Eligible work includes correcting unsafe or unsanitary conditions, some general improvements such as energy efficiency, and accessibility changes. The house must be able to meet state and federal lead paint rules. Projects are handled first come, first served, though emergency repairs can get priority, and there is no application fee. Lowell owners with a failing roof can ask the program manager whether their repair qualifies.",
+   "src": "https://lowellma.gov/576/Home-Rehabilitation-Program",
+   "src_name": "City of Lowell, Home Rehabilitation Program"
+  },
+  {
+   "h": "Lowell Historic Board review districts",
+   "p": "Before changing the outside of an older Lowell home, check whether it sits in one of the city's 11 review districts. The Lowell Historic Board has design review, permitting and enforcement power in the Downtown Lowell Historic District, created in 1983, and in ten neighborhood districts: the Acre, created in 1999, plus Andover Street, Belvidere Hill, Livingston-Harvard, Rogers Fort Hill Park, South Common, Tyler Park, Wannalancit Street, Washington Square and Wilder Street, most added in 2005. The neighborhood districts were drawn inside existing National Register districts. In those neighborhood districts the Board reviews demolition, including partial demolition such as removing architectural details or porches, and new construction, with the Board Administrator deciding whether a project needs review. Major projects average about 30 days to approve, and unapproved work can bring a stop-work order and fines of up to $100 a day. The Historic Board is at 375 Merrimack Street, Room 51, phone 978-674-1443.",
+   "src": "https://lowellma.gov/606/Review-Districts",
+   "src_name": "City of Lowell, Historic Board Review Districts"
+  }
+ ]
+}

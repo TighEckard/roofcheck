@@ -1,0 +1,30 @@
+{
+ "key": "Des Plaines|IL",
+ "office": "City of Des Plaines Community & Economic Development, Building Department",
+ "src": "https://www.desplainesil.gov/files/assets/city/v/1/ced/licenses-and-permits/roof-guide.pdf",
+ "src_name": "City of Des Plaines, Roofing Repairs and Replacement permit guide",
+ "facts": [
+  "Roof repairs covering less than 25% of the roof within 12 months do not need a permit; any work of 25% or more requires one.",
+  "The residential roofing permit fee is $50; the guide points to the Plan Review and Permit Fees section of the city's building permits page for current amounts.",
+  "Existing roofing must be torn off if there are already two or more layers, if it is water-soaked or too deteriorated to serve as a base, or if it is wood shake, slate, clay, cement or asbestos-cement tile.",
+  "Self-adhering ice and water shield is required at all gutter edges, extending at least 24 inches above the heated space, and in all valleys; #15 felt is required on all roofs, doubled below a 4:12 pitch, and tab shingles are not allowed below 2:12.",
+  "Attic ventilation must be 1 square foot per 150 square feet of attic with attic vents only, or 1 per 300 with roof and soffit vents.",
+  "Homeowners may pull the permit and do the work themselves, but if a contractor is hired, the Illinois licensed roofing contractor must be listed on the application before the permit is issued.",
+  "Apply in person with ID at City Hall, 1420 Miner Street, 3rd Floor, or email the signed application to permits@desplaines.org with the address and ROOF PERMIT in the subject; call 847-391-5382 for the final inspection, and the city advises getting an approved final before making the last payment to a contractor."
+ ],
+ "faq": "Yes, if the work covers 25% or more of the roof within 12 months; Des Plaines charges a $50 residential roofing permit fee and requires a final inspection, while smaller repairs under 25% do not need a permit.",
+ "notes": [
+  {
+   "h": "The July 12, 2023 tornadoes around O'Hare",
+   "p": "Des Plaines sits right next to O'Hare International Airport, and that put it near the action on July 12, 2023, when the National Weather Service in Chicago confirmed 13 tornadoes across its area between roughly 5 and 7 PM. Two of them were tied to the airport. One EF-0 with estimated peak winds of 85 mph ran about 3.5 miles from near Itasca and lifted over O'Hare, damaging warehouse roofs and tree limbs. A second EF-0, also with 85 mph peak winds, formed near O'Hare and tracked about 3.5 miles into Park Ridge with a path up to 300 yards wide, damaging several structures and many trees. The NWS storm page includes a damage survey photo captioned as tornado damage in Des Plaines. Even weak tornadoes like these can peel shingles, tear off flashing and drop large limbs, so Des Plaines homeowners should check the roof and gutters closely after any warned storm.",
+   "src": "https://www.weather.gov/lot/2023_07_12_Tornadoes",
+   "src_name": "National Weather Service Chicago, July 12, 2023 Tornadoes"
+  },
+  {
+   "h": "City-funded home repair loans and grants in Des Plaines",
+   "p": "The City of Des Plaines uses federal Community Development Block Grant money for three homeowner repair programs. The main Home Repair Program, run for the city by North West Housing Partnership, covers code violations and large repairs, and roofing is specifically listed along with electrical, plumbing, heating, doors and windows. It offers a 0% interest forgivable loan of up to $24,000 with no monthly payments; it is forgiven after ten years if the owner still owns the house, and a ten-year lien is placed on the property. It is open to low- and moderate-income owners of single-family homes in Des Plaines. A separate Minor Repair and Home Accessibility program offers up to $8,000 as a three-year forgivable loan, aimed at elderly and disabled residents. For emergencies that threaten health and safety, such as damage after a natural disaster or fire, the Priority Life Savings program offers grants of up to $5,000 that do not need to be repaid, with emergencies verified by city inspectors.",
+   "src": "https://www.desplainesil.gov/Departments/Community-and-Economic-Development/Housing-and-Homeowner-Support/Community-Development-Block-Grants-CDBG",
+   "src_name": "City of Des Plaines, Community Development Block Grants (CDBG)"
+  }
+ ]
+}

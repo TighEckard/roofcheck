@@ -1,0 +1,30 @@
+{
+ "key": "La Crosse|WI",
+ "office": "City of La Crosse Building and Inspections (Department of Planning and Development)",
+ "src": "https://www.cityoflacrosse.org/files/assets/city/v/2/building-amp-inspections/documents/construction-permits/re-roof-permit-packet.pdf",
+ "src_name": "City of La Crosse, Re-Roof Permit Packet",
+ "facts": [
+  "La Crosse requires a building permit for re-roofing.",
+  "The application asks for the roofing material, the underlayment type, whether the old roofing will be removed or covered over, the number of existing layers, the roof slope and the flashing type, plus a manufacturer's specification sheet if required.",
+  "Two inspections are required: one after underlayment and flashing are installed but before the roofing goes on, and a final inspection when the project is complete. Missing either one is listed as a common error.",
+  "Owners who do not hire a bonded and insured contractor must submit a signed Cautionary Statement.",
+  "Permits are reviewed first come, first served and inspectors are allowed 10 business days, with expedited review available for an extra cost. Fees are set in Appendix C of the city's Code of Ordinances.",
+  "A dumpster on your own property is generally allowed; one placed in the street or public right-of-way needs a Dumpster Permit from the Engineering Department.",
+  "Applications can be emailed to inspection@cityoflacrosse.org; Building and Inspections can be reached at 608-789-7530."
+ ],
+ "faq": "Yes. La Crosse requires a building permit for re-roofing, with an inspection after the underlayment and flashing go on and a final inspection when the job is done.",
+ "notes": [
+  {
+   "h": "The May 22, 2011 tornado in La Crosse",
+   "p": "On the afternoon of May 22, 2011, an EF2 tornado crossed from Houston County, Minnesota, into the city of La Crosse near Target Lake at about 3:20 p.m. It was the first tornado to hit La Crosse since 1966. According to the National Weather Service office in La Crosse, the total path ran about 13.8 miles, and the damage track was about 125 yards wide inside the city. Trees were snapped on Green Island and the Green Island ice arena was damaged. About 200 homes and businesses were damaged, 9 homes were destroyed and 6 more buildings were condemned. A small apartment complex lost its roof. Damage in the city came to just over $15 million, and about 6,300 customers lost power. Nobody was killed or injured. The same NWS history lists earlier La Crosse tornadoes, including one on July 24, 1875 that damaged many home roofs, an F2 in southeast La Crosse on May 14, 1961, and an F1 at the airport on July 10, 1966.",
+   "src": "https://www.weather.gov/arx/lacrosse",
+   "src_name": "National Weather Service La Crosse, Tornadoes in La Crosse"
+  },
+  {
+   "h": "La Crosse's housing rehabilitation loans cover roofing",
+   "p": "The City of La Crosse runs a Housing Rehabilitation Program that lists roofing among the repairs it pays for, along with siding, windows, foundations and mechanical systems. It is open to La Crosse residents who own their homes, have equity, are current on mortgage and property taxes, and fall under income and asset limits. The 2023 limits on the city's page run from $52,300 for a one-person household to $74,700 for four people and $98,650 for eight. Households in a Neighborhood Revitalization Strategy Area can qualify with higher incomes. The program offers up to $45,000 as a deferred loan at 1 percent simple interest, with nothing due until the home is sold, transferred or no longer the owner's main residence. Owners pick their own contractors, who must be insured, and work has to bring the house up to code and HUD housing quality standards. The page also points to Couleecap weatherization and Habitat for Humanity repair programs. Contact the city at (608) 789-7512 or housingrepair@cityoflacrosse.org.",
+   "src": "https://cityoflacrosse.org/your-government/departments/community-development-and-housing/housing-rehabilitation",
+   "src_name": "City of La Crosse, Housing Rehabilitation"
+  }
+ ]
+}

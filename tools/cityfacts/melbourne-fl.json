@@ -1,0 +1,28 @@
+{
+ "key": "Melbourne|FL",
+ "office": "City of Melbourne Building Section (Code Compliance Division)",
+ "src": "https://www.melbourneflorida.org/Government/Departments/Code-Compliance-Division/Building-Section/Frequently-Asked-Questions",
+ "src_name": "City of Melbourne, Building Section Frequently Asked Questions",
+ "facts": [
+  "Melbourne's Building Section lists re-roofing and roofing among the types of work that require a building permit, and inspections are performed on all permits issued.",
+  "Owners may pull their own permit as owner-builders if the owner is an individual and the property will not be offered for sale or lease for one year.",
+  "State-certified contractors must provide a copy of their state certification and proof of workers' compensation or an exemption affidavit; state-registered contractors also need a Brevard County competency card.",
+  "Starting work without a permit can bring a penalty of 100% of the usual permit fee, and fees are set under Section 109 of the Florida Building Code; the city enforces the Florida Building Code, Eighth Edition (2023).",
+  "Residential permits typically take 5 to 7 working days for approval or a response; permit questions go to the Building Department at 321-608-7915, and City Hall is at 900 East Strawbridge Avenue, Melbourne, FL 32901."
+ ],
+ "faq": "Yes. The City of Melbourne lists re-roofing among the jobs that require a building permit, and starting without one can add a penalty equal to the full permit fee.",
+ "notes": [
+  {
+   "h": "Hurricane Nicole's gusts in Melbourne, November 10, 2022",
+   "p": "Hurricane Nicole brought hurricane-force gusts to Melbourne in November 2022. In a preliminary list of peak wind gusts issued the evening of November 10, 2022, the National Weather Service office in Melbourne reported a 72 mph gust at a Melbourne station at 3:05 a.m. that day, along with other Melbourne readings of 56 mph at 2:20 a.m., 42 mph at 6:05 a.m. and 40 mph at 3:16 a.m. Out on the barrier island, Melbourne Beach recorded a 57 mph gust at 1:31 a.m. Gusts in the 70 mph range in the middle of the night are strong enough to peel back shingle edges, lift ridge caps and loosen soffits. For Melbourne homeowners, Nicole is a reminder that the hurricane season can run into November. Check for lifted or missing shingles, loose flashing and water stains inside after any tropical storm passes.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202211110116-KMLB-NOUS42-PNSMLB",
+   "src_name": "National Weather Service Melbourne, Public Information Statement on Hurricane Nicole peak wind gusts (November 10, 2022)"
+  },
+  {
+   "h": "Melbourne's homeowner rehabilitation programs",
+   "p": "The City of Melbourne's Housing and Urban Improvement office runs a Homeowner Housing Rehabilitation Program, paid for with federal HOME and state SHIP dollars, that can fund repairs needed to bring a house up to City Code and the Florida Building Code. To qualify, you must own the home and live in it as your main residence, meet HUD low-income limits and be inside Melbourne city limits; mobile homes are excluded, and the home's value cannot exceed a cap that was $481,176 in 2023 and is updated each year. The program provides up to $95,000 as a deferred payment loan that does not have to be repaid as long as you follow the rehabilitation agreement, secured by a lien of 10 to 20 years. When a house is too far gone to repair, a separate reconstruction program can provide up to $107,000 to rebuild on the same lot. Applications start with a pre-application questionnaire in the city's online Neighborly portal, and questions go to 321-608-7530.",
+   "src": "https://melbourneflorida.org/departments/community-development/housing-urban-improvement/housing-programs",
+   "src_name": "City of Melbourne, Housing Programs"
+  }
+ ]
+}
