@@ -1,5 +1,216 @@
 [
  {
+  "slug": "2026-12-20-winter-storm-warning-reno-nv",
+  "event": "Winter Storm Warning",
+  "office": "Reno, NV",
+  "start": "2026-12-20T16:00:00-08:00",
+  "end": "2026-12-21T10:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 PM SUNDAY TO 10 AM PST MONDAY",
+  "counties": [
+   "Greater Lake Tahoe Area"
+  ],
+  "cities": [
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "Carson City",
+    "NV"
+   ],
+   [
+    "Reno",
+    "NV"
+   ],
+   [
+    "Sparks",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55a1c26cd7ee879306e5f431341c3b012de5a05c.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-20-winter-storm-warning-sacramento-ca",
+  "event": "Winter Storm Warning",
+  "office": "Sacramento, CA",
+  "start": "2026-12-20T10:00:00-08:00",
+  "end": "2026-12-21T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "counties": [
+   "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+   "Burney Basin",
+   "Lassen Volcanic National Park",
+   "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+   "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
+   "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
+   "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
+   "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
+   "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
+   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+  ],
+  "cities": [
+   [
+    "Chico",
+    "CA"
+   ],
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Redding",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.add244fd850ea70fffb2a13f0b0fe1e4fd0dccf7.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-20-winter-storm-warning-hanford-ca",
+  "event": "Winter Storm Warning",
+  "office": "Hanford, CA",
+  "start": "2026-12-20T10:00:00-08:00",
+  "end": "2026-12-21T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "counties": [
+   "Yosemite NP outside of the valley",
+   "Upper San Joaquin River",
+   "Kaiser to Rodgers Ridge",
+   "Kings Canyon NP",
+   "Sequoia NP",
+   "South End of the Upper Sierra"
+  ],
+  "cities": [
+   [
+    "Bakersfield",
+    "CA"
+   ],
+   [
+    "Clovis",
+    "CA"
+   ],
+   [
+    "Delano",
+    "CA"
+   ],
+   [
+    "Fresno",
+    "CA"
+   ],
+   [
+    "Madera",
+    "CA"
+   ],
+   [
+    "Porterville",
+    "CA"
+   ],
+   [
+    "Tulare",
+    "CA"
+   ],
+   [
+    "Visalia",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f75b8d7a1e9f2b16a1da79503e59d24e9f6da766.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-20-winter-storm-warning-portland-or",
+  "event": "Winter Storm Warning",
+  "office": "Portland, OR",
+  "start": "2026-12-20T04:00:00-08:00",
+  "end": "2026-12-22T04:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
+  "counties": [
+   "North Oregon Cascades",
+   "Cascades of Marion and Linn Counties",
+   "Cascades of Lane County",
+   "North Oregon Coast Range",
+   "West Columbia River Gorge of Oregon above 500 ft",
+   "Clackamas County Cascade Foothills",
+   "Cascade Foothills of Marion and Linn Counties",
+   "Lane County Cascade Foothills"
+  ],
+  "cities": [
+   [
+    "Albany",
+    "OR"
+   ],
+   [
+    "Aloha",
+    "OR"
+   ],
+   [
+    "Beaverton",
+    "OR"
+   ],
+   [
+    "Eugene",
+    "OR"
+   ],
+   [
+    "Gresham",
+    "OR"
+   ],
+   [
+    "Hillsboro",
+    "OR"
+   ],
+   [
+    "Portland",
+    "OR"
+   ],
+   [
+    "Salem",
+    "OR"
+   ],
+   [
+    "Springfield",
+    "OR"
+   ],
+   [
+    "Tigard",
+    "OR"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.003.1"
+  ]
+ },
+ {
   "slug": "2026-12-20-high-wind-warning-reno-nv",
   "event": "High Wind Warning",
   "office": "Reno, NV",
@@ -144,7 +355,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.859c80f220bd1b93c00bd14fe6f9424181cf8a9e.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.859c80f220bd1b93c00bd14fe6f9424181cf8a9e.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3680d81b302e56fb9b6eeacc4a272db75fa9dad.001.1"
   ]
  },
  {
