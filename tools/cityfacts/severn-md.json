@@ -1,0 +1,26 @@
+{
+ "key": "Severn|MD",
+ "office": "Anne Arundel County Inspections and Permits",
+ "src": "https://www.aacounty.org/inspections-and-permits/permits/do-i-need-permit",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "Replacing shingles only does not require a permit in Anne Arundel County.",
+  "Replacing both the roof sheathing and the shingles, and/or replacing trusses, requires a building permit, issued under the Residential Single Family Dwelling Permit.",
+  "Questions go to Anne Arundel County Inspections and Permits at (410) 222-7730 or permitcenterhelp@aacounty.org."
+ ],
+ "faq": "Not for a shingles-only replacement: Severn is in unincorporated Anne Arundel County, which requires a building permit only when the job also replaces roof sheathing or trusses.",
+ "notes": [
+  {
+   "h": "County design values that shape a Severn roof",
+   "p": "Severn has no city government of its own, so roofs there are designed and inspected under Anne Arundel County's residential code values. The county's published design criteria, with changes effective June 23, 2024, set a ground snow load of 25 pounds per square foot and a design wind speed of 115 mph. The same table answers yes to ice barrier underlayment, so an ice barrier layer is expected along the eaves, where ice dams can push meltwater back under shingles. The county rates weathering as severe, termite risk as moderate to heavy and decay risk as slight to moderate, and lists a 30-inch frost line and a 17 degree outdoor winter design temperature. For a homeowner, the practical takeaways are that a new roof in Severn should include ice barrier at the eaves and fastening suited to a 115 mph design wind, and that any rotted decking found during tear-off may push the job into permit territory.",
+   "src": "https://aacounty.org/departments/inspections-and-permits/ip-archive/permit-center/building-codes/residential-code-requirements",
+   "src_name": "Anne Arundel County, Residential Code Requirements"
+  },
+  {
+   "h": "County help paying for a new roof",
+   "p": "Severn homeowners who cannot afford a needed roof replacement can look to Arundel Community Development Services, which serves Anne Arundel County residents. Its Property Rehabilitation program offers low-interest loans and deferred payments for significant home repairs, and roofing is named among the eligible items alongside flooring, heating, ventilation, plumbing, electrical work and the correction of safety and code violations. To qualify, an applicant must be an Anne Arundel County resident aged 18 or older who lives in the home and meets the program's income guidelines. The listing does not publish loan amounts, interest rates or income limits, and the documents needed vary by case, so the first step is to call 410-222-7600 or visit the office at 2666 Riva Road, Suite 210, in Annapolis to request an application. Because a rehab-funded roof that includes new sheathing will need a county permit, ask how the program handles permitting when you apply.",
+   "src": "https://search.211md.org/search/bd7c8a47-472a-5b48-a276-0d343e617697",
+   "src_name": "Maryland 211, Property Rehabilitation, Arundel Community Development Services"
+  }
+ ]
+}

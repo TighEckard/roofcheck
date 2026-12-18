@@ -1,0 +1,28 @@
+{
+ "key": "Nashville|TN",
+ "office": "Metro Nashville Department of Codes and Building Safety",
+ "src": "https://filetransfer.nashville.gov/portals/0/sitecontent/Codes/docs/Building%20Permit%20Required.pdf",
+ "src_name": "Metro Nashville Codes, List of Building Projects Which May or May Not Require a Permit",
+ "facts": [
+  "A building permit is required for roofing when adding a new layer or replacing more than one third of the roof, for one- and two-family dwellings and all other buildings.",
+  "Replacing roof decking over 64 square feet, or any structural element such as a rafter or joist, requires a permit.",
+  "Re-covering a mobile home roof requires a permit.",
+  "New or replacement sheet metal flashing does not need a permit on one- and two-family dwellings but does on other buildings.",
+  "Permits are handled by the Department of Codes and Building Safety at 800 2nd Avenue South, Nashville."
+ ],
+ "faq": "Yes, in most cases: Metro Nashville requires a building permit to add a new roof layer or replace more than one third of a roof, and for replacing more than 64 square feet of decking.",
+ "notes": [
+  {
+   "h": "The March 3, 2020 tornado",
+   "p": "Shortly after midnight on March 3, 2020, a long-track tornado crossed Nashville from west to east, according to the National Weather Service office in Nashville. It touched down northeast of Pegram, crossed Bells Bend, John C. Tune Airport, Cockrill Bend, North Nashville near Tennessee State University and Germantown, then cut through East Nashville, including Five Points and Lockeland Springs, before hitting Donelson and Hermitage and continuing into Wilson County. The weather service rated it EF-3 with estimated peak winds of 165 mph, and its path ran 60.13 miles. Damage at John C. Tune Airport alone topped $90 million, and several homes in Donelson's Stanford Estates were leveled. The tornado killed five people, two of them in Five Points, and injured 220. If you are buying an East Nashville or Donelson home, ask when its roof was last replaced and whether a permit was pulled.",
+   "src": "https://www.weather.gov/ohx/20200303",
+   "src_name": "National Weather Service Nashville, March 2-3, 2020 Tornadoes"
+  },
+  {
+   "h": "Who can pull a permit for storm repairs",
+   "p": "Metro Nashville's Department of Codes and Building Safety publishes a short guide, dated March 2021, on getting permits to repair weather-damaged homes. It says demolition and clean-up can start without a permit, but a building permit is needed before rebuilding work such as hanging new drywall, and before electrical, plumbing or HVAC repairs. Either a licensed contractor or a property owner who lives in, or plans to live in, the single-family home can obtain the permit. The guide adds a caution that applies to roofs as much as anything else: if the owner pulls the permit, the owner is responsible for code compliance even when a contractor does the work, so Metro recommends having your hired contractor take out the permit. The Codes main line is 615-862-6500, and applications can be emailed to permitapplication@nashville.gov. Pair this with the city's rule that replacing more than a third of a roof needs a permit when planning storm repairs.",
+   "src": "https://filetransfer.nashville.gov/Portals/0/SiteContent/Codes/docs/Flood2021/WeatherDamagedRepairPermittingInformation.pdf",
+   "src_name": "Metro Nashville Codes, How to Obtain Permits Associated with the Repair of Weather Damaged Homes"
+  }
+ ]
+}

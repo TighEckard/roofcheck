@@ -1,0 +1,28 @@
+{
+ "key": "Bridgeport|CT",
+ "office": "City of Bridgeport Building Department",
+ "src": "https://www.bridgeportct.gov/government/departments/building-department/resources/frequently-asked-questions",
+ "src_name": "City of Bridgeport, Building Department Frequently Asked Questions",
+ "facts": [
+  "The Building Department's FAQ states that under the building code no work can begin until the proper permits are issued, and work done without permits and inspections is a code violation that can bring fines.",
+  "The department provides a Roof Covering Work Sheet (a roof covering scope-of-work form) to go with roofing permit applications.",
+  "A permit lapses if work does not start within 180 days of issuance or stops for 180 days; the Building Official can grant extensions of up to 180 days on written request.",
+  "Zoning certification, and fire marshal certification where it applies, are needed before a permit is issued.",
+  "The Building Department is in City Hall, 45 Lyon Terrace, Room 222, and can be reached at 203-576-7225 or building@bridgeportct.gov."
+ ],
+ "faq": "Yes: Bridgeport's Building Department says no work can start without the proper permits, and it publishes a Roof Covering Work Sheet for roofing permit applications.",
+ "notes": [
+  {
+   "h": "The East Main Street tornado of June 2010",
+   "p": "On a summer afternoon in June 2010, a tornado touched down on Bridgeport's East Side. The National Weather Service rated it an EF1, with peak winds estimated near 120 mph, according to WABC-TV's report on the survey. The path was short, about 0.15 mile long and roughly 300 feet wide, centered on East Main Street between Cedar and Nichols streets, and the tornado touched down, lifted and touched down again. Straight-line winds of about 60 mph and higher did damage beyond that strip, and a 78 mph gust was measured at Sikorsky Memorial Airport in nearby Stratford. Nine buildings partly or fully collapsed, the roof was torn off Kolbe Cathedral High School, hundreds of trees came down and about 880 customers lost power. Around two dozen people were hurt, none seriously. The storm is a reminder that brief, violent summer storms can strip roofs in the city, so check flashing, edges and fasteners after any severe thunderstorm warning.",
+   "src": "https://abc7ny.com/archive/7518543/",
+   "src_name": "WABC-TV (ABC7 New York), Nat'l Weather Service: EF1 tornado hit Bridgeport"
+  },
+  {
+   "h": "Roofing in Bridgeport's local historic districts",
+   "p": "Bridgeport has five local historic districts overseen by its Historic District Commission: East Bridgeport and Pembroke City, Stratfield, Marina Park, Barnum-Palliser, and Black Rock Harbor. If your house sits in one of them, the city says commission approval is required for any work that can be seen from the street, and it names roofing alongside siding, windows, porches and additions. The commission reviews projects against the Secretary of the Interior's Standards for the Treatment of Historic Properties, which generally favor keeping or matching original materials. It meets on the first Tuesday of each month at 6:00 PM in the City Council Chambers at City Hall, 45 Lyon Terrace, and questions go to the city's zoning office. Before signing a contract to change roofing material or color on a visible slope, confirm whether your address is in a district and build the commission's review into your schedule.",
+   "src": "https://www.bridgeportct.gov/government/boards-and-commissions/historic-district-commission",
+   "src_name": "City of Bridgeport, Historic District Commission"
+  }
+ ]
+}

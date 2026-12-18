@@ -1,0 +1,26 @@
+{
+ "key": "Cary|NC",
+ "office": "Town of Cary Inspections & Permits",
+ "src": "https://www.carync.gov/services-publications/residential-permits-inspections/faq",
+ "src_name": "Town of Cary, Residential Permits and Inspections FAQ",
+ "facts": [
+  "Replacing roof coverings with the same materials is listed as non-structural cosmetic work that does not need a residential permit.",
+  "Solar or photovoltaic equipment needs a permit, including re-installing existing panels when a roof is replaced.",
+  "The permit office is on the first floor of Cary Town Hall, 316 North Academy Street; for permit requirements call 311 or (919) 469-4046."
+ ],
+ "faq": "Usually not: the Town of Cary lists replacing roof coverings with the same materials as cosmetic work that needs no residential permit, though re-installing solar panels after a reroof does need one.",
+ "notes": [
+  {
+   "h": "Hurricane Fran, September 1996",
+   "p": "Cary sits in Wake County, one of the hardest-hit places when Hurricane Fran moved inland on September 5 and 6, 1996. The State Climate Office of North Carolina notes that Fran's eye tracked just west of Interstate 40 from Wilmington through Raleigh, and that Raleigh-Durham International Airport recorded 8.80 inches of rain. Of the storm's statewide damage, almost $900 million came from Raleigh and Wake County. Inland, Fran tore trees out by their roots, and downed trees and power outages across the Triangle were compared to the scenes after Hurricane Hugo; about 1.7 million customers lost power statewide. Of the 24 deaths in North Carolina blamed on Fran, half were caused by falling trees. That last figure is the lesson for Cary's heavily wooded neighborhoods: in a strong tropical storm, the biggest risk to a roof is often a tall pine or oak rather than the wind itself, so trimming limbs that hang over the house is part of protecting the roof.",
+   "src": "https://climate.ncsu.edu/blog/2016/09/then-and-now-fran-a-standard-bearer-for-hurricane-destruction",
+   "src_name": "State Climate Office of North Carolina, Then and Now: Fran a Standard-Bearer for Hurricane Destruction"
+  },
+  {
+   "h": "Roofs on Cary Historic Landmarks",
+   "p": "Most Cary homes can get a like-for-like roof replacement without a permit, but owners of a designated Cary Historic Landmark have another step to consider. The Town's Historic Preservation Commission identifies landmarks and recommends them to Town Council, and it reviews changes to designated local landmarks for conformity with the town's adopted design guidelines. Under Section 3.27.2 of the Land Development Ordinance, the commission decides on Certificates of Appropriateness for major alterations to, or demolition of, designated landmarks, basing each decision on the written and oral evidence presented. The commission meets monthly at 6:30 p.m. at Town Hall, 316 N. Academy Street. The commission's page does not say whether a particular roof project counts as a major alteration, so if your house is a designated landmark and you are changing roofing material, color or roof shape, check with Town planning staff before signing a contract so the certificate, if needed, is in place before work starts.",
+   "src": "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/historic-preservation-commission",
+   "src_name": "Town of Cary, Historic Preservation Commission"
+  }
+ ]
+}
