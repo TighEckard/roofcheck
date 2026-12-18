@@ -1,11 +1,33 @@
 {
  "key": "Saint Cloud|MN",
+ "office": "City of St. Cloud Building Safety Department",
+ "src": "https://ci.stcloud.mn.us/DocumentCenter/View/782/Reroof",
+ "src_name": "City of St. Cloud Building Safety Department, Residential Reroof handout",
+ "facts": [
+  "Tear-off is required where the existing roof covering is water soaked or deteriorated, or where the roof already has two or more applications.",
+  "An ice barrier must extend from the lowest edge of all roof surfaces to at least 24 inches inside the exterior wall line; on roofs sloped 8/12 or steeper it must also reach at least 36 inches up the slope from the eave.",
+  "A tear-off inspection is required when the shingles are removed and part of the ice and water barrier is installed (the city prefers photos), and a final inspection is required when the job is complete. A framing inspection is needed only if trusses or rafters are damaged.",
+  "Inspections must be scheduled at least one business day ahead, and a permit expires if work is suspended or abandoned for more than 6 months."
+ ],
+ "faq": "Yes. St. Cloud's Building Safety Department issues residential reroof permits with tear-off and final inspections, and a full tear-off is required if the roof already has two or more layers.",
  "notes": [
   {
    "h": "Tennis ball hail on July 26, 2019",
    "p": "Late on a Friday afternoon in July 2019, St. Cloud took one of the harder hailstorms in recent memory. The Minnesota DNR's State Climatology Office reported that ping-pong to tennis-ball-sized hail was widespread on July 26, 2019, from St. Cloud into the northern Twin Cities suburbs. Selected National Weather Service reports listed 2.50-inch hail in St. Cloud at 5:27 p.m. and in Sauk Rapids at 5:22 p.m., 2.00-inch stones 1 ENE of St. Cloud at 5:40 p.m., and 1.25-inch hail in Sartell at 5:18 p.m. The biggest stone of the day was grapefruit-sized, 4 inches across, reported northeast of Clear Lake in Sherburne County. Hail that size can crack or bruise shingles, dent metal vents and split siding even when nothing looks wrong from the ground. After a storm like this, have the roof inspected up close, write down the date and hail size reported for your area and file any claim promptly, since policies often set deadlines.",
    "src": "https://dnr.state.mn.us/climate/journal/large-hail-july-26-2019.html",
    "src_name": "Minnesota DNR, Large Hail, July 26, 2019"
+  },
+  {
+   "h": "What St. Cloud's reroof handout asks for",
+   "p": "St. Cloud's Building Safety Department publishes a residential reroof handout that reads like a checklist for a Minnesota winter. An ice barrier must run from the lowest edge of every roof surface to a point at least 24 inches inside the exterior wall line, and on roofs pitched 8/12 or steeper it must also reach at least 36 inches up the slope from the eave. Decking has to be checked once the old shingles are off, with rotten or unsound boards replaced, and gaps wider than a quarter inch need a 3/8-inch sheathing overlay or wood infill unless the shingle manufacturer says otherwise. Attic ventilation is spelled out as well: one square foot of net vent per 150 square feet of roof, or one per 300 when proper soffit venting and a Class I or II vapor retarder are in place. Because the tear-off inspection happens while the ice barrier is going down, ask your roofer how they will schedule it, and note that the city says it prefers photos.",
+   "src": "https://ci.stcloud.mn.us/DocumentCenter/View/782/Reroof",
+   "src_name": "City of St. Cloud Building Safety Department, Residential Reroof handout"
+  },
+  {
+   "h": "The June 2022 downpour around St. Cloud",
+   "p": "Hail gets most of the attention in central Minnesota, but water can be just as hard on a roof. Overnight from Thursday, June 23, into Friday, June 24, 2022, storms brought large hail near St. Cloud and rain totals that the Minnesota DNR's State Climatology Office called well in excess of three inches in the city and neighboring communities. A volunteer observer in Sartell measured 7.11 inches, two Sauk Rapids gauges caught 5.50 and 4.86 inches, St. Joseph had 4.61 inches and St. Cloud proper 4.20 inches. Even the St. Cloud airport, several miles east of the city, logged 3.81 inches through 9 a.m. That much water in a single night will find any weak spot, such as a cracked pipe boot, a gap in step flashing or a gutter packed with debris. After a soaking like this, check the attic and ceilings for fresh stains within a day or two, and clear gutters and downspouts so water can drain off the roof edge quickly.",
+   "src": "https://dnr.state.mn.us/climate/journal/hail-and-heavy-rain-central-minnesota-june-23-24-2022.html",
+   "src_name": "Minnesota DNR, Hail and heavy rain in central Minnesota, June 23-24, 2022"
   }
  ]
 }

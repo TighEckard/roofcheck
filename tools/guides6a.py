@@ -4,6 +4,8 @@ Every dollar figure and statistic is cited inline to a source checked when writt
 def _a(url, name):
     return f'<a href="{url}" rel="nofollow noopener">{name}</a>'
 
+IRS_OBBB = _a("https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25C-25D-25E-30C-30D-45L-45W-and-179D-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb", "IRS, FAQs on the 2025 changes to section 25C")
+NACHI_LIFE = _a("https://www.nachi.org/life-expectancy.html", "InterNACHI, estimated life expectancy chart")
 HA_METAL = _a("https://www.homeadvisor.com/cost/roofing/metal-roof-installation", "HomeAdvisor, 2025 metal roof cost guide")
 NW_METAL = _a("https://www.nerdwallet.com/article/mortgages/metal-roof-cost", "NerdWallet, 2026 metal roof cost")
 TOH_SS = _a("https://www.thisoldhouse.com/roofing/standing-seam-metal-roof-cost", "This Old House, standing seam cost (2026)")
@@ -95,6 +97,10 @@ G6A = [
 <h2 id="state">Metal roof cost by state</h2>
 <p>{_RPP_NOTE}</p>
 """ + _state_cost_table("Metal roof cost", 11700, 5700, 17700) + f"""
+<h2 id="per-year">Metal roof cost per year of life</h2>
+<p>A metal roof costs more up front, so the fair comparison is cost per year it lasts. Home inspectors' life-expectancy chart puts metal roofs at 40 to 80 years, architectural asphalt shingles at about 30, 3-tab shingles at about 20, and copper at 70 or more, assuming normal maintenance. {_src(NACHI_LIFE)} At the national average of about $11,700, a metal roof that lasts 40 to 80 years works out to roughly $146 to $293 per year. The longer you plan to stay in the house, the more of that life you actually use; if you expect to sell within about 10 years, compare the up-front price instead, and see <a href="/metal-roof-vs-shingles/">metal vs. shingles</a>.</p>
+<h2 id="tax-credit">Is there a tax credit for a metal roof in 2026?</h2>
+<p>No federal one. The IRS says the energy efficient home improvement credit (section 25C) "will not be allowed for any property placed in service after December 31, 2025." {_src(IRS_OBBB)} A metal roof installed in 2026 doesn't qualify for a federal energy credit, whatever a sales pitch says. State programs and insurance discounts are a different matter: some states and insurers reward impact-rated or FORTIFIED roofs (see <a href="/fortified-roof/">FORTIFIED roofs</a>). Ask your insurer whether a metal roof lowers your premium before you sign.</p>
 <h2>What drives the price</h2>
 <ul><li><b>Labor:</b> about 60% of a metal roof's total cost, so local labor rates and crew experience swing the price. {_src(HA_METAL)}</li>
 <li><b>Tear-off:</b> removing and disposing of the old roof typically adds $1,000 to $5,000. {_src(HA_METAL)} Some areas allow metal over one layer of shingles; see <a href="/roof-overlay-vs-tear-off/">overlay vs. tear-off</a>.</li>
@@ -118,7 +124,9 @@ G6A = [
 <h2>Get metal roof quotes you can compare</h2>
 <p>Metal is a specialty. Ask at least two experienced metal installers to quote the same panel and scope, and ask each for photos of past metal jobs. Bedrock Roof connects you with independent local roofers for a <a href="#quote">free quote</a> and inspection.</p>""",
  "Metal roof cost", "metal",
- [("How much does a metal roof cost?", "Most U.S. homes pay about $5,700 to $17,700 for a metal roof, with an average around $11,700, or roughly $4 to $30 per square foot installed, according to HomeAdvisor's 2025 data. Standing seam and copper cost the most."),
+ [("Can I get a tax credit for a metal roof in 2026?", "Not a federal one. The IRS says the energy efficient home improvement credit (section 25C) is not allowed for property placed in service after December 31, 2025. Check state, utility and insurer programs instead."),
+  ("How long does a metal roof last?", "About 40 to 80 years with normal maintenance, according to InterNACHI's life-expectancy chart, compared with about 30 years for architectural asphalt shingles and 20 for 3-tab shingles."),
+  ("How much does a metal roof cost?", "Most U.S. homes pay about $5,700 to $17,700 for a metal roof, with an average around $11,700, or roughly $4 to $30 per square foot installed, according to HomeAdvisor's 2025 data. Standing seam and copper cost the most."),
   ("How much is a metal roof on a 2,000 sq ft house?", "It depends on the roof area and style. At HomeAdvisor's range of $4 to $30 per square foot, a 2,000 sq ft roof runs about $12,000 to $90,000, with corrugated panels at the low end and standing seam or copper at the high end."),
   ("Is a metal roof worth the extra cost?", "Often, if you stay long enough. Metal roofs are expected to last 40 to 70 years, much longer than typical asphalt shingles, so one metal roof can outlast two shingle roofs."),
   ("What is the cheapest type of metal roof?", "Exposed-fastener corrugated or ribbed steel panels are usually the cheapest, at about $3.50 to $15 per square foot installed. They need periodic screw maintenance."),

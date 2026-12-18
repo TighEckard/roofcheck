@@ -1,0 +1,33 @@
+{
+ "key": "Corpus Christi|TX",
+ "office": "City of Corpus Christi Development Services",
+ "src": "https://www.corpuschristitx.gov/department-directory/development-services/applications-permits-and-guidance/residential-remodels-and-repairs/",
+ "src_name": "City of Corpus Christi Development Services, Residential Remodels and Repairs",
+ "facts": [
+  "Roofing permits require a Residential Building Permit Application (Form 1003).",
+  "The application needs a detailed scope of work identifying the roofing method and materials.",
+  "A completed Texas Department of Insurance WPI-1 form from a windstorm engineer or inspector is required.",
+  "Applications are filed online through the city's Dynamic Portal."
+ ],
+ "faq": "Yes. Corpus Christi issues roofing permits through Development Services, and the application needs a scope of work and a Texas Department of Insurance windstorm form (WPI-1).",
+ "notes": [
+  {
+   "h": "Hurricane Celia, August 3, 1970",
+   "p": "Hurricane Celia is still the storm older residents measure others against. It made landfall the afternoon of August 3, 1970, near Aransas Pass as a Category 4 with 140 mph sustained winds, and the National Weather Service reports sustained winds of 140 mph measured at Corpus Christi International Airport. The weather service office in the city recorded 125 mph sustained winds from the southwest with a gust of 161 mph. Seventy percent of residences in Corpus Christi suffered some damage. Across the Coastal Bend, about 9,000 homes were destroyed, 13,850 had major damage and 41,800 had at least minor damage, and total property and crop losses were estimated at $453.8 million, or $3.1 billion in 2020 dollars. Wind like that tests far more than shingles; it pulls on the decking and on the connections between roof and walls. When an older Corpus Christi roof is torn off, have the decking fasteners and roof-to-wall connections checked while they are exposed, since that is the easiest moment to strengthen them.",
+   "src": "https://www.weather.gov/crp/hurricanecelia",
+   "src_name": "NWS Corpus Christi, Hurricane Celia"
+  },
+  {
+   "h": "Harvey's glancing blow in 2017",
+   "p": "Hurricane Harvey's eye came ashore around 10 PM CDT on August 25, 2017, first on San Jose Island and then near Rockport and Fulton, about 30 miles northeast of Corpus Christi, as a Category 4 with 130 mph sustained winds. The city was spared the core, yet the National Weather Service logged a peak gust of 77 knots (about 89 mph) at Naval Air Station Corpus Christi and 75 knots (about 86 mph) at Texas A&M Corpus Christi. Damage in the city was widespread but mostly minor, largely lost shingles, with moderate damage across the northern half of town, and nearly the whole city lost power for a couple of days. On Padre Island, minor roof damage was common. A near miss like this can break the seal on shingles that stay in place and then let go in the next blow. If your roof came through Harvey or a later storm looking intact, have the shingle seal and edge fastening checked rather than assuming no missing pieces means no damage.",
+   "src": "https://www.weather.gov/crp/hurricane_harvey",
+   "src_name": "NWS Corpus Christi, Hurricane Harvey"
+  },
+  {
+   "h": "Windstorm certificates on the coast",
+   "p": "Texas designates 14 coastal counties, plus parts of Harris County east of Highway 146, as a catastrophe area where homeowners may not be able to buy private windstorm and hail coverage and can get it through the Texas Windstorm Insurance Association. In that area, the Texas Department of Insurance says roof replacements, major repairs and other alterations require an inspection and a certificate of compliance; roof repairs under 100 square feet that do not involve decking are exempt. A WPI-8 certificate covers work inspected while it is underway, by an appointed Texas-licensed engineer or a TDI windstorm inspector. A WPI-8-E covers work already finished and is issued by a licensed engineer, and TDI notes that inspecting a completed project may cost more because finished work is harder to see. In Corpus Christi, line up the windstorm inspection before the old roof comes off, so the inspector can see the decking and fasteners during installation and you are not left trying to certify a finished roof.",
+   "src": "https://tdi.texas.gov/tips/need-windstorm-inspection.html",
+   "src_name": "Texas Department of Insurance, Do you need a windstorm inspection?"
+  }
+ ]
+}

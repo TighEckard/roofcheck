@@ -1,0 +1,26 @@
+{
+ "key": "Irving|TX",
+ "office": "City of Irving Inspections",
+ "src": "https://irvingtx.gov/residential-permits",
+ "src_name": "City of Irving, Residential Permits",
+ "facts": [
+  "Building permits are required to erect, enlarge, alter, move, demolish or repair a structure in Irving.",
+  "Reroofing is listed among work that does not need any plans.",
+  "Homeowners doing their own work must have a homestead exemption filed before applying for a residential permit, except for roof permits."
+ ],
+ "faq": "Yes. Irving requires a building permit to repair a structure, including a reroof, though a reroof permit needs no plans.",
+ "notes": [
+  {
+   "h": "A one-minute tornado on March 4, 2025",
+   "p": "Before dawn on March 4, 2025, a brief EF1 tornado touched down about three miles south-southeast of Irving's center. The National Weather Service in Fort Worth put its peak wind at 110 mph, with a path only 0.42 miles long and up to 85 yards wide, lasting from 5:24 to 5:25 AM. It began near Pecan Drive, south of West Pioneer Drive, mostly knocking down trees, then crossed an apartment complex where surveyors found EF1 wind damage to the roof of nearly every building. A neighboring child care center also had roof and tree damage, and a police family advocacy center across the street lost half its roof. Surveyors noted that damage at the far end of the track came from straight-line winds rather than the tornado itself. For Irving homeowners the point is that a tornado lasting a minute, or a burst of straight-line wind, can strip roofing as badly as a long-track storm. After any warning night, walk your property and look for lifted shingles, missing ridge caps and debris on the roof before the next rain.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202503042145-KFWD-NOUS44-PNSFWD-AAA",
+   "src_name": "NWS Fort Worth, Public Information Statement on March 4, 2025 tornado surveys (via Iowa Environmental Mesonet)"
+  },
+  {
+   "h": "The June 13, 2012 hailstorm",
+   "p": "Late in the afternoon of June 13, 2012, isolated severe storms crossed parts of Dallas, Collin and Fannin counties. The National Weather Service in Fort Worth lists hail the size of baseballs (2.75 inches), oranges (3 inches) and softballs (4.25 inches), and early damage estimates of $900 million. The weather service's event page includes a photo of hail that fell in the City of Irving. Stones that large can crack shingles, split tiles and dent metal vents and flashing in a few minutes, and much of that damage cannot be seen from the yard. Bruised shingles may shed granules and start leaking a season or two later, long after the storm is forgotten. If a hail warning covers Dallas County, photograph your roof, gutters, downspouts and any dented outdoor equipment within a few days, write down the storm date, and get a roof inspection soon afterward, because damage is far easier to document when it is tied to a specific event.",
+   "src": "https://www.weather.gov/fwd/June132012",
+   "src_name": "NWS Fort Worth, June 13, 2012 severe weather event"
+  }
+ ]
+}

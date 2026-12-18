@@ -10,5 +10,24 @@
   "Owners of property in a flood zone are told to know which repairs need permits after storm damage, and the page points to FEMA's 49% Rule."
  ],
  "faq": "Yes. The City of St. Petersburg's building permits page excludes roofing from its exemption for single-family work under $7,500, so plan on getting a permit before a roof replacement starts.",
- "notes": []
+ "notes": [
+  {
+   "h": "Helene's record surge in St. Petersburg",
+   "p": "Hurricane Helene hit St. Petersburg hardest with water rather than wind. On September 26, 2024, the National Weather Service in Tampa Bay recorded surge at the St. Petersburg site of 6.31 feet above mean higher high water, breaking the previous record of 3.97 feet set by Hurricane Elena on August 31, 1985. Along the rest of coastal Pinellas the surge generally ran 4 to 7 feet, and all 12 direct deaths in the county were storm surge drownings. Wind was comparatively modest, with gusts generally 65 to 75 mph. For many low-lying homes the damage came from below rather than from above, but a flooded house still needs its roof and attic checked, since repairs after a flood are a good time to catch roof problems as well. If your home took on water, have the roof inspected as part of the recovery, and ask the city which repairs need a permit before any work begins, especially if you are in a flood zone.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL09_Helene_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Tampa Bay, Hurricane Helene impact narratives"
+  },
+  {
+   "h": "Milton's 101 mph gust at Albert Whitted",
+   "p": "Two weeks after Helene's surge, Hurricane Milton tested St. Petersburg roofs with wind and rain instead. On the evening of October 9, 2024, Albert Whitted Airport recorded a gust of 101 mph at 9:29 p.m., the highest the National Weather Service in Tampa Bay lists for Pinellas County, where peak gusts generally ran 80 to 100 mph. The rain was just as extreme: the same airport logged 18.54 inches that day, shattering its previous one-day record of 6.93 inches from September 14, 2001, and the county's highest storm total was 20.4 inches near St. Petersburg. Surge, by contrast, stayed around a foot or less above mean higher high water along most of the coast. Strong wind can lift shingle edges and loosen flashing, and a day of record rain then pours through whatever opening it finds. After a storm like this, look for missing shingles, lifted ridge caps and new ceiling stains, and get a tarp over any opening quickly to limit water damage inside.",
+   "src": "https://www.weather.gov/media/tbw/TropicalEventSummary/PSHTBW_2024AL14_Milton_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Tampa Bay, Hurricane Milton impact narratives"
+  },
+  {
+   "h": "Reroofing a designated historic property",
+   "p": "St. Petersburg has local historic landmarks and districts where roof work takes an extra step. The city's Certificate of Appropriateness application packet, from the Urban Planning and Historic Preservation Division, says a certificate is required before any exterior alteration and names changes to the roof as an example. Its approval matrix lists roofs, gutters and chimneys as minor projects and separates work that keeps the same materials and shape from work that changes either. A reroofing application should include photographs of the building and roof condition plus a description of the roofing materials to be used, and the packet's review criteria state that deteriorated historic features shall be repaired rather than replaced. Projects in a local historic district may qualify for written staff approval if they meet the submittal requirements and standards; others go to the Community Planning and Preservation Commission. The fee schedule lists $50 for a general application reviewed by staff and $300 for alterations and repair reviewed by the commission. If your house is designated, photograph the old roof and talk with preservation staff before signing a roofing contract.",
+   "src": "https://www.stpete.org/Business/Building%20Forms%20&%20Applications/COA%20Application%20Package.pdf",
+   "src_name": "City of St. Petersburg, Certificate of Appropriateness Application Packet"
+  }
+ ]
 }

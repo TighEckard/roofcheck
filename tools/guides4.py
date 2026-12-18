@@ -5,6 +5,7 @@ Built for searches Google already shows us for in Search Console (e.g. "asphalt 
 
 FIND = '<p>Looking for a roofer in a specific place? <a href="/roofers/">Find your city or state</a>, or just enter your ZIP code on the form below.</p>'
 
+NACHI = '<a href="https://www.nachi.org/life-expectancy.html" rel="nofollow noopener">InterNACHI, estimated life expectancy chart</a>'
 RO = '<a href="https://roofobservations.com/asphalt-shingle-rejuvenation-treatments/" rel="nofollow noopener">Roof Observations</a>'
 RC = '<a href="https://www.roofingcontractor.com/articles/101554-eco-roof-sprays-promise-longer-life-less-waste" rel="nofollow noopener">Roofing Contractor</a>'
 NW = '<a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>'
@@ -169,6 +170,20 @@ G4 = [
 <li>Both studies were tied to the product developers, and no published long-term study shows how long the effect lasts on a real roof.</li>
 <li>No major shingle manufacturer sells or endorses a rejuvenator, and many shingle warranties exclude unapproved topical treatments.</li></ul>
 <p class="src">Source: {RO} summary of the published reports.</p>
+<h2 id="life-left">How much life does your roof have left?</h2>
+<p>Restoration only pays when there is enough life left to stretch. Home inspectors' life-expectancy chart gives these typical spans with normal maintenance:</p>
+<table><thead><tr><th>Roof</th><th>Typical life</th><th>What restoration means here</th></tr></thead><tbody>
+<tr><td>3-tab asphalt shingles</td><td>about 20 years</td><td>A rejuvenator only makes sense in the middle years; past about 15, most money is better saved for the new roof</td></tr>
+<tr><td>Architectural asphalt shingles</td><td>about 30 years</td><td>The roof rejuvenators are mostly sold for, while shingles are still flat and granule-covered</td></tr>
+<tr><td>EPDM rubber</td><td>15 to 25 years</td><td>Seam repair and a compatible coating while the membrane is dry</td></tr>
+<tr><td>TPO</td><td>7 to 20 years</td><td>Seam and flashing repair; coatings over sound TPO</td></tr>
+<tr><td>Modified bitumen</td><td>about 20 years</td><td>Coating or a recover when the insulation is dry</td></tr>
+<tr><td>Built-up (BUR)</td><td>about 30 years</td><td>Resurfacing and coatings are a normal maintenance step</td></tr>
+<tr><td>Metal</td><td>40 to 80 years</td><td>Fastener and seam work, then a coating to stop rust</td></tr>
+<tr><td>Clay or concrete tile</td><td>100+ years</td><td>Replace broken tiles and the underlayment beneath them</td></tr>
+<tr><td>Aluminum roof coating</td><td>3 to 7 years</td><td>The coating itself is a short-life layer that gets reapplied</td></tr></tbody></table>
+<p class="src">Lifespans: {NACHI}. The chart treats these as guidelines, not guarantees; hail, hot sun and poor ventilation shorten them.</p>
+<p>The quick test: divide the roof's age by its typical life. Under about two-thirds, restoration is worth pricing. Past that, put the money toward a replacement, or use our <a href="/roof-life-calculator/">roof life calculator</a> to check.</p>
 <h2>Roof renewal, preservation, reconditioning: same thing?</h2>
 <p>Mostly, yes. "Roof renewal", "roof rejuvenation", "roof preservation treatment", "shingle reconditioning", "roof revitalization" and "roof refresh" are brand and marketing names for the same idea: a liquid sprayed on asphalt shingles to restore oils lost to sun and heat. "Roof restoration" is the broader term and also covers coatings, tile work and cleaning.</p>
 <h2>Types of roof restoration</h2><ul>
@@ -188,6 +203,7 @@ G4 = [
   ("Is roof restoration worth it?", "It's worth it when the roof is sound and the treatment adds enough years to beat its price: at about a fifth of the cost of a new roof, it needs to add roughly 4 to 6 years. On a roof near the end of its life, the money is usually better put toward a replacement."),
   ("Can an old roof be restored?", "A sound, dry roof that is aging but not failing often can. A roof with leaks, soft decking, bald or cracked shingles, or one past its expected life usually can't, and needs to be replaced."),
   ("Can roof rejuvenation fix leaks?", "No. A leak means a hole, failed flashing or damaged shingles, which need a repair. Rejuvenators only treat the surface of shingles that are still intact."),
+  ("Is my roof too old to restore?", "Compare its age to its typical life: about 20 years for 3-tab shingles, 30 for architectural shingles, 15 to 25 for EPDM and 40 to 80 for metal (InterNACHI). Past about two-thirds of that life, or with leaks, soft decking or bald shingles, a replacement is usually the better use of the money."),
   ("How long does roof rejuvenation last?", "Brands usually sell it as a 5-year treatment that can be repeated, often up to three times. There is no published long-term independent study confirming how long the effect lasts."),
   ("Will a roof treatment affect my warranty?", "It can. No major shingle maker endorses rejuvenators, and many warranties exclude unapproved topical treatments. Check your warranty terms before applying anything."),
   ("Can a commercial roof be restored with a coating?", "Often, if the membrane and insulation are mostly dry and sound. A contractor can check with a moisture survey. Wet insulation usually has to be replaced first.")],
