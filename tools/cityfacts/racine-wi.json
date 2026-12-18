@@ -1,0 +1,30 @@
+{
+ "key": "Racine|WI",
+ "office": "City of Racine Building Department",
+ "src": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/03/26102525/Residential-Roof-Permit-Application.pdf",
+ "src_name": "City of Racine, Residential Roof Permit Application",
+ "facts": [
+  "The city uses a dedicated Residential Roof Permit Application, with separate sections for the owner and the contractor.",
+  "A new roof covering may not go over an existing roof that already has two or more layers of permanent roof covering; the form asks whether the job is a complete tear-off.",
+  "The roof permit fee is $100.00, and work done without a permit may be charged double permit fees.",
+  "Contractors must hold the appropriate Wisconsin Division of Industry Services credential, and the application must include copies of the DC and DCQ numbers; owners acting as their own general contractor sign a cautionary statement.",
+  "Permits are valid for 18 months from issuance under Sec. 18-93.",
+  "For homes built before 1978, disturbing 20 square feet or more of exterior paint triggers state DHS 163 lead-safe training and certification rules.",
+  "The office is at 730 Washington Ave, Room 103, Racine, WI 53403."
+ ],
+ "faq": "Yes: the City of Racine requires a residential roof permit, with a $100 fee, and does not allow a new layer over a roof that already has two or more layers.",
+ "notes": [
+  {
+   "h": "Historic landmark review in Racine",
+   "p": "If your house is a local historic landmark or sits in a locally designated historic district, exterior changes in Racine go through the Planning, Heritage, and Design Commission before work starts. City staff can sign off on minor repairs and routine maintenance when the work matches the city's design guidelines, so a like-for-like reroof is often simpler than a change of material or roof shape. The city adopted Guidelines for Residential Properties in 2022, funded with a 2021 state historic preservation grant, and they spell out recommended and discouraged approaches for parts of a home. The city's page names six local landmarks, including addresses on Main Street, College Avenue and Villa Street. It also notes that Racine has 8 National Register historic districts and 34 National Register landmarks, but a National Register listing alone gives the city no extra power over your project. Properties designated locally before about 2006 are not currently subject to local review. Check your address with the city before ordering materials.",
+   "src": "https://cityofracinewi.gov/?p=6041",
+   "src_name": "City of Racine, Historic Preservation"
+  },
+  {
+   "h": "Tax increment district repair help for Racine homeowners",
+   "p": "Racine has used tax increment district (TID) money to help owners in certain neighborhoods pay for home repairs, and a leaky roof was one of the example projects named when the Homeowner Repair and Enhancement Program was announced in 2024. The program covered homes inside the boundaries of TIDs 22, 23, 27, 28 and 31. In 2024 the application window for TIDs 27 and 28 ran through May, the window for TIDs 22 and 23 ran through June, and TID 31 was expected to follow in 2025 depending on funding. After an application, city staff inspect the house, the owner supplies a contractor quote, and the Community Development Authority decides which projects get funded. Applying does not guarantee an award. Because windows and funding change from year to year, homeowners in these districts should check current eligibility with the city before signing a roofing contract, since starting early could affect whether the work qualifies.",
+   "src": "https://wiss.fm/news/2024/03/28/the-program-will-provide-financial-assistance-to-eligible-homeowners",
+   "src_name": "WISS, Racine homeowner repair and enhancement program (March 28, 2024)"
+  }
+ ]
+}

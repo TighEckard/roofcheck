@@ -1,0 +1,34 @@
+{
+ "key": "Dallas|TX",
+ "office": "City of Dallas Planning and Development, Building Inspection",
+ "src": "https://dallascityhall.com/departments/sustainabledevelopment/Pages/storm_damage_repair_info.aspx",
+ "src_name": "City of Dallas Planning and Development, Storm Damage Repair Information",
+ "facts": [
+  "Replacing large areas of a roof or an entire roof requires a re-roof permit; minor roofing or roof vent repairs do not need a permit.",
+  "When damage is limited to shingles and decking, a roofing permit can be obtained over the counter or online; damage to roof joists or rafters requires a building permit.",
+  "Temporary measures such as tarps to prevent further water damage do not need a permit.",
+  "Registered contractors can apply for trade permits online; homeowners doing their own repairs use the Homeowner's Exemption from Contractor Registration form.",
+  "Building permit applications go to the Oak Cliff Municipal Center, 320 E. Jefferson Blvd., Room 118; questions: 214-948-4480."
+ ],
+ "faq": "Yes: the City of Dallas requires a re-roof permit to replace large areas or an entire roof, while minor roofing repairs and temporary tarps need no permit.",
+ "notes": [
+  {
+   "h": "The October 20, 2019 North Dallas tornado",
+   "p": "On the night of October 20, 2019, a tornado cut across North Dallas, and the National Weather Service in Fort Worth rated the strongest damage EF3 with winds near 140 mph. Its survey traced the first damage near Interstate 35E and Walnut Hill Lane. From there the path ran east between Walnut Hill and Royal Lane, through Preston Hollow, to near North Central Expressway and Forest Lane, and more damage turned up near Audelia Road and Buckingham Road in Richardson. The same storms produced EF1 damage in Rowlett and Sachse with winds estimated at 100 mph. For homes hit by a storm like this, the city's storm repair rules matter: a tarp needs no permit, but replacing large areas of roof takes a re-roof permit, and any damaged rafters or joists call for a full building permit.",
+   "src": "https://weather.gov/fwd/tornadoes-october2019",
+   "src_name": "National Weather Service Fort Worth, October 20, 2019 Tornadoes"
+  },
+  {
+   "h": "The June 13, 2012 Dallas hailstorm",
+   "p": "Late in the afternoon of June 13, 2012, storms moved across Dallas, Collin and Fannin counties and dropped hail the National Weather Service in Fort Worth described as baseball size at 2.75 inches, orange size at 3 inches and softball size at 4.25 inches. Many cars and houses were badly damaged. Early estimates put the cost at about $900 million, and an NWS table based on Insurance Council of Texas figures ranks it fourth among the costliest hailstorms in Texas at an estimated $901 million in 2013 dollars. Hail this large can crack shingles, split wood shakes and dent metal panels even when the damage is hard to see from the ground. After a hail event in Dallas, have the roof inspected before insurance deadlines pass, and if large areas or the whole roof must be replaced, the city requires a re-roof permit for the work.",
+   "src": "https://www.weather.gov/fwd/June132012",
+   "src_name": "National Weather Service Fort Worth, June 13, 2012 Hailstorm"
+  },
+  {
+   "h": "What Dallas allows right after a storm",
+   "p": "The City of Dallas keeps a storm damage page that sorts repair work by what kind of permit it needs. Temporary protection, such as tarping a roof to keep more water out, needs no permit at all, and neither do minor roofing or roof vent repairs. If the damage is limited to shingles and decking, a roofing permit can be pulled over the counter or online. Replacing large areas of roof or the whole roof needs a re-roof permit, and replacing structural members such as joists or rafters needs a building permit. The city has offices at the Oak Cliff Municipal Center, on Greenville Avenue in the northeast and on North Stemmons in the northwest. Contractors must be registered with the city to apply online for trade permits. Homeowners who do their own repairs can file the city's Homeowner's Exemption from Contractor Registration form instead, so ask any storm-chasing crew to show its Dallas registration first.",
+   "src": "https://dallascityhall.com/departments/sustainabledevelopment/Pages/storm_damage_repair_info.aspx",
+   "src_name": "City of Dallas Planning and Development, Storm Damage Repair Information"
+  }
+ ]
+}

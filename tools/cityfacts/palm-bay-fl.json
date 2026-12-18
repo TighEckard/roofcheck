@@ -1,0 +1,25 @@
+{
+ "key": "Palm Bay|FL",
+ "office": "City of Palm Bay Building Department",
+ "src": "https://www.palmbayfl.gov/government/city-departments-a-to-e/building-permits-inspections/building-permits-faqs",
+ "src_name": "City of Palm Bay, Building Permits FAQs",
+ "facts": [
+  "The city's building permits FAQ lists re-roofing among types of work that may need a building permit.",
+  "The Building Department can be reached at 321-953-8924 or permitinfo@palmbayfl.gov."
+ ],
+ "faq": "Most likely: the City of Palm Bay lists re-roofing among projects that may need a building permit, so confirm with the Building Department at 321-953-8924 before work starts.",
+ "notes": [
+  {
+   "h": "Hurricane Milton on Florida's Space Coast",
+   "p": "Hurricane Milton made landfall near Siesta Key at 8:30 p.m. on October 9, 2024, as a Category 3, then crossed the peninsula toward the Atlantic. The National Weather Service in Melbourne, whose area covers Palm Bay, reports that east central Florida saw hurricane-force gusts, flooding and a tornado outbreak between October 8 and 11, with 19 tornadoes counted and at least 16 confirmed in the region. Wind towers at Kennedy Space Center and Cape Canaveral recorded gusts as high as 76 knots, and a station on Dairy Road in Melbourne measured pressure down to 977.5 millibars. The office notes its point readings likely missed the true peaks. For Palm Bay homes, the takeaway is that a storm landing on the Gulf side can still deliver damaging gusts and spin-up tornadoes on the Atlantic side. After a storm like this, check for missing shingles, lifted ridge caps and loose flashing, and photograph any damage before temporary repairs.",
+   "src": "https://www.weather.gov/media/mlb/TropicalEventSummary/PSHMLB_2024AL14_Milton_Summary.pdf",
+   "src_name": "NWS Melbourne, Post-Tropical Cyclone Report: Hurricane Milton"
+  },
+  {
+   "h": "Palm Bay's SHIP housing repair strategies",
+   "p": "The City of Palm Bay administers the State Housing Initiatives Partnership program using money from the Florida Housing Finance Corporation. Its listed strategies include owner-occupied housing rehabilitation, demolition and reconstruction, emergency assistance, purchase assistance with rehabilitation and mitigation, and disaster assistance that is funded only when a disaster has been declared. The program serves single-family, owner-occupied households with very low, low and moderate incomes, using state income limits adjusted for family size. The city sets aside 20% of funds for special needs households and 10% for administration. At the time the page was checked, the city stated that its housing rehab waitlist was closed, and the purchase assistance with rehabilitation program was handled by an outside housing agency at 321-253-0053. Homeowners who cannot afford a needed roof replacement should keep an eye on the city's housing page for the waitlist to reopen, and after a declared storm, ask whether disaster assistance funding has been made available.",
+   "src": "https://www.palmbayfl.gov/government/city-departments-f-to-z/housing-programs/programs",
+   "src_name": "City of Palm Bay, Housing Programs"
+  }
+ ]
+}

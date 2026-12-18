@@ -1,0 +1,25 @@
+{
+ "key": "Eau Claire|WI",
+ "office": "City of Eau Claire Inspections Division",
+ "src": "https://www.eauclairewi.gov/government/our-divisions/inspections/when-is-a-permit-required",
+ "src_name": "City of Eau Claire, When is a Permit Required?",
+ "facts": [
+  "The city's permit guide lists re-roofing among the work that requires a permit and names a separate roofing permit.",
+  "Questions go to the Inspections Division at 715-839-4947 or inspections@eauclairewi.gov."
+ ],
+ "faq": "Yes: the City of Eau Claire lists re-roofing among the projects that require a permit from its Inspections Division.",
+ "notes": [
+  {
+   "h": "Eau Claire's record snow and what it means for roofs",
+   "p": "According to the Wisconsin State Climatology Office, Eau Claire averages 55.4 inches of snow a season under the 1991 to 2020 normals, but recent winters have gone far beyond that. The 2018 to 2019 season set the record at 98.8 inches, and February 2019 alone brought 53.7 inches, the snowiest month on record. Calendar year 2019 totaled 116.4 inches. The biggest single day was 22 inches on December 11, 2010, and the deepest snow cover on record was 40 inches on February 26, 1929, in a record that goes back to 1893. Heavy, long-lasting snow loads stress older rafters, and repeated thaw and freeze along the eaves can push meltwater under shingles. When you reroof here, ask about a self-adhering ice barrier at the eaves, good attic ventilation and insulation to limit ice dams, and a check of the decking and framing once the old roof is off.",
+   "src": "https://climatology.nelson.wisc.edu/first-order-station-climate-data/eau-claire-climate/historical-snowfall",
+   "src_name": "Wisconsin State Climatology Office, Historical Eau Claire Snowfall Data"
+  },
+  {
+   "h": "City rehab loans that can cover a new roof",
+   "p": "The City of Eau Claire Housing Division runs a rehabilitation loan program funded through Community Development Block Grant dollars, and roof replacement is on its list of eligible work. Qualifying owners can borrow up to $20,000 at 0 percent interest, plus up to $7,000 in grants, though the loan cannot exceed 50 percent of the property's value. Households at or below 50 percent of area median income get a deferred loan repaid when the home is sold, transferred, leased or vacated, while those between 50 and 80 percent repay in monthly installments. The house must be inside city limits, at least 25 years old and assessed at no more than $165,750, and the owner must have held it for at least a year with taxes current. Any code failures and lead paint hazards found in the inspection must also be fixed. The city notes a two-year waiting list, so apply early if an aging roof is on the horizon.",
+   "src": "https://eauclairewi.gov/services/housing-rehabilitation-loan",
+   "src_name": "City of Eau Claire, Housing Rehabilitation Loan Program"
+  }
+ ]
+}
