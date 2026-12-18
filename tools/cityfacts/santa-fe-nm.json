@@ -1,0 +1,30 @@
+{
+ "key": "Santa Fe|NM",
+ "office": "City of Santa Fe Land Use Department",
+ "src": "https://santafenm.gov/media/files/land_use/MASTERBP_REROOF_APPLICATION_2023_1.pdf",
+ "src_name": "City of Santa Fe Land Use Department, Re-Roof Permit Application",
+ "facts": [
+  "The city uses a dedicated re-roof permit application for both residential and commercial roofs, and re-roof permits must be submitted online through the city's online CSS portal.",
+  "Applicants submit a roof plan showing the roof system type, slope and drainage, plus the manufacturer's specifications and installation instructions.",
+  "The application asks for the number of existing roof layers and the roof classification (A, B or C).",
+  "Contractors list both a state license number and a city license number; the form also includes an owner/builder option.",
+  "Properties in a historic preservation district or the escarpment overlay district need pre-approval where applicable.",
+  "Plan check, water budget and permit fees apply, with payment instructions sent by email once the permit is approved.",
+  "All commercial re-roof projects require professional seals."
+ ],
+ "faq": "Yes, the City of Santa Fe requires a re-roof permit, submitted online through the Land Use Department's portal, with extra pre-approval for homes in historic or escarpment districts.",
+ "notes": [
+  {
+   "h": "Roof work in Santa Fe's historic districts",
+   "p": "Santa Fe has five historic districts, and the city's Historic Preservation Division reviews changes to buildings inside them. If you plan to alter, modify or build on a property in one of these districts, you must first file a Historic Districts Application Request, and the division must sign off before the city will issue a construction permit. That matters for roofing, because the city's re-roof permit form also flags historic districts for pre-approval. The good news is that staff can approve general maintenance and minor alterations on their own, without a public hearing. Larger changes go to the Historic Districts Review Board, which holds public hearings and decides on alterations and new construction. Once you send in the request form, a planner is assigned to your case and explains what to submit and how long it will take. Start this step early, because the roofing permit cannot move forward until the historic review is done.",
+   "src": "https://www.santafenm.gov/historic_preservation",
+   "src_name": "City of Santa Fe, Historic Preservation"
+  },
+  {
+   "h": "The September 2013 floods and other Santa Fe weather extremes",
+   "p": "The National Weather Service in Albuquerque ranks the September 11-13, 2013 rains among the top weather events in New Mexico for the 2010s. Santa Fe picked up 4.32 inches during the event, a new September record for the city, and totals of 3 to 6 inches were common across the region, with some spots near 10 inches. On a flat roof with parapet walls, water has to drain through a few openings, so a long soaking rain quickly shows any clogged drain or worn coating. The same list includes the February 3, 2011 Arctic outbreak, when Santa Fe Airport hit an all-time record low of 18 degrees below zero. Deep cold like that can split old roof coatings and freeze water left standing on a roof. Before the summer storm season and before winter, clear roof drains and check the roof surface for cracks.",
+   "src": "https://www.weather.gov/media/abq/LocalStudies/Decade2010s-Top6.pdf",
+   "src_name": "National Weather Service Albuquerque, Top 6 Weather Events of the 2010s"
+  }
+ ]
+}

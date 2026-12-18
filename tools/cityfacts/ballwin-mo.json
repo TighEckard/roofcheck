@@ -1,0 +1,26 @@
+{
+ "key": "Ballwin|MO",
+ "office": "City of Ballwin Building Inspections Department, 1 Government Ctr, Ballwin, MO 63011",
+ "src": "https://www.ballwin.mo.us/Building-Permits-and-Occupancy-Inspection-Information/",
+ "src_name": "City of Ballwin, Building Permits and Occupancy Inspection Information",
+ "facts": [
+  "The city states that building permits are required for all kinds of construction.",
+  "Permit applications are submitted through the city's MyGov online portal.",
+  "Occupied buildings must be inspected and certified for compliance with the Ballwin Housing Code before new occupants move in.",
+  "The Building Inspections Department can be reached at 636-227-2129."
+ ],
+ "notes": [
+  {
+   "h": "Hail and wind on March 14, 2025",
+   "p": "March 14, 2025 brought a long day of rough weather to west St. Louis County. The National Weather Service office in St. Louis noted strong winds in the afternoon, even before storms formed, and posted a photo of a tree blown down in Ballwin. That night, storms moved through. At 9:34 p.m., hail 0.70 inch across was measured 2 miles south of Ballwin, and two minutes later quarter-size hail of 1.00 inch was reported 1 mile north of neighboring Manchester. The same storm system dropped an EF-2 tornado that touched down near Marquette High School in Chesterfield at about 9:16 p.m., with estimated peak winds of 122 mph, and a path 30.9 miles long. Hail around an inch can bruise and crack asphalt shingles, dent gutters and vents, and knock granules loose, even when nothing looks wrong from the street. After a night like this, check for granules in downspouts and dents on metal parts.",
+   "src": "https://weather.gov/lsx/3_14_25",
+   "src_name": "National Weather Service St. Louis, March 14, 2025 Severe Weather Event"
+  },
+  {
+   "h": "Home Improvement Program for Ballwin owners",
+   "p": "Ballwin takes part in St. Louis County's Home Improvement Program, a federally funded effort run by the county's Office of Community Development together with the city. Qualifying homeowners can get up to $7,500 in repairs at no cost, a limit in place since September 1, 2022. Roofing is on the list of covered work, along with electrical, plumbing, heating and cooling, water heaters, tuck-pointing, foundations, insulation and tree work. To qualify, you must own and live in the home, be current on real estate taxes, and not have used the program before. Household adjusted gross income must fall under a limit tied to family size, for example less than $53,150 for one person and less than $75,900 for a family of four. The city notes that some Social Security income may not count in the income figure for seniors. Funding is limited, so owners with an aging roof should apply through St. Louis County early.",
+   "src": "https://ballwin.mo.us/Home-Improvement-Program",
+   "src_name": "City of Ballwin, Home Improvement Program"
+  }
+ ]
+}

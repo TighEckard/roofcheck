@@ -1,0 +1,26 @@
+{
+ "key": "San Mateo|CA",
+ "office": "City of San Mateo Building Division, City Hall, 330 West 20th Avenue, San Mateo, CA 94403",
+ "src": "https://www.cityofsanmateo.org/481",
+ "src_name": "City of San Mateo, Building Division",
+ "facts": [
+  "A permit is required for any construction, repair, improvement, modification or demolition.",
+  "Roof sheathing repair can be permitted over the counter.",
+  "A roof nail inspection is required after the roof deck is installed and before any roofing materials are applied.",
+  "Contractors must be licensed and keep insurance and a city business license."
+ ],
+ "notes": [
+  {
+   "h": "The winter storms of 2022 and 2023",
+   "p": "Between December 26, 2022 and January 17, 2023, the Bay Area was hit by about six storm systems in a row, a stretch the National Weather Service office in Monterey called three weeks of hazardous weather. San Francisco International Airport set a 23-day rainfall record with 15.28 inches. Before the storms began, most of the Bay Area had received only about 5 to 7 inches since October 1. Downtown San Francisco picked up 17.64 inches over the same period and set a daily record of 5.46 inches on December 31. The weather service also noted wind gusts above 100 mph in parts of California around January 4 and 5, along with surf over 30 feet on the coast. For homes in San Mateo, weeks of steady rain are a hard test for older roofs, flashing and gutters. Small leaks that stay hidden in a dry year can show up quickly, so it pays to check the attic during and after a wet winter.",
+   "src": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+   "src_name": "National Weather Service San Francisco Bay Area, Atmospheric Rivers December 2022 to January 2023"
+  },
+  {
+   "h": "Home repair help for San Mateo homeowners",
+   "p": "The City of San Mateo runs and supports several programs that help lower-income homeowners keep their houses safe. The main one is a home rehabilitation loan for low-income owners. It offers deferred payment loans of up to $60,000 with a 20-year term at 3% interest, and it can be used to fix code violations, termite and dry rot damage, major building systems, health and safety problems, lead paint hazards, and energy or water upgrades. The city also uses federal Community Development Block Grant money to fund nonprofit partners that do minor repairs for income-qualified owners, such as safety fixes, accessibility changes and energy efficiency work. Partner groups listed by the city handle items like doors, windows, electrical and plumbing repairs, seismic anchoring, grab bars and ramps. The city page does not list roofing by name, so ask the program staff whether a roof problem counts as a health and safety repair for your home.",
+   "src": "https://www.cityofsanmateo.org/3895",
+   "src_name": "City of San Mateo, Home Repair Programs"
+  }
+ ]
+}

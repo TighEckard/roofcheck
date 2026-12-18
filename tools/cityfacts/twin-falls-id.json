@@ -1,0 +1,17 @@
+{
+ "key": "Twin Falls|ID",
+ "notes": [
+  {
+   "h": "Twin Falls design loads for homes",
+   "p": "The City of Twin Falls posts the design numbers that home builders and roofers in town must plan around. Houses are checked against a 115 mph wind gust speed, usually with wind exposure B, though some open parts of the city are rated exposure C. The ground snow load is 15 pounds per square foot, but a local ordinance sets the minimum roof design load at 25 pounds per square foot, which is higher than the snow figure alone. Frost depth is 24 inches, weathering risk is rated severe, and the winter heating design temperature is 2 degrees. Termite risk is listed as none to slight. The city does not require an ice barrier underlayment along the eaves; instead it tells installers to follow the roof maker's own underlayment instructions. Homes fall under the 2018 International Residential Code and 2018 energy code, both with Idaho amendments. When you replace a roof, ask how the new deck, fasteners and underlayment meet these local numbers.",
+   "src": "https://tfid.org/780/Design-Criteria-Residential",
+   "src_name": "City of Twin Falls, Design Criteria Residential"
+  },
+  {
+   "h": "The August 11, 2015 outflow winds",
+   "p": "Summer thunderstorms in southern Idaho often push a rush of cool air, called an outflow boundary, far ahead of the rain. The National Weather Service office in Boise reviewed one such event on August 11, 2015. The official station at Twin Falls recorded a top gust of 33.4 mph, but a weather network site elsewhere in Twin Falls County caught a much stronger gust of 50 mph. The temperature fell 11 degrees as the boundary passed. The weather service also noted downed tree branches, some 8 to 10 inches thick, elsewhere in its area that week. The lesson for Twin Falls homeowners is that one airport reading can miss the strongest wind nearby, so a gust well above the official number may have hit your street. After a dry, gusty storm, walk around the house and look for lifted shingle tabs, loose ridge caps, bent gutters and branches resting on the roof.",
+   "src": "https://weather.gov/boi/BoiseCWAAugust2015WindEvents",
+   "src_name": "National Weather Service Boise, August 2015 Wind Events"
+  }
+ ]
+}

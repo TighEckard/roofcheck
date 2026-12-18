@@ -1,0 +1,26 @@
+{
+ "key": "Medford|OR",
+ "src": "https://www.medfordoregon.gov/Government/Departments/Building-Safety/Require-a-Permit",
+ "src_name": "City of Medford, Do I Need a Building Permit?",
+ "facts": [
+  "A re-roof on a residential structure is listed under projects where a permit may be required, and the city asks owners to call for guidance.",
+  "Reroofing a commercial building is listed among projects that require a permit.",
+  "Gutters and downspouts are listed among projects that do not require a permit.",
+  "Building questions can be sent to Building@cityofmedford.org."
+ ],
+ "faq": "It depends on the job: the City of Medford lists a residential re-roof as work that may require a permit and asks homeowners to call the city for guidance.",
+ "notes": [
+  {
+   "h": "Medford's wildfire building rule",
+   "p": "In mid-October 2019, the Medford City Council approved a rule that requires ignition-resistant roofing, siding and decking on new homes built in the city's designated wildfire hazard zones, according to Jefferson Public Radio. The station reported that Medford was the first city in Oregon to adopt such a rule. It does not cover all of Medford. It applies to new construction in the hazard zones on the edges of town, mostly in the hillsides. The city estimated the extra cost at a few thousand dollars for a new 1,200 square foot home. The rule became possible after the Oregon Building Codes Division adopted a state amendment in 2019 that lets local governments use these standards. A 2018 U.S. Forest Service analysis found nearly 30,000 Medford homes in wildfire-prone areas, second in Oregon only to Bend. Even if your home is older and not covered, choosing fire-resistant roofing during a replacement is worth discussing with your contractor.",
+   "src": "https://www.ijpr.org/post/wildfire-resistant-building-materials-required-some-new-homes-medford",
+   "src_name": "Jefferson Public Radio, Wildfire-Resistant Building Materials Required For Some New Homes In Medford"
+  },
+  {
+   "h": "The November 2019 bomb cyclone",
+   "p": "On November 25-26, 2019, a rapidly strengthening storm, often called a bomb cyclone, swept into southern Oregon and northern California. The National Weather Service office in Medford reported that the city set a November record for low air pressure at 981.4 millibars, its second-lowest reading ever. The lowest on record in Medford is 978.0 millibars, set on January 20, 2010. Wind gusts of 60 to 80 mph were common along the coast and on higher ground inland, and the Cape Blanco Coast Guard station measured a gust of 106 mph. One to two feet of snow fell on the higher passes along Interstate 5, which closed in both directions. Downed trees and power lines caused widespread outages. Falling limbs can do serious harm to a roof. Trim large branches that hang over your roof, and after a big wind event, check for missing shingles, dented vents and damaged flashing.",
+   "src": "https://www.weather.gov/media/mfr/winter2019.pdf",
+   "src_name": "National Weather Service Medford, Winter 2019 Newsletter"
+  }
+ ]
+}
