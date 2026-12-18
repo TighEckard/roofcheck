@@ -1,0 +1,29 @@
+{
+ "key": "Philadelphia|PA",
+ "office": "City of Philadelphia Department of Licenses & Inspections",
+ "src": "https://www.phila.gov/media/20260806124639/PB_012_F-EZ-Re-Roofing-Permit-Standard-2021-Code.pdf",
+ "src_name": "City of Philadelphia L&I, EZ Permit Standard: Re-Roofing",
+ "facts": [
+  "L&I's EZ re-roofing permit covers installing new roof coverings on existing roofs without submitted plans, as long as every condition of the standard is met; any deviation can lead to the permit being revoked.",
+  "Work falls outside the EZ route if it involves a historic building without prior approval, replacing more than 10% of the roof sheathing, raising the design gravity load by more than 5%, or new penetrations such as skylights.",
+  "All existing layers must be removed if the roof is water-damaged or deteriorated, has wood shake, slate, clay, cement, or asbestos-cement tile, or already has two or more coverings.",
+  "Deteriorated or damaged vent flashing, metal edging, drain outlets, drain collars, and counter-flashing may not be reused; slate, clay, or cement tiles in good condition may be reinstalled.",
+  "Any change to roof insulation must meet the 2021 IECC at R-49 or greater.",
+  "The manufacturer's installation instructions must be submitted with the application, and a roof certification from a licensed contractor must be available at final inspection; the inspector must be told if damaged sheathing is found during tear-off."
+ ],
+ "faq": "Philadelphia L&I issues an EZ re-roofing permit, with no plans required, for putting new roof coverings on an existing roof when the job meets the conditions in its EZ Re-Roofing standard.",
+ "notes": [
+  {
+   "h": "Ida's remnants, September 2021",
+   "p": "When the remnants of Hurricane Ida crossed the region on September 1, 2021, the National Weather Service office serving Philadelphia documented serious flooding across the city. The Schuylkill River gauge at Philadelphia hit flood stage around 9 PM that night and was forecast to crest at about 16.35 feet the next morning, a level the agency classified as major flooding. Frankford Creek in the Northeast reached 11.03 feet, also major flooding, and Cobbs Creek just beyond the city line rose to 8.24 feet. Tornadoes were reported in nearby Montgomery County and across the river in Camden County, New Jersey. Preliminary figures put the death toll in the local forecast area at 22, with damage expected to reach into the billions of dollars. Storms like this drive rain sideways and test every seam, so after heavy wind-driven rain it is wise to check flashing at chimneys, parapets, and party walls for new leaks.",
+   "src": "https://www.weather.gov/phi/EventReview20210901",
+   "src_name": "National Weather Service Mount Holly, September 1: Remnants of Ida"
+  },
+  {
+   "h": "Insulation rules when a roof is torn off",
+   "p": "Philadelphia's Department of Licenses and Inspections publishes an FAQ on how the energy code applies when a roof covering is replaced, which matters for the many flat and low-slope roofs in the city, particularly on commercial and mixed-use buildings. L&I draws a line between a replacement, where the old covering comes off and a new one goes on, and a recover, where a new membrane is laid over the existing one; the FAQ addresses replacements only. If the existing insulation sits entirely above the deck and has to be removed or is damaged, the new insulation must meet the current requirements for new construction, and the roof's R-value can never be lowered. Undamaged substrate does not have to be stripped. There is a relief valve: where parapet height, flashing limits, equipment curbs, window sills, or door thresholds make thicker insulation impractical, the new layer may simply match the old R-value, though that exception does not apply to certain changes of occupancy.",
+   "src": "https://www.phila.gov/media/20250519125910/PB_004_FAQ-Roof-Covering-Replacement_-Energy-Code-2021-code.pdf",
+   "src_name": "City of Philadelphia L&I, PB_004 FAQ: Roof Covering Replacement and Energy Code (2021 Code)"
+  }
+ ]
+}

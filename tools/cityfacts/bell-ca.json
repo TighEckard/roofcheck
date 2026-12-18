@@ -1,0 +1,27 @@
+{
+ "key": "Bell|CA",
+ "office": "City of Bell Building and Safety (Community Development)",
+ "src": "https://www.cityofbell.gov/City-Hall/Community-Development/Building-and-Safety/Building-Permits",
+ "src_name": "City of Bell, Building Permits",
+ "facts": [
+  "The City of Bell says building permits are required for many kinds of projects, from new construction to fences, fireplaces, and signs.",
+  "A permit is issued after the Planning Division approves a complete set of plans and the sewer fee has been paid.",
+  "Permit costs vary by type of construction; Bell uses Los Angeles County fee schedules increased by one and a half times.",
+  "The city refers homeowners and contractors to the Contractors State License Board for licensing information.",
+  "Building and Safety can be reached at (323) 588-6211 or at 6330 Pine Ave, Bell, CA 90201."
+ ],
+ "notes": [
+  {
+   "h": "Bell's mid-century housing stock",
+   "p": "Bell's adopted 6th-cycle Housing Element paints a picture of a dense, mostly renter city with an older building stock. The state Department of Finance counted 9,298 housing units in Bell in 2020, and 4,764 of them, about 51 percent, were single-family detached homes, while roughly 36 percent of the stock was in larger multifamily buildings. Only about 29 percent of residents own their homes. The plan notes that the biggest share of Bell's homes went up during the 1950s, earlier than the regional peak in the 1970s, which means a large number of houses are now roughly 70 years old. A city windshield survey found most homes did not need major work, but it flagged 253 units as needing substantial rehabilitation and 12 needing renovation so extensive it could cost more than the home is worth. For owners of these postwar houses, a roof replacement is often a chance to check the deck and framing underneath.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/bell-6th-adopted021122.pdf",
+   "src_name": "California HCD, City of Bell 6th Cycle Housing Element (adopted)"
+  },
+  {
+   "h": "Bell's Residential Rehabilitation Program",
+   "p": "Bell uses part of its federal Community Development Block Grant money, passed through the Los Angeles County Development Authority, for a Residential Rehabilitation Program aimed at homeowners. In the city's public hearing materials for fiscal year 2026-27, Bell listed a total of $502,926 in available CDBG funds, made up of a new $378,277 allocation and $124,649 carried over from earlier years. Of that, $121,536 was set aside for residential rehabilitation, down from $137,065 the year before, with roughly four projects expected. The program is for low- and moderate-income owners of single-family homes, who may receive either a grant or a deferred loan of up to $25,000 for eligible improvements. The hearing document does not spell out which repairs qualify, so a homeowner facing a worn-out roof should contact the city to ask whether roofing is covered and how to apply, keeping in mind that funding supports only a handful of homes each year.",
+   "src": "https://www.cityofbell.gov/files/assets/city/v/1/city-clerk/documents/agendas/1-28-26-public-hearing.pdf",
+   "src_name": "City of Bell, FY 2026-27 CDBG Public Hearing"
+  }
+ ]
+}

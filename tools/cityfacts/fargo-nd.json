@@ -1,0 +1,25 @@
+{
+ "key": "Fargo|ND",
+ "office": "City of Fargo Inspections Department",
+ "src": "https://fargond.gov/city-government/departments/inspections/faqs",
+ "src_name": "City of Fargo, FAQs",
+ "facts": [
+  "The Fargo Inspections Department FAQ states that the city does not require permits for replacing or covering shingles.",
+  "The same FAQ lists finish work such as new cabinets, painting, and flat work as other jobs that do not need a permit."
+ ],
+ "faq": "According to the City of Fargo Inspections FAQ, a permit is not required to replace or cover shingles on a roof in Fargo.",
+ "notes": [
+  {
+   "h": "The 1957 Fargo F5 tornado",
+   "p": "On the evening of June 20, 1957, one of the most violent tornadoes in North Dakota history tore through Fargo. The National Weather Service office in Grand Forks notes that the storm was later rated F5 on the Fujita scale, the top of that scale, and that its track ran roughly 9 miles with a width of up to about 700 feet. North Fargo took much of the impact, and the Golden Ridge neighborhood is mentioned as a place where a family rode out the storm in their basement. Debris was carried an astonishing distance, landing near Rochert, Minnesota, about 54 miles away. The event became a landmark case for tornado researchers. For homeowners today, it is a reminder that the Red River Valley sits in an area where severe convective storms are a real threat, and that roof decking, fastening, and attachment to the walls matter as much as the shingles themselves when high winds hit.",
+   "src": "https://www.weather.gov/fgf/fargo57tornado",
+   "src_name": "National Weather Service Grand Forks, Fargo 1957 F5 Tornado"
+  },
+  {
+   "h": "Golf-ball hail in the metro, July 2023",
+   "p": "Summer hail is a recurring concern for roofs in the Fargo area. On the afternoon of July 13, 2023, thunderstorms dropped hail across eastern North Dakota, and the National Weather Service in Grand Forks reported stones as large as golf balls in the Fargo-Moorhead metro. Reports logged between about 4:26 and 4:50 PM included 1.50-inch hail just west-northwest of West Fargo, 1.25-inch hail three miles south of Fargo, and one-inch hail at points south-southwest of Fargo and southeast of West Fargo. South Fargo saw enough ice on the ground that a snowblower was used to clear it. Hail around an inch or larger can bruise or crack asphalt shingles, knock granules loose, and dent metal flashing and gutters, so a careful look at the roof after an event like this is worthwhile even when no leak is visible yet.",
+   "src": "https://www.weather.gov/fgf/July_13_2023_Hail_Event",
+   "src_name": "National Weather Service Grand Forks, July 13, 2023 Hail Event"
+  }
+ ]
+}
