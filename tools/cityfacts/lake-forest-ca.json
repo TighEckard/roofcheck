@@ -1,0 +1,34 @@
+{
+ "key": "Lake Forest|CA",
+ "office": "City of Lake Forest Building Department",
+ "src": "https://www.lakeforestca.gov/sites/default/files/2023-02/2022%20Updated%20BLDG%20Forms/Handouts/2022-%20Residential%20Reroof.pdf",
+ "src_name": "City of Lake Forest, Residential Reroof handout (2022)",
+ "facts": [
+  "Residential reroofing in Lake Forest requires a permit from the Building Department, and the work follows Section 1512 of the 2022 California Building Code; a homeowners association may also review the project and can have stricter rules.",
+  "All existing layers must be torn off to the deck if the old roof is water soaked or deteriorated, is wood shake, slate, clay, cement or asbestos-cement tile, or already has two or more roof coverings.",
+  "Only one overlay is allowed over existing asphalt or wood shingles, and a Class A roof covering is required; new roofing may not go over existing wood shakes or shingles unless that assembly is tested and listed for the required rating.",
+  "Tile weighing 6 pounds per square foot or less can be installed after tear-off without structural calculations but needs an ICC report number or equivalent; heavier tile requires calculations from a licensed engineer or architect and a dimensioned framing plan.",
+  "The homeowner or contractor must provide a ladder for every roof inspection, and inspections are required before roofing is covered, including after tear-off and new sheathing and after the new covering is installed."
+ ],
+ "faq": "Yes. Lake Forest requires a Building Department permit for residential reroofing, and the new roof must be a Class A covering, with HOA review possibly required as well.",
+ "notes": [
+  {
+   "h": "Wildfires that reached Lake Forest's edges",
+   "p": "Lake Forest's Local Hazard Mitigation Plan lists several wildfires that have threatened the city from the nearby canyons. The Santiago Canyon Fire, started by an arsonist on October 21, 2007, burned more than 28,000 acres, destroyed 32 structures and damaged 12; flames reached backyards in Foothill Ranch and Portola Hills, although no homes were lost there. The Holy Fire, which began in Holy Jim Canyon on August 6, 2018, burned more than 23,000 acres and destroyed 24 structures, and thousands of Lake Forest residents were evacuated. In 2020 came two more: the Silverado Fire, sparked on October 26 near Irvine, burned nearly 13,000 acres, and the Bond Fire that December burned nearly 7,500 acres in the Santiago Canyon area, destroyed more than 30 structures and forced 25,000 residents to evacuate. The plan also notes that Santa Ana winds in fall and winter can reach 80 mph, and wind like that can carry embers well ahead of a fire front onto Lake Forest roofs.",
+   "src": "https://www.lakeforestca.gov/sites/default/files/lake-forest/departments/Community%20Development/LHMP/City%20of%20Lake%20Forest%20LHMP.pdf",
+   "src_name": "City of Lake Forest, Local Hazard Mitigation Plan"
+  },
+  {
+   "h": "Lake Forest's 2025 fire hazard severity zone maps",
+   "p": "On March 24, 2025, CAL FIRE sent Orange County cities, including Lake Forest, new Fire Hazard Severity Zone maps for the areas each city is responsible for. The maps rate land as Moderate, High or Very High hazard, and the city said the new boundaries are larger than those on the 2007 CAL FIRE map that Lake Forest had been using. The zones matter for roofing because they decide where California's defensible space standards and wildland-urban interface building codes apply, and they can come up in real estate disclosures. State law gave the city 30 days to put the maps out for public review, 120 days to adopt them by ordinance and another 30 days to file them with the state Board of Forestry and Fire Protection. If you live in Foothill Ranch, Portola Hills or another Lake Forest neighborhood near the canyons, check the adopted map before choosing roofing, vents and gutter guards, since a zone change can bring stricter material rules.",
+   "src": "https://www.lakeforestca.gov/node/2737",
+   "src_name": "City of Lake Forest, State Fire Marshal Releases New Fire Severity Hazard Map for Lake Forest"
+  },
+  {
+   "h": "Tile roofs and overlays in Lake Forest",
+   "p": "Lake Forest's reroof handout treats tile, slate and shake roofs differently from shingle roofs. Any existing clay, cement or asbestos-cement tile, slate or wood shake roof must be stripped to the deck rather than covered over. New tile that weighs 6 pounds per square foot or less can be laid after tear-off without structural calculations, as long as the product has an ICC evaluation report or equivalent. Anything heavier needs calculations from a licensed engineer or architect and a dimensioned framing plan, because the rafters may not have been sized for it. Metal roofing also needs an ICC report number and must follow the maker's instructions. On shingle roofs, Lake Forest allows only one overlay, and a home with two coverings already must be torn off. If a new roof over old wood creates a hidden combustible space, the whole old surface must first be covered with gypsum board, mineral fiber, glass fiber or another approved material.",
+   "src": "https://www.lakeforestca.gov/sites/default/files/2023-02/2022%20Updated%20BLDG%20Forms/Handouts/2022-%20Residential%20Reroof.pdf",
+   "src_name": "City of Lake Forest, Residential Reroof handout (2022)"
+  }
+ ]
+}

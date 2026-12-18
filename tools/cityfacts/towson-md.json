@@ -1,0 +1,34 @@
+{
+ "key": "Towson|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Towson is unincorporated, so building permits are issued by Baltimore County.",
+  "Baltimore County's permit page states that permits are not required for siding or roof repair.",
+  "If the property is in a Baltimore County Historic District or on the county Landmarks List, a permit is required for exterior work that affects its appearance, including roof work.",
+  "Residential alterations done by a private contractor require the contractor's Maryland Home Improvement License number.",
+  "The Department of Permits, Approvals and Inspections is in the County Office Building, 111 West Chesapeake Avenue, Towson, MD 21204, phone 410-887-3900, open weekdays 8:30 a.m. to 4:30 p.m."
+ ],
+ "faq": "Usually not. Baltimore County, which issues permits for Towson, says roof repair does not need a permit, but a permit is required if the home is in a county historic district or on the Landmarks List.",
+ "notes": [
+  {
+   "h": "The February 2010 snowstorms",
+   "p": "The back-to-back storms of February 2010 remain the heaviest snow test for roofs in the Towson area. The National Weather Service office for Baltimore and Washington measured 25.0 inches at BWI Airport, the official station for the Baltimore area, during the storm of February 5-6, with more than 30 inches in some spots in the northern part of the region. Only days later, the February 9-10 storm added another 19.5 inches at BWI. February 2010 ended with 50.0 inches, the snowiest month on record for Baltimore, and the 2009-2010 season reached 77.0 inches by March 1, well past the old record of 62.5 inches from 1995-96. Heavy, wet snow also brought down trees and power lines. Towson homeowners with older houses should remember that a second storm on top of an unmelted first one doubles the weight a roof has to carry.",
+   "src": "https://www.weather.gov/media/lwx/reporter/winter_spring_2010.pdf",
+   "src_name": "National Weather Service Baltimore/Washington, Winter-Spring 2010 newsletter"
+  },
+  {
+   "h": "Historic review for Towson-area homes",
+   "p": "Because Towson is the seat of Baltimore County, the county's preservation office is right in town, but its rules cover every county historic district and landmark. Any property on the Preliminary or Final Landmarks List, and every property inside a Baltimore County Historic District, needs historic review for exterior changes, whether the building is considered contributing or not. The county also says those exterior alterations need a building permit even when the same work elsewhere would not. Owners apply for a Certificate of Appropriateness, which the Landmarks Preservation Commission votes on using the county's Historic Design Guidelines and the Secretary of the Interior's Standards for Rehabilitation. The commission meets on the second Thursday of each month except August and December, and applications are due two weeks before each meeting. Owners can check the historic district and landmarks layers on the county's My Neighborhood map before planning a roof replacement.",
+   "src": "https://www.baltimorecountymd.gov/departments/planning/historic-preservation/historic-review",
+   "src_name": "Baltimore County, Historic Review"
+  },
+  {
+   "h": "Baltimore County housing rehabilitation loans",
+   "p": "Towson homeowners with limited incomes can look to Baltimore County's housing rehabilitation loans. The Single Family Rehabilitation Loan Program serves owner-occupied single-family homes in the county where household income is no more than 80 percent of area median, adjusted for family size. It pays for repairs to major systems, safety hazards, energy features, disability modifications and lead paint removal, with a maximum of $35,000, and the loan can be deferred or repaid monthly at a low interest rate. The county also administers the Maryland Housing Rehabilitation Program, which has the same income limit, covers single-family homes and properties with up to four rental units, charges zero to six percent interest over 20 years depending on income, and may offer deferred loans to very low-income families. The county page does not list roofs by name, so Towson owners should ask staff whether a failing roof counts as a safety hazard. Applications start with an appointment with the rehabilitation staff.",
+   "src": "https://baltimorecountymd.gov/departments/housing/housing-opportunities/loan-programs",
+   "src_name": "Baltimore County, Housing Rehabilitation Loan Programs"
+  }
+ ]
+}

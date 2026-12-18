@@ -1,0 +1,27 @@
+{
+ "key": "Barnstable|MA",
+ "office": "Town of Barnstable Building Division",
+ "src": "https://airport.townofbarnstable.us/Departments/Building/Permit_Applications_and_Forms/This-is-only-for--roof-siding-windows-doors-tents-stoves-and-weatherization.pdf",
+ "src_name": "Town of Barnstable, Building permit application for roof, siding, windows, doors, tents, stoves and weatherization",
+ "facts": [
+  "Barnstable uses a short-form building permit application that is only for roofs, siding, windows, doors, tents, stoves and weatherization; it has a line for roof work with no header change.",
+  "The application asks for the contractor's Construction Supervisor License number and the contractor's registration number, if applicable; it also asks for the estimated project cost.",
+  "Structures more than 75 years old, or in a historic district, must receive historic approval before the permit can be issued.",
+  "All permit applications are subject to the building official's approval before issuance, and inspections follow the state building code (780 CMR) procedures."
+ ],
+ "faq": "Yes. Barnstable handles roof replacement through a short-form building permit application, and if the house is more than 75 years old or in a historic district you need historic approval before the permit is issued.",
+ "notes": [
+  {
+   "h": "The July 23, 2019 tornado at Kalmus Beach",
+   "p": "Barnstable was hit directly by a tornado on July 23, 2019. The storm began as a waterspout and came ashore just west of Kalmus Beach in Barnstable at about 11:57 a.m., then tracked into Yarmouth before lifting around 12:07 p.m. The National Weather Service rated it a high-end EF1 with maximum winds of 110 mph, a path about 5.5 miles long and up to 250 yards wide, as reported by CBS Boston. In Yarmouth it tore the roof off a motel and uprooted dozens of trees, and a second EF1 struck Harwich minutes later. For Barnstable homeowners, the event is a reminder that summer thunderstorms, not just winter nor'easters, can bring hurricane-force gusts to the Cape. Shingles rated for high wind, nails placed where the manufacturer specifies, and well-sealed starter strips along eaves and rakes all help a roof hold on when gusts like these come in off the water. After any severe storm, look for lifted or missing shingles and loose flashing.",
+   "src": "https://www.cbsnews.com/boston/news/2-ef-1-tornadoes-touched-down-on-cape-cod",
+   "src_name": "CBS Boston, 2 EF-1 Tornadoes Touched Down On Cape Cod"
+  },
+  {
+   "h": "Old King's Highway rules for Barnstable roofs",
+   "p": "Part of Barnstable lies in the Old King's Highway Regional Historic District, and the town has its own Old King's Highway committee that reviews exterior changes there. The state regulation that governs the district, 972 CMR 3, matters for anyone re-roofing in that area. Ordinary repairs are excluded from review, and that has been read to include replacing shingles with the same material that is already on the house. Switching materials is different. Architectural wood-style asphalt shingles in black, gray or weatherwood, or natural cedar, can be allowed through a Certificate of Exemption if they suit the style and color of the building and are laid with no more than a five-inch exposure; a sample has to be submitted. Removing any portion of a structure in the district needs a certificate from the town committee, except in an emergency where the building inspector authorizes removal of a hazard first. Barnstable owners in the district should sort out this approval before the building permit is pulled.",
+   "src": "https://www.mass.gov/doc/972-cmr-3-excluded-and-exempt-features-and-activities/download",
+   "src_name": "Commonwealth of Massachusetts, 972 CMR 3.00: Excluded and Exempt Features and Activities (Old King's Highway Regional Historic District)"
+  }
+ ]
+}

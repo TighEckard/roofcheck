@@ -1,0 +1,33 @@
+{
+ "key": "Boise|ID",
+ "office": "City of Boise Planning and Development Services, Building Division",
+ "src": "https://www.cityofboise.org/departments/planning-and-development-services/building/homeowners-guide/",
+ "src_name": "City of Boise, Homeowner's Guide (Building)",
+ "facts": [
+  "Boise's homeowner guide lists re-roofing an existing structure among the projects that require a permit.",
+  "Homeowners can apply for roof, fence, window and siding permits and pay permit fees through the city's online permitting system.",
+  "Owners may do work on their own primary residence without registering as a contractor with the State of Idaho; if someone else does the work, that person must be a State of Idaho registered and licensed contractor in that trade.",
+  "The Building division is at 150 N Capitol Blvd, Boise, ID 83702, phone (208) 608-7070, open Monday to Friday, 8 a.m. to 5 p.m."
+ ],
+ "faq": "Yes. The City of Boise lists re-roofing an existing structure as work that needs a permit, which you can apply for online, and anyone other than the owner doing the work on their own home must be a State of Idaho registered contractor.",
+ "notes": [
+  {
+   "h": "Boise's Wildland Urban Interface overlay",
+   "p": "Parts of Boise sit inside a Wildland Urban Interface overlay zone, and building in those areas follows stricter fire-resistance rules. According to the City of Boise, the overlay applies to all new structures and additions built in the zone after its effective date, and to renovations that add more than 49 percent to a building's gross floor area. Repairs and restoration of historic buildings are exempt, as are interior-only renovations below that threshold. The overlay has two classes. Areas classed IR1, which generally cover the foothills, must use Class 1 ignition-resistant construction. Areas classed IR2, generally in the valley and desert parts of the city, must use Class 2. Roofs are one of the building parts the rules address, along with siding, eaves and soffits, and exterior doors and windows. The detailed requirements live in the Wildland Urban Interface Fire Code in Chapter 14 of the Boise City Code, so foothills owners planning an addition should read that chapter first.",
+   "src": "https://www.cityofboise.org/departments/planning-and-development-services/planning/zoning/zoning-districts/wildland-urban-interface-overlay/",
+   "src_name": "City of Boise, Wildland Urban Interface Overlay"
+  },
+  {
+   "h": "What Boise changed after the 2008 Oregon Trail fire",
+   "p": "The Boise Fire Department points to the fatal Oregon Trail fire of 2008 as the event that reshaped how the city handles wildfire risk where homes meet open land. Since then, according to the department, Boise has adopted new building and fire prevention codes written specifically for the wildland-urban interface, hired a Wildfire Mitigation Specialist and a Restoration Specialist, and formed an interdepartmental wildfire mitigation team. The city also helped build an Ada County Community Wildfire Protection Plan and has brought in more than $1 million in grants for fuel treatments, land restoration and outreach. For homeowners, there are two practical programs. A Citizen Fuel Reduction Policy covers residents whose property borders city-managed open space, and Firewise work can be funded through the city's Neighborhood Reinvestment Grant. There are seven Firewise Communities in Ada County. Boise owners on the edge of the foothills can use those resources alongside roof and vent upgrades to lower the chance that wind-blown embers find a way in.",
+   "src": "https://cityofboise.org/departments/fire/fire-operations/wildfire-mitigation/",
+   "src_name": "City of Boise Fire Department, Wildfire Mitigation"
+  },
+  {
+   "h": "Boise's snowy, frigid winter of 2016-2017",
+   "p": "The winter of 2016-2017 stood out in Boise for both snow and cold. According to the National Weather Service office in Boise, January 2017 was the city's snowiest month since December 1983. Snow came in repeated rounds: 2 inches on December 14, 3 inches on December 23 and 7 inches on December 24, then 4 inches on January 4, another 4 inches on January 7 and 2 inches on January 18. Cold made it worse. Boise dropped to 11 below zero on January 6 and 10 below on January 7, the coldest readings since 25 below on December 22, 1990. Freezing rain glazed the lower valleys on January 9, and snow cover lasted nearly two months at many lower-elevation sites, the longest stretch since the 1980s. For Boise roofs, long-lasting snow and repeated freeze-thaw cycles are what drive ice dams and leaks at the eaves, especially on homes with thin attic insulation.",
+   "src": "https://www.weather.gov/media/boi/skywarn/SageWinds_W_2016-2017.pdf",
+   "src_name": "National Weather Service Boise, Sage Winds newsletter, Winter 2016-2017"
+  }
+ ]
+}

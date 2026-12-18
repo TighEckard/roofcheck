@@ -1,0 +1,38 @@
+{
+ "key": "Boston|MA",
+ "office": "City of Boston Inspectional Services",
+ "src": "https://www.boston.gov/boston-permitting/repair/repair-roof",
+ "src_name": "City of Boston, Repair a roof",
+ "facts": [
+  "Boston handles repair of an existing roof through a Short-Form Permit when no other structural changes are being made.",
+  "Homeowners or contractors can do roof work on an owner-occupied home with one or two units; buildings with three or more units, including multi-unit condos and a single floor of a triple-decker, require a contractor.",
+  "The city's Short-Form Permit page lists the documents needed, how to apply online and what to do once the work is finished, and the city's Permit Finder can be used to look up Inspectional Services permits."
+ ],
+ "faq": "Yes. Boston treats roof repair on an existing roof with no structural changes as a Short-Form Permit job, and on buildings with three or more units the work must be done by a contractor.",
+ "notes": [
+  {
+   "h": "The record winter of 2015",
+   "p": "Boston's worst modern test of roof strength came in the winter of 2014-2015, when the city collected more than 110 inches of snow, its all-time seasonal record. Nearly 95 inches of that fell between January 24 and February 22, 2015, far beyond the earlier 30-day record of 58.8 inches. Four storms in four straight weeks, on January 26-27, February 2, February 7-9 and February 14-15, each dropped between 16 and 24 inches. The city spent more than $40 million responding, over twice its yearly snow removal budget, and a snow pile in the Seaport stood 75 feet tall at its peak and did not fully melt until July 14. For Boston homeowners the lesson is that back-to-back storms leave little time for snow to slide or melt off. Weight builds up, gutters freeze, and ice dams form along the eaves of flat-roofed row houses and triple-deckers alike, so clearing heavy snow between storms matters.",
+   "src": "https://www.wbur.org/news/2025/01/27/boston-snow-winter-2015-by-the-numbers-newsletter",
+   "src_name": "WBUR, Boston's snow winter of 2015 by the numbers"
+  },
+  {
+   "h": "Blizzard of January 25-27, 2026",
+   "p": "A large snowstorm that began on a Sunday morning and ran into Monday night, January 25 to 27, 2026, dropped 23.2 inches at Logan Airport, the official National Weather Service observing site for Boston. That total placed the storm ninth on the list of Boston's biggest snowstorms. Volunteer observers elsewhere in the city reported 16.1 to 18.8 inches at their stations southwest of downtown, showing how totals can vary from one Boston neighborhood to another. The heaviest total in Massachusetts was 27 inches near Gloucester. A storm of that size puts a lot of weight on older roofs, especially low-slope roofs on row houses and triple-deckers where drifts collect against parapets and roof decks. After a storm like this, Boston homeowners should watch for ice building at the gutters, water stains on top-floor ceilings and drains on flat roofs that are blocked with snow or ice.",
+   "src": "https://www.boston.com/weather/snow/2026/01/27/massachusetts-town-snow-totals/",
+   "src_name": "Boston.com, Massachusetts town-by-town snow totals, January 27, 2026"
+  },
+  {
+   "h": "Boston Home Center repair loans cover roofs",
+   "p": "Boston homeowners can finance roof work through the Home Repair and Improvement Loan Program run by the Boston Home Center, part of the Mayor's Office of Housing. It offers deferred, interest-free loans of up to $50,000 with no monthly payments; the loan is repaid when the home is sold, transferred or refinanced. Roof, gutter and masonry work are on the list of covered repairs, along with porches, siding, insulation and heat pumps. To qualify, the home must be a one-to-four family house in Boston, or a condo in an association of six units or fewer, and the owner must live there. Household income must be at or below 135 percent of Area Median Income, and owners between 120 and 135 percent must match the loan dollar for dollar. Seniors 60 and older get help with estimates and contractors through neighborhood agencies, and work already finished before loan approval is not covered.",
+   "src": "https://www.boston.gov/departments/housing/home-repair-and-improvement-loan-program",
+   "src_name": "City of Boston, Home Repair and Improvement Loan Program"
+  },
+  {
+   "h": "Landmarks review in Boston's historic districts",
+   "p": "Boston has 10 historic districts, and changes to landmarked properties, including homes inside those districts, must be reviewed and approved by the Boston Landmarks Commission or a district commission before work begins. That review sits on top of the building permit, so a Boston owner in a district should plan for it before scheduling a roof job. Applications go through the city's online portal with photos of existing conditions, fees vary by category, and applications are taken on a rolling basis but must be in 15 business days before the hearing date. Hearing agendas are posted 10 calendar days ahead. For urgent problems such as an active leak, a Preservation Planner can approve emergency repairs at their discretion. Questions go to the Landmarks Commission at 26 Court Street, 2nd Floor, Boston, phone 617-635-1935.",
+   "src": "https://boston.gov/departments/landmarks-commission/landmarks-commission-common-questions",
+   "src_name": "City of Boston, Landmarks Commission common questions"
+  }
+ ]
+}

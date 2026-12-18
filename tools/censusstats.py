@@ -27,7 +27,10 @@ COUNTY_CITIES = {("Brooklyn", "NY"), ("Queens", "NY"), ("Manhattan", "NY"), ("Th
 TABLES = ["b25001", "b25003", "b25034", "b25035", "b25077"]
 UA = {"User-Agent": "bedrockroof-census-stats (static site build)"}
 SUFFIX = re.compile(r"\s+(city and borough|consolidated government|metropolitan government|metro government|unified government|urban county|"
-                    r"charter township|city|town|village|borough|municipality|CDP|township|plantation|comunidad|zona urbana)\b.*$", re.I)
+                    r"charter township|city|town|village|borough|municipality|CDP|township|plantation|comunidad|zona urbana)(\s*\(.*\))?$", re.I)
+# A loose name match must not land on a different, smaller place: "Branford Center CDP", "Cherry Hill Mall CDP",
+# "Windsor Locks", "East Orange" and "Melbourne Village" are not Branford, Cherry Hill, Windsor, Orange or Melbourne.
+NOT_SAME = {"center", "village", "downtown", "mall", "hill", "locks", "port", "heights", "east", "west", "north", "south"}
 
 def get(url, timeout=600):
     req = urllib.request.Request(url, headers=UA)
@@ -99,8 +102,11 @@ def match(cities, places, prefix="1600000US"):
         if prefix != "1600000US": nn = re.sub(r" (charter )?township$", "", nn)
         def dist(pl): return km(c["lat"], c["lon"], pl[4], pl[5]) if c.get("lat") else 0
         exact = [pl for pl in cands if norm(pl[3]) == nn]
-        if not exact: exact = [pl for pl in cands if norm(pl[3]).startswith(nn + " ") or norm(pl[2]).startswith(nn + " ")]
-        if not exact and prefix == "1600000US": exact = [pl for pl in cands if f" {nn} " in f" {norm(pl[2])} "]
+        def loose(pl):  # words of the place name around the city name must not make it a different place
+            extra = f" {norm(pl[2])} ".replace(f" {nn} ", " ", 1).split()
+            return not NOT_SAME & set(extra)
+        if not exact: exact = [pl for pl in cands if (norm(pl[3]).startswith(nn + " ") or norm(pl[2]).startswith(nn + " ")) and loose(pl)]
+        if not exact and prefix == "1600000US": exact = [pl for pl in cands if f" {nn} " in f" {norm(pl[2])} " and loose(pl)]
         exact = [pl for pl in exact if dist(pl) <= 40]
         if not exact: continue
         pl = min(exact, key=dist)

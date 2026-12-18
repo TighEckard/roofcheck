@@ -1,0 +1,28 @@
+{
+ "key": "Hampton|VA",
+ "office": "City of Hampton Community Development Department",
+ "src": "https://www.hampton.gov/1147/Re-Roof",
+ "src_name": "City of Hampton, Re-Roof",
+ "facts": [
+  "Hampton no longer requires a permit for residential re-roofing; commercial buildings still need a permit for re-roof work, and the city asks commercial applicants to call 757-728-2444 for details.",
+  "Permit fees are set by the city's fee listing and code of ordinances, and the page notes prices may vary with the circumstances of the project.",
+  "Applicants should bring a copy of the property survey or plat when calling or applying.",
+  "Permits can be requested through the city's Online Permits & Inspections Portal, or on a paper application turned in at the Development Services Center on the 3rd floor of City Hall in downtown Hampton.",
+  "Community Development is at 22 Lincoln Street, 3rd and 5th floors, Hampton, VA 23669, phone 757-727-8311; the page links to Virginia DPOR for contractor information and to the Virginia Uniform Statewide Building Code."
+ ],
+ "faq": "Not for a house: the City of Hampton says residential re-roof permits are no longer required, though commercial buildings still need a permit for re-roof work.",
+ "notes": [
+  {
+   "h": "Hurricane Isabel in Hampton, September 18, 2003",
+   "p": "Hurricane Isabel made landfall near Ocracoke Inlet, North Carolina, on September 18, 2003, but some of its strongest winds in Virginia were measured in Hampton. According to the National Weather Service office in Wakefield, a spotter in Hampton recorded a 92 mph gust with sustained winds of 67 mph at about 5:30 PM local time, while Langley Air Force Base logged a 76 mph gust earlier that afternoon. Pressure in Hampton bottomed out at 992 millibars that evening. Across the water, Sewells Point in Norfolk saw a 5-foot surge and a maximum water level of 7.9 feet, and storm rainfall at Langley totaled 2.67 inches. Buckroe Pier in Hampton was destroyed. Statewide, the NWS counted eight direct deaths, more than 2 million customers without power and preliminary damage above $700 million. Wind of that strength can strip shingles and ridge caps, so Hampton homeowners should keep roofs fastened well and check them after every tropical storm.",
+   "src": "https://www.weather.gov/akq/isabel_2003",
+   "src_name": "National Weather Service Wakefield, Hurricane Isabel 2003"
+  },
+  {
+   "h": "Hampton's longer hurricane record",
+   "p": "Isabel was not the first storm to hit Hampton hard. The National Weather Service in Wakefield keeps a hurricane history for central and eastern Virginia, and several entries single out Hampton. When Hurricane Hazel came through on October 15, 1954, Norfolk Airport measured sustained winds of 78 mph with gusts to 100 mph, and the NWS notes that a reliable instrument in Hampton recorded 130 mph. On September 5, 1979, Hurricane David spun up a tornado in Hampton that caused about half a million dollars in damage. Hurricane Bertha produced tornadoes that touched down in Hampton on July 12-13, 1996. During Hurricane Irene on August 27, 2011, winds were estimated at 70 to 80 mph and storm surge flooding was worst in Hampton Roads, with many trees down and widespread outages. For Hampton roofs, the record shows tropical systems repeatedly bringing high wind, falling trees and sometimes tornadoes.",
+   "src": "https://www.weather.gov/media/akq/miscNEWS/hurricanehistory.pdf",
+   "src_name": "National Weather Service Wakefield, The Hurricane History of Central and Eastern Virginia"
+  }
+ ]
+}
