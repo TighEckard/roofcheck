@@ -1,0 +1,34 @@
+{
+ "key": "Middletown|DE",
+ "office": "Town of Middletown Permits, Licensing and Inspections",
+ "src": "https://www.middletown.delaware.gov/directory/permitslicensinginspections",
+ "src_name": "Town of Middletown, Permits - Licensing - Inspections",
+ "facts": [
+  "The town requires a permit for replacing or repairing roofing.",
+  "Permits make sure work complies with the International Building Code.",
+  "When permitted work is complete, an inspection must be scheduled with code officials so the permit can be closed.",
+  "Contractors hired for building or reconstruction work must be licensed with the town.",
+  "The office is at 19 W. Green Street, phone 302-378-1171, open in person 8 a.m. to 4 p.m."
+ ],
+ "faq": "Yes, the Town of Middletown requires a permit for replacing or repairing roofing, and the contractor must be licensed with the town.",
+ "notes": [
+  {
+   "h": "The July 2023 tornado",
+   "p": "On July 9, 2023, the National Weather Service confirmed an EF-1 tornado about four to five miles northeast of Middletown in New Castle County. It touched down at 4:49 p.m. and lifted two minutes later, with estimated peak winds of 100 mph, a path about 1.19 miles long and a width of up to 200 yards. The survey describes roof damage street by street. One home on Bullen Drive lost its entire attached garage roof, which landed in the front yard, while another lost a large chimney, part of an attic wall and roofing material. A porch roof on the Milford Drive side was blown off completely, and other homes lost siding, shutters, gutters and windows. Nobody was hurt. The event is a reminder that newer subdivisions are not immune to wind, and that garage and porch roofs are often the first parts to fail.",
+   "src": "https://www.weather.gov/media/phi/Middletown.pdf",
+   "src_name": "National Weather Service Mount Holly, Middletown DE Tornado Public Information Statement"
+  },
+  {
+   "h": "What the wind went after",
+   "p": "Local coverage of the National Weather Service findings traced the July 2023 tornado from a field in the Bayberry North development off Route 896, across North Bayberry Parkway, to where it lifted near Hyetts Corner Road. The reported damage reads like a checklist of roof edge weak points: several houses lost soffits, gutters, shingles and siding, one lost a section of roof, and another lost its chimney. Trees were damaged and uprooted. Wind usually gets under a roof at the edges first, at fascia, soffit vents, rakes and the first course of shingles. For Middletown homeowners in newer developments, a reroof is a good time to ask for starter strips at eaves and rakes, the manufacturer's high-wind nailing pattern, and secure soffit and gutter attachment.",
+   "src": "https://www.delawarepublic.org/delaware-headlines/2023-07-11/nws-middletown-tornado-was-an-ef-1",
+   "src_name": "Delaware Public Media, NWS: Middletown tornado was an EF-1"
+  },
+  {
+   "h": "Town permit fee for a roof replacement",
+   "p": "Middletown's residential permit and inspection fee schedule, updated in July 2025, lists a roof replacement at a $40 building permit fee, with no separate plan review or inspection charge listed for that line. By contrast, an alteration or modification permit, when required, totals $200 including inspection. The schedule notes that all fees are subject to change. The town's permits office also says contractors doing building or reconstruction work must be licensed with the town, so a homeowner should confirm the roofer holds a current Middletown license before the job is scheduled. If a project goes beyond swapping roofing, for example replacing rotted framing or adding a structure, ask the office whether the alteration permit applies as well, and get that answer before the old roof comes off.",
+   "src": "https://www.middletown.delaware.gov/media/Permit-Inspection%20Fees%20For%20Residential%20Construction-%20Updated%207-25.pdf",
+   "src_name": "Town of Middletown, Permit and Inspection Fees for Residential Construction (updated July 2025)"
+  }
+ ]
+}

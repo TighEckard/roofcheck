@@ -1,0 +1,31 @@
+{
+ "key": "Cape Coral|FL",
+ "office": "City of Cape Coral Building Division",
+ "src": "https://www.capecoral.gov/department/community_development/permitting/Guidelines/Reroofs%20Guideline%20-%20Residential%20(push%20button)%20(002).pdf",
+ "src_name": "City of Cape Coral, Re-Roof Guidelines Residential (Push-Button)",
+ "facts": [
+  "The push-button re-roof permit covers a complete re-roof of a one or two family home going shingle or metal to shingle or metal, or tile to tile. Re-covers, repairs, flat roofs and shingle or metal to tile use a separate Roofing Various permit.",
+  "A certified roofing contractor (CCC) or an owner/builder may apply. Contractors apply online; owner/builders apply in person with photo ID, a trade application, a roof data sheet and a notarized owner/builder affidavit.",
+  "A notarized Notice of Commencement recorded with Lee County is required when the job is valued at $2,500 or more, and it must be submitted before the first inspection.",
+  "The application lists roof square footage, roofing material, vent location, skylight replacement and a Florida product approval or NOA number.",
+  "Inspections for shingle or metal roofs are NOC, sheathing or sheathing affidavit, dry-in and final. Tile roofs add a 90 lb underlayment inspection.",
+  "Sheathing must be checked if the home's original permit was applied for before March 1, 2002, or if no full re-roof has been done since March 1, 2007.",
+  "The roofing permit fee is $75 plus a surcharge, and the permit expires after six months.",
+  "Properties in an Eagle Nesting Zone also get an environmental review."
+ ],
+ "faq": "Yes, a complete residential re-roof in Cape Coral needs a permit, which a certified roofing contractor or an owner/builder can pull, with a $75 fee plus surcharge.",
+ "notes": [
+  {
+   "h": "Hurricane Ian in September 2022",
+   "p": "The National Hurricane Center's final report on Hurricane Ian describes a weather station in northern Cape Coral that measured sustained winds of 80 knots (about 92 mph) and a peak gust of 96 knots (about 110 mph) on the afternoon of September 28, 2022, before it stopped reporting. Ian came ashore that day at Cayo Costa and then near Punta Gorda as a strong Category 4 storm. The report puts maximum storm surge flooding at 6 to 9 feet above ground in Pine Island, Cape Coral and nearby communities, and two surge sensors in Matlacha and Cape Coral were lost. In Lee County, at least 52,514 structures were affected, with 5,369 destroyed and 14,245 seriously damaged, and 36 of the 41 surge deaths happened in the county. When buying a home in Cape Coral, it is worth asking for the permit history and final inspection on any roof replaced since the storm.",
+   "src": "https://www.nhc.noaa.gov:443/data/tcr/AL092022_Ian.pdf",
+   "src_name": "NOAA National Hurricane Center, Tropical Cyclone Report: Hurricane Ian"
+  },
+  {
+   "h": "Design wind speed and debris rules",
+   "p": "The City of Cape Coral Building Division states that the whole city sits in a wind-borne debris region and that the design wind speed is 160 mph for homes, businesses and other structures, which can rise to 170 mph for some building types under Chapter 16 of the Florida Building Code. In practice that means roof coverings, underlayment, fasteners and roof-to-wall connections have to be rated and installed for very high uplift, and openings need impact protection. The division points residents to its CapeIMS map to check zoning, eagle nesting zones and flood zones for a parcel, so owners can see those overlays before planning exterior work. The permitting counter is open Monday through Thursday from 7:30 AM to 4:00 PM, and inspections can be booked through an automated phone line.",
+   "src": "https://www.capecoral.gov/department/community_development/building_division/",
+   "src_name": "City of Cape Coral, Building Division"
+  }
+ ]
+}

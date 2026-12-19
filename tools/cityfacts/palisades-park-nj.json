@@ -1,0 +1,36 @@
+{
+ "key": "Palisades Park|NJ",
+ "office": "Borough of Palisades Park Building Department",
+ "src": "https://palisadesparknj.org/departments/building-department/",
+ "src_name": "Borough of Palisades Park, Office of The Building Department",
+ "facts": [
+  "The Building Department at 275 Broad Ave is open Monday to Friday, 8:00 a.m. to 3:30 p.m., phone (201) 585-4108.",
+  "Work must start within one year of the permit's issue date, and a permit expires if work stops for more than six months.",
+  "Emergency repairs may begin right away, but a permit must be obtained within 72 hours.",
+  "Working without a permit can bring a penalty of up to $2,000, plus another $2,000 for each week the violation continues.",
+  "Fees for alterations are figured per dollar of estimated cost, based on current market value of labor and materials.",
+  "Permits are paid by check or money order, and building inspections are done Monday and Friday, 8:00 a.m. to 3:00 p.m.",
+  "Final inspections are required, and the borough says penalties will be issued if they are not made.",
+  "Contractors must be licensed or registered with the State of New Jersey, including home improvement contractors."
+ ],
+ "notes": [
+  {
+   "h": "An older, mixed housing stock",
+   "p": "The borough's 2024 housing plan, using 2018 to 2022 Census survey data, counts 7,413 housing units. About 14 percent were built in 1939 or earlier, and roughly 37 percent date from before 1960. At the same time, more than a fifth went up between 2000 and 2009, so the town mixes prewar houses with much newer infill. Detached single-family homes are only about 13 percent of the total. Two-unit buildings make up about 27 percent and attached single-family homes another 22 percent, with the rest in larger multifamily buildings. For roofing, that means many jobs involve two-family houses or attached homes where roof planes, flashing and drainage tie into a neighbor's building. Owners of older homes should expect the crew to check decking and past layers before quoting, since a house approaching a century old may have seen several roof replacements.",
+   "src": "https://palisadesparknj.org/wp-content/uploads/2025/01/Palisades-Park-Round-3-HEFSP-12-07-24_Final.pdf",
+   "src_name": "Borough of Palisades Park, Round 3 Housing Element and Fair Share Plan (December 2024)"
+  },
+  {
+   "h": "Home Improvement Grant for qualifying units",
+   "p": "Palisades Park's housing plan describes a Home Improvement Grant that can fund repairs to substandard homes occupied by income-eligible households, covering both owner-occupied and renter-occupied units. The program is run for the borough by Paramus under a shared services agreement and is paid for with development fee revenue. The plan sets a minimum average spend of $10,000 per unit unless the borough approves more. It estimates a present rehabilitation need of 136 units, with four already completed in the third round, leaving 132. A worn-out roof is one of the classic major-system repairs that rehab programs like this address. Homeowners who think they may qualify should ask the borough about the program's application process before signing a private contract, since grant-funded work usually has to be approved before it starts.",
+   "src": "https://palisadesparknj.org/wp-content/uploads/2025/01/Palisades-Park-Round-3-HEFSP-12-07-24_Final.pdf",
+   "src_name": "Borough of Palisades Park, Round 3 Housing Element and Fair Share Plan (December 2024)"
+  },
+  {
+   "h": "Flood zones and heavy rain risk",
+   "p": "Bergen County's hazard mitigation plan risk assessment lists Palisades Park at about 821 acres, with roughly 61 acres, or 7.43 percent, inside the 1 percent annual chance floodplain. Only a tiny sliver falls in the 0.2 percent zone. Most of the borough sits on higher ground, so roofs and gutters matter more here than rising water for the typical home. The same report records the remnants of Ida on September 1, 2021, when nearby Teterboro Airport measured 7.14 inches of rain. Downpours like that test every weak point at once: clogged gutters, undersized downspouts, worn pipe boots and tired flashing at walls and chimneys. When replacing a roof, it is worth asking for ice and water barrier at valleys and penetrations and for gutters sized to carry intense summer storms away from foundations.",
+   "src": "https://bergencountynj.gov/wp-content/uploads/2025/10/04-Risk-Assessment.pdf",
+   "src_name": "Bergen County, Multi-Jurisdictional Hazard Mitigation Plan, Section 4 Risk Assessment"
+  }
+ ]
+}

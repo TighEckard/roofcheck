@@ -1,0 +1,26 @@
+{
+ "key": "Murfreesboro|TN",
+ "office": "City of Murfreesboro Building and Codes",
+ "src": "https://www.murfreesborotn.gov/faq.aspx?TID=32",
+ "src_name": "City of Murfreesboro, FAQs: Building and Codes",
+ "facts": [
+  "A permit is required to construct, alter, convert, repair, enlarge, move or demolish any building.",
+  "Normal maintenance repairs can be made without a permit, and the city's examples include minor repairs to roofing.",
+  "A homeowner may obtain their own building, mechanical or plumbing permits, but electrical work must be permitted by a licensed electrical contractor.",
+  "A building permit becomes invalid if the authorized work has not started within six months."
+ ],
+ "notes": [
+  {
+   "h": "The April 10, 2009 EF4 tornado",
+   "p": "According to the National Weather Service office in Nashville, the tornado that struck Murfreesboro on April 10, 2009 reached EF4 strength with estimated peak winds of 170 mph. It tracked 23.25 miles, and the agency lists its widest point at half a mile in one table and 750 yards in another. Two people died, and dozens more were hurt. Figures from Rutherford County emergency management cited on the page count more than 845 homes damaged, including 117 destroyed and 298 with major damage. The most intense damage was in the Highland Park Drive neighborhood and around Tomahawk Trace, with significant damage along Wilkinson Pike, Battleground Drive, Patterson Road and the Thompson Lane and Broad Street area. In a city with this tornado history, keeping roof permit and inspection records helps with insurance claims after the next storm.",
+   "src": "https://www.weather.gov/ohx/20090410",
+   "src_name": "National Weather Service Nashville, April 10, 2009 Murfreesboro Tornado"
+  },
+  {
+   "h": "July 29, 2024 tornado and downburst",
+   "p": "On the afternoon of July 29, 2024, a brief EF0 tornado with estimated peak winds of 75 mph crossed Murfreesboro, the National Weather Service in Nashville reported. It ran 3.38 miles from just east of Memorial Boulevard through the MTSU campus to Copper Hollow Drive, up to 100 yards wide, and the agency called it the first known July tornado in Rutherford County. At nearly the same time, straight-line winds estimated at 80 mph hit central Murfreesboro over a path about 2.55 miles long and 1,200 yards wide, from near the Stones River to downtown. Survey crews found many trees down and some structural damage, mostly from falling limbs. Roof damage included metal peeled up on a business and shingles lost on a few houses. Summer storms like this are a good reason to trim overhanging limbs and check shingles after high winds.",
+   "src": "https://www.weather.gov/ohx/20240729",
+   "src_name": "National Weather Service Nashville, July 29, 2024 Murfreesboro EF-0 Tornado and Wind Damage"
+  }
+ ]
+}

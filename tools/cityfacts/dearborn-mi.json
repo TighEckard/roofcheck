@@ -1,0 +1,26 @@
+{
+ "key": "Dearborn|MI",
+ "office": "City of Dearborn Department of Economic Development",
+ "src": "https://dearborn.gov/es/node/735",
+ "src_name": "City of Dearborn, Home Improvement & Construction",
+ "facts": [
+  "The city says approval from the City of Dearborn is required before starting a home improvement or construction project.",
+  "Formal inspections are required for all permitted work to make sure it is completed to code.",
+  "Homeowners pulling their own permits use the city's Construction Permits Homeowner Affidavit form.",
+  "Permits and payments are handled through BS&A Online, and approved plans and permits are picked up and paid for at the Dearborn Administrative Center."
+ ],
+ "notes": [
+  {
+   "h": "The June 2021 flood",
+   "p": "Storms on June 25 and 26, 2021 caused severe flooding across metro Detroit, including Dearborn. The National Weather Service office in Detroit listed three-day rain totals of 3.18 inches one mile southwest of Dearborn and 5.20 inches northwest of Dearborn Heights, with far higher totals to the east, such as 8.19 inches in Grosse Pointe Park. Some storms dropped 1.5 to 2 inches of rain per hour on June 25, and a second round overnight that kept training over Wayne County produced 1 to 2 inches per hour. The agency reported freeway closures including parts of I-94, flooded underpasses, stranded cars and flooded basements. Rain this heavy is a reminder to keep gutters clear and make sure downspouts drain away from the house.",
+   "src": "https://www.weather.gov/dtx/MetroDetroitFlooding_PortAustinTornado_June2021",
+   "src_name": "National Weather Service Detroit, Metro Detroit Flooding and Port Austin Tornado, June 2021"
+  },
+  {
+   "h": "What permits cost in Dearborn",
+   "p": "Dearborn's Permits & Occupancy fee schedule sets a $100 processing fee for every permit, plus a construction permit fee with a $100 minimum covering the first $2,000 of construction cost. Residential plan review is charged at $1 per $1,000 of construction cost, ranging from $15 to $150. On the commercial side, roofs fall under a miscellaneous review fee of $200. The schedule also lists penalties worth knowing about: a $100 investigative fee for work done without a permit, re-inspection fees of $30 to $60, and a $50 late fee for failing to schedule a required inspection. A revised residential permit costs $30 plus $15 for each $1,000 of added construction cost. Because inspections are required on all permitted work, homeowners should confirm that whoever pulls the permit also books the final inspection, so the job is closed out and no late fee is added.",
+   "src": "https://dearborn.gov/sites/default/files/2024-06/Permit%20Fees.pdf",
+   "src_name": "City of Dearborn, Permits & Occupancy Permit Fees"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "key": "Bear|DE",
+ "office": "New Castle County Department of Land Use",
+ "src": "https://townsend.delaware.gov/files/2023/12/NCC-Estimated-Renovation-Building-Permit-Fee-Form_07012019.pdf",
+ "src_name": "New Castle County Department of Land Use, Estimated Renovation Building Permit Fee Form",
+ "facts": [
+  "The county's minimum building permit fee is $142.00, and additional fees may apply.",
+  "The building permit fee combines a Permit Review Fee, a Zoning Review Fee, a Volunteer Fire Assistance Fund Fee and a Certificate of Occupancy Fee.",
+  "The Permit Review Fee is a $60 minimum, then $12.00 per $1,000 of valuation up to $1 million.",
+  "The Zoning Review Fee is 10% of the Permit Review Fee, with a $21 minimum and $145 maximum.",
+  "The Fire Assistance Fund Fee is 0.50% of valuation for the first $1 million, and the Certificate of Occupancy Fee is $60.00.",
+  "For renovation projects, the declared value should include the total value of the work, including materials and labor.",
+  "Permit questions go to the county's Permits Section at 302-395-5420."
+ ],
+ "notes": [
+  {
+   "h": "The August 2020 Isaias tornado",
+   "p": "On the morning of August 4, 2020, the remnants of Isaias spawned a long-track tornado that the National Weather Service in Mount Holly rated EF2, with peak winds estimated at 115 mph. It stayed on the ground for 35.5 miles between 8:55 and 9:30 AM, running from Dover in Kent County to a point southwest of Glasgow in New Castle County, near Bear, with a path up to 500 yards wide. Roof damage was a recurring theme in the survey: homes on Spring Hollow Drive in Middletown lost roofing and siding, one house near Summit Bridge lost more than half its roof while neighbors lost sections of theirs, and about a dozen homes in Brennan Estates were declared uninhabitable. No deaths or injuries were reported. The storm is a reminder that Bear-area homes can see tornado-strength wind even from a weakening tropical system.",
+   "src": "https://www.weather.gov/media/phi/Isaias/PHLPNSPHI_TOR.pdf",
+   "src_name": "National Weather Service Mount Holly, Public Information Statement on Isaias Tornadoes"
+  },
+  {
+   "h": "State help for emergency roof repairs",
+   "p": "Bear homeowners with an urgent roof problem and limited income can look at Delaware's Statewide Emergency Repair Program. The Delaware State Housing Authority funds it with $1.5 million a year from its Housing Development Fund, and the Milford Housing Development Corporation runs it. The program covers roofing repairs or full replacement along with plumbing, electrical and heating work, and roofing is the most common request, making up more than half of all repairs. To qualify, household income must be at or below 80% of area median income, the applicant must prove ownership and have lived in the home for at least a year, and the problem must be an immediate or imminent health or safety emergency. The housing authority reported 179 homes repaired in 2024 and more than 1,000 since 2017. Program contacts are (302) 491-4010 or toll free (844) 413-0038.",
+   "src": "https://www.destatehousing.com/?p=4592",
+   "src_name": "Delaware State Housing Authority, Statewide Emergency Repair Program Helps Delaware Homeowners Fix Health and Safety Threats"
+  }
+ ]
+}

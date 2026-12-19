@@ -1,0 +1,24 @@
+{
+ "key": "Secaucus|NJ",
+ "office": "Construction Department, Town Hall Annex, 20 Centre Ave",
+ "src": "https://secaucusnj.gov/departments/construction",
+ "src_name": "Town of Secaucus, Construction Department",
+ "facts": [
+  "After permits are issued, the Construction Department performs all appropriate inspections.",
+  "The department handles registration for commercial contractors."
+ ],
+ "notes": [
+  {
+   "h": "Sandy and the North End berm",
+   "p": "Hurricane Sandy struck in 2012 with high waves, strong gusts, and a storm surge that arrived on a high tide, and several parts of Secaucus were affected, including the town's coastal flood protection. In a November 2023 announcement, the town said it had completed emergency repairs to the North End berm after the storm and later received a reimbursement of 772,250 dollars from FEMA for that work, after years of follow-up. The town's notice also cites more than 30 billion dollars in Sandy damage statewide. For Secaucus homeowners, the takeaway is that this low-lying town depends on berms and other barriers for protection from the Hackensack River and the Meadowlands, and big coastal storms bring wind along with water. After any major storm, it is worth checking for lifted or missing shingles, loose flashing, and damaged gutters, since roof leaks can add to the cleanup when flooding is already a concern.",
+   "src": "https://www.secaucusnj.gov/government/news/1048-town-receives-fema-funds-for-post-hurricane-sandy-repairs",
+   "src_name": "Town of Secaucus, Town Receives FEMA Funds for Post-Hurricane Sandy Repairs"
+  },
+  {
+   "h": "How much of Secaucus sits near the tide line",
+   "p": "Climate Central's coastal risk report for Secaucus shows how exposed the town is to flooding. It counts 1,558 acres of land, about 6,157 residents, and 2,951 housing units below 6 feet above the local high tide line, with about 1.6 billion dollars in property in that zone. At 9 feet, the report says about half the population and more than 2.1 billion dollars in property would be exposed. It puts the 100-year flood height at 5.9 feet above high tide and lists the highest recorded flood from 1920 to 2015 as 8.99 feet, in 2012. Under an intermediate-high projection, it estimates about 4.2 feet of local sea level rise by 2100. Secaucus ranks in the top quarter of New Jersey cities under 100,000 people for home exposure below 6 feet. For roofing, frequent storms near open marsh mean wind-rated shingles and solid flashing are practical choices.",
+   "src": "https://riskfinder.climatecentral.org/api/reports/place/secaucus.nj.us/fast-look?lang=en",
+   "src_name": "Climate Central, Surging Seas Risk Finder: Secaucus, NJ"
+  }
+ ]
+}
