@@ -1,0 +1,27 @@
+{
+ "key": "Randolph|NJ",
+ "office": "Randolph Township Office of Construction Codes",
+ "src": "https://randolphnj.org/188/Construction-Permits",
+ "src_name": "Randolph Township, NJ, Construction Permits",
+ "facts": [
+  "The Randolph Township Office of Construction Codes issues all construction permits in the township.",
+  "The township's permit table lists a full roof replacement as needing a construction permit but no zoning approval.",
+  "Roof repairs covering less than 25% of the existing roof need neither a construction permit nor zoning approval, per the same table.",
+  "The page warns that work done without a required permit can bring penalties or fines of up to $2,000 a day until permits are issued."
+ ],
+ "faq": "Yes, Randolph Township lists a full roof replacement as needing a construction permit from the Office of Construction Codes, though repairs to less than 25% of the existing roof do not.",
+ "notes": [
+  {
+   "h": "Late-winter snowstorms in Randolph",
+   "p": "Morris County's hazard mitigation plan lists a long run of heavy winter storms, and Randolph Township shows up by name in two of them. A March 5, 2015 storm left 7.4 inches of snow in Randolph, and a March 21, 2018 storm brought 8.8 inches to both Randolph and Mount Arlington. The same plan records far bigger county events. The January 22-24, 2016 blizzard dropped 30 inches in Long Valley and 26 inches in nearby Budd Lake. A March 7, 2018 storm put down 12 to 24 inches across large parts of Morris, Somerset, Hunterdon, and Sussex Counties. The county notes that winter storms can damage roofs and building frames, and that climate change could raise snow loads on local buildings. For Randolph homeowners, heavy wet snow late in the season is a real concern. Keeping gutters clear, checking attic ventilation and insulation to limit ice dams, and fixing sagging or soft roof areas before winter all reduce the chance of leaks or structural trouble.",
+   "src": "https://www.morriscountynj.gov/files/sharedassets/public/departments/office-of-emergency-mngmt/section-4.3.12-severe-winter-weather.pdf",
+   "src_name": "Morris County Office of Emergency Management, Hazard Mitigation Plan Section 4.3.12 Severe Winter Weather"
+  },
+  {
+   "h": "March 2026 windstorm gusts",
+   "p": "A storm that moved through Morris County on the evening of Monday, March 16, 2026 shows how quickly wind can affect homes in Randolph. Citing National Weather Service data, local news reported a peak gust of 44 mph in Randolph at 12:04 a.m., with 43 mph recorded in Morris Plains a few minutes later. Parts of New Jersey saw gusts as high as 80 mph during the same system. In Morris County, the storm brought down trees and wires, left thousands of customers without power, and caused road problems in Randolph, Mendham, Chester, Morris Plains, and other towns. Because downed trees were a main cause of the damage, falling limbs can be as big a threat to roofs as the wind itself. After a storm like this, homeowners should look for lifted or missing shingles, bent flashing, and branch damage, and trim overhanging trees before the next big blow. Small wind damage that is fixed early is much cheaper than a leak found months later.",
+   "src": "https://patch.com/new-jersey/randolph/rain-wind-battered-morris-county-see-how-strong-gusts-were",
+   "src_name": "Patch (Randolph), Rain, Wind Battered Morris County: See How Strong Gusts Were"
+  }
+ ]
+}
