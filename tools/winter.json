@@ -5,7 +5,7 @@
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-21T00:00:00-08:00",
   "end": "2026-12-22T09:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
   "counties": [
    "Northern Ventura County Mountains",
    "Interstate 5 Corridor"
@@ -237,7 +237,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1"
   ]
  },
  {
@@ -282,7 +283,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55a1c26cd7ee879306e5f431341c3b012de5a05c.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98083d3b9ac2184c432f5a3bd8b8d7d614af10ae.001.1"
   ]
  },
  {
@@ -291,7 +293,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-20T10:00:00-08:00",
   "end": "2026-12-21T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
   "counties": [
    "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
    "Burney Basin",
@@ -302,7 +304,9 @@
    "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
    "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
    "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
+   "Western Shasta County Mountains Above 3000 ft",
+   "Tehama County Coast Range Above 3000 ft"
   ],
   "cities": [
    [
@@ -332,7 +336,9 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.add244fd850ea70fffb2a13f0b0fe1e4fd0dccf7.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.909214dec193f02e75541e278960bba8c70e1518.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.909214dec193f02e75541e278960bba8c70e1518.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1"
   ]
  },
  {
@@ -387,7 +393,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f75b8d7a1e9f2b16a1da79503e59d24e9f6da766.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa577e12485a4e61b2dce28a04c45e754cb23364.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eedf4fbed671ba05c9764de3cfd0c56dff557fd0.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eedf4fbed671ba05c9764de3cfd0c56dff557fd0.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01564660a2aabe0d9671261cb1f487683f67bae9.001.1"
   ]
  },
  {
@@ -464,7 +471,7 @@
   "office": "Reno, NV",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-21T04:00:00-08:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST MONDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 AM PST MONDAY",
   "counties": [
    "Greater Reno-Carson City-Minden Area",
    "Surprise Valley California",
@@ -508,7 +515,11 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.003.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.005.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3464fd00cd4f1d4e82281e0ffcba3bd0001cf608.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.002.1"
   ]
  },
  {
@@ -517,7 +528,7 @@
   "office": "Seattle, WA",
   "start": "2026-12-19T01:58:00-08:00",
   "end": "2026-12-20T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST SUNDAY FOR ELEVATIONS ABOVE 3,500 FEET.",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST SUNDAY FOR ELEVATIONS ABOVE 2,500 FEET.",
   "counties": [
    "Cascades of Whatcom and Skagit Counties",
    "Cascades of Snohomish and Northern King Counties",
@@ -603,7 +614,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc0a96cc0e46ab399e85fc7fed30605fdd374655.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc0a96cc0e46ab399e85fc7fed30605fdd374655.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e549feae03c01038b11f614f9078ce02a953d2.002.1"
   ]
  },
  {
