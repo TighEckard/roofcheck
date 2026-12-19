@@ -1,0 +1,33 @@
+{
+ "key": "Fair Lawn|NJ",
+ "office": "Borough of Fair Lawn Building Department",
+ "src": "https://fairlawn.org/p/building",
+ "src_name": "Borough of Fair Lawn, Building Department",
+ "facts": [
+  "The Building Department is in Room 112 on the first floor of the municipal building.",
+  "Permits are issued only between 9:00 a.m. and 4:00 p.m.",
+  "Questions about project requirements or paperwork go to the Building Department at (201) 794-5307.",
+  "The page notes that New Jersey's Contractor's Registration Act requires home improvement contractors to register with the Division of Consumer Affairs."
+ ],
+ "faq": "Fair Lawn's Building Department page does not list roof-specific rules, so call the department at (201) 794-5307 to confirm the permit requirements for your re-roof, and make sure your contractor is registered with the state as the page requires.",
+ "notes": [
+  {
+   "h": "Radburn's landmark neighborhood",
+   "p": "Fair Lawn is home to Radburn, a planned community begun in 1928 and named a National Historic Landmark in 2005, according to The Cultural Landscape Foundation. Its planners grouped homes along cul-de-sacs that open onto shared parkland, separating cars from people on foot. The houses, both single-family homes and duplexes, are built with a double front: the garage side faces the street, while the main rooms look out on the pedestrian side. The developer went bankrupt in 1934, so the neighborhood was never fully finished. For roofing, the takeaway is that Radburn homes are part of a recognized historic whole, and many attached duplexes share a roofline with a neighbor. Coordinating material and color with the adjoining unit, and checking with the borough about any review that applies, keeps the look consistent.",
+   "src": "https://www.tclf.org/landscapes/radburn",
+   "src_name": "The Cultural Landscape Foundation, Radburn"
+  },
+  {
+   "h": "Sandy toppled trees onto homes",
+   "p": "When Superstorm Sandy swept through on October 29, 2012, Fair Lawn suffered serious tree damage across many of its residential streets. A storm report logged by the National Weather Service at 7:00 that evening described numerous trees down on houses throughout town, with at least one person trapped. Nearby measuring stations recorded gusts of 72 mph at Teterboro and 76 mph about a mile south-southeast of Teaneck. A falling trunk can crack rafters and punch through decking, damage that goes far beyond lost shingles. Homeowners with large trees close to the house should have them inspected and pruned, and after any severe wind event it pays to look for bent gutters, cracked sheathing and displaced flashing even if the shingles appear fine from the ground.",
+   "src": "https://www.weather.gov/okx/HurricaneSandy5year",
+   "src_name": "National Weather Service New York, Hurricane Sandy 5-Year Retrospective"
+  },
+  {
+   "h": "Bergen County repair loans",
+   "p": "Fair Lawn homeowners with low to moderate incomes may be able to pay for a new roof through the Bergen County Home Improvement Program. The county describes it as an interest-free loan for owner-occupants of single-family homes, two-family homes and condominiums, with no monthly payments and no fees. The balance is repaid only when the home is sold or the title changes hands. Loans can reach $17,500 for a one-family home or condominium interior and $25,000 for a two-family home. Roofs, leaders and gutters appear on the list of eligible work, along with siding, windows, heating and plumbing. Eligibility depends on income, finances, household size and the type of repair. Questions can be directed to the county program office, which lists its phone and email on the program page.",
+   "src": "https://bergencountynj.gov/?p=606",
+   "src_name": "Bergen County, Home Improvement Program"
+  }
+ ]
+}

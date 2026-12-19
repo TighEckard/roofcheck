@@ -47,12 +47,10 @@ url,google,impressions_90d,population
 /roofers/palmdale-ca/,indexed,32,158351
 /roofers/kansas-city-ks/,indexed,32,151306
 /roofers/lakeland-fl/,indexed,32,104401
-/roofers/camden-nj/,indexed,32,76119
 /roofers/canton-oh/,indexed,32,71885
 /roofers/meriden-ct/,indexed,32,59988
 /roofers/normal-il/,indexed,32,54373
 /roofers/phoenix-az/,indexed,31,1563025
-/roofers/pittsburgh-pa/,indexed,31,304391
 /roofers/chattanooga-tn/,indexed,31,176588
 /roofers/brockton-ma/,indexed,31,95314
 /roofers/rio-rancho-nm/,indexed,31,87521
@@ -107,7 +105,6 @@ url,google,impressions_90d,population
 /roofers/mansfield-tx/,indexed,26,64274
 /roofers/haverhill-ma/,indexed,26,62765
 /roofers/brentwood-ny/,indexed,26,60664
-/roofers/new-brunswick-nj/,indexed,26,57035
 /roofers/sammamish-wa/,indexed,26,52253
 /roofers/east-providence-ri/,indexed,26,47408
 /roofers/danville-ca/,indexed,26,44400
@@ -122,8 +119,6 @@ url,google,impressions_90d,population
 /roofers/placentia-ca/,indexed,25,52495
 /roofers/joplin-mo/,indexed,25,51818
 /roofers/rancho-santa-margarita-ca/,indexed,25,49324
-/roofers/altoona-pa/,indexed,25,45344
-/roofers/york-pa/,indexed,25,43992
 /roofers/billerica-ma/,indexed,25,39904
 /roofers/oviedo-fl/,indexed,25,38551
 /roofers/leander-tx/,indexed,25,37889
@@ -200,9 +195,7 @@ url,google,impressions_90d,population
 /roofers/conroe-tx/,indexed,19,68602
 /roofers/camarillo-ca/,indexed,19,67608
 /roofers/utica-ny/,indexed,19,61100
-/roofers/vineland-nj/,indexed,19,60818
 /roofers/colton-ca/,indexed,19,54621
-/roofers/west-orange-nj/,indexed,19,48131
 /roofers/hilo-hi/,indexed,19,43263
 /roofers/huber-heights-oh/,indexed,19,38176
 /roofers/glastonbury-ct/,indexed,19,31876
@@ -225,7 +218,6 @@ url,google,impressions_90d,population
 /roofers/titusville-fl/,indexed,18,45393
 /roofers/concord-nh/,indexed,18,42620
 /roofers/rockwall-tx/,indexed,18,42566
-/roofers/marlboro-nj/,indexed,18,40191
 /roofers/coram-ny/,indexed,18,39113
 /roofers/wausau-wi/,indexed,18,39094
 /roofers/florence-sc/,indexed,18,38228
@@ -281,7 +273,6 @@ url,google,impressions_90d,population
 /roofers/muskogee-ok/,indexed,16,38456
 /roofers/texarkana-tx/,indexed,16,37280
 /roofers/monroe-nc/,indexed,16,34623
-/roofers/fair-lawn-nj/,indexed,16,33597
 /roofers/newington-ct/,indexed,16,30562
 /roofers/oakland-ca/,indexed,15,419267
 /roofers/honolulu-hi/,indexed,15,371657
@@ -308,7 +299,6 @@ url,google,impressions_90d,population
 /roofers/leawood-ks/,indexed,15,34579
 /roofers/foster-city-ca/,indexed,15,33477
 /roofers/lawndale-ca/,indexed,15,33430
-/roofers/bethel-park-pa/,indexed,15,32118
 /roofers/scottsdale-az/,indexed,14,236839
 /roofers/sugar-land-tx/,indexed,14,88156
 /roofers/chino-hills-ca/,indexed,14,78309
@@ -330,7 +320,6 @@ url,google,impressions_90d,population
 /roofers/oak-creek-wi/,indexed,14,35243
 /roofers/northbrook-il/,indexed,14,33663
 /roofers/saint-charles-il/,indexed,14,32974
-/roofers/mount-lebanon-pa/,indexed,14,32730
 /roofers/hialeah-fl/,indexed,13,237069
 /roofers/moreno-valley-ca/,indexed,13,204198
 /roofers/garden-grove-ca/,indexed,13,175393
@@ -365,20 +354,17 @@ url,google,impressions_90d,population
 /roofers/mcallen-tx/,indexed,12,140269
 /roofers/lansing-mi/,indexed,12,115056
 /roofers/upland-ca/,indexed,12,76443
-/roofers/wayne-nj/,indexed,12,57915
 /roofers/bellevue-ne/,indexed,12,55510
 /roofers/the-villages-fl/,indexed,12,51442
 /roofers/charleston-wv/,indexed,12,49736
 /roofers/cedar-hill-tx/,indexed,12,48507
 /roofers/peachtree-corners-ga/,indexed,12,40978
-/roofers/wilkes-barre-pa/,indexed,12,40780
 /roofers/marlborough-ma/,indexed,12,39818
 /roofers/clovis-nm/,indexed,12,39480
 /roofers/friendswood-tx/,indexed,12,38800
 /roofers/wake-forest-nc/,indexed,12,38199
 /roofers/valley-stream-ny/,indexed,12,37962
 /roofers/winter-haven-fl/,indexed,12,37689
-/roofers/fort-lee-nj/,indexed,12,36672
 /roofers/saint-charles-md/,indexed,12,36376
 /roofers/rome-ga/,indexed,12,36323
 /roofers/cooper-city-fl/,indexed,12,35364
@@ -390,7 +376,6 @@ url,google,impressions_90d,population
 /roofers/savannah-ga/,indexed,11,145674
 /roofers/topeka-ks/,indexed,11,127265
 /roofers/santa-clara-ca/,indexed,11,126215
-/roofers/edison-nj/,indexed,11,102548
 /roofers/las-cruces-nm/,indexed,11,101643
 /roofers/miami-beach-fl/,indexed,11,92312
 /roofers/westminster-ca/,indexed,11,92114
@@ -431,18 +416,15 @@ url,google,impressions_90d,population
 /roofers/niagara-falls-ny/,indexed,10,48916
 /roofers/beaumont-ca/,indexed,10,43811
 /roofers/goose-creek-sc/,indexed,10,40633
-/roofers/atlantic-city-nj/,indexed,10,39260
 /roofers/menomonee-falls-wi/,indexed,10,36119
 /roofers/gadsden-al/,indexed,10,36084
 /roofers/bettendorf-ia/,indexed,10,35505
 /roofers/prattville-al/,indexed,10,35420
-/roofers/norristown-pa/,indexed,10,34412
 /roofers/benton-ar/,indexed,10,34177
 /roofers/el-mirage-az/,indexed,10,33935
 /roofers/kennesaw-ga/,indexed,10,33584
 /roofers/goshen-in/,indexed,10,32983
 /roofers/lewiston-id/,indexed,10,32544
-/roofers/willingboro-nj/,indexed,10,31668
 /roofers/herriman-ut/,indexed,10,30835
 /roofers/new-iberia-la/,indexed,10,30754
 /roofers/casper-wy/,indexed,3,60285
@@ -495,7 +477,6 @@ url,google,impressions_90d,population
 /roofers/davenport-ia/,indexed,0,102582
 /roofers/vista-ca/,indexed,0,100890
 /roofers/columbia-md/,indexed,0,99615
-/roofers/erie-pa/,indexed,0,99475
 /roofers/league-city-tx/,indexed,0,98312
 /roofers/flint-mi/,indexed,0,98310
 /roofers/allen-tx/,indexed,0,98143
@@ -518,7 +499,6 @@ url,google,impressions_90d,population
 /roofers/macon-ga/,indexed,0,91351
 /roofers/chico-ca/,indexed,0,90316
 /roofers/newton-ma/,indexed,0,88817
-/roofers/toms-river-nj/,indexed,0,88791
 /roofers/asheville-nc/,indexed,0,88512
 /roofers/norwalk-ct/,indexed,0,88485
 /roofers/deltona-fl/,indexed,0,88474
@@ -526,7 +506,6 @@ url,google,impressions_90d,population
 /roofers/fort-smith-ar/,indexed,0,88194
 /roofers/suffolk-va/,indexed,0,88161
 /roofers/nashua-nh/,indexed,0,87970
-/roofers/reading-pa/,indexed,0,87879
 /roofers/concord-nc/,indexed,0,87696
 /roofers/sandy-ut/,indexed,0,87461
 /roofers/whittier-ca/,indexed,0,87438
@@ -535,7 +514,6 @@ url,google,impressions_90d,population
 /roofers/lehigh-acres-fl/,indexed,0,86784
 /roofers/greenburgh-ny/,indexed,0,86764
 /roofers/germantown-md/,indexed,0,86395
-/roofers/clifton-nj/,indexed,0,86334
 /roofers/duluth-mn/,indexed,0,86110
 /roofers/ogden-ut/,indexed,0,85444
 /roofers/redwood-city-ca/,indexed,0,85288
@@ -543,7 +521,6 @@ url,google,impressions_90d,population
 /roofers/o-fallon-mo/,indexed,0,85040
 /roofers/hoover-al/,indexed,0,84848
 /roofers/edinburg-tx/,indexed,0,84497
-/roofers/trenton-nj/,indexed,0,84225
 /roofers/bloomington-in/,indexed,0,84067
 /roofers/cicero-il/,indexed,0,83886
 /roofers/johns-creek-ga/,indexed,0,83335
@@ -589,7 +566,6 @@ url,google,impressions_90d,population
 /roofers/southfield-mi/,indexed,0,73156
 /roofers/saint-george-ut/,indexed,0,72897
 /roofers/new-britain-ct/,indexed,0,72808
-/roofers/wilmington-de/,indexed,0,71948
 /roofers/silver-spring-md/,indexed,0,71452
 /roofers/flower-mound-tx/,indexed,0,71253
 /roofers/lafayette-in/,indexed,0,71111
@@ -598,7 +574,6 @@ url,google,impressions_90d,population
 /roofers/missoula-mt/,indexed,0,71022
 /roofers/rancho-cordova-ca/,indexed,0,71017
 /roofers/new-braunfels-tx/,indexed,0,70543
-/roofers/cherry-hill-nj/,indexed,0,70475
 /roofers/muncie-in/,indexed,0,70087
 /roofers/frederick-md/,indexed,0,69479
 /roofers/pasco-wa/,indexed,0,69451

@@ -1,0 +1,29 @@
+{
+ "key": "Wilkes-Barre|PA",
+ "office": "City of Wilkes-Barre Building Permit Office",
+ "src": "https://www.wilkes-barre.city/node/572",
+ "src_name": "City of Wilkes-Barre, Building Permits",
+ "facts": [
+  "Roofing is listed among the building work that requires a building permit.",
+  "Permits may be applied for by approved Wilkes-Barre City licensed contractors, or by homeowners for their primary residence.",
+  "A homeowner who pulls a permit for their own home becomes responsible for all work and inspections on the house.",
+  "Journeymen may not pull permits intending to work under a contract with the homeowner.",
+  "Building permit fees start at $59.50 for work up to $2,499.99 and rise to $224.50 for work from $7,500 to $9,999.99; projects of $10,000 or more use a separate fee, and a $4.50 state fee is included.",
+  "The office is on the 1st floor of City Hall, 40 East Market Street, open Monday through Friday, 9:00 AM to 4:30 PM."
+ ],
+ "faq": "Yes, the City of Wilkes-Barre lists roofing as work that needs a building permit, pulled by a city-licensed contractor or by the homeowner for their primary residence.",
+ "notes": [
+  {
+   "h": "Lee and Agnes: Wilkes-Barre's record floods",
+   "p": "The Susquehanna River at Wilkes-Barre has a flood stage of 22 feet, and the National Weather Service's crest list shows how far past that the big storms have gone. The highest stage on record came on September 9, 2011, when the remnants of Tropical Storm Lee drove the river to 42.66 feet. Hurricane Agnes on June 24, 1972, crested slightly lower at 40.91 feet but carried the largest flow on record, 345,000 cubic feet per second, and it remains the defining disaster in the city's memory. Other top crests include 35.06 feet from Hurricane Eloise in 1975, 34.96 feet from Hurricane Ivan in 2004, and 34.45 feet in January 1996 from rapid snowmelt and rain. That last event is a reminder that winter thaws, not just hurricanes, stress roofs here. Days of heavy rain or melting snow find every weak seam, so keeping flashing and gutters in good shape matters in this valley.",
+   "src": "https://www.weather.gov/media/marfc/Top20/MSU/WilkesBarre.pdf",
+   "src_name": "NWS Middle Atlantic River Forecast Center, Wilkes-Barre top crests"
+  },
+  {
+   "h": "City help for faulty roofs",
+   "p": "Wilkes-Barre runs an owner-occupied housing rehabilitation program for income-eligible homeowners who want to stay in their homes, funded by the federal HUD HOME Investment Partnership Program. The city lists faulty roofs among the code problems the program can address, alongside electrical and plumbing systems, heating, porches and accessibility. The goal is both to keep residents housed and to reduce blight in city neighborhoods. To start, homeowners request a pre-application from the Office of Economic and Community Development by phone or download the form, fill it out completely, and hand it in at the office on the third floor of City Hall at 40 East Market Street. Incomplete forms are turned away, and accepted applicants are placed on a waiting list, so it pays to apply early rather than waiting for a leak to become an emergency. The announcement does not list dollar limits or income thresholds, so ask the office for current figures.",
+   "src": "https://www.wilkes-barre.city/home/news/city-launch-owner-occupied-housing-rehabilitation-program",
+   "src_name": "City of Wilkes-Barre, City to Launch Owner-Occupied Housing Rehabilitation Program"
+  }
+ ]
+}

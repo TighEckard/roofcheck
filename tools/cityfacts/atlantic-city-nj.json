@@ -1,0 +1,23 @@
+{
+ "key": "Atlantic City|NJ",
+ "notes": [
+  {
+   "h": "Sandy came ashore just south of the city",
+   "p": "The National Weather Service office in Mount Holly reports that Sandy made landfall on the evening of Monday, October 29, 2012, at about 8 pm, just south of Atlantic City. The storm brought major to record storm surge along the whole New Jersey coast, and its forward speed of about 28 mph helped drive water ashore, most of all from Atlantic City northward. Southern New Jersey received five to twelve inches of rain. The strongest gust measured in the office's area was 89 mph at Surf City, up the coast in Ocean County, where gusts came close to 90 mph. For Atlantic City homes, that mix of hours of strong wind, heavy rain and high water is the main threat to shingles, flashing and edges. After a storm like this, check the roof for lifted or missing pieces and look inside for water stains, and keep photos for any insurance claim.",
+   "src": "https://weather.gov/phi/sandyreport",
+   "src_name": "National Weather Service Mount Holly, Hurricane Sandy report"
+  },
+  {
+   "h": "How high the tide has reached",
+   "p": "The National Weather Service keeps a reference sheet for the Atlantic City oceanfront tide gauge, with readings measured in feet above mean lower low water. Minor tidal flooding begins at 6.0 feet, a coastal flood advisory is issued at 6.3 feet, moderate flooding starts at 7.0 feet and major flooding at 8.0 feet. The highest crest on the list is 9.0 feet from the December 11, 1992 nor'easter. Sandy, on October 29, 2012, reached 8.8 feet, tying the September 14, 1944 hurricane. Hurricane Gloria in September 1985 and a storm on October 31, 1991 both reached 8.6 feet, and the March 6, 1962 storm hit 8.4 feet. The takeaway is that Atlantic City has crossed the major flood line many times, often in nor'easters rather than hurricanes. Long, wind-driven storms like these test a roof for many hours, so sealed edges, secure flashing and good attic ventilation matter here.",
+   "src": "https://www.weather.gov/media/phi/atlant.pdf",
+   "src_name": "National Weather Service Mount Holly, Atlantic City tide gauge historical crests"
+  },
+  {
+   "h": "The 2012 derecho at the airport",
+   "p": "Not every damaging storm in Atlantic City comes off the ocean. The National Weather Service summary of the June 29 to 30, 2012 derecho shows the line of storms crossing southern New Jersey in the early morning of June 30, and the weather station at Atlantic City International Airport recorded gusts above 40 knots, about 46 mph, for roughly 25 minutes. For at least 10 minutes of that stretch, gusts topped 50 knots, about 58 mph. Across the affected region the peak gust was nearly 90 mph, several spots reached 60 mph or more, and hundreds of thousands of customers lost power, some for a week or more. Sustained summer gusts like these can lift shingle tabs and break the seal strips that hold them down, even when no tree falls. After a summer windstorm, walk around the house and look for shingles on the ground or tabs that are lifted or creased.",
+   "src": "https://www.weather.gov/media/phi/StormReports/June29th-30th2012Derecho%20(1).pdf",
+   "src_name": "National Weather Service Mount Holly, June 29-30, 2012 Derecho storm report"
+  }
+ ]
+}

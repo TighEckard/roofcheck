@@ -1,0 +1,29 @@
+{
+ "key": "York|PA",
+ "office": "City of York Bureau of Permits and Inspections",
+ "src": "https://www.yorkcity.org/permits",
+ "src_name": "City of York, Bureau of Permits and Inspections",
+ "facts": [
+  "A building permit is required when a roof replacement involves more than 25% of any one roof surface.",
+  "Permits are handled by the Bureau of Permits and Inspections, part of the Department of Economic and Community Development, at 101 S. George St.",
+  "UCC permits are applied for through the city's online OpenGov portal.",
+  "Permit fees vary by type of work and follow the city's posted fee schedule.",
+  "UCC permit inspections and reinspections are scheduled through the bureau.",
+  "Maintenance or cosmetic work that normally needs no permit may still need review if the property is in the Historic District."
+ ],
+ "faq": "Yes, in most cases: the City of York requires a building permit when a roof replacement covers more than 25% of any one roof surface.",
+ "notes": [
+  {
+   "h": "York's historic district review (HARB)",
+   "p": "Parts of the city fall under a local historic district overseen by the Historical Architectural Review Board, known as HARB. The city set up its first HARB district by ordinance in 1970, added a second in 1975, and in 2002 created a larger district that takes in both. Exterior changes that can be seen from a public street or alley need HARB approval even when the work itself would not otherwise need a permit, so a visible roof replacement on a house in the district should be checked before materials are ordered. The board has seven regular and three alternate members appointed by City Council, and it meets at 6:00 p.m. on the second and fourth Thursday of each month in Council Chambers. HARB is advisory: its recommendations go to City Council for a final vote. A paid consultant reviews applications, and some simpler items are handled as staff reviews. The city points applicants to the York Design Guidelines and federal preservation briefs for guidance on appropriate materials.",
+   "src": "https://www.yorkcity.org/government/authorities-boards-and-commissions/historical-architecture-review-board-harb/",
+   "src_name": "City of York, About HARB"
+  },
+  {
+   "h": "Agnes, 1972: York's heaviest rain on record",
+   "p": "The remnants of Hurricane Agnes in June 1972 remain the benchmark storm for south-central Pennsylvania, and York sat in the bullseye. According to the National Weather Service office in State College, the heaviest band of rain, 12 to 16 inches, stretched from Williamsport through Harrisburg to York, and York's total for June 20 to 24 reached 16 inches, the highest of the towns the agency listed. Statewide, most areas received 7 to 10 inches. The storm killed 50 people in Pennsylvania and caused more than $2 billion in losses in the Susquehanna basin alone. For York homeowners, the lesson is that days of tropical rain test every weak point on a roof at once: worn flashing, clogged gutters, and aging shingles that shed water in a normal storm can leak under that kind of sustained load. Keeping drainage clear and flashing sound before hurricane season is cheap insurance in a place with this history.",
+   "src": "https://www.weather.gov/ctp/Agnes",
+   "src_name": "National Weather Service State College, Hurricane Agnes"
+  }
+ ]
+}
