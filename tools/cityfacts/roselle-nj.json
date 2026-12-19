@@ -1,0 +1,25 @@
+{
+ "key": "Roselle|NJ",
+ "office": "Borough of Roselle Building Department",
+ "src": "https://boroughofroselle.com/departments/building_department.php",
+ "src_name": "Borough of Roselle, Building Department",
+ "facts": [
+  "The Building Department handles all construction permits for the Borough of Roselle.",
+  "The department performs inspections for residential and commercial properties in the borough.",
+  "The office is at 210 Chestnut St., 1st Floor, open Monday to Friday, 9:00 am to 4:30 pm."
+ ],
+ "notes": [
+  {
+   "h": "What Ida did in Roselle (Sept. 1-2, 2021)",
+   "p": "The remnants of Ida flooded Roselle on the night of September 1, 2021. In an update the next day, borough officials said the water had receded by morning and crews were clearing roads, where 40 abandoned cars had been removed. Families were displaced from an apartment complex on West First Avenue, and the roof of a supermarket on Raritan Road collapsed during the storm; engineers declared that building and a neighboring pharmacy unsafe to enter. The borough reported no power outages and no injuries, set up a FEMA hotline, and asked residents to put flood-damaged items at the curb and to contact their insurers. The collapse is a reminder that heavy rain loads a roof quickly when drains and gutters back up. Before storm season, clear gutters and downspouts, and after a storm, check ceilings and the attic for new stains or sagging.",
+   "src": "https://www.boroughofroselle.com/news_detail_T2_R52.php",
+   "src_name": "Borough of Roselle, Borough Officials Provide Tropical Storm Ida Update"
+  },
+  {
+   "h": "Union County home improvement loan and senior grant",
+   "p": "Roselle homeowners can apply to Union County's Home Improvement Program and Senior Home Improvement Grant, which list Roselle among the fifteen participating towns. The program offers a loan of up to $24,999 that carries no interest and is not repaid until the home is sold or transferred. Owners aged 62 and older may qualify for a senior grant of up to $10,000 that never has to be paid back. Eligible homes are owner-occupied one- and two-family houses, and household income must be below 80 percent of the area median, based on limits HUD sets each year. The county's list of eligible work includes structural repairs, code violations, heating, electrical and plumbing systems, lead paint remediation and energy upgrades; roofs are not listed by name, so ask the program office whether a leaking or failing roof can be covered as a structural or code repair. Program staff write up the job, review bids and inspect the finished work.",
+   "src": "https://ucnj.org/department-of-economic-development/home-improvement-and-senior-home-improvement-grant-programs/",
+   "src_name": "Union County, NJ, Home Improvement and Senior Home Improvement Grant Programs"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "Lebanon|PA",
+ "office": "City of Lebanon Building and Zoning Division, Department of Public Works",
+ "src": "https://www.lebanonpa.org/getmedia/261acb77-1476-4782-a9da-29c7c7135b56/02-22-24-permit-reference-guide_1.pdf",
+ "src_name": "City of Lebanon, Yes! – You Need A Permit (Residential Permit Reference Guide)",
+ "facts": [
+  "The city's residential permit reference guide lists a residential re-roof limited to shingle replacement under work that does not require a permit.",
+  "The same guide lists building a new roof over an existing deck or patio as work that does require a permit."
+ ],
+ "faq": "According to the City of Lebanon's residential permit reference guide, a residential re-roof that is only shingle replacement does not need a permit, but adding a new roof over a deck or patio does.",
+ "notes": [
+  {
+   "h": "The July 14, 2004 Lebanon County F3 tornado",
+   "p": "On the afternoon of July 14, 2004, a strong tornado tore through southern Lebanon County, a few miles south of the city. The National Weather Service office in State College rated it a strong F3, with winds estimated between 175 and 200 mph in its survey narrative. The tornado touched down at 3:05 PM about a mile west of Campbelltown, crossed Route 322 west of Mount Pleasant, and lifted about two miles northwest of Cornwall ten minutes later. Its path ran about 7.5 miles long and a quarter mile wide. The survey counted 32 homes destroyed and 37 heavily damaged, plus about 50 more homes hit by downburst winds from the same storm. Twenty-four people were hurt, and 25,000 to 30,000 customers in Lebanon and Berks Counties lost power. City homeowners do not face this kind of storm every year, but the event shows that violent wind can reach the Lebanon Valley. After any severe storm, it makes sense to check shingles, flashing, and gutters for wind damage before small problems turn into leaks.",
+   "src": "https://weather.gov/ctp/2004-07-14-Lebanon-County-Tornado-and-Severe-Weather",
+   "src_name": "National Weather Service State College, 2004-07-14 Lebanon County Tornado and Severe Weather"
+  },
+  {
+   "h": "City emergency housing rehab loans",
+   "p": "The City of Lebanon runs a CDBG-funded Owner Occupied Emergency Housing Rehabilitation Program through its Community & Economic Development Office. It is meant for emergency repairs and major housing code problems that threaten health or safety, not for general maintenance. The program guidelines do not name roofs specifically, so ask the city whether a failing roof at your home would qualify. The home must be inside city limits, be a single-family primary residence occupied by the owner, and carry an assessed value of no more than $200,000. Rentals and multi-unit buildings are not eligible. Household income must fall at or below HUD limits, with $74,650 listed for a family of four. The maximum loan is $15,000, and larger requests may be reviewed. The loan is forgiven at 20 percent a year over five years. If the home is sold or transferred before then, the remaining balance comes due. A PA-licensed contractor does the work, inspection services approve it, and the city's Loan Committee approves each loan. Each homeowner can use the program only once.",
+   "src": "https://www.lebanonpa.org/getmedia/b3f08bda-8ebd-4425-b00b-fdb5c693d625/CDBG-Owner-Occupied-Emergency-Housing-Rehabilitation-Program-9-2-25.pdf",
+   "src_name": "City of Lebanon, CDBG Owner Occupied Emergency Housing Rehabilitation Program"
+  }
+ ]
+}

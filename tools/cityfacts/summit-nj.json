@@ -1,0 +1,25 @@
+{
+ "key": "Summit|NJ",
+ "office": "City of Summit Department of Community Services (DCS)",
+ "src": "https://cityofsummit.org/DocumentCenter/View/7604/Permit-Submittal-Chart_WEB",
+ "src_name": "City of Summit, Necessary Forms for Various Construction Permits",
+ "facts": [
+  "Residential roof work limited to patching or replacing the roof covering needs no permit.",
+  "If roof plywood is replaced or added, a Building Technical Section is required."
+ ],
+ "faq": "Replacing only the roof covering on a house in Summit needs no permit, but if roof plywood is replaced or added the city requires a Building Technical Section to be filed.",
+ "notes": [
+  {
+   "h": "Summit's historic preservation program",
+   "p": "Summit has a Historic Preservation Commission that keeps a survey of the city's historic sites, supports nominations to the National Register of Historic Places, and reviews applications that go before the Zoning and Planning Boards for variances. The city also runs a Historic Plaque Program; the commission's page lists 85 plaque properties, with construction dates ranging from 1741 to 1915. The page links to a list of local landmarks and historic districts, descriptions of each district, the Historic Preservation Ordinance, and the commission's Design and Preservation Guidelines. If your house is one of these older properties, it is worth reading those guidelines before choosing a new roof material or color, since a roof is one of the most visible parts of a period home. Keeping the original roof shape, trim details and a material that suits the house's era helps protect both its character and its value.",
+   "src": "https://cityofsummit.org/298/Historic-Preservation-Commission",
+   "src_name": "City of Summit, Historic Preservation Commission"
+  },
+  {
+   "h": "Union County home improvement loan and senior grant",
+   "p": "Summit is one of the fifteen Union County towns covered by the county's Home Improvement Program and Senior Home Improvement Grant. The loan program offers up to $24,999 as a non-interest-bearing loan, with repayment deferred until the home is sold or transferred. Homeowners aged 62 and older can apply for a senior grant of up to $10,000 that does not have to be repaid. Both programs are for owner-occupied one- and two-family homes, and household income must be below 80 percent of the area median, using limits HUD updates each year. The county lists eligible work such as structural repairs, code violations, heating, electrical and plumbing systems, lead paint remediation, and energy measures like insulation and windows; roofing is not named on its own, so ask the program office whether your roof job qualifies as a structural or code repair. Program staff write up the work, review contractor bids and inspect the job.",
+   "src": "https://ucnj.org/department-of-economic-development/home-improvement-and-senior-home-improvement-grant-programs/",
+   "src_name": "Union County, NJ, Home Improvement and Senior Home Improvement Grant Programs"
+  }
+ ]
+}
