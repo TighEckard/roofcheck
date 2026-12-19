@@ -1,0 +1,27 @@
+{
+ "key": "North Bergen|NJ",
+ "office": "Code Enforcement, Township of North Bergen (4233 Kennedy Boulevard)",
+ "src": "https://www.nj.gov/dca/codes/alerts/pdfs/OM_MW_03052018.pdf",
+ "src_name": "New Jersey Department of Community Affairs, Division of Codes and Standards, Significant Changes to Minor Work and Ordinary Maintenance",
+ "facts": [
+  "Under the Uniform Construction Code rules summarized by NJ DCA, repairing or replacing existing roof covering on a detached one- or two-family dwelling is classed as ordinary maintenance, in any amount, including a complete replacement.",
+  "Because it is ordinary maintenance, that roof covering work on a detached one- or two-family home needs no construction permit and no inspections.",
+  "DCA notes that the ordinary maintenance classification does not waive code compliance, so the roof work must still meet the code.",
+  "The DCA notice lists this roofing item only for detached one- and two-family dwellings; it does not extend it to other building types, so attached, multi-family and commercial roofs fall outside it."
+ ],
+ "faq": "Under New Jersey's UCC rules as summarized by NJ DCA, replacing the roof covering on a detached one- or two-family home in North Bergen is ordinary maintenance that needs no permit, but attached, multi-family and commercial buildings are not covered by that rule, so check with the North Bergen Code Enforcement office before work starts.",
+ "notes": [
+  {
+   "h": "Mid-century homes, mostly rented",
+   "p": "North Bergen's 2025-2029 Five Year Consolidated Plan describes a housing stock that is largely mid-century and mostly rented. The plan gives 1961 as the median year of construction for properties in the township, and it reports that about 59.8 percent of housing units are occupied by renters, with owner-occupancy figures of roughly 41 to 43 percent cited in different sections. The same plan flags hazards that matter for roofs: it says flooding is a concern in both the eastern and western parts of the township, and that high winds in recent storms damaged buildings, electrical systems and municipal facilities. For owners of a building more than half a century old, those wind events are a reason to check roof edges, flashing and fasteners, especially where earlier layers or repairs may have been added over time.",
+   "src": "https://www.northbergen.org/_Content/pdf/2025-2029-Five-Year-Consolidated-Plan-2025-Annual-Action-Plan.pdf",
+   "src_name": "Township of North Bergen, 2025-2029 Five Year Consolidated Plan and 2025 Annual Action Plan"
+  },
+  {
+   "h": "Fixing street flooding on 85th Street",
+   "p": "Localized flooding is a practical issue in parts of North Bergen, and the township borrowed to tackle one trouble spot. The New Jersey Infrastructure Bank reported a loan closing on May 26, 2023, for $4,300,000 from the NJ Water Bank to the township. The project is aimed at reducing localized flooding on 85th Street, where the bank notes the sanitary line sits directly beneath the existing storm line, less than a foot apart, and pipe sizing had to be worked out through hydraulic analysis. Projects like this show how much rainwater the township's streets have to handle in a downpour. At the household level, the roof is the start of that drainage path, so clean gutters, properly sized leaders, and downspouts that discharge where local rules allow all help keep water off foundations and out of basements during heavy storms.",
+   "src": "https://www.njib.gov/news/north-bergen-township-loan-closing",
+   "src_name": "New Jersey Infrastructure Bank, North Bergen Township Loan Closing"
+  }
+ ]
+}

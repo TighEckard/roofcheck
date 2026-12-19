@@ -1,0 +1,32 @@
+{
+ "key": "Dover|DE",
+ "office": "City of Dover Department of Inspections & Planning, 15 Loockerman Plaza, Dover, DE 19901",
+ "src": "https://www.cityofdover.com/media/Planning and Inspections/Forms and Brochures/Brochures/Permits Are Needed For",
+ "src_name": "City of Dover Department of Inspections & Planning, Permits Are Needed For",
+ "facts": [
+  "The city lists roofing among the jobs that need a building permit when any of the roof sheathing is being replaced.",
+  "A building permit is also needed for roofing when the roofing material is being changed, with wood to asphalt shingles given as the example.",
+  "Building permits generally cover new buildings, additions and changes to existing buildings."
+ ],
+ "faq": "According to the City of Dover's permit brochure, you need a building permit if the job replaces any roof sheathing or changes the roofing material (for example, wood to asphalt shingles), so check with Inspections & Planning before starting.",
+ "notes": [
+  {
+   "h": "Tornadoes in and around Dover, August 2026",
+   "src": "https://www.delawarepublic.org/delaware-headlines/2026-08-23/national-weather-service-offers-details-on-two-additional-tornadoes-thursday-in-kent-county",
+   "src_name": "Delaware Public Media, National Weather Service offers details on two additional tornadoes Thursday in Kent County",
+   "p": "In August 2026 a Thursday evening line of storms produced several tornadoes across Kent County, according to National Weather Service findings reported by Delaware Public Media. The tornado that struck Dover was rated EF-1, with winds estimated at 100 to 110 mph. It damaged the Dover Little League fields, the Kraft/Heinz plant and two motels on Route 13. Minutes earlier, another EF-1 touched down at 5:54 p.m. about a mile south of Marydel, cutting a path 60 yards wide for just over a mile and a third; it toppled two large oaks onto the corner of a house and flattened an old barn and shed. A brief EF-0 near Hazlettville, with winds of 70 to 80 mph, hit a barn, chicken houses and solar panels. No deaths or injuries were reported from the Marydel storm. Winds in that range can peel shingles, lift roof edges and drive debris into roofs, so Dover homeowners should photograph any damage and have the roof checked after severe storms."
+  },
+  {
+   "h": "Storm cleanup and emergency declaration downtown",
+   "src": "https://www.delawarepublic.org/delaware-headlines/2026-08-21/national-weather-service-surveying-likely-tornado-damage-as-dover-begins-storm-clean-up",
+   "src_name": "Delaware Public Media, National Weather Service confirms tornado in Dover as the city begins storm clean-up",
+   "p": "Delaware Public Media's August 21, 2026 report on the Dover tornado described damage concentrated along the Loockerman and Division Street corridor and on Route 13, where motels were hit especially hard. Preliminary National Weather Service estimates put peak winds at up to 105 mph and the storm at no less than EF-1 strength. One Route 13 motel was condemned in full, reportedly because of gas leaks caused by the storm, and some units at a second motel were also condemned. A car wash sign on Dupont Highway was damaged and a tree was pulled out by its roots near the St. Jones River on Division Street. The storm also cut power. Dover's mayor declared a state of emergency that Thursday night, and it was lifted early the next morning. Police reported no significant injuries. For homeowners in older downtown neighborhoods, the event is a reminder that Dover sees tornado-strength wind, and that roof damage after such a storm should be documented and repaired properly."
+  },
+  {
+   "h": "Historic district tax credit for exterior work",
+   "src": "https://www.cityofdover.gov/media/Historic Tax Credit.pdf",
+   "src_name": "City of Dover Department of Planning & Inspections, Tax Credit Program for Historic Properties",
+   "p": "Dover offers a property tax credit to owners of historic buildings who invest in exterior preservation, restoration or rehabilitation. Properties in the city's Historic District Zone, or within a National Register historic district, may qualify, and the work has to improve the building's architectural facade where it can be seen from a public street, sidewalk or way. The credit is half of the approved project cost, capped at $6,000 per project, and the project must cost at least $1,200. It is spread over ten years on the city tax bill, at no more than $600 a year, and does not carry over to a new owner. A property can receive no more than $12,000 in total over multiple applications. Owners file the credit application together with the building permit application, along with color photos, plans and an itemized estimate. The City Planner checks the work against Dover's Historic District design standards and may consult the Historic District Commission, and the finished project is inspected before the credit is applied."
+  }
+ ]
+}

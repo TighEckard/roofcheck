@@ -1,0 +1,28 @@
+{
+ "key": "Bridgewater|NJ",
+ "office": "Bridgewater Township Department of Code Enforcement, 100 Commons Way, Bridgewater, NJ 08807, (908) 725-6300 ext. 5560",
+ "src": "https://www.bridgewaternj.gov/departments/code-enforcement",
+ "src_name": "Township of Bridgewater, Department of Code Enforcement",
+ "facts": [
+  "Roofing needs a permit for commercial properties, and for residential projects when the roof sheathing is being replaced.",
+  "Siding needs a permit for commercial properties, and for residential properties when polypropylene siding is used.",
+  "Minor work such as roofing and siding receives minimal plan review; building, electric, plumbing and fire reviews can take up to 20 working days.",
+  "The Construction Official must issue a fine of up to $2000 per violation to anyone who performs work without a required permit.",
+  "Inspections are scheduled in a morning window (9:00 AM to 1:00 PM) or an afternoon window (11:00 AM to 3:00 PM); requested times are not guaranteed, and if the inspector cannot get access a notice is left and the inspection must be rescheduled."
+ ],
+ "faq": "According to Bridgewater's Code Enforcement page, a residential roof replacement needs a permit when the roof sheathing is being replaced (commercial roofing always does), so check with the department before work begins.",
+ "notes": [
+  {
+   "h": "Raritan River crests: Floyd 1999 and Irene 2011",
+   "p": "Bridgewater's southern edge runs along the Raritan River, and the township's biggest floods have come from it. The National Weather Service tracks the river at a gauge below Calco Dam at Bound Brook, where flood stage is 28 feet. The two highest crests on the agency's list both came from tropical systems: Hurricane Floyd pushed the river to 42.13 feet on September 17, 1999, and Hurricane Irene came close with 41.9 feet on August 28, 2011. Other large crests include 38.3 feet in April 2007 and 36.04 feet in March 2010, and the remnants of Tropical Storm Lee sent the river to 33.14 feet on September 8, 2011, less than two weeks after Irene. A roof cannot protect a house from rising river water, but the same storms bring long hours of heavy, wind-driven rain that test flashing, gutters and shingles. Before hurricane season, Bridgewater homeowners can clear gutters, check flashing, and find out whether their property sits in a mapped flood zone.",
+   "src": "https://www.weather.gov/media/marfc/Top20/RTN/BoundBrook.pdf",
+   "src_name": "National Weather Service Middle Atlantic River Forecast Center, Top 20 Crests: Raritan River below Calco Dam at Bound Brook"
+  },
+  {
+   "h": "The January 2016 blizzard",
+   "p": "The blizzard of January 22 to 24, 2016 buried Bridgewater Township in deep snow. The National Weather Service office in Mount Holly logged 24.5 inches from a trained spotter in the township on the night of January 23, and a matching 24.5 inches from a volunteer CoCoRaHS observer three miles northwest of the township the next morning. Elsewhere in Somerset County, totals reached 28.0 inches in Bound Brook and 30.0 inches near Bernards Township. Snow that deep is heavy, and when it sits on a roof for days it can stress older framing and form ice dams at the eaves, where meltwater refreezes and backs up under the shingles. After a big storm, Bridgewater homeowners should watch for ceiling stains, thick icicles hanging from gutters, and drips around skylights or chimneys. Pulling snow off the lowest few feet of the roof with a long-handled rake from the ground is much safer than climbing onto an icy roof.",
+   "src": "https://www.weather.gov/media/phi/reports/01232016.pdf",
+   "src_name": "National Weather Service Mount Holly, January 22nd to 24th Winter Storm Public Information Statement"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Bayonne|NJ",
+ "office": "Building Department, City of Bayonne (630 Avenue C)",
+ "src": "https://www.nj.gov/dca/codes/alerts/pdfs/OM_MW_03052018.pdf",
+ "src_name": "New Jersey Department of Community Affairs, Division of Codes and Standards, Significant Changes to Minor Work and Ordinary Maintenance",
+ "facts": [
+  "Under the Uniform Construction Code rules summarized by NJ DCA, repairing or replacing existing roof covering on a detached one- or two-family dwelling is classed as ordinary maintenance, in any amount, including a complete replacement.",
+  "Because it is ordinary maintenance, that roof covering work on a detached one- or two-family home needs no construction permit and no inspections.",
+  "DCA notes that the ordinary maintenance classification does not waive code compliance, so the roof work must still meet the code.",
+  "The DCA notice lists this roofing item only for detached one- and two-family dwellings; it does not extend it to other building types, so attached, multi-family and commercial roofs fall outside it."
+ ],
+ "faq": "Under New Jersey's UCC rules as summarized by NJ DCA, replacing the roof covering on a detached one- or two-family home in Bayonne is ordinary maintenance that needs no permit, but attached, multi-family and commercial buildings are not covered by that rule, so check with the Bayonne Building Department before work starts.",
+ "notes": [
+  {
+   "h": "What Sandy measured at Bergen Point",
+   "p": "Bayonne took Hurricane Sandy head on. The National Weather Service office in New York lists the Bergen Point tide gauge, at the southern tip of the city, as reaching a maximum water level of 14.58 feet above mean lower low water at 9:24 PM on October 29, 2012. Normal astronomical tide at that time accounted for only 5.15 feet, so the storm surge alone came to 9.43 feet. The same NWS summary records a peak wind gust of 77 mph at a weather station about one mile east-northeast of Bayonne at 8:05 PM that evening. For homeowners on a peninsula surrounded by Newark Bay, the Kill Van Kull and Upper New York Bay, that combination of surge and hurricane-force gusts is the benchmark to plan against: well-fastened shingles and edge metal, secured rooftop equipment, and a roof that is inspected after any major coastal storm.",
+   "src": "https://www.weather.gov/okx/HurricaneSandy5year",
+   "src_name": "National Weather Service New York NY, Hurricane Sandy 5-Year Anniversary"
+  },
+  {
+   "h": "Cottage Street Park flood project",
+   "p": "Flooding during heavy rain is a known problem in parts of Bayonne, and FEMA has published a public notice for a project meant to ease it near Cottage Street, East 5th Street and Ingham Avenue. The plan calls for 330 linear feet of new 36-inch relief sewer running alongside the existing 30-inch main, plus an underground retention basin of about 5,300 square feet beneath Cottage Street Park that would add 8,000 cubic feet of flood storage. Funding would come through FEMA's Building Resilient Infrastructure and Communities grant program, with the city as subrecipient. The notice states the work lies inside the 100-year floodplain on the preliminary flood map. For nearby homeowners, the takeaway is that rainwater management matters: gutters and leaders sized for heavy downpours, and downspouts that carry water away from foundations, help a roof do its part when local drains are overwhelmed.",
+   "src": "https://www.bayonnenj.org/News/View/12329/public-notice-cottage-street-park-flood-mitigation-project",
+   "src_name": "City of Bayonne, Public Notice: Cottage Street Park Flood Mitigation Project"
+  },
+  {
+   "h": "Emergency repairs and the 72-hour window",
+   "p": "Storm damage does not always wait for office hours, and Bayonne's Building Department addresses that directly. Its page explains that contractors doing emergency work have 72 hours to come into the department and obtain the proper permits for that work. In practice, that means a leaking or storm-damaged roof can be made safe and watertight right away, but the paperwork still has to follow quickly rather than being skipped. The department says it enforces the New Jersey Uniform Construction Code, offers permit processing, and carries out inspections on new and ongoing projects from its office at 630 Avenue C. If you hire someone after a storm, ask them to confirm they will file within that window, and keep photos of the damage and the temporary repair. That record helps with the permit, with any later inspection, and with an insurance claim.",
+   "src": "https://www.bayonnenj.org/Departments/building-department",
+   "src_name": "City of Bayonne, Building Department"
+  }
+ ]
+}
