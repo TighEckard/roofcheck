@@ -1,0 +1,26 @@
+{
+ "key": "Hoboken|NJ",
+ "office": "Construction Code Office, Hoboken City Hall, 94 Washington St., Hoboken, NJ 07030",
+ "src": "https://hobokennj.gov/departments/construction-code",
+ "src_name": "City of Hoboken, Construction Code",
+ "facts": [
+  "The city lists roofing among the maintenance items that require a permit, alongside siding and window replacement where the opening size changes.",
+  "Inspections must be scheduled for each subcode under which a permit was issued.",
+  "Some work may need prior approvals before a permit, which the city says can include zoning, historic, or health approvals."
+ ],
+ "faq": "Yes: Hoboken's Construction Code Office names roofing as a maintenance item that needs a permit, with inspections scheduled for each subcode on the permit.",
+ "notes": [
+  {
+   "h": "Sandy's storm surge and Hoboken's flood defenses",
+   "p": "Hurricane Sandy left a lasting mark on Hoboken. In an October 29, 2018 statement marking six years since the storm, the city said roughly 500 million gallons of storm surge poured into town. Since then, several large investments have targeted the same weakness. A federal grant is putting $230 million into coastal flood risk reduction through the Rebuild by Design Hudson River project. The city and the North Hudson Sewerage Authority have spent $90 million on stormwater systems built to handle heavy rain, and PSE&G has invested $300 million in making the power supply more secure. For homeowners, the takeaway is that Hoboken's flood problem comes from both the river and from rainfall that overwhelms drainage. A sound roof, working gutters and downspouts that carry water away from the building all matter on blocks that already struggle to shed water. Owners on low-lying streets should check their flood zone and insurance before planning exterior work.",
+   "src": "https://www.hobokennj.gov/news/hoboken-remembers-hurricane-sandy-and-invites-residents-to-climate-action-plan-public-meeting",
+   "src_name": "City of Hoboken, Hoboken remembers Hurricane Sandy and invites residents to Climate Action Plan public meeting"
+  },
+  {
+   "h": "Historic district review for exterior work",
+   "p": "For homes in a locally designated historic district, Hoboken adds a design review step before visible exterior work moves forward. The city's Historic Preservation Commission reviews applications for any exterior addition, renovation or alteration that the public can see on a property in a locally designated historic district, as well as on individually designated landmarks. It also handles applications to demolish or substantially take apart a residential building when no Planning Board or Board of Adjustment approval is involved. The commission generally meets on the first Monday of each month at 6:30 PM in the City Hall ground-floor conference room, though dates can shift. Its staff works out of the Zoning Office on the lower level of 94 Washington Street, open weekdays from 9:00 a.m. to 4:00 p.m. The city posts separate application forms for general repairs and for larger alterations, along with design guidelines and a 2019 architectural survey of the Hoboken Historic District. Owners of visible rooflines should check those materials before choosing new materials.",
+   "src": "https://hobokennj.gov/municipal-boards/historic-preservation-commission",
+   "src_name": "City of Hoboken, Historic Preservation Commission"
+  }
+ ]
+}
