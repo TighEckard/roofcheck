@@ -1,0 +1,34 @@
+{
+ "key": "Montgomery|AL",
+ "office": "City of Montgomery Inspection Department",
+ "src": "https://montgomeryal.gov/government/city-government/city-departments/inspections/inspection-permit-faq-s",
+ "src_name": "City of Montgomery, Inspection & Permit FAQs",
+ "facts": [
+  "The city's FAQ says a permit is not needed when a roof is replaced with like-for-like materials.",
+  "Changing the roofing material, the roof slope, or the roof's support and bracing requires a submittal showing the changes plus approval from a structural engineer.",
+  "The plans review coordinator reviews that submittal for final approval before a permit is issued.",
+  "After an online application, the Inspection Department contacts the applicant to schedule an inspection.",
+  "Contractors hired for a job must be licensed by the State of Alabama and also hold a valid City of Montgomery license."
+ ],
+ "faq": "Per the City of Montgomery's permit FAQ, a like-for-like roof replacement does not need a permit, but changing the roofing material, roof slope, or roof support requires a submittal with structural engineer approval and a permit.",
+ "notes": [
+  {
+   "h": "The April 10, 2009 tornado across east Montgomery",
+   "p": "On the night of April 10, 2009, a tornado touched down around 8:48 PM near the intersection of Eastern Boulevard (US 80) and Vaughan Road in Montgomery, according to the National Weather Service in Birmingham. It moved east-southeast across the eastern side of the city, crossed Taylor Road and County Road 85, passed through the Cecil community, and stayed on the ground into Macon County and briefly Bullock County before lifting around 9:29 PM. The weather service rated it EF1, with winds estimated at 100 to 110 mph, a path just over 26 miles long, and a width of up to 440 yards. Dozens of homes had minor to moderate roof damage, many windows were broken, and several houses were struck by flying or falling debris. The heaviest damage was along Ray Thorington Road. No one was hurt. Thousands of trees were snapped or uprooted, so after a storm like this it pays to check for hidden decking damage where limbs hit the roof.",
+   "src": "https://www.weather.gov/bmx/event_04102009_montgomery",
+   "src_name": "National Weather Service Birmingham, Montgomery-Cecil Tornado, April 10, 2009"
+  },
+  {
+   "h": "A short EF1 tornado in northeast Montgomery, November 2011",
+   "p": "Tornadoes here are not limited to spring. Late on the morning of November 16, 2011, a brief EF1 tornado touched down in northeast Montgomery at about 11:08 AM and lifted two minutes later, the National Weather Service in Birmingham reported. Its path was a little under nine-tenths of a mile long and up to 75 yards wide, with peak winds estimated at 90 mph. Even in that short distance it did plenty of damage. A pine tree fell onto bleachers at the Alabama Christian Academy football field, and the scoreboard collapsed at Faulkner University's baseball field. Several homes on Wares Ferry Road had minor roof damage, and mobile homes in the Sunshine Valley park had minor to moderate roof damage along with torn undercarriages and overturned sheds. A metal roof on a business near US 231 was peeled back. No injuries were reported. A small, fast storm like this can lift shingle edges or loosen flashing without leaving obvious signs from the ground.",
+   "src": "https://www.weather.gov/bmx/event_11162011nemontgomery",
+   "src_name": "National Weather Service Birmingham, Northeast Montgomery EF-1 Tornado, November 16, 2011"
+  },
+  {
+   "h": "Roof work in Montgomery's historic districts",
+   "p": "Montgomery's Architectural Review Board reviews exterior changes to historic buildings to make sure the work fits the character of the house and its neighborhood. The city lists ten historic districts: Capitol Heights (which also takes in Capitol Parkway, St. Charles and Winona), Cloverdale, Cloverdale-Idlewild, Cottage Hill and Cottage Hill Annex, the Garden District, Highland Avenue, Lower Commerce Street, North Hull, Powder Magazine and South Highland Court. Individually designated buildings outside those districts are listed by address in the city's Historic Property Inventory. The board's page says all planned improvements to historically designated properties need its approval in advance, even when no building permit is required. That matters for roofing, because the city's permit FAQ says a like-for-like replacement may not need a permit. The board meets on the fourth Tuesday of each month, and applications are due 26 days before the meeting. Call the city at (334) 625-2722 to confirm whether your home is designated.",
+   "src": "https://montgomeryal.gov/government/city-government/city-departments/community-development/land-use-division/architectural-review-board",
+   "src_name": "City of Montgomery, Architectural Review Board"
+  }
+ ]
+}

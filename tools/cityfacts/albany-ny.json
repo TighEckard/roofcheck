@@ -1,0 +1,36 @@
+{
+ "key": "Albany|NY",
+ "office": "City of Albany Department of Buildings & Regulatory Compliance",
+ "src": "https://albanyny.gov/DocumentCenter/View/2384/Residential-Property-Guide",
+ "src_name": "City of Albany, Residential Property Guide",
+ "facts": [
+  "Roof repair and replacement are listed among projects that need a building permit; repairs that only restore a structure to its original condition generally do not.",
+  "The application needs a detailed project description that includes the shingle type and color.",
+  "The permit fee for roofs, listed under residential improvements, is $100.00, and roofing permits may be issued over the counter.",
+  "Projects over $10,000 need proof of a liability insurance policy naming the City (Albany City Code §133-10).",
+  "Proof of workers' compensation coverage is required; homeowners doing their own work can file form BP-1, an affidavit of exemption.",
+  "The person doing the work must call for inspections, and a final inspection is always required.",
+  "Changes visible from the street in historic or overlay districts need a Certificate of Appropriateness."
+ ],
+ "faq": "Yes: Albany's Residential Property Guide lists roof replacement among projects that need a building permit, with a $100 fee for residential roofs and a required final inspection.",
+ "notes": [
+  {
+   "h": "Albany's biggest snowstorms and your roof",
+   "p": "Albany roofs have to carry serious snow. The National Weather Service office in Albany keeps a list of the city's largest snowstorms, and it is led by the Blizzard of 1888, which dropped 46.7 inches between March 11 and 14 of that year. The next largest were the storm of December 25 to 28, 1969, with 26.7 inches, and the March 1993 Superstorm, with 26.6 inches. More recent storms make the top ten as well: 22.9 inches on December 16 and 17, 2020, 21.0 inches on December 25 and 26, 2002, and 20.8 inches on January 3 and 4, 2003. Heavy, wet snow that piles up over several days adds a lot of weight and, as it melts and refreezes, can back water up under shingles at the eaves. After a big storm, watch for sagging ceilings, doors that suddenly stick, or water stains near outside walls, and use a roof rake from the ground rather than climbing onto a snow-covered roof.",
+   "src": "https://www.weather.gov/aly/MajorWinterStorms",
+   "src_name": "National Weather Service Albany, Major Winter Storms"
+  },
+  {
+   "h": "The February 25, 2019 windstorm",
+   "p": "Albany's strongest winds do not always come with thunderstorms. On the afternoon of February 25, 2019, a powerful winter wind event swept across eastern New York, and Albany International Airport measured a gust of 61 mph at about 3:10 PM. The National Weather Service in Albany noted that it was the airport's strongest winter gust since 1987. Nearby, a 57 mph gust was recorded west of Voorheesville. Across the region, the weather service reported numerous power outages and downed trees and wires. A section of roof blew off a concession stand in Rensselaer, just across the Hudson, and in Guilderland a tree fell into a house. Long-lasting gusts like these work at the edges of a roof, lifting shingle tabs along rakes and ridges and loosening flashing. After a windy day, check the yard for shingle pieces or granules and look for lifted edges, since winter makes it hard to get a proper repair done before snow and ice move in.",
+   "src": "https://weather.gov/aly/25Feb19Wind",
+   "src_name": "National Weather Service Albany, February 25, 2019 High Wind Event"
+  },
+  {
+   "h": "Roofing in Albany's historic districts",
+   "p": "Albany has a long list of locally designated historic districts. The city's historic districts page names Center Square-Hudson Park, Downtown Albany, Knox Street, Lafayette Park, the Lustron Houses of Jermain Street, Mansion, Pastures, the Rapp Road Community and South End-Groesbeckville, and notes that more districts exist beyond that list. Local designation regulates exterior alterations, demolition and new construction, usually through a Certificate of Appropriateness. For a significant change to the outside of a property in a local district, the city says to review the design standards in its development ordinance, known as the USDO, apply to the Department of Planning and Development, and then present the project to the Historic Resources Commission. The city's Residential Property Guide adds that changes visible from the street in historic or overlay districts need a certificate. If you are changing roofing material or color on a house in one of these neighborhoods, check with Planning before the building permit stage so the review does not hold up your job.",
+   "src": "https://albanyny.gov/819/Historic-Districts",
+   "src_name": "City of Albany, Historic Districts"
+  }
+ ]
+}

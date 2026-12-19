@@ -1,0 +1,28 @@
+{
+ "key": "Kalamazoo|MI",
+ "office": "City of Kalamazoo Building & Construction Permits",
+ "src": "https://www.kalamazoocity.org/Business-Development/Building-Construction-Permits/Apply-for-Non-Structural-Maintenance-Permit",
+ "src_name": "City of Kalamazoo, Apply for Non Structural Maintenance Permit",
+ "facts": [
+  "Re-roofing is listed as an example of non-structural work that needs a Non-Structural Maintenance Permit before the work starts.",
+  "The signed application can be mailed, dropped off in person, or scanned and emailed to constructionpermits@kalamazoocity.org.",
+  "Review and approval can take up to two weeks, and staff may contact you if they need more information.",
+  "Fees are not listed up front; once the permit is approved you are notified by mail and sent an invoice with the total permit fees and payment instructions.",
+  "Depending on the scope of work, other permits such as building, electrical or plumbing permits may also be needed."
+ ],
+ "faq": "Yes. The City of Kalamazoo lists re-roofing as work that needs a Non-Structural Maintenance Permit, and approval can take up to two weeks, so apply before the job is scheduled.",
+ "notes": [
+  {
+   "h": "The May 7, 2024 Portage tornado",
+   "p": "On the evening of May 7, 2024, an EF2 tornado with estimated peak winds of 135 mph tore through Portage, just south of Kalamazoo, according to the National Weather Service office in Grand Rapids. It touched down near South 10th Street and West R Avenue at 5:55 PM and stayed on the ground until 6:17 PM, lifting north of East N Avenue just west of 31st Street. The path ran about 11 miles and reached roughly 300 yards wide. Many homes were badly damaged, including homes in two mobile home parks, several businesses were hit hard, and hundreds of trees were snapped or uprooted. A large part of an industrial warehouse roof collapsed near Kalamazoo/Battle Creek International Airport. No deaths were reported. For Kalamazoo-area homeowners, the storm is a reminder to photograph your roof before storm season and to have shingles, flashing and decking checked after any severe weather nearby, even when the damage is not obvious from the ground.",
+   "src": "https://www.weather.gov/grr/7_May_2024_SevereWeather",
+   "src_name": "National Weather Service Grand Rapids, May 7, 2024 Severe Weather"
+  },
+  {
+   "h": "Roof rules in Kalamazoo's historic districts",
+   "p": "If your home is in one of Kalamazoo's local historic districts, the city's roof standards add a step before the building permit. First contact the Historic Preservation Coordinator, who can issue a certificate of appropriateness on the spot when the work meets the standard installation; anything else goes to the Historic District Commission at its next regular meeting. Only after the certificate is issued do you apply for the building permit. On roofs steeper than 3:12, the standards accept dark 3-in-1 or architectural shake-style asphalt shingles, or standing seam metal that replaces original standing seam. Flatter roofs can use metal, rubber or roll roofing. T-Lock shingles are not accepted, and vinyl gutters will not be approved. Valleys should be open or single-cut rather than woven, drip edge and flashing should be dark, and ridge vents are preferred. Skylights and any chimney changes, including removing a chimney during a re-roof, need Commission review.",
+   "src": "https://www.kalamazoocity.org/Community/Historic-Preservation/Historic-District-Standards/Roofs",
+   "src_name": "City of Kalamazoo, Historic District Standards: Roofs"
+  }
+ ]
+}

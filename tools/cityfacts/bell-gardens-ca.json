@@ -1,0 +1,34 @@
+{
+ "key": "Bell Gardens|CA",
+ "office": "City of Bell Gardens Building and Safety Division",
+ "src": "https://bellgardens.org/government/city-departments/community-development/building-and-safety",
+ "src_name": "City of Bell Gardens, Building and Safety",
+ "facts": [
+  "A building permit is required to build, enlarge, alter, repair or demolish a structure.",
+  "Most plumbing, mechanical and electrical work also requires a permit.",
+  "Building inspections are done Monday through Thursday, 9:30 a.m. to 6:00 p.m.; the permit counter is open Monday through Thursday, 7:30 to 11:00 a.m.",
+  "Licensed contractors can use SolarAPP+ for instant permits on eligible rooftop solar; other solar jobs, and owner-builders, go through regular plan check.",
+  "Building and Safety can be reached at 562-806-7700."
+ ],
+ "faq": "Bell Gardens requires a building permit to alter or repair a structure and does not list roofing as an exception, so plan on getting a permit from the Building and Safety Division (562-806-7700) before replacing your roof.",
+ "notes": [
+  {
+   "h": "City grants for roof repairs",
+   "p": "Bell Gardens runs a CDBG Residential Rehabilitation Program, funded by the U.S. Department of Housing and Urban Development, and roofing is on its list of eligible repairs. Grants go up to $30,000 for a single-family home and up to $20,000 per unit for multi-family properties, as long as funds last. Other covered work includes plumbing, electrical, ceilings, painting, insulation, water heaters, windows and doors, accessibility upgrades, smoke detectors and ground-fault outlets; room additions are not covered. To qualify, household income must be at or below 80% of the Los Angeles County median, which is updated each year by household size. Every adult in the home must document income, you must live within city limits, and all household members must meet federal citizenship or eligible immigration status rules. The first step is the city's Pre-Eligibility Form, which tells you whether to move on to the full application. If your roof is leaking, apply before you sign a contract.",
+   "src": "https://www.bellgardens.org/government/city-departments/community-development/planning/test",
+   "src_name": "City of Bell Gardens, CDBG Residential Rehabilitation Program"
+  },
+  {
+   "h": "CalHome rehab funding for owner-occupied homes",
+   "p": "A second option in Bell Gardens is the city's CalHome program, which helps first-time buyers with down payments and helps owner-occupants pay to rehabilitate their homes. For repair and rehabilitation work, funding can go as high as $125,000, and the smallest loan the program makes is $10,000. Income limits are tied to the Los Angeles County median, but the city page does not list the exact figures, and it does not spell out repayment terms or a list of eligible repairs. The city says it is accepting applications and points homeowners to the program's application website, bgcalhome.com, with the Community Development Department as the city contact. Because this program is larger than the CDBG grant, it may suit homeowners whose roof replacement is part of a bigger set of repairs, such as structural, plumbing or electrical work. Ask about terms before you commit so you know whether any of the money must be paid back.",
+   "src": "https://www.bellgardens.org/services/city-services/calhome",
+   "src_name": "City of Bell Gardens, CalHome"
+  },
+  {
+   "h": "An older, mostly single-family housing stock",
+   "p": "The city's 2021-2029 Housing Element, filed with the state, paints a picture of aging homes. It reports that 80% of housing units in Bell Gardens were built before 1979, and that about 74% of units are single-family, with 5,863 detached and 1,525 attached single-family homes out of 9,984 units. Only about 22% of homes are owner-occupied. The city's building official estimated in November 2020 that 20% of homes need substantial rehabilitation, and the city opened 343 housing rehabilitation cases between 2013 and 2020. Roof problems are named among the most common code violations, alongside wiring, exterior, heating and cooling, plumbing and window issues. If you own an older Bell Gardens home, have the roof decking and flashing checked along with the surface, and if you rent out part of your property, keep in mind that a failing roof can turn into a code enforcement case.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/bell-gardens-adopted022222.pdf",
+   "src_name": "City of Bell Gardens, 2021-2029 Housing Element (California HCD)"
+  }
+ ]
+}
