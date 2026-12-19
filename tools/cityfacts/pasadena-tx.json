@@ -1,0 +1,28 @@
+{
+ "key": "Pasadena|TX",
+ "office": "City of Pasadena Permit Department",
+ "src": "https://www.pasadenatx.gov/2002/Fee-Schedule",
+ "src_name": "City of Pasadena, Fee Schedule",
+ "facts": [
+  "A permit is required when roof repair or replacement covers more than 25 percent of a roof.",
+  "A residential roofing permit costs $40 per structure, including the application fee, and covers overlay or like-for-like replacement along with minor decking or structural work.",
+  "Commercial roofing permits are $50 per structure plus a $10 application fee; commercial roofs that are altered or structurally modified need engineered drawings, a $50 plan review fee and a building permit fee of at least $250 per building.",
+  "Wood shingle, shake and other combustible roofing is prohibited, except for minor repairs to existing single-family homes.",
+  "The Permit Department is at Pasadena City Hall, 1149 Ellsworth Drive, 713-477-1511."
+ ],
+ "faq": "Yes, if the repair or replacement covers more than 25 percent of the roof: the City of Pasadena requires a roofing permit, which costs $40 per structure for a home.",
+ "notes": [
+  {"h": "The January 24, 2023 tornado",
+   "p": "On the afternoon of January 24, 2023, a strong tornado tracked through Pasadena and Deer Park in southeastern Harris County. The National Weather Service office in Houston/Galveston issued a Tornado Emergency at 2:24 PM CST, and the tornado stayed on the ground for about 35 minutes. Surveyors rated it EF-3 with estimated peak winds of 140 mph, partly because of collapsed transmission lines spotted from the air northeast of Deer Park. The path ran 18.7 miles and was about 1,000 yards wide, just over half a mile. Nearly 700 homes in Harris County were damaged, and just over 400 of them had at least major damage, with public property losses estimated at about $6.5 million. Pasadena homeowners whose roofs were patched after this storm should keep the paperwork, since a later inspection or sale may ask whether the work was permitted. If you are replacing a roof now, ask about ring-shank nails and sealed decking seams, which help a roof hold together in high winds.",
+   "src": "https://www.weather.gov/media/hgx/climate/summary/Top%20Weather%20Events%202023.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Top Weather Events of 2023"},
+  {"h": "Hurricane Beryl, July 8, 2024",
+   "p": "Hurricane Beryl made landfall on the Texas coast in the early morning of July 8, 2024, and brought damaging gusts across the Houston area. In its post-storm report, the National Weather Service office in Houston/Galveston recorded a sustained wind of 47 knots and a gust of 73 knots at Houston Hobby Airport and a 72 knot gust at Bush Intercontinental. Rain was heavy as well, with several gauges around Houston logging more than 13 inches, and a tide gauge listed as Manchester read 8.79 feet above mean higher high water. The weather service also noted that point observations probably missed the true peak winds. For Pasadena roofs, a storm like Beryl tests shingle edges, ridge caps and flashing all at once while dumping enough rain to expose any small opening. After a hurricane, photograph damage before tarping, and keep in mind that the city requires a permit once repairs pass 25 percent of the roof.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Post Tropical Cyclone Report: Hurricane Beryl"},
+  {"h": "Pasadena's roofing permit rules and fees",
+   "p": "Pasadena spells out its roofing rules in the city fee schedule published by the Permit Department at City Hall on Ellsworth Drive. A permit is needed once roof repair or replacement goes beyond 25 percent of the roof, so small patch jobs fall under the line while a full tear-off does not. For a house, the roofing permit is a flat $40 per structure, application fee included, and that covers an overlay or a like-for-like replacement plus minor decking or structural repairs. Commercial roofs cost $50 per structure plus a $10 application fee, and any commercial roof that is altered or structurally changed needs engineered drawings and a building permit of at least $250. The city also bans wood shingles, shakes and other combustible roofing, with an exception only for minor repairs on existing single-family homes. If your older house still has a wood shake roof, plan on switching to a different material when the time comes to replace it.",
+   "src": "https://www.pasadenatx.gov/2002/Fee-Schedule",
+   "src_name": "City of Pasadena, Fee Schedule"}
+ ]
+}

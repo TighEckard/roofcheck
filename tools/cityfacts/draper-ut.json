@@ -1,0 +1,34 @@
+{
+ "key": "Draper|UT",
+ "office": "Draper City Building Office",
+ "src": "https://www.draperutah.gov/media/14kn2zbn/roofing-permit-policy.pdf",
+ "src_name": "Draper City, Roofing Permit Policy",
+ "facts": [
+  "Roof repair, meaning localized replacement of only the damaged area, does not require a permit, though manufacturer listing and installation requirements still apply.",
+  "A roof recover (new covering over the existing one) and a roof replacement (tear-off, substrate repair and new covering) both require a city permit.",
+  "Replacement materials should be like-for-like, such as asphalt for asphalt or metal for metal.",
+  "All roofing work must follow IRC Sections R905 and R908.",
+  "In Wildland Urban Interface areas, replacing a roof covering, or replacing 25% or more of the roof area within 12 months, requires the ignition-resistant covering required for new construction under IWUI Section 503."
+ ],
+ "faq": "Yes, Draper requires a city permit for a roof replacement or a recover over the existing roof, while a localized repair of only the damaged area does not need one.",
+ "notes": [
+  {
+   "h": "Repair, recover or replace in Draper",
+   "p": "Draper City's roofing permit policy sorts roof work into three types. A repair, where only the damaged area is replaced, needs no permit, but the materials still have to be installed the way the manufacturer lists them. A recover, where a new covering goes over the existing one, needs a city permit. A full replacement, where the old covering comes off, damaged decking is repaired and new roofing goes on, also needs a permit. The policy asks for like-for-like materials, such as asphalt replaced with asphalt or metal with metal, and points to Sections R905 and R908 of the International Residential Code, with R908.3 covering replacement and R908.3.1 covering recover. If a storm damaged only a few shingles, a permit-free repair may be enough, but a full tear-off is permitted work.",
+   "src": "https://www.draperutah.gov/media/14kn2zbn/roofing-permit-policy.pdf",
+   "src_name": "Draper City, Roofing Permit Policy"
+  },
+  {
+   "h": "Wildfire rules for foothill homes",
+   "p": "Draper City's roofing permit policy carries a special rule for homes in Wildland Urban Interface areas. If you replace the roof covering, or replace 25 percent or more of the total roof area within any 12-month period, the new roof must use the ignition-resistant covering required for new construction under Section 503 of the International Wildland-Urban Interface Code. This applies on top of the normal permit the city requires for any replacement or recover. It means a homeowner cannot avoid the upgrade by spreading a reroof over several small jobs within a year. Before you get a bid, confirm with the Building Office whether your lot is inside a mapped interface area, and if it is, make sure the quote names a roof assembly with the required fire rating rather than a standard shingle.",
+   "src": "https://www.draperutah.gov/media/14kn2zbn/roofing-permit-policy.pdf",
+   "src_name": "Draper City, Roofing Permit Policy"
+  },
+  {
+   "h": "The August 2023 cloudburst",
+   "p": "In early August 2023, a thunderstorm dumped what Draper Mayor Troy Walker described as a little over 2 inches of rain in just over an hour, KSL reported in an article dated August 4, 2023. The city declared a state of emergency and opened an emergency center. Highland Drive at 1300 East flooded and firefighters rescued people from three or four cars trapped in the water. A section of Bangerter Parkway between 13800 South and Highland Drive collapsed, leaving a gap the mayor estimated at about 60 feet, and a sinkhole opened near 14200 South. Traverse Ridge Road also flooded. City officials told residents to contact their insurers and said they could not promise financial help. Sudden bursts like this overwhelm undersized gutters fast, so make sure downspouts carry water well away from the foundation and that roof valleys and flashing are sound.",
+   "src": "https://www.ksl.com/article/news/utah/draper-declares-state-of-emergency-as-torrential-rain-slams-northern-utah/50702600",
+   "src_name": "KSL.com, Draper declares state of emergency as torrential rain slams northern Utah"
+  }
+ ]
+}

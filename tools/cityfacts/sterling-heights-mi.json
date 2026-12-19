@@ -1,0 +1,34 @@
+{
+ "key": "Sterling Heights|MI",
+ "office": "City of Sterling Heights Building Department",
+ "src": "https://sterlingheights.gov/m/faq",
+ "src_name": "City of Sterling Heights, Frequently Asked Questions",
+ "facts": [
+  "A permit is required to re-roof a house, whether the job is a complete tear-off or a second layer added over the existing roof.",
+  "No more than 2 layers of roofing may be applied.",
+  "On a complete tear-off, ice and snow shield must be applied to the roof decking.",
+  "Inspection fees are included as part of the permit fee.",
+  "The city's Ask an Inspector Program lets residents book time with an inspector about code and permit requirements through a hotline at 586-446-2404."
+ ],
+ "faq": "Yes: the City of Sterling Heights requires a permit to re-roof a house, whether you tear off the old roof completely or add a second layer, and no more than 2 layers are allowed.",
+ "notes": [
+  {
+   "h": "Two-layer limit and ice shield on tear-offs",
+   "p": "Sterling Heights spells out its re-roofing rules plainly in the city's online FAQ. Any re-roof needs a permit, and that includes both a full tear-off and an overlay where new shingles go on top of the old ones. The city caps a roof at 2 layers of roofing, so a house that already carries two layers has to be stripped to the deck before new material goes on. When a roof is torn off completely, the city requires ice and snow shield to be applied to the decking, which helps keep meltwater from ice dams out of the house during Michigan winters. The inspection cost is built into the permit fee rather than billed separately, and the city points homeowners to its roofing permit brochure for more detailed instructions. If you are unsure whether your roof already has two layers, count the shingle edges at the eave or ask through the city's Ask an Inspector hotline before you get quotes, because a forced tear-off changes the price a lot.",
+   "src": "https://sterlingheights.gov/m/faq",
+   "src_name": "City of Sterling Heights, Frequently Asked Questions"
+  },
+  {
+   "h": "The June 18, 2025 storms in Macomb County",
+   "p": "On the afternoon of June 18, 2025, storms across southeast Michigan brought a confirmed tornado to Macomb County, according to the National Weather Service office in Detroit/Pontiac. The EF-0 tornado touched down in nearby Fraser at 1:02 PM EDT and stayed on the ground until 1:10 PM, with estimated peak winds of 70 mph, a path of 2.4 miles and a maximum width of 400 yards. It started north of Masonic Road near General Street, crossed 14 Mile and 15 Mile Roads and ended just south of Metro Parkway. About 15 to 20 homes lost shingles, and one house lost a section of its roof. The same storms dumped heavy rain, with 3.39 inches measured in Sterling Heights and 4.5 inches in Macomb Township, plus flash flooding and water rescues elsewhere in the county. Even a weak tornado or straight-line gust can peel shingles, so after a storm like this walk the yard for shingle pieces and check for missing tabs before the next rain.",
+   "src": "https://www.weather.gov/dtx/severeweather06182025",
+   "src_name": "National Weather Service Detroit/Pontiac, June 18, 2025 Severe Weather"
+  },
+  {
+   "h": "City loans for roof repair or replacement",
+   "p": "Sterling Heights runs a Home Improvement Program through its Community Development Block Grant funds that can pay for roof repair or replacement. The help comes as a no-interest, deferred loan, and it can also cover heating and cooling, electrical, plumbing, accessibility work and lead paint remediation. Cosmetic upgrades and repairs to detached garages are not eligible. To qualify, you must own and live in a single-family home in the city and have a low to moderate household income, counting everyone who lives there. The posted income limits run from $53,700 for one person to $76,700 for a household of four and $101,250 for eight. Applicants send in the housing rehabilitation application with tax returns, a deed, an insurance declaration, a mortgage statement, a list of needed repairs and photo ID. Do not collect your own contractor bids, because the city only considers bids it generates and approves. Call the City Development Office at 586-446-2724 before your roof fails if your income fits.",
+   "src": "https://sterlingheights.gov/158/Home-Improvement-Program",
+   "src_name": "City of Sterling Heights, Home Improvement Program"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Joliet|IL",
+ "office": "City of Joliet Building & Inspectional Services Division",
+ "src": "https://joliet.gov/government/departments/community-development/building-inspectional-services-division/building-code-information/roof-patching",
+ "src_name": "City of Joliet, Roof Patching",
+ "facts": [
+  "All roof work requires a City of Joliet permit, and applications whose scope of work violates the ordinance will not be issued a permit.",
+  "The city permits only full slope replacements; patching individual shingles on a slope is allowed only for slate, clay or cement tile.",
+  "Re-covering over an existing roof is not allowed if the roof is water soaked, deteriorated, lacks an adequate base, or already has two or more coverings.",
+  "Ice and water shield is required along all eave edges and in all valleys, solid sheathing is required, and underlayment must be an approved type.",
+  "The Building & Inspectional Services Division is at 150 W. Jefferson Street, First Floor, South Wing, Joliet, IL 60432, phone (815) 724-4070."
+ ],
+ "faq": "Yes: the City of Joliet requires a permit for all roof work, and it only permits replacing full roof slopes rather than patching shingles.",
+ "notes": [
+  {
+   "h": "Joliet's full-slope rule for shingle repairs",
+   "p": "Joliet has a strict rule for roof repairs. The city's Building and Inspectional Services Division says every piece of roof work needs a permit, and that for shingle roofs it only permits replacing an entire slope, not patching a few shingles here and there. The only materials the city lets you patch are slate, clay and cement tile, and when those are reinstalled the broken pieces are thrown out and new tiles are blended in with the old ones so the roof looks uniform. A new layer cannot go over an existing roof that is water soaked, deteriorated, missing a sound base or already carrying two or more coverings. Every job also needs ice and water shield along all eaves and in every valley, over solid sheathing. If a storm takes off a handful of shingles on one side of your house, expect the repair estimate to cover that whole slope, and make sure the roofer pulls the city permit before starting.",
+   "src": "https://joliet.gov/government/departments/community-development/building-inspectional-services-division/building-code-information/roof-patching",
+   "src_name": "City of Joliet, Roof Patching"
+  },
+  {
+   "h": "The July 15, 2024 derecho and tornadoes",
+   "p": "The derecho of July 15, 2024 hit the Joliet area hard, according to the National Weather Service office in Chicago. Its map shows straight-line winds of 70 to 90 mph near and just southwest of Joliet. Several tornadoes formed along the line. One ran from Minooka to Joliet, tearing part of a roof off a house in Shorewood, where two people were hurt, snapping wooden power poles near US 52 and damaging roofs on both sides of Larkin Avenue before fading near US Route 6 and Briggs Street. Another went from western Joliet toward Lockport, damaging trees and fences in the Greywall Club subdivision, the roof of Plainfield South High School and a church roof near the Louis Joliet Mall. A third, rated EF2, tracked 34.6 miles from Channahon to Matteson in 32 minutes. After a wind event like this, check every slope for creased or missing shingles, since Joliet replaces damaged slopes in full.",
+   "src": "https://www.weather.gov/lot/2024_07_15_Derecho",
+   "src_name": "National Weather Service Chicago, July 15, 2024 Derecho"
+  }
+ ]
+}

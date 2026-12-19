@@ -1,0 +1,26 @@
+{
+ "key": "Mount Juliet|TN",
+ "office": "City of Mt. Juliet Building Department",
+ "src": "https://mtjuliet-tn.gov/DocumentCenter/View/4318/Residential-Packet-PDF",
+ "src_name": "City of Mt. Juliet, Residential Permit Packet",
+ "facts": [
+  "The city's residential building permit application includes a RE-ROOF checkbox for reroofing work.",
+  "Applicants must supply the contractor's State of Tennessee Contractor License and a general liability certificate of insurance that names the City of Mt. Juliet as certificate holder; each subcontractor must provide the same documents.",
+  "The permit card references the 2018 codes and the 2017 National Electrical Code.",
+  "Inspections other than footings need at least one day of lead time to schedule."
+ ],
+ "notes": [
+  {"h": "The March 3, 2020 tornado",
+   "p": "In the early hours of March 3, 2020, the tornado that tore across Nashville continued east into Wilson County and hit Mt. Juliet hard. The National Weather Service office in Nashville rated the full track EF-3, with estimated peak winds of 165 mph over a path of 60.13 miles, and counted 5 deaths and 220 injuries. After entering Wilson County, the storm produced a 6-mile swath of EF-3 damage near Mt. Juliet, where three people died. It reached a peak width of 0.9 miles while crossing Golden Bear Parkway and Eastgate Boulevard, leveling several large warehouses. The Catalpa Drive and Clearview Drive neighborhoods saw strong EF-3 damage with many homes leveled, while the Chandler Road and Triple Crown Parkway areas had up to EF-2 damage to dozens of homes. West Wilson Middle School and Stoner Creek Elementary were damaged badly enough to need rebuilding. Homeowners rebuilding or reroofing here can ask whether stronger roof-to-wall connectors such as hurricane clips make sense for their house.",
+   "src": "https://www.weather.gov/ohx/20200303",
+   "src_name": "National Weather Service Nashville, March 2-3, 2020 Tornadoes"},
+  {"h": "A 75 mph microburst in western Mt. Juliet",
+   "p": "Not every damaging wind in Mt. Juliet comes from a tornado. During the storms of May 10 and 11, 2016, the National Weather Service in Nashville documented a microburst that struck western Mt. Juliet at about 11:42 PM CST. Estimated peak winds reached 75 mph across an area roughly 1 mile long and 1 mile wide near Old Lebanon Dirt Road and Chandler Road. Dozens of trees were snapped or uprooted, and a few homes and a church had minor roof damage, including missing shingles. No one was hurt. The same system dropped heavy rain, with CoCoRaHS observers near Mt. Juliet measuring 3.69 inches and 3.09 inches, and it produced tennis ball size hail in nearby Hermitage. Straight-line winds like these tend to lift the edges of shingles that were poorly sealed or nailed too high. After a night storm, look for shingle tabs in the yard and creased or flapping shingles along the rakes and ridge, since small openings can let the next heavy rain into the attic.",
+   "src": "https://www.weather.gov/ohx/20160510",
+   "src_name": "National Weather Service Nashville, May 10-11, 2016 Severe Weather"},
+  {"h": "What the city asks for on a reroof permit",
+   "p": "Mt. Juliet handles residential permits through its Building Department, and the city's residential permit packet shows how a reroof fits into that process. The building permit application has a dedicated re-roof checkbox, so roof replacement is filed on the same form as other residential work. The packet is strict about paperwork from contractors: the applicant must hand in the contractor's State of Tennessee Contractor License along with a general liability insurance certificate that lists the City of Mt. Juliet as the certificate holder, and every subcontractor must supply the same two documents. The permit card in the packet refers to the 2018 codes and the 2017 National Electrical Code. Inspections other than footings need at least one day of notice. Before you hire a roofer in Mt. Juliet, ask for copies of their state license and an insurance certificate naming the city, because a contractor who cannot produce them will have trouble pulling the permit at all.",
+   "src": "https://mtjuliet-tn.gov/DocumentCenter/View/4318/Residential-Packet-PDF",
+   "src_name": "City of Mt. Juliet, Residential Permit Packet"}
+ ]
+}

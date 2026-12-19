@@ -1,0 +1,40 @@
+{
+ "key": "Cheyenne|WY",
+ "office": "City of Cheyenne Building Safety (Compliance Division)",
+ "src": "https://www.cheyennecity.org/News-articles/Have-hail-damage-Ensure-your-contractor-is-licensed-by-the-City",
+ "src_name": "City of Cheyenne, Have hail damage? Ensure your contractor is licensed by the City",
+ "facts": [
+  "Permits are generally required for renovations, including roofing and siding; homeowners can ask their contractor for proof of a permit.",
+  "Contractors working in Cheyenne must be licensed by the City; applications go through the online OpenGov portal and must be approved by the Contractor Licensing Board.",
+  "The city keeps a current list of approved roofing and siding contractors at www.cheyennecity.org/roofingcontractors.",
+  "Door-to-door solicitors must be licensed by the City, get a permit from the City Clerk's Office, carry a City ID badge, and sell only between 10 a.m. and 7 p.m.",
+  "Permit status questions go to the Building Division at 307-637-6265."
+ ],
+ "faq": "Yes, the City of Cheyenne says permits are generally required for roofing work, and the contractor doing it must be licensed by the City.",
+ "notes": [
+  {
+   "h": "The July 29, 2016 hailstorm in west Cheyenne",
+   "p": "On the afternoon of July 29, 2016, a supercell with a persistent rotating wall cloud moved over Cheyenne, according to the National Weather Service office in Cheyenne. Storm reports between 3:03 and 4:18 PM listed hail of 1.75 inches in Cheyenne, 2 inches two miles north of town, and 2.75 inches at F.E. Warren Air Force Base, with stones ranging from golf ball to baseball size. The largest hail fell over western Cheyenne, including Frontier Park, where many cars had cracked windshields and two people were hurt. The weather service noted significant roof and siding damage at many homes along and west of Interstate 25. No tornado touched down. If you live on the west side and your roof dates from before this storm, it is worth having it checked for soft spots and bruised shingles, which can show up as leaks years later.",
+   "src": "https://www.weather.gov/cys/CheyenneHail",
+   "src_name": "National Weather Service Cheyenne, Cheyenne Hail"
+  },
+  {
+   "h": "Why Cheyenne sees so many hail days",
+   "p": "The National Weather Service office in Cheyenne studied hail reports from 2000 through 2023 across southeast Wyoming and western Nebraska. Cheyenne and Sidney and the areas around them stand out, averaging more than 6 days a year with severe hail, which is more than the North Platte valley at 5 to 6 days. Quarter-size hail is the most common report, with golf ball size second. June is the busiest month and July comes next, but hail has fallen as early as March and as late as October. Reports peak around 4 PM local time. Near the start of July the chance of a hail report on any given day reaches about 35 percent, and the daily chance stays above 10 percent from early May to early September. With odds like these, Cheyenne homeowners have good reason to ask about Class 4 impact-rated shingles when they reroof.",
+   "src": "https://www.weather.gov/cys/hailclimo",
+   "src_name": "National Weather Service Cheyenne, Hail Climatology"
+  },
+  {
+   "h": "The August 1, 1985 hail and flood disaster",
+   "p": "Cheyenne's deadliest storm struck on the evening of August 1, 1985. The National Weather Service in Cheyenne recorded 6.06 inches of rain in about three hours, which became Wyoming's 24-hour rainfall record, and some spots measured 7.87 inches. A one-hour total of 3.50 inches also set a record. Hail up to 2 inches across piled nearly a foot deep in places, and wind and runoff pushed it into drifts of 3 to 6 feet. Thunderstorm winds reached about 70 mph and two brief tornadoes were seen. Crow Creek, Dry Creek and downtown flooded, 12 people died and 70 were injured, and damage passed $61 million. Most deaths happened when cars were swept away along Dry Creek. The storm is a reminder that gutters, downspouts and valleys need to handle sudden, extreme runoff, so keep them clear and sized for heavy summer downpours.",
+   "src": "https://www.weather.gov/cys/August1985CheyenneFlood",
+   "src_name": "National Weather Service Cheyenne, August 1985 Cheyenne Flood"
+  },
+  {
+   "h": "Cheyenne's local reroofing rules",
+   "p": "The City of Cheyenne's roofing handout, written for the 2018 International Residential Code with local amendments, lists the design numbers that shape a roof here: a ground snow load of 30 psf, an ultimate design wind speed of 115 mph, wind exposure C, severe weathering and climate zone 6B. The city allows a maximum of one layer of asphalt shingles, so a reroof normally means tearing off down to the deck. The handout calls for one layer of 15 lb felt, double underlayment on slopes from 2:12 up to 4:12, and no asphalt shingles on slopes under 2:12. Drip edge is required on eaves and rakes, and an ice barrier is required at the eaves under the local amendment. Shingles must go over solid sheathing, and the department limits gaps between sheathing boards to 1/4 inch. Ask your roofer whether older plank decking will need new sheathing.",
+   "src": "https://www.cheyennecity.org/files/sharedassets/public/departments/compliance-division/roofing-handout-2017.pdf",
+   "src_name": "City of Cheyenne, Roofing Handout"
+  }
+ ]
+}

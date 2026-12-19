@@ -1,0 +1,33 @@
+{
+ "key": "Ocala|FL",
+ "office": "City of Ocala Growth Management, Building Division",
+ "src": "https://www.ocalafl.gov/government/city-departments-a-h/growth-management/building",
+ "src_name": "City of Ocala, Building",
+ "facts": [
+  "Re-roof permits with no plan review are typically issued within 2 business days when the application is complete.",
+  "The city enforces the 2023 Florida Building Code.",
+  "Inspections can be scheduled online through the permit portal or by phone; requests made before 4:00 p.m. get next-business-day service.",
+  "Contractors register through the city's Contractor Registry with a current Florida state license plus proof of liability insurance and workers' compensation (or an exemption).",
+  "Under Florida Statutes 489.103, owners may act as their own contractor on their own one- or two-family home, must sign the application in person, and a sale or lease within one year is presumed to be for resale."
+ ],
+ "notes": [
+  {
+   "h": "Hurricane Irma's rain and wind in Ocala",
+   "p": "Hurricane Irma crossed Florida in September 2017, and the National Weather Service office in Jacksonville documented its effects on Marion County. Ocala International Airport recorded a peak gust of 34 knots, and a station 5 miles west-northwest of the airport logged 39. The bigger story was rain: observers reported totals of 10.12 inches 4.6 miles north of Ocala, about 9.9 inches at several sites southwest of the city, 9.64 inches near Belleview and 8.63 inches just southeast of Ocala. Tropical storm force winds brought down trees and power lines across the county. Before dawn on September 11, a tree fell onto a roof on SW 41st Avenue, and a 12-inch tree crushed a car and punched a hole in a roof on SE 47th Place. In Ocala, overhanging limbs are often a bigger roof threat than wind alone, so trim trees back before hurricane season.",
+   "src": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+   "src_name": "National Weather Service Jacksonville, Hurricane Irma Post Tropical Cyclone Report"
+  },
+  {
+   "h": "Reroofing in Ocala's historic districts",
+   "p": "Homes in Ocala's designated historic areas need a Certificate of Appropriateness from the Ocala Historic Preservation Advisory Board for many exterior changes, and the city's application form lists a reroof as one of its project types. Applicants must provide detailed drawings and specifications for all new materials, and roofing materials are named specifically. The board reviews requests against the Secretary of the Interior's Standards for Rehabilitation, the Ocala Historic Preservation Design Guidelines and the Ocala Historic Preservation Code. The form also states that a $100 fee is charged when work is done without an approved certificate. Because the form does not list approved roof materials, owners of older houses in these districts should talk with city preservation staff about material, color and profile before ordering shingles or metal panels, and allow extra time for review on top of the normal building permit.",
+   "src": "https://ocalafl.gov/home/showpublisheddocument/1416/638482687083870000",
+   "src_name": "City of Ocala, Application for Certificate of Appropriateness"
+  },
+  {
+   "h": "Pulling an Ocala reroof permit yourself",
+   "p": "Ocala's Building Division says that re-roof permits that do not need plan review are typically issued within 2 business days once a complete application is in. The city builds under the 2023 Florida Building Code. Homeowners can act as their own contractor under Florida Statutes 489.103 on a one- or two-family home they own, but the rules are strict: the work cannot be for sale or lease, a sale or lease within one year is presumed to be for resale, and the owner must sign the application in person, supervise the work and take responsibility for code compliance and liability. Licensed contractors must register with the city using a current Florida license and proof of liability and workers' compensation coverage. Inspections are booked online or by phone, and requests in before 4:00 p.m. are served the next business day. Plan each inspection around the tear-off schedule so the deck is not left exposed.",
+   "src": "https://www.ocalafl.gov/government/city-departments-a-h/growth-management/building",
+   "src_name": "City of Ocala, Building"
+  }
+ ]
+}
