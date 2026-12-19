@@ -120,6 +120,10 @@ G8B = [
 <tr><td>Roof replacement later</td><td>Panels removed and reinstalled</td><td>The solar is the roof; replaced together</td></tr></tbody></table>
 <h2>Replacing the roof under panels later</h2>
 <p>If you put panels on an aging roof, you'll pay to remove and reinstall them when the roof wears out. EnergySage estimates about $200 to $300 per panel for removal and reinstall, and HomeAdvisor lists removal alone at about $200 to $500 per panel. {_src(ES_SOL, HA_SOL)} See <a href="/solar-panel-removal-reinstall/">solar panel removal and reinstall</a> and <a href="/replace-roof-before-solar/">replace your roof before solar</a>.</p>
+<h2 id="tax-credit">No federal credit for either on a home in 2026</h2>
+<p>Whether you pick shingles or panels, the 30% federal residential clean energy credit does not apply to home systems installed after December 31, 2025. That hits solar shingles harder: because the solar is the roof, sellers used to argue part of the roof cost was credit-eligible. With no credit, the higher cost per watt of integrated shingles is paid in full. <span class="src">Source: <a href="https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb" rel="nofollow noopener">IRS, FAQs on the 2025 changes to 25C and 25D</a>.</span></p>
+<h2 id="pa-nj-de">In Pennsylvania, New Jersey and Delaware</h2>
+<p>State rules pay on production, so a cheaper-per-watt panel array usually earns back faster. Pennsylvania net metering credits home systems up to 50 kW at the full retail rate up to what you use, with any balance on the May bill paid at the Price to Compare. New Jersey's ADI program pays a residential net-metered system <b>$90 per SREC-II</b> per megawatt-hour. Delaware's Green Energy Program grants are open only to Delmarva Power customers. Ask any solar shingle seller whether their product qualifies for these programs, and get it in writing. <span class="src">Source: <a href="https://www.puc.pa.gov/media/2783/using_alternative_energy_at_home_in_pa_factsheet-feb2024.pdf" rel="nofollow noopener">Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024)</a>; <a href="https://www.nj.gov/bpu/pdf/New%20Jersey%20Solar%20Factsheet_FINAL.pdf" rel="nofollow noopener">New Jersey BPU, Solar Successor Program fact sheet</a>; <a href="https://dnrec.delaware.gov/climate-coastal-energy/energy-office/programs/gep/" rel="nofollow noopener">Delaware DNREC, Green Energy Program</a>.</span></p>
 <h2>Questions to ask</h2>
 <ul><li>Who warrants leaks at mounts or integrated units: the roofer or the solar company?</li>
 <li>Does the roof shingle warranty allow solar attachments?</li>
@@ -128,7 +132,8 @@ G8B = [
 <h2>Start with the roof</h2>
 <p>A roofer can tell you how much life is left before you commit to solar. <a href="#quote">Request a free roof inspection</a>.</p>""",
  "Solar shingles vs panels", "home2",
- [("Are solar shingles better than solar panels?", "They look sleeker, but panels usually cost less per watt and have far more installers. Most homeowners choose panels."),
+ [("Do solar shingles get a tax credit in 2026?", "Not on a home. The IRS says the 30% residential clean energy credit is not allowed for expenditures made after December 31, 2025, which covers solar shingles and panels alike."),
+ ("Are solar shingles better than solar panels?", "They look sleeker, but panels usually cost less per watt and have far more installers. Most homeowners choose panels."),
   ("Should I replace my roof before installing solar?", "If the roof is near the end of its life, yes. Otherwise you'll pay to remove and reinstall the panels when it's replaced."),
   ("How much does it cost to remove solar panels for a new roof?", "EnergySage estimates about $200 to $300 per panel for removal and reinstall."),
   ("Who handles leaks around solar mounts?", "It depends on the contracts. Get the roofer and solar company to agree in writing who is responsible.")],

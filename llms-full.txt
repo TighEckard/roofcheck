@@ -4016,29 +4016,52 @@ Homeowner guide
 
 # Should you replace your roof before going solar?
 Solar panels can last 25 years or more. If your roof won't, plan ahead.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 19, 2026 · By the Bedrock Roof team
 
- Quick answer: If your roof is more than about halfway through its expected life, or a roofer finds problems, it's usually smarter to replace it before installing solar. Solar panels commonly last 25 years or more, and removing and reinstalling them later for a roof replacement adds cost and hassle. Get a roof inspection first, and coordinate the roofer and solar installer so penetrations and flashing are done right.
+ Quick answer: If your roof is more than about halfway through its expected life, or an inspection finds problems, replace it before installing solar. Panels commonly last 25 years or more, and taking them off and putting them back later costs about $200 to $300 per panel, or roughly $1,500 to $6,000 for a typical home, per EnergySage. In 2026 there is no federal tax credit on a new home system, so state rules (Pennsylvania net metering, New Jersey SREC-IIs, Delaware grants for Delmarva customers) decide most of the payback. Source: EnergySage, roof replacement with solar (2026); IRS, FAQs on the 2025 changes to 25C and 25D.
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
 Get a free quote
 
-## Why it matters
+## Why roof age matters before solar
 
-- Panels cover much of the roof, making later repairs harder.
-- Detach-and-reset of panels for a reroof is a separate, often significant expense.
-- Some solar warranties cover roof penetrations only if the roof was in good shape.
+- Panels cover much of the roof, making later repairs harder and slower.
+- Detach-and-reset for a reroof is a separate bill: about $200 to $300 per panel (EnergySage), plus grid disconnection, permits and a few weeks without production. See solar panel removal and reinstall.
+- Some solar warranties cover roof penetrations only if the roof was sound when the array went on.
 
 ## How to decide
 
 - Find your roof's age and material. See how long roofs last.
-- Get a roof inspection and a written opinion on remaining life.
-- If replacement is likely within the next several years, do it first.
+- Get a roof inspection with a written opinion on remaining life, before the solar contract is signed.
+- Compare remaining roof life with the panel warranty (commonly 25 years). If the roof will need replacing within that window, do it first.
+- If you replace, choose a material that outlasts the array under it: architectural shingles at minimum, or standing seam metal, which takes clamp-on mounts without roof holes.
+
+## The federal home solar tax credit ended after 2025
+
+The 30% residential clean energy credit (Section 25D) is not allowed for any expenditure made after December 31, 2025, and the IRS counts the expense as made when the original installation is completed, not when you paid. So a home system finished in 2026 gets no federal credit, and a roof replacement was never covered by it anyway. If a salesperson promises a federal credit on a 2026 home install, ask for the current IRS guidance in writing. Source: IRS, FAQs on the 2025 changes to 25C and 25D.
+
+## Pennsylvania, New Jersey and Delaware: what changes the math
+
+State | What a homeowner gets for solar power | Roof takeaway | 
+
+Pennsylvania | Net metering for home systems up to 50 kW. Your utility credits each kWh at the full retail rate up to what you use, extra credits carry forward month to month, and whatever is left on the May bill is paid at the Price to Compare. Switching to a competitive supplier can end those utility credits, so ask first. | Credits build over 20+ years, so a roof that needs replacing in 5 years eats into them. | 
+
+New Jersey | Under the Administratively Determined Incentive (ADI) program, a residential net-metered system earns $90 per SREC-II (one certificate per megawatt-hour produced), on top of net metering. | Every month the array is off the roof for a reroof is a month with no SREC-IIs. Fix the roof first. | 
+
+Delaware | The state Green Energy Program grants are open only to Delmarva Power customers. New nonresidential rebates launched August 10, 2026, including up to $100,000 for solar canopies or solar on brownfields, and the state warns that high demand has delayed some grant payments. | Delaware Electric Cooperative and municipal-utility customers should check their own utility's program. | 
+
+Source: Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024); New Jersey BPU, Solar Successor Program fact sheet; Delaware DNREC, Green Energy Program.
+
+## Commercial roofs and solar
+On a flat commercial roof the stakes are bigger: ballasted or attached arrays sit on the membrane for the life of the system, and pulling them off for a reroof means a crane, a solar crew and lost production. Before a building owner signs a solar lease or power purchase agreement, get a core cut or infrared moisture survey, and replace or restore the membrane first if it is near the end of its life. Ask who carries the roof warranty under the array, and whether the solar contract pays for removal if the roof fails. See commercial roof replacement cost and commercial roof coatings.
 
 ## Coordinating the two jobs
 
-- Ask whether the solar installer or roofer will flash the mounts, and who warranties leaks.
-- Consider durable materials under the array, like architectural shingles or metal.
-- Keep records of both warranties together.
+- Ask whether the solar installer or roofer will flash the mounts, and who warrants leaks there. Get it in writing.
+- Schedule the reroof first and the array right after, so permits and inspections line up.
+- Keep both warranties, the permit and photos of the flashing together.
+
+## Planning solar?
+Request a free roof check before solar, and say solar is planned so the inspector rates remaining life.
 
 ## Thanks, we got your request.
 A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.
@@ -4057,13 +4080,19 @@ All states and cities →
 ## Frequently asked questions
 
 ### How old is too old for a roof before solar?
-There's no single cutoff, but many installers want a roof with at least as much remaining life as the panel warranty or plan for replacement first. An inspection gives a better answer than age alone.
+There's no single cutoff. If the roof won't last as long as the panel warranty, commonly 25 years, plan to replace it first. An inspection that rates remaining life beats age alone.
+
+### Can I still get the 30% federal solar tax credit in 2026?
+Not for a home system. The IRS says the residential clean energy credit is not allowed for expenditures made after December 31, 2025, and an expense counts as made when installation is completed.
+
+### How does net metering work in Pennsylvania?
+For home systems up to 50 kW, the utility credits your solar at the full retail rate up to what you use, carries extra credits forward monthly, and pays any balance left on the May bill at the Price to Compare.
+
+### What is a New Jersey SREC-II worth?
+Under the ADI program, a residential net-metered system earns $90 per SREC-II, one certificate per megawatt-hour the system produces.
 
 ### Does installing solar damage the roof?
-Properly installed mounts are flashed and sealed. Leaks usually trace back to poor installation, so choose an installer with a workmanship warranty.
-
-### Can I bundle roof replacement into solar financing?
-Some solar companies and lenders allow it. Compare the total cost and terms with separate financing.
+Properly installed mounts are flashed and sealed. Leaks usually trace back to poor installation, so choose an installer with a workmanship warranty and agree in writing who covers leaks at mounts.
 
 ### Is metal roofing good for solar?
 Yes. Standing seam metal allows clamp-on mounts without penetrations and outlasts most panels.
@@ -14573,7 +14602,7 @@ Homeowner guide
 
 # Removing and reinstalling solar panels for a new roof
 Re-roofing under existing solar takes coordination between a roofer and a solar installer. Here's how it works and what it costs.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 19, 2026 · By the Bedrock Roof team
 
  Quick answer: To replace a roof under existing solar panels, the panels and racking are removed, the roof is replaced, and the system is reinstalled and re-tested. HomeAdvisor's 2025 data puts removal at about $200 to $500 per panel, and EnergySage estimates removal and reinstall at about $200 to $300 per panel, or about $1,500 to $6,000 total. Check your solar warranty first: many require an approved installer to do the work. Source: HomeAdvisor, 2025 solar panel removal cost; EnergySage, roof replacement with solar (2026).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -14617,6 +14646,24 @@ Source: HomeAdvisor, 2025 solar panel removal cost. Some installers have minimum
 
 If the roof is being replaced after storm damage, ask your insurer whether solar removal and reinstall is included in the claim. It often is when the roof replacement is covered. See roof insurance claims.
 
+## What a reroof costs you in lost production
+
+While the panels are off, the system earns nothing. In Pennsylvania, net metering credits each kWh at the full retail rate up to what you use, so a few weeks offline means a higher electric bill for those weeks. In New Jersey, a residential system in the ADI program also loses $90 per SREC-II it would have earned (one SREC-II per megawatt-hour). Ask both crews for a firm gap between removal and reinstall, and schedule the work outside peak summer production. Source: Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024); New Jersey BPU, Solar Successor Program fact sheet.
+
+## Permits in Pennsylvania, New Jersey and Delaware
+
+- Roof permit: most towns want a building permit for a full reroof. Some New Jersey towns, such as West Milford, exempt one- and two-family homes, and many treat repairs under 25% of the roof in 12 months as ordinary repairs. Check your town's city page for its rules.
+
+- Electrical: disconnecting and reconnecting the system usually needs an electrical permit and inspection, and your utility may need to be told before the system goes back online. In Pennsylvania, interconnection is handled through your utility's website.
+
+- Incentive paperwork: New Jersey SREC-II registrations and Delaware Green Energy Program grants are tied to the system; ask your installer whether a removal and reinstall needs to be reported.
+
+Source: Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024); New Jersey BPU, Solar Successor Program fact sheet; Delaware DNREC, Green Energy Program.
+
+## Commercial roofs with solar
+
+On flat commercial roofs, arrays are often ballasted or attached to the membrane. Reroofing under them means removing and storing the racking, sometimes with a crane. Before a commercial reroof, check whether the solar lease or power purchase agreement says who pays for removal and lost production. See commercial roof replacement cost.
+
 ## Planning solar on an older roof?
 
 If you don't have solar yet, see should you replace your roof before solar.
@@ -14640,6 +14687,9 @@ Roofers in Hampton, VARoofers in Allentown, PARoofers in Murrieta, CARoofers in 
 All states and cities →
 
 ## Frequently asked questions
+
+### Do I lose solar credits while the panels are off for a new roof?
+Yes. The system produces nothing while it is off. In New Jersey a residential ADI system also misses the $90 SREC-II it would earn per megawatt-hour, so keep the gap short.
 
 ### How much does it cost to remove and reinstall solar panels?
 EnergySage estimates about $200 to $300 per panel, or roughly $1,500 to $6,000 total. HomeAdvisor lists removal at about $200 to $500 per panel.
@@ -15888,7 +15938,7 @@ Comparison
 
 # Solar shingles vs. solar panels
 Getting a new roof and thinking about solar? Here's how integrated solar shingles compare with panels mounted on a regular roof.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 19, 2026 · By the Bedrock Roof team
 
  Quick answer: Solar panels mounted on racking over a regular roof are the most common and usually the cheapest way to go solar, with the widest choice of installers. Solar shingles (building-integrated solar) replace part of the roof covering and look sleeker, but generally cost more per watt, are offered by fewer installers, and make repairs more specialized. If your roof is near the end of its life, replace it before installing either. Source: EnergySage, roof replacement with solar (2026).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -15911,6 +15961,14 @@ Roof replacement later | Panels removed and reinstalled | The solar is the roof;
 ## Replacing the roof under panels later
 
 If you put panels on an aging roof, you'll pay to remove and reinstall them when the roof wears out. EnergySage estimates about $200 to $300 per panel for removal and reinstall, and HomeAdvisor lists removal alone at about $200 to $500 per panel. Source: EnergySage, roof replacement with solar (2026); HomeAdvisor, 2025 solar panel removal cost. See solar panel removal and reinstall and replace your roof before solar.
+
+## No federal credit for either on a home in 2026
+
+Whether you pick shingles or panels, the 30% federal residential clean energy credit does not apply to home systems installed after December 31, 2025. That hits solar shingles harder: because the solar is the roof, sellers used to argue part of the roof cost was credit-eligible. With no credit, the higher cost per watt of integrated shingles is paid in full. Source: IRS, FAQs on the 2025 changes to 25C and 25D.
+
+## In Pennsylvania, New Jersey and Delaware
+
+State rules pay on production, so a cheaper-per-watt panel array usually earns back faster. Pennsylvania net metering credits home systems up to 50 kW at the full retail rate up to what you use, with any balance on the May bill paid at the Price to Compare. New Jersey's ADI program pays a residential net-metered system $90 per SREC-II per megawatt-hour. Delaware's Green Energy Program grants are open only to Delmarva Power customers. Ask any solar shingle seller whether their product qualifies for these programs, and get it in writing. Source: Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024); New Jersey BPU, Solar Successor Program fact sheet; Delaware DNREC, Green Energy Program.
 
 ## Questions to ask
 
@@ -15941,6 +15999,9 @@ Roofers in Hesperia, CARoofers in Rio Rancho, NMRoofers in Denver, CORoofers in 
 All states and cities →
 
 ## Frequently asked questions
+
+### Do solar shingles get a tax credit in 2026?
+Not on a home. The IRS says the 30% residential clean energy credit is not allowed for expenditures made after December 31, 2025, which covers solar shingles and panels alike.
 
 ### Are solar shingles better than solar panels?
 They look sleeker, but panels usually cost less per watt and have far more installers. Most homeowners choose panels.

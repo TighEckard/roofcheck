@@ -464,12 +464,22 @@ G7C = [
 <li>Get both companies to agree in writing who is responsible for leaks at mounts.</li></ul>
 <h2>Insurance</h2>
 <p>If the roof is being replaced after storm damage, ask your insurer whether solar removal and reinstall is included in the claim. It often is when the roof replacement is covered. See <a href="/roof-insurance-claim/">roof insurance claims</a>.</p>
+<h2 id="production">What a reroof costs you in lost production</h2>
+<p>While the panels are off, the system earns nothing. In Pennsylvania, net metering credits each kWh at the full retail rate up to what you use, so a few weeks offline means a higher electric bill for those weeks. In New Jersey, a residential system in the ADI program also loses <b>$90 per SREC-II</b> it would have earned (one SREC-II per megawatt-hour). Ask both crews for a firm gap between removal and reinstall, and schedule the work outside peak summer production. <span class="src">Source: <a href="https://www.puc.pa.gov/media/2783/using_alternative_energy_at_home_in_pa_factsheet-feb2024.pdf" rel="nofollow noopener">Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024)</a>; <a href="https://www.nj.gov/bpu/pdf/New%20Jersey%20Solar%20Factsheet_FINAL.pdf" rel="nofollow noopener">New Jersey BPU, Solar Successor Program fact sheet</a>.</span></p>
+<h2 id="pa-nj-de">Permits in Pennsylvania, New Jersey and Delaware</h2>
+<ul><li><b>Roof permit:</b> most towns want a building permit for a full reroof. Some New Jersey towns, such as West Milford, exempt one- and two-family homes, and many treat repairs under 25% of the roof in 12 months as ordinary repairs. Check your town's <a href="/roofers/">city page</a> for its rules.</li>
+<li><b>Electrical:</b> disconnecting and reconnecting the system usually needs an electrical permit and inspection, and your utility may need to be told before the system goes back online. In Pennsylvania, interconnection is handled through your utility's website.</li>
+<li><b>Incentive paperwork:</b> New Jersey SREC-II registrations and Delaware Green Energy Program grants are tied to the system; ask your installer whether a removal and reinstall needs to be reported.</li></ul>
+<p><span class="src">Source: <a href="https://www.puc.pa.gov/media/2783/using_alternative_energy_at_home_in_pa_factsheet-feb2024.pdf" rel="nofollow noopener">Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024)</a>; <a href="https://www.nj.gov/bpu/pdf/New%20Jersey%20Solar%20Factsheet_FINAL.pdf" rel="nofollow noopener">New Jersey BPU, Solar Successor Program fact sheet</a>; <a href="https://dnrec.delaware.gov/climate-coastal-energy/energy-office/programs/gep/" rel="nofollow noopener">Delaware DNREC, Green Energy Program</a>.</span></p>
+<h2 id="commercial">Commercial roofs with solar</h2>
+<p>On flat commercial roofs, arrays are often ballasted or attached to the membrane. Reroofing under them means removing and storing the racking, sometimes with a crane. Before a commercial reroof, check whether the solar lease or power purchase agreement says who pays for removal and lost production. See <a href="/commercial-roof-replacement-cost/">commercial roof replacement cost</a>.</p>
 <h2>Planning solar on an older roof?</h2>
 <p>If you don't have solar yet, see <a href="/replace-roof-before-solar/">should you replace your roof before solar</a>.</p>
 <h2>Get a roof quote</h2>
 <p><a href="#quote">Request a free inspection and quote</a>, and mention you have solar.</p>""",
  "Solar removal and reinstall", "home2",
- [("How much does it cost to remove and reinstall solar panels?", "EnergySage estimates about $200 to $300 per panel, or roughly $1,500 to $6,000 total. HomeAdvisor lists removal at about $200 to $500 per panel."),
+ [("Do I lose solar credits while the panels are off for a new roof?", "Yes. The system produces nothing while it is off. In New Jersey a residential ADI system also misses the $90 SREC-II it would earn per megawatt-hour, so keep the gap short."),
+ ("How much does it cost to remove and reinstall solar panels?", "EnergySage estimates about $200 to $300 per panel, or roughly $1,500 to $6,000 total. HomeAdvisor lists removal at about $200 to $500 per panel."),
   ("Who removes solar panels for a roof replacement?", "Usually the original solar installer or an approved solar contractor, to protect the system warranty. Some roofers coordinate it."),
   ("Does homeowners insurance pay for solar removal during a roof claim?", "Often, if the roof replacement itself is covered. Ask your adjuster to include it."),
   ("Can a roof be repaired without removing solar panels?", "Small repairs at the edges sometimes can. Repairs under the array usually require removing some panels.")],
