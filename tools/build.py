@@ -1382,7 +1382,10 @@ def outlook_html(r, c, st, m, near):
                 f"{c} added a lot of housing in the 2000s (about {b0009}% of today's homes). If yours is one of them and still has its first shingles, it is at the age when most get replaced.",
                 f"Homes from 2000 to 2009 make up about {b0009}% of {c}; their builder-installed roofs are now 17 to 26 years old."]))
         if d.get("own") is not None and d["own"] < 50:
-            out.append(f"Only about {d['own']}% of homes in {c} are owner-occupied, so many roofs here are a landlord's job; our <a href=\"/rental-property-roofing/\">rental property roofing guide</a> covers repairs, tenants and taxes.")
+            out.append(_pick(c, st, "own", [
+                f"Only about {d['own']}% of homes in {c} are owner-occupied, so many roofs here are a landlord's job; our <a href=\"/rental-property-roofing/\">rental property roofing guide</a> covers repairs, tenants and taxes.",
+                f"{c} is mostly renters: owners live in only about {d['own']}% of homes. If you own a rental here, see <a href=\"/rental-property-roofing/\">roofing a rental property</a> for tenant notice, repairs and tax treatment.",
+                f"With owner-occupancy near {d['own']}%, a large share of {c} roofs are paid for by landlords and HOAs. Our <a href=\"/rental-property-roofing/\">rental property roofing guide</a> explains who handles what."]))
     if h:
         n = HAIL["last"] - HAIL["first"] + 1; per = h["h1"] / n
         hp = _pct("h1", h["h1"]); wp = _pct("w", h["w"])
@@ -1398,24 +1401,47 @@ def outlook_html(r, c, st, m, near):
                 f"Because {100 - hp}% of the cities we track see more severe hail than {c}, impact-rated shingles are optional here; buy them for an insurance discount, not out of necessity.",
                 f"Hail is not the top roof risk in {c} ({h['h1']} inch-plus reports nearby in {n} years). Good architectural shingles usually suffice; check whether your insurer discounts Class 4 before paying extra."]))
         else:
-            out.append(f"NOAA has no reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} in {n} years, so hail-rated shingles are rarely worth the extra cost here; sun, wind and water are the bigger concerns.")
+            out.append(_pick(c, st, "ol0", [
+                f"NOAA has no reports of inch-plus hail within {HAIL['radius_mi']} miles of {c} in {n} years, so hail-rated shingles are rarely worth the extra cost here; sun, wind and water are the bigger concerns.",
+                f"In {n} years of NOAA records, not one inch-plus hail report landed within {HAIL['radius_mi']} miles of {c}. Spend on underlayment, flashing and ventilation before impact-rated shingles.",
+                f"Hail barely registers in {c}: zero inch-plus reports nearby in NOAA's {n}-year record. Your roof dollars go further on wind and water details than on Class 4 shingles."]))
         if h["w"] and wp >= 70:
-            out.append(f"Damaging wind is more frequent here than in {wp}% of our cities ({h['w']} reports of 58 mph or stronger nearby), so ask for shingles rated for 110 to 130 mph and the manufacturer's high-wind nailing pattern.")
+            out.append(_pick(c, st, "olw", [
+                f"Damaging wind is more frequent here than in {wp}% of our cities ({h['w']} reports of 58 mph or stronger nearby), so ask for shingles rated for 110 to 130 mph and the manufacturer's high-wind nailing pattern.",
+                f"Wind, not age, takes many {c} roofs: NOAA logged {h['w']} gusts of 58 mph or more nearby, a higher count than {wp}% of the cities we cover. Put the high-wind nailing pattern and starter strip at the eaves in the contract.",
+                f"{h['w']} damaging-wind reports nearby put {c} in the windiest {100 - wp}% of our list. Edge metal, sealed starter courses and six nails per shingle keep the next gust from peeling the roof."]))
     if r.get("coast_km") is not None and r["coast_km"] <= 8:
-        out.append(f"{c} is within about {max(1, citygen.km_mi(r['coast_km']))} miles of the {citygen.OCEAN.get(r.get('ocean'), 'ocean')}, where salt air corrodes standard steel flashing and fasteners. Ask for stainless or coated fasteners and aluminum or coated flashing.")
+        mi_, oc_ = max(1, citygen.km_mi(r['coast_km'])), citygen.OCEAN.get(r.get('ocean'), 'ocean')
+        out.append(_pick(c, st, "olc", [
+            f"{c} is within about {mi_} miles of the {oc_}, where salt air corrodes standard steel flashing and fasteners. Ask for stainless or coated fasteners and aluminum or coated flashing.",
+            f"At roughly {mi_} miles from the {oc_}, {c} roofs get salt spray that rusts plain steel nails and drip edge years early. Stainless or hot-dipped fasteners and aluminum flashing cost little more and last.",
+            f"Salt air from the {oc_}, about {mi_} miles away, is hard on metal parts of a {c} roof. Specify corrosion-resistant fasteners, flashing and vents in the quote, not just the shingle brand."]))
     kg = r.get("kg") or ""
     if kg.startswith("D"):
-        out.append(f"With {c}'s cold, snowy winters, the details that matter most are ice and water shield at the eaves and valleys and good attic ventilation, which together prevent most ice dams.")
+        out.append(_pick(c, st, "olD", [
+            f"With {c}'s cold, snowy winters, the details that matter most are ice and water shield at the eaves and valleys and good attic ventilation, which together prevent most ice dams.",
+            f"Ice dams are the classic {c} winter leak. A new roof here should carry ice and water shield at least 24 inches inside the wall line and in every valley, plus balanced intake and ridge vents.",
+            f"Snow that melts and refreezes at the eaves causes most winter leaks in {c}. Ask how far up the ice barrier runs and whether attic insulation and venting are part of the job."]))
     elif kg.startswith("BW") or kg == "BSh":
-        out.append(f"In {c}'s dry, sunny climate, roofs wear from UV and heat more than from rain: lighter or reflective shingles, tile with a fresh underlayment, or a coated low-slope roof all hold up better.")
+        out.append(_pick(c, st, "olB", [
+            f"In {c}'s dry, sunny climate, roofs wear from UV and heat more than from rain: lighter or reflective shingles, tile with a fresh underlayment, or a coated low-slope roof all hold up better.",
+            f"Sun is the roof's main enemy in {c}. Shingles bake brittle and underlayment under tile dries out, so ask about reflective colors, a high-temperature underlayment and attic ventilation.",
+            f"{c} roofs rarely fail from rain; they fail from years of heat and UV. Light, reflective surfaces and a fresh underlayment under any tile do more here than extra hail or wind ratings."]))
     elif kg in ("Cfb", "Csb") and r["st"] in ("WA", "OR"):
-        out.append(f"{c}'s long wet season keeps roofs damp for months, so moss control (zinc strips or treated shingles) and clean gutters do more for roof life here than almost anything else.")
+        out.append(_pick(c, st, "olM", [
+            f"{c}'s long wet season keeps roofs damp for months, so moss control (zinc strips or treated shingles) and clean gutters do more for roof life here than almost anything else.",
+            f"Moss, not storms, shortens most roofs in {c}. Algae-resistant shingles, zinc or copper strips at the ridge and a yearly gutter cleaning add years.",
+            f"Months of drizzle let moss root between {c} shingles and lift them. Ask for treated shingles and zinc strips, and never let anyone pressure-wash the roof."]))
     # compare with the nearest covered neighbor
     if d and near:
         nn, ns, nmi = near[0]; nd = census_for(nn, ns)
         if nd and abs(nd["yb"] - d["yb"]) >= 6:
             older = c if d["yb"] < nd["yb"] else nn
-            out.append(f"Homes in {c} are typically {'older' if older == c else 'newer'} than in nearby <a href=\"{city_path(nn, ns)}\">{nn}</a> ({nmi} miles away): median year built {d['yb']} versus {nd['yb']}.")
+            ol_ = 'older' if older == c else 'newer'
+            out.append(_pick(c, st, "oln", [
+                f"Homes in {c} are typically {ol_} than in nearby <a href=\"{city_path(nn, ns)}\">{nn}</a> ({nmi} miles away): median year built {d['yb']} versus {nd['yb']}.",
+                f"The median {c} home was built in {d['yb']}, against {nd['yb']} in <a href=\"{city_path(nn, ns)}\">{nn}</a> {nmi} miles away, so housing here runs {ol_}.",
+                f"Compared with <a href=\"{city_path(nn, ns)}\">{nn}</a> ({nmi} miles off, median year built {nd['yb']}), {c}'s homes are {ol_}, with a median year built of {d['yb']}."]))
     if len(out) < 2: return ""
     return f'<h2 id="outlook">What this means for a roof in {c}</h2><ul>' + "".join(f"<li>{x}</li>" for x in out) + "</ul>"
 
@@ -2134,7 +2160,9 @@ def housing_html(c, st, avg):
                 f"The median owner-occupied home in {c} is worth about <b>${d['val']:,}</b>, so a typical roof replacement here (about ${avg:,}) costs roughly {pct}% of a home's value.",
                 f"A new roof at about ${avg:,} works out to roughly {pct}% of the <b>${d['val']:,}</b> median home value in {c}.",
                 f"With {c}'s median home worth about <b>${d['val']:,}</b>, the typical replacement (about ${avg:,}) runs near {pct}% of the house's value."]))
-    own = f" About {d['own']}% of occupied homes are owner-occupied." if d.get("own") is not None else ""
+    own = (" " + _pick(c, st, "ownp", [f"About {d['own']}% of occupied homes are owner-occupied.",
+                                     f"Owners live in roughly {d['own']}% of them; the rest are rented.",
+                                     f"Around {d['own']} in 100 occupied homes here are lived in by their owners."])) if d.get("own") is not None else ""
     money.append(_pick(c, st, "hu", [f"{c} has about {d['hu']:,} homes and apartments.{own}",
                                      f"Housing units in {c}: about {d['hu']:,}.{own}",
                                      f"The Census counts roughly {d['hu']:,} housing units in {c}.{own}"]))
@@ -2147,10 +2175,13 @@ def housing_faq(c, st):
     d = census_for(c, st)
     if not d: return None
     age, rnd = roof_round(d["yb"])
-    tail = (f"The typical home is likely on its {_ord(rnd)} roof."
-            if age >= 30 else "Many are on a first roof near the end of its life." if age >= 18 else "Most still have their first roof.")
-    return (f"How old are homes in {c}, and are their roofs due?",
-            f"Median year built: {d['yb']}; {d['pre2000']}% predate 2000 (Census ACS {CENSUS['acs']}). {tail} <a href=\"#homes\">More</a>.")
+    tail = (_pick(c, st, "ftl", [f"The typical home is likely on its {_ord(rnd)} roof.", f"That puts the typical house on roof number {rnd} by now.", f"Most of these houses have been reroofed at least once; the typical one is likely on its {_ord(rnd)} roof."])
+            if age >= 30 else _pick(c, st, "ftm", ["Many are on a first roof near the end of its life.", "A lot of original roofs here are reaching replacement age.", "Many still have the builder's first roof, now near the end of its life."]) if age >= 18
+            else _pick(c, st, "ftn", ["Most still have their first roof.", "Most homes here are still on their original roof.", "First roofs are the norm, so storm damage matters more than age."]))
+    a_ = _pick(c, st, "fta", [f"Median year built: {d['yb']}; {d['pre2000']}% predate 2000 (Census ACS {CENSUS['acs']}).",
+                             f"Half of {c}'s homes were built before {d['yb']}, and {d['pre2000']}% before 2000 (Census ACS {CENSUS['acs']}).",
+                             f"The Census (ACS {CENSUS['acs']}) puts the median year built at {d['yb']}, with {d['pre2000']}% of homes older than 2000."])
+    return (f"How old are homes in {c}, and are their roofs due?", f"{a_} {tail} <a href=\"#homes\">More</a>.")
 
 def home_age_page():
     keyed = [(r, CENSUS["cities"][_hk(r["n"], r["st"])]) for r in RECS if _hk(r["n"], r["st"]) in CENSUS["cities"]]

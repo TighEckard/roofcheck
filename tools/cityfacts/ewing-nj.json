@@ -1,0 +1,28 @@
+{
+ "key": "Ewing|NJ",
+ "office": "Township of Ewing Construction Office (Code Enforcement)",
+ "src": "https://ewingnj.org/departments/construction",
+ "src_name": "Township of Ewing, Construction",
+ "facts": [
+  "The Construction Office is at 1666 Pennington Road, with the entrance at the rear of the building, and is open Monday to Friday, 8:30 am to 4 pm.",
+  "A regular permit is required before work begins on renovations involving more than 25% of the existing roofing or siding.",
+  "Roof leaks are listed as emergency work: the repair can start once the office is notified, and the owner then has 72 hours to submit the permit request.",
+  "Minor work permits must be submitted before work begins; the township points to N.J.A.C. 5:23-2.17A for the list of minor work.",
+  "Inspections are requested through the SDL Portal with the permit number, inspection type, three preferred dates and the property address, and plans must be on site during inspections."
+ ],
+ "faq": "Yes if the job replaces more than 25% of the existing roofing: Ewing Township requires a regular permit before that work begins, and a roof leak can be repaired as emergency work as long as the permit request is filed within 72 hours.",
+ "notes": [
+  {
+   "h": "The July 2019 downburst in Ewing",
+   "p": "In July 2019, a Wednesday night thunderstorm tore through Ewing Township and across the river into Lower Makefield, Pennsylvania. The National Weather Service surveyed the damage and blamed straight-line winds rather than a tornado, with wind gusts of 80 mph around 8:15 p.m. Up to 100 trees were damaged and 10 to 20 large trees were uprooted. Three homes were damaged by fallen trees and one was destroyed, several roads stayed closed because of downed limbs, and at one point some 4,000 people were without power. The weather service reported no injuries. For Ewing homeowners, the lesson is that big shade trees are often the real roof threat in a summer storm. After a wind event like this one, look for punctured decking, lifted or creased shingles along the ridge and rakes, and gutters bent by falling branches, and have large limbs that overhang the roof trimmed back before the next storm season.",
+   "src": "https://6abc.com/storm-tornado-ewing-township-shelter-in-place/5403184/",
+   "src_name": "6abc Action News, Straight-line winds blamed for storm damage in Ewing Township, New Jersey"
+  },
+  {
+   "h": "Ewing's rehabilitation program counts the roof as a major system",
+   "p": "Ewing Township runs a housing Rehabilitation Program paid for by its affordable housing trust fund, and the township's own definition of a rehabilitation lists the roof among the major systems that can be repaired or replaced, along with plumbing, heating, electricity, weatherization and structural systems. The program is for low- and moderate-income households whose home needs work on a major system, and every applicant gets a detailed set of work specifications from a professional inspector. Landlords can also use trust fund money for rented units, as long as the units are brought up to code, rented to certified income-eligible households and kept under affordability controls for at least 10 years. The township signed an agreement with an outside administrator in October 2024, and income guidelines are posted on that administrator's website by town. As of December 31, 2024, the township reported a trust fund balance of more than $1.3 million. Applicants submit a pre-application and are placed on a waitlist until an opening comes up.",
+   "src": "https://www.ewingnj.org/affordable-housing-resources",
+   "src_name": "Township of Ewing, Affordable Housing Resources"
+  }
+ ]
+}

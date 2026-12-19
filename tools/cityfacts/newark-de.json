@@ -1,0 +1,28 @@
+{
+ "key": "Newark|DE",
+ "office": "City of Newark, Building Permits and Licenses",
+ "src": "https://newarkde.gov/500/Building-Permit-Application",
+ "src_name": "City of Newark, Building Permit Application",
+ "facts": [
+  "Properties whose New Castle County parcel number begins with 18 need a City of Newark permit; other parcels apply to New Castle County.",
+  "An active City of Newark contractor license is required unless the property owner is doing the work.",
+  "Applications must include a signed contract or proposal between contractor and owner, with no exceptions; plans and a site plan or survey are needed when applicable.",
+  "Documents are emailed as PDFs to bldgpermitsandlicenses@newark.de.us, permits take one to two weeks, and payment directions are emailed after approval.",
+  "The application page does not specifically address roofing, exemptions, inspections or fees."
+ ],
+ "faq": "Check with the City of Newark first: its building permit page says properties with parcel numbers starting with 18 apply to the city, contractors need an active City of Newark contractor license, and permits take one to two weeks, though the page does not spell out roofing specifically.",
+ "notes": [
+  {
+   "h": "August 7, 2023 straight-line wind damage in Newark",
+   "p": "On the night of Monday, August 7, 2023, a fast-moving storm tore through Newark, and the National Weather Service determined that the damage came from straight-line winds rather than a tornado. New Castle County officials estimated that at least 50 homes were damaged, and several were left uninhabitable. Large trees came down across one Newark neighborhood, including on West Cherokee Road, smashing cars and throwing branches into houses. In one home a tree came through into a second-floor bedroom, leaving insulation exposed, and utility poles were also knocked down. One injury and no deaths were reported. For Newark homeowners with mature trees close to the house, this storm is a reminder that wind damage to a roof often comes from limbs rather than from the wind lifting shingles. After a storm like this, look for punctures, cracked or missing shingles and dented gutters, take photos for insurance, and have overhanging limbs trimmed before the next storm season.",
+   "src": "https://www.cbsnews.com/amp/philadelphia/news/storm-damage-delaware-new-castle-county",
+   "src_name": "CBS Philadelphia, Storm damage in Newark, Delaware caused by straight-line winds, NWS says"
+  },
+  {
+   "h": "City of Newark help with roof repairs",
+   "p": "The City of Newark lists several resident assistance programs that can help with home repairs. The main one for roofs is the Newark Home Improvement Loan Program, run by the city, which covers repairs needed for safety or function, including roofs, windows, heating and cooling, plumbing, electrical, drywall and structural work. Under this program the city pays for the repair now and the homeowner repays it when the house is sold. Homeowners over 62 can also look to the Newark Senior Center Home Repair Program, which covers repairs and accessibility needs at no cost to the homeowner, and to a volunteer-based home repair group that, with city grant funding, does repairs at no cost to the resident. The city says you may qualify if your annual income is below 80 percent of the average income for the region, but it does not list exact dollar limits on that page. Start by calling the Newark Municipal Building at 302-366-7000 before scheduling roof work.",
+   "src": "https://newarkde.gov/1095/Resident-Assistance-Programs",
+   "src_name": "City of Newark, Resident Assistance Programs"
+  }
+ ]
+}
