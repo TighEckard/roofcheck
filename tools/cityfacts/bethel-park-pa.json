@@ -1,0 +1,27 @@
+{
+ "key": "Bethel Park|PA",
+ "office": "Bethel Park Community Development Department",
+ "src": "https://www.bethelparkpa.gov/community-development/permit-and-application-packets",
+ "src_name": "Municipality of Bethel Park, Permits and Applications",
+ "facts": [
+  "Building permit fees are $50 for the first $1,000 of estimated value plus $10 for each additional $1,000 of value.",
+  "A re-inspection for a failed or not-ready inspection costs $50 per inspection.",
+  "The permits page offers a 'Porch Roof' requirements guide but does not separately address whole-house roof replacement.",
+  "Permit questions go to the Community Development Department at the Bethel Park Municipal Building, 5100 W. Library Ave., 2nd floor."
+ ],
+ "faq": "Bethel Park's permits page does not say whether a standard roof replacement needs a permit, so contact the Community Development Department before work starts; if a building permit is required, the fee is $50 for the first $1,000 of project value plus $10 per additional $1,000.",
+ "notes": [
+  {
+   "h": "An older, mostly owner-occupied housing stock",
+   "p": "Bethel Park's comprehensive plan, Blueprint Bethel Park, describes a suburb dominated by owner-occupied single-family houses. Using 2017 Census figures, the plan counts 13,989 housing units, about 79 percent of them owner-occupied, and roughly three in four homes are single-family detached. The plan also shows how mature the housing stock is: about 78 percent of homes were built before 1980, and only 698 units, about 5 percent, were added in 2000 or later. Median home value at the time was $170,900. For roofing, these numbers matter because most houses in the municipality are now more than four decades old, so many roofs there are not original. Before a replacement, owners of these older homes should ask whether existing layers need to come off, whether the roof deck has softened, and whether attic ventilation meets current expectations. The plan also lists reducing flood risk as a high-priority strategy, which makes gutters and downspouts worth checking during any roof job.",
+   "src": "https://bethelpark.net/download/Blueprint-Bethel-Park-April-Edition-Compressed.pdf",
+   "src_name": "Municipality of Bethel Park, Blueprint Bethel Park comprehensive plan"
+  },
+  {
+   "h": "County low-interest loans that cover roof replacement",
+   "p": "Because Bethel Park is a suburban Allegheny County municipality, its homeowners can look at the Allegheny Home Improvement Loan Program, sponsored by the Redevelopment Authority of Allegheny County. The county lists roof replacement as eligible work and gives it as an example of an emergency use. Emergency or priority loans carry 0 percent interest, range from $2,000 to $18,000, have no processing fee, and can run up to 200 months. General improvement loans carry 1 percent interest, range from $3,000 to $23,000, have a $375 processing fee that can be financed, and can run up to 240 months; code violations and lead work come first. Income limits effective April 1, 2025 start at $60,100 for one person and $85,850 for a household of four. The home must be a single-family, owner-occupied principal residence with current property taxes, and the work must be done by a qualifying, insured contractor. Homes built before 1978 may need lead testing. The county takes questions at 412-350-6337.",
+   "src": "https://www.alleghenycounty.us/Services/Housing/Allegheny-Home-Improvement-Loan-Program-AHILP",
+   "src_name": "Allegheny County, Allegheny Home Improvement Loan Program (AHILP)"
+  }
+ ]
+}

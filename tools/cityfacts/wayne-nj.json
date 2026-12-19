@@ -1,0 +1,33 @@
+{
+ "key": "Wayne|NJ",
+ "office": "Township of Wayne Building Department",
+ "src": "https://waynetownship.com/permits-inspections/building-inspections/",
+ "src_name": "Township of Wayne, Building Permits and Inspections",
+ "facts": [
+  "All construction or modifications to houses, buildings or properties require a Construction Permit, commonly called a building permit, under New Jersey's Uniform Construction Code.",
+  "The Building Department reviews permit applications, issues permits and inspects construction.",
+  "Permit applications can be filed through the township's online citizen self-service portal.",
+  "The department is at Town Hall, 475 Valley Road, Wayne, phone (973) 694-1800, ext. 3261."
+ ],
+ "faq": "Yes: Wayne's building permits page says all construction or modifications to houses need a construction permit, so a roof replacement should be permitted and inspected through the township Building Department.",
+ "notes": [
+  {
+   "h": "A long record of river flooding",
+   "p": "Wayne sits where the Pompton River, which forms its western and southern border, flows into the Passaic, and that geography has made it the New Jersey town with more repetitive flood-loss properties than any other. An Environmental Law Institute case study cites a 2014 state count of 762 such households over roughly 35 years. Major floods came with Hurricane Floyd in 1999, a 2007 nor'easter, Hurricane Irene and Tropical Storm Lee in 2011, and Sandy in 2012. Irene alone dropped ten inches of rain on August 28, 2011. The township has bought out flood-prone homes in several rounds, including a $6.3 million federal grant in December 2011 for about 56 parcels and 17 bungalows in Hoffman Grove, with 133 homes acquired in total. Homes in low-lying areas face moisture problems that affect attics and roof decks too.",
+   "src": "https://aghsandbox.eli.org/sites/default/files/eli-pubs/waynecasestudy.pdf",
+   "src_name": "Environmental Law Institute, Wayne Township buyout case study"
+  },
+  {
+   "h": "Ida's major crests near Wayne",
+   "p": "After Ida's remnants hit on September 1, 2021, rivers around Wayne climbed into major flood. The National Weather Service's Middle Atlantic River Forecast Center recorded the Pompton River at Pompton Plains cresting at 19.58 feet against a flood stage of 16 feet, and the Ramapo River at Pompton Lakes reaching 14.53 feet versus an 11.5-foot flood stage. Downstream, the Passaic River at Singac peaked at 11.45 feet, nearly three feet over its 8.5-foot flood stage, and the nearby Little Falls rain gauge caught 7.04 inches in 24 hours. Flooding of this kind usually damages basements and first floors rather than roofs, but heavy rain is when roof leaks get discovered. Before storm season, clear gutters and make sure downspouts carry water well away from foundations in flood-prone neighborhoods.",
+   "src": "https://www.weather.gov/media/marfc/Flood_Events_2021/Sep_1_2021Flood%20Summary.pdf",
+   "src_name": "NWS Middle Atlantic River Forecast Center, September 1, 2021 Flood Summary"
+  },
+  {
+   "h": "Irene's record-setting Passaic crest",
+   "p": "The Passaic River gauge at Little Falls, just downstream of Wayne, has a flood stage of 7 feet and has logged 63 floods since records began in 1903. According to the National Weather Service's list of top crests, the river reached 14.19 feet on August 30, 2011, after Hurricane Irene, the second-highest level on record behind 17.5 feet in October 1903. Irene's rain fell from August 26 to 28 and averaged 3 to 10 inches across a broad area, topping 13 inches in a couple of spots. Less than two weeks later, the remnants of Tropical Storm Lee pushed the river to 11.05 feet on September 9, 2011. Back-to-back storms like these can soak a roof that already has weak spots, so a post-storm inspection is a sensible habit for Wayne homeowners.",
+   "src": "https://www.weather.gov/media/marfc/Top20/PSC/LittleFallsNJ.pdf",
+   "src_name": "NWS Middle Atlantic River Forecast Center, Passaic River at Little Falls top crests"
+  }
+ ]
+}

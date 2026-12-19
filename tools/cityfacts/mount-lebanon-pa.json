@@ -1,0 +1,33 @@
+{
+ "key": "Mount Lebanon|PA",
+ "office": "Mt. Lebanon Inspection Office (Inspections, Permits & Zoning)",
+ "src": "https://mtlebanon.org/departments/permits-zoning/",
+ "src_name": "Mt. Lebanon, Permits & Zoning",
+ "facts": [
+  "The residential permit section says a permit is needed before structural roof repairs and window replacements.",
+  "Inspections are requested by phone at 412-343-3408 and are made twice daily Monday through Friday, 10 a.m. to noon and 2 p.m. to 4 p.m.",
+  "Fees follow the municipality's fee schedule; payment is accepted by Visa, MasterCard, exact cash or check.",
+  "The Inspection Office is at 710 Washington Road, second floor."
+ ],
+ "faq": "Mt. Lebanon's permits page says a permit is needed before structural roof repairs, so call the Inspection Office at 412-343-3408 to confirm whether your roof replacement needs one.",
+ "notes": [
+  {
+   "h": "A large National Register historic district",
+   "p": "Much of Mt. Lebanon sits inside a National Register Historic District, which the municipality's historic properties page says was established in 2014 and includes 4,400 properties. The municipality publishes an online design guide, prepared for its historic preservation board, that walks through the local house styles: Tudor, Colonial Revival, Bungalow, Foursquare, Dutch Colonial and French Provincial, among others. The guide has a dedicated section on roofs, along with sections on chimneys, porches, windows and masonry, all features that a reroofing crew touches. The historic properties page also notes that projects with federal involvement trigger a Section 106 review through municipal staff. For homeowners planning a new roof, the practical takeaway is to look at the design guide for your house style before choosing material, color and trim details, especially on steep Tudor or French Provincial rooflines that define the look of the street.",
+   "src": "https://mtlebanon.org/residents/historic-properties/",
+   "src_name": "Mt. Lebanon, Historic Properties"
+  },
+  {
+   "h": "Slate, tile and metal on older homes",
+   "p": "The municipality's own magazine ran a series on preservation details, and its installment on roofs and windows points owners toward the materials found on many local houses: slate, clay tile, wood and architectural metal. The guidance is to identify, keep and maintain those materials where possible, protecting them against wind damage and water getting in. When a full replacement is unavoidable, the article recommends that the new roof match the look of the original as closely as practical, and that any new roof design fit the house and its neighbors in size, scale, material and color. It also says character can be kept without an exact copy, as long as changes are not noticeable from the street and do not cover up defining features. Importantly, the article states that these standards are voluntary and place no restrictions on homeowners, including those inside the historic district. Owners with slate or tile roofs may still want a repair estimate before agreeing to a tear-off, since these materials can often be patched.",
+   "src": "https://lebomag.com/historic-designation-details-roofs-and-windows/",
+   "src_name": "Mt. Lebanon Magazine, historic preservation details: roofs and windows"
+  },
+  {
+   "h": "County roof loans for Mt. Lebanon owners",
+   "p": "Mt. Lebanon homeowners fall within the service area of the Allegheny Home Improvement Loan Program, run by the Redevelopment Authority of Allegheny County, which excludes only a short list of places such as the City of Pittsburgh. The county names roof replacement as eligible work. Two loan types are offered. Emergency or priority loans, meant for a single code violation or health and safety hazard, carry 0 percent interest, run from $2,000 to $18,000 with no processing fee, and can last up to 200 months. General improvement loans carry 1 percent interest, run from $3,000 to $23,000 with a $375 processing fee, and can last up to 240 months. Income limits effective April 1, 2025 are $60,100 for one person, $68,700 for two and $85,850 for four. The house must be the owner's year-round principal residence, property taxes must be current, and a qualifying insured contractor must do the work. For a home built before 1978, lead testing may be part of the job.",
+   "src": "https://www.alleghenycounty.us/Services/Housing/Allegheny-Home-Improvement-Loan-Program-AHILP",
+   "src_name": "Allegheny County, Allegheny Home Improvement Loan Program (AHILP)"
+  }
+ ]
+}

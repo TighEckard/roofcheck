@@ -1,0 +1,27 @@
+{
+ "key": "Altoona|PA",
+ "office": "City of Altoona Codes & Inspections Department",
+ "src": "https://altoonapa.gov/getmedia/9234ca01-e2c8-40cd-9cc0-967fac0f6cf8/City-of-Altoona-Permit-Information.pdf",
+ "src_name": "City of Altoona, Permits",
+ "facts": [
+  "The city's permit information lists 'replacing or repairing a roof, porch, foundation or siding' among work that needs a permit.",
+  "Simple repairs such as painting, floor coverings, spouting and replacing fewer than four windows are exempt.",
+  "The city reviews and inspects residential building work; its Codes & Inspections page says inspections are conducted for all work that requires a permit.",
+  "Permit fees follow the city's published permit fee schedule."
+ ],
+ "faq": "Yes, the City of Altoona lists replacing or repairing a roof as work that requires a permit, and the Codes & Inspections Department inspects permitted work.",
+ "notes": [
+  {
+   "h": "City loan for emergency roof replacement",
+   "p": "Altoona's Community Development Department runs an Emergency Homeowner Roof Replacement Program for owner-occupied houses inside city limits, with referrals coming from the Codes & Inspections Department. Help comes as a 0 percent, deferred loan that is forgiven at 25 percent a year over four years, so an owner who stays put for that period repays nothing. Household income cannot exceed the program limits, which run from $51,600 for one person to $73,700 for a household of four and $97,300 for eight. A radon test is part of the process, and a result over the maximum level makes the home ineligible unless it is fixed. City housing staff inspect the roof system with the owner, write the scope and prepare a cost estimate, and the owner then lines up licensed local contractors to bid. After the loan closes, the city inspects the work before payments are released. The page does not state a maximum loan amount, so call Community Development to ask about current funding.",
+   "src": "https://altoonapa.gov/departments/community-development/housing-home-rental-rehabilitation-program/emergency-homeowner-roof-replacement-program",
+   "src_name": "City of Altoona, Emergency Homeowner Roof Replacement Program"
+  },
+  {
+   "h": "April 29, 2025 derecho in Blair County",
+   "p": "On April 29, 2025, a long-lived bow echo that the National Weather Service office in State College says qualifies as a derecho swept across western and central Pennsylvania, with gusts above 80 mph at times. The line reached Blair County in the early evening. Storm reports compiled by the office show a tree down on a residence on 7th Avenue in Altoona at 6:31 PM, with multiple trees and wires down across the city, and a large tree and wires down near a home in Lakemont at the same time. A few minutes later, three barn roofs were blown off near Sinking Valley, and a gust of 63 mph was measured near Martinsburg at 6:44 PM. Elsewhere along the path, gusts of 66 mph were measured at the Johnstown airport. For Altoona homeowners, the reports show how often trees and limbs ended up on homes and cars that evening, so trimming overhanging branches and checking roofs, gutters and flashing after a severe wind event can prevent a small puncture from becoming a leak.",
+   "src": "https://weather.gov/ctp/Derecho_04_29_2025",
+   "src_name": "National Weather Service State College, April 29, 2025 Derecho"
+  }
+ ]
+}
