@@ -7,6 +7,8 @@ quote form, see assets/ask.js) with source "bedrock-<src>|<visitor>|/ask/" (src 
 
 Landing page only: noindex, not in the sitemap, no nav links above the form. Clarity events: ask_view, ask_started,
 ask_invalid, ask_submit_attempt, ask_submitted, ask_failed (plus quote_submitted on success), tag ask_src.
+Solar flag (2026-12-19): "solar" chip + "also interested in solar" checkbox -> email subject/Supabase name SOLAR,
+source ends "|solar=1", Clarity ask_solar_selected / ask_solar_lead_submitted.
 """
 import hashlib, os
 
@@ -14,6 +16,7 @@ PATH = "/ask/"
 
 NEEDS = [("leak", "repair", "A leak"), ("storm", "storm", "Storm or hail damage"), ("shingles", "repair", "Missing or loose shingles"),
          ("old", "replacement", "Old roof, may need a new one"), ("commercial", "COMMERCIAL", "A business or commercial roof"),
+         ("solar", "solar", "Roof check before solar panels"),
          ("other", "inspection", "Something else")]
 
 CSS = """body{background:#f3f5f8}.ask{max-width:520px;margin:0 auto;padding:18px 14px 40px}
@@ -29,7 +32,7 @@ CSS = """body{background:#f3f5f8}.ask{max-width:520px;margin:0 auto;padding:18px
 .ask .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ask .or{font-size:13px;color:#5f6a7a;margin:6px 0 0}
 .ask .btn{width:100%;margin-top:18px;padding:16px;font-size:17px}.ask .okbox{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:26px 18px;text-align:center}
 .ask .trust{list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:#4a5566}.ask .trust li{margin:6px 0}.ask .trust li:before{content:"\\2713  ";color:#1f7a4d;font-weight:800}
-.ask .foot2{margin-top:22px;font-size:12.5px;color:#5f6a7a;text-align:center}.ask .foot2 a{color:#5f6a7a}"""
+.ask .solchk{display:flex;margin-top:14px}.ask .foot2{margin-top:22px;font-size:12.5px;color:#5f6a7a;text-align:center}.ask .foot2 a{color:#5f6a7a}"""
 
 
 def body(b):
@@ -39,6 +42,7 @@ def body(b):
 <p class="sub">One short form. We'll pass it to one independent local roofer who can look at it, free. No account, no flood of calls.</p>
 <form id="askf" novalidate data-tool="ask" data-clarity-mask="true">
 <label>What's going on? <span class="opt">(tap one)</span></label><div class="chips" role="radiogroup">{chips}</div>
+<label class="solchk"><input type="checkbox" name="sol" value="1"><span>Also interested in solar panels? <span class="opt">(we can pass it to one solar installer too)</span></span></label>
 <label for="ak_m">Tell us a little more <span class="opt">(optional)</span></label>
 <textarea id="ak_m" name="m" maxlength="600" placeholder="e.g. Water stain on the bedroom ceiling after last week's storm"></textarea>
 <label for="ak_z">ZIP code</label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201">
@@ -47,7 +51,7 @@ def body(b):
 <label for="ak_n">First name <span class="opt">(optional)</span></label><input type="text" id="ak_n" name="n" autocomplete="given-name" maxlength="40">
 <p class="err" role="alert" hidden></p>
 <button class="btn" type="submit">Send to a local roofer</button>
-<p class="fine">Free, no obligation. By sending, you agree that one local roofer may call, text or email you about this request. See our <a href="/privacy/">privacy policy</a>.</p>
+<p class="fine">Free, no obligation. By sending, you agree that one local roofer (and, if you ask about solar, one solar installer) may call, text or email you about this request. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>
 <div class="okbox" hidden><h2>Got it, thank you!</h2><p>We're passing your request to a local roofer now. Expect a call or text from them soon (usually within one business day). If water is coming in, put a bucket under the drip and move valuables away from it.</p><p><a href="/emergency-roof-tarp/">How to tarp a roof until the roofer arrives</a></p></div>
 <ul class="trust"><li>Free for homeowners and businesses</li><li>One local roofer, not a lead auction</li><li>Anywhere in the U.S.</li></ul>

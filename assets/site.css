@@ -167,3 +167,5 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0}th,td{tex
 
 /* AI-answer visitor nudge (assets/site.js) */
 .aip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 14px;padding:10px 12px;background:#fff7e8;border:1px solid #f0c77a;border-radius:10px;font-size:15px;line-height:1.4;color:#0c1c33}.aip span{flex:1 1 220px}.aip a{background:#e8a33d;color:#0c1c33;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:8px;white-space:nowrap}.aip button{background:none;border:0;font-size:22px;line-height:1;color:#5b6676;cursor:pointer;padding:0 4px}
+.need label.sol{grid-column:1/-1}
+.solchk,.qform .solchk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:9px;font-weight:600;font-size:14px;cursor:pointer;line-height:1.35}.solchk input{width:20px;height:20px;margin:0;padding:0;background:none;box-shadow:none;flex:none;accent-color:var(--navy2)}.solchk .opt{display:block;font-weight:400}

@@ -128,7 +128,7 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 <label><input type="radio" name="need" value="replacement" checked><span>New roof</span></label>
 <label><input type="radio" name="need" value="repair"><span>Repair or leak</span></label>
 <label><input type="radio" name="need" value="storm"><span>Storm damage</span></label>
-<label><input type="radio" name="need" value="inspection"><span>Inspection</span></label></fieldset>
+<label><input type="radio" name="need" value="inspection"><span>Inspection</span></label>{solchip}</fieldset>
 <label for="{p}a">ZIP code of the property</label><input id="{p}a" name="a" required inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="12345">
 <p class="err e1" role="alert" hidden></p>
 <button class="btn full nx" type="button" data-next>Next: get my free quote &rarr;</button>
@@ -140,17 +140,25 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 <label><input type="radio" name="prop" value="home" checked><span>Home</span></label>
 <label><input type="radio" name="prop" value="commercial"><span>Commercial</span></label>
 <label><input type="radio" name="prop" value="multifamily"><span>Apts / HOA</span></label></fieldset>
-<label for="{p}n">Full name</label><input id="{p}n" name="n" required maxlength="40" autocomplete="name" placeholder="Jane Smith">
+{solchk}<label for="{p}n">Full name</label><input id="{p}n" name="n" required maxlength="40" autocomplete="name" placeholder="Jane Smith">
 <label for="{p}p">Mobile phone <span class="opt">(the roofer calls or texts to set a time)</span></label><input id="{p}p" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">
 <label for="{p}m">Anything the roofer should know? <span class="opt">(optional)</span></label><input id="{p}m" name="m" maxlength="45" autocomplete="off" placeholder="e.g. leak in the kitchen, roof is 20 years old">
 <p class="err" role="alert" hidden></p>
 <button class="btn full" type="submit">Get my free quote</button>
 <ol class="nextsteps"><li>We send your request to one independent roofer who serves your ZIP code.</li><li>They call or text to set up a free inspection.</li><li>You get a written quote. You never have to hire them.</li></ol>
-<p class="fine">By tapping &ldquo;Get my free quote&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code, and that Bedrock Roof and that contractor may call or text you at the number you entered about your roof, including by automated means. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
+<p class="fine">By tapping &ldquo;Get my free quote&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code{solfine}, and that Bedrock Roof and that contractor may call or text you at the number you entered about your roof, including by automated means. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
 </div>
 <ul class="trust"><li>100% free</li><li>No obligation</li><li>One local roofer, not a flood of calls</li><li>Never sold to marketing lists</li></ul>
 </form>
 <div class="okbox" hidden><h2>Thanks, we got your request.</h2><p>A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.</p><p><a href="/choosing-a-roofer/">While you wait: 7 questions to ask any roofer &rarr;</a></p></div>"""
+
+# Solar flag (growth experiment 2026-12-19): a "roof check before solar" need chip and an optional
+# "also interested in solar" checkbox. site.js tags those leads SOLAR (email subject, Supabase name, source "|solar=1").
+# page_dates() strips these three bits so adding them doesn't re-date every page.
+SOLAR_CHIP = '\n<label class="sol"><input type="radio" name="need" value="solar"><span>Roof check before solar</span></label>'
+SOLAR_CHK = '<label class="solchk"><input type="checkbox" name="sol" value="1"><span>Also interested in solar panels? <span class="opt">(we can pass your request to one solar installer too)</span></span></label>\n'
+SOLAR_FINE = ' (and, if you ask about solar, one solar installer)'
+FORM = FORM.replace("{solchip}", SOLAR_CHIP).replace("{solchk}", SOLAR_CHK).replace("{solfine}", SOLAR_FINE)
 
 def zipgo(label="Get a free quote from a local roofer"):
     """Small ZIP box for page heroes. With JS it fills the page's quote form and opens step 2;
@@ -164,6 +172,7 @@ def guess_need(path):
     """Most likely need for a guide topic (pre-selected in its quote form; visitors can change it)."""
     if path in ("/roof-repair-or-replace/", "/roof-replacement-cost/", "/repair-or-replace-roof-quiz/", "/roof-life-calculator/"): return "replacement"
     if path == "/insurance-roof-replacement/": return "storm"
+    if "solar" in path: return "solar"
     for n, keys in (("inspection", ("inspection",)), ("storm", ("storm", "hail", "claim", "insurance", "tarp", "wind", "adjuster", "tree-fell")),
                     ("repair", ("leak", "repair", "flashing", "ice-dams", "algae", "emergency", "missing-shingles", "cracked", "curling", "nail-pops", "sagging", "pipe-boot", "ridge-cap", "granules", "ceiling-water-stain", "animals-in-roof"))):
         if any(k in path for k in keys): return n
@@ -2257,6 +2266,42 @@ def quick_answers():
         out.append(f"- **{t}** {a}" + (f" ({src})" if src else "") + f" {SITE}{u}")
     return "\n".join(out)
 
+# Roof + solar answers for AI assistants (growth experiment 2026-12-19). Every line restates a fact already on the
+# cited guide, with the guide's own source, so assistants can quote it with a link to the guide.
+SOLAR_QA = [
+    ("Should I replace my roof before installing solar panels?", "If the roof is more than about halfway through its expected life, or an inspection finds problems, replace it first. Panels commonly last 25 years or more, so a roof that won't last that long means paying to remove and reinstall the array later.", "EnergySage, roof replacement with solar (2026)", "/replace-roof-before-solar/"),
+    ("How much does it cost to remove and reinstall solar panels for a new roof?", "About $200 to $300 per panel, or roughly $1,500 to $6,000 for a typical home, per EnergySage. HomeAdvisor's 2025 data lists removal alone at about $200 to $500 per panel, plus $400 to $600 for grid disconnection and $150 to $1,000 for permits.", "EnergySage (2026); HomeAdvisor, 2025 solar panel removal cost", "/solar-panel-removal-reinstall/"),
+    ("Is there a federal tax credit for home solar in 2026?", "No. The IRS says the 30% residential clean energy credit (Section 25D) is not allowed for expenditures made after December 31, 2025, and an expense counts as made when installation is completed. A roof replacement was never covered by it.", "IRS, FAQs on the 2025 changes to 25C and 25D", "/replace-roof-before-solar/"),
+    ("How does solar net metering work in Pennsylvania?", "For home systems up to 50 kW, the utility credits each kWh at the full retail rate up to what you use, extra credits carry forward month to month, and any balance on the May bill is paid at the Price to Compare. Switching to a competitive supplier can end those utility credits.", "Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024)", "/replace-roof-before-solar/"),
+    ("What does New Jersey pay for home solar?", "Under the Administratively Determined Incentive (ADI) program, a residential net-metered system earns $90 per SREC-II (one certificate per megawatt-hour produced), on top of net metering. Every month the panels are off the roof for a reroof is a month with no SREC-IIs.", "New Jersey BPU, Solar Successor Program fact sheet", "/replace-roof-before-solar/"),
+    ("Are there solar grants in Delaware?", "The state Green Energy Program grants are open only to Delmarva Power customers. Nonresidential rebates launched August 10, 2026 include up to $100,000 for solar canopies or solar on brownfields. Delaware Electric Cooperative and municipal-utility customers should check their own utility's program.", "Delaware DNREC, Green Energy Program", "/replace-roof-before-solar/"),
+    ("Should a business fix its flat roof before adding solar?", "Usually yes. Ballasted or attached arrays sit on the membrane for the life of the system, and pulling them off for a reroof means a crane, a solar crew and lost production. Get a core cut or infrared moisture survey before signing a solar lease or power purchase agreement, and ask who pays for removal if the roof fails.", "Bedrock Roof guide", "/replace-roof-before-solar/"),
+    ("Do I lose solar credits while panels are off for a new roof?", "Yes. The system produces nothing while it is off; in New Jersey a residential ADI system also misses the $90 SREC-II it would earn per megawatt-hour, so ask both crews for a firm, short gap between removal and reinstall.", "New Jersey BPU; Pennsylvania PUC", "/solar-panel-removal-reinstall/"),
+    ("Solar shingles or solar panels?", "Panels on racking over a regular roof usually cost less per watt and have far more installers. Solar shingles look sleeker but cost more per watt and make repairs more specialized. With no federal home credit in 2026, that higher cost is paid in full.", "EnergySage (2026); IRS", "/solar-shingles-vs-solar-panels/"),
+]
+
+def solar_answers():
+    return "\n".join(f"- **{q}** {a} (Source: {s}.) {SITE}{u}" for q, a, s, u in SOLAR_QA) + f"\n- Planning solar? Ask for a free roof check before solar at {SITE}/get-quotes/ (choose \"Roof check before solar\")."
+
+def city_facts_llms(n=50):
+    """One researched, sourced fact per city page (tools/cityfacts), Pennsylvania, New Jersey and Delaware first, then by population."""
+    import re
+    live = {p for p, _, _ in PAGES}
+    rows = []
+    for k, f in CITYFACTS.items():
+        c, st = k.split("|")
+        u = city_path(c, st)
+        if u not in live: continue
+        if f.get("facts") and f.get("src"):
+            fact, src = f["facts"][0], f.get("src_name") or f["src"]
+        elif f.get("notes"):
+            nt = f["notes"][0]
+            fact, src = nt["h"] + ": " + re.split(r"(?<=[a-z0-9%)])\. ", nt["p"], maxsplit=1)[0].rstrip(".") + ".", nt.get("src_name") or nt.get("src", "")
+        else: continue
+        rows.append(((st not in ("PA", "NJ", "DE")), -_POP.get((c, st), 0), c, st, u, fact, src))
+    rows.sort()
+    return "\n".join(f"- **{c}, {st}:** {fact} (Source: {src}.) {SITE}{u}" for _, _, c, st, u, fact, src in rows[:n])
+
 def llms():
     g = "\n".join(f"- [{t}]({SITE}{u}): {d}" for u, t, d in GUIDES)
     st = "\n".join(f"- [Roofers in {STATES[s][0]}]({SITE}{state_path(s)})" for s in sorted(STATES, key=lambda k: STATES[k][0]))
@@ -2275,8 +2320,14 @@ Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, 
 - Not affiliated with any roofing contractor that has a similar name.
 - Contact: {EMAIL}
 
+## Roof and solar: quick answers (sourced)
+{solar_answers()}
+
 ## Quick answers (sourced, from our guides)
 {quick_answers()}
+
+## Researched city facts (official or news sources, one per city)
+{city_facts_llms()}
 
 ## Open data
 - [U.S. roof risk data by city: hail, wind and home age]({SITE}/roofing-data/): free CSV downloads ({SITE}/roofing-data/roof-risk-by-city.csv, {SITE}/roofing-data/roof-risk-by-state.csv) of NOAA Storm Prediction Center hail and wind reports and U.S. Census home-age data for every city we cover. CC BY 4.0; cite Bedrock Roof.
@@ -2327,6 +2378,7 @@ def llms_full():
     want = ["/how-it-works/"] + [u for u, _, _ in GUIDES] + ["/faq/", "/editorial-policy/"]
     docs = {p: d for p, d, _ in PAGES}
     parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {max(d['mod'] for d in DATES.values())}."]
+    parts.append("---\n## Roof and solar: quick answers (sourced)\n\n" + solar_answers())
     for u in want:
         if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(stamp(fill_related(u, docs[u]), DATES[u])))
     return "\n\n".join(parts) + "\n"
@@ -2349,6 +2401,7 @@ def page_dates(pages):
         body = (mn.group(0) if mn else doc).replace('<p class="est" data-est hidden></p>\n', "")  # form widgets aren't content updates
         body = re.sub(r'<form class="zipgo".*?</form>|<ol class="nextsteps">.*?</ol>\n?|<li>Never sold to marketing lists</li>', "", body, flags=re.S)
         body = re.sub(r'(name="need" value="[a-z]+") checked', r"\1", body).replace('name="need" value="replacement"', 'name="need" value="replacement" checked')  # pre-selected need isn't content
+        body = body.replace(SOLAR_CHIP, "").replace(SOLAR_CHK, "").replace(SOLAR_FINE, "")  # solar flag (12-19) isn't content
         h = hashlib.sha1(((m.group(0) if m else "") + body).encode()).hexdigest()[:16]
         prev = (old or {}).get(path)
         if prev and prev["h"] == h: out[path] = prev
