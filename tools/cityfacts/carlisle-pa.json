@@ -1,0 +1,29 @@
+{
+ "key": "Carlisle|PA",
+ "src": "https://www.carlislepa.org/residents/forms_and_applications/building_permit_application_(bldg_elec_plmb_mech__demo).php",
+ "src_name": "Borough of Carlisle, Building Permit Information",
+ "facts": [
+  "The borough uses the 2015 editions of the International Codes adopted under Pennsylvania's Uniform Construction Code for design, plan review, and inspections.",
+  "For buildings built before 1978, federal and state law require contractors disturbing lead-based paint to be certified and trained; the borough does not administer or verify that program."
+ ],
+ "notes": [
+  {
+   "h": "Building permits in the Carlisle Historic District",
+   "p": "Carlisle has a designated historic district downtown, and the borough's Historical and Architectural Review Board (HARB) plays a role in exterior work there. According to the borough's HARB page, the board reviews all applications filed with the building inspector for sign or building permits for work inside the Carlisle Historic District, and it may also review the district's boundaries. The board refers property owners to adopted guidelines, along with the Secretary of the Interior's Standards for Rehabilitating Historic Buildings and the National Park Service Preservation Briefs. For a homeowner, this means a roof job on a property in the district may take longer than one elsewhere in town, because the permit application can be routed to the board before approval. Owners of older homes in the district should call the borough office early, ask whether their project needs review, and plan materials and colors with the guidelines in mind. Meeting dates are posted on the borough calendar.",
+   "src": "https://www.carlislepa.org/government/boards___commissions/historical_and_architectural_review_board.php",
+   "src_name": "Borough of Carlisle, Historical and Architectural Review Board"
+  },
+  {
+   "h": "July 23, 2009 flash flooding",
+   "p": "Slow-moving thunderstorms on July 23, 2009 dropped heavy rain on the Carlisle area, according to a National Weather Service State College event review. Storm totals reached about 5.7 inches near Bloserville and Carlisle Springs and about 5.8 inches near Siddonsburg. The gauge at the Carlisle water plant recorded about 4 inches for the day. A trained spotter two miles north of Carlisle reported 3 to 5 feet of water at several homes on Echo Road in North Middleton Township. Elsewhere in Cumberland County, flooding closed the Pennsylvania Turnpike near Newville, and some Upper Allen Township residents had to be rescued from flooded homes. For roofs, a storm like this tests every weak point at once. Overflowing gutters, undersized downspouts, and worn flashing around chimneys and dormers let water in during intense bursts of rain, so Carlisle homeowners should keep drainage clear and have flashing checked on older roofs.",
+   "src": "https://www.weather.gov/ctp/2009-July-23-Flooding",
+   "src_name": "National Weather Service State College, July 23 2009 Flooding"
+  },
+  {
+   "h": "May 10, 2007 hail and heavy rain",
+   "p": "A National Weather Service State College review of a May 10, 2007 hail event includes several reports from Carlisle. At 6:10 PM a trained spotter north of Carlisle measured hail of 0.88 inch, close to the size of a nickel. About an hour later, flash flooding north of town left intersections under water and creeks rising. By 8:06 PM the service logged a water rescue in Silver Spring Township and noted that 3.5 inches of rain had fallen in Carlisle between 5 and 8 PM. The review does not list damage to roofs or homes, but hail near an inch across is large enough to knock granules off asphalt shingles and dent soft metal such as gutters and vents. Combined with three hours of heavy rain, a storm like this can expose any roof that is already near the end of its life. Carlisle homeowners should check gutters for granules after hail.",
+   "src": "https://www.weather.gov/ctp/2007-05-10-Hail-Storm-Event",
+   "src_name": "National Weather Service State College, May 10 2007 Hail Storm Event"
+  }
+ ]
+}

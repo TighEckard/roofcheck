@@ -1,0 +1,29 @@
+{
+ "key": "Johnstown|PA",
+ "office": "Laurel Municipal Inspection Agency (permit agency for the City of Johnstown)",
+ "src": "https://johnstownpa.gov/departments/code_enforcement/permits.php",
+ "src_name": "City of Johnstown, PA, Permits",
+ "facts": [
+  "The City of Johnstown handles permits through the Laurel Municipal Inspection Agency (LMIA), reachable at (814) 471-0424.",
+  "The city requires building permits for demolition, repairs, renovations, and remodels, with painting and flooring excluded.",
+  "A residential building permit costs $59.50.",
+  "Work started before a permit is issued is charged a double fee, and work without a permit can draw a stop work order.",
+  "Building permits expire 60 days after issue.",
+  "Permits can be issued to the owner, an authorized agent, or the contractor.",
+  "Construction covered by the Uniform Construction Code is inspected for compliance."
+ ],
+ "notes": [
+  {
+   "h": "The July 1977 flood",
+   "p": "Johnstown is known for its floods, and the July 1977 event is one of the most severe on record. On the evening of July 19, 1977, a series of thunderstorms formed in northwestern Pennsylvania and kept tracking over the same ground around Johnstown, a pattern forecasters call training. According to the National Weather Service in State College, rain totals across western Pennsylvania ran from 2 to 12 inches, and the southern half of Cambria County received 10 to 12 inches. Flash flooding followed, the Laurel Run Dam and several smaller dams failed, and 78 people died. Damage was estimated at 200 to 300 million dollars at the time. For homeowners, the event is a reminder that intense rain can overwhelm a roof's drainage within hours. Gutters, downspouts, and the ground slope around the house matter as much as the shingles, and attic leaks after heavy summer storms are worth tracing promptly before they damage ceilings and insulation.",
+   "src": "https://www.weather.gov/ctp/77JohnstownFlood",
+   "src_name": "National Weather Service State College, The Johnstown Flood of 1977"
+  },
+  {
+   "h": "Winter storms and wind in Cambria County",
+   "p": "Cambria County's 2022 hazard mitigation plan lists the emergency declarations the county has seen, and several involve the kind of weather that is hard on roofs. They include the March 1993 blizzard, which received a presidential emergency declaration, a severe winter storm in February 2010, and another severe winter storm in March 2017. The plan also lists a June 2013 event that brought high winds, thunderstorms, heavy rain, a tornado, and flooding. The plan notes that strong winds can strip roof coverings and decking, and that older buildings and those not built to modern codes are more vulnerable. It counts roughly 64,395 housing units in the county, about 74.9 percent of them owner occupied. For Johnstown homeowners, deep snow and ice make ice and water barrier along the eaves, good attic ventilation, and solid decking worth checking at replacement time, especially on older houses.",
+   "src": "https://download.clima.psu.edu/PA_County_HMPs/pa-hmp.Cambria.2022.pdf",
+   "src_name": "Cambria County, 2022 Hazard Mitigation Plan"
+  }
+ ]
+}

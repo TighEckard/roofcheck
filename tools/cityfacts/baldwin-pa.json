@@ -1,0 +1,29 @@
+{
+ "key": "Baldwin|PA",
+ "office": "Department of Building Inspections and Code Enforcement",
+ "src": "https://baldwinborough.org/197/Building-Permit",
+ "src_name": "Baldwin Borough, Building Permits",
+ "facts": [
+  "Baldwin Borough lists complete roof replacement among the projects that require a building permit.",
+  "Permit applications must include project plans and contractor information; incomplete applications slow processing.",
+  "Residential construction permits require inspections, and the required inspections are listed once the permit is issued.",
+  "Middle Department Inspection Agency (MDIA) assists the borough's code enforcement officer with plan review and residential alteration inspections.",
+  "A permit stays valid for 6 months if work has not started, and for 5 years once construction begins.",
+  "The borough accepts cash, check, credit card, debit card and money order, and offers online payment."
+ ],
+ "faq": "Yes, Baldwin Borough requires a building permit for a complete roof replacement, issued through its Department of Building Inspections and Code Enforcement.",
+ "notes": [
+  {
+   "h": "June 2017 flash flooding",
+   "p": "In mid-June 2017, several days of severe storms brought repeated flash flooding to Baldwin Borough. Local reporting described homes and businesses damaged by water and vehicles submerged, and on June 15 a firefighter pulled a driver from a car trapped on Streets Run Road. By June 16 that road was reported flooding for the third straight day. Borough officials responded by declaring a local disaster emergency and preparing disaster paperwork for Allegheny County. Storms that drop heavy rain over several days in a row test every part of a roof's drainage. Clogged gutters, undersized downspouts and worn flashing around chimneys and walls are the usual entry points for water, so Baldwin homeowners who have been through events like this one often benefit from checking those areas each spring and after major storms.",
+   "src": "https://patch.com/pennsylvania/baldwin-whitehall/baldwin-declares-local-disaster-emergency",
+   "src_name": "Patch, Baldwin Declares Local Disaster Emergency"
+  },
+  {
+   "h": "County loans that cover roof replacement",
+   "p": "Baldwin Borough homeowners can look at the Allegheny Home Improvement Loan Program, run through the Redevelopment Authority of Allegheny County. Roof replacement is named as an example of eligible work. The emergency or priority loan carries 0% interest for $2,000 to $18,000 with terms up to 200 months, aimed at a single code violation or health and safety hazard. The general improvement loan is 1% interest for $3,000 to $23,000 over up to 240 months, with a $375 processing fee that can be financed. The home must be a single-family house the owner lives in year-round, property taxes must be current, and household income must fall under limits that began April 1, 2025, for example $60,100 for one person or $85,850 for four. Work must be done by a contractor who meets the program's insurance and other requirements, and homes built before 1978 may need lead testing.",
+   "src": "https://alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Residents-Housing-Support/Allegheny-Home-Improvement-Loan-Program-AHILP",
+   "src_name": "Allegheny County, Allegheny Home Improvement Loan Program (AHILP)"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Maple Shade|NJ",
+ "office": "Construction Office, Maple Shade Township",
+ "src": "https://mapleshade.com/construction-office/",
+ "src_name": "Maple Shade Township, Construction Office",
+ "facts": [
+  "The Construction Office is open Monday through Thursday from 8:30 AM to 4:30 PM and Friday from 8:30 AM to 1:30 PM.",
+  "Inspection appointments must be requested by email.",
+  "The office posts the UCC construction permit application (jacket) and the building, electrical, plumbing, fire and mechanical subcode technical forms.",
+  "A dumpster permit application is required for dumpsters, and the Police Department must approve where the dumpster is placed.",
+  "Records of past permits on a property are requested through an OPRA request to the Township Clerk."
+ ],
+ "notes": [
+  {
+   "h": "Pennsauken Creek is the main flood source",
+   "p": "Burlington County's hazard mitigation plan names the North and South Branches of Pennsauken Creek as the primary sources of flooding in Maple Shade, with heavy rain and thunderstorms as the usual triggers. The township itself flagged land along the creek as especially vulnerable. The same plan records that Hurricane Irene in late August 2011 led to shelters opening for affected residents, many road closures, and roughly $33,000 in property damage in the township. County-wide, the plan lists Hurricane Floyd in September 1999, which dropped 7.07 inches of rain on neighboring Mount Laurel. For homeowners near the creek, this history is a reason to check the FEMA flood map before a roof project, keep gutters and downspouts sending water well away from the foundation, and look at the attic and roof deck for leaks after long tropical rain events.",
+   "src": "https://nj-burlingtoncounty.civicplus.com/DocumentCenter/View/859/Draft-Section-544---Flood-PDF",
+   "src_name": "Burlington County, Hazard Mitigation Plan Update Section 5.4.4 Flood"
+  },
+  {
+   "h": "Heavy snow and roof collapses in the region",
+   "p": "The county hazard mitigation plan's winter storm section lists measured snowfall for Maple Shade in several storms: 19.0 inches in the February 5 and 6, 2010 blizzard, 7.8 inches on February 6, 2003, and 5.5 inches on February 22, 2001. Nearby Mount Laurel picked up 21.0 inches in the Presidents Day storm of February 16 and 17, 2003. The plan says the worst inland damage from that 2003 storm came from the weight of snow and sleet, which caused numerous roof collapses, including enclosed porches and sunrooms. In February 2010, heavy snow brought down a store roof in Marlton and a barn in Westampton. The plan notes that winter storms mostly hurt roofs and building frames. Low slope additions and sunrooms deserve a close look before winter, and blocked roof vents and flues after deep, drifting snow can let carbon monoxide build up indoors.",
+   "src": "https://nj-burlingtoncounty.civicplus.com/DocumentCenter/View/863/Draft-Section-548---Severe-Winter-Storm-PDF",
+   "src_name": "Burlington County, Hazard Mitigation Plan Update Section 5.4.8 Severe Winter Storm"
+  }
+ ]
+}

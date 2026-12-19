@@ -1,0 +1,30 @@
+{
+ "key": "West Chester|PA",
+ "src": "https://pa-westchester.civicplus.com/862/Building-Permits",
+ "src_name": "Borough of West Chester, Building Permits",
+ "facts": [
+  "The Borough says building permits are required for most construction and renovation projects.",
+  "Some projects need a zoning or stormwater review before the Borough will issue a building permit.",
+  "The Borough takes all permit applications through its online permit management system."
+ ],
+ "notes": [
+  {
+   "h": "Roofing materials in the historic district",
+   "p": "West Chester's Historical and Architectural Review Board (HARB) publishes design guidelines that speak directly to roofing. They note that historic sloped roofs in the district were usually slate or standing-seam metal, and they encourage owners to keep maintaining both. On a Mansard roof, trading slate for ordinary asphalt shingles is called inappropriate, while on gable or hipped roofs asphalt is discouraged but accepted. For metal re-roofing the guidelines favor painted traditional standing seam, with pre-formed low-profile standing seam as a possible alternative. Synthetic products that closely mimic slate, such as rubber or polymer shingles made from recycled material and fiber-cement shingles, are listed as acceptable. Where asphalt is used on a slope visible from the street, the guidance points to heavyweight dimensional shingles in a color close to the original material, and it rules out white and light green.",
+   "src": "https://pa-westchester.civicplus.com/DocumentCenter/View/21592/HARB-Design-Guidelines",
+   "src_name": "Borough of West Chester, HARB Design Guidelines"
+  },
+  {
+   "h": "What HARB looks at on a roof job",
+   "p": "The HARB guidelines apply to work that can be seen, or could be seen, from a public way, and facades that face only an alley get a lighter review. When judging a roof, the board weighs how prominent it is and how its height and pitch read from the sidewalk, so a steep Mansard roof matters more than a shallow roof on a three-story commercial block. Flat roofs are not covered by the guidelines, and replacing one does not need a Certificate of Appropriateness. The guidance also reaches the details around a roof: half-round gutters and smooth round downspouts are recommended and vinyl gutters are not, cornices, cupolas and dormers should be kept rather than removed or covered, and new dormers or skylights are not allowed on a building's main facade. The district itself is described as a roughly 200-year-old core of mostly brick row buildings in styles from Federal and Greek Revival to Italianate, Queen Anne and Second Empire.",
+   "src": "https://pa-westchester.civicplus.com/DocumentCenter/View/21592/HARB-Design-Guidelines",
+   "src_name": "Borough of West Chester, HARB Design Guidelines"
+  },
+  {
+   "h": "June 30, 2015 storm gusts",
+   "p": "On the afternoon of June 30, 2015, a line of severe thunderstorms crossed southeastern Pennsylvania. The National Weather Service office in Mount Holly reported that a mesonet weather station at West Chester measured a 63 mph wind gust at 3:20 PM, and a 911 report a few minutes earlier described trees and wires down in neighboring West Goshen. Earlier that same afternoon the storms produced a confirmed EF1 tornado near Honey Brook in western Chester County, with estimated peak winds of 95 mph along a path about 1.5 miles long and up to 100 yards wide. That tornado tore roof panels off homes and ripped the roof off a barn. Gusts in the 60 mph range are strong enough to lift loose or aging shingles and to bring down limbs onto roofs, so after a storm like this it is worth checking for missing tabs, damaged flashing and debris in gutters.",
+   "src": "https://www.weather.gov/media/phi/Severe%20Thunderstorm%20and%20Confirmed%20EF1%20Tornado%20in%20Chester%20County.pdf",
+   "src_name": "National Weather Service Mount Holly, Severe Thunderstorm and Confirmed EF1 Tornado in Chester County"
+  }
+ ]
+}

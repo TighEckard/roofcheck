@@ -1,0 +1,27 @@
+{
+ "key": "Elmwood Park|NJ",
+ "office": "Borough of Elmwood Park Building Department",
+ "src": "https://www.elmwoodparknj.us/building-department",
+ "src_name": "Borough of Elmwood Park, Building Department",
+ "facts": [
+  "The borough tells residents to call the Building Department to find out whether a home improvement project needs a permit, warning that fines are high.",
+  "When work is done, the owner should call for a final inspection so the permit can be closed out.",
+  "Most permits are good for one year.",
+  "Contractors working in the borough must be licensed, carry liability and workers' compensation insurance, and register with the Building Department each year.",
+  "Unregistered contractors face a $2,500 fine."
+ ],
+ "notes": [
+  {
+   "h": "Floodplain share and storm history",
+   "p": "Bergen County's hazard mitigation plan risk assessment puts Elmwood Park at about 1,751 acres, with about 7.4 percent in the 1 percent annual chance floodplain and another 14.6 percent in the 0.2 percent zone, so roughly 22 percent of the borough lies in a mapped flood area. That is a much bigger share than many neighboring towns. The report recalls an August 14, 2001 flash flood that stranded numerous cars on Route 46 near Elmwood Park, and lists the borough among areas affected by Irene in August 2011. During the remnants of Ida on September 1, 2021, nearby Teterboro Airport recorded 7.14 inches of rain. For homeowners, heavy rain is the main stress on roofs here. Clean gutters, properly sized downspouts and sound flashing keep water off walls and away from foundations in a town where the ground can already be saturated.",
+   "src": "https://bergencountynj.gov/wp-content/uploads/2025/10/04-Risk-Assessment.pdf",
+   "src_name": "Bergen County, Multi-Jurisdictional Hazard Mitigation Plan, Section 4 Risk Assessment"
+  },
+  {
+   "h": "Borough rehab rules for affordable units",
+   "p": "Elmwood Park adopted Ordinance 23-31 in September 2023, replacing its affordable housing chapter to carry out the borough's third round fair share plan and a 2018 settlement. Among the program rules, the ordinance sets a minimum of $20,000 in rehabilitation spending per unit and places a 10-year control period on rehabilitated units. Rehabilitation under these programs targets major systems in substandard housing, and a failing roof is one of the most common examples. Homeowners with limited income who are facing a roof replacement can ask the borough whether a rehabilitation program is open and what the income limits are. Because rehab funding comes with conditions, including the control period, it is worth reading the terms carefully and getting approval before any contractor starts work.",
+   "src": "https://www.ecode360.com/EL0259/laws/LF1989455.pdf",
+   "src_name": "Borough of Elmwood Park, Ordinance No. 23-31 (Affordable Housing)"
+  }
+ ]
+}
