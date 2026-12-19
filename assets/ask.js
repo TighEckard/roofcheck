@@ -9,11 +9,12 @@ function cl(){if(w.RTcl)RTcl.apply(null,arguments)}
 cl('set','ask_src',asrc);ev('ask:view '+asrc);
 var started=false;function st(){if(!started){started=true;ev('ask:started '+asrc)}}
 f.addEventListener('focusin',st);f.addEventListener('change',st);
+f.addEventListener('change',function(e){var t=e.target;if((t.name==='k'&&t.value==='solar')||(t.name==='sol'&&t.checked))ev('ask:solar '+asrc)});
 var er=f.querySelector('.err'),b=f.querySelector('button[type=submit]'),bl=b.textContent,box=f.parentNode.querySelector('.okbox');
 try{var z0=localStorage.getItem('q_zip');if(z0&&/^\d{5}$/.test(z0))f.elements.z.value=z0}catch(x){}
 f.addEventListener('submit',function(e){e.preventDefault();var RT=w.RT||{src:'bedrock-direct',vid:''},ft=RT.ft;
 var v=function(n){return (f.elements[n].value||'').trim()};
-var k=f.querySelector('input[name=k]:checked'),kind=k?k.value:'',need=k?k.getAttribute('data-need'):'inspection',kt=k?k.parentNode.textContent:'';
+var k=f.querySelector('input[name=k]:checked'),kind=k?k.value:'',need=k?k.getAttribute('data-need'):'inspection',kt=k?k.parentNode.textContent:'';var SOL=kind==='solar'||!!(f.elements.sol&&f.elements.sol.checked);if(need==='solar')need='roof check before solar';else if(SOL)need+=' + solar interest';
 var zip=v('z').replace(/\D/g,''),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),em=v('e'),nm=v('n'),msg=v('m');
 var bad=[];if(zip.length!==5)bad.push('a 5-digit ZIP code');if(ph.length!==10&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em))bad.push('a 10-digit mobile number or an email');
 if(bad.length){er.textContent='Please enter '+bad.join(' and ')+'.';er.hidden=false;ev('ask:invalid '+bad.length);return}
@@ -22,11 +23,11 @@ try{localStorage.setItem('q_zip',zip)}catch(x){}
 var note=('ASK PAGE'+(kt?': '+kt:'')+(msg?' | '+msg:'')+(ph&&em?' | email '+em:''));
 var ua=navigator.userAgent||'',dv=(/Mobi|iPhone|Android/.test(ua)?'phone':'computer')+(/FBAN|FBAV/.test(ua)?' (Facebook app)':/Instagram/.test(ua)?' (Instagram app)':'');
 var srcv='bedrock-'+asrc;
-var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead (ask page): '+(kt||need)+' '+zip,_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv})}).then(function(r){if(!r.ok)throw 0;return r});
+var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead (ask page): '+(SOL?'SOLAR ':'')+(kt||need)+' '+zip,Solar:SOL?'YES':'no',_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv})}).then(function(r){if(!r.ok)throw 0;return r});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
-body:JSON.stringify({name:((nm||'Ask page')+' | ZIP '+zip+' | '+need+' | '+note).slice(0,100),email:ph.length===10?ph+'@roofing.lead':em.slice(0,80),slot:'roofing',source:(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
+body:JSON.stringify({name:((SOL?'SOLAR | ':'')+(nm||'Ask page')+' | ZIP '+zip+' | '+need+' | '+note).slice(0,100),email:ph.length===10?ph+'@roofing.lead':em.slice(0,80),slot:'roofing',source:SOL?(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,71)+'|solar=1':(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
 Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;
-ev('ask:submitted '+asrc+' '+(kind||'none'));if(ft)ev(('lead:first '+ft.s+' '+ft.l).slice(0,80));try{localStorage.setItem('lead_sent','1')}catch(x){}
+ev('ask:submitted '+asrc+' '+(kind||'none'));if(SOL){ev('ask:solar_submitted '+asrc);cl('set','solar','yes')}if(ft)ev(('lead:first '+ft.s+' '+ft.l).slice(0,80));try{localStorage.setItem('lead_sent','1')}catch(x){}
 cl('event','quote_submitted');cl('set','lead','yes');cl('upgrade','lead');if(w.RTga)RTga('generate_lead',{page:location.pathname,need:need,src:asrc});
 f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
 .catch(function(){ev('ask:failed '+asrc);b.disabled=false;b.textContent=bl;er.innerHTML='Something went wrong. Please try again, or email your ZIP, number and the problem to <a href="mailto:hello@bedrockroof.com?subject=Roof%20help">hello@bedrockroof.com</a>.';er.hidden=false})});
