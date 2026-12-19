@@ -1,0 +1,28 @@
+{
+ "key": "Alexandria|VA",
+ "office": "City of Alexandria Department of Code Administration",
+ "src": "https://media.alexandriava.gov/docs-archives/code/info/pp201201-when-is-a-permit-required.pdf",
+ "src_name": "City of Alexandria Code Administration, Policy PP #2012-01: When Is a Permit Required",
+ "facts": [
+  "Under the city's 2012 permit policy, replacing any amount of roof covering on one- and two-family homes and townhouses (Groups R-3, R-4 and R-5) is exempt from a building permit unless the building is in an area with a design wind speed above 100 mph.",
+  "Replacing 100 square feet or less of roof covering is exempt for all building types and wind zones.",
+  "Replacing 100 square feet or less of roof decking on homes is exempt unless the decking was originally required to be fire-retardant-treated, which the city notes is typically found in townhouses.",
+  "A permit is required to replace roofing, siding or windows in the city's historic districts, including Old Town and Parker-Gray.",
+  "Work that is exempt from a permit must still meet code, and other city bodies such as Planning and Zoning and the Board of Architectural Review may still need to approve it."
+ ],
+ "faq": "For most houses and townhouses outside the historic districts, the city's 2012 Code Administration policy exempts roof covering replacement from a building permit unless the home sits in a design wind speed zone above 100 mph, but a permit is required for reroofing in Old Town, Parker-Gray and the other historic districts.",
+ "notes": [
+  {"h": "Reroofing in the Parker-Gray historic district",
+   "p": "The Parker-Gray district has its own design guidelines, adopted by the city in February 2024, and the roofing chapter explains what a reroof involves there. A building permit from Code Administration is required to replace more than 100 square feet of roofing in the historic districts. Repair or appropriate replacement of 100 square feet or more is handled through administrative review by Board of Architectural Review staff, and staff can send a project to the full board when needed. Replacement roofing that can be seen from a public street or alley needs staff review, while flat and low-sloped roofs are not reviewed by the board. Roof drainage items such as snow guards, leaf guards, gutters and downspouts do not need board approval at all. Staff can confirm the level of review by phone at 703.746.3833. If you own a house in Parker-Gray, call before ordering materials so you know whether a change in roofing type or color will need a formal review.",
+   "src": "https://alexandriava.gov/sites/default/files/2024-05/roofing.pdf",
+   "src_name": "City of Alexandria, Parker-Gray District Design Guidelines: Roofing"},
+  {"h": "When a roof permit is and is not required",
+   "p": "Alexandria's Department of Code Administration laid out its permit exemptions in a 2012 policy written under the Virginia Construction Code. For detached houses, duplexes and townhouses, the policy lets owners replace any amount of roof covering without a building permit, as long as the building is not in an area with a design wind speed over 100 mph. Replacing 100 square feet or less of roof covering is exempt everywhere. Small decking repairs of 100 square feet or less are also exempt, except where the decking was originally required to be fire-retardant-treated, which the city says is common in townhouses. The big exception is location: roofing, siding and window replacement in the historic districts, including Old Town and Parker-Gray, does need a permit. The city also reminds owners that skipping a permit does not skip the code, and that zoning or the Board of Architectural Review may still have a say. Townhouse owners should confirm what their decking is made of before a contractor swaps it out.",
+   "src": "https://media.alexandriava.gov/docs-archives/code/info/pp201201-when-is-a-permit-required.pdf",
+   "src_name": "City of Alexandria Code Administration, Policy PP #2012-01: When Is a Permit Required"},
+  {"h": "City loans for home repairs",
+   "p": "Alexandria's Office of Housing runs a Home Rehabilitation Loan Program for lower-income owners who live in their homes within city limits. According to the program brochure, the loans carry 0 percent interest and require no monthly payments. Repayment is due in 99 years, or sooner if the home is sold or transferred or stops being the owner's primary residence, and the loan is secured by a deed of trust. Single-family homes can borrow up to $135,000 for construction and condominiums up to $75,000. Household income limits start at $91,840 for one person and $104,960 for two, rising to $131,120 for a family of four and $152,160 for six. The program covers repairs needed for health or safety and work that preserves or extends the life of the property, and it also funds accessibility changes. Roofs are not named in the brochure, so if an aging roof is the problem, call the program at 703.746.3091 and ask whether it qualifies before you sign a contract.",
+   "src": "https://www.alexandriava.gov/sites/default/files/2024-05/hrlp_brochure.pdf",
+   "src_name": "City of Alexandria Office of Housing, Home Rehabilitation Loan Program brochure"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "Moorpark|CA",
+ "office": "City of Moorpark Building and Safety",
+ "src": "https://moorparkca.gov/1232/Work-Exempt-from-Building-Permits",
+ "src_name": "City of Moorpark, Work Exempt from Building Permits",
+ "facts": [
+  "Roof repair or replacement is exempt from a building permit only when it covers less than 25% of the existing roof area, does not involve the underlying framing, and happens no more than once in any 12-month period.",
+  "The exemption is based on the city's local standard and California Building Code adoption.",
+  "An exemption from a building permit does not exempt a project from other city ordinances, Zoning Code requirements or High Fire Zone restrictions."
+ ],
+ "faq": "Yes, in most cases: the City of Moorpark exempts only roof repairs or replacements under 25% of the roof area that leave the framing alone and happen no more than once in 12 months, so a full reroof needs a building permit.",
+ "notes": [
+  {
+   "h": "Fire hazard zones and Moorpark's fire history",
+   "p": "Moorpark's draft Safety Element, prepared for state fire officials, places northern and eastern Moorpark and the areas next to Tierra Rejada Road in Very High Fire Hazard Severity Zones. Those zones include eight school campuses, three community facilities, city hall and Ventura County Fire Station 42. The document lists two large historic fires: the 1970 Clampett Fire, which burned more than 115,000 acres including open space east of SR-24 and south of SR-118, and the 2003 Simi Fire, which burned about 107,560 acres including parts of eastern Moorpark along SR-23. It also notes that several other fires have burned in or near the city since the 1940s. The plan relies on the California Building Code and the Ventura County Fire Code for new and redeveloped property in these zones. If your home is in the north or east end of town, check its zone before choosing roofing materials and vents.",
+   "src": "https://cdnverify.bof.fire.ca.gov/media/zqblkuvw/rpc-2-b-ii-city-of-moorpark-draft-safety-element_ada.pdf",
+   "src_name": "City of Moorpark, Draft Safety Element"
+  },
+  {
+   "h": "Santa Ana winds and roof attachment",
+   "p": "Wind is the other big roof stress in Moorpark. The city's draft Safety Element explains that Santa Ana winds usually blow from October to April and can bring sustained speeds of 40 miles per hour with gusts above 80 miles per hour. These events tend to peak over a 12 to 24 hour stretch but can last for several days, and the document counts 14 high wind events in Ventura County since 2002. For a roof, wind like this means loose ridge caps, lifted tiles and gaps at eaves and vents are the weak points. Before Santa Ana season starts in October, have the roof checked for loose or cracked pieces, reset any lifted tiles or caps, and make sure attic vent screens are intact.",
+   "src": "https://cdnverify.bof.fire.ca.gov/media/zqblkuvw/rpc-2-b-ii-city-of-moorpark-draft-safety-element_ada.pdf",
+   "src_name": "City of Moorpark, Draft Safety Element"
+  },
+  {
+   "h": "Getting a roof ready for solar in Moorpark",
+   "p": "If you plan to add rooftop solar, the city's PV Eligibility and Structural Criteria Checklist shows what the roof underneath has to meet. The roof must be a single layer with no reroof overlay, so a home with two layers of shingles needs a tear-off first. Panels and racking can weigh no more than 4 pounds per square foot, and the array can cover no more than half of the total roof area. Sheathing must be at least 7/16 inch plywood or OSB, though 1x skip sheathing is accepted, and sag in the roof should not exceed the rafter or ridge length in feet divided by 20. The checklist also rules out visible decay, unrepaired fire damage and cut or notched rafters. If solar is in your plans, reroof first with a single layer and fix any sag, so the panels can meet the city's checklist.",
+   "src": "https://moorparkca.gov/DocumentCenter/View/9133/PV-Eligibility-and-Structural-Criteria-Checklist",
+   "src_name": "City of Moorpark, PV Eligibility and Structural Criteria Checklist"
+  }
+ ]
+}

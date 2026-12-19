@@ -1,0 +1,34 @@
+{
+ "key": "Altamonte Springs|FL",
+ "office": "City of Altamonte Springs Building and Fire Safety Department",
+ "src": "https://www.altamonte.org/1362/Recover-and-Rebuild",
+ "src_name": "City of Altamonte Springs, Recover and Rebuild",
+ "facts": [
+  "Replacing more than 100 square feet of roof shingles needs a permit, as does major or structural roof work; replacing 100 square feet or less does not.",
+  "Putting a tarp over a damaged roof does not need a permit.",
+  "Contractors can apply for reroof permits online and receive them right away; permits that need plans are submitted in person at 175 Newburyport Avenue, Monday through Friday, 7:30 a.m. to 4:30 p.m.",
+  "The city's roofing permit application requires an in-progress dry-in inspection on all roofs, a copy of the contract with the job valuation, and a recorded Notice of Commencement for jobs over $5,000.",
+  "The application notes that state law requires construction to be done by licensed contractors, with some exemptions, and asks for the contractor's license number."
+ ],
+ "faq": "Yes, if you are replacing more than 100 square feet of shingles or doing major or structural roof work, the City of Altamonte Springs requires a permit, while smaller shingle repairs and emergency tarping do not.",
+ "notes": [
+  {
+   "h": "Roof rules on the city's permit form",
+   "p": "The City of Altamonte Springs roofing permit application spells out a few installation limits that shape what a new roof can look like. Asphalt shingles cannot go on any roof with a slope under 2:12, so low-slope porches and additions need a different covering. On slopes from 2:12 up to 4:12, the form calls for a 19 inch overlap under the building code. The form also says a roof over cannot be installed on top of an existing roof over, which means a home that already has a second layer will need a full tear-off. Every roof job gets an in-progress dry-in inspection, and projects valued over $5,000 need a recorded Notice of Commencement. Before you sign, ask whether your home already has two layers and how the pitch of each section affects the material choice.",
+   "src": "https://www.altamonte.org/DocumentCenter/View/43/Roofing-Permit-Application",
+   "src_name": "City of Altamonte Springs, Roofing Permit Application"
+  },
+  {
+   "h": "Hurricane Milton, October 2024",
+   "p": "Hurricane Milton made landfall near Siesta Key as a Category 3 storm at 8:30 PM EDT on October 9, 2024, and its winds and rain reached well inland to the Orlando area. The National Weather Service office in Melbourne recorded a gust of 76 knots and sustained winds of 49 knots at Orlando International Airport, and the Orlando West cooperative station measured 14.83 inches of rain. The office counted at least 16 confirmed tornadoes in east central Florida during the event and reported many homes and businesses damaged by hurricane-force gusts and falling trees. The St. Johns River near Sanford reached moderate flood stage. Altamonte Springs later added a Hurricane Milton recovery section to its rebuild page. After a storm like this, photograph damage before tarping, and keep in mind the city's recovery page applies the same 100 square foot permit threshold to storm repairs.",
+   "src": "https://www.weather.gov/media/mlb/TropicalEventSummary/PSHMLB_2024AL14_Milton_Summary.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Milton Post-Tropical Cyclone Report"
+  },
+  {
+   "h": "The March 10, 2025 Longwood tornado",
+   "p": "Severe storms are not limited to hurricane season around Altamonte Springs. Seminole County reports that an EF2 tornado touched down on Monday, March 10, 2025, in the Longwood area, just north of Altamonte Springs. Peak winds reached 120 mph, and the tornado left about four miles of damage. The county set up a recovery page for residents that explains roof repairs over 100 square feet need a permit from the building department and urges people to make sure their licensed contractor pulls the permits for storm-damaged structures. Altamonte Springs uses the same 100 square foot threshold for shingle replacement inside city limits, but permits for city addresses come from the city's own Building and Fire Safety Department rather than the county. If a spring storm lifts shingles, check which jurisdiction your address falls in before work starts.",
+   "src": "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/hazard-preparedness/march-tornado-recovery.stml",
+   "src_name": "Seminole County, March Tornado Recovery"
+  }
+ ]
+}
