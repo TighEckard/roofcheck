@@ -398,6 +398,40 @@
   ]
  },
  {
+  "slug": "2026-12-20-winter-storm-warning-spokane-wa",
+  "event": "Winter Storm Warning",
+  "office": "Spokane, WA",
+  "start": "2026-12-20T04:00:00-08:00",
+  "end": "2026-12-21T10:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM SUNDAY TO 7 AM PST MONDAY",
+  "counties": [
+   "Coeur d'Alene Area",
+   "Upper Columbia Basin",
+   "Spokane Area",
+   "Northeast Mountains",
+   "Okanogan Highlands"
+  ],
+  "cities": [
+   [
+    "Coeur d'Alene",
+    "ID"
+   ],
+   [
+    "Spokane",
+    "WA"
+   ],
+   [
+    "Spokane Valley",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.003.2"
+  ]
+ },
+ {
   "slug": "2026-12-20-winter-storm-warning-portland-or",
   "event": "Winter Storm Warning",
   "office": "Portland, OR",
@@ -462,7 +496,10 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.003.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.004.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.003.1"
   ]
  },
  {
@@ -471,7 +508,7 @@
   "office": "Reno, NV",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-21T04:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 AM PST MONDAY",
+  "headline": "HIGH WIND WARNING NOW IN EFFECT FROM 4 AM TO 7 PM PST SUNDAY",
   "counties": [
    "Greater Reno-Carson City-Minden Area",
    "Surprise Valley California",
@@ -615,7 +652,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc0a96cc0e46ab399e85fc7fed30605fdd374655.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e549feae03c01038b11f614f9078ce02a953d2.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e549feae03c01038b11f614f9078ce02a953d2.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032df20a41ea775aff11e3c8a1b076469591fd60.001.1"
   ]
  },
  {
