@@ -1,0 +1,34 @@
+{
+ "key": "Cottage Grove|MN",
+ "office": "City of Cottage Grove Building Division",
+ "src": "https://cottagegrovemn.gov/DocumentCenter/View/1818/Roofing---2020-Residential-Code?bidId=",
+ "src_name": "City of Cottage Grove, Roofing - 2020 Residential Code handout",
+ "facts": [
+  "A permit is required to re-roof an existing home, and building inspections are done at various stages to confirm the work meets code.",
+  "All existing roofing must be torn off before new roofing goes on if the old roof is water-soaked or deteriorated, is wood shake, slate, clay, cement or asbestos-cement tile, or already has two or more layers.",
+  "Ice barrier is required at the eaves in Minnesota, running from the eave edge to at least 24 inches inside the exterior wall line, and ice-protection underlayment must go on after a tear-off.",
+  "Shingles must be rated for a 115 mph ultimate design wind speed, shown by ASTM D3161 Class A, D or F or ASTM D7158 Class D, G or H labeling.",
+  "Homeowners are advised to make sure the company doing the work is a state-licensed contractor or roofer."
+ ],
+ "faq": "Yes, Cottage Grove requires a permit to re-roof an existing home, and the work is inspected to confirm it meets the Minnesota residential code.",
+ "notes": [
+  {
+   "h": "Shingle, underlayment and venting rules under the 2020 code",
+   "p": "Cottage Grove's roofing handout, based on the 2020 Minnesota Residential Code, spells out what a code-compliant shingle roof needs. Asphalt shingles can only go on roofs with a slope of at least 2 in 12, and roofs between 2 in 12 and 4 in 12 need a double layer of underlayment. On steeper roofs the minimum is one layer of non-perforated Type 15 felt, lapped 2 inches at horizontal seams and 4 inches at vertical ones. Staples are not allowed for fastening shingles unless the manufacturer's instructions specifically permit them, and drip edge is only required when the manufacturer calls for it. Attic ventilation has to follow section R806 of the code, with a minimum net free vent area of 1/150 of the vented space, or 1/300 when a Class I or II vapor retarder and the right mix of high and low vents are used. The handout also warns that extra layers of roofing reduce how much winter snow weight a roof can safely carry.",
+   "src": "https://cottagegrovemn.gov/DocumentCenter/View/1818/Roofing---2020-Residential-Code?bidId=",
+   "src_name": "City of Cottage Grove, Roofing - 2020 Residential Code handout"
+  },
+  {
+   "h": "The August 29, 2024 windstorm",
+   "p": "Storms on the evening of Thursday, August 29, 2024 hit Cottage Grove hard enough that city officials declared a state of emergency, MPR News reported. Strong winds brought down trees and power lines, and officials said about a dozen homes were damaged. Mayor Myron Bailey, who toured the area that evening, said a tree went through one house, and limbs struck the roof of another home nearby. He described the storm as far worse than the usual limbs-on-wires events, with whole utility poles snapped or tipped over. Utilities reported more than 10,000 customers without power across the area Friday morning, and by Saturday about 1,000 were still out, mostly in Cottage Grove and St. Paul Park. When a storm like this drops a tree or large limb on your house, get the roof deck and framing looked at, not just the shingles, and keep photos of the damage before anything is moved.",
+   "src": "https://www.mprnews.org/story/2024/08/30/severe-storms-minnesota-cottage-grove-isanti-tornado-damage",
+   "src_name": "MPR News, Severe storms damage Cottage Grove, Isanti (August 30, 2024)"
+  },
+  {
+   "h": "What the city did after the 2024 storm",
+   "p": "When Mayor Myron Bailey declared a state of emergency early on Friday, August 30, 2024, after the previous day's storm, the city also told residents how cleanup would work, according to CBS News Minnesota. Property owners were told to contact their insurance company about damage to their homes. The city said it would not go onto private property to remove fallen trees or debris, so clearing trees and limbs from your own yard and roof is up to you. The city did offer curbside pickup of tree debris from private property, but residents had to have it at the curb by that Sunday. City crews handled removing or trimming trees along public streets. The lesson for future storms is to call your insurer early, get damaged trees off the house quickly, and watch for the city's pickup deadlines so branches and debris can be hauled away.",
+   "src": "https://cbsnews.com/minnesota/news/cottage-grove-state-of-emergency-twin-cities-severe-storms",
+   "src_name": "CBS News Minnesota, Cottage Grove declares state of emergency after severe storms"
+  }
+ ]
+}

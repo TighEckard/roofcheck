@@ -1,0 +1,28 @@
+{
+ "key": "North Providence|RI",
+ "office": "Town of North Providence Department of Inspections",
+ "src": "https://northprovidenceri.gov/building-inspection/",
+ "src_name": "Town of North Providence, Department of Inspections",
+ "facts": [
+  "The town requires permits for most construction work, and roofing is named on its list of permitted work.",
+  "Starting a project without the required permits brings an extra $500 charge each time it happens.",
+  "Permit fees are not final and can change until the Building Official approves the permit.",
+  "Any contractor doing the work must be licensed or registered with the State of Rhode Island.",
+  "The Department of Inspections is on the lower level of Town Hall, 2000 Smith St.; call (401) 233-1419, and inspectors are in the office from 8:30 AM to 4:00 PM, with other times by appointment."
+ ],
+ "faq": "Yes, North Providence requires a permit for roofing work, the contractor must be licensed or registered with the State of Rhode Island, and starting without a permit adds a $500 charge.",
+ "notes": [
+  {
+   "h": "The August 18, 2023 tornado through North Providence",
+   "p": "On the morning of August 18, 2023, a tornado crossed Scituate, Johnston and North Providence between 8:40 and 8:57 AM, according to a survey statement from the National Weather Service in Norton, Massachusetts. The weather service rated it EF-2 at its strongest point in Scituate, with peak winds of 115 mph, along a broken path 9.1 miles long and up to 250 yards wide. In Johnston, some homes lost roof shingles. In North Providence the damage fit winds of 90 to 100 mph, or EF-1 strength. Trees were snapped or pulled out by the roots, mostly north of Mineral Spring Avenue, and several fell onto houses and cars. The worst-hit streets were Lydia Avenue, Armand Drive and Bennett Street, where two homes were left uninhabitable by falling trees. One person was hurt, in Johnston. If a tree came down on your house, ask for the roof deck and rafters to be inspected, not just the shingles.",
+   "src": "https://wx1box.org/wp-content/uploads/2023/08/Final_PNS_8_18_23.pdf",
+   "src_name": "National Weather Service Boston/Norton, Public Information Statement on the August 18, 2023 tornadoes (WX1BOX copy)"
+  },
+  {
+   "h": "Statewide home repair loans that cover roofs",
+   "p": "North Providence owners of one- to four-unit homes should know about the Rhode Island Home Repair Program, which the Providence Revolving Fund runs for the State of Rhode Island. Roof repair or replacement is on its list of eligible work, along with electrical, heating, plumbing, lead hazard reduction and accessibility fixes; cosmetic upgrades are not covered. The help comes as a forgivable loan of up to $50,000 for a one- or two-unit property, or up to $75,000 for three or four units. A lien is placed on the property and 20% is forgiven each year, so the whole loan goes away after five years unless the home is sold, transferred or refinanced for cash. There are no monthly payments. Most households in the building must earn no more than 80% of the area median income, taxes must be paid and the mortgage must be current. The latest application round has closed, so sign up for notices on the fund's website or call (401) 272-2760 to ask about future rounds.",
+   "src": "https://revolvingfund.org/rihrp",
+   "src_name": "Providence Revolving Fund, Rhode Island Home Repair Program"
+  }
+ ]
+}

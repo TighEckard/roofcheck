@@ -1,0 +1,29 @@
+{
+ "key": "Lakewood|WA",
+ "office": "City of Lakewood Building Division Permit Center",
+ "src": "https://cityoflakewood.us/wp-content/uploads/2025/10/B4-Do-I-Need-a-Building-Permit.pdf",
+ "src_name": "City of Lakewood, Do I Need a Building Permit?",
+ "facts": [
+  "A building permit is required for residential re-roofing over 2,100 square feet.",
+  "A permit is also required to recover a roof of any size when two or more roofing materials are already on the structure.",
+  "All commercial re-roofing requires a permit.",
+  "Roof or flashing repair on a single-family home is treated as repair only when no structural work is done, including no sheathing replacement.",
+  "Permits are handled by the Building Division Permit Center at 6000 Main St SW, (253) 512-2261, permits@cityoflakewood.us; walk-in hours are Tuesday through Thursday, 9am to 12pm.",
+  "Residential re-roof applications are submitted online through the city's PALS portal with a signed Residential Building permit application uploaded."
+ ],
+ "faq": "Often yes: Lakewood requires a permit for residential re-roofing over 2,100 square feet, for recovering any roof that already has two or more layers, and for any sheathing replacement, so check with the Permit Center before smaller jobs too.",
+ "notes": [
+  {
+   "h": "Lakewood's structural design numbers for roofs",
+   "p": "The City of Lakewood publishes a short list of minimum design criteria that builders and designers work from. It sets the roof snow load at 25 pounds per square foot, puts the city in Seismic Design Category D, requires footings at least 12 inches below grade for frost, and uses a winter design temperature of 26 degrees Fahrenheit. For wind, the sheet does not give a single speed; it points to the wind speed maps and exposure rules in the International Building Code. For a homeowner, the snow load number matters most when a project changes the structure, such as adding a heavier roofing material, building a new roof over a porch, or replacing damaged rafters or sheathing. In those cases the framing has to be able to carry the city's design load. A straight shingle-for-shingle swap normally does not change the structure, but any rotten decking found during tear-off is structural work.",
+   "src": "https://cityoflakewood.us/wp-content/uploads/2022/08/Updated-MINIMUM-DESIGN-CRITERIA-08182022.pdf",
+   "src_name": "City of Lakewood, Minimum Design Criteria"
+  },
+  {
+   "h": "City-funded housing repair work in Lakewood",
+   "p": "Lakewood's Community Development Department runs housing repair and rehabilitation work inside city limits that is paid for with federal HUD money from the Community Development Block Grant and HOME programs. To carry out that work, the city keeps a Small Works Housing Repair/Rehab Roster of pre-qualified contractors, and roofing is one of the trades it recruits. Contractors on the roster must be licensed, bonded and insured in Washington, and firms working on homes built before 1978 need lead-safe renovator certification. The city's notice does not list homeowner income limits or award amounts, so if your roof needs work you cannot afford, call the Community Development Department (CDBG) at 253-983-7754 or visit 6000 Main Street SW to ask whether you qualify for repair help. If your house predates 1978, it is also worth asking any contractor you hire whether they hold lead-safe certification, since old paint on fascia and trim can be disturbed during a re-roof.",
+   "src": "https://cityoflakewood.us/?p=56735",
+   "src_name": "City of Lakewood, Small Works Housing Repair/Rehab Roster"
+  }
+ ]
+}

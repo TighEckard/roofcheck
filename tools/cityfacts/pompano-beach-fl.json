@@ -1,0 +1,28 @@
+{
+ "key": "Pompano Beach|FL",
+ "office": "City of Pompano Beach Building Department",
+ "src": "https://www.pompanobeachfl.gov/government/building-inspections",
+ "src_name": "City of Pompano Beach, Building Permits & Inspections",
+ "facts": [
+  "The Building Department enforces the Florida Building Code and local rules through permits, plan review and inspections.",
+  "Roof repairs and other maintenance costing $1,500 or less in labor and materials do not need a permit, as long as the building's use does not change; the work must still meet code.",
+  "Permit numbers are requested through Click2Gov, plans are uploaded to ePlan for review, and fees are paid and the approved permit downloaded through ePlan.",
+  "Required inspections are scheduled as work progresses, and the permit is closed once the final inspection passes.",
+  "Broward County's amendments to Chapter 1 (administration) of the Florida Building Code apply."
+ ],
+ "faq": "Yes, in most cases: Pompano Beach requires a building permit for roof work unless it is a repair or maintenance job costing $1,500 or less in labor and materials that does not change the building's use.",
+ "notes": [
+  {
+   "h": "Roof-to-wall connections when you reroof",
+   "p": "Pompano Beach's permit forms include a roofing affidavit that deals with how the roof is tied to the walls. Under Section 706.8 of the Florida Building Code, Existing Building volume, as interpreted by the Broward County Board of Rules and Appeals, a reroof can trigger a retrofit of the roof-to-wall connections. The licensed contractor's qualifier must certify one of three outcomes: the existing anchors already comply, a retrofit is required, or a retrofit is not required. For site-built single-family homes, existing steel straps at least 1/8 inch by 1 inch, fastened with three 16d nails, are treated as meeting the minimum uplift resistance of 500 pounds. A retrofit can be skipped if the building is valued under $300,000 or if the retrofit would cost more than 15 percent of the reroofing job, in which case a cost estimate must be attached. Any retrofit must be done by a licensed general, building or roofing contractor, and both owner and qualifier sign the affidavit before a notary.",
+   "src": "https://cdn.pompanobeachfl.gov/city/pages/building_inspections/applications-forms/forms/Roofing-Affidavit.pdf",
+   "src_name": "City of Pompano Beach, Roofing Affidavit"
+  },
+  {
+   "h": "Eleven inches of rain in November 2023",
+   "p": "Heavy rain is as much a test for a Pompano Beach roof as hurricane wind. From November 14 to 16, 2023, a slow-moving storm system soaked southeast Florida, and the National Weather Service in Miami recorded 11.00 inches of rain in Pompano Beach in the 48 hours ending at 7 AM on November 16. Pompano Airpark measured a wind gust of 55 mph, with the strongest winds arriving from the evening of November 15 into the next morning. Across Broward County, totals of 8 to 12 inches were common and flooding was widespread. Nearby Lauderdale-By-The-Sea picked up 13.31 inches, and gusts reached 73 mph at Port Everglades and 70 mph at Dania Pier. Coastal areas also saw extensive tree damage. That kind of long, wind-driven rain finds any weak spot, such as cracked tiles, worn underlayment, or loose flashing around vents. If you noticed ceiling stains after an event like this, have the roof inspected before hurricane season rather than waiting for the next storm.",
+   "src": "https://www.weather.gov/media/mfl/news/HeavyRain_StrongWinds_Nov2023.pdf",
+   "src_name": "National Weather Service Miami, Heavy Rain and Strong Winds, November 14-16, 2023"
+  }
+ ]
+}
