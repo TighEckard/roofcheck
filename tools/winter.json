@@ -1,5 +1,246 @@
 [
  {
+  "slug": "2026-12-21-winter-storm-warning-los-angeles-oxnard-ca",
+  "event": "Winter Storm Warning",
+  "office": "Los Angeles/Oxnard, CA",
+  "start": "2026-12-21T00:00:00-08:00",
+  "end": "2026-12-22T09:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
+  "counties": [
+   "Northern Ventura County Mountains",
+   "Interstate 5 Corridor"
+  ],
+  "cities": [
+   [
+    "Alhambra",
+    "CA"
+   ],
+   [
+    "Altadena",
+    "CA"
+   ],
+   [
+    "Arcadia",
+    "CA"
+   ],
+   [
+    "Azusa",
+    "CA"
+   ],
+   [
+    "Baldwin Park",
+    "CA"
+   ],
+   [
+    "Bell Gardens",
+    "CA"
+   ],
+   [
+    "Bellflower",
+    "CA"
+   ],
+   [
+    "Burbank",
+    "CA"
+   ],
+   [
+    "Camarillo",
+    "CA"
+   ],
+   [
+    "Carson",
+    "CA"
+   ],
+   [
+    "Cerritos",
+    "CA"
+   ],
+   [
+    "Compton",
+    "CA"
+   ],
+   [
+    "Covina",
+    "CA"
+   ],
+   [
+    "Diamond Bar",
+    "CA"
+   ],
+   [
+    "Downey",
+    "CA"
+   ],
+   [
+    "East Los Angeles",
+    "CA"
+   ],
+   [
+    "El Monte",
+    "CA"
+   ],
+   [
+    "Florence-Graham",
+    "CA"
+   ],
+   [
+    "Gardena",
+    "CA"
+   ],
+   [
+    "Glendale",
+    "CA"
+   ],
+   [
+    "Glendora",
+    "CA"
+   ],
+   [
+    "Hacienda Heights",
+    "CA"
+   ],
+   [
+    "Hawthorne",
+    "CA"
+   ],
+   [
+    "Huntington Park",
+    "CA"
+   ],
+   [
+    "Inglewood",
+    "CA"
+   ],
+   [
+    "La Mirada",
+    "CA"
+   ],
+   [
+    "La Puente",
+    "CA"
+   ],
+   [
+    "Lakewood",
+    "CA"
+   ],
+   [
+    "Lancaster",
+    "CA"
+   ],
+   [
+    "Long Beach",
+    "CA"
+   ],
+   [
+    "Los Angeles",
+    "CA"
+   ],
+   [
+    "Lynwood",
+    "CA"
+   ],
+   [
+    "Montebello",
+    "CA"
+   ],
+   [
+    "Monterey Park",
+    "CA"
+   ],
+   [
+    "Norwalk",
+    "CA"
+   ],
+   [
+    "Oxnard",
+    "CA"
+   ],
+   [
+    "Palmdale",
+    "CA"
+   ],
+   [
+    "Paramount",
+    "CA"
+   ],
+   [
+    "Pasadena",
+    "CA"
+   ],
+   [
+    "Pico Rivera",
+    "CA"
+   ],
+   [
+    "Pomona",
+    "CA"
+   ],
+   [
+    "Rancho Palos Verdes",
+    "CA"
+   ],
+   [
+    "Redondo Beach",
+    "CA"
+   ],
+   [
+    "Rosemead",
+    "CA"
+   ],
+   [
+    "Rowland Heights",
+    "CA"
+   ],
+   [
+    "San Gabriel",
+    "CA"
+   ],
+   [
+    "Santa Clarita",
+    "CA"
+   ],
+   [
+    "Santa Monica",
+    "CA"
+   ],
+   [
+    "Simi Valley",
+    "CA"
+   ],
+   [
+    "South Gate",
+    "CA"
+   ],
+   [
+    "South Whittier",
+    "CA"
+   ],
+   [
+    "Thousand Oaks",
+    "CA"
+   ],
+   [
+    "Torrance",
+    "CA"
+   ],
+   [
+    "Ventura",
+    "CA"
+   ],
+   [
+    "West Covina",
+    "CA"
+   ],
+   [
+    "Whittier",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1"
+  ]
+ },
+ {
   "slug": "2026-12-20-winter-storm-warning-reno-nv",
   "event": "Winter Storm Warning",
   "office": "Reno, NV",
@@ -98,7 +339,7 @@
   "office": "Hanford, CA",
   "start": "2026-12-20T10:00:00-08:00",
   "end": "2026-12-21T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
   "counties": [
    "Yosemite NP outside of the valley",
    "Upper San Joaquin River",
@@ -142,7 +383,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f75b8d7a1e9f2b16a1da79503e59d24e9f6da766.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f75b8d7a1e9f2b16a1da79503e59d24e9f6da766.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa577e12485a4e61b2dce28a04c45e754cb23364.001.1"
   ]
  },
  {
@@ -356,7 +598,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.859c80f220bd1b93c00bd14fe6f9424181cf8a9e.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3680d81b302e56fb9b6eeacc4a272db75fa9dad.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3680d81b302e56fb9b6eeacc4a272db75fa9dad.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d55fb66f7ee387dfb428325645233dd495e8da1d.001.1"
   ]
  },
  {
