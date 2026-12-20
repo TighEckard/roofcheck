@@ -467,7 +467,7 @@
   "office": "Reno, NV",
   "start": "2026-12-20T16:00:00-08:00",
   "end": "2026-12-21T10:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 PM SUNDAY TO 10 AM PST MONDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 10 AM PST MONDAY",
   "counties": [
    "Greater Lake Tahoe Area"
   ],
@@ -504,7 +504,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55a1c26cd7ee879306e5f431341c3b012de5a05c.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98083d3b9ac2184c432f5a3bd8b8d7d614af10ae.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98083d3b9ac2184c432f5a3bd8b8d7d614af10ae.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b0921c990251b8e51dbb2a79947966b21fb4f69.001.1"
   ]
  },
  {
@@ -567,7 +568,7 @@
   "office": "Hanford, CA",
   "start": "2026-12-20T10:00:00-08:00",
   "end": "2026-12-21T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM THIS MORNING TO 4 PM PST MONDAY",
   "counties": [
    "Yosemite NP outside of the valley",
    "Upper San Joaquin River",
@@ -615,43 +616,109 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa577e12485a4e61b2dce28a04c45e754cb23364.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eedf4fbed671ba05c9764de3cfd0c56dff557fd0.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01564660a2aabe0d9671261cb1f487683f67bae9.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb6511226d6ed3160fc318c5d042efdf7cdbdbed.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb6511226d6ed3160fc318c5d042efdf7cdbdbed.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b4af40b1a0a76a6bef384d612347ac3444c2d82.001.1"
   ]
  },
  {
-  "slug": "2026-12-20-winter-storm-warning-spokane-wa",
+  "slug": "2026-12-20-winter-storm-warning-seattle-wa",
   "event": "Winter Storm Warning",
-  "office": "Spokane, WA",
-  "start": "2026-12-20T04:00:00-08:00",
-  "end": "2026-12-21T10:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 10 AM PST MONDAY",
+  "office": "Seattle, WA",
+  "start": "2026-12-20T06:07:00-08:00",
+  "end": "2026-12-21T04:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 4 AM PST MONDAY",
   "counties": [
-   "Coeur d'Alene Area",
-   "Upper Columbia Basin",
-   "Spokane Area",
-   "Northeast Mountains",
-   "Okanogan Highlands"
+   "Foothills and Valleys of Pierce and Southern King Counties",
+   "Foothills and Valleys of Thurston and Lewis Counties",
+   "Cascades of Snohomish and Northern King Counties",
+   "Cascades of Southern King County",
+   "Cascades of Pierce and Lewis Counties"
   ],
   "cities": [
    [
-    "Coeur d'Alene",
-    "ID"
-   ],
-   [
-    "Spokane",
+    "Auburn",
     "WA"
    ],
    [
-    "Spokane Valley",
+    "Bellevue",
+    "WA"
+   ],
+   [
+    "Bothell",
+    "WA"
+   ],
+   [
+    "Burien",
+    "WA"
+   ],
+   [
+    "Edmonds",
+    "WA"
+   ],
+   [
+    "Everett",
+    "WA"
+   ],
+   [
+    "Federal Way",
+    "WA"
+   ],
+   [
+    "Kent",
+    "WA"
+   ],
+   [
+    "Kirkland",
+    "WA"
+   ],
+   [
+    "Lacey",
+    "WA"
+   ],
+   [
+    "Lakewood",
+    "WA"
+   ],
+   [
+    "Marysville",
+    "WA"
+   ],
+   [
+    "Olympia",
+    "WA"
+   ],
+   [
+    "Redmond",
+    "WA"
+   ],
+   [
+    "Renton",
+    "WA"
+   ],
+   [
+    "Sammamish",
+    "WA"
+   ],
+   [
+    "Seattle",
+    "WA"
+   ],
+   [
+    "Shoreline",
+    "WA"
+   ],
+   [
+    "South Hill",
+    "WA"
+   ],
+   [
+    "Tacoma",
     "WA"
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.004.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.003.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.005.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.004.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a98e0bea291f08cd215024fae8ed3c2d515f1f0a.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a98e0bea291f08cd215024fae8ed3c2d515f1f0a.002.1"
   ]
  },
  {
@@ -660,7 +727,7 @@
   "office": "Portland, OR",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-22T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
   "counties": [
    "North Oregon Cascades",
    "Cascades of Marion and Linn Counties",
@@ -740,7 +807,7 @@
   "office": "Reno, NV",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-21T04:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 AM PST MONDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 7 PM PST THIS EVENING",
   "counties": [
    "Greater Reno-Carson City-Minden Area",
    "Surprise Valley California",
@@ -788,7 +855,52 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.005.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.005.1"
+  ]
+ },
+ {
+  "slug": "2026-12-20-winter-storm-warning-spokane-wa",
+  "event": "Winter Storm Warning",
+  "office": "Spokane, WA",
+  "start": "2026-12-20T00:35:00-08:00",
+  "end": "2026-12-21T10:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 AM PST MONDAY",
+  "counties": [
+   "Coeur d'Alene Area",
+   "Upper Columbia Basin",
+   "Spokane Area",
+   "Northeast Mountains",
+   "Okanogan Highlands",
+   "Northern Panhandle",
+   "Central Panhandle Mountains"
+  ],
+  "cities": [
+   [
+    "Coeur d'Alene",
+    "ID"
+   ],
+   [
+    "Spokane",
+    "WA"
+   ],
+   [
+    "Spokane Valley",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.003.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.004.1"
   ]
  },
  {
