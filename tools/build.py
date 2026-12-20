@@ -989,6 +989,9 @@ commercial = article("/commercial-roofing/", "Commercial Roofing: Costs, Roof Ty
 <tr><td><a href="/commercial-roof-repair-or-replace/">Full replacement</a></td><td>Widespread wet insulation, repeated leaks, deck damage or the roof is past its expected life</td></tr>
 <tr><td><a href="/commercial-roof-insurance-claim/">Storm damage and insurance claims</a></td><td>Hail, wind or a fallen tree; document damage and get a written roofer's report before the adjuster visits</td></tr>
 </tbody></table>
+<h2 id="solar">Roof + solar on commercial buildings</h2>
+<p>Planning solar on a flat roof? Fix the roof first. Arrays are expected to last 25 years or more, and removing and resetting one for a later re-roof is often cost-prohibitive. Ballasted racks can add up to 5 pounds per square foot, so the structure needs checking too. In Pennsylvania a business can net meter up to 3 MW per location, in New Jersey net metered non-residential projects up to 5 MW qualify for the ADI incentive, and in Delaware the limit is 2 MW per Delmarva meter. Details and sources: <a href="/commercial-roof-replacement-cost/#solar">roof + solar on commercial buildings</a>.</p>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Commercial roof + solar project &rarr;</a></p>
 <h2>Who we help</h2><ul><li><b>Property managers</b> handling one building or a portfolio.</li><li><b>HOAs and condo associations</b> planning repairs or a reserve-funded replacement.</li><li><b>Apartment and multifamily owners</b>.</li><li><b>Business owners</b>: retail, restaurants, offices, medical buildings.</li><li><b>Warehouses and industrial buildings</b>, often with metal or large single-ply roofs.</li><li><b>Churches, schools and nonprofits</b>.</li></ul>
 <h2>Common commercial roof types</h2>
 <ul><li><b>TPO</b>: a white single-ply membrane, widely used on new low-slope roofs. It reflects sunlight and has heat-welded seams.</li><li><b>EPDM</b>: a black synthetic rubber membrane with a long track record, common in colder climates.</li><li><b>PVC</b>: a single-ply membrane with heat-welded seams that resists chemicals and grease, which is why it's used on restaurants.</li><li><b>Modified bitumen</b>: asphalt-based sheets applied in layers, common on smaller flat roofs.</li><li><b>Built-up roofing (BUR)</b>: the traditional "tar and gravel" roof made of alternating layers of bitumen and felt.</li><li><b>Metal</b>: standing-seam or through-fastened panels, common on warehouses and pre-engineered buildings.</li><li><b>Roof coatings</b>: silicone, acrylic or polyurethane coatings applied over a sound existing roof to seal it and reflect heat.</li></ul>
@@ -1523,8 +1526,11 @@ def costs_html(r, c, st, sname, m, ac, cm, lvl, risk_phrase, lic1):
     _hs = st
     help_ln = (f' <a href="{guides11.help_path(_hs)}">{sname} roof grants</a>' if _hs in guides11.HELP_STATES else "")
     return (f'<h2 id="replacement">Roof replacement and repair cost in {c}</h2>{tbl}'
-            f'<p id="repair" class="small">Angi and Roof Observations national averages adjusted for {sname} prices ({lvl}). Around {c}, most repair calls follow {risk_phrase}. '
-            f'For your roof, try the <a href="/roof-cost-calculator/">cost calculator</a> or ask for a free written quote above.</p>'
+            f'<p id="repair" class="small">' + _pick(c, st, "rpn", [
+                f'Angi and Roof Observations national averages adjusted for {sname} prices ({lvl}). For your roof, try the <a href="/roof-cost-calculator/">cost calculator</a> or ask for a free written quote above.',
+                f'These figures start from Angi and Roof Observations national averages, then shift for {sname} price levels ({lvl}). The <a href="/roof-cost-calculator/">calculator</a> gives a number for your own roof size and material.',
+                f'{sname} prices are {lvl}, so we scaled national Angi and Roof Observations averages to match. Plug your roof into the <a href="/roof-cost-calculator/">cost calculator</a> for a closer figure.',
+                f'How we got these: national averages from Angi and Roof Observations, adjusted for {sname} ({lvl}). A written quote from a roofer who has been on your roof beats any average; the <a href="/roof-cost-calculator/">calculator</a> is a good first step.']) + '</p>'
             f'<p id="license"><b>Licensing:</b> {lic1} See the <a href="/choosing-a-roofer/">roofer checklist</a>.</p>'
             f'<p class="links" id="commercial"><a href="/emergency-roof-repair/" id="emergency">Emergency repair</a><a href="/roof-inspection/" id="inspection">Free inspection</a>'
             f'<a href="/flat-roof-repair/">Flat roofs</a><a href="/commercial-roofing/">Commercial roofing</a><a href="/roof-insurance-claim/" id="insurance">Insurance claims</a>'
@@ -1583,9 +1589,16 @@ def city_page(r):
     lic1 = STATE_LICENSE[st].split(". ")[0].rstrip(".") + "."
     m = state_money(STATE_NOTES[st]["rpp"]); ac = asphalt_money(STATE_NOTES[st]["rpp"]); lvl = price_level(STATE_NOTES[st]["rpp"]); usd = lambda n: f"${n:,}"; cm = com_money(STATE_NOTES[st]["rpp"])
     mshort = [citygen.MAT_SHORT[f] for f in r["flags"] if f in citygen.MAT_SHORT][:2]
-    quick = (f"The main roof risks in {c} are {risk_phrase}"
-             + (f", so roofers here often suggest {', as well as '.join(mshort)}." if mshort else ".")
-             + f" A typical roof replacement in {sname} runs about {usd(m['avg'])} and a typical repair about {usd(m['rep'])}. {lic1} Compare at least two written quotes before you hire.")
+    _sug = ', as well as '.join(mshort)
+    quick = _pick(c, st, "qk", [
+        f"The main roof risks in {c} are {risk_phrase}" + (f", so roofers here often suggest {_sug}." if mshort else ".")
+        + f" A typical roof replacement in {sname} runs about {usd(m['avg'])} and a typical repair about {usd(m['rep'])}. {lic1} Compare at least two written quotes before you hire.",
+        f"Plan on about {usd(m['avg'])} for a new roof on a typical {c} home and about {usd(m['rep'])} for a repair, at {sname} prices. Roofs here mostly wear out from {risk_phrase}"
+        + (f"; the usual local fix is {_sug}." if mshort else ".") + f" {lic1} Get two written quotes and compare them line by line.",
+        f"In {c}, {risk_phrase} do most of the damage to roofs" + (f", which is why {_sug} come up in most bids." if mshort else ".")
+        + f" Replacement averages about {usd(m['avg'])} and repairs about {usd(m['rep'])} in {sname}. {lic1} Ask at least two roofers for a written price.",
+        f"Cost first: about {usd(m['avg'])} to replace and {usd(m['rep'])} to repair a typical roof at {sname} prices. Risk second: {c} roofs mostly fight {risk_phrase}"
+        + (f", so expect bids to include {_sug}." if mshort else ".") + f" {lic1} Two written quotes are the minimum before you sign."])
     fq = [
      (f"How much does a roof replacement cost in {c}?", f"About {usd(m['avg'])} for a typical home, with most between {usd(m['lo'])} and {usd(m['hi'])} (our estimate for {sname} prices; <a href=\"#replacement\">details</a>)."),
      (f"How much does roof repair cost in {c}?", f"Usually {usd(m['rlo'])} to {usd(m['rhi'])}, about {usd(m['rep'])} on average (<a href=\"#repair\">details</a>)."),
@@ -1616,7 +1629,8 @@ def city_page(r):
         _n = HAIL["last"] - HAIL["first"] + 1
         fq.insert(3, (f"Does {c} get a lot of hail?", (f"Yes, more than {_pct('h1', _h['h1'])}% of cities we cover: {_h['h1']} NOAA reports of 1-inch-plus hail within {HAIL['radius_mi']} miles, {HAIL['first']}-{HAIL['last']}, stones up to {_h['hmax']:.2f} in." if _pct("h1", _h['h1']) >= 60 and _h['h1'] else
             (f"Not much: {_h['h1']} NOAA reports of 1-inch-plus hail within {HAIL['radius_mi']} miles in {_n} years. " if _h['h1'] else f"Rarely: no NOAA reports of 1-inch-plus hail within {HAIL['radius_mi']} miles, {HAIL['first']}-{HAIL['last']}. ")
-            + (f"Wind is the bigger risk ({_h['w']} reports of 58 mph+)." if _h['w'] >= 20 else "Sun, wind and rain wear matter more."))))
+            + (_pick(c, st, "hfw", [f"Wind is the bigger risk ({_h['w']} reports of 58 mph+).", f"Damaging wind is more common: {_h['w']} reports of gusts of 58 mph or more.", f"Wind matters more here, with {_h['w']} NOAA reports of 58 mph+ gusts nearby."]) if _h['w'] >= 20
+               else _pick(c, st, "hfs", ["Sun, wind and rain wear matter more.", "Age, sun and rain do more harm to roofs here than hail.", "Most roofs here wear out from weather and age, not hail."])))))
     # (maintenance tips live in the services section, so no duplicate FAQ)
     if r["pop"] < 60000:  # these repeat sections already on the page for smaller towns
         fq = [x for x in fq if not x[0].startswith(("How much does a commercial roof cost", "Do you help with flat", "How much does an asphalt shingle roof cost"))]
@@ -1959,6 +1973,7 @@ WINTER_PAGES = [r for r in WINTER if len(winter_cities(r)) >= 3]
 def winter_box_html(c, st):
     act = [r for r in WINTER_PAGES if winter_active(r) and [c, st] in r["cities"]]
     if not act: return ""
+    _seen = set(); act = [r for r in act if not ((r["event"], r["end"]) in _seen or _seen.add((r["event"], r["end"])))]  # same warning from several zones: list once
     items = "".join(f'<li><a href="{winter_path(r)}" data-winter-link>{r["event"]}</a> until {winter_time(r["end"])}: roof prep and after-storm checklist</li>' for r in act[:3])
     return (f'<div class="callout winter" data-winter-box><b>Active winter weather near {c}</b> (National Weather Service):<ul>{items}</ul>'
             f'<a href="#quote" data-winter-link>Get a free roof check after the storm &rarr;</a></div>')
@@ -2100,7 +2115,9 @@ def housing_html(c, st, avg):
     d = census_for(c, st)
     if not d: return ""
     nat = CENSUS["nat_yb"]; yb = d["yb"]; age, rnd = roof_round(yb)
-    cmp = (f"older than the U.S. median of {nat}" if yb <= nat - 5 else f"newer than the U.S. median of {nat}" if yb >= nat + 5 else f"close to the U.S. median of {nat}")
+    cmp = (_pick(c, st, "cmpo", [f"older than the U.S. median of {nat}", f"{nat - yb} years ahead of the national median, {nat}", f"well before the national median year of {nat}"]) if yb <= nat - 5
+           else _pick(c, st, "cmpn", [f"newer than the U.S. median of {nat}", f"{yb - nat} years after the national median, {nat}", f"later than most of the country, where the median is {nat}"]) if yb >= nat + 5
+           else _pick(c, st, "cmpc", [f"close to the U.S. median of {nat}", f"about the same as the national median, {nat}", f"right around the national figure of {nat}"]))
     if age < 18:
         life = _pick(c, st, "life", [
             f"That makes the typical home about {age} years old, so most {c} homes still have their first roof, and the oldest of those are getting close to their first replacement.",

@@ -1,0 +1,35 @@
+{
+ "key": "Danville|CA",
+ "office": "Town of Danville Building Division, 500 La Gonda Way, Danville, CA 94526, 925-314-3330, building@danville.ca.gov",
+ "src": "https://www.danville.ca.gov/DocumentCenter/View/758/ReRoof-Questionnaire-PDF",
+ "src_name": "Town of Danville, Re-Roof Questionnaire",
+ "facts": [
+  "A re-roof building permit in Danville uses the Town's Re-Roof Questionnaire, signed under penalty of perjury.",
+  "Two inspections are required: the roof deck (plywood) and a final building inspection; on a tear-off, the contractor may submit a letter on company letterhead about any damaged material found in place of an inspection.",
+  "The Town does not recommend laying new roofing over existing roofing; where the California Building Code allows an overlay, the manufacturer must approve it and the contractor must give the inspector the manufacturer's cut sheets.",
+  "If the new roof is heavier than the old one, the Town may require a roof framing analysis or a letter stamped by an engineer.",
+  "A Type 1 extension ladder, extended 3 feet, must be on site for inspections, and skylights added during a reroof need a separate permit.",
+  "If existing solar panels will be reinstalled by a different company, that company's name and state license number must be provided."
+ ],
+ "faq": "Yes, reroofing in Danville goes through a Town building permit, using the Re-Roof Questionnaire, with a roof deck inspection and a final inspection.",
+ "notes": [
+  {
+   "h": "What the Danville re-roof questionnaire asks for",
+   "p": "The Town of Danville handles reroofing through a building permit and a Re-Roof Questionnaire that is signed under penalty of perjury. Two inspections are required: one of the roof deck, meaning the plywood, and a final building inspection. On a tear-off, the contractor may instead send a letter on company letterhead describing any damaged material found. The Town does not recommend laying a new roof over an old one. Where the California Building Code allows an overlay, the manufacturer must approve it and the contractor must hand the inspector the manufacturer's cut sheets. Weight matters too. The form's valuation table lists material weights, and if the new roof is heavier than the old one, the Town may ask for a roof framing analysis or an engineer's stamped letter. A Type 1 extension ladder, extended 3 feet, must be on site for inspections, and new skylights need their own permit.",
+   "src": "https://www.danville.ca.gov/DocumentCenter/View/758/ReRoof-Questionnaire-PDF",
+   "src_name": "Town of Danville, Re-Roof Questionnaire"
+  },
+  {
+   "h": "Danville's very high fire hazard zone",
+   "p": "Parts of Danville sit in a very high fire hazard zone on a state map published by CAL FIRE, and the Town Council adopted that map by ordinance in 2008, according to a July 4, 2008 report in the local Danville San Ramon paper. About 200 parcels were in the zone at the time, and most were already built on. More than 90 percent of the high risk area was in or around Magee Ranch, with most of the rest in Cameo Acres off Green Valley Road. Officials rated the risk using weather, slope, terrain, access and vegetation. Starting July 1, 2008, new homes built in the zone had to meet the state's Chapter 7A wildland urban interface standards, which focus on building materials that resist ignition. The article said the change did not affect existing buildings or additions. If your home is in one of these neighborhoods, ask the Town which roof rating applies before you pick a material.",
+   "src": "https://www.danvillesanramon.com/?p=398169",
+   "src_name": "Danville San Ramon, Town changes building codes to prevent fires"
+  },
+  {
+   "h": "When a big remodel counts as new construction",
+   "p": "Danville's Chief Building Official issued a policy, effective January 1, 2023, that explains when remodel work is treated as new construction. The trigger is removing or replacing 50 percent or more of the linear length of the building's walls, both exterior and interior, and 50 percent of the roof, within a one year period. The Town ties this to a San Ramon Valley Fire Protection District rule for a substantial addition or alteration to a home, which uses the same 50 percent test for fire protection and sprinkler requirements. Once a project crosses that line, the plans must meet the latest adopted codes, plan checks follow new construction standards, inspections follow the codes in effect when the plans were submitted, and permit fees are charged at new construction rates. If a roof replacement is part of a larger remodel, check with the Building Division early so the scope does not push the whole job into new construction rules by surprise.",
+   "src": "https://www.danville.ca.gov/DocumentCenter/View/10864/Alterations-vs-New-Construction-Policy-PDF",
+   "src_name": "Town of Danville, Alterations vs New Construction Policy"
+  }
+ ]
+}

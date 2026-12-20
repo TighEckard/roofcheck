@@ -473,6 +473,23 @@ G2 = [
 <tr><td>100,000 sq ft (distribution center)</td><td>$415,000 to $645,000</td><td>$940,000 to $1,540,000</td></tr>
 </tbody></table>
 <p>Very large roofs often come in lower per square foot because setup, cranes and mobilization are spread over more area, while small, cut-up roofs with many HVAC units and drains cost more per square foot.</p>
+<h2 id="solar">Roof + solar on commercial buildings</h2>
+<p>If solar panels are going on the building in the next few years, plan the roof and the array as one project. A solar array has a useful economic life of 25 years or more, and the roof under it should match or outlast it. Taking an array off to replace the roof, then putting it back, is often cost-prohibitive, so the best time to install solar is right after a new roof.</p>
+<ul><li><b>Roof life left.</b> If the membrane has less life left than the array (about 25 years), replace or recover it first. A core cut or moisture survey shows whether the insulation is dry enough to keep.</li>
+<li><b>Weight.</b> Ballasted racking, which is held down by concrete blocks instead of bolts, can add up to 5 pounds per square foot. A structural engineer should confirm the deck and framing can carry it.</li>
+<li><b>Protect the membrane.</b> Ballasted systems should sit on a protection or separation sheet, and roof manufacturers may require it for warranty coverage. Walkway pads and a hard cover board help where crews walk.</li>
+<li><b>Fire access.</b> Plan about a 4-foot clear path around the roof edges and 8-foot-wide pathways between arrays for smoke ventilation, then check the local fire code.</li>
+<li><b>Warranty.</b> Ask for a roof warranty that lasts as long as the array is expected to, and get it in writing who pays to remove and reset panels if the roof leaks.</li></ul>
+<p><span class="src">Source: <a href="https://www.gaf.com/en-us/blog/building-science/roof-design-considerations-when-incorporating-solar-49b20371-7654-49fd-9cf6-244ef3df979d" rel="nofollow noopener">GAF Building Science, roof design considerations when incorporating solar</a> (2019; check current code).</span></p>
+<h3>Commercial solar rules in Pennsylvania, New Jersey and Delaware</h3>
+<table><thead><tr><th>State</th><th>Net metering size limit for a business</th><th>How extra power is credited</th></tr></thead><tbody>
+<tr><td>Pennsylvania</td><td>Up to 3 MW per non-residential service location (up to 5 MW in some cases; 500 kW and up needs PUC approval)</td><td>Full retail rate up to your usage, extra kWh carry forward; leftover credit is paid at the price to compare at year end</td></tr>
+<tr><td>New Jersey</td><td>Net metered non-residential projects up to 5 MW in the ADI program; larger ones go to the Competitive Solar Incentive</td><td>ADI pays per SREC-II: $100 for rooftop or carport under 1 MW, $90 for 1 to 5 MW ($120 and $110 for public entities)</td></tr>
+<tr><td>Delaware</td><td>Up to 2 MW per Delmarva meter, 500 kW per co-op or municipal utility meter</td><td>Extra kWh become credits that carry to later bills and later years, valued at supply and distribution charges since January 1, 2024</td></tr>
+</tbody></table>
+<p><span class="src">Sources: <a href="https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13" rel="nofollow noopener">52 Pa. Code &sect; 75.13</a>; <a href="https://www.nj.gov/bpu/pdf/New%20Jersey%20Solar%20Factsheet_FINAL.pdf" rel="nofollow noopener">NJ BPU solar fact sheet</a>; <a href="https://law.justia.com/codes/delaware/title-26/chapter-10/section-1014/" rel="nofollow noopener">26 Del. C. &sect; 1014</a>.</span></p>
+<p>On a 50,000 sq ft warehouse, a full tear-off and replacement runs about $470,000 to $770,000 on the national averages above, so doing the roof and the array in one plan avoids paying for a second removal later. See <a href="/replace-roof-before-solar/">replacing a roof before solar</a>.</p>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Commercial roof + solar project &rarr;</a></p>
 <h2>Commercial roof replacement cost by state</h2>
 <p>Typical price for a 10,000 sq ft single-ply tear-off and replacement, scaled from the national averages by each state's overall price level (U.S. Bureau of Economic Analysis Regional Price Parities) and rounded to $100. Treat it as a rough budget, not a quote; union labor, building height and access can move it a lot. Click a state for local roofers and licensing rules.</p>
 """ + _state_cost_table("Commercial roof cost", 124000, 94000, 154000) + """

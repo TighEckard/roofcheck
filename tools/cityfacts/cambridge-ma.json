@@ -1,0 +1,29 @@
+{
+ "key": "Cambridge|MA",
+ "office": "City of Cambridge Inspectional Services Department, 831 Massachusetts Avenue, Cambridge, MA 02139",
+ "src": "https://www.cambridgema.gov/inspection/buildingelectricplumbingpermits/frequentlyaskedquestions",
+ "src_name": "City of Cambridge Inspectional Services, Building, Electric and Plumbing Permits: Frequently Asked Questions",
+ "facts": [
+  "When re-roofing, only one layer of roofing is allowed to remain.",
+  "Building permits are issued to construction supervisors licensed by the City of Cambridge or the State of Massachusetts; the State license is only valid for work on structures of less than 35,000 cubic feet.",
+  "Homeowners doing work on one or two unit dwellings where they reside can also be issued a building permit, but they are not eligible for protection under the Homeowners Improvement Contractor Law, and the department encourages having a licensed contractor take out the permit.",
+  "The building permit must be obtained before any work starts and must be posted prominently at the job site.",
+  "Work must start within six months of the permit date and then continue until it is finished.",
+  "Some structures require approval from the Cambridge Historical Commission before a building permit can be issued."
+ ],
+ "faq": "Yes, Cambridge Inspectional Services requires a building permit before re-roofing work starts, and only one layer of old roofing may remain under the new one.",
+ "notes": [
+  {
+   "h": "Re-roofing rules from Cambridge Inspectional Services",
+   "p": "Cambridge Inspectional Services answers several common roofing questions on its permit FAQ page. When you re-roof, only one layer of existing roofing is allowed to stay, so a house that already has two layers will need a full tear off. The permit has to be in hand before work starts and must be posted where it is easy to see at the job site. Work must begin within six months of the date the permit is issued and then keep going until it is done. Permits are issued to construction supervisors licensed by the City of Cambridge or the State of Massachusetts, and the state license only covers structures under 35,000 cubic feet. A homeowner doing work on a one or two unit home where they live can pull the permit, but then the job is not protected under the Homeowners Improvement Contractor Law. For that reason the city encourages homeowners to have a properly licensed contractor take out the permit.",
+   "src": "https://www.cambridgema.gov/inspection/buildingelectricplumbingpermits/frequentlyaskedquestions",
+   "src_name": "City of Cambridge Inspectional Services, Frequently Asked Questions"
+  },
+  {
+   "h": "Historic districts and conservation districts",
+   "p": "Many Cambridge homes sit inside protected areas, so a roof job can need sign off from the Cambridge Historical Commission before the building permit is issued. The city has two historic districts, Fort Washington and Old Cambridge, and four neighborhood conservation districts: Avon Hill, Half Crown-Marsh, Harvard Square and Mid Cambridge. In a district or on a landmark, work needs a certificate before a building permit. Work done in kind, meaning with the same materials and design, along with work not visible from any public way, usually gets a Certificate of Non-Applicability from staff. Changes visible from a public way go to the commission, which can grant a Certificate of Appropriateness when the change is not out of keeping with the property. A Certificate of Hardship is sometimes granted. Switching to a different roofing material on a visible slope is the kind of change to check first. Owners can look up a property with the MyCambridge map tool or call the commission at 617-349-4683.",
+   "src": "https://www.cambridgema.gov/iwantto/learnifapropertyishistoric",
+   "src_name": "City of Cambridge, Districts and Historic Properties"
+  }
+ ]
+}

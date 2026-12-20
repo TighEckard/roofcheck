@@ -1,0 +1,32 @@
+{
+ "key": "Tyler|TX",
+ "office": "City of Tyler Development Services, City Hall, 212 N. Bonner Ave., Tyler, TX 75702",
+ "src": "https://www.cityoftyler.org/government/departments/development-services/homeowners/homeowners-faqs",
+ "src_name": "City of Tyler, Frequently Asked Questions by Homeowners",
+ "facts": [
+  "Replacing a roof requires a permit.",
+  "Replacing siding and intermittent shingles is considered cosmetic work and does not require a permit.",
+  "Building inspections can be scheduled online at TylerInspections.com."
+ ],
+ "faq": "Yes, the City of Tyler requires a permit to replace a roof, though replacing scattered individual shingles is treated as cosmetic work that does not need one.",
+ "notes": [
+  {
+   "h": "The February 11, 2024 hailstorm over South Tyler",
+   "p": "Tyler knows what a spring hailstorm can do. On February 11, 2024, the Storm Prediction Center logged 13 hail reports in and around Tyler and Smith County, all relayed through the National Weather Service office in Shreveport. One report described widespread 1.5 inch hail across all of South Tyler. Near egg size hail, about 2 inches, fell at County Road 155 and Loop 323, two miles southwest of Tyler, and ping pong ball size hail was reported at West Grand Boulevard and Old Jacksonville Highway. The biggest stones, 2.75 inches or baseball size, were reported near Noonday along 155 and Loop 49, where cars were damaged, and golf ball size hail fell in Noonday and northeast of Bullard. Hail that large can crack or bruise shingles without leaving obvious leaks right away. After a storm like this, have the roof looked at before filing an insurance claim, and keep photos and dates.",
+   "src": "https://www.spc.noaa.gov/climo/reports/240211_rpts.html",
+   "src_name": "NOAA Storm Prediction Center, Storm Reports for February 11, 2024"
+  },
+  {
+   "h": "Permits for roof work in Tyler",
+   "p": "The City of Tyler keeps the rule simple on its homeowner FAQ page: replacing a roof does require a permit. Smaller fixes are treated differently. The city says replacing siding and intermittent shingles is considered cosmetic work and does not require a permit, so swapping out a few shingles that blew off in a storm is not the same as a full replacement. Once a permit is issued, building inspections can be scheduled online at TylerInspections.com. For a homeowner, the practical step is to ask any roofer whether the permit is included in the price and who will schedule the inspection. A permit and a passed inspection also give you a record of when the roof was replaced, which can help later with insurance questions or when you sell the house. City Hall is at 212 N. Bonner Avenue.",
+   "src": "https://www.cityoftyler.org/government/departments/development-services/homeowners/homeowners-faqs",
+   "src_name": "City of Tyler, Frequently Asked Questions by Homeowners"
+  },
+  {
+   "h": "Historic landmarks and districts in Tyler",
+   "p": "Tyler has a long running local landmark program. It began in 1983 and now lists 138 designated landmarks, and a structure must be at least 50 years old to qualify. The city also has two local historic districts, and both overlap part of a National Register historic district. Owners of a designated local landmark can get a tax abatement of 50 percent of City ad valorem taxes, which can help with the cost of keeping an older house in good shape. National Register listing opens the door to federal and state tax credits for rehabilitation, but owners who use those credits must follow the Secretary of the Interior's Standards for a required period. Listing on the National Register by itself places no restrictions on how a private owner uses or treats the property. If your home is a landmark or in a district, check with the city before changing the roofing material, and call City Hall at (903) 531-1100.",
+   "src": "https://www.cityoftyler.org/Parks-Community/About-Tyler/Tyler-History/Historic-Designations-and-Landmarks",
+   "src_name": "City of Tyler, Historic Designations and Landmarks"
+  }
+ ]
+}

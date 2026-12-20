@@ -1,0 +1,37 @@
+{
+ "key": "Merrillville|IN",
+ "office": "Town of Merrillville Building Department, 7820 Broadway, Merrillville, IN 46410",
+ "src": "https://www.merrillville.in.gov/business-building-economic-development/planning-and-building/building-permits/",
+ "src_name": "Town of Merrillville, Building Permits",
+ "facts": [
+  "Merrillville requires that all contractors be licensed with the Town.",
+  "Before hiring a contractor, residents can call the Building Department at 769-3631 to verify the contractor's license.",
+  "Permits must be applied for all new construction and for additions to existing structures, and electrical, plumbing and mechanical work each needs a supplemental permit."
+ ],
+ "notes": [
+  {
+   "h": "The June 2026 EF-2 tornado in Merrillville",
+   "p": "On Thursday evening, June 11, 2026, around 7 p.m., a tornado tore through Merrillville. ABC7 Chicago reported that the National Weather Service rated it EF-2, a strength capable of producing winds up to 135 miles per hour. The northern part of town was hit hardest, and town leaders said at least 200 homes and buildings were either damaged or destroyed. No serious injuries were reported. The storm knocked out power across the region, and NIPSCO said outages peaked at more than 86,000 customers right after the storm, with fewer than 30,000 still without electricity two days later. For homeowners, a tornado like this can do damage that is easy to miss from the ground, such as lifted shingles, cracked decking or loose flashing, even on houses that look fine next to badly hit neighbors. A close inspection after any tornado warning in the area is a good habit.",
+   "src": "https://abc7chicago.com/post/merrillville-indiana-tornado-damage-ef-2-wind-speed-destroys-homes-illinois-tornadoes-cause-storm/19288319/",
+   "src_name": "ABC7 Chicago, Cleanup continues after EF-2 tornado destroys homes in Merrillville"
+  },
+  {
+   "h": "Derecho winds across Lake County on August 11, 2026",
+   "p": "Two months after the tornado, damaging winds returned. On the morning of August 11, 2026, a long-lived derecho crossed northern Illinois into northwest Indiana, and the National Weather Service office in Chicago says the strongest damage was in northwestern Indiana. The weather service estimates peak gusts across northern Lake and Porter counties likely ranged from 100 to 110 mph. At 11:07 AM, INDOT reported an overturned semi on southbound I-65 just north of mile marker 253 at Merrillville. A gust of 99 mph was measured at the top of the FAA tower at Gary Airport, a private station in Munster recorded 85 mph, and Crown Point recorded 70 mph, with numerous trees and power lines down throughout that town. Hail of 1.00 inch fell just south of Crown Point earlier that morning. The storm caused one death, long power outages and hundreds of reports of downed trees and lines, along with several embedded tornadoes.",
+   "src": "https://www.weather.gov/lot/2026_08_11_Derecho",
+   "src_name": "National Weather Service Chicago, August 11, 2026 Derecho"
+  },
+  {
+   "h": "Help for Merrillville homeowners after the 2026 storms",
+   "p": "The Town of Merrillville keeps a storm recovery page that lists help for residents after the August 11, 2026 disaster. Homeowners whose primary residence was affected may qualify for an individual grant from the Indiana State Disaster Relief Fund, which covers only uninsured damage at the primary residence, including certain home repairs; the application deadline listed is November 24, 2026. SBA low-interest disaster loans are open to homeowners, with a physical damage deadline of October 25, 2026. The town notes that the deadline to apply for FEMA assistance for the August 11 storm has passed, and that FEMA mitigation funds only cover parts of the home that were present and working before the damage. The Red Cross offers financial help that does not need to be repaid for homes that were severely damaged. The town also passes on a FEMA warning to verify anyone who makes contact, even someone who seems to be from an official agency, before giving money or personal information.",
+   "src": "https://www.merrillville.in.gov/tornado",
+   "src_name": "Town of Merrillville, Storm Recovery"
+  },
+  {
+   "h": "The August 2007 downburst east of Merrillville",
+   "p": "Severe wind is not new to this part of Lake and Porter counties. On the evening of August 15, 2007, an intense supercell moved southeast across the two counties. The National Weather Service office in Chicago found no tornado; the damage came from a powerful downdraft behind the storm's circulation. Winds were likely 50 to 70 mph across a wide swath, with peak winds of about 100 to 120 mph where damage was worst. The path started near Gary and East Chicago and ran through areas south of Hobart and east of Merrillville, then through Deep River, Lake Eliza and just north of Boone Grove, with the strongest damage near Kouts. The damage band was 3 to 5 miles wide. Farm buildings had roof and door damage or collapsed outright, and some homes lost shingles, gutters and antennas, though the weather service found no major structural damage to houses. Storms like this show why roofs here should be checked after any strong summer storm, not just tornadoes.",
+   "src": "https://www.weather.gov/lot/2007aug15",
+   "src_name": "National Weather Service Chicago, Intense Wind Storm Rakes Northwest Indiana"
+  }
+ ]
+}

@@ -197,3 +197,5 @@ b.querySelector('[data-aip]').addEventListener('click',function(e){e.preventDefa
 b.querySelector('button').addEventListener('click',function(){cl('event','ai_prompt_closed');if(RT.ev)RT.ev('aip:closed');b.remove()})}
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',run);else run();
 })();
+// Commercial roof + solar CTA chip (12-20): preselects Roof check before solar + Commercial + solar opt-in on the page's form.
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-pre=comsolar]');if(!a)return;var f=document.querySelector('#quote form[data-form]')||document.querySelector('form[data-form]');if(!f)return;function pick(n,v){var r=f.querySelector('input[name='+n+'][value='+v+']');if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}))}}pick('need','solar');pick('prop','commercial');if(f.elements.sol)f.elements.sol.checked=true;if(window.RT&&RT.ev)RT.ev('cta:comsolar '+location.pathname.slice(0,60))});

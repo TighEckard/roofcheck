@@ -1,0 +1,35 @@
+{
+ "key": "Sammamish|WA",
+ "office": "City of Sammamish Permit Center, 425-295-0531",
+ "src": "https://www.sammamish.us/media/0kna1evp/reroof-permit.pdf",
+ "src_name": "City of Sammamish, Re-Roof Permit form",
+ "facts": [
+  "A re-roof permit is required when the roof sheathing or all of the existing roofing material is being replaced or altered.",
+  "Replacing roofing material like for like is exempt, and adding roofing material is exempt as long as the roof ends up with no more than two layers.",
+  "Two inspections are required: a nailing inspection of the plywood or OSB sheathing, and a final inspection.",
+  "Plywood must be at least 1/2 inch thick; 7/16 inch OSB is allowed if the joints fall over skip sheathing and framing.",
+  "The form covers wood shake, wood shingle, asphalt shingle and factory-coated metal panels; for other materials call the permit center at 425-295-0531.",
+  "The application asks for the general contractor's state license number and its expiration date."
+ ],
+ "faq": "Yes, Sammamish requires a re-roof permit when the roof sheathing or all of the existing roofing is replaced or altered; like-for-like material replacement, and overlays that stay at two layers or fewer, are exempt.",
+ "notes": [
+  {
+   "h": "How the Sammamish re-roof permit works",
+   "p": "The City of Sammamish uses a one-page re-roof permit form. A permit is needed when the roof sheathing or all of the existing roofing material is being replaced or altered. Replacing roofing material like for like is exempt, and so is adding a new layer, as long as the roof ends up with no more than two layers in total. When a permit is pulled, the city does two inspections: a nailing inspection of the plywood or OSB deck, and a final inspection. The form asks for the rafter spacing, either 16 or 24 inches on center, and the plywood thickness, which must be at least 1/2 inch. OSB at 7/16 inch is allowed if its joints fall over skip sheathing and framing. Nailing must follow the 2015 IBC table the form cites. The form lists wood shake, wood shingle, asphalt shingle and factory-coated metal panels; for any other roofing, call the permit center at 425-295-0531.",
+   "src": "https://www.sammamish.us/media/0kna1evp/reroof-permit.pdf",
+   "src_name": "City of Sammamish, Re-Roof Permit form"
+  },
+  {
+   "h": "The November 2024 bomb cyclone on the Eastside",
+   "p": "On November 19, 2024, a powerful storm known as a bomb cyclone tore into western Washington. A storm counts as a bomb cyclone when its central pressure drops about 24 millibars in 24 hours. KOMO News reports that this one plunged 64 millibars in 24 hours, almost three times that mark. Gusts topped 70 mph in some pockets, including 74 mph in Enumclaw, and the winds brought down trees across the Eastside. KOMO called it one of western Washington's most destructive windstorms in six decades, though the 2006 Hanukkah Eve storm and the 1962 Columbus Day storm had stronger peak gusts at some places. Where tall trees stand near houses, the bigger roof risk in a windstorm is often a falling trunk or limb, not only lifted shingles. After a big blow, look for punctures, cracked decking and debris in valleys and gutters.",
+   "src": "https://komonews.com/weather/weather-wise/two-years-ago-bomb-cyclone-tears-through-western-washington-november-19-2024-severe-weather-storm-damaging-winds-downed-trees-eastside",
+   "src_name": "KOMO News, Two years ago today: western Washington's bomb cyclone"
+  },
+  {
+   "h": "A tree on a Klahanie home in December 2024",
+   "p": "Less than a month after the bomb cyclone, Sammamish took another hit. On Wednesday, December 18, 2024, heavy winds left more than 67,000 customers without power in Sammamish and the surrounding areas, according to a KOMO News report. In the Klahanie neighborhood, a massive tree fell, took out power lines and landed partly on a home off SE 30th Street, and a road was closed while crews cleared it. Neighbors said their power went out around 4:30 a.m. after a loud crash. Crews also cleared downed power lines on the other side of Beaver Lake. One neighbor said the earlier bomb cyclone had left them without power for six days. Back to back storms like these are a good reason to have the roof checked even when nothing seems to have hit it, because repeated wind and falling branches can loosen shingles and flashing that later let water in.",
+   "src": "https://kmph.com/news/nation-world/wind-storm-sammamish-western-washington-puget-sound-energy-pse-100-customers-heavy-wind-beaver-lake-drone-power-outages",
+   "src_name": "KOMO News (republished by KMPH), Heavy winds leave over 67K without power in Sammamish, surrounding areas"
+  }
+ ]
+}
