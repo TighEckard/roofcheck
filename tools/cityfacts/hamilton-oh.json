@@ -1,0 +1,31 @@
+{
+ "key": "Hamilton|OH",
+ "office": "City of Hamilton Building Department",
+ "src": "https://www.hamilton-oh.gov/building",
+ "src_name": "City of Hamilton, Building Department",
+ "facts": [
+  "A reroofing permit is generally issued over the counter, without plan review, when no framing is added, altered, replaced, or repaired.",
+  "If the roof job involves framing work, the permit goes through plan review, which takes about 10 working days.",
+  "Work may not start until the permit is issued and fees are paid; emergency work requires an application by the next business day.",
+  "Fees depend on factors such as square footage and estimated construction cost; the department gives quotes on request.",
+  "Inspections must be requested at least one business day ahead and are usually done Monday through Friday, 9 a.m. to 3 p.m.",
+  "A permit expires if work has not started within 12 months of approval; one 12-month extension can be requested in writing.",
+  "Applications can be filed through the city's online permit portal or in person at 345 High Street, 8 a.m. to 4 p.m. on weekdays.",
+  "The department only covers properties inside Hamilton city limits."
+ ],
+ "faq": "Yes: Hamilton requires a building permit for reroofing, and it is usually issued over the counter without plan review unless framing work is involved.",
+ "notes": [
+  {
+   "h": "The 1913 flood and Hamilton's levees",
+   "p": "The Great Miami River flood of March 25 and 26, 1913, is the disaster that shaped modern Hamilton. About 9 inches of rain fell on the city, and the river rose roughly 30 feet in 48 hours, cresting at 34.6 feet around 1 a.m. on March 26. That was more than 13 feet above the floods of 1898 and 1907. The river carried about 350,000 cubic feet per second through a channel built for 100,000, and more than three quarters of the city went under water. More than 100 people died, over 300 buildings were wiped out, about 2,000 more had to be torn down, and over 10,000 residents lost their homes. Afterward the Miami Conservancy District built five dry dams upstream, and Hamilton's channel was widened and straightened, with levees and flood gates added. The system is designed for a flood 40% larger than 1913.",
+   "src": "https://mrcc.purdue.edu/1913Flood/communities/hamilton",
+   "src_name": "Midwestern Regional Climate Center and Silver Jackets, 1913 Flood: Hamilton"
+  },
+  {
+   "h": "Historic district roof reviews (ADRB)",
+   "p": "Hamilton has three historic districts on the National Register: Dayton-Campbell, German Village, and Rossville-Main Street. Exterior work on buildings in a historic area, or on buildings listed individually by ordinance, needs a Certificate of Appropriateness from the city. Properties in the Ohio Historic Inventory and the Central Area Building Inventory, which covers the High Street corridor and downtown, also fall under review. The good news for most roof jobs is that minor, like-for-like changes, such as a new roof in a similar color, can get an administrative certificate from staff at no cost, usually in about two business days. Bigger exterior changes go to a hearing before the Architectural Design Review Board, which meets at 4:00 p.m. on the first and third Tuesdays of each month in City Council Chambers at 345 High Street. The board's guidelines single out box gutter removal as something that needs documented evidence and reasoning, which matters for many older homes that still have built-in gutters.",
+   "src": "https://hamilton-oh.gov/adrb",
+   "src_name": "City of Hamilton, Architectural Design Review Board"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "key": "Wauwatosa|WI",
+ "office": "City of Wauwatosa Building & Safety Division",
+ "src": "https://wauwatosa.net/government/departments/building-safety/permits/building-permits/re-roofing",
+ "src_name": "City of Wauwatosa, Re-Roofing, Re-Siding, & Window Replacement",
+ "facts": [
+  "Re-roofing with the same style of material, such as asphalt shingles over asphalt shingles, is treated as maintenance and needs no permit.",
+  "A permit is required when the roofing style changes, such as installing metal over asphalt shingles.",
+  "The permit fee is $50.",
+  "Applications are made online through the city's self-service portal, with a PDF of construction plans and a recent land survey.",
+  "Re-roofing does not go to the design review board, but exterior alterations to homes are reviewed by the Building & Safety Manager.",
+  "The Building & Safety Division can be reached at (414) 479-8907."
+ ],
+ "faq": "Usually not: Wauwatosa treats a same-material reroof as maintenance, but a permit ($50) is required if you change roofing style, such as metal over asphalt shingles.",
+ "notes": [
+  {
+   "h": "Historic districts and the Preservation Commission",
+   "p": "Wauwatosa has 22 locally designated historic resources: 19 individual properties and three districts. The districts are the Church Street Historic District, with 16 properties, designated in 2001; the Wauwatosa Avenue Historic District, with 35 properties, designated in 2010; and the Rockway/Brookside Places Historic District, with 23 properties, designated in 2012. For these properties the Historic Preservation Commission reviews additions and exterior changes, but only those that require a building permit. That matters for roofs, because the city treats a same-material reroof as maintenance with no permit, while switching materials, such as metal over asphalt, does need one and would bring the job before the commission. Approved work receives a Certificate of Appropriateness. The commission generally meets on the first Wednesday of the month at City Hall, 7725 West North Avenue, and a complete permit application must arrive at least two weeks ahead. Reviews follow the city's Historical Guidelines Manual and the federal Secretary of the Interior's standards, and the owner or a representative must attend.",
+   "src": "https://wauwatosa.gov/wauwatosa-faqs/designated-properties/",
+   "src_name": "City of Wauwatosa, Designated Properties"
+  },
+  {
+   "h": "August 2025: Wisconsin's record rainfall",
+   "p": "The storms of August 9 and 10, 2025, set a new Wisconsin record for rain in a single day, and Wauwatosa was among the places that flooded. A rain gauge on the roof of James Madison High School on Milwaukee's northwest side caught 14.55 inches in under 24 hours between the evening of August 9 and the next morning. The State Climate Extremes Committee confirmed the reading after a site visit, and NOAA reports it broke the old state mark of 11.72 inches, set near Mellen in Ashland County on June 24, 1946. The rain caused severe and widespread urban flash flooding, river flooding, numerous water rescues, and damage to roads, homes, and businesses. A NOAA photo from August 10 shows a swollen river in Wauwatosa reaching the bottom of a bridge. Rain that heavy overwhelms gutters and downspouts quickly, so keeping drainage clear and making sure water is carried well away from foundations is worth the effort here.",
+   "src": "https://www.ncei.noaa.gov/news/new-24-hour-precipitation-record-confirmed-wisconsin",
+   "src_name": "NOAA National Centers for Environmental Information, New 24-hour precipitation record confirmed for Wisconsin"
+  }
+ ]
+}

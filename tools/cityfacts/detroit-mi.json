@@ -1,0 +1,27 @@
+{
+ "key": "Detroit|MI",
+ "office": "City of Detroit Buildings, Safety Engineering and Environmental Department (BSEED)",
+ "src": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-12/Do%20I%20NEED%20A%20PERMIT.pdf",
+ "src_name": "City of Detroit BSEED, Do I Need a Permit?",
+ "facts": [
+  "A permit is needed for a roof replacement or for removing a substantial amount of shingles, whether the work is done by the owner or by a contractor.",
+  "Replacing a few shingles, the kind of roof work that takes only minutes, does not need a permit.",
+  "If the property is in a local historic district, a permit is required for all exterior work, and Historic District Commission staff should be contacted.",
+  "Permit questions go to BSEED at 313-224-2733."
+ ],
+ "faq": "Yes: Detroit requires a permit for a roof replacement or removal of a substantial amount of shingles, though replacing a few shingles does not need one.",
+ "notes": [
+  {
+   "h": "Renew Detroit: city-funded roof replacements",
+   "p": "Detroit has put public money directly into roofs. The Renew Detroit home repair program, announced in September 2021, was funded with $30 million of the city's American Rescue Plan Act money plus $15 million from the State of Michigan added in July 2022 through the state housing authority, for $45 million in all. It was aimed at longtime homeowners who are low-income seniors or residents with disabilities, and was sized for up to 2,000 homes. Phase 1 focused on full roof replacements, with the city reporting its 500th new roof and a goal of 1,400 installations by the end of 2024; Phase 2 added window replacement for 2024 to 2026. The program is now closed to new applications, but the city points homeowners to its 0% Home Repair Loan Program, which lends $5,000 to $25,000 at no interest, repaid over 10 years. Owners planning a roof should check what city loan or grant options are open before signing a contract.",
+   "src": "https://detroitmi.gov/node/77941",
+   "src_name": "City of Detroit, Renew Detroit reaches 500th new roof installation"
+  },
+  {
+   "h": "August 2014 flooding: water from above and below",
+   "p": "On Monday, August 11, 2014, a slow low-pressure system moving through a very moist atmosphere dropped 4 to 6 inches of rain over about four hours across Wayne, southern Oakland and Macomb counties, according to the National Weather Service office that serves Detroit. The result was significant flooding and major road closures across metro Detroit, with Flint and the Saginaw Valley also hit. Rain falling that fast overwhelms more than sewers: gutters and downspouts overflow, water backs up behind ice-and-water barriers, and any weak flashing around chimneys and dormers gets tested at once. Older homes with original chimneys and built-in gutters deserve a particularly close look. When replacing a roof here, it pays to size gutters and downspouts generously, make sure they discharge well away from the foundation, and have flashing at walls, chimneys and valleys rebuilt rather than reused.",
+   "src": "https://www.weather.gov/dtx/081114_flooding",
+   "src_name": "National Weather Service Detroit/Pontiac, August 11 Flooding"
+  }
+ ]
+}

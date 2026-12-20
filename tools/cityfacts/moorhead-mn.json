@@ -1,0 +1,28 @@
+{
+ "key": "Moorhead|MN",
+ "office": "City of Moorhead Building Codes",
+ "src": "https://www.moorheadmn.gov/property-services/building-and-home-improvement/building-permits/when-do-i-need-a-building-permit/",
+ "src_name": "City of Moorhead, When Do I Need a Building Permit?",
+ "facts": [
+  "The city lists roofing and re-shingling among the types of work that need a building permit.",
+  "On-site building inspections are carried out to confirm the work meets the applicable codes; staff explain which inspections apply when the permit is issued.",
+  "Owner-occupants may take out a permit for their own home without hiring a contractor.",
+  "Minnesota requires residential building contractors to be licensed and to show the license number on bids and advertising, and the city advises verifying a contractor's state license before work starts.",
+  "Building Codes can be reached at 218.299.5424; City Hall is at 475 Red River Ave."
+ ],
+ "faq": "Yes: the City of Moorhead lists roofing and re-shingling as work that requires a building permit.",
+ "notes": [
+  {
+   "h": "Labor Day 2019 windstorm in Fargo-Moorhead",
+   "p": "Early on the evening of September 2, 2019, a burst of thunderstorm winds swept through the Fargo-Moorhead metro in about half an hour. The National Weather Service in Grand Forks recorded a 75 mph gust in Moorhead near Interstate 94 and 34th Street around 6:19 p.m., and the sensor broke before the storm was over. A road weather station 2 miles southeast of neighboring Dilworth measured 87 mph a minute later, and winds were estimated near 90 mph just east of West Fargo. Across the river, the gust at Hector Airport reached 71 mph, steel roof panels were torn off a shop building, and the roof came off a steel-clad building on Main Street in Fargo. Snapped trees and downed power lines were reported in Dilworth, West Fargo and north Fargo. Straight-line winds at this level can lift shingles and metal panels without any tornado, so loose edges, flashing and overhanging limbs deserve attention in Moorhead.",
+   "src": "https://www.weather.gov/fgf/2019_09_02_WindAndHailEvent",
+   "src_name": "National Weather Service Grand Forks, September 2, 2019 Wind and Hail Event"
+  },
+  {
+   "h": "Moorhead's zero-interest home rehabilitation loans",
+   "p": "The City of Moorhead runs a single-family home rehabilitation loan program paid for with federal Community Development Block Grant money. It offers loans of up to $20,000, when the owner has enough equity, at 0% interest. Nothing is due monthly; the loan is repaid when the home is sold or transferred or when the owner stops living there. To qualify, the house must be inside city limits, at least 15 years old, on a permanent foundation, and an owner-occupied single-family home or duplex. Household income limits apply, for example $64,750 for one person and $92,500 for a family of four. The city lists electrical, plumbing, heating, energy and structural repairs as eligible; roofs are not named on the page, so owners with a failing roof should ask about it through the program guidelines and the preliminary application. The program is administered by the city's Community Development Program Administrator through the Governmental Affairs Office.",
+   "src": "https://www.moorheadmn.gov/property-services/building-and-home-improvement/community-home-improvement-loans/",
+   "src_name": "City of Moorhead, Community Home Improvement Loans"
+  }
+ ]
+}

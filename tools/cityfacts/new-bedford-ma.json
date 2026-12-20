@@ -1,0 +1,30 @@
+{
+ "key": "New Bedford|MA",
+ "office": "City of New Bedford Department of Inspectional Services, Building Department",
+ "src": "https://www.newbedford-ma.gov/inspectional-services/?p=37",
+ "src_name": "City of New Bedford, Building Permit Information",
+ "facts": [
+  "Under the Massachusetts State Building Code, a permit is required to construct, alter, repair, or demolish a structure; only ordinary repairs as defined in the code are exempt.",
+  "The permit must be obtained before work starts and posted at the job site.",
+  "Permits are issued to construction supervisors licensed by the Commonwealth, and contractors working on owner-occupied homes of four units or fewer must be registered under the Home Improvement Contractor law.",
+  "Homeowners may pull permits for one- or two-unit homes they live in or plan to live in, but the city warns they may then be liable for contractors and lose Home Improvement Contractor law protection.",
+  "Properties in historic or neighborhood conservation districts, landmarks, or properties with preservation restrictions need a certificate from the Historical Commission before a building permit is issued.",
+  "The city must act on an application within 30 days, and minor projects are often issued when the application is accepted.",
+  "The Inspector of Buildings can be reached at (508) 979-1540."
+ ],
+ "faq": "Yes: New Bedford follows the Massachusetts State Building Code, which requires a permit to alter or repair a structure, so a roof replacement needs a building permit before work starts.",
+ "notes": [
+  {
+   "h": "The 1938 hurricane and New Bedford's waterfront",
+   "p": "The Great New England Hurricane struck on September 21, 1938, as a Category 3 storm, racing north at about 50 mph after crossing Long Island and coming ashore in Connecticut. According to the National Weather Service office in Norton, sections of New Bedford were left under as much as 8 feet of water, and the tide rose very quickly, within about an hour and a half of its peak. Along the coast from New London east to Cape Cod, the storm tide reached 18 to 25 feet. Winds were extreme across southern New England: Providence recorded a 125 mph gust, and the Blue Hill Observatory near Boston measured a gust of 186 mph. The storm killed 564 people and injured at least 1,700. For New Bedford homeowners, it is a reminder that the city sits directly in the path that big New England hurricanes tend to take, and that roofs on older coastal houses need secure fastening and sound flashing to ride out wind-driven rain.",
+   "src": "https://www.weather.gov/box/1938hurricane",
+   "src_name": "National Weather Service Boston/Norton, The Great New England Hurricane of 1938"
+  },
+  {
+   "h": "Hurricane Bob, August 1991, on Buzzards Bay",
+   "p": "Hurricane Bob in August 1991 hit New Bedford's home waters hard. The eye came ashore near Newport, Rhode Island, shortly before 2 p.m. and the storm's worst effects fell to the east, across Buzzards Bay and Cape Cod. The National Weather Service reports storm surge of 10 to 15 feet in Buzzards Bay, with the highest water, 12 to 15 feet, at the head of the bay around Onset, Bourne, and Wareham. Just up the shore in Mattapoisett, 29 of 37 homes on Cove Road were destroyed, and at Angelica Point 32 of 35 shoreline homes were lost. Peak gusts reached 125 mph on outer Cape Cod, and an unofficial 125 mph gust was reported on Cuttyhunk Island at the mouth of the bay. Rain was light on the Massachusetts side, under an inch on the Cape, which means the damage was driven mostly by wind and water. Wind-rated shingles and well-sealed edges matter in this part of the state.",
+   "src": "https://www.weather.gov/box/hurricane_bob",
+   "src_name": "National Weather Service Boston/Norton, Hurricane Bob"
+  }
+ ]
+}

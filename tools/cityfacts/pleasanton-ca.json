@@ -1,0 +1,26 @@
+{
+ "key": "Pleasanton|CA",
+ "office": "City of Pleasanton Community and Economic Development Department, Building and Safety Division",
+ "src": "https://www.cityofpleasantonca.gov/assets/our-government/community-development/permits-forms-fees/Construction%20Permit%20Requirements%20and%20Exemptions%2001.26.pdf",
+ "src_name": "City of Pleasanton, Construction Permit Requirements and Exemptions",
+ "facts": [
+  "Roof repairs are exempt from a permit only when they cover no more than the lesser of 25 percent of the roof area or 500 square feet.",
+  "Emergency repairs may begin right away, but the permit application must be submitted to the building official within the next business day.",
+  "Permits are handled by the Building and Safety Division of the Community and Economic Development Department."
+ ],
+ "faq": "Usually yes: in Pleasanton only roof repairs of no more than 25 percent of the roof area or 500 square feet, whichever is less, are exempt from a permit.",
+ "notes": [
+  {
+   "h": "Cool roof rules for Pleasanton re-roofs",
+   "p": "Pleasanton is in California climate zone 12, and the city's handout on the 2022 California Energy Code explains when a re-roof must use a cool roofing product. For low-rise homes, the rule applies when more than half of the roof surface is replaced. On steep-slope residential roofs, steeper than 2 in 12, the new product needs an aged solar reflectance of at least 0.20 and thermal emittance of 0.75, or a solar reflectance index of 16. Products must be tested, labeled and listed by the Cool Roof Rating Council. Homes can skip the requirement through several exceptions, such as a heavy roof of 25 pounds per square foot or more, at least R-38 ceiling insulation, a radiant barrier, no ducts in the attic, or sealed and insulated attic ducts. Roof area covered by integrated solar panels is exempt. The permit application must include form CF1R-ALT-05-E, and form CF2R-ALT-05-E is completed at final inspection, so ask for both when comparing bids.",
+   "src": "https://cityofpleasantonca.gov/assets/our-government/community-development/permits-forms-fees/cool-roofing-requirements-2022.pdf",
+   "src_name": "City of Pleasanton, Cool Roofing Requirements (2022 California Energy Code)"
+  },
+  {
+   "h": "Historic homes in downtown Pleasanton",
+   "p": "Downtown Pleasanton has historic buildings put up over roughly 160 years, and the city treats changes to them carefully. Under its preservation guide, a house in a residential zone of the Downtown Specific Plan area that was built before 1942 counts as a historic resource if the downtown historic context statement finds it eligible for the California Register; 91 structures have been identified so far. Exterior changes to these homes, including roof form, eaves, material, color and pitch, go through Administrative Design Review. Neighbors and two local heritage and downtown groups get seven days to comment, and approval carries a 15-day appeal period, with hearings possible before the Zoning Administrator, Planning Commission and City Council. Changing a roof or roofline on the front ten feet of the structure can count as demolition, which is generally prohibited. Owners of older downtown homes should check with the Planning Division before choosing a new roofing material or color, even for a like-for-like replacement.",
+   "src": "https://webdev.cityofpleasantonca.gov/assets/our-government/community-development/permits-forms-fees/historic-preservation.pdf",
+   "src_name": "City of Pleasanton, Historic Preservation guide"
+  }
+ ]
+}

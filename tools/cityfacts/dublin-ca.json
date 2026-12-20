@@ -1,0 +1,29 @@
+{
+ "key": "Dublin|CA",
+ "office": "City of Dublin Building & Safety Division",
+ "src": "https://dublin.ca.gov/2550/Residential-Projects",
+ "src_name": "City of Dublin, Residential Projects",
+ "facts": [
+  "A residential roof replacement must include the state energy compliance form CF1R-Alt-05-E with the application forms.",
+  "Applications are submitted through the city's online Client Self-Service (CSS) portal.",
+  "Inspections are scheduled through the project in the CSS portal; online scheduling closes at 5:00 a.m. on the day of the inspection.",
+  "The inspection record card, the permit, and all required energy forms must be on hand for the inspector.",
+  "Inspectors email a 2-hour arrival window each weekday morning; without an email, the window starts at the booked slot (8 a.m. or 11 a.m.).",
+  "The Building & Safety Division is at Dublin City Hall, 100 Civic Plaza, and can be reached at 925-833-6620."
+ ],
+ "faq": "Yes: Dublin handles residential reroofs as permitted work, and the application must include the CF1R-Alt-05-E energy compliance form.",
+ "notes": [
+  {
+   "h": "Dublin's home repair grants",
+   "p": "The City of Dublin's Housing Division offers grants of up to $5,000 to help lower-income owners keep their homes in good shape. The rehabilitation grant can pay for safety, energy efficiency, accessibility, electrical, plumbing, and roofing work as approved by the Community Development Director, while a separate beautification grant covers exterior items such as paint or clearing overgrown plants. To qualify, the owner must live in the home as a primary residence, household income must be at or below 80% of the area median for the past two years, and household assets other than the home cannot exceed $150,000. Applicants must either already have an approved Alameda County home repair grant or loan and need more money, or have been turned down by the county programs. The same type of city grant cannot be received twice within two years. Three licensed contractor bids are part of the application, and the city pays the contractor directly once the work is finished. Health and safety repairs get priority when funds run short.",
+   "src": "https://dublin.ca.gov/2254/Home-Rehabilitation-Program",
+   "src_name": "City of Dublin, Home Rehabilitation Program"
+  },
+  {
+   "h": "New state fire hazard maps",
+   "p": "Wildfire hazard mapping is changing for Dublin homeowners. On February 24, 2025, the California State Fire Marshal released new Fire Hazard Severity Zone maps for Local Responsibility Areas, meaning the places where cities rather than the state handle fire protection. Under state law, the Fire Marshal recommends the zones and each city then designates and adopts them by local ordinance, so the final say on where the lines fall in Dublin rests with the city. Separate mapping of State Responsibility Areas is required under sections 4201 through 4204 of the Public Resources Code. The city posts a link to an online map viewer where residents can look up their own address, along with a question-and-answer sheet from the state Insurance Commissioner, a fact sheet on the legislation, and a short video. Because the state pairs the maps with insurance guidance, owners planning a roof replacement should look up their address and ask the Building & Safety Division whether a zone applies before choosing materials.",
+   "src": "https://www.dublin.ca.gov/2823/Fire-Hazard-Severity-Zone-Maps",
+   "src_name": "City of Dublin, Fire Hazard Severity Zone Maps"
+  }
+ ]
+}
