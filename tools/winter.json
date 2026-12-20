@@ -5,7 +5,7 @@
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-21T00:00:00-08:00",
   "end": "2026-12-22T09:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 9 AM PST TUESDAY",
   "counties": [
    "Northern Ventura County Mountains",
    "Interstate 5 Corridor"
@@ -238,7 +238,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1"
   ]
  },
  {
@@ -246,10 +247,14 @@
   "event": "High Wind Warning",
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-21T00:00:00-08:00",
-  "end": "2026-12-22T09:00:00-08:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
+  "end": "2026-12-22T12:00:00-08:00",
+  "headline": "HIGH WIND WARNING NOW IN EFFECT FROM 3 PM MONDAY TO NOON PST TUESDAY",
   "counties": [
-   "Western Antelope Valley Foothills"
+   "Western Antelope Valley Foothills",
+   "Santa Barbara County Interior Mountains",
+   "Southern Ventura County Mountains",
+   "Western San Gabriel Mountains and Highway 14 Corridor",
+   "Eastern San Gabriel Mountains"
   ],
   "cities": [
    [
@@ -282,6 +287,10 @@
    ],
    [
     "Burbank",
+    "CA"
+   ],
+   [
+    "Camarillo",
     "CA"
    ],
    [
@@ -365,6 +374,10 @@
     "CA"
    ],
    [
+    "Lompoc",
+    "CA"
+   ],
+   [
     "Long Beach",
     "CA"
    ],
@@ -386,6 +399,10 @@
    ],
    [
     "Norwalk",
+    "CA"
+   ],
+   [
+    "Oxnard",
     "CA"
    ],
    [
@@ -429,11 +446,23 @@
     "CA"
    ],
    [
+    "Santa Barbara",
+    "CA"
+   ],
+   [
     "Santa Clarita",
     "CA"
    ],
    [
+    "Santa Maria",
+    "CA"
+   ],
+   [
     "Santa Monica",
+    "CA"
+   ],
+   [
+    "Simi Valley",
     "CA"
    ],
    [
@@ -445,7 +474,15 @@
     "CA"
    ],
    [
+    "Thousand Oaks",
+    "CA"
+   ],
+   [
     "Torrance",
+    "CA"
+   ],
+   [
+    "Ventura",
     "CA"
    ],
    [
@@ -458,7 +495,9 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.001.2"
   ]
  },
  {
@@ -629,7 +668,7 @@
   "office": "Seattle, WA",
   "start": "2026-12-20T06:07:00-08:00",
   "end": "2026-12-21T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING NOW IN EFFECT UNTIL 4 AM PST MONDAY FOR ELEVATIONS ABOVE 2,500 FEET.",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST MONDAY FOR ELEVATIONS ABOVE 2,500 FEET.",
   "counties": [
    "Foothills and Valleys of Pierce and Southern King Counties",
    "Foothills and Valleys of Thurston and Lewis Counties",
@@ -723,7 +762,9 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a98e0bea291f08cd215024fae8ed3c2d515f1f0a.003.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a98e0bea291f08cd215024fae8ed3c2d515f1f0a.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22d0002e540a293d4800ca01df3c1f09736d7deb.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22d0002e540a293d4800ca01df3c1f09736d7deb.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22d0002e540a293d4800ca01df3c1f09736d7deb.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7ebc1eee9a0a59f383c6a664754779c59f78b5e.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7ebc1eee9a0a59f383c6a664754779c59f78b5e.002.1"
   ]
  },
  {
@@ -732,7 +773,7 @@
   "office": "Portland, OR",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-22T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST TUESDAY",
   "counties": [
    "North Oregon Cascades",
    "Cascades of Marion and Linn Counties",
@@ -742,7 +783,9 @@
    "Clackamas County Cascade Foothills",
    "Cascade Foothills of Marion and Linn Counties",
    "Lane County Cascade Foothills",
-   "South Washington Cascade Foothills"
+   "South Washington Cascade Foothills",
+   "South Washington Cascades",
+   "Willapa Hills"
   ],
   "cities": [
    [
@@ -803,7 +846,11 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.007.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.005.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.006.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.002.1"
   ]
  },
  {
@@ -907,7 +954,9 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.005.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.004.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.005.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.006.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.002.1"
   ]
  },
  {
