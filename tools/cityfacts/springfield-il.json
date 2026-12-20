@@ -1,0 +1,33 @@
+{
+ "key": "Springfield|IL",
+ "office": "City of Springfield Office of Public Works, Department of Building & Zoning, 300 S. 7th Street, Room 304, Springfield, IL 62701, 217-789-2171",
+ "src": "https://webserver.springfield.il.us/Departments/PublicWorks/Forms/NoticeRegardingRoofingWork.pdf",
+ "src_name": "City of Springfield Department of Building & Zoning, Notice Regarding Roofing Work",
+ "facts": [
+  "Building owners may obtain a roofing permit and do the roofing work on their own building themselves.",
+  "The Illinois Department of Financial and Professional Regulation requires every roofing contractor to hold a State of Illinois roofing license.",
+  "An owner who pulls the permit for their own roof may not hand the work off to an unlicensed roofing contractor or individual.",
+  "Call the Department of Building & Zoning at 217-789-2171 the day before roofing work begins so an inspection can be scheduled."
+ ],
+ "faq": "Yes, roofing work in Springfield goes through a roofing permit from the city's Department of Building & Zoning, which asks to be called the day before work starts so it can schedule an inspection.",
+ "notes": [
+  {
+   "h": "The two Springfield tornadoes of March 12, 2006",
+   "p": "On the evening of March 12, 2006, Springfield was struck by two tornadoes within about ten minutes. According to the National Weather Service office in Lincoln, the first one had already been on the ground for roughly 60 miles when it crossed Interstate 72 near mile marker 92 at about 8:20 PM. It raced east-northeast at around 50 mph, grew from about 300 yards wide to just over half a mile at its widest, and covered nearly 5.5 miles inside the city in about six minutes, between 8:20 and 8:26 PM. Most of its damage in town was rated F2, with winds estimated near 120 mph. As it weakened around 8:25 PM, a second tornado formed and tracked nearly 4 miles in about five minutes, also with winds near 120 mph. Wind of that strength can strip shingles, tear off decking and drop trees onto roofs. After a severe storm, inspect the roof from the ground and document any damage before you call your insurer.",
+   "src": "https://www.weather.gov/ilx/12mar06-tor2",
+   "src_name": "National Weather Service Lincoln, IL, Springfield tornadoes of March 12, 2006"
+  },
+  {
+   "h": "Permits, licensing and inspections for Springfield roofs",
+   "p": "Springfield handles roofing through the Department of Building & Zoning, part of the city's Office of Public Works at 300 S. 7th Street. The department's roofing notice makes two points that matter to homeowners. First, if you own the building, you can get a roofing permit and do the roofing yourself. Second, if you are not doing the work yourself, it has to be done by a contractor licensed by the State of Illinois. The Illinois Department of Financial and Professional Regulation licenses roofers statewide, and the city notice says an owner who takes out a permit cannot quietly pass the job to an unlicensed contractor or helper. The department also wants a phone call at 217-789-2171 the day before roofing work begins so it can set up an inspection, and it asks to be told about roofs that owners do themselves. Before you sign a contract, ask the contractor for their state roofing license number and check it with the state.",
+   "src": "https://webserver.springfield.il.us/Departments/PublicWorks/Forms/NoticeRegardingRoofingWork.pdf",
+   "src_name": "City of Springfield Department of Building & Zoning, Notice Regarding Roofing Work"
+  },
+  {
+   "h": "Matching grants for roof repairs in Springfield",
+   "p": "The City of Springfield's Office of Planning and Economic Development runs a Citywide Exterior Rehabilitation Program that lists roofs among its eligible repairs, along with siding, painting, masonry, porches and accessibility ramps. It works as a 50/50 match: the homeowner places half of the project cost in escrow, and the city pays the other half once the work passes a final inspection, with a grant cap of $15,000. The program is limited to owner-occupied single-family homes inside city limits, so rentals do not qualify, and homes in the Enos Park, Far East and SHA tax increment districts or a Cannabis Grant district are excluded. Applicants need current property taxes, no city liens and active homeowner's insurance, must meet HUD income limits tied to 80 percent of median family income, and repairs insurance would cover are not eligible. Apply and sign the agreement before any work starts, and collect three bids from different contractors. Funding is first come, first served while money lasts.",
+   "src": "https://webserver.springfield.il.us/Departments/OPED/Documents/Citywide%20Exterior%20Rehabilitation%20Program%20Info%20Sheet.pdf",
+   "src_name": "City of Springfield Office of Planning and Economic Development, Citywide Exterior Rehabilitation Program info sheet"
+  }
+ ]
+}

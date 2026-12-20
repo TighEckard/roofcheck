@@ -1,0 +1,27 @@
+{
+ "key": "Portage|MI",
+ "office": "City of Portage Community Development Department, 7900 South Westnedge Avenue, Portage, MI 49002, 269-329-4400",
+ "src": "https://portagemi.gov/m/faq?cat=21",
+ "src_name": "City of Portage, Building, Construction & Permits FAQs",
+ "facts": [
+  "No permit is required to remove and replace shingles only.",
+  "A building permit is required if more than four 4x8 sheets of roof decking are replaced, or if any structural component is replaced.",
+  "Homeowners doing work on their own residence may obtain permits, as may state-licensed contractors.",
+  "The city enforces Michigan's statewide codes, including the 2015 Michigan Residential Code."
+ ],
+ "faq": "No, the City of Portage does not require a permit to tear off and replace shingles only, but a permit is needed if more than four 4x8 sheets of decking or any structural part is replaced.",
+ "notes": [
+  {
+   "h": "The May 7, 2024 Portage tornado",
+   "p": "On the evening of May 7, 2024, a strong tornado cut across Portage. The National Weather Service office in Grand Rapids rated it EF2 with peak winds estimated at 135 mph. It touched down near South 10th Street and West R Avenue at 5:55 PM and lifted north of East N Avenue, just west of 31st Street, at 6:17 PM, after traveling about 11 miles on a path up to roughly 300 yards wide. Many homes were badly damaged, including homes in two mobile home parks, several businesses took heavy hits, and a large section of an industrial warehouse roof collapsed near the Kalamazoo/Battle Creek International Airport. Hundreds of trees were snapped or uprooted. The same storms dropped hail measuring 2 inches about 2 miles northwest of Portage. After a storm like this, look for missing shingles, dented vents and torn flashing from the ground, and take photos before any temporary repairs.",
+   "src": "https://www.weather.gov/grr/7_May_2024_SevereWeather",
+   "src_name": "National Weather Service Grand Rapids, May 7, 2024 severe weather"
+  },
+  {
+   "h": "When a Portage roof job needs a permit",
+   "p": "Portage's Community Development Department explains in its permit FAQs that a simple shingle job does not need a building permit. Tearing off and replacing shingles alone is treated like ordinary maintenance. The picture changes once the deck is involved: if more than four sheets of 4x8 decking are replaced, or if any rafter or other structural part has to be swapped out, a permit is required. That matters after hail or wind damage, when rotted or broken sheathing often turns up during tear-off, so ask your contractor to stop and tell you if the decking count climbs. Where a permit is needed, Michigan lets either a state-licensed contractor or a homeowner working on their own home pull it. The city enforces the state's codes, which it lists as the 2015 Michigan Residential Code for houses. Questions go to the department at 7900 South Westnedge Avenue, phone 269-329-4400, open Monday through Thursday and Friday mornings.",
+   "src": "https://portagemi.gov/m/faq?cat=21",
+   "src_name": "City of Portage, Building, Construction & Permits FAQs"
+  }
+ ]
+}
