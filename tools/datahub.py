@@ -11,6 +11,7 @@ data_cite_copy. Lead notes from the lookup start "Data lookup:". Referrals from 
 the first-touch source on leads, and as new referring domains in Search Console.
 """
 import csv, html, io, json, os
+import permitdata
 
 PATH = "/roofing-data/"
 CITY_CSV = PATH + "roof-risk-by-city.csv"
@@ -118,6 +119,7 @@ def build(b):
 <h2>What's in the files</h2>
 <p><b>roof-risk-by-city.csv</b>: one row per city ({n:,} rows). <b>roof-risk-by-state.csv</b>: state totals of severe hail and wind reports (all 50 states and D.C.). Blank cells mean no matching record.</p>
 <table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>{cols}</tbody></table>
+{permitdata.data_section(b)}
 <h2>Sources and method</h2>
 <ul><li><b>Hail and wind:</b> <a href="{b.HAIL_SRC}" rel="nofollow noopener">NOAA Storm Prediction Center severe weather database</a> ({H["hail_file"]}, {H["wind_file"]}), reports within {rad} miles of each city's center point, {yrs}. Reports are sightings sent to the National Weather Service, so more populated places tend to log more.</li>
 <li><b>Homes:</b> U.S. Census Bureau, <a href="{C["source"]}" rel="nofollow noopener">American Community Survey 5-year estimates</a> ({acs}), matched to each city's Census place (or town, township or county where that is the local government).</li>
@@ -145,7 +147,7 @@ def build(b):
             "temporalCoverage": f"{H['first']}/{H['last']}", "spatialCoverage": {"@type": "Place", "name": "United States"},
             "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True, "distribution": dist,
             "variableMeasured": [c for c, _ in CITY_COLS if c not in ("city", "state", "city_page")]},
-           b.faq_schema(fq)]
+           permitdata.dataset(b, PATH), b.faq_schema(fq)]
     doc = b.page(PATH, f"Free Roof Risk Data by City: Hail, Wind & Home Age (CSV) | {b.BRAND}",
                  f"Free CSV download: NOAA hail and wind reports ({H['first']}-{H['last']}) and Census home age and value for {n:,} U.S. cities. Look up your city, cite it or use it in your story.",
                  body + b.faq_block(fq, "Data questions") + SCRIPT_TAG.replace("DATA_JS_V", b.DATA_JS_V), sch, [("Roofing data", PATH)])
