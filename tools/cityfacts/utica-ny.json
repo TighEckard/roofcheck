@@ -1,0 +1,27 @@
+{
+ "key": "Utica|NY",
+ "office": "City of Utica Codes Department (Building)",
+ "src": "https://cityofutica.com/departments/codes/permits/building-permit/index",
+ "src_name": "City of Utica, Codes Department, Building Permit",
+ "facts": [
+  "A building permit is required for any construction in the City of Utica costing $1,000 or more.",
+  "Inside the Scenic & Historic District, new construction or renovation needs a permit regardless of cost; the Building Inspector will confirm whether a property is in the district and what is required.",
+  "Projects that do not change the occupancy or substantially alter the original structure receive a Certificate of Completion when finished.",
+  "Before starting work, owners are asked to contact the Codes Building Department (315-792-0157) and check setbacks, zoning and New York State building code requirements."
+ ],
+ "faq": "In almost every case yes: the City of Utica requires a building permit for any construction costing $1,000 or more, and inside the Scenic & Historic District a permit is needed for renovation work no matter what it costs.",
+ "notes": [
+  {
+   "h": "Lake-effect snow in early January 2025",
+   "p": "Utica sits close enough to Lake Ontario's snow belt to see serious lake-effect events. From January 1 to 5, 2025, persistent bands set up over Oneida County, and the National Weather Service office in Binghamton published five-day totals afterward. A report from Utica itself came in at 32.0 inches by the afternoon of January 5. Areas just to the north and west were buried even deeper: 75.0 inches near Stokes Corner, 67.0 inches near Taberg, 64.0 inches in Ava and 40.5 inches in Marcy, while New Hartford, just southwest of the city, measured 12.6 inches. Totals like these show how much the snow amount can change across a short distance. For a Utica roof, several feet of settled snow puts a real load on older framing and is a common cause of ice dams along the eaves. When you reroof, ask about ice and water barrier at the eaves and valleys, good attic ventilation, and checking the condition of the rafters and decking.",
+   "src": "https://www.weather.gov/bgm/pastWinterJanuary1-52025",
+   "src_name": "National Weather Service Binghamton, Lake Effect Snow January 1-5, 2025"
+  },
+  {
+   "h": "Roof work in the Scenic & Historic Preservation District",
+   "p": "About 1,500 Utica properties fall inside the city's Scenic & Historic Preservation District, which follows the city's earliest development: Genesee Street from the New Hartford line north to Water Street, the area around Rutger Street, Park Avenue and Steuben Park, Pleasant Street and the Parkway east to Tilden Avenue, Herkimer Road in north Utica, and West Utica's brewery district. The city's brochure says any project that changes a building's exterior needs prior approval, and roofs are covered by one of the district's 13 design guideline categories, Roofs, Chimneys and Porches. Owners must get a Certificate of Appropriateness before a building permit can be issued, filing at least 10 days before the commission meeting, and the five-member commission acts within 45 days. Applications need a site plan, photos of the existing building, and material or color samples. If your home is in the district, build this review into your schedule and bring shingle or metal samples so the commission can see what will go on the roof.",
+   "src": "https://cityofutica.com/Assets/Departments/Urban-and-Economic-Development/PDF-Documents/S&H%20Brochure_2014.pdf",
+   "src_name": "City of Utica, Scenic & Historic Preservation District brochure"
+  }
+ ]
+}

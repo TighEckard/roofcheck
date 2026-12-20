@@ -1,0 +1,27 @@
+{
+ "key": "Titusville|FL",
+ "office": "City of Titusville Building Department (Community Development)",
+ "src": "https://titusville.com/201/Fee-Schedule",
+ "src_name": "City of Titusville, Building Fee Schedule",
+ "facts": [
+  "Re-roofs are listed among the jobs exempt from plan review fees, along with A/C change-outs, duct replacement and window or door replacement.",
+  "Building permit fees are set from the fee table based on the actual construction cost provided by the applicant.",
+  "A $100 re-inspection fee applies when an inspector must return, for example when work is not ready when called or the permit card is not posted; it must be paid before final inspection or a certificate of completion, and the Building Official may waive it in extenuating circumstances.",
+  "The state adds a 2.5% fee on all building permits, with a minimum of $4 per permit."
+ ],
+ "faq": "Yes: the City of Titusville Building Department handles re-roofs as building permits priced on the job's construction cost, though re-roofs are exempt from plan review fees.",
+ "notes": [
+  {
+   "h": "Hurricane Irma's rain and tornadoes, September 2017",
+   "p": "Hurricane Irma brought Titusville one of its wettest stretches in recent memory. In its storm report, the National Weather Service office in Melbourne lists 9.53 inches at the Titusville cooperative station and more than 11 inches at two volunteer gauges northwest of town through midday September 12, 2017. A sensor at Parrish Park North on the Titusville causeway recorded sustained winds of 49 knots and a gust of 65 knots. Just north of the city, two tornadoes struck Mims on September 10: an EF2 near Kilbee Street with winds of 115 to 125 mph left several homes uninhabitable from severe roof damage, and an EF1 near Northgate damaged more than a dozen homes, some with partial roof loss. Across Brevard County the preliminary count was 7,132 damaged homes, 400 with major damage and 45 destroyed. Strong roof-to-wall straps, sealed roof decks and well-fastened shingles all reduce the odds of this kind of damage.",
+   "src": "https://www.weather.gov/media/mlb/surveys/Irma_Survey_102617.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Irma Post-Storm Report"
+  },
+  {
+   "h": "Hurricane Milton's winds on the Space Coast, October 2024",
+   "p": "Hurricane Milton came ashore near Siesta Key on the Gulf Coast at 8:30 PM on October 9, 2024, as a Category 3 storm, yet it still brought hurricane-force gusts across the state to the Titusville area. The National Weather Service office in Melbourne recorded sustained winds of 50 knots and a gust of 66 knots at Parrish Park North, at the Titusville causeway on the Indian River. Towers at Kennedy Space Center and Cape Canaveral reported gusts from 68 to 76 knots, and the Cape Canaveral Skid Strip measured a pressure of 976.9 millibars. The storm spawned 19 tornadoes in all, with at least 16 confirmed in east central Florida, and the weather service reported many damaged homes and businesses and widespread downed trees and power lines. Because storms that land on the opposite coast can still batter Titusville roofs, it pays to check for lifted shingles, loose ridge caps and damaged soffits after every hurricane season, not only after a direct hit.",
+   "src": "https://www.weather.gov/media/mlb/TropicalEventSummary/PSHMLB_2024AL14_Milton_Summary.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Milton Post-Tropical Cyclone Report"
+  }
+ ]
+}

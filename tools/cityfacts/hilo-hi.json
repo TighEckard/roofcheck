@@ -1,0 +1,27 @@
+{
+ "key": "Hilo|HI",
+ "office": "County of Hawaii Department of Public Works, Building Division",
+ "src": "https://dpw.hawaiicounty.gov/divisions/building/permit-information",
+ "src_name": "County of Hawaii Department of Public Works, Building Division Permit Information",
+ "facts": [
+  "County code requires a building permit for work that alters or repairs a building, but its list of exemptions includes re-roofing work with like material.",
+  "The exemptions apply only when no electrical or plumbing work is proposed, and they do not allow any work that violates other parts of the construction codes.",
+  "General repairs are exempt only if they replace component parts with similar materials, cost no more than $7,500 per structure in any twelve-month period and do not change electrical or mechanical installations; repairs above $7,500 or that add to or change the construction need a permit.",
+  "Building work may be done only by a contractor or specialty contractor licensed under Hawaii Revised Statutes chapter 444 or by an owner-builder under the section 444-2.5 exemption; changing contractors after a permit is issued takes a written request and a $100 non-refundable fee. Applications are filed through EPIC, and the Building Division is reached at cohbuild@hawaiicounty.gov."
+ ],
+ "faq": "Usually not for a like-for-like reroof: Hawaii County's building code exempts re-roofing with like material as long as no electrical or plumbing work is involved, but a change in roofing material or structural work brings the job back under the permit requirement, and the work must be done by a licensed contractor or an owner-builder.",
+ "notes": [
+  {
+   "h": "Hurricane Lane's record rain in August 2018",
+   "p": "Hilo sits on the wet, windward side of Hawaii Island, and Hurricane Lane in August 2018 showed how much water that side can take. NOAA's Air Resources Laboratory, which manages the U.S. Climate Reference Network, reported that its station at the University of Hawaii site in Hilo logged 63.50 inches of rain in the 30 days ending August 27, 2018. That set a new record for the entire national network, edging out the previous network high of 63.46 inches, set over January and February of 2008, by just 0.04 inches. That is an enormous amount of water to land on a roof in a single month. For a Hilo homeowner, the lesson is that roofs here are judged by how they handle water over weeks, not hours. Look for steep enough slopes, sealed fasteners, well-flashed penetrations, gutters sized for tropical downpours, and materials that resist rust and mold, and inspect the roof after any long wet spell.",
+   "src": "https://www.arl.noaa.gov/news-pubs/news-archive/arl-managed-climate-reference-network-documents-record-rainfall-from-hurricane-lane-2/",
+   "src_name": "NOAA Air Resources Laboratory, Climate Reference Network documents record rainfall from Hurricane Lane"
+  },
+  {
+   "h": "Hurricane Lala brushes the Big Island, August 2026",
+   "p": "In mid-August 2026, Hurricane Lala passed close to Hawaii Island, with its Category 1 eyewall near South Point around 4 p.m. on August 15, according to the National Weather Service office in Honolulu. Outer rainbands soaked the windward side that day. Within roughly a 48-hour window, the gauge 4 miles south-southeast of Keaau recorded 29.03 inches and the Hakalau station recorded 30.28 inches, both on the Hilo side of the island. The Hilo wave buoy measured seas near 18 feet, and east-facing shores were under a High Surf Warning. The worst flooding struck the Kau District, where two people died in Naalehu, while across the state the storm blew off roofs, toppled trees and utility poles and left about 200,000 customers without power. Even without a direct hit, a passing hurricane can bring Hilo both heavy rain and damaging gusts, so make sure roof-to-wall connections, hurricane ties and edge fastening are checked when you reroof.",
+   "src": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_Summary.pdf",
+   "src_name": "National Weather Service Honolulu, Hurricane Lala Tropical Event Summary"
+  }
+ ]
+}

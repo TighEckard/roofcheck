@@ -1,0 +1,28 @@
+{
+ "key": "Doral|FL",
+ "office": "City of Doral Building Department",
+ "src": "https://www.cityofdoral.com/files/assets/city/v/1/departments/building/new-homeowner-information/2022_new-homeowner-package.pdf",
+ "src_name": "City of Doral Building Department, New Homeowner Package",
+ "facts": [
+  "Roofing appears on the city's list of typical residential work that needs a building permit, covering both roof repairs and reroofs.",
+  "Contractors must be registered with the City of Doral and hold a valid contractor's license, liability insurance, a business tax receipt, and workers' compensation insurance or an exemption; licenses can be verified at myfloridalicense.com.",
+  "Plan submittals require one digitally signed and sealed set, which may include product Notices of Acceptance (NOAs).",
+  "A Notice of Commencement must be posted on the job site before the first inspection when the work is valued above $2,500.",
+  "An expired permit must be renewed before a new permit is issued, and the city asks for proof of HOA authorization as a courtesy."
+ ],
+ "faq": "Yes: the City of Doral lists roofing, including both repairs and reroofs, among the residential work that needs a building permit, and the job must be done by a city-registered, licensed contractor.",
+ "notes": [
+  {
+   "h": "Hurricane Irma's gusts in Doral, September 2017",
+   "p": "Hurricane Irma made landfall in the Florida Keys on September 10, 2017, at Cudjoe Key as a Category 4 storm with 130 mph winds, then came ashore again at Marco Island. Doral sat well east of the eye, yet the National Weather Service office in Miami still logged strong gusts in the city. A WeatherBug station in Doral recorded a 96 mph gust at 2:37 PM, and a separate WxFlow station in Doral measured a 77 mph gust. Nearby, an FAA sensor in Miami caught a 99 mph gust, and the Miami International Airport anemometer failed before the peak after reaching 72 mph. Across Miami-Dade County, the weather service counted 1,585 damaged structures, about 1,000 of them significantly, and 55,012 insurance claims, with most damage falling on trees and fences. Most power customers were out for close to a week or longer. A glancing blow like Irma is a good reminder to keep roof tiles, shingles and flashing secured well before the next storm season.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "New underlayment rules for tile roofs starting 2027",
+   "p": "Doral is in Miami-Dade County, where roofs are permitted under the Florida Building Code's High Velocity Hurricane Zone provisions. In a July 31, 2026 notice, the county's Product Control Section explained that the 9th Edition (2026) Florida Building Code takes effect December 31, 2026, with revised hurricane-zone roofing rules in Chapter 15. For permit applications submitted on or after January 1, 2027, every underlayment used beneath a roof tile system must carry a product approval and may only be installed the way its Notice of Acceptance allows. The old prescriptive yellow stripe allowance goes away, and tile underlayments must show uplift resistance for component and cladding loads under ASCE 7 or Roofing Application Standard 127. Existing approvals stay valid. Doral owners planning a tile reroof in 2027 should ask their contractor which approved underlayment they will use and confirm it matches the product's Notice of Acceptance.",
+   "src": "https://www.miamidade.gov/resources/economy/board-and-code/documents/9th-edition-fbc-roofing-underlayment.pdf",
+   "src_name": "Miami-Dade County Product Control Section, 9th Edition FBC Roofing Underlayment Notice"
+  }
+ ]
+}

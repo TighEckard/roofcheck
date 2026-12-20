@@ -1,0 +1,28 @@
+{
+ "key": "Sunnyvale|CA",
+ "office": "City of Sunnyvale Building Division (One-Stop Permit Center)",
+ "src": "https://www.sunnyvale.ca.gov/home/showpublisheddocument/1738/638440396187570000",
+ "src_name": "City of Sunnyvale Building Division, Re-Roof Requirements (Rev. 12/2025)",
+ "facts": [
+  "A permit is required for all re-roof installations and for roof repairs of more than 100 square feet, and it must be obtained before the existing roof is torn off.",
+  "Homeowners should contact Planning first to see whether a separate planning permit is needed; Planning requires the existing roofing quality to be kept, so a 30-year composition roof must be replaced with at least 30-year composition, and tile or shake counts as equal to 40-year composition.",
+  "All new roofing must carry at least a Class B fire rating.",
+  "Two inspections are required: an in-progress inspection to check ventilation, flue clearance and material installation, and a final inspection once all work is done, with an extension ladder reaching at least 3 feet past the eave available.",
+  "Apply online through E-OneStop or at the One-Stop Permit Center, 456 W. Olive Ave., with a completed Building Permit Worksheet and an HOA approval letter if applicable."
+ ],
+ "faq": "Yes: Sunnyvale requires a building permit for every re-roof and for roof repairs over 100 square feet, pulled before tear-off, with an in-progress and a final inspection.",
+ "notes": [
+  {
+   "h": "What Sunnyvale inspectors look for on a reroof",
+   "p": "Sunnyvale's Building Division spells out its reroof rules in a handout that applies to permits submitted from January 1, 2026. On slopes between 2:12 and 4:12, two layers of underlayment are required, laid with a half-width starter strip at the eaves and full sheets lapped by half a sheet plus 2 inches. Flashing of at least 26-gauge galvanized metal goes at wall intersections, gutters and changes in slope, and any chimney or penetration wider than 30 inches needs a cricket on its upslope side. Attics and enclosed rafter spaces need cross ventilation of at least 1 square foot of net free area per 150 square feet, which can drop to 1 per 300 when 40 to 50 percent of the vents sit within 3 feet of the ridge. Roofs heavier than 7.5 pounds per square foot, counting sheathing, may need added framing, which matters if you are switching from composition to tile. If solar panels must come off, photograph the layout first.",
+   "src": "https://www.sunnyvale.ca.gov/home/showpublisheddocument/1738/638440396187570000",
+   "src_name": "City of Sunnyvale Building Division, Re-Roof Requirements (Rev. 12/2025)"
+  },
+  {
+   "h": "Adding or replacing skylights during a reroof",
+   "p": "A reroof is a natural time to swap old skylights, but Sunnyvale treats that as its own permitted job. The Building Division's skylight handout, based on the 2025 California codes and applying to permits from January 1, 2026, requires a building permit before any skylight or solar tube is installed or replaced. On roofs flatter than 3:12, a slope of 25 percent, the skylight must sit on a curb at least 4 inches high unless the manufacturer says otherwise, and new flashing is required. A replacement unit needs a U-factor of 0.30 or lower and a solar heat gain coefficient of 0.23 or lower. If rafters or ceiling joists are cut, the city wants three copies of a framing plan, doubled framing beside the opening and engineering for any cut trusses, plus a framing and insulation inspection before the final. Operable skylights must be at least 10 feet from plumbing vents, or the vent must rise 3 feet above them.",
+   "src": "https://www.sunnyvale.ca.gov/home/showpublisheddocument/1740/638440394607830000",
+   "src_name": "City of Sunnyvale Building Division, Residential Skylight Alterations and Additions"
+  }
+ ]
+}

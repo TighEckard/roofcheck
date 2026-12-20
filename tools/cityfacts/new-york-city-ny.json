@@ -1,0 +1,33 @@
+{
+ "key": "New York City|NY",
+ "office": "NYC Department of Buildings",
+ "src": "https://www.nyc.gov/site/buildings/property-or-business-owner/do-i-need-a-permit.page",
+ "src_name": "NYC Department of Buildings, Does my project require a permit?",
+ "facts": [
+  "Most construction in New York City requires approval and permits from the Department of Buildings.",
+  "Non-structural roof repair is listed among examples of work that does not need a DOB permit.",
+  "Minor alterations and ordinary repairs are among the work types the Department lists as not requiring permits, subject to the conditions it states.",
+  "A Professional Engineer, Registered Architect or the Department's borough offices can explain filing requirements and permit exceptions for a specific project."
+ ],
+ "faq": "Not for non-structural roof repairs, which the NYC Department of Buildings lists as work that needs no permit, but most other construction requires DOB approval, so check with a Professional Engineer, Registered Architect or your DOB borough office before a full roof replacement.",
+ "notes": [
+  {
+   "h": "Solar or green roof rules when you replace a whole roof",
+   "p": "New York City's Local Laws 92 and 94 of 2019 changed what a full roof replacement involves. According to the Department of Buildings, the laws cover new buildings, new roofs created by enlarging a building, and existing buildings that replace an entire roof deck or roof assembly. In those cases, 100% of the roof's Sustainable Roofing Zone must be covered with a green roof, a solar energy system or a mix of both. Plenty of roof area is carved out of that zone, including required access paths and setbacks, bulkheads, mechanical equipment, parapets, cisterns and blue roofs, and roofs sloped steeper than 2 in 12 that could fit less than 4 kW of solar using panels at least 15% efficient. Filings go through DOB NOW, need a registered design professional, and solar work also needs a licensed electrician's electrical filing. If you only need a partial repair, these rules are not triggered, but a full tear-off down to the deck should be planned with them in mind from the start.",
+   "src": "https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page",
+   "src_name": "NYC Department of Buildings, Local Laws 92/94: Solar & Green Roofs"
+  },
+  {
+   "h": "Reroofing a landmarked building",
+   "p": "If your New York City home is a designated landmark or sits in a historic district, the Landmarks Preservation Commission's rules set out how its roof can be replaced. Under section 2-11 of the commission's rules, where original or historic roofing survives, new roofing has to match it in look and physical character. Staff can approve a substitute material on buildings six stories or shorter when the roof is not visible from a public street, and on taller buildings when it is not visible or only minimally visible. Where the original roofing is already gone, staff may approve materials that recall it, such as artificial slate, clay shingles, architectural asphalt shingles or solar shingles. An existing asphalt roof can only be redone in asphalt if the new product is an architectural shingle, and standing seam metal may be replaced in kind. Visible flashing, gutters, leaders and decorative trim must always match the historic material. Replacing a flat roof, even with added insulation, needs no commission permit, although visible railings and flashing changes are reviewed.",
+   "src": "https://www.nyc.gov/assets/lpc/downloads/pdf/Rules/Rules_of_the_NYC_Landmarks_Preservation_Commission.pdf",
+   "src_name": "NYC Landmarks Preservation Commission, Rules of the Commission"
+  },
+  {
+   "h": "Ida's record rainfall on September 1, 2021",
+   "p": "The remnants of Hurricane Ida brought New York City record-breaking rain on the night of September 1, 2021, as summarized by the Northeast Regional Climate Center. Central Park measured 3.15 inches between 9 and 10 PM, its wettest hour ever, breaking a record that Tropical Storm Henri had set less than two weeks earlier. The park's two-hour total of 4.65 inches and six-hour total of 6.63 inches were both rated 500-year events, and LaGuardia Airport logged 6.80 inches, its wettest day on record. The National Weather Service issued the city's first ever Flash Flood Emergency, floodwater poured into the subway system, more than 800 passengers had to be rescued, and at least 13 people died in the city. Rain that heavy overwhelms clogged drains, scuppers and gutters on flat rowhouse roofs and pushes water through tired flashing, so clearing roof drains and checking parapet flashing before storm season is cheap insurance.",
+   "src": "https://www.nrcc.cornell.edu/services/blog/2021/09/03/index.html",
+   "src_name": "Northeast Regional Climate Center, Ida's remnants (September 3, 2021)"
+  }
+ ]
+}

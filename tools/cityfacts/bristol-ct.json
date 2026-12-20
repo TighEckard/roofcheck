@@ -1,0 +1,26 @@
+{
+ "key": "Bristol|CT",
+ "office": "City of Bristol Building Department",
+ "src": "https://www.bristolct.gov/DocumentCenter/View/35267/WHEN-IS-A-PERMIT-REQUIRED",
+ "src_name": "City of Bristol, When Is a Permit Required",
+ "facts": [
+  "Roof repairs limited to 25 percent of the roof covering within one calendar year are listed among projects that do not need a building permit.",
+  "Any project not on the city's exempt list generally requires a building permit.",
+  "Questions about specific projects go to the Bristol Building Department at 860-584-6215."
+ ],
+ "faq": "Yes for a full replacement: the City of Bristol only exempts roof repairs covering up to 25 percent of the roof within one calendar year, and work not on its exempt list generally needs a building permit.",
+ "notes": [
+  {
+   "h": "Federal Hill Historic District",
+   "p": "Bristol's Federal Hill neighborhood holds one of the city's richest collections of older homes. The National Register nomination for the Federal Hill Historic District, certified by the state historic preservation officer on June 24, 1986, covers about 90 acres and 290 main buildings, roughly nine in ten of them counted as contributing. Construction runs from about 1794 into the 1930s, with most houses built between the 1860s and the 1910s. The styles are varied: 54 Queen Anne houses, 44 Italian Villa examples, 44 Victorian vernacular homes, 27 Colonial Revival houses, 12 Federal and Greek Revival buildings, plus foursquares, triple-deckers, bungalows, a few Shingle Style houses and two French Second Empire homes. The roof shapes are just as mixed, from simple gables and hips to gambrels, mansards and clipped jerkinhead gables. Steep, complex roofs like these take more flashing and careful detailing at valleys and dormers, so expect a reroof on a Federal Hill house to cost more than one on a plain gable.",
+   "src": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001989.pdf",
+   "src_name": "National Park Service, National Register nomination for the Federal Hill Historic District, Bristol"
+  },
+  {
+   "h": "Fourth of July storms, 2026",
+   "p": "Summer thunderstorms can do sudden damage to Bristol roofs, as the storms of July 4, 2026, showed. As WFSB reported, severe storms moved across Connecticut overnight with winds of 60 to 70 mph, golf ball-sized hail in places, and trees and wires brought down in neighborhoods around the state; more than 70,000 customers statewide had lost power by morning. In Bristol, a tree crashed through the roof of a home that had been lived in for more than 50 years, with branches breaking through the ceilings of two bedrooms and a bathroom. No one there was hurt. Bristol's older, tree-lined streets mean many houses sit under large limbs, and a falling trunk can do more harm than any wind gust. Have overhanging trees checked by an arborist, and after a storm look for cracked rafters, punctured decking and torn shingles before the next rain.",
+   "src": "https://www.wfsb.com/2026/07/05/you-can-feel-house-shaking-fourth-july-storms-damage-homes-bristol-torrington/",
+   "src_name": "WFSB, Fourth of July storms damage homes in Bristol, Torrington"
+  }
+ ]
+}

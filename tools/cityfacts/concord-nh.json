@@ -1,0 +1,28 @@
+{
+ "key": "Concord|NH",
+ "office": "City of Concord Code Administration",
+ "src": "https://concordnh.gov/DocumentCenter/View/1197/Residential-Building-Permit-Requirements",
+ "src_name": "City of Concord, Residential Building Permit Requirements",
+ "facts": [
+  "Nonstructural roof coverings and nonstructural exterior siding are exempt from building permits.",
+  "A permit is required to construct, alter, repair, move or demolish a building or part of a building, including structural changes.",
+  "Permit plans that involve roof framing must show roof sheathing type and thickness and rafter sizes, spacing, spans and pitches; engineered trusses need the manufacturer's data sheet.",
+  "Concord's design loads are a 70 psf ground snow load and a 90 mph design wind speed.",
+  "Code Administration is at 37 Green Street, (603) 225-8580, open Monday to Friday 7:30 to 4:00; inspections are scheduled by phone, not online."
+ ],
+ "faq": "Usually not for a simple shingle swap: Concord exempts nonstructural roof coverings from permits, but any structural work on the roof, such as framing or other structural changes, needs a building permit from Code Administration.",
+ "notes": [
+  {
+   "h": "Designing for 70 pounds of snow",
+   "p": "Concord sets its structural design numbers in a short guide from the city's Code Administration office. For the city's elevation of 600 feet, the ground snow load is 70 pounds per square foot, a figure the city credits to work by the Structural Engineers of New Hampshire and the Army's cold regions research lab. Design roof snow loads are then found by applying the modification factors in ASCE 7 and the building code to that ground value. The guide lists a basic wind speed of 90 mph for a 3-second gust and says frost should be assumed to reach at least 48 inches below grade. Those numbers matter when you reroof. Heavier materials such as slate or added layers eat into the load a roof can carry, and older Concord homes with undersized rafters may need reinforcing before new weight goes on. Ask whether the existing framing has been checked against the 70 psf figure.",
+   "src": "https://concordnh.gov/DocumentCenter/View/16281/Structural-Loads-for-Concord-NH",
+   "src_name": "City of Concord Code Administration, Structural Loads for Concord, NH"
+  },
+  {
+   "h": "Concord's strongest recorded wind gusts",
+   "p": "Concord is better known for snow than wind, but the city's weather records, which go back to at least November 1902, include some powerful gusts. A list kept by the National Weather Service office in Gray, Maine, puts the top two in 1950: 72 mph on November 26 and 71 mph on March 23. Third is 68 mph on February 25, 2010, which set a February record. Summer thunderstorms appear several times, with 66 mph on June 1, 2007, 59 mph on June 16, 1986, and 58 mph on June 9, 2004. The Great New England Hurricane of September 21, 1938, produced a 56 mph gust at Concord. Several of these gusts came in late winter, when an aging roof may already be stressed by ice and snow. After a high wind, walk the yard for shingle pieces, check ridge caps and chimney flashing, and look for loose or missing drip edge along the eaves.",
+   "src": "https://www.weather.gov/media/gyx/climo/CON_Strongest_Wind_Gusts.doc",
+   "src_name": "National Weather Service Gray, Concord NH Strongest Wind Gusts"
+  }
+ ]
+}
