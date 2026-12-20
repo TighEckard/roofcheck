@@ -1,0 +1,34 @@
+{
+ "key": "Panama City|FL",
+ "office": "City of Panama City Building Services",
+ "src": "https://panamacity.gov/835/Permits-Inspections-Certificates",
+ "src_name": "City of Panama City, Permits, Inspections & Certificates",
+ "facts": [
+  "A permit must be obtained before starting work that alters building systems, and the city lists roofing among those systems.",
+  "A permit becomes invalid if work does not start within 6 months of issuance, or if work is suspended or abandoned for 6 months after it starts; extensions must be requested in writing with justifiable cause, and a fee applies.",
+  "Permitted work is subject to inspection and must stay exposed and accessible until it is approved.",
+  "When a reroof is finished and found to comply with code, the city issues a certificate of completion.",
+  "The city charges a permit fee for each project, based on its posted Permit Fee Schedule & Valuation Guide."
+ ],
+ "faq": "Yes. The City of Panama City requires a permit before roofing work begins, the work must be inspected, and a finished reroof that passes gets a certificate of completion.",
+ "notes": [
+  {
+   "h": "Hurricane Michael, October 10, 2018",
+   "p": "Hurricane Michael made landfall on the Florida Panhandle near Tyndall Air Force Base, just east of Panama City, around 12:30 PM CDT on October 10, 2018. The National Weather Service office in Tallahassee lists it as a Category 5 storm with maximum sustained winds of 140 knots (161 mph) and a minimum central pressure of 919 millibars. The wind sensor at Tyndall recorded a 139 mph gust before it failed, and every building on the base had some roof damage. An Extreme Wind Warning covered southern Bay County, and two Bay County hospitals were significantly damaged. Inland, Econfina Creek at State Road 20 hit a record 26.17 feet and flowed over the bridge. For Panama City homeowners, Michael is a reminder that deck nailing, underlayment and edge details matter on every reroof.",
+   "src": "https://www.weather.gov/tae/HurricaneMichael2018",
+   "src_name": "National Weather Service Tallahassee, Hurricane Michael 2018"
+  },
+  {
+   "h": "The January 9, 2024 tornadoes",
+   "p": "Before dawn on January 9, 2024, several tornadoes hit Bay County. The strongest, rated EF3 by the National Weather Service in Tallahassee, came ashore at Lower Grand Lagoon near Spyglass Drive at 5:31 AM with peak winds estimated at 140 mph. Over its 5.22-mile path, up to 550 yards wide, it destroyed one beachfront home, badly damaged two apartment buildings on Thomas Drive, and caused a major structural failure at a boat storage building. It then crossed Grand Lagoon, Bay Point and St. Andrew Bay, and had weakened to about EF1 by the time it reached Panama City, where it ended shortly after West 23rd Street. The same morning, an EF2 tornado with 130 mph winds began in Lynn Haven and ran 13.05 miles to Bayou George, and another EF2, at 115 mph, tore roofs off homes in Callaway. Hurricanes are not the only wind risk to roofs here.",
+   "src": "https://www.weather.gov/tae/January_2024_TornadoOutbreak",
+   "src_name": "National Weather Service Tallahassee, January 2024 Tornado Outbreak"
+  },
+  {
+   "h": "City SHIP home repair assistance",
+   "p": "The City of Panama City uses state SHIP (State Housing Initiatives Partnership) funds for an owner-occupied rehabilitation and emergency repair program. It covers homes with code violations and health and safety problems, and if a house is beyond repair and money allows, the city may help with demolition and reconstruction. To qualify, the home must be inside city limits and be your primary residence, you must own it and live there, and household income must be under the program limit. The city's 80 percent of median income limits start at $55,400 for one person and $79,100 for a family of four. The program will not pay for work already done, and it cannot add money for repairs already funded by FEMA, SBA or private insurance. Help is given as a second mortgage on the repaired home. After you qualify, the city inspects the home and works with contractors. Call the Housing and Community Services Department at (850) 872-7230 to apply.",
+   "src": "https://panamacity.gov/857/Housing-Assistance-Programs",
+   "src_name": "City of Panama City, Housing Assistance Programs"
+  }
+ ]
+}

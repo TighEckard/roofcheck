@@ -1,0 +1,32 @@
+{
+ "key": "Auburn|AL",
+ "office": "City of Auburn Inspection Services (Codes Enforcement)",
+ "src": "https://www.auburnal.gov/inspection-services/do-i-need-a-permit",
+ "src_name": "City of Auburn, Do I Need a Permit?",
+ "facts": [
+  "The city's 'Do I Need a Building Permit?' table marks roofing as needing a permit, and roofing is filed on a sub-permit application.",
+  "The page notes that the State of Alabama requires a license when materials and labor for repairing or replacing a residential roof cost $2,500.",
+  "Residential homebuilder licensing is handled by the Alabama Home Builders Licensure Board; commercial construction is handled by the Alabama Licensing Board for General Contractors."
+ ],
+ "faq": "Yes. The City of Auburn lists roofing as work that needs a permit, filed on a sub-permit application with Inspection Services.",
+ "notes": [
+  {
+   "h": "The November 16, 2011 Notasulga-Auburn tornado",
+   "p": "On November 16, 2011, a tornado began in northeast Macon County near Notasulga and moved through the west side of Auburn. The National Weather Service rated it EF-1 in Alabama, with peak winds estimated at 110 mph, a maximum width of 700 yards, and an Alabama path of about 33.4 miles. It was on the ground in Alabama from about 11:52 a.m. to 12:35 p.m. Across western Auburn, falling trees damaged dozens of houses and mobile homes, and several homes were destroyed. The tornado crossed the southern edge of the Auburn University campus, damaged homes and the baseball facilities at Auburn High School, then crossed I-85 at U.S. 280 and continued toward Lake Harding. It went on into Georgia, where it strengthened to EF-2, for a total path of 59 miles. Most of the damage came from trees, so it pays to keep large limbs trimmed back from the roof.",
+   "src": "https://www.weather.gov/bmx/event_11162011auburn",
+   "src_name": "NWS Birmingham, Notasulga-Auburn Tornado November 16, 2011"
+  },
+  {
+   "h": "May 3, 2025 Salem EF-0 tornado in Lee County",
+   "p": "Lee County saw another tornado on May 3, 2025, east of Auburn near Salem. The National Weather Service rated it EF-0 with estimated maximum winds of 75 mph. It was on the ground for about five minutes, from 7:21 to 7:26 p.m. CDT, along a 3.76-mile path up to 175 yards wide. It began east of Lee Road 151, northeast of the NCAT Test Track, and moved east-southeast across Lee Roads 187 and 749 and Highway 280 before ending near a large pond. Most of the damage was snapped limbs and small trees, with the worst near a property northwest of Wacoochee Elementary School, where many trees were uprooted. One limb fell on a home but caused very little damage, and no one was hurt. Even weak spring tornadoes and storms in the area can bring down limbs, so homeowners should check shingles and gutters after a warning.",
+   "src": "https://www.weather.gov/bmx/event_05032025",
+   "src_name": "NWS Birmingham, Salem EF-0 Tornado (Lee County) May 3, 2025"
+  },
+  {
+   "h": "North College Historic District",
+   "p": "Auburn's Historic Preservation Commission oversees the North College Historic District. The Commission's page links to the district's Design Review Standards and an approved color palette, which owners can review before changing the outside of a home there. Fees and application forms are posted on the city's Planning fees and forms page. The Commission meets on the second Tuesday of each month at 4 p.m. in the Development Services Building, and its yearly calendar of meetings and filing deadlines is posted online. If your house is in the North College district, read the design standards and check the filing deadlines before you choose a new roof color or material. Planning ahead keeps a replacement from being held up while it waits for the next monthly meeting.",
+   "src": "https://www.auburnal.gov/HPC/",
+   "src_name": "City of Auburn, Historic Preservation Commission"
+  }
+ ]
+}

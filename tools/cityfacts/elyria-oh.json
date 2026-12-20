@@ -1,0 +1,33 @@
+{
+ "key": "Elyria|OH",
+ "office": "City of Elyria Building Department",
+ "src": "https://www.cityofelyria.org/wp-content/uploads/2022/11/41.-Permit-Required-Flyer.pdf",
+ "src_name": "City of Elyria Building Department, Permit Required flyer",
+ "facts": [
+  "The Building Department's permit chart lists a new shingle, slate or other roof as needing both a permit and an inspection.",
+  "For roof work the chart asks for an estimated job cost, but no plot plan or drawings.",
+  "Roof work in a historical district also needs historical district approval.",
+  "Roof louvers are listed as not needing a permit or inspection."
+ ],
+ "faq": "Yes. The City of Elyria Building Department lists a new shingle, slate or other roof as work that needs a permit and an inspection.",
+ "notes": [
+  {
+   "h": "The March 13, 2026 high wind event",
+   "p": "On Friday, March 13, 2026, a strong low-pressure system moving east across the Great Lakes brought hours of damaging wind to northern Ohio. The National Weather Service in Cleveland recorded a peak gust of 77 mph at Elyria at 3:03 p.m. Nearby, Cleveland Hopkins Airport also hit 77 mph, and Burke Lakefront reached 85 mph. A line of showers along the cold front helped drive strong downdrafts. Across the region the storm damaged trees, power lines and roofs, and more than 600,000 Ohio customers lost power. Gusts that strong can peel back shingles, especially along edges and ridges, and can pull off flashing that is already loose. After a windstorm like this, walk around the house and look for missing tabs, shingle pieces in the yard, and lifted gutters. Take photos before any repairs start.",
+   "src": "https://www.weather.gov/cle/event_20260313_wind",
+   "src_name": "NWS Cleveland, March 13, 2026 Damaging Wind Event"
+  },
+  {
+   "h": "CDBG Emergency Home Repair Program",
+   "p": "Elyria's Office of Community Development runs a CDBG Emergency Owner-Occupied Home Repair Program that can pay for roof replacement. It offers up to $20,000 per single-family home, set up as a loan, with a possible $500 contingency grant. Repayment applies only if the home is sold within five years, and the amount owed drops by 20 percent each year until it reaches zero after year five. Applicants must own and live in a single-family home inside city limits, have homeowner's insurance and paid property taxes, and earn no more than 80 percent of area median income. For FY2025 that limit is $55,650 for one person and $79,500 for a family of four. Applications are first come, first served while money lasts. A city housing inspector confirms the emergency, and the homeowner picks the lowest and best of five sealed contractor bids.",
+   "src": "https://www.cityofelyria.org/wp-content/uploads/2025/10/3B_EHR_Application___Guidelines_2025.pdf",
+   "src_name": "City of Elyria, CDBG Emergency Home Repair Program Application and Guidelines 2025"
+  },
+  {
+   "h": "West by the River Historical District",
+   "p": "Elyria has a designated historic area called the West by the River Historical District. The city says any repair, replacement, alteration or addition to the outside of a home in this district must be approved by the Elyria Landmarks Commission. Interior changes and landscaping do not need approval. The Commission reviews applications for certificates of approval and works with owners and builders so they know the preservation guidelines. It meets monthly at City Hall, usually on the fourth Tuesday (the second Tuesday in summer) at 5:00 p.m., and cancels the meeting if there are no applications. The Building Department's permit chart also lists historical district approval for roof work. If your home is in West by the River, get the Commission's approval lined up before a re-roof, since the meeting schedule can add weeks to the start date.",
+   "src": "https://www.cityofelyria.org/department/community-development/landmarks-commission/",
+   "src_name": "City of Elyria, Landmarks Commission"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Greeley|CO",
+ "office": "City of Greeley Building Inspections",
+ "src": "https://greeleyco.gov/Business/Construction-and-Growth/Building-Permits-and-Inspections",
+ "src_name": "City of Greeley, Building Permits and Inspections",
+ "facts": [
+  "Re-roofing and exterior cladding replacement require a building permit; painting does not.",
+  "Permit fees are based on the estimated value of the work; the plan review fee is 65 percent of the permit fee and is waived for projects valued under $25,000.",
+  "Card payments carry a 2.8 percent convenience fee, while eChecks have no fee; applications are filed through the city's eTRAKiT system.",
+  "Greeley has adopted the 2021 International Residential Code, International Building Code and International Existing Building Code, among others.",
+  "Starting January 1, 2027, contractors must hold a City of Greeley contractor license before permits are issued.",
+  "Building Inspections is at 1100 10th Street, 970-350-9830, open Monday through Friday 7:00 AM to 5:00 PM, with appointments strongly recommended."
+ ],
+ "faq": "Yes: the City of Greeley requires a building permit for re-roofing, with fees based on the value of the job.",
+ "notes": [
+  {
+   "h": "The May 28, 2024 hailstorm",
+   "p": "Late in the evening of May 28, 2024, a severe thunderstorm settled over the Greeley area, according to the National Weather Service office in Boulder. The storm dropped hail up to 2 inches in diameter, and its very heavy rain caused flash flooding in parts of the city. The weather service put damage estimates at around 1.5 million dollars. Hail of that size is well past the point where it can crack or bruise asphalt shingles, dent metal vents and gutters, and knock granules loose, which shortens a roof's life even when no leak shows up right away. If your home was in the path, have the roof inspected and keep photos and dates for an insurance claim. When it is time to replace the roof, ask about impact-rated shingles, which are tested against hail, and remember that Greeley requires a permit for any reroof.",
+   "src": "https://www.weather.gov/media/bou/Climate_Summary_May2024.pdf",
+   "src_name": "National Weather Service Boulder, May 2024 Climate Summary"
+  },
+  {
+   "h": "Disaster declaration after the hail and flooding",
+   "p": "The late May 2024 storm hit Greeley hard enough that the city declared a disaster, a step meant to speed up resources for the city and its residents. Local coverage from CBS Colorado reported that the storm lasted more than an hour and that some neighborhoods on the southeast side were left with more than a foot of hail, which took nearly a day to melt. Residents described baseball-size stones pounding roofs and cars, and some basements filled with water up to the ceiling. One person was found dead in a backyard after sunrise, with the cause not yet released at the time of the report. Residents had already reported nearly 1.5 million dollars in damage to the city. Hail piled that deep can also block gutters and downspouts, sending melt water under shingles and into walls, so check gutters and attic spaces as well as the roof surface after a storm like this.",
+   "src": "https://www.cbsnews.com/amp/colorado/news/fatal-hailstorm-greeley-results-disaster-declaration",
+   "src_name": "CBS Colorado, Fatal hailstorm in Greeley results in disaster declaration"
+  },
+  {
+   "h": "Contractor licenses required from January 1, 2027",
+   "p": "Greeley is tightening the rules for anyone who works on homes in the city. In an announcement dated August 10, 2026, the city said that starting January 1, 2027, all contractors must hold a valid City of Greeley contractor license before they apply for permits, begin construction, or make alterations or repairs regulated by the Building Inspection Department. The rule covers all applicable trades, including general contractors and specialty trade contractors. Contractors must be licensed before a permit is issued, may be asked to show proof of their license while a project is under way, and can have permits denied or be ordered to stop work if they are not licensed. The city says the change is meant to protect public safety, support consistent construction standards and make sure work meets code. Before hiring anyone for a reroof in 2027 or later, ask for their Greeley license and confirm it with Building Inspection at 970-350-9830.",
+   "src": "https://greeleyco.gov/news/2026/20260810-contractor-license-required-for-permits-in-greeley-starting-january-1-2027",
+   "src_name": "City of Greeley, Contractor License Required for Permits in Greeley Starting January 1, 2027"
+  }
+ ]
+}

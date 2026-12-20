@@ -1,0 +1,32 @@
+{
+ "key": "Ponte Vedra Beach|FL",
+ "office": "St. Johns County Building Services",
+ "src": "https://www.sjcfl.us/?p=2385",
+ "src_name": "St. Johns County, Building Permits",
+ "facts": [
+  "St. Johns County requires permits for most improvements before any work begins.",
+  "Contractors must be licensed and registered with St. Johns County to get a permit or do any construction work.",
+  "A recorded Notice of Commencement is required for permitted projects over $5,000, before the first Building Services inspection.",
+  "Permit fees are set by the county's separate Fee Schedule; questions go to the Building Department at (904) 827-6800 or bldcodes@sjcfl.us."
+ ],
+ "notes": [
+  {
+   "h": "Hurricane Matthew, October 7, 2016",
+   "p": "Hurricane Matthew moved up the northeast Florida coast on October 7 and 8, 2016, passing Ponte Vedra Beach. The National Weather Service in Jacksonville recorded tropical storm gusts in St. Johns County starting the night of October 6. On October 7 the St. Augustine Pier station measured an 85 mph gust, and Guana River State Park, just south of Ponte Vedra Beach, measured 72 mph. North of Ponte Vedra, gauges 1 mile north-northeast of Jacksonville Beach and 2 miles north of Mayport each recorded 76 mph. Storm surge pushed over the seawall at St. Augustine Beach, water ran across Anastasia Island about 2.5 feet deep, and storm tide reached 3.62 feet at Durbin Creek and 5.72 feet at Deep Creek. Matthew showed that a storm does not need to make landfall to strip shingles and tiles along the St. Johns County beaches.",
+   "src": "https://www.weather.gov/media/jax/TropicalEventSummary/Matthew_Web_Writeup.pdf",
+   "src_name": "National Weather Service Jacksonville, Hurricane Matthew summary"
+  },
+  {
+   "h": "Hurricane Irma, September 11, 2017",
+   "p": "Less than a year after Matthew, Hurricane Irma brought strong tropical storm winds, storm surge and several tornadoes to St. Johns County on September 10 and 11, 2017. The National Weather Service in Jacksonville recorded a 73 knot (about 84 mph) gust at the St. Augustine station and 60 knots at Crescent Beach. Gusts were stronger just north of Ponte Vedra Beach: 78 knots (about 90 mph) at the Mayport tide station, 76 knots at Mayport Naval Station and 65 knots at the Jacksonville Beach Pier. Water rose 5.61 feet above normal high tide at Durbin Creek and 3.61 feet on the Tolomato River, which runs behind Ponte Vedra. St. Augustine South received 10.22 inches of rain over two days. Three tornadoes touched down in the county, including an EF2 near Crescent Beach that caused major structural damage to vacation rentals. Wind, rain and tornadoes together make secondary water barriers and strong deck nailing well worth the effort here.",
+   "src": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+   "src_name": "National Weather Service Jacksonville, Hurricane Irma Post-Tropical Cyclone Report"
+  },
+  {
+   "h": "Hurricane mitigation required at reroof time",
+   "p": "Under Florida Statute 553.844, reroofing an existing site-built single-family home in St. Johns County also triggers some hurricane retrofits, and the county uses a Re-Roof Mitigation Worksheet to track them. Whatever the house is worth, the roof deck attachment must be strengthened and corrected, and a secondary water barrier must be installed. For homes valued at $300,000 or more in the wind-borne debris region shown on the state map, the roof-to-wall connections must also be improved, as long as that work stays within 15 percent of the reroof cost. That step is skipped if the connections were installed when the house was built or if the cost would go over 15 percent. Hurricane clips or gable bracing must be done by a residential, building or general contractor and cannot be more than half the contract. The worksheet needs the home's assessed, appraised or insured value, and it is signed by the contractor or owner-builder. It does not apply to condos, townhomes, duplexes, or homes designed to the Florida Building Code.",
+   "src": "https://www.sjcfl.us/wp-content/uploads/2023/08/Re-Roof-Mitigation-Worksheet.pdf",
+   "src_name": "St. Johns County Building Services, Re-Roof Mitigation Worksheet"
+  }
+ ]
+}

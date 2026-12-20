@@ -1,0 +1,33 @@
+{
+ "key": "Shawnee|OK",
+ "office": "City of Shawnee Building Inspections Division (Building & Engineering Services)",
+ "src": "https://www.ShawneeOK.org/news_detail_T12_R198.php",
+ "src_name": "City of Shawnee, Making Storm Damage Repairs",
+ "facts": [
+  "Temporary roof repairs do not need a permit, but permanent repairs do.",
+  "Reroofing that replaces shingles only does not need a city permit; if the roof decking is replaced, a permit is required.",
+  "In every case the roofer must be registered with the State of Oklahoma; registration can be checked with the Construction Industries Board at 405-521-6550 or cib.ok.gov.",
+  "City contractor licensing can be checked with the Permit Office at 405-878-1666 or through the Citizen Request Portal, and unlicensed contractors can apply at the Engineering Department, 222 N. Broadway, weekdays 8am to 4pm (closed noon to 1pm)."
+ ],
+ "faq": "Only if the decking is replaced: the City of Shawnee says a shingle-only reroof needs no permit, but replacing roof decking does, and the roofer must be registered with the State of Oklahoma either way.",
+ "notes": [
+  {
+   "h": "The April 19, 2023 Shawnee tornado",
+   "p": "Late on the night of April 19, 2023, a tornado rated EF2 cut through the west side of Shawnee. The National Weather Service office in Norman surveyed the track and estimated peak winds of 130 to 135 mph. The tornado touched down at 9:39 PM about 3 miles southeast of Bethel Acres and stayed on the ground until 10:16 PM, ending about 2 miles north-northwest of Aydelotte in Lincoln County. Its path ran 15.5 miles and grew as wide as 2,300 yards. Damage was reported at Oklahoma Baptist University, where survey photos show pre-cast concrete roof slabs lifted off a campus building, and near Interstate 40 and Kickapoo Road. Shortly before the tornado, a mesonet station 3 miles north-northwest of Shawnee measured an 84 mph gust. Winds like these lift and tear shingles even on homes outside the main path, so a full roof check after a spring storm is worthwhile.",
+   "src": "https://weather.gov/oun/events-20230419",
+   "src_name": "National Weather Service Norman, April 19, 2023 Tornadoes and Severe Weather"
+  },
+  {
+   "h": "A long record of tornadoes around Shawnee",
+   "p": "The 2023 storm was far from the first. The National Weather Service tornado records for Pottawatomie County list many tracks through or near Shawnee. A tornado in March 1894 killed one person and injured three. In May 1960, an F5 tornado that started south of Shawnee traveled 72 miles toward Sapulpa, killing five people and injuring 81. On October 5, 1970, an F4 tornado ran 25 miles from Shawnee toward Prague, killing four and injuring 84; the weather service notes it as the only violent October tornado in Oklahoma since 1950. On May 3, 1999, an F2 crossed from Bethel Acres into northwest Shawnee, killing one person and completely unroofing three homes. An EF3 on May 10, 2010 ended about 5 miles northwest of town. For homeowners, this history is a good reason to ask about stronger nailing, sealed roof decks and impact-rated shingles when replacing a roof.",
+   "src": "https://weather.gov/oun/tornadodata-county-ok-pottawatomie",
+   "src_name": "National Weather Service Norman, Pottawatomie County Tornado Data"
+  },
+  {
+   "h": "Building codes and contractor checks in Shawnee",
+   "p": "The City of Shawnee's Building Inspections Division, part of Building and Engineering Services, enforces the building codes the city has adopted. Shawnee follows the 2018 International Code Council construction codes, with amendments from the Oklahoma Uniform Building Code Commission that took effect on February 21, 2023. The division handles residential and commercial building permits along with electrical, plumbing, mechanical, accessory structure and demolition permits, and it carries out field inspections. A fee schedule is available online and at City Hall. The city also publishes a contractor license application and a list of approved contractors, which is a simple way to check a company before signing a roofing contract after a storm. Questions about permits go to the permitting clerk at 405-878-1666, and the Community Development office can be reached at 405-878-1601. If your reroof will include new decking or structural repairs, call ahead so the work is permitted.",
+   "src": "https://www.ShawneeOK.org/government/departments/engineering_streets/applications-permits-inspections.php",
+   "src_name": "City of Shawnee, Applications, Permits, Inspections"
+  }
+ ]
+}

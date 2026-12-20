@@ -1,0 +1,28 @@
+{
+ "key": "Oviedo|FL",
+ "office": "City of Oviedo Building Services",
+ "src": "https://cityofoviedo.net/151/Building-Services",
+ "src_name": "City of Oviedo, Building Services",
+ "facts": [
+  "Oviedo exempts some single-family residential work valued under $7,500 from permits, but re-roofing (structural components and cladding) is listed as not eligible for that exemption.",
+  "Building permit fees are $8.00 per $1,000 of valuation or fraction thereof, with a $50.00 minimum (effective 10/1/22, Resolution 4248-22).",
+  "Plan review costs 50% of the permit fee, and each re-inspection is $50.00.",
+  "A state surcharge of 2.5% of permit and plan review fees applies, with a $4.00 minimum.",
+  "Inspections are requested through the city's online portal; private-provider inspections must be scheduled by 3:30 p.m. the prior business day."
+ ],
+ "faq": "Yes. Oviedo lists re-roofing as work that does not qualify for its small-project permit exemption, so a building permit is required to replace a roof.",
+ "notes": [
+  {
+   "h": "Hurricane Ian's rain in September 2022",
+   "p": "Hurricane Ian crossed Central Florida in late September 2022, and its biggest local impact was rain rather than wind. Using totals released by the National Weather Service, Orlando Weekly reported that Oviedo and neighboring Winter Springs each received more than 15 inches. Nearby, the Union Park area south of UCF topped 17 inches, Orlando Sanford airport measured 16.1 inches and Orlando International recorded 13.2 inches. Flooding lingered across parts of the region well after the storm passed. For Oviedo roofs, a storm like Ian tests every weak point at once: worn flashing around chimneys and plumbing vents, lifted shingle edges, clogged gutters and aging underlayment all let water in when rain falls for hours. Homeowners who saw ceiling stains or attic moisture after Ian, or after any long tropical rain since, should have the roof deck and underlayment checked, because slow leaks can rot decking and feed mold long before they show up as an obvious drip.",
+   "src": "https://www.orlandoweekly.com/news/university-of-central-florida-area-saw-over-17-inches-of-rain-from-hurricane-ian-32603409/",
+   "src_name": "Orlando Weekly, University of Central Florida area saw over 17 inches of rain from Hurricane Ian"
+  },
+  {
+   "h": "Hurricane Milton in October 2024",
+   "p": "Two years after Ian, Hurricane Milton made landfall near Siesta Key at 8:30 p.m. on October 9, 2024, and crossed the state overnight. The National Weather Service office in Melbourne, which covers east central Florida, logged the event from October 8 through October 11. A volunteer CoCoRaHS rain gauge about three miles north-northeast of Oviedo caught 13.56 inches, one of the ten highest totals in the forecast area. The office also confirmed at least 16 tornadoes across east central Florida, reported that many homes and businesses were damaged, and noted that the St. Johns River reached moderate flood stage near Sanford in Seminole County. Milton showed that Oviedo can face heavy rain, tornado spin-ups and gusty winds in the same storm. After an event like this, look for missing or creased shingles, displaced ridge caps and damaged soffits, and document any damage with photos before making temporary repairs for an insurance claim.",
+   "src": "https://www.weather.gov/media/mlb/TropicalEventSummary/PSHMLB_2024AL14_Milton_Summary.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Milton Post-Tropical Cyclone Report"
+  }
+ ]
+}
