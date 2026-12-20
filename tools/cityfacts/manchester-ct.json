@@ -1,0 +1,27 @@
+{
+ "key": "Manchester|CT",
+ "office": "Town of Manchester Building Inspection Division (Public Works)",
+ "src": "https://www.manchesterct.gov/Government/Departments/Public-Works/Building-Inspection-Division/FAQs",
+ "src_name": "Town of Manchester, Building Inspection Division FAQs",
+ "facts": [
+  "A permit is required when a property owner plans to construct, alter, move, enlarge, replace or repair a structure; work that is exempt is listed in a separate State of Connecticut document.",
+  "Permit fees are based on the valuation of the work, following the town's fee schedule.",
+  "On a single-family, owner-occupied home the owner may do the work; otherwise the work must be done by a State of Connecticut licensed contractor.",
+  "Inspections are requested through the town's online permit portal, and the Building Department can be reached at (860) 647-3052."
+ ],
+ "faq": "Yes. Manchester requires a permit to replace or repair a structure, so a roof replacement needs one, and unless you are the owner working on your own single-family home, a state-licensed contractor must do the job.",
+ "notes": [
+  {
+   "h": "How Manchester prices a roofing permit",
+   "p": "Manchester's Building Inspection Division publishes a fee schedule that ties permit fees to the fair market value of the work. For residential projects, the fee is $30 for work valued up to $1,000, and then $15 for each additional $1,000 or part of $1,000. Of the $30 minimum, $10 covers the certificate of approval or occupancy. The listed fees already include the state education fee of 26 cents per $1,000 of construction cost required under Connecticut law. The same schedule has a residential roofing section that sets figures by the square, which is 100 square feet of roof: $300 per square for a re-shingle over the existing roof, $450 per square for stripping off old shingles and re-shingling, and $550 per square when deck repair is added to a strip and re-shingle job. Knowing your roof's size in squares and whether the old layer comes off will help when you fill out the permit application.",
+   "src": "https://www.manchesterct.gov/files/assets/public/v/1/public-works/building/documents/permit-fee-schedule.pdf",
+   "src_name": "Town of Manchester, Building Inspection Division Permit Fee Schedule"
+  },
+  {
+   "h": "Roofs in the Cheney Brothers historic district",
+   "p": "Part of Manchester lies within the Cheney Brothers National Historic Landmark District. The town has had a commission for this district since 1978. It is an advisory body that works to preserve and rehabilitate the district's buildings. When owners of property in the district apply to do exterior restoration work, the commission reviews the plans and makes a recommendation to the Planning and Zoning Commission, judging whether the work keeps the historic character of the area. It also advises the Planning and Zoning Commission on development applications in the Historic Zone and on zoning changes. The town suggests that owners planning renovations or changes contact the Planning Department first for advice, at 860-647-3044. If your home is in the district and you are thinking about a new roof, especially a change in material or color, call the Planning Department before ordering materials.",
+   "src": "https://manchesterct.gov/Government/Town-Leadership/Boards-Commissions-Committees/Cheney-Brothers-National-Historic-Landmark-District-Commission",
+   "src_name": "Town of Manchester, Cheney Brothers National Historic Landmark District Commission"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Baytown|TX",
+ "office": "City of Baytown Planning & Development Services Department",
+ "src": "https://baytown.org/970/When-is-a-Residential-Permit-Required",
+ "src_name": "City of Baytown, When is a Residential Permit Required?",
+ "facts": [
+  "A residential permit is required for roof deck installation, replacement or repair.",
+  "Replacing only the roof shingles does not require a permit.",
+  "Residential permits are handled by the Planning & Development Services Department at 2401 Market Street, Baytown, TX 77520."
+ ],
+ "faq": "It depends on the scope: the City of Baytown says replacing only the shingles does not need a permit, but installing, replacing or repairing the roof deck does.",
+ "notes": [
+  {
+   "h": "Hurricane Ike, September 13, 2008",
+   "p": "Hurricane Ike came ashore early on Saturday, September 13, 2008, as a Category 2 storm with top sustained winds of 110 mph, and its center moved right through Galveston Bay, the water Baytown sits on. In its wind analysis for Southeast Texas, the National Weather Service office in Houston/Galveston notes that hurricane-force winds covered much of Galveston Bay and Chambers County, the county that holds the eastern part of Baytown. A Texas Tech sensor in north-central Chambers County measured sustained winds of 79 mph with a 96 mph gust, and another sensor a few miles north logged a gust of almost 109 mph. Those sensors stood only about 7 feet off the ground, so winds higher up were likely stronger. At Houston Hobby Airport, the tower reported sustained winds of 75 mph and gusts to 92 mph. Wind of that strength can peel shingles, lift ridge caps and drive rain under flashing across a whole neighborhood at once.",
+   "src": "https://www.weather.gov/hgx/projects_ike08_wind_analysis",
+   "src_name": "National Weather Service Houston/Galveston, Hurricane Ike Wind Analysis for Southeast Texas"
+  },
+  {
+   "h": "Hurricane Beryl, July 8, 2024",
+   "p": "Hurricane Beryl struck the upper Texas coast in the early morning of July 8, 2024, and the National Weather Service summary for the Houston/Galveston area shows how hard the Baytown side of the bay was hit. Houston Hobby Airport recorded sustained winds of 47 knots, about 54 mph, with a gust of 73 knots, about 84 mph. At Eagle Point on Galveston Bay, a marine station measured sustained winds near 49 knots and a gust of 59 knots. The tide gauge at Morgans Point, just across the Houston Ship Channel from Baytown, reached 5.54 feet above the normal high tide line, and the weather service said surge across the area was generally 4 to 6 feet. Rain totals near 15 inches were reported at some sites in the region. After a storm like Beryl, look for missing shingles and check the attic for water stains, since wind-driven rain often gets in where flashing has lifted.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Post-Tropical Cyclone Report for Hurricane Beryl"
+  }
+ ]
+}

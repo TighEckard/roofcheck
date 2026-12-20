@@ -1,0 +1,29 @@
+{
+ "key": "Peabody|MA",
+ "office": "City of Peabody Building Inspectors (Inspectional Services Department)",
+ "src": "https://www.peabody-ma.gov/inspectors.html",
+ "src_name": "City of Peabody, Building Inspectors",
+ "facts": [
+  "Anyone who will construct, alter or demolish a structure needs a permit before work starts, and the permit must be posted at the job site.",
+  "Permit applications are accepted only through the city's online OpenGov system; no walk-ins.",
+  "Permits are issued to Massachusetts-licensed construction supervisors; homeowners may pull permits for one or two unit homes they live in, but homeowners who do so may be liable for contractors and lose Home Improvement Contractor Law protections.",
+  "A roof may have no more than 2 layers of roofing (780 CMR 3609.10.3).",
+  "Inspections are scheduled by email or by calling the inspector, and requests are usually answered the same or next business day.",
+  "Work must start within six months of the permit being issued; fees are listed in the city's Permit Fees document."
+ ],
+ "faq": "Yes: Peabody requires a permit before you alter a structure, applied for online through OpenGov, normally by a licensed construction supervisor, and a roof can have no more than two layers.",
+ "notes": [
+  {
+   "h": "Snow load and wind speed in the code",
+   "p": "Massachusetts sets roof design loads town by town in its residential building code. In the 10th edition of 780 CMR, the snow loads and wind speeds table lists Peabody with a ground snow load of 50 pounds per square foot, a minimum flat roof snow load of 30 pounds per square foot, and an ultimate design wind speed of 119 mph. These numbers are what new roof framing must be designed to carry. They matter when you change a roof, too. Going from asphalt shingles to a heavier material such as slate or concrete tile adds weight, and adding a second layer over the old one adds weight as well. If you plan a heavier roof, or a porch or addition roof that sits below a taller wall, ask whether the framing needs to be checked against these values.",
+   "src": "https://www.mass.gov/doc/10th-edition-residential-chapter-3-building-planning/download",
+   "src_name": "Massachusetts Board of Building Regulations and Standards, 780 CMR 10th Edition Residential Chapter 3"
+  },
+  {
+   "h": "Flooding, nor'easters and snow on roofs",
+   "p": "Peabody's climate planning report, prepared for the state's Municipal Vulnerability Preparedness program in 2017 and 2018, lays out the local weather risks. The city sits where Proctor, Goldthwaite and Strongwater Brooks meet and drain to the North River and Salem Harbor, and brooks, including one in the city center, often flood in moderate and heavy rain. Areas named as flood prone include downtown, the North River Canal and the Lawrence Brook watershed. In March 2018, three winter storms brought flooding from rain and storm surge at high tide, plus heavy snow and wind that left many areas without power for days. The report also notes that the city's 2015 hazard mitigation plan recommended retrofitting public building roofs to prevent collapse under snow, and workshop members listed the structural capacity of school roofs as a weak point. After a heavy wet snow, watch for sagging ceilings or doors that stick, and clear ice from gutters and roof edges safely.",
+   "src": "https://www.mass.gov/doc/2017-2018-mvp-planning-grant-report-peabody/download",
+   "src_name": "Massachusetts Executive Office of Energy and Environmental Affairs, Peabody MVP Planning Grant Report 2017-2018"
+  }
+ ]
+}

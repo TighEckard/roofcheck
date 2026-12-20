@@ -1,0 +1,32 @@
+{
+ "key": "Charlottesville|VA",
+ "office": "City of Charlottesville Building Inspections Division, Neighborhood Development Services",
+ "src": "https://www.charlottesville.gov/262",
+ "src_name": "City of Charlottesville, Building Inspections",
+ "facts": [
+  "Building and trade permits are submitted online through the City Public Permit Portal.",
+  "Starting January 18, 2025, all new permit applications are reviewed under the 2021 cycle of the Virginia Statewide Building Code.",
+  "The division posts a Permit Fees Calculator and a Building Permit Fee Schedule instead of listing fees on the page, plus a Mandatory Inspections form and an Inspection Results Cheat Sheet.",
+  "The office is on the first floor of City Hall at 605 E Main Street; call 434-970-3008 or email Permits@charlottesville.gov or Inspections@charlottesville.gov, and appointments for in-office help are encouraged."
+ ],
+ "notes": [
+  {
+   "h": "The brief tornado of August 2, 2018",
+   "p": "On August 2, 2018, the National Weather Service confirmed that a short-lived EF-0 tornado touched down in Charlottesville, as reported by WTOP. It formed around 11 a.m. near the spot where Avon Street Extended meets Scottsville Road on the south side of town. From there it moved northeast along a path about 2 miles long and broke up by about 11:05 a.m., so the whole event lasted only a few minutes. Peak winds were estimated at 70 mph. Even at the lowest rating on the scale, the storm uprooted trees or snapped off their tops, pushed a chimney over onto the roof of a house on Galaxie Farm Lane, and caused minor structural damage at Monticello High School. Tornadoes are not common in the Charlottesville area, but this one shows that a weak, fast spin-up can still drop heavy debris onto a house. After any strong storm, check for cracked chimney masonry, bent flashing and holes where limbs struck the roof.",
+   "src": "https://wtop.com/weather-news/2018/08/weather-service-confirms-brief-tornado-in-charlottesville",
+   "src_name": "WTOP, Weather service confirms brief tornado in Charlottesville"
+  },
+  {
+   "h": "Roof rules in the city's design control districts",
+   "p": "Charlottesville's design guidelines for its Architectural Design Control districts include a section on roofs, and they matter if your house sits in one of these historic areas. The guidelines note that older buildings here use metal, slate or asphalt shingles depending on the roof shape, with mansard roofs often in slate and shed roofs in metal, membrane or built-up materials. When a roof is replaced, the city asks owners to match the original material as closely as they can. Swapping a standing seam metal roof for asphalt shingles is discouraged because it changes the look of the building so much, while artificial slate is accepted as a stand-in for real slate. New standing seam panels should match the old pan width and seam height, and commercial-style ridge caps or ridge vents are not considered right for houses. Owners should keep the original pitch, dormers and character-defining chimneys, avoid new skylights or vents that show on the front, and place solar panels on roofs that are not character-defining.",
+   "src": "https://weblink.charlottesville.org/Public/0/edoc/793066/4_Chapter%20IV%20Rehabilitation_BAR.pdf",
+   "src_name": "City of Charlottesville, Design Guidelines Chapter IV: Rehabilitation"
+  },
+  {
+   "h": "Half off the permit fee for a green roof",
+   "p": "Charlottesville offers a building permit discount for owners who add a green roof. Through its Office of Sustainability, the city cuts the building permit fee by 50 percent for building a green roof, as that term is defined in Virginia Code Section 58.1-3852. The discount is open to both homes and commercial or other non-residential buildings. The city counts two kinds of roofs. The first is a solar roof, meaning a system that makes renewable energy equal to at least 2.5 percent of the building's total electricity use. The second is a vegetative roof, which must be designed to Virginia Stormwater Management Program standards and must cover at least 50 percent of the total roof area with plants. The city's page links to the City Council approval from April 2009 and to the state code section, but it does not spell out an application process. If you are planning a reroof and thinking about solar panels at the same time, ask the permits office how to claim the reduced fee before you apply.",
+   "src": "https://charlottesville.gov/740/Green-Roof-Building-Permit-Fee-Reduction",
+   "src_name": "City of Charlottesville, Green Roof Building Permit Fee Reduction"
+  }
+ ]
+}

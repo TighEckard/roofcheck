@@ -1,0 +1,34 @@
+{
+ "key": "Iowa City|IA",
+ "office": "City of Iowa City Building Inspection Services (Neighborhood and Development Services)",
+ "src": "https://www.icgov.org/government/departments-and-divisions/neighborhood-and-development-services/development-services/building-inspection-services/permit-information-and-fees",
+ "src_name": "City of Iowa City, Permit Information and Fees",
+ "facts": [
+  "The city requires a building permit to construct, enlarge, alter, repair, move, demolish or change the occupancy of any building or structure, unless the work is specifically exempt.",
+  "Building permit fees are based on the value of the work being done.",
+  "Starting work without a required permit can lead to a doubled permit fee or a citation for a municipal infraction.",
+  "The owner or an authorized agent must call to schedule the required inspections.",
+  "The city asks residents to call Building Inspection Services at 319-356-5120 before starting any project, even if a permit may not be needed."
+ ],
+ "faq": "Most likely yes: Iowa City requires a building permit to alter or repair any building unless the work is specifically exempt, and the city asks you to call Building Inspection Services at 319-356-5120 before you start.",
+ "notes": [
+  {
+   "h": "The April 13, 2006 tornado",
+   "p": "On the night of April 13, 2006, a tornado cut through the middle of Iowa City between about 8:29 and 8:37 PM, according to the National Weather Service office in the Quad Cities. The damage survey rated it a high-end F2 with winds near 155 mph. Its path ran about 4.5 miles from near the Highway 1 and Highway 218 junction northeast to just south of the Highway 1 exit off I-80, and it was about 0.3 miles wide. Along that path the weather service found partial to complete roof loss, and some upper exterior walls failed. Early reports said the downtown courthouse lost its roof and a large church was about 70 percent roofless. Damage also hit the University of Iowa area, including the sorority district, and shopping buildings near Highway 1. About 30 people were treated at local hospitals. Hail up to 1.75 inches was also reported in Iowa City that evening. A storm like this is a good reminder to check how well your roof is tied down to the walls when you reroof.",
+   "src": "https://www.weather.gov/dvn/ev20060413tor",
+   "src_name": "National Weather Service Quad Cities, April 13, 2006 Tornadoes"
+  },
+  {
+   "h": "The August 10, 2020 derecho",
+   "p": "The derecho of August 10, 2020 crossed Iowa from west to east around midday. In Johnson County, the National Weather Service in the Quad Cities logged reports between roughly 12:35 and 1:10 PM. The Iowa City airport weather station measured a 69 mph gust, a station in Tiffin measured 73 mph, and a trained spotter northeast of town estimated 70 mph. Reports from the area included blown transformers, large limbs down in town, a big tree snapped near Coralville, power outages and minor damage to new construction sites. Iowa City was south of the worst damage, which ran from Benton County through Clinton County. In that core area, gusts reached a measured 112 mph near Midway in Linn County and an estimated 100 mph at Hiawatha. Even at the lower speeds seen in Iowa City, wind and falling limbs can lift shingles and puncture roofs. If a big storm passes through, look for missing tabs, creased shingles and limb damage before the next rain.",
+   "src": "https://www.weather.gov/dvn/summary_081020",
+   "src_name": "National Weather Service Quad Cities, August 10, 2020 Derecho"
+  },
+  {
+   "h": "Historic and conservation districts",
+   "p": "Iowa City has a long list of protected neighborhoods. The city's historic preservation page names eight local historic districts: Brown Street, College Green, East College Street, Jefferson Street, Longfellow, Northside, Summit Street and Woodlawn. It also names five conservation districts: Clark Street, College Hill, Dearborn Street, Goosetown/Horace Mann and Governor-Lucas Street. The city's Historic Preservation Commission reviews requests for exterior changes to properties in these districts and to individual historic landmarks. The page notes that Melrose is listed on the National Register but is not a local preservation zoning district. The page does not spell out whether a simple roof replacement needs review, so owners in these areas should contact city preservation staff before choosing new materials or colors. A change in roof material, such as swapping wood shingles or slate for something else, is the kind of exterior change most likely to draw attention. Checking first can save the cost of redoing work later.",
+   "src": "https://www.icgov.org/government/departments-and-divisions/neighborhood-and-development-services/development-services/historic-preservation",
+   "src_name": "City of Iowa City, Historic Preservation"
+  }
+ ]
+}

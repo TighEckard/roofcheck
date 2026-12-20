@@ -1,0 +1,27 @@
+{
+ "key": "Redondo Beach|CA",
+ "office": "City of Redondo Beach Building & Safety Division (Community Development)",
+ "src": "https://redondo.org/departments/community_development/building_and_safety/",
+ "src_name": "City of Redondo Beach, Building & Safety Division",
+ "facts": [
+  "A reroof is one of the over-the-counter permits the city now processes online through its iWorQ Citizen Portal, where all applications and documents must be submitted electronically.",
+  "Building permits are searched and inspections are scheduled through the same iWorQ portal.",
+  "Starting January 1, 2026, the 2025 California Building Code (Title 24) with local amendments is in effect, and all submittals must follow it.",
+  "For permit fee questions, call the Building & Safety Division at (310) 318-0636; the office is at 415 Diamond Street, Door 2, Redondo Beach, CA 90277."
+ ],
+ "faq": "Yes: the City of Redondo Beach lists a reroof as an over-the-counter building permit, applied for online through its iWorQ Citizen Portal, where inspections are also scheduled.",
+ "notes": [
+  {
+   "h": "The great storm of January 1988",
+   "p": "Redondo Beach took one of the hardest hits on the Southern California coast during the storm of January 17 and 18, 1988. The National Park Service describes how the storm deepened quickly, with pressure falling 16 millibars in 12 hours, from 1002 to 986. Waves reached 33 feet after midnight, the largest ever measured in the Southern California Bight. At King Harbor, waves broke through and washed over a breakwater, and a hotel, restaurants, piers and harbor buildings were destroyed or badly damaged. The Park Service points to the underwater Redondo Canyon, which focused wave energy toward this stretch of shore. Of about $28 million in flooding and structural damage along the mainland coast, Redondo Beach alone accounted for $16 million. Homes near the harbor and beach face salt spray and storm-driven wind, so roof fasteners, flashing and vents near the water should be corrosion resistant and checked after big winter storms.",
+   "src": "https://www.nps.gov/articles/great-storm-of-88.htm",
+   "src_name": "U.S. National Park Service, Great Storm of '88"
+  },
+  {
+   "h": "Building report required when you sell",
+   "p": "Redondo Beach has a local rule that matters to anyone who has done roof work and plans to sell. Under municipal code section 9.10.03, a residential building report is required for the sale of every residential property in the city. The report is ordered through the city's iWorQ Citizen Portal, the same system used for reroof permits. You first confirm on the city's GIS map that the address is inside Redondo Beach, since requests outside the city are not processed. After you submit, the portal sends a payment request, and the finished report is emailed to you. The standard fee is $413, with the report done in 7 to 10 business days from payment, not counting Fridays. An extra $620 buys an accelerated report in 2 to 3 business days. Questions go to the Building & Safety Division at (310) 318-0636. Pulling a permit for your reroof and getting the final inspection keeps your records clean before a sale.",
+   "src": "https://redondo.org/departments/community_development/building_and_safety/residential_building_reports.php",
+   "src_name": "City of Redondo Beach, Residential Building Reports"
+  }
+ ]
+}

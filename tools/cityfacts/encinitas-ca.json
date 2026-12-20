@@ -1,0 +1,27 @@
+{
+ "key": "Encinitas|CA",
+ "office": "City of Encinitas Building Division (Development Services)",
+ "src": "https://encinitasca.gov/government/departments/applications-and-information/re-roof-permit-application",
+ "src_name": "City of Encinitas, Re-Roof Permit Application",
+ "facts": [
+  "The city has a dedicated Re-Roof Permit Application, and documents are uploaded through the city's online CSS portal.",
+  "Applicants should gather a Grant Deed, the Building & Trade supplemental application, an Owner Authorization Affidavit and a California State Energy Efficiency (Title 24) compliance form before applying.",
+  "A Certificate of Roof Covering Installation, a Re-Roof supplemental application and an Owner-Builder Information and Acknowledgment may also be required.",
+  "A business applying for the permit also needs a city business registration, which can be completed at the end of the submittal."
+ ],
+ "faq": "Yes: Encinitas has a specific Re-Roof Permit Application, filed through the city's online CSS portal with a Title 24 energy compliance form and an owner authorization affidavit.",
+ "notes": [
+  {
+   "h": "Wildfire roof rules in high hazard areas",
+   "p": "Parts of Encinitas sit in a Very High Fire Hazard Severity Zone, and building there follows California's wildfire rules in Chapter 7A of the building code. A fire protection plan filed with the city for a housing project in such a zone shows what those rules mean for roofs. It calls for a Class A roof assembly installed per its listing and the maker's instructions. Roof valleys need metal flashing at least 0.019 inch thick (No. 26 gage) over a 36 inch wide layer of 72 pound cap sheet. Gaps between the roof covering and the deck must be blocked against flames and embers. Gutters and downspouts must be metal or noncombustible and built to keep leaves from piling up, and attic vents are not allowed in eaves or soffits. The plan also cites the 2014 Poinsettia fire and the 1996 Harmony fire as regional examples. If your home is in a mapped fire zone, ask about these items before you pick a new roof.",
+   "src": "https://encinitasca.gov/home/showpublisheddocument/5457/638066180733370000",
+   "src_name": "City of Encinitas, Fire Protection Plan for Piraeus Point (Appendix O)"
+  },
+  {
+   "h": "The December 1, 2026 North County storm",
+   "p": "On Tuesday, December 1, 2026, heavy rain and wind hit San Diego's North County, and a flash flood warning covered much of the area that afternoon, KPBS reported. In Encinitas, a mobile home park in Leucadia flooded, with residents estimating the water at about two to three feet deep near a clogged drain. The city's fire chief said a falling tree landed on four vehicles, did major damage and also struck a structure, though no one was hurt. Around the region, flooding closed on-ramps to eastbound Highway 78 and lanes of northbound Interstate 5 between Palomar Airport Road and Cannon Road. Beach access at Beacon Beach and Grandview Beach was closed after earlier king tides and high surf caused erosion and bluff failures. Clearing gutters and checking flashing in the fall helps the first big storm drain off instead of backing up into the house.",
+   "src": "https://www.kpbs.org/news/environment/2026/12/01/san-diegos-north-county-hit-by-heavy-rains-and-winds-faces-flooding",
+   "src_name": "KPBS, San Diego's North County hit by heavy rains and winds, faces flooding"
+  }
+ ]
+}
