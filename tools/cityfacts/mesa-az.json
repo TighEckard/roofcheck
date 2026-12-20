@@ -1,0 +1,33 @@
+{
+ "key": "Mesa|AZ",
+ "office": "City of Mesa Permit Services, 55 N. Center Street, Mesa, AZ 85201 (480-644-4273)",
+ "src": "https://www.mesaaz.gov/Business-Development/Development-Services/Building-Permit-Plan-Review/Residential-Construction/Residential-Construction-FAQ",
+ "src_name": "City of Mesa, Residential Construction Frequently Asked Questions",
+ "facts": [
+  "A roof may be replaced with the same type of material or better when the manufacturer's installation instructions are followed; the city's FAQ does not list a permit for this.",
+  "Roof replacement on a historic home requires approval from the Planning Division.",
+  "If an emergency repair needs a permit, the construction permit application must be submitted by the next business day.",
+  "Certified solar systems installed by a licensed Arizona contractor need no construction permit unless new electric meters or circuits are added, and historic homes need Planning approval."
+ ],
+ "faq": "Mesa's residential FAQ says a roof can be replaced with the same type of material or better, following the manufacturer's instructions, without a permit being listed, but historic homes need Planning approval first.",
+ "notes": [
+  {
+   "h": "Replacing a roof in Mesa: what the city says",
+   "p": "Mesa's residential construction FAQ takes a fairly light approach to reroofing. The city says owners can replace a roof with the same type of material or a better one, as long as the work follows the manufacturer's installation instructions, and the FAQ does not list a construction permit for that kind of swap. Two exceptions matter. First, if the house is historic, the Planning Division has to approve the roof replacement. Second, if an emergency repair is the kind of work that does need a permit, the construction permit application is due by the next business day. Rooftop solar follows a similar pattern: certified systems installed by a licensed Arizona contractor need no construction permit, but adding a new electric meter or circuit does, and historic homes again need Planning approval. Questions go to Permit Services at 55 N. Center Street, open Monday through Thursday from 7:00 am to 6:00 pm, or to Planning for historic properties.",
+   "src": "https://www.mesaaz.gov/Business-Development/Development-Services/Building-Permit-Plan-Review/Residential-Construction/Residential-Construction-FAQ",
+   "src_name": "City of Mesa, Residential Construction Frequently Asked Questions"
+  },
+  {
+   "h": "Mesa's historic districts and design review",
+   "p": "Mesa has eight locally designated historic districts on the Mesa Historic Properties Register: Evergreen, Flying Acres, Fraser Fields, Glenwood/Wilbur, Robson, Temple, West Second Street and West Side-Clark. All but Flying Acres are also listed on the National Register of Historic Places. Lehi and Washington-Escobedo are recognized as heritage neighborhoods rather than historic districts. Changes to locally designated properties go through the city's Certificate of Appropriateness process, which checks that a project will not harm the integrity of a landmark or district. City staff review applications, and the Historic Preservation Board helps apply the design guidelines. The city has also proposed code changes that would add an expedited certificate for emergency repairs and set maintenance standards for designated properties. If your home sits in one of these districts, contact the Historic Preservation Office at 55 N. Center Street or 480-644-2385 before choosing new roofing materials or adding solar panels.",
+   "src": "https://www.mesaaz.gov/residents/historic-preservation-office",
+   "src_name": "City of Mesa, Historic Preservation Office"
+  },
+  {
+   "h": "Roof styles in the Evergreen Historic District",
+   "p": "The Evergreen Historic District, just beyond Mesa's original town site, gives a good picture of the city's older housing. It was designated as a local historic district and listed on the National Register in 1999, with the National Register listing amended in 2018. The district has 197 single-family homes, 125 of which contribute to its historic character, and its period of significance runs from 1910 to 1948. Several styles appear side by side. Bungalows, built from about 1910 to 1940, have medium-pitched roofs and large front porches. Period Revival homes arrived in the mid-1920s, including Tudor houses with steep roofs and Spanish Colonial houses with stucco walls and tile roofs, along with Pueblo and Colonial Revival designs. Ranch houses, which became the main style after World War II, sit under low-pitched roofs. Owners reroofing in Evergreen should match the pitch and material that suit their home's style.",
+   "src": "https://www.mesaaz.gov/Business-Development/Development-Services/Planning/Historic-Preservation/Evergreen-Historic-District",
+   "src_name": "City of Mesa, Evergreen Historic District"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Milwaukee|WI",
+ "office": "Department of Neighborhood Services, Plan Exam & Permits, 809 N. Broadway, 1st Floor, Milwaukee, WI 53202",
+ "src": "https://city.milwaukee.gov/DNS/permits/PermitChecklist",
+ "src_name": "City of Milwaukee Department of Neighborhood Services, Does It Need a Permit?",
+ "facts": [
+  "A new roof built with new rafters requires a permit.",
+  "Tearing off shingles, replacing shingles and installing new shingles are each listed as \"Maybe\" needing a permit; the city asks owners to call 414-286-8210 to find out.",
+  "On historic properties, no exterior changes may be made until the owner obtains a Certificate of Appropriateness from the Historic Preservation Commission.",
+  "Plan Exam & Permits is at 809 N. Broadway, 1st Floor, open 8:00 AM to 4:30 PM on weekdays, with Wednesday limited to drop-off, pick-up and payment."
+ ],
+ "faq": "It depends: Milwaukee lists shingle replacement as a \"maybe\" and asks owners to call 414-286-8210, while a new roof with new rafters always needs a permit.",
+ "notes": [
+  {
+   "h": "Wisconsin's 24-hour rain record fell in Milwaukee",
+   "p": "Between the evening of August 9 and the morning of August 10, 2025, a rain gauge on the flat roof of James Madison High School on Milwaukee's northwest side caught 14.55 inches of rain in under 24 hours. In December 2025, NOAA's National Centers for Environmental Information announced that a State Climate Extremes Committee had verified the total as Wisconsin's new statewide 24-hour record. The old mark was 11.72 inches near Mellen in Ashland County, set on June 24, 1946. Reviewers visited the site and found the gauge calibrated, maintained and unobstructed. The rain came from repeated rounds of thunderstorms along a front that stalled over southeast Wisconsin, and it caused river and street flooding, damaged roads and buildings, and led to many water rescues. Rain that heavy tests every roof. Clear gutters and downspouts, sound flashing around chimneys and vents, and good drainage on flat roofs all help keep water outside where it belongs.",
+   "src": "https://www.ncei.noaa.gov/news/new-24-hour-precipitation-record-confirmed-wisconsin",
+   "src_name": "NOAA National Centers for Environmental Information, New 24-hour precipitation record confirmed for Wisconsin"
+  },
+  {
+   "h": "STRONG Homes loans can cover a failing roof",
+   "p": "Milwaukee homeowners who need roof work they cannot easily pay for may qualify for the city's STRONG Homes Loan program, run through the Neighborhood Improvement Development Corporation. It serves owner-occupants of one- to four-family homes anywhere in the city, with an assessed value of $290,000 or less, who have lived there at least 12 months and earn up to 150% of area median income. Roof repair or replacement qualifies when there is an active leak into living space, when insurance was cancelled because of the roof, or when the roof has reached the end of its useful life. Loans run from $1,000 to $25,000 over up to 15 years, at 0% interest below 60% of median income and 3% above it. Owners who stay ten years get 25% of the principal forgiven, up to $5,000. Homeowners collect bids from licensed contractors, and a city rehab specialist checks the work before contractors are paid.",
+   "src": "https://city.milwaukee.gov/DCD/NIDC/STRONGloan",
+   "src_name": "City of Milwaukee, NIDC STRONG Homes Loan Program"
+  },
+  {
+   "h": "Permits and historic homes in Milwaukee",
+   "p": "Milwaukee's Department of Neighborhood Services keeps a public checklist that answers the question of whether a job needs a permit. For roofs, the answer depends on the work. Building a new roof with new rafters always needs a permit. Tearing off old shingles, replacing shingles or putting on new shingles are listed as maybe, and the city asks owners to call 414-286-8210 to sort out their particular case before work starts. The checklist adds an important rule for older neighborhoods: if your home is a designated historic property, no exterior change may be made until you get a Certificate of Appropriateness from the Historic Preservation Commission, no matter what the permit table says. If your home is historic, check with the commission before you pick new roofing materials. Plan Exam and Permits is located at 809 North Broadway, on the first floor, and is open weekdays from 8:00 AM to 4:30 PM.",
+   "src": "https://city.milwaukee.gov/DNS/permits/PermitChecklist",
+   "src_name": "City of Milwaukee Department of Neighborhood Services, Does It Need a Permit?"
+  }
+ ]
+}

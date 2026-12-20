@@ -1,0 +1,26 @@
+{
+ "key": "Salina|KS",
+ "office": "City of Salina Building Services, 300 W Ash, Room 205, Salina, KS, (785) 309-5715",
+ "src": "https://www.salina-ks.gov/when-do-i-need-a-permit",
+ "src_name": "City of Salina, When do I need a permit?",
+ "facts": [
+  "The city requires a permit whenever a building is built, added to, remodeled, renovated, repaired, altered or converted, unless the work is on the exempt list.",
+  "The exempt list on the page covers sheds of 120 square feet or less and finish work such as sheet rock, painting, papering and cabinet replacement; roofing is not on it.",
+  "Building Services is at 300 W Ash, Room 205, and is open Monday through Friday from 8:00 AM to 5:00 PM."
+ ],
+ "faq": "Salina requires a permit for building repairs and alterations unless the work is exempt, and roofing is not among the exemptions the city lists, so check with Building Services before you start.",
+ "notes": [
+  {
+   "h": "The May 19, 2024 storm and its 100 mph gust",
+   "p": "Sunday, May 19, 2024 is a date many Salina homeowners remember. The National Weather Service office in Wichita traced a supercell that formed near Hays in the early afternoon and produced tornado reports in Russell and Ellsworth counties before it reached Saline County. Around 5:40 to 6:00 PM, hail fell across the Salina area, with reports of 1.50 inches two miles north-northwest of town and 1.75 inches two miles north of town. The weather station at Salina Airport then measured a 100 mph gust at 5:59 PM. Power lines and trees came down in Salina, and Crawford Street flooded between Front and 3rd. Later that evening the storms grew into a derecho that pushed 70 to 90 mph winds through Hutchinson and Newton. Hail near two inches and a triple-digit gust can crack shingles, strip granules and loosen flashing all at once. After a storm like this, look over your roof from the ground and photograph any damage before calling your insurer.",
+   "src": "https://www.weather.gov/ict/event_20240519",
+   "src_name": "National Weather Service Wichita, May 19, 2024 supercell and derecho"
+  },
+  {
+   "h": "Repair help through the city's NRRP",
+   "p": "Salina runs a home repair effort called the Neighborhood Repair and Rehabilitation Program, or NRRP. The city received a grant of $999,999 from the Federal Home Loan Bank's Affordable Housing Program in December 2023, and the project period runs through December 2027. The money is aimed at Saline County Census Tract 3, and the city gives priority to homes in the area bounded by State Street on the north, Ninth Street on the east, South Street on the south and Broadway on the west. Only owner-occupied homes qualify, and the household has to meet income limits. To apply, homeowners can fill out the online form or visit the Community Relations Division at the City/County Building, 300 W. Ash, Room 101. Bring the application, your latest mortgage statement if you have one, proof of homeowner's insurance and proof of income for every adult in the household. Participants also complete a free homeownership course. If your roof is failing and you live in that part of town, ask the division whether the work fits the program.",
+   "src": "https://salina-ks.gov/homerehabgrants",
+   "src_name": "City of Salina, Neighborhood Repair & Rehabilitation Program (NRRP)"
+  }
+ ]
+}

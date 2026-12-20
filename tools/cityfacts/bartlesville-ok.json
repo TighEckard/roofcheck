@@ -1,0 +1,27 @@
+{
+ "key": "Bartlesville|OK",
+ "office": "City of Bartlesville Building and Construction Services Division, 401 S. Johnstone Ave., Bartlesville, OK 74003, 918.338.4244",
+ "src": "https://www.cityofbartlesville.org/departments/community-development/building-services/",
+ "src_name": "City of Bartlesville, Building and Construction Services",
+ "facts": [
+  "The city requires a building permit for any structural construction, alteration, demolition, remodel or reconstruction.",
+  "Re-roofing and roofing projects that involve changes to the roof structure or framework are listed as work needing a building permit.",
+  "The Building and Construction Services Division provides inspections for all residential and commercial construction projects.",
+  "Residents can call 918.338.4244 to check whether a project needs a permit."
+ ],
+ "faq": "The City of Bartlesville requires a building permit for roofing work that changes the roof structure or framing, and you can call 918.338.4244 to confirm whether a straight re-roof on your house needs one.",
+ "notes": [
+  {
+   "h": "The May 6, 2024 EF4 tornado",
+   "p": "On the night of May 6, 2024, a single long-track tornado crossed Osage and Washington counties and finished on the edge of Bartlesville. The National Weather Service office in Tulsa rated it EF4, with estimated peak winds of 165 to 175 mph. Its preliminary survey traced a path 39.1 miles long and at least 1,500 yards across at its widest, starting near Osage at 9:12 p.m. and ending just south-southeast of Dewey at 10:05 p.m. One person died. The worst destruction was in Barnsdall, but the tornado then tracked across the southern part of Bartlesville and on through the east side of town, where many trees were snapped or uprooted and numerous homes and businesses were damaged. A line of storms merged with the parent supercell and ended the tornado on the northeast side of the city. Roof damage here often comes with fallen limbs and blowing debris, so after a severe storm check the decking, flashing and gutters as well as the shingles, and take photos before cleanup.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202405101621-KTSA-NOUS44-PNSTSA",
+   "src_name": "National Weather Service Tulsa, Public Information Statement on May 6, 2024 tornadoes (via Iowa Environmental Mesonet)"
+  },
+  {
+   "h": "Hiring a licensed roofer after a storm",
+   "p": "After strong storms moved through on July 4, 2026, the City of Bartlesville reminded residents that anyone doing roofing work in town needs the right licenses. In a July 7, 2026 notice, the city said roofers, general contractors, and electrical, plumbing and mechanical contractors must all be licensed by the City of Bartlesville. Every one of those trades except general contractors must also hold a license from the State of Oklahoma. To get a local license, a contractor has to meet the city's minimum bonding and insurance requirements. The notice warned that unlicensed contractors, along with fencing and tree-trimming outfits, tend to appear after storm damage hoping to take advantage of homeowners. The city's Community Development Department urged residents to confirm that any provider is licensed and insured, avoid paying large sums up front, gather more than one quote, and always get the agreement in writing. Suspected fraud should be reported to local authorities. Questions can go to Community Development at 918.338.4238.",
+   "src": "https://www.cityofbartlesville.org/reminder-city-state-licensing-required-for-contractors/",
+   "src_name": "City of Bartlesville, Reminder: City, State licensing required for contractors"
+  }
+ ]
+}
