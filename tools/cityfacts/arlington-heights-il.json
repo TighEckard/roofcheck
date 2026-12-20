@@ -1,0 +1,31 @@
+{
+ "key": "Arlington Heights|IL",
+ "office": "Village of Arlington Heights Building & Life Safety Department",
+ "src": "https://cms2.revize.com/revize/arlington/Re-Roof%20Residential%20Single%20Family.pdf",
+ "src_name": "Village of Arlington Heights, Re-Roof Residential Single Family permit requirements",
+ "facts": [
+  "A single-family re-roof needs a Re-Roof Residential Single Family permit, applied for through the village's Civic Access Portal; choosing the wrong permit type gets the application declined.",
+  "The application needs the contractor's proposal with scope and cost, a signed asphalt shingle re-roofing requirements acknowledgment form, and a copy of the state roofing license.",
+  "The roofing contractor must hold both a Village of Arlington Heights contractor's license and an Illinois state roofer's license.",
+  "New roofing cannot be installed over a roof that already has two or more layers; the existing covering must be removed first.",
+  "Ice and water shield must extend two feet past the inside of the exterior wall, and valleys need a 3-foot-wide ice and water underlayment.",
+  "Asphalt shingles must be labeled Class C or better and are not allowed on slopes under 2 in 12.",
+  "The permit is closed out by returning a signed installation affidavit to the department; skylight work requires a review of up to 5 business days.",
+  "Dumpsters must be kept on private property. The department can be reached at (847) 368-5560 or building@vah.com."
+ ],
+ "faq": "Yes: Arlington Heights requires a Re-Roof Residential Single Family permit, and the roofer must hold both a village contractor's license and a state roofing license.",
+ "notes": [
+  {
+   "h": "Why Arlington Heights brought back roof permits",
+   "p": "Arlington Heights has an unusual history with roof permits: it dropped the requirement and then restored it. The village eliminated the permit in late 2019, when building officials argued that inspectors were not actually climbing onto roofs, so the permit gave homeowners a false sense of security. About two years later, the village board voted to put the requirement back into the municipal code for both homes and commercial buildings. The reasoning was the paper trail: a permit on file makes it easier to hold a contractor accountable under state law if poor workmanship turns up later, and prospective buyers had been filing public records requests to find out when a roof was last replaced. Under the restored rules, a residential roofing permit costs $75, a garage roof $25, and commercial roofing $125 plus a $70 plan review fee. Inspectors still do not inspect the roofing itself, so homeowners should check the contractor's licenses and keep their own records of the job.",
+   "src": "https://www.dailyherald.com/?p=200861",
+   "src_name": "Daily Herald, Arlington Heights reinstates roof permit requirement two years after nixing it"
+  },
+  {
+   "h": "The December 1951 Arlington Heights tornado",
+   "p": "The first tornado ever documented in the eight-county metro area during winter touched down just north of Arlington Heights on the evening of December 6, 1951. A squall line ahead of a cold front, following an unusually warm day in the mid-60s, spun up a tornado around 7:45 p.m. that the National Weather Service now rates F1, or roughly EF1 with winds of about 90 to 110 mph. It tracked about 3 miles northeast, from a mile north of Arlington Heights to just east of Buffalo Grove, mostly over open farm fields. Even so, it broke windows and damaged a chimney on a house along Rand Road, shifted the roof of a house near Buffalo Grove Road, and wrecked barns, chicken houses, and a garage. The event was long logged as thunderstorm wind until an old local newspaper story led forecasters to review it and confirm the tornado.",
+   "src": "https://www.weather.gov/lot/1951dec06",
+   "src_name": "National Weather Service Chicago, December 6, 1951 Tornadoes"
+  }
+ ]
+}

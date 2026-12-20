@@ -1,0 +1,30 @@
+{
+ "key": "Fort Lauderdale|FL",
+ "office": "City of Fort Lauderdale Development Services Department, Building Services",
+ "src": "https://fortlauderdale.gov/home/showpublisheddocument/1606/637468457209370000",
+ "src_name": "City of Fort Lauderdale, Roof Permit Checklist (Form RPC)",
+ "facts": [
+  "A roof job needs a building permit, which is reviewed for building, mechanical and flood requirements.",
+  "The minimum submittal is the roofing application packet plus the Miami-Dade County Notice of Acceptance (NOA) for the roofing products, available from the point of purchase.",
+  "A Notice of Commencement must be recorded and posted on the job site before the first inspection when the job costs $5,000 or more.",
+  "All re-roofs need a Statement of Responsibilities Regarding Asbestos and a Rooftop Equipment Affidavit along with the HVHZ Uniform Permit Application.",
+  "Single-family re-roofs on homes assessed at $300,000 or more also need the assessed valuation and a notarized Hurricane Mitigation Affidavit.",
+  "A Water Barrier/Sheathing Renailing Affidavit must be on site before the tin-cap inspection.",
+  "Reinstalling an existing rooftop solar system needs its own permit before the roofing permit can be finaled."
+ ],
+ "faq": "Yes: Fort Lauderdale requires a building permit for roofing work, submitted with a roofing application packet and Miami-Dade product approvals (NOAs).",
+ "notes": [
+  {
+   "h": "High-Velocity Hurricane Zone re-roof rules",
+   "p": "Fort Lauderdale sits in Florida's High-Velocity Hurricane Zone, and the city's roof permit checklist shows what that means in practice. Products need a Miami-Dade Notice of Acceptance, and the contractor must walk the owner through a required notice that explains, among other things, that wood decks may need renailing, that ponding water should be corrected and that existing attic ventilation cannot be reduced. Before the tin-cap inspection, an affidavit on deck renailing and the secondary water barrier must be on site; for plywood decks the checklist cites 8d ring-shank nails at 6 inches on center. On single-family homes assessed at $300,000 or more, a re-roof also triggers a hurricane mitigation affidavit for roof-to-wall connections. Under a Broward County rules board interpretation in effect since August 12, 2021, if the retrofit costs 15 percent or less of the re-roof, the connections must be upgraded. Homeowners should budget for these items when comparing bids.",
+   "src": "https://fortlauderdale.gov/home/showpublisheddocument/1606/637468457209370000",
+   "src_name": "City of Fort Lauderdale, Roof Permit Checklist (Form RPC)"
+  },
+  {
+   "h": "April 2023: 25.91 inches in one day",
+   "p": "The storm that hit Fort Lauderdale on Wednesday, April 12, 2023 showed that the city's roofs face more than hurricanes. Preliminary National Weather Service figures put the city's rain total at 25.91 inches, with a little more than 18 inches in nearby Hollywood and over 17 inches in Dania Beach. The weather service tied the deluge to a slow-moving front working with a low-pressure system in the Gulf of Mexico. Fort Lauderdale-Hollywood International Airport stopped flights after its runways flooded and did not reopen until Friday morning, the fire department fielded 900 calls for service, and Broward County was placed under a state of emergency. Two weak EF0 tornadoes were also confirmed in the county that day. For a flat or low-slope roof, rain at that rate can outpace drains and scuppers, so keeping drains clear, adding overflow scuppers where required and fixing low spots that pond water are practical steps before the wet season.",
+   "src": "https://www.nbcnews.com/news/us-news/fort-lauderdale-got-25-inches-rain-unprecedented-storm-rcna79657",
+   "src_name": "NBC News, Fort Lauderdale got 25 inches of rain in unprecedented storm"
+  }
+ ]
+}

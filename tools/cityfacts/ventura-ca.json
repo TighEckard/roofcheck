@@ -1,0 +1,28 @@
+{
+ "key": "Ventura|CA",
+ "office": "City of Ventura Building & Safety Division",
+ "src": "https://www.cityofventura.ca.gov/DocumentCenter/View/460/Residential-Permits-Required-YES-NO",
+ "src_name": "City of Ventura, Residential Permits Required: Yes/No",
+ "facts": [
+  "A re-roof of a detached one- or two-family home requires a residential building permit.",
+  "Roof repairs limited to no more than 40 square feet of weatherproof roof coating are treated as repairs and do not need a permit.",
+  "Repairs that go past the roof covering into the required underlayment or structural elements require a permit.",
+  "Owners in the Pierpont or Ventura Keys areas are asked to check with Planning before starting work.",
+  "Building & Safety can be reached at (805) 654-7869."
+ ],
+ "faq": "Yes: the City of Ventura requires a building permit for a re-roof, though small coating repairs of no more than 40 square feet do not need one.",
+ "notes": [
+  {
+   "h": "The Thomas Fire and Ventura's rebuild rules",
+   "p": "The Thomas Fire broke out around 10 p.m. on December 4, 2017, and the city declared a local emergency that same night. By the time it was out, the fire had burned 281,893 acres and damaged or destroyed 1,063 homes across Ventura and Santa Barbara counties, and 644 of those homes were inside Ventura city limits. To speed recovery, the city created a Thomas Fire Rebuild Overlay Zone and later extended it by ordinance through December 4, 2022. Rebuilds that matched zoning or the old permitted footprint got expedited review, with a target of 14 business days for the first plan check. One-story rebuilds could reach 15 feet, add up to 10 percent more floor area, and change roof pitch or ridgeline direction. Impact fees were waived for legally permitted homes, but regular building and fire fees still applied, and every rebuild had to meet current state and local building and fire codes, including today's roofing rules.",
+   "src": "https://cityofventura.ca.gov/DocumentCenter/View/14189/2018-016_CityCouncil-Ordinance",
+   "src_name": "City of Ventura, Ordinance No. 2018-016 (Thomas Fire Rebuild Overlay Zone)"
+  },
+  {
+   "h": "Wildfire roofing rules in Ventura's high fire areas",
+   "p": "New buildings inside areas that the Ventura Fire Department defines as High Fire Hazard Areas must follow the wildfire construction chapter of the state building and residential codes. The city's Building and Safety handout spells out the roof-related pieces. Roof coverings must be Class A or noncombustible fire-retardant materials, or otherwise approved by the city's chief building official. Eaves and soffits must be noncombustible or ignition-resistant, or backed by a layer of 5/8-inch Type X gypsum, though solid wood rafter tails at least 2 inches thick are allowed. Roof and attic vents need noncombustible, corrosion-resistant metal mesh with openings between 1/16 and 1/8 inch, small enough to stop most embers. Eave and cornice vents are only allowed if they resist flames and embers and either the attic has sprinklers or the vent sits more than 12 feet above the ground on an ignition-resistant wall. Homeowners near the city's wildland edges should ask Building and Safety how these rules apply before choosing replacement materials.",
+   "src": "https://cityofventura.ca.gov/DocumentCenter/View/11301/BS-641-High-Fire-Requirements?bidId=",
+   "src_name": "City of Ventura Building & Safety, BS 641 High Fire Requirements"
+  }
+ ]
+}

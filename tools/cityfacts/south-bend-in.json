@@ -1,0 +1,29 @@
+{
+ "key": "South Bend|IN",
+ "office": "City of South Bend Building Department",
+ "src": "https://southbendin.gov/wp-content/uploads/2025/07/RESIDENTIAL-PERMITTING-PROCESS.pdf",
+ "src_name": "City of South Bend, Residential Permitting Process",
+ "facts": [
+  "Remodeling work worth more than $500, including roofing, requires a building permit.",
+  "Work that needs a permit must be done by a registered contractor, though owners may do their own construction.",
+  "Applications are available at the Building Department office or online, and can be submitted in person or by mail.",
+  "A complete residential permit application can usually be issued the same day.",
+  "Work done without a permit is subject to triple permit fees and possible zoning fines.",
+  "The Building Department is at 125 S. Lafayette Blvd., Suite 100, and can be reached at 574-235-9554 or building@southbendin.gov."
+ ],
+ "faq": "Yes: South Bend requires a building permit for remodeling work worth more than $500, and roofing is specifically included.",
+ "notes": [
+  {
+   "h": "The August 11, 2026 derecho and hail in St. Joseph County",
+   "p": "On August 11, 2026, a derecho swept across northern Indiana, and South Bend got hit twice the same day. Early that morning, storms dropped hail across St. Joseph County, with stones of 1.25 inches reported northwest of the city and 1-inch hail reported at several spots around South Bend just before 7 a.m. Mishawaka saw hail near 0.9 inches. Around midday the main wind line arrived, and the National Weather Service estimated gusts near 60 mph northwest of South Bend, where tree limbs came down onto roads. Nearby towns fared worse: Plymouth measured 75 mph, and the strongest gust anywhere in the derecho, 99 mph, was recorded in Gary. For South Bend homeowners, a day like this means two separate inspections are worth doing: look for bruised or cracked shingles from the hail, and for lifted tabs, missing shingles, or limb damage from the wind. Insurance claims usually need to be filed promptly after storm dates like this one.",
+   "src": "https://www.weather.gov/iwx/SevereWx_Derecho_Aug11th2026",
+   "src_name": "National Weather Service Northern Indiana, August 11, 2026 Derecho"
+  },
+  {
+   "h": "Historic districts and landmark review",
+   "p": "South Bend and unincorporated St. Joseph County share a single Historic Preservation Commission, a nine-member board that oversees designated landmarks and local historic districts. Since 1973 the commission has helped protect about 200 local landmarks and 9 local historic districts, and surveys have identified roughly 6,000 sites and buildings considered outstanding, notable, or contributing. Once a property is designated, exterior work falls under the commission's preservation standards, and owners or their contractors apply for a Certificate of Appropriateness that covers the specific work listed. A certificate is good for one year from the date it is issued. Some projects can be approved by staff without going before the full commission; others are heard at the regular meeting on the third Monday of each month at 6 p.m. in City Hall, with applications due two weeks ahead. Owners of older homes should check whether their property is a landmark or in a district before planning a reroof, so the review fits into the project schedule.",
+   "src": "https://southbendin.gov/department/community-investment/historic-preservation-commission",
+   "src_name": "City of South Bend, Historic Preservation Commission"
+  }
+ ]
+}
