@@ -1,0 +1,28 @@
+{
+ "key": "Elkhart|IN",
+ "office": "City of Elkhart Permit Center",
+ "src": "https://cityofelkhartin.gov/departments/permit-center/permit-center-faq/",
+ "src_name": "City of Elkhart, Permit Center FAQ",
+ "facts": [
+  "Roof replacement involving shingles covering more than 100 square feet typically requires a permit.",
+  "Roof replacement and siding projects typically need only a building permit and may not need a zoning review.",
+  "Roofing inspections are part of the city's building inspections and can be requested by the contractor or the homeowner, including through the online permitting portal.",
+  "A property owner, contractor or authorized agent may apply for a building permit; special licensing applies only to demolition, electrical, mechanical and plumbing work.",
+  "Fees vary by permit type and project scope and are listed in the city's fee schedules; the Permit Center is at 229 S. 2nd Street, (574) 296-9331."
+ ],
+ "faq": "Yes, if you are replacing shingles over more than 100 square feet: Elkhart typically requires a building permit for a roof replacement, and the work gets a roofing inspection.",
+ "notes": [
+  {
+   "h": "The Palm Sunday tornadoes of 1965",
+   "p": "On Palm Sunday, April 11, 1965, violent tornadoes tore across Elkhart County, according to the National Weather Service office in Northern Indiana. One F4 tornado traveled about 21 miles from Wakarusa to northwest of Middlebury, killed 14 people and destroyed the Midway Trailer Park in Dunlap. A second F4 ran about 22 miles from northeast of Goshen toward Orland and flattened homes near Rainbow Lake and Shore. A third F4, first rated F5, crossed from southeast of South Bend through Elkhart County to near Shipshewana over a 37 mile path. It became the second violent tornado to hit Dunlap that evening, wiping out the Sunnyside and Kingston Heights subdivisions and a truck stop, and it was tied to 36 deaths. The weather service notes two of these tornadoes may have reached F5 strength. After any severe spring storm, it pays to check for lifted shingles and loose flashing.",
+   "src": "https://www.weather.gov/iwx/1965_palmsunday_50",
+   "src_name": "National Weather Service Northern Indiana, Palm Sunday 1965 Tornado Outbreak 50th Anniversary"
+  },
+  {
+   "h": "Owner-Occupied Rehabilitation Program",
+   "p": "The City of Elkhart offers an Owner-Occupied Rehabilitation Program for low to moderate income homeowners, funded by the U.S. Department of Housing and Urban Development. It works through zero percent interest forgivable loans. To qualify, you must own and live in a single family home in the city (mobile homes are not eligible), be named on the deed, be current on property taxes and home insurance, and have a household income at or below 80 percent of area median income. The program brochure lists that limit as $50,150 for one person, $71,600 for a household of four and $94,550 for eight. Roof repair is on the list of eligible repairs, along with electrical, plumbing, heating and cooling, siding and other work. Repairs are limited to what is needed to deal with disaster damage or an urgent threat to health and safety, and the program does not cover remodeling. Applicants need their deed, tax and insurance proof, and income records for each adult in the home.",
+   "src": "https://www.cityofelkhartin.gov/media/222hhg0n/ada-web-brochure.pdf",
+   "src_name": "City of Elkhart, Owner-Occupied Rehabilitation Program Brochure"
+  }
+ ]
+}

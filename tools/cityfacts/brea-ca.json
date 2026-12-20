@@ -1,0 +1,28 @@
+{
+ "key": "Brea|CA",
+ "office": "City of Brea Building & Safety Division",
+ "src": "https://www.cityofbrea.gov/DocumentCenter/View/14660/Template---Reroof-Permit-Submittal-Guidelines",
+ "src_name": "City of Brea, Reroof Permit Submittal Guidelines",
+ "facts": [
+  "A reroof permit submittal needs complete roofing material specifications, the roof's square footage, the project valuation, the occupancy use and pages 1 to 3 of the form completed and signed.",
+  "Only 2 layers of roofing are allowed: 1 existing layer plus 1 new layer.",
+  "New roofing must be a Class A rated material, and an ICC ESR report for the product is part of the submittal.",
+  "Applicants also file the full Building Permit Application and a construction and demolition waste management plan through Green Halo (Brea.WasteTracking.com).",
+  "Questions go to building@cityofbrea.gov or 714-990-7600."
+ ],
+ "faq": "Yes: the City of Brea has a reroof permit process that requires material specifications, square footage and valuation, a Class A rated roofing product and no more than two layers of roofing (one existing plus one new).",
+ "notes": [
+  {
+   "h": "What the 2008 Freeway Complex Fire taught about roofs",
+   "p": "The Freeway Complex Fire started on the morning of November 15, 2008, and was declared under control on November 19 after burning 30,305 acres, according to the Orange County Fire Authority's after-action report. In Brea, four homes were destroyed and six were damaged. Strong, dry winds drove the fire: a weather station in Freemont Canyon recorded 43 mph sustained winds with gusts to 61 mph and 8 percent humidity at 9 a.m., and crews faced gusts up to 70 mph at one point. The report found that homes were lost mostly to wind-blown embers rather than direct flames. Embers got in through the open ends of barrel-shaped clay tiles, loose flashing, roof valleys, gutters packed with leaves, open eaves and attic vents. The report also notes that newer state rules call for a Class A roof assembly on new and rebuilt homes in the highest fire hazard zones. If you have a tile roof, ask about bird stops at the eaves and clean gutters before fire season.",
+   "src": "https://ocfa.org/Uploads/Transparency/OCFA-AAR-Freeway%20Complex%20Fire.pdf",
+   "src_name": "Orange County Fire Authority, Freeway Complex Fire After Action Report"
+  },
+  {
+   "h": "Brea's wildfire home hardening checklist",
+   "p": "At a wildfire preparedness town hall, the City of Brea shared a checklist for making homes harder to ignite, along with an updated fire hazard severity zone map. The roof is at the top of the list: the city recommends a Class A fire rated roof, ember and flame resistant vents, and a spark arrestor on the chimney. It also suggests a noncombustible cover on gutters and blocking the gaps between the roof covering and the sheathing with noncombustible bird stops. Gaps in siding or around the garage door wider than 1/8 inch should be sealed. Around the house, Zone Zero right next to the walls should be kept free of dead plants, bark and mulch, with branches kept 10 feet from any chimney. Within 30 feet, grass should be cut to 4 inches or less. The same presentation recalls the 2008 Freeway Complex Fire, which burned 30,305 acres, destroyed 187 homes and caused about $150 million in property loss across the area.",
+   "src": "https://www.cityofbrea.gov/DocumentCenter/View/17969/Wildfire-Preparedness-Townhall-Presentation",
+   "src_name": "City of Brea, Wildfire Preparedness Townhall Presentation"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Hagerstown|MD",
+ "office": "City of Hagerstown Permits Office",
+ "src": "https://hagerstownmd.org/221/Building-Permits",
+ "src_name": "City of Hagerstown, Building Permits",
+ "facts": [
+  "A permit is required to repair or replace a roof when more than 20% of the roof sheathing or decking will be replaced.",
+  "A permit is also required when the type of roofing is changing or when a new roof is installed over an existing one.",
+  "No more than two layers of shingles may be applied.",
+  "Contractors must request inspections through the City's online inspection portal once permitted work is complete.",
+  "The Permits Office is at City Hall, 1 E. Franklin St., phone 301-739-8577."
+ ],
+ "faq": "Sometimes: the City of Hagerstown requires a permit when more than 20% of the roof decking is replaced, when the roofing type changes or when a new roof goes over an existing one, and it allows no more than two layers of shingles.",
+ "notes": [
+  {
+   "h": "The April 19, 2025 wind storm",
+   "p": "On the evening of Saturday, April 19, 2025, a severe thunderstorm strengthened as it crossed Washington County and pushed a damaging west wind through Hagerstown, according to the National Weather Service office in Sterling. The Hagerstown airport measured a peak gust of 75 mph at 10:00 PM, a state highway sensor at Ringgold recorded 70 mph, and gusts in downtown Hagerstown were estimated at 60 to 90 mph. Roofs took much of the damage downtown. Part of a building's roof was ripped off near South Potomac Street and West Antietam Street, half of an older building's roof peeled away at National Pike and East Franklin Street, and most of the roof covering came off a building at North Mulberry and East Franklin. Large sections of an industrial roof on Pope Avenue landed on nearby homes. Outside the city, the worst damage was around Clear Spring and Maugansville, where barns were partly unroofed and homes lost siding. After a wind event like this, check for lifted shingles, loose edge metal and debris on the roof.",
+   "src": "https://www.weather.gov/lwx/20250419SVR",
+   "src_name": "National Weather Service Baltimore/Washington, April 19, 2025 Severe Weather"
+  },
+  {
+   "h": "Hagerstown's four historic districts",
+   "p": "Hagerstown has four locally designated historic districts: Downtown, Oak Hill, Potomac-Broadway and South Prospect Street. The city's Historic District Commission is the body tied to these districts. The city publishes a booklet called the Hagerstown Historic District Guidelines that covers the design of alterations to existing buildings and of new construction. The city says the booklet is meant to guide owners rather than dictate exact designs, with the goal of fitting new work into neighborhoods that have a strong historic identity. The city's guidelines page also links to related material on repairing historic windows and on what a historic designation means for an owner. The city's page does not list roof-specific rules, so roofing questions should go straight to city staff. If your home is in one of the four districts, call City Hall at 301-739-8577 before you choose new roofing so you know whether a design review is needed.",
+   "src": "https://hagerstownmd.org/415/Historic-District-Guidelines",
+   "src_name": "City of Hagerstown, Historic District Guidelines"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Indio|CA",
+ "office": "City of Indio Building & Safety Division",
+ "src": "https://www.indio.org/departments/community-development-department/building-safety-division/faqs",
+ "src_name": "City of Indio, Building & Safety Division FAQs",
+ "facts": [
+  "Any work that alters, repairs or improves a structure requires a building permit before any work is started.",
+  "A building inspector checks the work during construction.",
+  "The Building & Safety Division can be reached at (760) 391-4110."
+ ],
+ "faq": "Yes. The City of Indio says any repair or alteration to a structure needs a building permit before work starts, which covers replacing a roof.",
+ "notes": [
+  {
+   "h": "Cool roof rules for Indio reroofs",
+   "p": "Indio's Building & Safety Division uses a cool roof form for reroof jobs. It explains that, under section 150.2(b) of the California Energy Code, replacing more than half of a roof can trigger cool roof rules. For low-slope roofs, under 2 in 12, the new surface needs a solar reflectance of at least 0.63 and a thermal emittance of at least 0.75, or a Solar Reflectance Index of at least 75. For steeper roofs, 2 in 12 or more, the minimums are 0.20 reflectance and 0.75 emittance, or an index of 16. Products must be listed by the Cool Roof Rating Council. Homeowners who do not want a cool roof can instead choose a high-profile S tile, a radiant barrier, R-2 or better insulation above the roof deck, or a 1-inch air space under the roofing, and roof-covering solar panels also qualify. The form also calls for sealed, insulated attic ducts and at least R-38 ceiling insulation.",
+   "src": "https://indio.org/home/showpublisheddocument/522/637873583400630000",
+   "src_name": "City of Indio Building & Safety Division, Cool Roof / Non-Cool Roof Option Form"
+  },
+  {
+   "h": "Desert wind storms and power poles",
+   "p": "Strong westerly winds are a regular hazard in the eastern Coachella Valley. In mid-March 2021, the National Weather Service warned that gusts could reach 70 mph in the mountains and deserts and issued a blowing dust advisory for the San Gorgonio Pass and the Coachella Valley, NBC Palm Springs reported. That Monday afternoon, between 4:30 and 5:30 PM, the Imperial Irrigation District counted 1,652 customers without power in the eastern valley, about 1,012 of them in and near Indio. The wind knocked down 18 power poles, and poles fell across Indio Boulevard at Madison Street, closing the road in both directions. Trees also came down on Highway 111 west of Las Palmas Road. By noon the next day, 142 Indio customers were still without power, and police later said all roads had reopened. Wind like this can lift tile edges and loosen shingles, so check ridge and edge pieces after a big wind day.",
+   "src": "https://www.nbcpalmsprings.com/local-and-community/2021/03/16/gusty-winds-knock-out-electricity-topple-power-poles-in-the-coachella-valley",
+   "src_name": "NBC Palm Springs, Gusty winds knock out electricity, topple power poles in the Coachella Valley"
+  }
+ ]
+}
