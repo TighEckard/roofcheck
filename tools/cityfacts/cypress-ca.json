@@ -1,0 +1,27 @@
+{
+ "key": "Cypress|CA",
+ "office": "City of Cypress Building Division",
+ "src": "https://www.cypressca.org/departments/community-development/building-division",
+ "src_name": "City of Cypress, Building Division",
+ "facts": [
+  "Re-roofs are on the city's list of projects that require a building permit, along with window change-outs, solar panels and patio covers.",
+  "Building inspections are offered Monday through Friday from 8:00 a.m. to 4:00 p.m., and the city recommends giving two days' notice to schedule one.",
+  "A third-party processing fee of 2.5% applies to permit payments made by credit or debit card.",
+  "Permit questions go to the Building Division at (714) 229-6730 or buildingpermits@cypressca.org."
+ ],
+ "faq": "Yes, the City of Cypress lists re-roofs among the projects that require a building permit from its Building Division.",
+ "notes": [
+  {
+   "h": "Cypress design criteria for roofs",
+   "p": "The City of Cypress publishes the design numbers its Building Division expects, and several apply to roofs. The city lists an ultimate design wind speed of 110 mph, or 85 mph using the older allowable stress method. Most of Cypress is treated as wind Exposure C, which assumes fairly open terrain. A site may qualify for the milder Exposure B only if it sits at least 1,500 feet from open fields, and the design professional has to justify that choice. Roof drainage is sized for rainfall of 2 inches per hour. Cypress is in Seismic Design Category D and in California climate zone 8. Two rules apply directly to reroof jobs. If the work requires replacing roof sheathing, the new sheathing must be a radiant barrier type. And before the final inspection, the owner must complete a Smoke Detector Verification form, which can be left for the inspector or emailed ahead of the inspection request.",
+   "src": "https://www.cypressca.org/departments/community-development/building-division/design-criteria",
+   "src_name": "City of Cypress, Building Division Design Criteria"
+  },
+  {
+   "h": "Cool roof rules in climate zone 8",
+   "p": "Because Cypress falls in California climate zone 8, state energy rules can affect what roofing you pick. The California Energy Commission's 2022 fact sheet for single-family cool roofs says the rules for existing homes kick in when more than half of the roof is replaced. The sheet treats roofs with a pitch of 2 in 12 or steeper as steep-sloped and anything flatter as low-sloped. Zone 8 shows up in the sheet's alteration rules for both roof types. Only reflectance and emittance values listed in the Cool Roof Rating Council directory may be used, and unlabeled products must use default values. For steep-sloped reroofs in zones 4 and 8 through 15, the sheet lists exceptions tied to R-38 ceiling insulation, a radiant barrier, duct location, and R-2 or more insulation at the roof deck, so ask the plan checker which ones fit your home. Roof area under solar panels is also exempt. Ask for the product's rating label before you choose a shingle color.",
+   "src": "https://www.energy.ca.gov/sites/default/files/2023-08/2022_Res_SF_Cool_Roof_ada.pdf",
+   "src_name": "California Energy Commission, 2022 Single-Family Cool Roof fact sheet"
+  }
+ ]
+}

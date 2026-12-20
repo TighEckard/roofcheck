@@ -1,0 +1,27 @@
+{
+ "key": "Chattanooga|TN",
+ "office": "City of Chattanooga Land Development Office (Building Plans Review)",
+ "src": "https://register.chattanooga.gov/pay-and-apply/permits-applications/residential-modification-permit",
+ "src_name": "City of Chattanooga, Residential Modification Permit",
+ "facts": [
+  "Re-roofing is listed as work covered by the city's Residential Modification Permit, which is used for changes that do not alter the home's footprint.",
+  "The Residential Modification Permit applies to single-family homes, both attached and detached.",
+  "The same permit also covers related exterior work such as replacing a deck, repairing a porch, and replacing windows, exterior doors or siding.",
+  "Questions go to Building Plans Review in the Land Development Office at (423) 643-5894."
+ ],
+ "faq": "Yes, the City of Chattanooga lists re-roofing as work that falls under its Residential Modification Permit for single-family homes, issued through the Land Development Office.",
+ "notes": [
+  {
+   "h": "The Easter Sunday 2020 tornado",
+   "p": "Late on April 12, 2020, an EF3 tornado tore through the eastern side of Chattanooga, according to a survey by the National Weather Service office in Morristown. It touched down at 11:19 PM EDT southeast of the city and stayed on the ground for about 15.25 miles in Tennessee before ending near Ooltewah at 11:33 PM. Peak winds were estimated at 145 mph, and the path was as wide as 1,500 yards. Three people died and 19 were hurt. Near East Brainerd Road an auto parts store was flattened and nearby buildings had serious roof damage. A restaurant at a large retail building had its roof peeled back. The Drake Forest and Holly Hills neighborhoods saw heavy damage to homes, roofs and trees, and several apartment buildings in Ooltewah also lost roofing. For homeowners, this storm is a reminder to check that roof decking, straps and flashing are well fastened when a roof is replaced.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202004161807-KMRX-NOUS44-PNSMRX",
+   "src_name": "National Weather Service Morristown, Public Information Statement on April 12, 2020 Tornadoes (Iowa Environmental Mesonet archive)"
+  },
+  {
+   "h": "Roof rules in the St. Elmo historic district",
+   "p": "The St. Elmo neighborhood began to grow in the 1880s, and most of its older homes were built before 1945. The city's design guidelines name Queen Anne, Gabled Ell, Pyramid Square, American Foursquare, Craftsman Bungalow, Tudor Revival and post-war Ranch houses as common styles. Owners should keep and repair historic roofing like slate or clay tile when they can. If repair is not practical, asphalt, fiberglass or metal can be used. Fiberglass shingles should be dark gray, black, brown or dark red, and red or green may suit a Craftsman Bungalow. Metal roofs are reviewed one by one and must be at least 26 gauge, with pans at least 12 inches wide, ribs no taller than 1 inch and a smooth, non-reflective finish. Corrugated metal is not allowed. New front dormers and street-visible skylights are not allowed, and solar panels should go where they cannot be seen from the street. Swapping shingles to match what is there can be approved by phone.",
+   "src": "https://register.chattanooga.gov/sites/default/files/2024-09/Chattanooga_Historic_Guidelines_St_Elmo_9-11-2014_Final.pdf",
+   "src_name": "City of Chattanooga, St. Elmo Local Historic District Design Guidelines"
+  }
+ ]
+}

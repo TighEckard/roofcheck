@@ -1,0 +1,32 @@
+{
+ "key": "Meriden|CT",
+ "office": "City of Meriden Building Department",
+ "src": "https://www.meridenct.gov/Customer-Content/www/CMS/files/Building/Residential_work_exempt_from_permit.pdf",
+ "src_name": "City of Meriden, Residential Work Exempt From Permit",
+ "facts": [
+  "The list of residential work exempt from permit is based on the 2022 Connecticut State Building Code (2021 IRC section R105.2).",
+  "Roof covering and siding repairs are exempt only when they are limited to 25% of the roof covering and building siding within one calendar year; larger jobs need a permit.",
+  "Being exempt from a permit does not allow work that violates the building code or other laws."
+ ],
+ "faq": "Yes for a full replacement: Meriden only exempts roof repairs limited to 25% of the roof covering within one calendar year, so replacing the whole roof needs a permit.",
+ "notes": [
+  {
+   "h": "Meriden's roof design numbers",
+   "p": "The Meriden Building Department publishes the design values that homes in the city must be built to under the 2022 Connecticut State Building Code, which uses the 2021 International Residential Code. For houses, the ground snow load is 30 pounds per square foot and the design wind speed is 120 mph (ultimate). Meriden is listed as being in a hurricane-prone region, but it is not listed as a windborne debris region. Weathering is rated severe, the winter design temperature is 7 degrees, the frost line is 42 inches and the city sits in climate zone 5A. The sheet also marks the ice and water barrier requirement as yes for Meriden. Termite risk is listed as moderate to heavy. For a new roof, these numbers matter when checking that decking, fasteners and shingles are rated for the wind and snow your home has to handle.",
+   "src": "https://www.meridenct.gov/Customer-Content/www/CMS/files/Building/Meriden_Design_Criteria_2024_07.pdf",
+   "src_name": "City of Meriden, Meriden Design Criteria (2024-07)"
+  },
+  {
+   "h": "How Meriden expects asphalt shingles to go on",
+   "p": "Meriden's Building Department hands out a one-page guide to asphalt shingle installation based on the 2022 Connecticut State Building Code. Shingles are allowed only on roofs with a slope of 2:12 or steeper, and roofs between 2:12 and 4:12 need ice and water barrier from eave to ridge. On other roofs, a 4-inch strip goes over every plywood joint, underlayment covers the whole roof, and ice barrier must run from the lowest edge to at least 24 inches inside the outside wall line. Valleys get a 36-inch strip. Metal drip edge is required at eaves and rakes, lapped at least 2 inches and nailed every 12 inches. Each strip shingle needs at least 4 nails, and step flashing is required at sidewalls. The city does two inspections: one of the underlayment, ice barrier and edge metal before shingles go on, and a final once the roof is done. A job is not approved until both are passed.",
+   "src": "https://www.meridenct.gov/Customer-Content/www/CMS/files/Building/Asphalt_Shingle_Installation.pdf",
+   "src_name": "City of Meriden, Asphalt Shingle Installation Based on the 2022 CT S.B.C."
+  },
+  {
+   "h": "Who can pull a permit in Meriden",
+   "p": "The City of Meriden Building Division explains a few rules that affect any roofing job that needs a permit. A homeowner may do the work on their own home only when it is a single family house that they live in. If the house is a rental or a multi-family building, the work has to be done by a contractor holding a Connecticut license. Permit fees are set by the real or estimated cost of the project, counting both materials and labor, and the city does not waive the permit for small jobs just because they are cheap. For exact fee amounts, the Building Department can be reached at 203-630-4091. One rule surprises some owners: under Connecticut Public Act 95-320, the city will not issue a permit if property taxes on the home are past due. Paying any back taxes before you schedule a roofer can save a delay at the permit counter.",
+   "src": "https://meridenct.gov/faq/building-division",
+   "src_name": "City of Meriden, Building Division FAQ"
+  }
+ ]
+}
