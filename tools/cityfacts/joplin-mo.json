@@ -1,0 +1,33 @@
+{
+ "key": "Joplin|MO",
+ "office": "City of Joplin Building Division",
+ "src": "https://www.joplinmo.org/1255/Building-Permit-Applications",
+ "src_name": "City of Joplin, Building Permit Applications",
+ "facts": [
+  "Joplin uses a Window, Siding & Roof Permit Application for all roof work on both residential and commercial structures.",
+  "Trade permits like the roof permit are for single-trade jobs; projects that involve several trades should use the standard residential or commercial building permit application.",
+  "Permit holders schedule inspections and pay fees through the city's online building permits portal, where anyone can also look up a permit's status.",
+  "The Building Division is on the 4th floor of Joplin City Hall, 602 S Main St, and can be reached at 417-624-0820, ext. 1521."
+ ],
+ "faq": "Yes. The City of Joplin requires its Window, Siding & Roof Permit for all roof work on residential and commercial buildings, applied for through the Building Division.",
+ "notes": [
+  {
+   "h": "The May 22, 2011 EF-5 tornado",
+   "p": "On the afternoon of Sunday, May 22, 2011, a supercell thunderstorm tracked out of far southeast Kansas into southwest Missouri and dropped a tornado on Joplin that the National Weather Service rated EF-5, the top of the scale, with winds above 200 mph. The weather service counted 158 deaths and more than 1,000 people injured in the Joplin area. It was the deadliest tornado to hit Joplin since record keeping began in 1950 and ranked as the seventh deadliest in United States history, in a year that became the country's fourth deadliest for tornadoes. The storm hit on a hot, humid day, the kind of setup that still produces severe weather in the region each spring. For Joplin homeowners the event is a standing reminder that roof systems here face more than hail and straight-line wind, and that the way a roof is tied to the walls and the walls to the foundation matters as much as the shingles on top.",
+   "src": "https://www.weather.gov/news/052212-joplin",
+   "src_name": "National Weather Service, News Around NOAA: Joplin tornado"
+  },
+  {
+   "h": "What the federal investigation found",
+   "p": "The National Institute of Standards and Technology studied the Joplin tornado and published its findings in November 2013. Its investigators measured a damage path about 22 miles (35 km) long and estimated that roughly 8,000 structures were destroyed. NIST's count put the death toll at 161, making it the deadliest U.S. tornado in 63 years of official records, and it found that 135 of those deaths, or 83.8 percent, came from impacts tied to buildings failing. Almost every building where someone died saw winds at EF-3 strength or higher, and in most cases buildings of every construction type did not protect the people inside. Residents also had little access to underground or tornado-resistant shelters. NIST issued 16 recommendations, led by a call for national, performance-based standards for designing buildings to resist tornadoes, plus guidance on shelters in homes, schools and other buildings in tornado-prone areas. Those findings shape how engineers now think about roof-to-wall connections in storm country.",
+   "src": "https://www.nist.gov/news-events/news/2013/11/nist-investigation-joplin-mo-tornado-details-proposed-measures-saving-lives",
+   "src_name": "NIST, Investigation of Joplin Tornado Details Proposed Measures for Saving Lives and Property"
+  },
+  {
+   "h": "Joplin's stronger building rules after the storm",
+   "p": "Joplin did not simply rebuild what it lost; it tightened its local building code. According to reporting by KSHB in Kansas City, two changes stand out. First, houses must now be anchored to their slab or foundation with bolts every four feet instead of every six feet. Second, builders must install more hurricane clips, the metal connectors that tie roof framing down to the walls so wind cannot peel the roof off. Between 2011 and 2021 the city issued more than 16,000 permits worth close to $500 million, and over 2,600 new homes went up, at one point at a pace of about five finished homes a week. For anyone replacing a roof today, the practical takeaway is that many Joplin homes built after 2011 already have upgraded roof-to-wall connections, while older homes outside the tornado path may not. A roof tear-off, when the framing is exposed, is a good time to have those connections checked and added where they are missing.",
+   "src": "https://www.kshb.com/news/local-news/joplin-tornado-coverage/rebuilding-for-resilience-how-the-tornado-changed-joplins-homes",
+   "src_name": "KSHB 41, Rebuilding for resilience: How the tornado changed Joplin's homes"
+  }
+ ]
+}

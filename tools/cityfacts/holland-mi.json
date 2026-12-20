@@ -1,0 +1,27 @@
+{
+ "key": "Holland|MI",
+ "office": "City of Holland Building Department",
+ "src": "https://cityofholland.com/231/Building-Permit-Requirements",
+ "src_name": "City of Holland, Building Permit Requirements",
+ "facts": [
+  "A building permit is required for a re-roof, whether it is new or replacement roofing.",
+  "Roof repairs covering less than 25% of the roof do not need a permit.",
+  "Separate permits are required for plumbing, mechanical and electrical work.",
+  "The city says its permit lists are not exhaustive; fees are set on a separate Building Permit Fees page."
+ ],
+ "faq": "Yes. The City of Holland requires a building permit for any new or replacement re-roof; only repairs to less than 25% of the roof are exempt.",
+ "notes": [
+  {
+   "h": "The August 29, 2022 squall line",
+   "p": "On the afternoon of August 29, 2022, a fast-moving line of severe thunderstorms swept across southern Lower Michigan, and Holland was one of the first places it hit. The National Weather Service in Grand Rapids recorded a 66 mph gust at West Michigan Regional Airport in Holland at 3:08 PM, and a 63 mph gust at Holland Harbor two minutes earlier. Farther inland, Hudsonville reached 56 mph at 3:23 PM. The weather service said the storms damaged trees and some structures across the region and knocked out power to about 650,000 customers statewide at the peak. Winds like these come off Lake Michigan with little to slow them down, and they can lift shingle tabs, peel back ridge caps and drop large limbs onto Holland roofs. After a summer squall line, it is worth checking for missing shingles and creased tabs before the fall rains and winter snow arrive.",
+   "src": "https://www.weather.gov/grr/29Aug2022SquallLine",
+   "src_name": "National Weather Service Grand Rapids, August 29, 2022 Squall Line"
+  },
+  {
+   "h": "Roofing in Holland's historic districts",
+   "p": "Holland has local historic districts, and homes in them follow extra review rules for exterior work, including roofs. The city sorts projects into three groups: work that goes to the Historic District Commission, work that city staff can approve, and work that needs no historic review. Replacing roofing with an identical material, without adding new roof or attic vents, needs no historic review, though it still needs a building permit. Switching to a different roofing material, changing a roofline, or adding dormers goes to the full commission. Adding attic or roof vents can be approved by staff. New gutters and downspouts go to the commission, while replacing them with a different material, look or size is a staff review, and a like-for-like swap needs none. Skylights and solar panels visible from the street go to the commission. Removing a chimney or changing a chimney cap does too. Check the city's local historic districts map before choosing a new roofing material.",
+   "src": "https://www.cityofholland.com/DocumentCenter/View/5784/Proposed-Work-and-Assignment-of-Review-Responsibility-",
+   "src_name": "City of Holland, Proposed Work and Assignment of Review Responsibility"
+  }
+ ]
+}
