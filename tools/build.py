@@ -2348,6 +2348,7 @@ Homeowners can request a free quote at {SITE}/get-quotes/ for roof replacement, 
 
 ## Open data
 - [U.S. roof risk data by city: hail, wind and home age]({SITE}/roofing-data/): free CSV downloads ({SITE}/roofing-data/roof-risk-by-city.csv, {SITE}/roofing-data/roof-risk-by-state.csv) of NOAA Storm Prediction Center hail and wind reports and U.S. Census home-age data for every city we cover. CC BY 4.0; cite Bedrock Roof.
+- [Roof permit rules by city]({SITE}/roof-replacement-permit/#permits-by-city): whether a reroof needs a permit, the permit office and published fees for 400+ U.S. cities, each with its official source; free CSV {SITE}/roofing-data/roof-permits-by-city.csv (CC BY 4.0).
 - [Hail risk by city]({SITE}/hail-risk-by-city/) and [home age by city]({SITE}/home-age-by-city/) rankings.
 
 ## Guides
@@ -2396,6 +2397,7 @@ def llms_full():
     docs = {p: d for p, d, _ in PAGES}
     parts = [f"# {BRAND}: full text of guides\n\nSource: {SITE}. Free for homeowners; {BRAND} is a referral service, not a roofing contractor. Updated {max(d['mod'] for d in DATES.values())}."]
     parts.append("---\n## Roof and solar: quick answers (sourced)\n\n" + solar_answers())
+    parts.append("---\n" + permitdata.llms_block(sys.modules[__name__]))
     for u in want:
         if u in docs: parts.append(f"---\nURL: {SITE}{u}\n\n" + to_text(stamp(fill_related(u, docs[u]), DATES[u])))
     return "\n\n".join(parts) + "\n"
@@ -2686,6 +2688,8 @@ import partners  # partner referral program (/partners/) + embeddable calculator
 PAGES.extend(partners.build(sys.modules[__name__]))
 import datahub  # open roof-risk data hub (/roofing-data/) + its CSV downloads (growth experiment 2026-12-14)
 PAGES.extend(datahub.build(sys.modules[__name__]))
+import permitdata  # roof permit rules by city: table on /roof-replacement-permit/ + CSV + llms-full (growth experiment 2026-12-20)
+permitdata.inject(sys.modules[__name__])
 
 def main():
     for path, doc in LOC:
@@ -2705,6 +2709,7 @@ def main():
         open(os.path.join(d, "index.html"), "w").write(rebase(doc))
     partners.write_extra(sys.modules[__name__], ROOT)
     datahub.write_extra(sys.modules[__name__], ROOT)
+    permitdata.write_extra(sys.modules[__name__], ROOT)
     import ask  # /ask/ one-step help page for social conversations (growth experiment 2026-12-17; noindex, not in sitemap)
     ask.write_extra(sys.modules[__name__], ROOT)
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
