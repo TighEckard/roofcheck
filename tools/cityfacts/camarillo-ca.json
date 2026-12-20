@@ -1,0 +1,27 @@
+{
+ "key": "Camarillo|CA",
+ "office": "City of Camarillo Building and Safety",
+ "src": "https://cms7files.revize.com/camarilloca/Departments/Building%20&%20Safety/FAQs.pdf",
+ "src_name": "City of Camarillo, Building and Safety FAQs",
+ "facts": [
+  "The city's permit fee list includes a residential reroof with composition shingles at $149.11.",
+  "Either the property owner or a licensed contractor may apply for the permit; owners complete the Homeowner Declarations, while contractors need a valid City of Camarillo business license and must complete the contractor declarations.",
+  "Applications are reviewed by the next business day, and work may begin only after Building and Safety confirms the permit has been issued; fees are paid by Mastercard or Visa only.",
+  "Inspections can be requested online or on the inspection line at (805) 388-5383 by leaving the permit number, address and inspection type; morning inspections run roughly 9:30 to 11:30 and afternoon inspections roughly 1:30 to 4:30. Building and Safety can be reached at (805) 388-5395."
+ ],
+ "faq": "Yes: the City of Camarillo issues a residential reroof permit (listed at $149.11 for composition shingles), which the owner or a licensed contractor with a city business license can apply for, and work may start only once the permit is issued.",
+ "notes": [
+  {
+   "h": "The Springs Fire of May 2013",
+   "p": "Camarillo's most famous brush fire began at 7:01 in the morning on May 2, 2013, along southbound Highway 101 at Camarillo Springs Road, at the foot of the hills on the city's southeast edge. According to CAL FIRE's incident record, the Springs Fire went on to burn 24,251 acres, a figure trimmed after more accurate mapping, before it was fully contained at 6:30 a.m. on May 11, 2013. The fire destroyed 10 structures and damaged 2 more, counting homes, businesses and other buildings together, and the cause was listed as under investigation. Neighborhoods tucked against the hillsides, such as Camarillo Springs, sit right where brush meets rooftops, which is why fire behavior matters when you pick a roof here. When you reroof a home near open slopes, ask for a Class A fire-rated covering, ember-resistant vents, and closed-off gaps at the eaves and ridge, and keep gutters clear of dry leaves that wind-blown embers can ignite.",
+   "src": "https://www.fire.ca.gov/incidents/2013/5/2/springs-fire",
+   "src_name": "CAL FIRE, Springs Fire incident page"
+  },
+  {
+   "h": "The Mountain Fire reaches Camarillo Heights, November 2024",
+   "p": "On November 6, 2024, a wildfire started near Balcom Canyon Road and Bradley Road in Somis, and strong winds pushed it into the Camarillo Heights and Camarillo Estates neighborhoods on the north side of the city. In its update on the afternoon of November 7, 2024, CAL FIRE reported the Mountain Fire at 14,500 acres with 0 percent containment and said numerous homes in Camarillo Heights and Camarillo Estates had been damaged or destroyed. The fire was spreading downslope toward the Santa Clara River, driven by high winds and low humidity under Red Flag conditions that were expected to last through Friday, November 8, and its cause was under investigation at the time. Fall wind events like this one carry embers far ahead of the flames, and roofs are often where a house first catches. If you live near the hills on Camarillo's north side, a reroof is a good time to upgrade to a Class A assembly, use ember-resistant vents and keep roof valleys and gutters free of debris.",
+   "src": "https://www.fire.ca.gov/incidents/2024/11/6/mountain-fire/updates/425bcfd5-bc9f-4fa3-830d-149d33781be8",
+   "src_name": "CAL FIRE, Mountain Fire incident update, November 7, 2024"
+  }
+ ]
+}

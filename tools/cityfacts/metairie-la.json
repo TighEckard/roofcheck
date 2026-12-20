@@ -1,0 +1,28 @@
+{
+ "key": "Metairie|LA",
+ "office": "Jefferson Parish Department of Building Permits",
+ "src": "https://www.jeffparish.net/press-releases/jefferson-parish-introduces-residential-re-roofing-permit-process-for-unincorporated-areas/08-03-yyyy",
+ "src_name": "Jefferson Parish, Residential Re-Roofing Permit Process for Unincorporated Areas (news release)",
+ "facts": [
+  "Since August 5, 2023, owners of one- and two-family homes in unincorporated Jefferson Parish, which includes Metairie, need a re-roofing permit when replacing 50 percent or more of the roof covering.",
+  "Re-roofing must comply with the 2021 International Residential Code; no construction plans are required.",
+  "The permit is a $50 flat fee, applied for and paid online through mygovernmentonline.org.",
+  "Instead of an on-site inspector visit, the contractor or homeowner uploads geotagged photos or video of every re-roofing phase (allowed under Louisiana Act 25 of 2023); once verified, the parish issues a certificate of completeness that can be shown to insurers and roof grant programs.",
+  "Questions go to the Jefferson Parish Building Permits Department at (504) 736-6957."
+ ],
+ "faq": "Yes, if you are replacing half or more of the roof covering: Jefferson Parish requires a $50 re-roofing permit for one- and two-family homes in unincorporated areas like Metairie, with geotagged photos of each phase instead of an in-person inspection.",
+ "notes": [
+  {
+   "h": "Hurricane Ida, August 29, 2021",
+   "p": "Hurricane Ida is the storm most Metairie homeowners still measure their roofs against. The National Weather Service office in New Orleans/Baton Rouge records that Ida came ashore near Port Fourchon at 11:55 AM on August 29, 2021, as a Category 4 hurricane with maximum sustained winds of 150 mph and a central pressure of 930 mb. Next door in New Orleans, a gust of 113 mph was measured, and the storm surge there reached 5.52 feet early on August 30. Rain added to the strain: New Orleans Lakefront Airport collected 10.74 inches. The weather service describes the worst wind and surge destruction farther south, around Dulac, Montegut and Grand Isle, but gusts in the 100 mph range across the metro area were enough to peel shingles, tear off ridge caps and drive water under flashing. If your roof was patched rather than replaced after Ida, it is worth having the deck, underlayment and edge metal checked before the next season.",
+   "src": "https://www.weather.gov/lix/hurricaneida2021",
+   "src_name": "National Weather Service New Orleans/Baton Rouge, Hurricane Ida 2021"
+  },
+  {
+   "h": "Louisiana Fortify Homes grants of up to $10,000",
+   "p": "Metairie homeowners facing high wind insurance premiums can look at the Louisiana Fortify Homes Program, run by the Louisiana Department of Insurance. It offers grants of up to $10,000 toward upgrading a roof to the FORTIFIED Roof standard from the Insurance Institute for Business & Home Safety, a voluntary re-roofing standard meant to help roofs stand up to high winds, hurricanes, hail and tornadoes. The money goes straight to the contractor after the job is finished and the FORTIFIED certificate is filed; the homeowner still covers permits, the evaluator's fee and anything above the grant. To qualify the house must be a primary residence with a homestead exemption and an active policy that includes wind coverage, and homes in a FEMA special flood hazard area need flood insurance. You need at least three contractor bids, and starting work before you are accepted disqualifies you. The certificate lasts five years, can earn a premium discount and transfers to a buyer.",
+   "src": "https://ldi.la.gov/fortifyhomesfaq",
+   "src_name": "Louisiana Department of Insurance, Fortify Homes Program FAQ"
+  }
+ ]
+}

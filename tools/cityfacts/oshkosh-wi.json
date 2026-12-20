@@ -1,0 +1,33 @@
+{
+ "key": "Oshkosh|WI",
+ "office": "City of Oshkosh Inspection Services Division",
+ "src": "https://www.oshkoshwi.gov/InspectionServices/Permits.aspx",
+ "src_name": "City of Oshkosh, Inspection Services Permits",
+ "facts": [
+  "The city lists siding and roofing work among the projects that may require a permit; homeowners and contractors can apply online through the city's permit portal.",
+  "No more than one layer of existing shingles may remain under new shingles.",
+  "Metal roofs on residential buildings must meet City guidelines and be approved by the City of Oshkosh Planning Division.",
+  "Permit fees follow the city fee schedule (effective March 1, 2019), which remains in effect through December 31, 2026 unless amended by the Council."
+ ],
+ "faq": "Possibly: the City of Oshkosh lists roofing work among projects that may need a permit, so check with Inspection Services before you start, and note that no more than one old layer of shingles may stay under the new roof and residential metal roofs need Planning Division approval.",
+ "notes": [
+  {
+   "h": "Tornado history around Oshkosh",
+   "p": "Winnebago County has a longer tornado record than many people expect. The National Weather Service office in Green Bay counts 37 tornadoes and waterspouts in the county since 1950, including spouts over Lake Winnebago. Most were weak, with 22 rated EF0 and 11 rated EF1, but three reached F4 strength. One of those, on April 21, 1974, tracked from 5 miles south of Ripon to Oshkosh. Another F4 on April 27, 1984, ran from near Winneconne toward Freedom and remains the last F4 in the county. The Oshkosh area itself also saw F1 tornadoes on May 28, 1959, May 21, 1960, June 6 and June 13, 1971, June 20, 1979, and May 24, 1989. The weather service notes that 34 of the 37 struck between noon and 10 PM. Even a weak tornado or its straight-line winds can lift shingles and peel back roof edges, so well-nailed shingles and secure drip edge matter here.",
+   "src": "https://www.weather.gov/media/grb/climate/severewx/1Winnebago%20County%20Severe%20Weather%20Facts.pdf",
+   "src_name": "National Weather Service Green Bay, Winnebago County Severe Weather Facts"
+  },
+  {
+   "h": "Large hail in Winnebago County",
+   "p": "Hail is a regular summer visitor to Oshkosh roofs. According to the National Weather Service in Green Bay, Winnebago County logged 371 reports of large hail, damaging wind and tornadoes from 1950 through 2023, with 2008 the busiest year at 24 reports. Most hail here is modest: about 74% of large hail reports were three-quarters of an inch to one inch across, and stones 2 inches or larger made up only about 6%. The big ones do happen, though. On July 27, 1989, hail measuring 3 inches fell 1 mile north of Oshkosh, and the county record is 4.25 inches near Winchester on May 22, 2011. The most recent report of hail 2 inches or bigger came on June 18, 2012, east of Winchester. The county averages about four days of severe weather a year. After any storm with quarter-size or larger hail, look for bruised or cracked shingles, dented vents and granules collecting at downspouts.",
+   "src": "https://www.weather.gov/media/grb/climate/severewx/1Winnebago%20County%20Severe%20Weather%20Facts.pdf",
+   "src_name": "National Weather Service Green Bay, Winnebago County Severe Weather Facts"
+  },
+  {
+   "h": "The September 7, 2021 morning hailstorm",
+   "p": "Hail does not only come on summer afternoons. On September 7, 2021, a line of storms crossed northeast Wisconsin between about 8 and 11 AM, which the National Weather Service in Green Bay described as an early morning, late season large hail event. Oshkosh caught the southern edge: at 9:39 AM, 1-inch hail was measured 2 miles south of the city at EAA, and three-quarter-inch hail was estimated southeast of Wittman Field about 20 minutes later. Just to the north the storm was far worse. A 4.5-inch stone was measured north-northeast of Appleton, the third-largest hailstone on record in Wisconsin, and hail damaged vehicles and home roofs from New London and Hortonville along the I-41 corridor to southern Brown County. The event shows how close Oshkosh sits to the Fox Valley's hail corridor. If your home was in the path of a storm like this, a roof inspection before winter can catch damage before ice and meltwater find it.",
+   "src": "https://www.weather.gov/grb/090721_Hail_Event",
+   "src_name": "National Weather Service Green Bay, September 7, 2021 Large Hail Event"
+  }
+ ]
+}
