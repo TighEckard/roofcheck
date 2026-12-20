@@ -242,6 +242,226 @@
   ]
  },
  {
+  "slug": "2026-12-21-high-wind-warning-los-angeles-oxnard-ca",
+  "event": "High Wind Warning",
+  "office": "Los Angeles/Oxnard, CA",
+  "start": "2026-12-21T00:00:00-08:00",
+  "end": "2026-12-22T09:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 9 AM PST TUESDAY",
+  "counties": [
+   "Western Antelope Valley Foothills"
+  ],
+  "cities": [
+   [
+    "Alhambra",
+    "CA"
+   ],
+   [
+    "Altadena",
+    "CA"
+   ],
+   [
+    "Arcadia",
+    "CA"
+   ],
+   [
+    "Azusa",
+    "CA"
+   ],
+   [
+    "Baldwin Park",
+    "CA"
+   ],
+   [
+    "Bell Gardens",
+    "CA"
+   ],
+   [
+    "Bellflower",
+    "CA"
+   ],
+   [
+    "Burbank",
+    "CA"
+   ],
+   [
+    "Carson",
+    "CA"
+   ],
+   [
+    "Cerritos",
+    "CA"
+   ],
+   [
+    "Compton",
+    "CA"
+   ],
+   [
+    "Covina",
+    "CA"
+   ],
+   [
+    "Diamond Bar",
+    "CA"
+   ],
+   [
+    "Downey",
+    "CA"
+   ],
+   [
+    "East Los Angeles",
+    "CA"
+   ],
+   [
+    "El Monte",
+    "CA"
+   ],
+   [
+    "Florence-Graham",
+    "CA"
+   ],
+   [
+    "Gardena",
+    "CA"
+   ],
+   [
+    "Glendale",
+    "CA"
+   ],
+   [
+    "Glendora",
+    "CA"
+   ],
+   [
+    "Hacienda Heights",
+    "CA"
+   ],
+   [
+    "Hawthorne",
+    "CA"
+   ],
+   [
+    "Huntington Park",
+    "CA"
+   ],
+   [
+    "Inglewood",
+    "CA"
+   ],
+   [
+    "La Mirada",
+    "CA"
+   ],
+   [
+    "La Puente",
+    "CA"
+   ],
+   [
+    "Lakewood",
+    "CA"
+   ],
+   [
+    "Lancaster",
+    "CA"
+   ],
+   [
+    "Long Beach",
+    "CA"
+   ],
+   [
+    "Los Angeles",
+    "CA"
+   ],
+   [
+    "Lynwood",
+    "CA"
+   ],
+   [
+    "Montebello",
+    "CA"
+   ],
+   [
+    "Monterey Park",
+    "CA"
+   ],
+   [
+    "Norwalk",
+    "CA"
+   ],
+   [
+    "Palmdale",
+    "CA"
+   ],
+   [
+    "Paramount",
+    "CA"
+   ],
+   [
+    "Pasadena",
+    "CA"
+   ],
+   [
+    "Pico Rivera",
+    "CA"
+   ],
+   [
+    "Pomona",
+    "CA"
+   ],
+   [
+    "Rancho Palos Verdes",
+    "CA"
+   ],
+   [
+    "Redondo Beach",
+    "CA"
+   ],
+   [
+    "Rosemead",
+    "CA"
+   ],
+   [
+    "Rowland Heights",
+    "CA"
+   ],
+   [
+    "San Gabriel",
+    "CA"
+   ],
+   [
+    "Santa Clarita",
+    "CA"
+   ],
+   [
+    "Santa Monica",
+    "CA"
+   ],
+   [
+    "South Gate",
+    "CA"
+   ],
+   [
+    "South Whittier",
+    "CA"
+   ],
+   [
+    "Torrance",
+    "CA"
+   ],
+   [
+    "West Covina",
+    "CA"
+   ],
+   [
+    "Whittier",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.001.1"
+  ]
+ },
+ {
   "slug": "2026-12-20-winter-storm-warning-reno-nv",
   "event": "Winter Storm Warning",
   "office": "Reno, NV",
@@ -293,7 +513,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-20T10:00:00-08:00",
   "end": "2026-12-21T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 PM PST MONDAY",
   "counties": [
    "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
    "Burney Basin",
@@ -394,7 +614,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f75b8d7a1e9f2b16a1da79503e59d24e9f6da766.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa577e12485a4e61b2dce28a04c45e754cb23364.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eedf4fbed671ba05c9764de3cfd0c56dff557fd0.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01564660a2aabe0d9671261cb1f487683f67bae9.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01564660a2aabe0d9671261cb1f487683f67bae9.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb6511226d6ed3160fc318c5d042efdf7cdbdbed.001.1"
   ]
  },
  {
@@ -403,7 +624,7 @@
   "office": "Spokane, WA",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-21T10:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM SUNDAY TO 7 AM PST MONDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 10 AM PST MONDAY",
   "counties": [
    "Coeur d'Alene Area",
    "Upper Columbia Basin",
@@ -428,7 +649,9 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.004.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.003.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc34fd5281bee057ed8f4ddc1c149f12cf91edf4.003.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.004.1"
   ]
  },
  {
@@ -437,7 +660,7 @@
   "office": "Portland, OR",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-22T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM SUNDAY TO 4 AM PST TUESDAY",
   "counties": [
    "North Oregon Cascades",
    "Cascades of Marion and Linn Counties",
@@ -446,7 +669,8 @@
    "West Columbia River Gorge of Oregon above 500 ft",
    "Clackamas County Cascade Foothills",
    "Cascade Foothills of Marion and Linn Counties",
-   "Lane County Cascade Foothills"
+   "Lane County Cascade Foothills",
+   "South Washington Cascade Foothills"
   ],
   "cities": [
    [
@@ -488,6 +712,10 @@
    [
     "Tigard",
     "OR"
+   ],
+   [
+    "Vancouver",
+    "WA"
    ]
   ],
   "ids": [
@@ -499,7 +727,11 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.005.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.004.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.003.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.007.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.006.1"
   ]
  },
  {
@@ -508,7 +740,7 @@
   "office": "Reno, NV",
   "start": "2026-12-20T04:00:00-08:00",
   "end": "2026-12-21T04:00:00-08:00",
-  "headline": "HIGH WIND WARNING NOW IN EFFECT FROM 4 AM TO 7 PM PST SUNDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM SUNDAY TO 4 AM PST MONDAY",
   "counties": [
    "Greater Reno-Carson City-Minden Area",
    "Surprise Valley California",
@@ -653,7 +885,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc0a96cc0e46ab399e85fc7fed30605fdd374655.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e549feae03c01038b11f614f9078ce02a953d2.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032df20a41ea775aff11e3c8a1b076469591fd60.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032df20a41ea775aff11e3c8a1b076469591fd60.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4ae2e27aff237a82444cabf58a72497098aba88.001.1"
   ]
  },
  {
