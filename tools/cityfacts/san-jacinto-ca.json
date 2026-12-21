@@ -1,0 +1,27 @@
+{
+ "key": "San Jacinto|CA",
+ "office": "City of San Jacinto Building & Safety Division",
+ "src": "https://sanjacintoca.gov/city_departments/community-development/building-safety",
+ "src_name": "City of San Jacinto, Building & Safety",
+ "facts": [
+  "The Building & Safety Division reviews permit applications and plans and inspects construction projects throughout the City of San Jacinto to check them against building codes, city codes and health and safety standards.",
+  "Every permit application has to be filed through the city's San Jacinto Connect online portal, where applicants can also pay fees, print permits, upload documents and schedule inspections.",
+  "Rooftop solar can be permitted instantly through SolarAPP+, linked from the city's Building & Safety page.",
+  "Building & Safety is at City Hall, 595 S. San Jacinto Ave, San Jacinto, CA 92583, open 8:00 a.m. to 5:00 p.m. Monday through Thursday; phone (951) 487-7330."
+ ],
+ "faq": "San Jacinto's Building & Safety Division handles permits and inspections for construction in the city, with every application filed through the San Jacinto Connect online portal, so check there or call (951) 487-7330 to confirm what your roof replacement needs.",
+ "notes": [
+  {
+   "h": "The 1918 earthquake that hit downtown San Jacinto",
+   "p": "On Sunday afternoon, April 21, 1918, at 3:32 PM, an earthquake of roughly magnitude 6.8 struck on the San Jacinto fault with its epicenter near the town itself, about 70 miles east-southeast of Los Angeles, according to the Southern California Earthquake Data Center. Large masonry buildings collapsed in the business districts of both San Jacinto and neighboring Hemet. Because it was a Sunday and the downtown blocks were mostly empty, the toll was light: several people were hurt and one death was reported. The ground cracked as well, including a concrete road about a mile north of town. The San Jacinto fault still runs right past the city, which is why California's seismic rules matter here. For a roof, the main points are weight and attachment: switching from light shingles to heavy concrete or clay tile adds load the framing has to carry, so a heavier roof should be checked by the building department and, where needed, an engineer before it goes on.",
+   "src": "https://scedc.caltech.edu/earthquake/sanjacinto1918.html",
+   "src_name": "Southern California Earthquake Data Center, 1918 San Jacinto Earthquake"
+  },
+  {
+   "h": "How inspections work in San Jacinto",
+   "p": "The city's Building & Safety Division publishes inspection guidelines that apply to every permitted structure, including a reroof. Inspections need 24 hours' notice; a request called or faxed in before 4 PM gets a next-day visit, and the request should include the permit number, the job address and the type of inspection. Inspectors make their rounds between 8:00 and 11:30 in the morning, and set appointments only in special cases. The permit card and an approved set of plans have to be on site, the address must be easy to find, and someone should be there to supervise, or the inspector can decline to do the inspection. For roof work the access rule matters most: the city expects an approved ladder or scaffold to be set up so the inspector can safely get onto the roof. Failing to meet requirements can bring a re-inspection fee, and a permit nearing expiration should get a written extension request before it lapses to avoid an extra fee.",
+   "src": "https://www.sanjacintoca.gov/UserFiles/Servers/Server_10384345/File/City Government/Community Development/BuildingSafety/Guidelines for Inspections.pdf",
+   "src_name": "City of San Jacinto, Guidelines for Inspections for All Structures"
+  }
+ ]
+}

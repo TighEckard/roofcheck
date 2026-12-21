@@ -1,0 +1,28 @@
+{
+ "key": "Newnan|GA",
+ "office": "City of Newnan Building Department",
+ "src": "https://newnanga.gov/164/Building-Permits",
+ "src_name": "City of Newnan, Building Permits",
+ "facts": [
+  "The City of Newnan posts a dedicated Roofing Permit Application among its building permit forms, and either a contractor or the homeowner can be the applicant.",
+  "The roofing application caps asphalt shingles at two layers; TPO, PVC or EPDM membranes are treated as overlay only, and exposing the roof deck or adding roof structure on those roofs requires a commercial permit instead.",
+  "The application asks for the property address, the applicant's contact details, the project cost (or an estimate) and the size of the job in square feet or roofing squares, and it collects card payment on the form.",
+  "Fees are set in the City of Newnan Fee Schedule linked from the permits page, and an Owner Builder Affidavit form is also posted there.",
+  "The permit office is at 25 LaGrange Street, Newnan, GA 30263; phone 770-253-2682."
+ ],
+ "faq": "Yes: the City of Newnan has its own Roofing Permit Application, filed by the contractor or homeowner, with shingle roofs limited to two layers.",
+ "notes": [
+  {
+   "h": "The EF-4 tornado of March 25-26, 2021",
+   "p": "Just before midnight on March 25, 2021, a violent tornado touched down near Texas in Heard County and tracked northeast through Coweta County and right across Newnan before lifting near Tyrone in Fayette County at 12:30 AM on March 26. The National Weather Service in Peachtree City rated it EF-4, with peak winds of 170 mph, a path 38.9 miles long and a width of about 1,850 yards, just over a mile, as it passed Newnan. It was on the ground for 53 minutes. Survey teams found homes on Fairview Drive and Arlington Court with walls stripped away, several homes in the historic district seriously damaged, and Newnan High School left with broken windows and doors and extensive roof and structural damage. One person died. For homeowners here, it is a reminder that roof-to-wall connections, solid decking attachment and a documented record of the roof's condition all matter when a storm of this size comes through.",
+   "src": "https://www.weather.gov/ffc/March25_26_2021_severe_EF4Tor",
+   "src_name": "National Weather Service Peachtree City, Heard, Coweta, and Fayette County Tornado"
+  },
+  {
+   "h": "Roof work on historic properties",
+   "p": "Newnan has locally designated historic properties and districts, and changes to them go through an extra review. According to the city's Certificate of Appropriateness application, no material change to a historic property, or to any contributing or non-contributing building in a historic district, may be made until a certificate is approved. Repairs and alterations are among the listed project types, so a roof replacement that changes materials or appearance on one of these homes should be checked with the city before work starts. Applications go to the Planning Commission, which meets on the second Tuesday of each month, and must be filed by 5:00 PM on the 15th day of the previous month; late or incomplete applications are not accepted. The fee is $150 per application, and submittals include elevation drawings, exterior finish material selections for each elevation and photos of neighboring properties. Questions go to Planning and Zoning at 770-254-2354, weekdays from 8 AM to 5 PM.",
+   "src": "https://newnanga.gov/DocumentCenter/View/362/Certificate-of-Appropriateness-PDF",
+   "src_name": "City of Newnan, Certificate of Appropriateness application"
+  }
+ ]
+}

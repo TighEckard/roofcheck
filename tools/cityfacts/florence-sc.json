@@ -1,0 +1,33 @@
+{
+ "key": "Florence|SC",
+ "office": "City of Florence Building Department",
+ "src": "https://www.cityofflorencesc.gov/building-department",
+ "src_name": "City of Florence, Building Department",
+ "facts": [
+  "The City of Florence Building Department issues permits and performs inspections for new and active construction, additions and remodeling, under the 2021 International Residential Code and 2021 International Building Code.",
+  "The city's online permitting portal is listed as unavailable, and applications are being accepted in person or by email at permitting@cityofflorencesc.gov using the Building and Trades permit application.",
+  "Fees follow the department's published fee schedule, and contractors new to the city file a New Contractor Form along with a subcontractor list.",
+  "The Building Department is at 324 West Evans Street, Florence, SC 29501; phone (843) 665-3151, open Monday to Friday, 8:30 am to 5:00 pm."
+ ],
+ "faq": "Ask the City of Florence Building Department at (843) 665-3151: it permits and inspects remodeling work under the 2021 International Residential Code and is taking applications in person or by email while its online portal is down.",
+ "notes": [
+  {
+   "h": "Hurricane Matthew, October 2016",
+   "p": "Hurricane Matthew showed that inland Florence is far from safe in a tropical storm. The National Weather Service in Wilmington recorded 12.77 inches of rain at the Florence airport as the storm passed on October 8, 2016, part of a swath of 12 to 18 inches across interior South Carolina and North Carolina. The airport's peak wind gust was 67 mph, a figure the weather service later corrected in its records. Roads in Florence were closed by flooding that morning, and two people in Florence County died when floodwaters swept their vehicle away. Statewide, private insurance claims from Matthew reached about $550 million. For homeowners, the combination of long-duration gusts and a foot of rain is the worst case for an aging roof: loose shingles lift, water is driven under flashing, and saturated trees come down. Securing loose shingles and clearing gutters before hurricane season pays off in storms like this.",
+   "src": "https://www.weather.gov/ilm/Matthew",
+   "src_name": "National Weather Service Wilmington, Hurricane Matthew"
+  },
+  {
+   "h": "Hurricane Florence's toll on Florence County roofs, 2018",
+   "p": "Two years after Matthew, Hurricane Florence brought another round of wind and water in September 2018. The National Weather Service in Wilmington logged 7.62 inches of rain in the city of Florence and a peak gust of 61 mph at the Florence airport. Gusts over 60 mph knocked down trees and signs across Florence County, and about 12,000 customers lost power at the height of the storm. The bigger story came afterward as rivers rose: flooding on the Lynches River forced 2,500 residents in the southern part of the county to evacuate on September 21, and the Great Pee Dee River flooded part of the city's municipal water system on September 24. County emergency managers later counted about 250 homes with roof damage, mostly to shingles, adding up to roughly $1 million. That pattern, widespread shingle loss rather than structural failure, is typical for Florence, so a well-fastened, wind-rated shingle roof is the main defense here.",
+   "src": "https://www.weather.gov/ilm/HurricaneFlorence",
+   "src_name": "National Weather Service Wilmington, Hurricane Florence"
+  },
+  {
+   "h": "Roof rules in the Florence Historic District",
+   "p": "The City of Florence's design guidelines cover downtown and nearby areas, including the Florence Historic District (H-1), the Downtown Central and Arts and Cultural districts, and the Timrod Park Residential District. A Certificate of Appropriateness from the Design Review Board is generally required for construction in these districts, although single-family homes on a lot of record outside the H-1, D-2 and D-3 boundaries are exempt. For historic buildings in H-1, the guidelines favor repairing an original roof or replacing it in kind; when that is not possible, owners should look at materials that suit the building's roof form and style. Pitched roofs are expected to be shingle, slate or metal, while low-slope roofs hidden from the street may use membrane systems. Changing the shape of a historic roof, including adding or removing front dormers, is generally discouraged, and half-round metal gutters with round downspouts are recommended. Owners of older downtown properties should check with city planning staff before ordering materials.",
+   "src": "https://cityofflorence.com/sites/default/files/uploads/design_guidelines_updated_01-12-2023.pdf",
+   "src_name": "City of Florence, Design Guidelines"
+  }
+ ]
+}

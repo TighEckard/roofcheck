@@ -1,0 +1,33 @@
+{
+ "key": "Wausau|WI",
+ "office": "City of Wausau Inspections Department",
+ "src": "https://www.wausauwi.gov/your-government/inspections/documents-permits/residential",
+ "src_name": "City of Wausau, Residential Documents and Permits",
+ "facts": [
+  "The City of Wausau's residential permit page covers one- and two-family dwellings under the Wisconsin Uniform Dwelling Code and links a separate Metal Roofing Requirements document.",
+  "Permits are applied for and paid through the city's online Evolve Permit Portal.",
+  "The Inspections office is at 407 Grant Street, 2nd Floor, Wausau, WI 54403; phone 715-261-6780, email inspections@wausauwi.gov, open Monday to Friday, 8:00 am to 4:30 pm.",
+  "The city asks residents to call ahead to set up an in-person appointment with an inspector, and says walk-ins are not advised."
+ ],
+ "faq": "Check with the City of Wausau Inspections Department at 715-261-6780: residential permits are filed through the city's Evolve Permit Portal, and the city publishes separate requirements for metal roofing.",
+ "notes": [
+  {
+   "h": "Home of Wisconsin's record hailstone",
+   "p": "Wausau holds a remarkable spot in state weather history. According to the National Weather Service in Green Bay, a hailstone 5.7 inches across fell in Wausau on May 22, 1921, still the Wisconsin record and the largest ever noted in Marathon County. Big hail has kept coming since: stones of 2.25 inches were reported in the town of Marathon on June 13, 2004, 2.75 inches there on April 25, 2008, and 2 inches near Mosinee on October 24, 2023. The same NWS county summary lists tornadoes touching the city itself, including an F1 in Wausau on May 4, 1959, an F2 that tracked into Wausau on September 24, 1984, an F0 at the Wausau airport on April 18, 2002 and an F1 that crossed from northwest to northeast of the city on September 2, 2002. Hail around golf-ball size and up can crack asphalt shingles and dent metal panels, so after a hailstorm look for bruised or granule-stripped shingles and dented vents before a leak shows up.",
+   "src": "https://www.weather.gov/media/grb/climate/severewx/1Marathon%20County%20Severe%20Weather%20Facts.pdf",
+   "src_name": "National Weather Service Green Bay, Marathon County Severe Weather Facts"
+  },
+  {
+   "h": "Snow months that test Wausau roofs",
+   "p": "Wausau winters are long, and the climate records kept by the National Weather Service in Green Bay show how heavy a single month can get. February 2019 brought 54.3 inches of snow, the snowiest February on record for the city. December 2008 delivered 37.6 inches, March 2026 brought 37.9 inches, and even April can pile it on, with 34.5 inches in April 2018. Under the 1991 to 2020 normals, snow typically falls from October into May, with December and January each averaging close to 15 inches. Months like February 2019 add weight faster than it melts, and the freeze-thaw cycles that follow feed ice dams along the eaves of older, poorly insulated homes. Good attic insulation and ventilation, ice and water barrier along the lower roof edges, and clearing heavy drifts from low-slope and porch roofs with a roof rake from the ground all help a Wausau roof come through a big winter without leaks.",
+   "src": "https://www.weather.gov/media/grb/climate/books/Wausau%20Records%20Book1_Climate%20Records.pdf",
+   "src_name": "National Weather Service Green Bay, Wausau Climate Records"
+  },
+  {
+   "h": "City housing rehabilitation loans",
+   "p": "The City of Wausau's Development Department runs a Housing Rehabilitation program that offers low-interest loans to qualified homeowners for necessary home improvements. Applicants must fall within HUD income and asset guidelines; under the limits effective June 1, 2026, the low-income ceiling at 80 percent of area median income is $58,050 for a one-person household and $66,350 for two, rising to $109,450 for a household of eight. Funds are handed out first-come, first-served, and the city notes there is currently a waiting list. To apply, homeowners fill out the program application and send supporting papers such as tax returns, the property tax bill, the homeowner's insurance policy, income and asset statements, mortgage statements and a signed authorization form. Staff review each file and place eligible applicants on the list, then confirm interest and eligibility when their turn comes. The city's program brochure spells out which repairs and loan terms apply, so ask about roof work before applying. The office is at 407 Grant Street, phone 715-261-6680.",
+   "src": "https://www.wausauwi.gov/your-government/development-division/housing/homeowner-rehabilitation",
+   "src_name": "City of Wausau, Housing Rehabilitation"
+  }
+ ]
+}

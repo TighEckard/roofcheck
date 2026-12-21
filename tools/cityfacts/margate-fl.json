@@ -1,0 +1,35 @@
+{
+ "key": "Margate|FL",
+ "office": "City of Margate Building Department",
+ "src": "https://margatefl.com/DocumentCenter/View/213/Roof-Permit-PDF",
+ "src_name": "City of Margate, Roof Permit Requirements",
+ "facts": [
+  "Margate's roof permit checklist calls for a notarized Broward County Uniform Building Permit Application, proof of cost (a signed contract or the owner-builder cost verification form) and a completed Uniform Roof Permit Package.",
+  "Roof permits in Margate are filed on Broward County's High Velocity Hurricane Zone uniform roofing form, with design wind pressures for roof zones 1 to 3 taken from RAS 127/128 tables or calculations; all calculations must be submitted to the building official with the application.",
+  "The package also includes a Broward County asbestos certificate, a signed and notarized owner's affidavit for roof-to-wall mitigation, HVHZ owner notification and hurricane preparedness forms signed by owner and contractor, the product's Notice of Acceptance, a fire classification (UL listing) page and the countywide rooftop equipment affidavit.",
+  "A Notice of Commencement is required when the job value is over $5,000.",
+  "Contractors must be licensed and list license numbers on permits and contracts; homeowners may pull the permit as owner-builders on a one- or two-family home with a notarized owner-builder affidavit, proof of ownership and a Florida ID, but must supervise the work on site and may not hire unlicensed workers.",
+  "The Building Department is at 901 NW 66th Avenue, Margate, FL 33063; phone 954-970-3004, email building@margatefl.com."
+ ],
+ "faq": "Yes: Margate requires a roof permit filed on Broward County's High Velocity Hurricane Zone roofing forms, with a notarized permit application, product approvals and wind-pressure calculations.",
+ "notes": [
+  {
+   "h": "Hurricane Wilma, October 24, 2005",
+   "p": "Hurricane Wilma came ashore on Florida's southwest coast as a Category 3 storm shortly before 7 AM on Monday, October 24, 2005, according to the National Weather Service in Miami. Its eye passed over most of Broward County. Preliminary readings show a peak gust of 99 mph in Fort Lauderdale at 8:30 AM and 98 mph in Pompano Beach, where instruments failed before the storm was over. The weather service reported that structural damage was heaviest in Broward and Palm Beach counties, including roof damage and downed or split power poles, and more than 3 million customers lost power across South Florida. Wilma is a reminder that Margate, though inland, sits squarely in the path of storms crossing from the Gulf side as well as the Atlantic, and that a well-attached roof deck and properly secured covering are a home's first line of defense.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "National Weather Service Miami, Hurricane Wilma"
+  },
+  {
+   "h": "Building to the High Velocity Hurricane Zone",
+   "p": "Like the rest of Broward County, Margate falls inside Florida's High Velocity Hurricane Zone, and the city's roof permit packet shows what that means in practice. Every reroof is filed on Broward County's HVHZ uniform roofing application, which works out the design wind pressures for each of the three roof zones from the RAS 127 and 128 tables or from an engineer's calculations, with tile roofs needing their own calculation section. The product used must carry a Notice of Acceptance with its system description and limitations highlighted. The owner signs a notarized affidavit on roof-to-wall mitigation, and both owner and contractor sign hurricane notification and preparedness forms, which note that the season runs June 1 to November 30. A rooftop equipment affidavit is also mandatory countywide. Homeowners comparing quotes should make sure the bid is for a system approved for the HVHZ and covers the calculations and paperwork the city expects.",
+   "src": "https://margatefl.com/DocumentCenter/View/213/Roof-Permit-PDF",
+   "src_name": "City of Margate, Roof Permit Requirements"
+  },
+  {
+   "h": "County help with a new roof",
+   "p": "Margate homeowners who need a new roof but cannot afford one can apply to Broward County's Owner-Occupied Rehabilitation program, which the City of Margate lists among its housing assistance options. The program is run by the county's Housing Finance Division and focuses on hurricane hardening: reroofing or roof repair, impact windows and exterior doors, along with minor repairs such as air conditioning or electrical panel replacement, water and sewer connections and barrier-free work for residents with special needs. Help comes as a deferred, forgivable mortgage at 0 percent interest with no monthly payments over a 10-year term, and it is forgiven if the home stays the owner's primary residence for the full ten years. Applicants start with a pre-application and then complete a full application, and the window stays open until enough qualified applications come in to use the available money. Older residents can also ask the Area Agency on Aging of Broward County, 954-745-9779, about minor home repairs.",
+   "src": "https://margatefl.com/627/Housing-Assistance-Program",
+   "src_name": "City of Margate, Housing Assistance Program"
+  }
+ ]
+}

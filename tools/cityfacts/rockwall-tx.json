@@ -1,0 +1,27 @@
+{
+ "key": "Rockwall|TX",
+ "office": "City of Rockwall Building Inspections",
+ "src": "https://rockwall.com/buildinginspections.asp",
+ "src_name": "City of Rockwall, Building Inspections",
+ "facts": [
+  "The City of Rockwall's Building Inspections page says a building permit should be obtained by the owner or contractor before adding a new roof, alongside other work such as remodels, fences and decks.",
+  "Contractor registration and inspection scheduling are handled through the city's CityWorks online portal; inspection requests must be in by 7:30 pm the day before, and exact time slots are not guaranteed.",
+  "Permit fees are set by the city's Permit Fee Schedule, which is linked from the Building Inspections page.",
+  "Building Inspections is at 385 South Goliad in Rockwall; permit technicians can be reached at (972) 771-7709 and the city's main line is (972) 771-7700, Monday through Friday, 8:00 am to 5:00 pm."
+ ],
+ "faq": "Yes: the City of Rockwall says a building permit should be obtained before a new roof goes on, and contractors register and book inspections through the city's CityWorks portal.",
+ "notes": [
+  {
+   "h": "The December 26, 2015 tornado that ended at Lake Ray Hubbard",
+   "p": "The day after Christmas in 2015, a violent tornado touched down in Sunnyvale at 6:45 PM and carved a 13-mile path through Garland and Rowlett before lifting over Lake Ray Hubbard in Rockwall County at 7:02 PM, according to the National Weather Service in Fort Worth. Surveyors rated it EF4, with peak winds estimated at 170 to 180 mph and a damage path as wide as 550 yards. The damage track ran without a break through both Dallas and Rockwall counties, with EF4 damage in Garland and EF3 damage in Rowlett, just across the lake from Rockwall. The storm came during a winter outbreak, which shows that North Texas severe weather is not limited to spring. For Rockwall homeowners the lesson is practical: well-nailed shingles, sealed ridge and hip caps and a solid roof-to-wall connection give a house its best chance in the weaker winds on the edges of a storm like this.",
+   "src": "https://www.weather.gov/media/fwd/dec26outbreak/products/pns.pdf",
+   "src_name": "National Weather Service Fort Worth, Public Information Statement on the December 26, 2015 tornadoes"
+  },
+  {
+   "h": "Old Town Rockwall Historic District",
+   "p": "Rockwall has a locally protected historic district. The Old Town Rockwall Historic District was set up on May 20, 2002, as a Historic Overlay zoning district and covers about 92 acres near downtown. City planning records count 31 high, 21 medium and 15 low contributing properties inside it, plus eight local landmarks outside the boundary, many of them along the North Goliad corridor just to the north, where zoning aims to keep the exteriors of older homes intact. Houses in the area date from 1885 onward and include Folk L-plan homes from the late 1800s, Queen Anne Revival houses from the early 1900s, 1920s California bungalows and Minimal Traditional homes from the 1930s to early 1950s. Exterior changes to these properties go before the Historic Preservation Advisory Board, which issues Certificates of Appropriateness. The city page does not single out roofing, so owners of older homes in or near Old Town should check with the city's historic preservation staff before choosing a new roof material or color.",
+   "src": "https://rockwall.com/pz/Planning/HTML/Historic%20District.htm",
+   "src_name": "City of Rockwall Planning, Historic District"
+  }
+ ]
+}

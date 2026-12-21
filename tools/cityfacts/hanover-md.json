@@ -1,0 +1,27 @@
+{
+ "key": "Hanover|MD",
+ "office": "Anne Arundel County Department of Inspections and Permits",
+ "src": "https://www.aacounty.org/inspections-and-permits/permits/do-i-need-permit",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "Hanover's Anne Arundel County portion is permitted by the county, whose permit guide lists residential roof replacement and repair under the Residential Single Family Dwelling Permit.",
+  "Replacing shingles only does not require a permit in Anne Arundel County.",
+  "Replacing both the sheathing and the shingles, or replacing trusses, requires a building permit.",
+  "The county notes that trade permits, grading permits or approvals from Planning and Zoning or Public Works may also be needed depending on the project; questions go to (410) 222-7730 or permitcenterhelp@aacounty.org."
+ ],
+ "faq": "Not for a shingles-only job: Anne Arundel County requires a building permit for a roof only when the work also replaces the sheathing or trusses.",
+ "notes": [
+  {
+   "h": "Isabel's blow to Anne Arundel County, September 2003",
+   "p": "Tropical Storm Isabel swept through Maryland on September 18 and 19, 2003 and hit Anne Arundel County hard. The National Weather Service office in Sterling recorded in its storm report that 196,000 of 211,000 customers lost power, and FEMA estimated as much as $500 million in total damage to the county. Along the Chesapeake shoreline the surge ran 5 to 9 feet above normal tides, and statewide 472 homes and buildings were destroyed and 3,260 suffered major damage. Hanover sits inland near BWI, well away from the surge, so for homes here the threat was wind and falling trees: long hours of strong gusts work loose old shingles and send limbs onto roofs. A few days later, on September 23, another 2.38 inches of rain fell at BWI, hitting roofs that were already damaged. After a tropical storm, check for missing shingles and lifted flashing before the next rain arrives.",
+   "src": "https://www.weather.gov/media/lwx/stormdata/2003/storm0903.pdf",
+   "src_name": "National Weather Service Baltimore/Washington, Storm Data for September 2003"
+  },
+  {
+   "h": "The January 2016 blizzard in central Maryland",
+   "p": "The storm of January 22 and 23, 2016 buried central Maryland and the Washington area. According to the National Weather Service in Sterling, snow began on the morning of the 22nd, turned extremely heavy across the whole region by early evening and kept falling at 1 to 2 inches an hour through the morning of the 23rd before ending around midnight in Baltimore and Washington. Reported totals ranged from about 21 to 26 inches around Washington up to 32.1 inches in Reisterstown and 38.5 inches in North Potomac. Wet, drifted snow of that depth puts real weight on a roof, especially on low-slope porch and addition roofs and on the lee side of ridges where drifts build. Once it starts to melt, ice dams can push water under shingles at the eaves. Clearing heavy drifts with a roof rake from the ground and keeping gutters open helps a Hanover roof get through a storm like this.",
+   "src": "https://www.weather.gov/media/lwx/Bliz2016.pdf",
+   "src_name": "National Weather Service Baltimore/Washington, The Blizzard of 2016"
+  }
+ ]
+}

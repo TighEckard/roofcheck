@@ -1,0 +1,28 @@
+{
+ "key": "Oakland Park|FL",
+ "office": "City of Oakland Park Building & Permitting Services",
+ "src": "https://oaklandparkfl.gov/166",
+ "src_name": "City of Oakland Park, Building & Permitting Services",
+ "facts": [
+  "Building & Permitting Services enforces the Florida Building Code in Oakland Park; selected residential permits can be applied for online, and others in person at the office.",
+  "The city uses Broward County's uniform building permit applications, which were recently revised, so applicants should print the current version from the city's forms page.",
+  "Inspections requested before 3 p.m. are done the next business day; requests made after 3 p.m. are scheduled for the second business day.",
+  "The city's building pages also link to a hurricane recovery permitting guide and a private provider program.",
+  "The office is at 1100 Park Lane East, 1st Floor, Oakland Park, FL 33334, open Monday to Friday 7:30 a.m. to 4:30 p.m. except city holidays; phone 954-630-4350, email building@oaklandparkfl.gov."
+ ],
+ "faq": "Roof work in Oakland Park goes through the city's Building & Permitting Services using Broward County's uniform permit application, and reroofs of wood-deck homes also come with a city hurricane mitigation affidavit on roof-to-wall connections; call 954-630-4350 with questions.",
+ "notes": [
+  {
+   "h": "Roof-to-wall straps when you reroof",
+   "p": "Oakland Park applies the Florida Existing Building Code, 8th Edition (2023), with Broward County amendments, and that code treats a roof replacement as a chance to strengthen the house against hurricanes. On existing buildings with a sawn lumber, plank or plywood roof deck, the joints where the roof framing meets the walls must be upgraded under Section 706.8, using the prescriptive details in the code or an engineered design. The city's hurricane mitigation affidavit offers three paths: retrofit clips, straps and fasteners installed and photographed under a qualified professional's supervision; existing straps verified with photos and a report, in which case nothing more is needed; or an exception when the gable ends or all corners can't be tied down for no more than 15 percent of the cost of the roof replacement, which requires the roofing contractor to submit a verifiable cost estimate. Each option must be signed by the right licensed professional and notarized, so ask about it before the tear-off begins.",
+   "src": "https://oaklandparkfl.gov/DocumentCenter/View/15646/Hurricane-Mitigation-Aff_V2023-PDF",
+   "src_name": "City of Oakland Park, Hurricane Mitigation Affidavit (FEBC 2023)"
+  },
+  {
+   "h": "September 2015: flooded streets and a tornado next door",
+   "p": "In mid-September 2015, a couple of days of heavy, slow-moving rain left parts of Oakland Park underwater, according to CBS Miami. The road in front of Northeast High School was closed because of flooding, and the shopping center parking lot at Commercial Boulevard and Dixie Highway filled with water. The same stormy stretch spun up a tornado in Davie that the National Weather Service rated EF0, with winds of 70 to 80 mph; it uprooted trees, knocked down power poles and lines, and broke roof tiles. For Oakland Park homeowners, that combination is a reminder that roofs here fail from water as much as wind. Gutters and downspouts need to move heavy rain well away from the foundation, flat and low-slope roofs need working drains, and cracked or loose tiles should be replaced before the wet season so wind-driven rain can't get under them.",
+   "src": "https://www.cbsnews.com/miami/news/davie-cleans-up-after-tornado-damage",
+   "src_name": "CBS Miami, Oakland Park floods, Davie cleans up after tornado"
+  }
+ ]
+}
