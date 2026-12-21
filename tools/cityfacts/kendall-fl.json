@@ -1,0 +1,36 @@
+{
+ "key": "Kendall|FL",
+ "office": "Miami-Dade County Department of Regulatory and Economic Resources (Building)",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "Kendall is unincorporated, so roofing permits are handled by Miami-Dade County's Department of Regulatory and Economic Resources.",
+  "The county's Uniform Roofing Permit Application is required for all roofing permits.",
+  "Qualified contractors can apply for residential roofing permits through the county's E-Permitting system; owner-builders must submit an additional form.",
+  "Roofing forms are organized by High Velocity Hurricane Zone (HVHZ) roof system, covering shingle, wood shake, metal, tile, built-up, single-ply and other assemblies.",
+  "When an existing roof is replaced, hurricane mitigation applies, including roof sheathing, secondary waterproofing and roof-to-wall connections, documented on county affidavit forms.",
+  "The contractor must give the owner the county's Owner's Notification for Roofing Considerations, and re-roofing requires a flue vent certification.",
+  "The Herbert S. Saffir Permitting and Inspection Center is at 11805 SW 26 Street, Miami, FL 33175, phone 786-315-2000."
+ ],
+ "faq": "Yes: re-roofing a home in Kendall needs a Miami-Dade County roofing permit, filed on the county's Uniform Roofing Permit Application, and the job must meet High Velocity Hurricane Zone rules including hurricane mitigation upgrades.",
+ "notes": [
+  {
+   "h": "Hurricane Andrew and South Dade homes",
+   "p": "Kendall sits in the part of Miami-Dade County that Hurricane Andrew reshaped. Before dawn on Monday, August 24, 1992, Andrew came ashore at Fender Point in Biscayne National Park at 5:05 a.m. as a Category 5 storm, with maximum sustained winds of 165 mph and a central pressure of 922 millibars, according to the National Weather Service office in Miami. The service counts about 49,000 homes destroyed and roughly 108,000 damaged, mostly in southern Dade County, and puts total U.S. damage near $26 billion, a record until Katrina. South Florida's strict roofing rules grew out of that storm, and they still shape a Kendall re-roof today: the county's permit forms ask about roof decking, how the roof is tied to the walls and which approved products are used, so expect your job to be checked on all three. If your home was rebuilt or reroofed in the years right after Andrew, that roof is now well over thirty years old.",
+   "src": "https://www.weather.gov/mfl/andrew",
+   "src_name": "National Weather Service Miami, Hurricane Andrew"
+  },
+  {
+   "h": "High Velocity Hurricane Zone roofing details",
+   "p": "All of Miami-Dade, including Kendall, falls in the Florida Building Code's High Velocity Hurricane Zone, and the county's summary of the 8th edition (2023) roofing changes shows how specific those rules get. Underlayment can be installed one of three ways: a self-adhered modified bitumen membrane straight to the deck, taped or sealed deck joints with full underlayment on top, or two layers of nailable underlayment fastened 12 inches on center and 6 inches at laps. Asphalt shingles must be set in an 8-inch bed of adhesive or roofing cement at eaves, rakes, valleys and the starter course, may overhang the drip edge by no more than a quarter inch, and need at least six nails each. Tile underlayment other than the standard 30/90 system needs a county Notice of Acceptance. There is also a 25 percent rule: on a roof built under the 2007 code or later, repairing 25 percent or more means that portion must meet current code.",
+   "src": "https://www.miamidade.gov/building/library/2023-fbc-roofing-code-changes.pdf",
+   "src_name": "Miami-Dade County, HVHZ Code Changes to the Florida Building Code 8th Edition (2023)"
+  },
+  {
+   "h": "Re-roofing triggers hurricane upgrades",
+   "p": "In unincorporated Miami-Dade, replacing a roof is not just a swap of shingles or tile. The county's roofing permit page says hurricane mitigation applies whenever an existing roof is replaced, and it supplies affidavit forms for single-family homes covering roof decking and roof-to-wall connections, along with secondary waterproofing. That means a Kendall re-roof can include renailing or upgrading sheathing and adding straps or other connectors where the trusses meet the walls, depending on what the existing house has. The county also requires a ridge ventilation calculation, and it notes that soffit or under-eave ventilation must equal or exceed the ridge ventilation. Your contractor is required to hand you the county's Owner's Notification for Roofing Considerations, which is worth reading before work starts because it explains conditions that may come up during the job. Keep copies of the completed mitigation affidavits with your house records when the job is finished.",
+   "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+   "src_name": "Miami-Dade County, Roofing Permits"
+  }
+ ]
+}

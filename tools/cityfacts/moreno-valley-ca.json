@@ -1,0 +1,40 @@
+{
+ "key": "Moreno Valley|CA",
+ "office": "City of Moreno Valley Building & Safety Division",
+ "src": "https://www.moval.org/city_hall/forms/building-safety/Re-RoofApp+ComplianceCert.pdf",
+ "src_name": "City of Moreno Valley, Re-Roof Permit Application and Compliance Certificate",
+ "facts": [
+  "The city's re-roof form must be submitted for city review and approval before a building permit for re-roofing is issued.",
+  "The form asks for roof slope, existing and new roof type, sheathing type and whether it will be replaced, whether the old covering is removed or how many layers remain, square footage and job valuation.",
+  "Tile roofs need the manufacturer, ICC evaluation report number and weight; tile heavier than 6 pounds per square foot requires structural calculations from a licensed California professional.",
+  "Cool roof energy rules apply when 50 percent or more of the roof is replaced, and the form asks for the CRRC product ID or an exemption.",
+  "Building & Safety is at 14177 Frederick Street, Moreno Valley, CA; phone (951) 413-3350."
+ ],
+ "faq": "Yes: Moreno Valley requires a building permit for re-roofing, and its re-roof form must be reviewed and approved before that permit is issued.",
+ "notes": [
+  {
+   "h": "Home Rehabilitation Grant covers roof repairs",
+   "p": "Moreno Valley offers a Home Rehabilitation Grant of up to $15,000 in forgivable funding for exterior, street-facing work, and roof repairs are on the list along with paint, stucco, windows, doors and fences. Interior work does not qualify. The city expects about four awards per yearly cycle, one in each council district. You must own and live in a single-family home in the city as your main residence, have owned it for at least a year, be current on taxes and mortgage, and earn no more than 80 percent of Riverside County median income, for example $98,400 for a household of four. Condos, duplexes, mobile homes and rentals are not eligible. You agree to stay three years afterward; leaving earlier means repaying part of the grant on a sliding scale. The process starts with a pre-application, and money goes straight to the approved contractor. Call 951-413-3540 to ask when the next cycle opens.",
+   "src": "https://moval.org/departments/financial-mgmt-svcs/prog-CDBG-home-rehab-grant.html",
+   "src_name": "City of Moreno Valley, Home Rehabilitation Grant Program"
+  },
+  {
+   "h": "Cool roof rules on Moreno Valley reroofs",
+   "p": "Moreno Valley's re-roof permit application includes the state energy compliance form, so reroofs here are checked for cool roof performance. The rules kick in when half or more of the roof is replaced. For steep-slope roofs, meaning a pitch steeper than 2 in 12, the form sets a minimum aged solar reflectance of 0.20 and thermal emittance of 0.75, or a Solar Reflectance Index of at least 16. Low-slope roofs in the hotter climate zones face much higher targets, including 0.63 aged reflectance or an SRI of 75. The form lists exceptions, such as homes with R-38 attic insulation or a radiant barrier, and roof area under building-integrated solar is exempt. In practice, this means you should pick a shingle or tile with a listed CRRC product ID, because the city asks for that number on the application. Questions about the energy standards can go to the state Energy Hotline at 1-800-772-3300.",
+   "src": "https://www.moval.org/city_hall/forms/building-safety/Re-RoofApp+ComplianceCert.pdf",
+   "src_name": "City of Moreno Valley, Re-Roof Permit Application and Compliance Certificate"
+  },
+  {
+   "h": "Check the updated fire hazard map",
+   "p": "Wildfire mapping is part of roofing in Moreno Valley. In 2025 the city went through an update of the Fire Hazard Severity Zone maps for its Local Responsibility Area, the land where the city provides fire protection. The maps come from CAL FIRE under the State Fire Marshal and rate property as Moderate, High or Very High hazard based on terrain, vegetation, fire history and climate. The city received the draft maps on March 24, 2025, took public comments from April 3 to May 21, 2025, and scheduled adoption for the City Council meeting on June 17, 2025. The city notes the maps measure hazard potential, not current risk, and are used for planning and building code enforcement. Because building rules can depend on the zone, look up your address on the city's posted map before choosing materials, and send questions to the Fire Department at FHSZinfo@moval.org.",
+   "src": "https://moval.org/departments/fire/HighFireMap-Review.html",
+   "src_name": "City of Moreno Valley Fire Department, LRA Fire Hazard Severity Zone Update"
+  },
+  {
+   "h": "A young city built in the 1980s boom",
+   "p": "Moreno Valley is one of the younger cities in Riverside County. Before it existed, the valley held three small unincorporated communities, Sunnymead, Edgemont and Moreno, governed by the county. Earlier farming hopes faded after the area lost water rights to Redlands in 1899, and by 1901 few people remained. Growth came much later. The city's history page counts 18,871 residents in 1970 and 49,702 by 1984, as a housing boom drew families from the big coastal cities. Voters approved cityhood on their third try, and Moreno Valley incorporated on December 3, 1984; the city says it has twice ranked among the fastest-growing in the country. For homeowners, that means much of the housing stock dates from the 1980s onward, so many original roofs, especially composition shingle, are reaching or past replacement age, while tile roofs may need underlayment work even if the tiles look fine.",
+   "src": "https://moval.org/resident_services/mv-history.html",
+   "src_name": "City of Moreno Valley, Moreno Valley History"
+  }
+ ]
+}

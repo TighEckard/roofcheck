@@ -1,0 +1,35 @@
+{
+ "key": "Castle Rock|CO",
+ "office": "Town of Castle Rock Development Services, Building Division",
+ "src": "https://www.crgov.com/3696/Re-Roof-Checklist",
+ "src_name": "Town of Castle Rock, Re-Roof Checklist",
+ "facts": [
+  "A building permit is required before replacing a roof in Castle Rock.",
+  "The town requires a 100% tear-off of the existing roof covering, including the old underlayment, to expose the deck; roof overlays are not permitted.",
+  "For the mid-roof inspection, the roofer uncovers 10% of each side of the roof on separate facets, or submits an Alternative Method Request with a stamped engineer's or architect's letter.",
+  "Town inspectors do not provide ladders; the permit holder must stage one to OSHA standards.",
+  "An $85 reinspection fee may apply, and permits expire if no inspection is completed within 180 days of issuance or of the last approved inspection.",
+  "Inspections can be scheduled online at eTRAKiT.crgov.com or through the inspection line at 303-660-1341; general questions go to 720-733-3527."
+ ],
+ "faq": "Yes: Castle Rock requires a building permit to replace a roof, with a full tear-off down to the deck and a mid-roof inspection before the final.",
+ "notes": [
+  {
+   "h": "Full tear-off and the mid-roof inspection",
+   "p": "Castle Rock does not allow a new roof to be laid over an old one. The town's re-roof checklist calls for removing all of the existing roof covering and the old underlayment so the deck is exposed. Instead of watching the whole deck bare, the town uses a mid-roof inspection: the roofer leaves about 10 percent of each side of the roof uncovered, on separate facets, so the inspector can see the deck and the new underlayment. The alternative is a request backed by a stamped letter from an engineer or architect, which the town says does not guarantee acceptance and may still lead to a partial tear-off. Inspectors do not bring ladders, so your contractor must set one up to OSHA standards, and an adult has to be present if the inspector needs to enter an occupied house or a fenced yard. The town notes that an $85 reinspection fee may apply with the mid-roof option.",
+   "src": "https://www.crgov.com/3696/Re-Roof-Checklist",
+   "src_name": "Town of Castle Rock, Re-Roof Checklist"
+  },
+  {
+   "h": "Wildfire code now reaches re-roofs",
+   "p": "Colorado's new Wildfire Resiliency Code applies to Castle Rock re-roof permits starting June 30, 2026, according to the town. Its handout on re-roofs for existing buildings explains that the trigger is replacing or repairing 25 percent or more of the roof surface. Whether upgrades are needed depends on where the parcel sits on the state's wildfire resiliency map: homes in the low (yellow) or moderate-to-high (orange-red) areas must use a Class A roof covering or assembly tested to ASTM E108 or UL 790, and once the 25 percent threshold is crossed the whole roof covering has to meet new-construction standards. If the roofing profile leaves a space above the deck, that spaces must be blocked against embers, and valleys need corrosion-resistant metal flashing at least 0.019 inch thick over a 36-inch cap sheet. Parcels with no color on the map need no upgrades, and a parcel spanning two colors follows the stricter one.",
+   "src": "https://www.crgov.com/DocumentCenter/View/51569/2025-Colorado-Wildfire-Resiliency-Code-Structure-Hardening-For-Existing-Walls-and-Re-Roofs-PDF",
+   "src_name": "Town of Castle Rock, 2025 Colorado Wildfire Resiliency Code: Structure Hardening for Existing Walls and Re-Roofs"
+  },
+  {
+   "h": "Snow, wind and ice rules for Castle Rock roofs",
+   "p": "Castle Rock's local building code amendments, adopted by Ordinance 2026-017, set the design numbers a roof here has to meet. Ground snow load rises with elevation: 30 pounds per square foot below 6,000 feet, 35 between 6,000 and 6,499 feet, and 40 between 6,500 and 6,999 feet, and the town says these loads cannot be reduced. The design wind speed is 115 mph, weathering is rated severe, and the winter design temperature is 1 degree Fahrenheit. An ice barrier underlayment is required at eaves and valleys, and on roofs pitched 8:12 or steeper it must extend at least 36 inches up from the eave. The amendments delete the section that would allow a roof recover, matching the town's tear-off rule. One small break for homeowners: repairing or replacing up to one square, or 100 square feet, of shingles on a building is exempt from a permit.",
+   "src": "https://www.crgov.com/ArchiveCenter/ViewFile/Item/2870",
+   "src_name": "Town of Castle Rock, Ordinance No. 2026-017 amending Title 15 (building codes)"
+  }
+ ]
+}

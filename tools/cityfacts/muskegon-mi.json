@@ -1,0 +1,32 @@
+{
+ "key": "Muskegon|MI",
+ "office": "City of Muskegon Inspections Department",
+ "src": "https://www.muskegon-mi.gov/departments/inspection-services/",
+ "src_name": "City of Muskegon, Inspections Department",
+ "facts": [
+  "The city's Inspections Department works with SAFEbuilt to provide building and rental inspection services, with inspectors for building, electrical, mechanical, plumbing and rental work.",
+  "Permit fees are based on the value of the project and are calculated by staff once plan review is complete.",
+  "Plan review is required to erect, alter, enlarge or structurally repair a building; residential submittals call for a permit application, two sets of drawings and a site plan when needed.",
+  "The office is at 933 Terrace St., Muskegon, MI 49443; phone (231) 724-6715."
+ ],
+ "notes": [
+  {
+   "h": "Roofing in Muskegon's historic districts",
+   "p": "Muskegon has had a historic preservation ordinance since 1973, and the city's preservation booklet says it covers eight local historic districts, among them Clinton-Peck and Clay-Western. If your home sits in one, the Historic District Commission reviews exterior work, and roofing is on its list along with siding, windows, doors and porches. A change in roofing material needs commission review, while some like-for-like replacements can be handled by staff, who decide what counts as minor. The booklet warns against stripping sound historic roofing such as slate, clay tile, wood or architectural metal, against coating roofing that was never coated, and against changing a roof's shape by adding vents, skylights or dormers. It also suggests checking roof sheathing for moisture, poor ventilation and insect damage. The district homes range from mid-1800s Italianate, the most common style in the city's 1973 survey, to Queen Anne, Stick, Prairie and Craftsman houses from around 1900.",
+   "src": "https://muskegon-mi.gov/cresources/historic-preservation-booklet-1.pdf",
+   "src_name": "City of Muskegon, Historic Preservation booklet"
+  },
+  {
+   "h": "City home repair help that covers roofs",
+   "p": "The City of Muskegon runs a Home Repair Program for owner-occupied single-family homes, and roofs are named on its list of eligible critical repairs, alongside foundations, furnaces, water heaters, plumbing and sewer lines, and electrical systems. The program can also add vinyl siding to houses that do not have it. It does not pay for whole-house window replacement, remodeling, painting, cosmetic changes or detached garages. To qualify, the household's income must be at or below 80 percent of the area median income as set by HUD, and the city posts the current limits in a separate document. Applications must be complete, and the city does not accept them by email, so plan to deliver a paper application. The city page does not give grant amounts or terms, so ask the Community and Neighborhood Services office what assistance is available before you sign a roofing contract on your own.",
+   "src": "https://muskegon-mi.gov/city-services/development-services/community-neighborhood-services/applications-for-grants-and-programs/",
+   "src_name": "City of Muskegon, Applications for Grants and Programs"
+  },
+  {
+   "h": "Lakeshore wind: the December 2022 blizzard",
+   "p": "Sitting right on Lake Michigan, Muskegon gets hit hard by winter wind and lake effect snow. The National Weather Service in Grand Rapids summarized a blizzard that swept Lower Michigan from December 23 to 25, 2022, with the worst of it on the afternoon of Friday, December 23. Gusts measured that day included 56 mph in Norton Shores, 52 mph at Muskegon County Airport and 51 mph at the Muskegon pier, while areas downwind of the lake saw visibility drop to a quarter mile or less in heavy lake effect snow. Winds like these can lift and tear shingles, especially along rakes, ridges and older roofs with worn seal strips, and drifting snow can pile up on the sheltered side of a roof. After a big lakeshore wind event, look for missing tabs, exposed nail heads and debris in gutters, and have damage fixed before the next thaw sends water under loose shingles.",
+   "src": "https://www.weather.gov/grr/2022December23Blizzard",
+   "src_name": "National Weather Service Grand Rapids, December 23, 2022 Blizzard"
+  }
+ ]
+}

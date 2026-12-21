@@ -1,0 +1,34 @@
+{
+ "key": "Napa|CA",
+ "office": "City of Napa Building Division",
+ "src": "https://www.cityofnapa.org/758/Permits-and-Plan-Review-Information",
+ "src_name": "City of Napa, Permits and Plan Review Information",
+ "facts": [
+  "The Building Division lists roofing among its examples of over-the-counter permits, which are issued for projects that do not need plans.",
+  "An over-the-counter permit requires a completed application with an accurate description of the work.",
+  "The city says it does not have an online portal for permit submittals.",
+  "Permits applied for on or after January 1, 2026 must comply with the adopted 2025 California Codes.",
+  "The Building Division is at City Hall, 955 School Street, Napa, CA 94559; the main line is 707-257-9500, the automated inspection line is 707-257-1063, and counter hours are 8 AM to 4 PM Monday through Thursday."
+ ],
+ "faq": "Yes: the City of Napa treats roofing as an over-the-counter permit, so you apply in person at City Hall with a completed application describing the work, and no plans are normally needed.",
+ "notes": [
+  {
+   "h": "The 2014 South Napa earthquake and older homes",
+   "p": "Napa homeowners have a recent reminder that roofs and chimneys sit on top of the whole structure. At about 3:20 a.m. on Sunday, August 24, 2014, a magnitude 6.0 earthquake struck near the city along the West Napa fault, the largest Bay Area quake in more than 25 years. The U.S. Geological Survey reports that shaking in Napa reached intensity VII to VIII, that the fault broke the ground surface for roughly 8 miles, and that more than 100 structures were red-tagged as unsafe to reoccupy. Broken and cracked chimneys were common on wood-frame houses, and the homes hit hardest were older ones that had never been retrofitted. If your house predates modern seismic rules and still has a masonry chimney, a re-roof is a sensible time to have the chimney, flashing and the framing around it looked at, since repairs there are much easier while the roofing is off.",
+   "src": "https://www.usgs.gov/programs/earthquake-hazards/science/m60-south-napa-california-earthquake-august-24-2014",
+   "src_name": "U.S. Geological Survey, M6.0 South Napa, California Earthquake, August 24, 2014"
+  },
+  {
+   "h": "Roof work on Napa historic properties",
+   "p": "Napa has its own historic preservation ordinance, Chapter 15.52 of the municipal code, and it speaks directly to roofs. For a designated landmark or a property in a local landmark district, roofing work that causes only a minimal change in appearance and keeps the building's integrity can be handled through a staff-level historic clearance. Bigger changes are treated differently: altering the roof pitch, the roof shape or significant roof materials requires a certificate of appropriateness from the Cultural Heritage Commission after a public hearing. Putting mechanical equipment on a roof needs an administrative certificate from the planning director. Decisions are measured against the Secretary of the Interior's Standards and any design guidelines that apply. In practice, if your older Napa home is listed or sits in a district, plan for extra time when switching from one roofing material to another, and check its status with the city before ordering anything.",
+   "src": "https://ecode360.com/43394743",
+   "src_name": "City of Napa Municipal Code, Chapter 15.52 Historic Preservation"
+  },
+  {
+   "h": "Napa Abajo and Fuller Park homes",
+   "p": "Some of Napa's oldest neighborhoods are recognized on the National Register of Historic Places as the Napa Abajo and Fuller Park Historic District. The National Park Service record places it roughly between the Napa River and Pine, Jefferson, Third, Fourth and Division streets, just south of downtown. Its periods of significance run from 1850 through 1924, and the architecture noted for the district includes Stick and Eastlake houses, Craftsman bungalows and Colonial Revival homes. Houses of these styles tend to have steep gables, decorative trim and complicated roof lines with many valleys and intersections, which take more labor and careful flashing than a simple ranch roof. Owners here should expect any re-roof to draw closer attention to matching the look of the original, and should confirm with the city whether their property is a contributing building before work begins.",
+   "src": "https://npgallery.nps.gov/AssetDetail/b370d2d7-bef5-45df-9cf3-8681a6b7a438",
+   "src_name": "National Park Service, NPGallery, Napa Abajo--Fuller Park Historic District"
+  }
+ ]
+}

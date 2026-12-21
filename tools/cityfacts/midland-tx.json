@@ -1,0 +1,34 @@
+{
+ "key": "Midland|TX",
+ "office": "City of Midland Development Services, Building Permits",
+ "src": "https://golf.midlandtexas.gov/1269/Building-Permits",
+ "src_name": "City of Midland, Building Permits",
+ "facts": [
+  "The city says a residential building permit is required for new construction, additions, remodeling and repairs, as well as detached accessory buildings.",
+  "The Building Permits page does not mention roofing or re-roofing by name, so confirm with the city whether your roof job needs a permit.",
+  "For most residential projects the city calls for a licensed, bonded contractor who is registered with the City of Midland.",
+  "Permit fees are paid in two parts: 25% with the application and the remaining 75% after plan review approval.",
+  "The city lists its address as 300 N Loraine, Midland, TX 79701; the permitting clerk can be reached at 432-685-7390."
+ ],
+ "faq": "Probably: Midland requires a residential building permit for repairs and remodeling, but its permit page does not name re-roofing, so call the permitting clerk at 432-685-7390 to confirm before work starts.",
+ "notes": [
+  {
+   "h": "The April 23, 2019 hailstorm on the west side",
+   "p": "On the evening of April 23, 2019, a thunderstorm formed along a stalled front near Interstate 20 and tracked right across Midland, according to a write-up from the National Weather Service office in Midland/Odessa. Wind-driven hail up to golf ball size hit the weather office near Midland International Airport around 6:45 p.m. The worst of the damage came along West Loop 250, where hail as large as baseballs fell during a ballgame at the city's minor league ballpark. Stones near 2 inches across were reported close to Midland Airpark, and hail of 1 to 1.5 inches reached as far east as Fairgrounds Road and as far south as Midland Memorial Hospital before the storm left town about 7:05 p.m. The weather service noted damage to many vehicles, homes and other buildings. If your home sits on the south or west side and the roof predates 2019, it is worth checking whether that storm left bruised shingles behind.",
+   "src": "https://www.weather.gov/media/maf/events/2019/2019_04_23_Midland_Hailstorm.pdf",
+   "src_name": "National Weather Service Midland/Odessa, April 23, 2019 Midland Hailstorm"
+  },
+  {
+   "h": "May 24, 2022: big hail on the north side",
+   "p": "Three years later the north side of town took its turn. A National Weather Service summary of severe storms across the Permian Basin on May 24, 2022 says quarter- to half-dollar-size hail began falling north of Loop 250 and State Highway 191 around 5:15 p.m. Within minutes, reports of hail 2 to 3 inches across were coming in from the northern part of Midland, and one photo from near Greentree on the northwest side showed stones described as softball size. Winds close to severe levels were measured at both Midland International and Midland Airpark as the storm passed. After 6 p.m. the cell moved on into Glasscock County. Hail that large can crack shingles, split wood shakes and dent metal panels, so homeowners in north and northwest Midland who never had an inspection after that storm may want the roof looked at by a qualified inspector.",
+   "src": "https://www.weather.gov/media/maf/events/2022/05_24_2022_PermianBasinSevere.pdf",
+   "src_name": "National Weather Service Midland/Odessa, May 24, 2022 Permian Basin Severe Weather"
+  },
+  {
+   "h": "A fast-growing oil town with lots of newer homes",
+   "p": "Midland's housing market rises and falls with the oil fields. A March 2024 housing market profile from the U.S. Department of Housing and Urban Development put the Midland metro area, which covers Midland and Martin counties, at about 184,700 people, growing by roughly 2,450 a year since April 2020. The two counties produced 23% of Texas oil in the 12 months ending January 2024, up from 9% in 2015. Builders responded: single-family permits peaked at 1,300 homes in 2019, the most since 2010, and averaged 1,275 a year from 2018 to 2020. The report also found existing homes selling for an average of $346,700 and only a 2.4-month supply of homes on the market. For owners, that mix means many roofs in newer subdivisions are now reaching the age where hail wear adds up, while a tight market makes a sound roof an important selling point.",
+   "src": "https://www.huduser.gov/portal/periodicals/USHMC/reg/MidlandTX-HMP-March2024.pdf",
+   "src_name": "HUD, Midland, Texas Housing Market Profile, March 2024"
+  }
+ ]
+}

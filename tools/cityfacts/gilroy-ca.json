@@ -1,0 +1,36 @@
+{
+ "key": "Gilroy|CA",
+ "office": "City of Gilroy Building Division",
+ "src": "https://cityofgilroy.org/DocumentCenter/View/8066/Reroof-Requirements-Handout-2018",
+ "src_name": "City of Gilroy, Reroof Requirements Handout",
+ "facts": [
+  "A permit is required for roof repairs larger than 100 square feet, and overlays also need a permit.",
+  "An overlay is allowed over only one existing layer of roofing, and only if the roof structure can carry the added weight.",
+  "After a tear-off, a pre-inspection is required once any dry-rotted or water-damaged plywood and framing has been replaced; new sheathing needs a nailing inspection before it is covered, followed by a final inspection that includes smoke and CO alarms.",
+  "In the Residential Hillside (RH) zone, new roofing must carry at least a Class A fire rating, and the Fire Marshal may require fire- and ember-resistant vents.",
+  "Slopes between 2:12 and 4:12 need two layers of underlayment.",
+  "Contractors must show a current C-39 roofing license, workers' compensation coverage and a City of Gilroy business license; owners pulling their own permit sign an Owner Builder Acknowledgment form.",
+  "Applications go through the city's GO Permit online system; the counter is at 7351 Rosanna St., Gilroy, CA 95020, phone 408-846-0440."
+ ],
+ "faq": "Yes: Gilroy requires a permit for any re-roof or overlay and for roof repairs over 100 square feet, with inspections after tear-off and at final.",
+ "notes": [
+  {
+   "h": "Hillside homes sit in Gilroy's wildfire area",
+   "p": "Most of Gilroy is flat valley floor, but the western hills are a different story. The Santa Clara County Fire Department's wildfire protection plan annex for Gilroy describes those western hillside areas as a high fire hazard. The city combines its Residential Hillside zoning with the small slice of Very High Fire Hazard Severity Zone that touches the city limits and treats the whole area as the City of Gilroy Wildland-Urban Interface Fire Area. All land in the city is a Local Responsibility Area, so the city rather than the state handles wildland fire protection. The annex gives the interface area a Moderate risk rating with a score of 48, and it flags roofing as a partial concern, while noting that most homes there already have non-combustible roofs and siding. If you live in the hills, plan on the Class A roof the city requires in the RH zone and ask about ember-resistant vents.",
+   "src": "https://sccfd.org/wp-content/uploads/2014/08/Annex_12_City_of_Gilroy_2017.pdf",
+   "src_name": "Santa Clara County Fire Department, CWPP Annex 12: City of Gilroy"
+  },
+  {
+   "h": "Historic districts and exterior changes",
+   "p": "Gilroy's zoning code sets up two kinds of historic overlay: a Historic Site combining district for individual properties and a Historic Neighborhood combining district for groups of buildings. Inside either one, an application to change, modify or significantly alter the outside of a structure needs architectural and site approval, on top of whatever the base zoning allows. The code does not mention roofs by name, but a roof is one of the most visible parts of an old house, so switching from wood shakes to composition shingles or changing the roof shape could count as an exterior change. The same section says routine maintenance or repair of exterior features does not need that review. If your home is in one of these districts, check with the Planning Division before you choose materials, and ask whether your project counts as routine repair or as an alteration. Getting that answer early can save you from reordering materials or redoing work later.",
+   "src": "https://www.codepublishing.com/CA/Gilroy/html/Gilroy30/Gilroy3027.html",
+   "src_name": "Gilroy City Code, Article XXVII: Historic Site and Neighborhood Combining Districts"
+  },
+  {
+   "h": "Free repair help for low-income owners",
+   "p": "Gilroy partners with a nonprofit on a Repair and Accessibility Modification Program for low-income homeowners who live inside the city limits. It is paid for in part with federal Community Development Block Grant money, and the city says the work is done at no charge. The program page lists items such as grab bars, handrails and low steps, along with larger jobs like siding, skirting and exterior or interior painting, and it says any type of house can be served, including homes of families, seniors and people with disabilities. Roof work is not listed by name, so ask directly whether a leak repair or other roof fix can be covered before you plan around it. The city page does not publish an income limit. For questions about the program, the city's Housing and Community Services Division is at 7351 Rosanna St. and can be reached at 408-846-0451, Monday through Thursday.",
+   "src": "https://www.cityofgilroy.org/287/Home-Modification",
+   "src_name": "City of Gilroy, Home Modification"
+  }
+ ]
+}

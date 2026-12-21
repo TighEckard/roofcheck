@@ -1,0 +1,33 @@
+{
+ "key": "Severna Park|MD",
+ "office": "Anne Arundel County Inspections and Permits (Permit Center)",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I need a Permit?",
+ "facts": [
+  "Severna Park is unincorporated, so roofing permits come from Anne Arundel County.",
+  "Replacing shingles only does not require a county permit.",
+  "Replacing both the roof sheathing and the shingles, or replacing trusses, requires a building permit, filed as a Residential Single Family Dwelling Permit.",
+  "Permits are handled through the county's online Land Use Navigator; the Permit Center can be reached at (410) 222-7730 or permitcenterhelp@aacounty.org."
+ ],
+ "faq": "Not for a shingles-only job: Anne Arundel County says replacing shingles alone needs no permit, but replacing the sheathing along with the shingles, or replacing trusses, requires a building permit.",
+ "notes": [
+  {
+   "h": "Design loads Anne Arundel County uses",
+   "p": "Because Severna Park has no city government, its homes are built and permitted under Anne Arundel County's residential code requirements. The county lists its local design values on its building code page, with changes effective June 23, 2024. Roofs here are designed for a ground snow load of 25 pounds per square foot and a wind design speed of 115 mph. The county is not in a wind-borne debris region or a special wind region, so the impact-glass and hurricane-zone rules familiar on the Atlantic coast do not apply. Ice barrier underlayment is required, which matters for a re-roof: expect it along the eaves where melting snow can back up under shingles. The county also rates the area severe for weathering and moderate to heavy for termites. If your re-roof turns into a sheathing or truss replacement, these are the numbers the county will review the work against.",
+   "src": "https://aacounty.org/departments/inspections-and-permits/ip-archive/permit-center/building-codes/residential-code-requirements",
+   "src_name": "Anne Arundel County, Residential Code Requirements"
+  },
+  {
+   "h": "Olde Severna Park, the first neighborhood",
+   "p": "Severna Park started as a Severn River getaway for Baltimore. According to a local history in the Severna Park Voice, businessmen from Baltimore developed the first neighborhood, now called Olde Severna Park, around the Boone train station. The land was registered with the state in 1908, and by 1910 it had been platted much as it is today and lots were being sold, some to buyers who mainly wanted a spot for swimming and picnics. The developer required houses of good size and quality. Passenger rail service at Boone ended in 1950, and the replacement station building still stands at Riggs and Holly avenues. The community took the Olde Severna Park name in 1976, and its last section, Point Somerset Lane, was started in 1980. About 400 homes are there today, so roofs in this neighborhood can range from century-old houses to ones built in the last few decades.",
+   "src": "https://www.severnaparkvoice.com/stories/olde-severna-park-celebrates-100-storied-years,9915",
+   "src_name": "Severna Park Voice, Olde Severna Park Celebrates 100 Storied Years"
+  },
+  {
+   "h": "Mid-century homes in West Severna Park",
+   "p": "West Severna Park shows how much of this area's housing dates from the mid-century years. The Severna Park Voice describes it as one of the area's oldest communities, with about 238 homes, most of them built in the 1950s and 1960s, back when some of its streets were still dirt roads. Houses of that age are now 60 to 70 years old, and most are likely on their second or third roof. That history matters when planning a new roof. Older roofs may have been layered over rather than torn off, and decking from that era can be thin, worn or patched. If the crew finds that the sheathing has to come off along with the shingles, Anne Arundel County treats that as permitted work, so ask for a decking inspection before you sign and make sure the contract spells out who pulls the permit if sheathing replacement becomes necessary.",
+   "src": "https://www.severnaparkvoice.com/stories/one-of-severna-parks-oldest-communities-west-severna-park-continues-to-thrive,31140",
+   "src_name": "Severna Park Voice, West Severna Park Continues to Thrive"
+  }
+ ]
+}
