@@ -1,0 +1,28 @@
+{
+ "key": "Saint Charles|MD",
+ "office": "Charles County Planning and Growth Management",
+ "src": "https://www.charlescountymd.gov/government/planning-and-growth-management/planning-and-growth-management-frequently-asked-questions",
+ "src_name": "Charles County, Planning and Growth Management FAQs",
+ "facts": [
+  "Charles County lists replacement of shingle or roll roofing among work that does not need a permit.",
+  "Replacing siding, gutters and downspouts is also on the no-permit list, while solar panels do need a permit.",
+  "Businesses doing home improvement work must hold a Maryland Home Improvement Commission license.",
+  "On designated historic properties, changing materials or design, including shingles, calls for a Historic Area Work Permit.",
+  "The county says to call 301-645-0692 if you are unsure whether a project needs a permit."
+ ],
+ "faq": "Charles County lists replacement of shingle or roll roofing as work that does not need a permit, but call 301-645-0692 if the job goes beyond that.",
+ "notes": [
+  {
+   "h": "County design numbers: 115 mph wind and 25 psf snow",
+   "p": "Charles County, which includes St. Charles, sets its own climate figures for houses in its local building code amendments. The copy posted by the Maryland Department of Labor, printed in July 2023, lists a design wind speed of 115 mph and a ground snow load of 25 pounds per square foot. Weathering is rated severe, and the winter design temperature is 13 degrees Fahrenheit. The table also answers yes to whether ice barrier underlayment is required. The amendments define a complete load path as a continuous connection from the roof down to the foundation that resists wind uplift. The document is not consistent about code years: its cover page lists 2018 editions, while the adoption text refers to 2015. Ask the county which edition applies now. Even for shingle work that needs no county permit, it is worth having the ice barrier and the shingle wind rating written into the contract.",
+   "src": "https://www.dllr.state.md.us/labor/build/doc/charles-code-amendments.pdf",
+   "src_name": "Maryland Department of Labor, Charles County building code amendments"
+  },
+  {
+   "h": "The February 25, 2017 tornado from La Plata toward Waldorf",
+   "p": "A tornado crossed part of Charles County shortly after 3 pm on Saturday, February 25, 2017, and the National Weather Service confirmed it the following Monday. Local news site The BayNet reported that it touched down near the Rosewick Crossing shopping center in La Plata, then moved northeast through White Plains Village and toward Waldorf. The damage path widened to about 100 yards. Winds peaked at 90 mph near Smallwood Village East, and the storm was rated F-1 in the article. Roof damage was reported at Rosewick Crossing. In White Plains Village, eaves were damaged, shingles were lifted and siding peeled off houses, and a carport fell onto vehicles. The article does not mention St. Charles by name, so it is no proof of damage to a particular home there. Lifted shingles can settle back down, so ask an inspector to check whether the seal strips still hold.",
+   "src": "https://thebaynet.com/twisterthroughcharlescountyisconfirmed-html/",
+   "src_name": "The BayNet, Twister through Charles County is confirmed"
+  }
+ ]
+}

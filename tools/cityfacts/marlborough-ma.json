@@ -1,0 +1,27 @@
+{
+ "key": "Marlborough|MA",
+ "office": "City of Marlborough Building Department",
+ "src": "https://www.marlborough-ma.gov/DocumentCenter/View/1968/Roofing-Certification",
+ "src_name": "City of Marlborough Building Department, Roofing Certification form",
+ "facts": [
+  "The city has a roofing certification form that the homeowner, general contractor or roofing contractor completes.",
+  "The signer certifies that the work met the current Massachusetts 780 CMR building code and the manufacturer's installation guidelines.",
+  "The checklist covers fasteners, starter shingles, drip edge, underlayment, ice-and-water shield, valleys, step flashing, ridge vent and cap, chimney flashing and roof penetrations.",
+  "The form has spaces for a permit number, a license number and the completion date."
+ ],
+ "faq": "Marlborough's roofing certification form has a space for a permit number but does not say when a permit is required, so confirm with the Building Department before work starts.",
+ "notes": [
+  {
+   "h": "A forgivable city loan that puts badly leaking roofs first",
+   "p": "The Marlborough Community Development Authority has offered a housing rehabilitation loan to income-eligible owners who live in a one- to four-unit property in the city. Its program summary gives priority to emergencies and uses a badly leaking roof as one example. The loan carries no interest and no monthly payments. The full amount is due if the home is sold, refinanced or transferred without approval during the first six years. From the sixth anniversary of completion, 10 percent is forgiven each year, and the loan is fully forgiven after 15 years. The cap is $35,000 per unit, or $40,000 when the job includes items such as lead or asbestos abatement or historic preservation. The city bids the work among pre-qualified contractors, and the contractor gives a one-year warranty. The summary uses income limits effective June 28, 2019, when a household of four could earn up to $89,200. Those limits are updated yearly, so call 508-624-6908 for current figures and funding.",
+   "src": "https://www.marlborough-ma.gov/sites/g/files/vyhlif7576/f/news/housing_rehabilitation_program_summary.pdf",
+   "src_name": "City of Marlborough, Housing Rehabilitation Program Summary (2019 income limits)"
+  },
+  {
+   "h": "Who can apply for a permit, and how long to allow",
+   "p": "Building permits in Marlborough are handled by the Office of Inspectional Services. The city's FAQ tells residents to allow at least two weeks for a permit, which matters if you are trying to line up a crew and a delivery date. A licensed contractor can apply, and so can the owner of a one- or two-family home who lives in it. The city notes that builders, electricians, plumbers and gas fitters are licensed by the Commonwealth of Massachusetts, not by the city. The fee is not printed in the FAQ; applicants are told the amount when the permit is ready to be picked up. The office also does not carry out home inspections for buyers or owners, and it sends people who want one to a registered home inspector. The FAQ does not discuss roofing specifically, so ask the office what it needs for your job. If a contractor is applying for you, request a copy of the permit before work begins.",
+   "src": "https://marlborough-ma.gov/m/faq?cat=21",
+   "src_name": "City of Marlborough, Inspectional Services FAQ"
+  }
+ ]
+}

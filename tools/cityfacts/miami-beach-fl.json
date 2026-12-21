@@ -1,0 +1,27 @@
+{
+ "key": "Miami Beach|FL",
+ "office": "City of Miami Beach Building Department",
+ "src": "https://www.miamibeachfl.gov/city-hall/building/permits/building-permits-not-required-work-list/",
+ "src_name": "City of Miami Beach, No Permit Required List",
+ "facts": [
+  "Nonstructural roof repair that does not affect life safety is exempt from a permit only up to 10% of the roof area or 200 square feet, whichever is less.",
+  "Exempt roof repairs must still be performed and certified by a licensed contractor and comply with applicable codes.",
+  "On single-family homes, duplexes and triplexes, rain gutter repair or replacement by a licensed contractor is on the no-permit list.",
+  "Fascia and soffit repair on those homes is exempt up to 10% of the linear footage."
+ ],
+ "faq": "Yes, plan on a permit: Miami Beach's no-permit list covers only nonstructural roof repairs up to 10% of the roof area or 200 square feet, whichever is less, done by a licensed contractor.",
+ "notes": [
+  {
+   "h": "Asphalt shingles need Planning approval first",
+   "p": "Miami Beach checks the look of a roof as well as its construction. The Planning Department's roofing permit checklist, dated August 2023 and used for both commercial and residential jobs, says asphalt shingles are not permitted without prior Planning approval, and it asks for the permit number of that earlier approval. For a new roof or a change of material, the applicant has to state the current roofing material and color as well as the proposed material and color. Where a property has a recorded order from the Design Review Board, Historic Preservation Board or Board of Adjustment, or a Determination of Architectural Significance, that document must be scanned into the plans after the cover sheet. If the city sends plans back, corrections on the new set must be clouded, meaning circled so reviewers can find them. Settle the material and color with Planning before ordering anything, particularly if the plan is to switch from one type of roof to another.",
+   "src": "https://www.miamibeachfl.gov/wp-content/uploads/2023/10/Roofing-Commercial-Residential-Permit-CheckList-Planning-8-23.pdf",
+   "src_name": "City of Miami Beach Planning Department, Roofing Permit Checklist (August 2023)"
+  },
+  {
+   "h": "What Hurricane Irma's winds measured nearby",
+   "p": "Hurricane Irma affected Miami Beach on September 10, 2017. The National Weather Service office in Miami estimates that the coast from Downtown Miami north, including Miami Beach, likely peaked at 65 to 70 mph sustained. Its station table has no Miami Beach entry, but places close by give a sense of the gusts: 79 mph at Bal Harbour, 79 mph at Dodge Island and 101 mph at Virginia Key. Across almost all of Miami-Dade County, gusts ran from 80 to 95 mph. Storm surge along the Atlantic beachfront, Miami Beach included, was about 2 to 3 feet and stayed right at the shore. Countywide, the weather service reports 1,585 damaged structures, about 1,000 of them with significant damage, and no homes completely destroyed. Several gauges in the county failed before the peak. Owners whose roof was in place in 2017 should keep any repair and inspection records from that storm with the house file.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  }
+ ]
+}
