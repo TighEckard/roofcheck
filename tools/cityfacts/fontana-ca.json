@@ -1,0 +1,23 @@
+{
+ "key": "Fontana|CA",
+ "notes": [
+  {
+   "h": "Cool roof form for Fontana re-roofs",
+   "p": "Fontana has its own residential cool roof handout, revised September 26, 2023. It puts the city in California Climate Zone 10 and says a re-roof may have to meet cool roof rules when more than 50 percent of the roof is replaced. For roofs steeper than 2:12, the listed product values are an aged solar reflectance of 0.20 and a thermal emittance of 0.75, or a solar reflectance index of 16. The form also lists other conditions and alternatives. They include no ducts in the attic, at least R-38 ceiling insulation, a radiant barrier, R-2 or more insulation above the deck, a 1-inch air space over the deck, or a roof weighing at least 25 pounds per square foot. Certain high-profile S tiles are on the list too. The handout cites the 2022 state energy code, so ask Building and Safety whether a newer version applies, and have the product rating written into your roofing contract.",
+   "src": "https://felp.fontanaca.gov/DocumentCenter/View/43914/Residential-Cool-Roof-Handout",
+   "src_name": "City of Fontana, Residential Cool Roof Handout (rev. September 26, 2023)"
+  },
+  {
+   "h": "City rehab money of up to $25,000 included roof replacement",
+   "p": "In April 2019 the City of Fontana was taking applications for a housing rehabilitation program that could pay for a new roof. A local business paper reported on April 3, 2019 that the city's Housing Department was offering grants and zero-interest deferred loans of up to $25,000. The home had to be an owner-occupied, single-family house in Fontana. Besides replacing roofs, the money could go toward windows and doors, new air conditioning, floors, kitchen cabinets and bathroom remodeling. Applications went to the Housing Department at 8353 Sierra Avenue, and the phone number given was 909-350-6625. The article does not state income limits, explain who gets a grant instead of a loan, or say when a deferred loan has to be repaid. Because these details are from 2019, call the Housing Department to find out whether the program is still open and what the current terms are before you plan a roof around it.",
+   "src": "https://iebusinessdaily.com/fontana-kicks-off-housing-rehab-program",
+   "src_name": "IE Business Daily, Fontana kicks off housing rehab program (April 2019)"
+  },
+  {
+   "h": "A 129 mph design wind speed in the rooftop solar checklist",
+   "p": "Fontana's submittal checklist for small rooftop solar systems on one- and two-family homes states the wind design the city uses for that work: an ultimate design wind speed of 129 mph with Exposure C. That is an engineering figure for sizing attachments, not a forecast or a record of an actual gust. The checklist, which covers systems of 10 kilowatts or less, also asks about the roof under the panels. Applicants report the type of roof covering and how many coverings are installed, and one question asks whether it is a single roof without a reroof overlay. Other items ask whether the slope is 6:12 or less, whether rafters are no more than 24 inches apart, and whether panels and supports weigh no more than 4 pounds per square foot. If you expect to add solar, settle the condition and layer count of the roof first, and ask Building and Safety which wind figure applies to a roof-only job.",
+   "src": "https://www.fontanaca.gov/DocumentCenter/View/11320",
+   "src_name": "City of Fontana, Expedited Residential Rooftop Solar submittal requirements"
+  }
+ ]
+}

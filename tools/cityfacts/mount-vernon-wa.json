@@ -1,0 +1,25 @@
+{
+ "key": "Mount Vernon|WA",
+ "office": "City of Mount Vernon Development Services",
+ "src": "https://mountvernonwa.gov/m/faq?cat=15",
+ "src_name": "City of Mount Vernon, Development Services FAQs",
+ "facts": [
+  "A residential re-roof is on the city's no-permit list only when there is one existing layer and no roof decking repair.",
+  "The city says the first step in applying for a permit is to contact a Permit Technician about the project."
+ ],
+ "faq": "Mount Vernon exempts a residential re-roof from a building permit when there is only one existing layer and no roof decking repair; for anything else, ask a city Permit Technician first.",
+ "notes": [
+  {
+   "h": "Low-slope roofs and older buildings downtown",
+   "p": "Mount Vernon's Downtown Design Recommendations, a voluntary city guide, say low-slope roofs are the most common type downtown. The guide advises a slope of at least a quarter inch per foot. It names terne metal, copper, slate tile and clay tile as the historically appropriate materials, and lists metal panels, shingles and membrane roofing among the contemporary choices. It also warns against stacking new roofing on old layers because the added weight can overload the framing. Mansard and gable roofs show up now and then, and the guide says to use them only where they fit the history of the building. The main street zone is mostly brick commercial buildings from the turn of the century, with some from the 1930s and 1950s. On the west side, most buildings along West Division Street date from 1920 to 1970 and often have tall mansard roofs. Owners planning work on one of these buildings can use the guide as a reference before choosing materials.",
+   "src": "https://mountvernonwa.gov/DocumentCenter/View/947",
+   "src_name": "City of Mount Vernon, Downtown Design Recommendations"
+  },
+  {
+   "h": "Free attic insulation and weatherization through the county housing authority",
+   "p": "The Housing Authority of Skagit County runs a free weatherization program for qualified low-income homeowners in the county, which includes Mount Vernon. The Washington 211 listing names attic, wall and floor insulation, duct repair and sealing, furnace repair or replacement, water heater work, and kitchen and bathroom exhaust fans as possible measures. Roof repair is not on that list, so do not count on the program to pay for new shingles. Under the 2026 guidelines shown in the listing, the income limit is $43,465 for one person, $56,839 for two, $70,213 for three and $83,587 for four. There is no fee. Applications go through the housing authority's website, and the office at 1650 Port Drive in Burlington answers questions at 360-757-6509, extension 231. If you need both a roof and attic insulation, ask the program how it wants the two jobs sequenced before you sign a roofing contract.",
+   "src": "https://search.wa211.org/search/81c566c6-92ab-5e24-b581-d9b4372ba070",
+   "src_name": "Washington 211, Low-income Weatherization Program at Housing Authority of Skagit County"
+  }
+ ]
+}
