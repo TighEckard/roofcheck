@@ -1,0 +1,35 @@
+{
+ "key": "West Lafayette|IN",
+ "office": "City of West Lafayette Building Department",
+ "src": "https://www.westlafayette.in.gov/services/permits/building-permits/checklist-faq",
+ "src_name": "City of West Lafayette, Building Permits Checklist & FAQ",
+ "facts": [
+  "The city's FAQ says a reroofing permit is not needed unless structural materials are being replaced.",
+  "Remodeling that involves structural work needs a permit; purely cosmetic work does not.",
+  "Once all required information is submitted, the Building Department has 10 business days to review a permit.",
+  "When a general contractor is hired, the city needs the contractor's bond on file; owners acting as their own general contractor must provide subcontractor and bond information.",
+  "Questions about homes in the New Chauncey Historic District go to the Department of Development at 765-775-5160.",
+  "The Building Department is in Margerum City Hall, 222 N. Chauncey Ave., West Lafayette, IN 47906; phone (765) 775-5130, Monday to Friday, 8:00 a.m. to 4:30 p.m."
+ ],
+ "faq": "Usually not: West Lafayette says a reroofing permit is not required unless structural materials are being replaced.",
+ "notes": [
+  {
+   "h": "When a West Lafayette reroof needs a permit",
+   "p": "West Lafayette takes a lighter approach to roofing than many Indiana cities. The Building Department's own FAQ answers the reroofing question plainly: no permit is needed unless structural materials are being replaced. In practice that means a straight tear-off and new shingles over sound decking can go ahead without a building permit, but once any structural material has to be replaced, the job becomes permitted work. Because the extent of deck damage often isn't known until the old roof is off, it is wise to ask any contractor how they will handle a permit if they find bad wood partway through. The same FAQ says the department has 10 business days to review an application once everything is submitted, so a surprise structural repair can add time. If you hire a general contractor, the city needs that contractor's bond, and owners who manage the job themselves must supply subcontractor and bond details.",
+   "src": "https://www.westlafayette.in.gov/services/permits/building-permits/checklist-faq",
+   "src_name": "City of West Lafayette, Building Permits Checklist & FAQ"
+  },
+  {
+   "h": "Historic district homes need a separate review",
+   "p": "Not having to pull a reroof permit does not mean every West Lafayette house is free of review. The city has a Historic Preservation Commission that reviews Certificate of Appropriateness applications for exterior remodeling, new construction and demolition in its local historic districts, under Chapter 18 of the City Code and the commission's policies and procedures guide. The Building Department's permit FAQ specifically sends owners in the New Chauncey Historic District to the Department of Development with their questions. Because a roof is one of the most visible exterior features, owners there should check whether changing roofing material, color or profile needs a certificate before signing a contract. The commission meets as needed, with completed applications reviewed at a meeting on the second Tuesday of the month. Commission staff can be reached at HPC@westlafayette.in.gov or 765-775-5160, at City Hall, 222 N. Chauncey Ave.",
+   "src": "https://www.westlafayette.in.gov/government/boards-and-commissions/historic-preservation-commission",
+   "src_name": "City of West Lafayette, Historic Preservation Commission"
+  },
+  {
+   "h": "A November tornado in Tippecanoe County",
+   "p": "Tornadoes in this part of Indiana are not limited to spring. On November 17, 2013, a strong late-season storm system produced more than one tornado in Tippecanoe County, the county West Lafayette shares with Lafayette. The National Weather Service office in Indianapolis surveyed one of them near Stockwell, southeast of the cities, and rated it EF-1 with peak winds of 97 miles per hour. It was on the ground from 2:56 to 3:00 p.m. Eastern time, traveling 2.9 miles with a maximum width of 35 yards. Along the way it heavily damaged two barns and tore siding and windows on a house, then scattered debris across a field for more than another mile. No one was hurt. Winds in that range can lift shingles, peel back edges and drive debris into a roof, so after any severe storm warning in the county it is worth walking the yard and looking for missing tabs or punctures.",
+   "src": "https://www.weather.gov/ind/nov172013tippstockwelltor",
+   "src_name": "NWS Indianapolis, Tippecanoe County (Stockwell) tornado, November 17, 2013"
+  }
+ ]
+}

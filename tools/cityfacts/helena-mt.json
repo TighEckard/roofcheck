@@ -1,0 +1,35 @@
+{
+ "key": "Helena|MT",
+ "office": "City of Helena Building Division",
+ "src": "https://helenamt.gov/Business/Building-Code",
+ "src_name": "City of Helena, Building Code",
+ "facts": [
+  "Helena enforces the 2024 International Residential Code and 2024 International Building Code with Montana amendments.",
+  "The city's design criteria call for a minimum 30 psf ground and roof snow load.",
+  "Design wind speed is 106 mph (3-second gust), listed as 75 mph fastest mile.",
+  "Ice and water barrier underlayment is required on roofs.",
+  "Frost depth is 42 inches minimum to the bottom of footings, and the seismic design category is typically D0.",
+  "The Building Division can be reached at (406) 447-8438."
+ ],
+ "faq": "Helena's Building Division handles roofing repair and replacement through its own re-roofing application; call (406) 447-8438 to confirm whether your job needs one.",
+ "notes": [
+  {
+   "h": "Snow, wind and ice barrier rules",
+   "p": "Helena's Building Division lists the local design numbers every roof in the city has to meet. The minimum snow load is 30 pounds per square foot for both ground and roof, and the design wind speed is 106 mph as a three-second gust, which older documents express as 75 mph fastest mile. The city also spells out one roofing item directly: ice and water barrier underlayment is required. That matters in a place where snow sits on roofs for long stretches and melt can refreeze at the eaves, pushing water back under shingles. Other local criteria include a 42-inch minimum frost depth for footings and a seismic design category that is usually D0. Helena enforces the 2024 editions of the International Residential and Building Codes with Montana amendments. If a new roof is heavier than the old one, or framing is being changed, these load figures are what an inspector will check against.",
+   "src": "https://helenamt.gov/Business/Building-Code",
+   "src_name": "City of Helena, Building Code"
+  },
+  {
+   "h": "Wood roofs and the wildland-urban interface",
+   "p": "Helena once tried to ban wood roofing in the parts of town that border forest and grassland. In January 2009 the City Commission created a wildland-urban interface district and barred exposed wooden roofing there, requiring coverings rated at least Class C for fire resistance. Repairs over 10 percent of a roof plane, or over half the whole roof, were supposed to trigger compliance. In 2011 a couple facing an insurance cancellation replaced the wood shingles on one roof plane with new wood shingles, and the city pursued them. The case reached the Montana Supreme Court, which ruled on November 25, 2014, that the rule was really a building regulation dressed up as zoning. Because the state building code alone governs building materials, the city lacked authority to enforce it. The practical lesson for owners on Helena's wooded edges is that fire-resistant roofing is a smart choice, but this particular local ban did not survive.",
+   "src": "https://law.justia.com/cases/montana/supreme-court/2014/da-14-0022.html",
+   "src_name": "Montana Supreme Court, City of Helena v. Svee, 2014 MT 311"
+  },
+  {
+   "h": "Getting roofing work permitted in Helena",
+   "p": "On the city's permit types page, roofing repair or replacement has its own section, separate from general residential work. It offers a dedicated re-roofing application and a companion document setting out the city's roofing and re-roofing code requirements, so homeowners and contractors can see what inspectors expect before work starts. Permit fees can be paid by credit or debit card, cash or check. The page's general exemption lists for houses, multi-family buildings and other projects do not include roofing, so it is safest to assume a re-roof will need the application and to confirm with the Building Division at (406) 447-8438. Community Development offices are at 316 N. Park Avenue, Room 445. Because the city also requires ice and water barrier under new roofing and sets a 30 psf snow load, reviewing the roofing requirements document early helps avoid a failed inspection or a costly change once materials are already on site.",
+   "src": "https://www.helenamt.gov/Departments/Community-Development/Building/Building-Permitting-Applications/Permit-Types",
+   "src_name": "City of Helena, Building Permit Types"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Rohnert Park|CA",
+ "office": "City of Rohnert Park Building Division",
+ "src": "https://cityofrohnertpark.hosted.civiclive.com/permits",
+ "src_name": "City of Rohnert Park, Additional Building Permit Information",
+ "facts": [
+  "A building permit is required for new construction, additions, alterations, repairs or demolition, and the city lists reroofs among the work that needs one.",
+  "Only a licensed California contractor or the legal property owner can be issued a building permit.",
+  "Permit applications can be submitted through the city's online permit service.",
+  "City Hall is at 130 Avram Avenue, Rohnert Park, CA 94928; phone 707-588-2226, Monday through Friday, 8 a.m. to 5 p.m."
+ ],
+ "faq": "Yes: Rohnert Park lists reroofs among the projects that need a building permit, and the permit can only be issued to a licensed California contractor or the property owner.",
+ "notes": [
+  {
+   "h": "Reroofs need a permit in Rohnert Park",
+   "p": "Rohnert Park's Building Division treats a new roof as permitted work. The city's permit information page says a building permit is needed for any new construction, addition, alteration, repair or demolition, and it names reroofs specifically among the projects covered. That puts Rohnert Park on the stricter end compared with places that let a like-for-like shingle swap go without paperwork. The page also limits who can pull the permit: only a contractor holding a California license or the legal owner of the property can be issued one. If a roofer suggests skipping the permit or asks you to take it out in your own name, treat that as a warning sign, because an owner-builder permit makes you responsible for the work passing inspection. Applications can be filed through the city's online permit portal, and questions can go to City Hall at 130 Avram Avenue, 707-588-2226, open weekdays from 8 a.m. to 5 p.m.",
+   "src": "https://cityofrohnertpark.hosted.civiclive.com/permits",
+   "src_name": "City of Rohnert Park, Additional Building Permit Information"
+  },
+  {
+   "h": "Design wind speed and other local building criteria",
+   "p": "Rohnert Park's residential submittal checklist for additions and alterations lists the design numbers the city builds to, and several of them bear on roof work. The basic design wind speed for a dwelling is 110 miles per hour, with 100 miles per hour used for uninhabitable accessory structures such as sheds. Most of the city falls in Seismic Design Category D, and energy compliance follows the 2022 California Energy Code for Climate Zone 2. When a project changes the roof structure, as with an addition or a new roofline, the city expects framing plans with the truss layout, two sets of truss calculations stamped by a California architect or engineer when required, flashing details, and details showing how the new roof ties into existing roofs and walls. A straight reroof will not need all of that, but these figures are what fasteners, sheathing and any new framing are ultimately judged against.",
+   "src": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_3037789/File/Building/Guide%20and%20Guidelines/2023%20Handouts/2023%20Submittal%20Requirements%20Residential.pdf",
+   "src_name": "City of Rohnert Park, 2023 Submittal Requirements (Residential)"
+  }
+ ]
+}

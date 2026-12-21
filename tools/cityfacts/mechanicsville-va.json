@@ -1,0 +1,33 @@
+{
+ "key": "Mechanicsville|VA",
+ "office": "Hanover County Building Inspections",
+ "src": "https://www.hanovercounty.gov/1219/Apply-for-Permit",
+ "src_name": "Hanover County, Apply for Permit",
+ "facts": [
+  "Mechanicsville is unincorporated, so building permits are handled by Hanover County Building Inspections rather than a town office.",
+  "Permit applications can be filed online through the county's Community Development customer portal (eTRAKiT), or on paper by mail, courier or in person.",
+  "An asbestos certification form is required for renovation, demolition and reroofing on structures built before January 1, 1985.",
+  "The county's permit page does not list a roofing-specific permit, so confirm with Building Inspections whether your reroof needs one.",
+  "Building Inspections is at 7516 County Complex Road, Hanover, VA 23069; phone 804-365-6040. The county main line is 804-365-6000, Monday to Friday, 8:30 a.m. to 5 p.m."
+ ],
+ "notes": [
+  {
+   "h": "Older homes and the asbestos form",
+   "p": "If your Mechanicsville house was built before the mid-1980s, its age matters for a new roof. Hanover County's permit page states that an asbestos certification form is required for renovation, demolition and reroofing on any structure built before January 1, 1985. Older roofing felts, some shingles and certain flashing cements can contain asbestos, so the county wants it addressed before old material comes off. Because Mechanicsville is not an incorporated town, all of this runs through Hanover County Building Inspections on County Complex Road in Hanover. Applications can go in online through the county's eTRAKiT customer portal or on paper. The county page does not spell out whether a straight reroof needs its own building permit, so call Building Inspections at 804-365-6040 to confirm before tear-off day and keep the asbestos paperwork ready if your house is from before 1985.",
+   "src": "https://www.hanovercounty.gov/1219/Apply-for-Permit",
+   "src_name": "Hanover County, Apply for Permit"
+  },
+  {
+   "h": "The June 30, 2012 Mechanicsville tornado",
+   "p": "On the evening of June 30, 2012, the National Weather Service confirmed a tornado near Mechanicsville. Preliminary survey details reported by local news put it on the ground from about 8:11 to 8:20 p.m., rated EF-0, the weakest category, with peak winds near 80 mph. Short as it was, it covered a long track: about 7.4 miles, between 50 and 100 yards wide. It first touched down near Williamsville Acres Lane, moved south and southeast, and lifted east of Mechanicsville near Crown Hill Road and State Route 628. Winds of 80 mph sit right at the range where asphalt shingles can lift and tear, especially along ridges, rakes and eaves where the seal strip is weakest. After any storm like this, a quick look from the ground for missing tabs, exposed underlayment or shingle pieces in the yard can catch problems before the next rain turns them into ceiling stains.",
+   "src": "https://www.wtvr.com/2012/07/01/mechanicsville-tornado-with-4-5-mile-path-confirmed",
+   "src_name": "WTVR CBS 6, Mechanicsville tornado path confirmed (July 1, 2012)"
+  },
+  {
+   "h": "A 2018 EF-1 in western Hanover",
+   "p": "Hanover County storms are not limited to the Mechanicsville side. In September 2018 the National Weather Service confirmed an EF-1 tornado near Rockville, close to the Goochland County line, with estimated winds of 85 to 95 mph. Local coverage described it tracking roughly a mile along Rockville Road over about five minutes in the early afternoon. Along that short path it destroyed a farm barn and scattered hay bales and sheet metal siding into nearby fields, uprooted three large oaks in one backyard, snapped a utility pole and broke a pickup truck in a carport in half. One owner estimated about $20,000 in damage to his property. The takeaway for homeowners across the county is that even a brief, narrow tornado can bring down large trees, and falling limbs are one of the most common causes of punctured roof decks. Trimming big limbs that hang over the house is cheap insurance.",
+   "src": "https://www.12onyourside.com/2018/09/18/hanover-co-barn-destroyed-trees-uprooted-confirmed-tornado/",
+   "src_name": "12 On Your Side (WWBT), Hanover County confirmed tornado (Sept. 2018)"
+  }
+ ]
+}
