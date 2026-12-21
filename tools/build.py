@@ -2313,6 +2313,9 @@ def quick_answers():
 # Roof + solar answers for AI assistants (growth experiment 2026-12-19). Every line restates a fact already on the
 # cited guide, with the guide's own source, so assistants can quote it with a link to the guide.
 SOLAR_QA = [
+    ("Is my roof ready for solar?", "By age, usually yes if an asphalt shingle or flat membrane roof is 10 years old or less, or a metal, tile or slate roof is 20 or less, with no leaks and little shade. Shingle and flat roofs 11 to 15 years old need an inspection first, and at 16 years or more it usually makes sense to re-roof before the panels go on. The page has a free four-question check.", "Bedrock Roof rule of thumb, from typical roof lifespans and 25-year panels", "/replace-roof-before-solar/#solar-ready"),
+    ("Is a 15-year-old shingle roof too old for solar panels?", "It is borderline. Asphalt shingles typically last 15 to 30 years and panels commonly last 25 years or more, so get a written opinion on remaining roof life before signing a solar contract.", "Bedrock Roof guide; EnergySage (2026)", "/replace-roof-before-solar/#solar-ready"),
+    ("How do I know if a commercial flat roof is ready for solar?", "Start with age: flat membranes usually last 15 to 30 years, so 10 years or less is usually fine, 11 to 15 needs an inspection, and 16 or more usually means re-roofing first. Confirm with a core cut or infrared moisture survey before signing a solar lease or power purchase agreement.", "Bedrock Roof guide", "/replace-roof-before-solar/#solar-ready"),
     ("Should I replace my roof before installing solar panels?", "If the roof is more than about halfway through its expected life, or an inspection finds problems, replace it first. Panels commonly last 25 years or more, so a roof that won't last that long means paying to remove and reinstall the array later.", "EnergySage, roof replacement with solar (2026)", "/replace-roof-before-solar/"),
     ("How much does it cost to remove and reinstall solar panels for a new roof?", "About $200 to $300 per panel, or roughly $1,500 to $6,000 for a typical home, per EnergySage. HomeAdvisor's 2025 data lists removal alone at about $200 to $500 per panel, plus $400 to $600 for grid disconnection and $150 to $1,000 for permits.", "EnergySage (2026); HomeAdvisor, 2025 solar panel removal cost", "/solar-panel-removal-reinstall/"),
     ("Is there a federal tax credit for home solar in 2026?", "No. The IRS says the 30% residential clean energy credit (Section 25D) is not allowed for expenditures made after December 31, 2025, and an expense counts as made when installation is completed. A roof replacement was never covered by it.", "IRS, FAQs on the 2025 changes to 25C and 25D", "/replace-roof-before-solar/"),
@@ -2448,6 +2451,7 @@ def page_dates(pages):
         body = re.sub(r'<form class="zipgo".*?</form>|<ol class="nextsteps">.*?</ol>\n?|<li>Never sold to marketing lists</li>', "", body, flags=re.S)
         body = re.sub(r'(name="need" value="[a-z]+") checked', r"\1", body).replace('name="need" value="replacement"', 'name="need" value="replacement" checked')  # pre-selected need isn't content
         body = body.replace(SOLAR_CHIP, "").replace(SOLAR_CHK, "").replace(SOLAR_FINE, "")  # solar flag (12-19) isn't content
+        body = solarcheck.WIDGET_RE.sub("", body)
         h = hashlib.sha1(((m.group(0) if m else "") + body).encode()).hexdigest()[:16]
         prev = (old or {}).get(path)
         if prev and prev["h"] == h: out[path] = prev
@@ -2717,11 +2721,13 @@ import datahub  # open roof-risk data hub (/roofing-data/) + its CSV downloads (
 PAGES.extend(datahub.build(sys.modules[__name__]))
 import permitdata  # roof permit rules by city: table on /roof-replacement-permit/ + CSV + llms-full (growth experiment 2026-12-20)
 permitdata.inject(sys.modules[__name__])
+import solarcheck  # "Is your roof ready for solar?" widget on solar guides + PA/NJ/DE city pages (growth experiment 2026-12-21)
 
 def main():
     for path, doc in LOC:
         PAGES.append((path, doc, "0.6" if path.count("/") > 3 or "-" in path.split("/")[2] else "0.7"))
-    filled = [(path, fill_related(path, doc)) for path, doc, _ in PAGES]
+    filled = [(path, solarcheck.inject(sys.modules[__name__], path, fill_related(path, doc))) for path, doc, _ in PAGES]
+    print("solar check on", len(solarcheck.placed), "pages")
     DATES.update(page_dates(filled))
     try: google_noindex = set(json.load(open(os.path.join(ROOT, "tools", "noindex.json")))["paths"])
     except FileNotFoundError: google_noindex = set()
