@@ -1,0 +1,28 @@
+{
+ "key": "Lawndale|CA",
+ "office": "City of Lawndale Building & Safety, City Hall, 14717 Burin Ave.",
+ "src": "https://lawndale.ca.gov/government/departments/community_development/planning_&_zoning/permit_f_a_q_s",
+ "src_name": "City of Lawndale, Permit FAQs",
+ "facts": [
+  "Lawndale's permit FAQ lists re-roofs among the jobs covered by a Building Permit, which the Building & Safety Department processes.",
+  "Building permits must be pulled by a licensed contractor or by a qualified owner-builder.",
+  "An owner-builder must live in the home as a primary residence, have lived there at least 12 months before applying, show a valid driver's license and a recent utility bill, and file the Owner-Builder Declaration Form.",
+  "Contractors must show a driver's license and contractor's license, file a Contractor Declaration Form for each Lawndale job, hold an active Lawndale business license, and keep a workers' compensation certificate on file if they have employees.",
+  "City Hall is at 14717 Burin Ave, Lawndale, CA 90260; the main number is 310-973-3200."
+ ],
+ "faq": "Yes. Lawndale's permit FAQ names re-roofs as work that needs a Building Permit from Building & Safety, pulled by a licensed contractor with a Lawndale business license or by an owner-builder who has lived in the home for at least a year.",
+ "notes": [
+  {
+   "h": "Lawndale's postwar housing stock",
+   "p": "Lawndale is a small, densely built South Bay city, and most of its homes date from the years right after World War II. The city's adopted 2013-2021 Housing Element counted 10,376 housing units in 2010, about two-thirds of them single-family houses, with apartments making up most of the rest and a small number of mobile homes. More than a third of all units (36.8%) were built between 1940 and 1959, and the document estimates that roughly 78% were built before 1980. Only a few percent went up after 1990. City staff also estimated that about 1,140 units, or 11% of the stock, needed substantial rehabilitation, and the plan names roof work as a typical need once a house passes 30 years old. For a Lawndale homeowner, that usually means a roof that has already been replaced at least once, older board or plank decking, and the chance of hidden repairs once the old roofing comes off.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/lawndale_5th_adopted011514.pdf",
+   "src_name": "City of Lawndale, 2013-2021 Housing Element (adopted), via California HCD"
+  },
+  {
+   "h": "Where Lawndale homeowners can look for repair help",
+   "p": "Lawndale no longer runs its own home repair grants or loans. The city's Housing Division page explains that after 2012 the Housing Department lost the funding it had used to help renters, homeowners and landlords. That lines up with the city's earlier Housing Element, which said its residential rehabilitation services were put on hold when California dissolved local redevelopment agencies. Today the city points residents elsewhere: to 211 LA for referrals, and to the Los Angeles County Development Authority and the county's housing department for programs that serve Lawndale households. The page also links the city's 2021-2029 Housing Element and its Housing Authority plan filed with HUD. If you are an older or lower-income Lawndale homeowner facing a leaking roof, start with those county agencies rather than City Hall, and ask early, since county repair programs tend to have waiting lists. The city's Building & Safety line, (310) 973-3230, can answer questions about past city program activity.",
+   "src": "https://lawndale.ca.gov/i_want_to/learn_about/housing_division",
+   "src_name": "City of Lawndale, Housing Division"
+  }
+ ]
+}

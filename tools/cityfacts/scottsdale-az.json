@@ -1,0 +1,28 @@
+{
+ "key": "Scottsdale|AZ",
+ "office": "City of Scottsdale One Stop Shop, 7447 E. Indian School Road, first floor",
+ "src": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Building/Re-RoofingHandout.pdf",
+ "src_name": "City of Scottsdale, Re-Roofing handout",
+ "facts": [
+  "A building permit is required whenever any part of the roof sheathing or structural framing is repaired or replaced.",
+  "A reroof permit may be obtained by the homeowner or a licensed contractor, but the property owner is ultimately responsible for making sure one is issued; permits are issued at the One Stop Shop, 7447 E. Indian School Road.",
+  "Only one overlay of asphalt shingles is allowed over one existing asphalt shingle roof; built-up roofs must normally be removed first, and a new covering may not go over wood shakes unless it carries a special fire-retardant listing.",
+  "Tile may go over an existing covering only with plan review approval, structural data showing the framing can carry the added weight, and a slope of 4 in 12 or greater.",
+  "Typical inspections are roof sheathing, flashing and felt (underlayment), and final; Inspection Services can be reached at 480-312-5750."
+ ],
+ "faq": "Often, yes. Scottsdale requires a building permit whenever any roof sheathing or framing is repaired or replaced, which covers most full replacements, and either the homeowner or a licensed contractor can pull it at the One Stop Shop.",
+ "notes": [
+  {
+   "h": "The August 2024 McCormick Ranch downburst",
+   "p": "Monsoon storms are the main wind threat to Scottsdale roofs, and they can hit hard in a very small area. On the evening of August 6, 2024, a storm that formed near Loop 101 and Via de Ventura Road moved west across the McCormick Ranch neighborhood and produced a severe downburst. The National Weather Service office in Phoenix found the worst damage around Hayden and Via de Ventura Roads, where large trees were uprooted, a side roof at an apartment complex was destroyed by falling trees, cars were damaged and Scottsdale Fire evacuated several units. About a mile west, a golf course lost roughly 30 trees. No reliable wind sensor was close by, so the NWS estimated peak gusts at more than 60 to 70 mph from radar. After a monsoon downburst in Scottsdale, look for lifted or broken tiles, torn flashing, debris on low-slope sections and damage from nearby trees, even if the storm seemed brief.",
+   "src": "https://www.weather.gov/psr/Aug62024",
+   "src_name": "National Weather Service Phoenix, August 6, 2024 Scottsdale downburst"
+  },
+  {
+   "h": "Scottsdale's roof repair and replacement program",
+   "p": "The City of Scottsdale runs a Roof Repair and Replacement Program alongside an Emergency Repair Program, both paid for with federal Community Development Block Grant money and aimed at income-eligible homeowners who live in their homes. Under the program guidelines, the roof program can spend up to $20,000 per household without special written approval from the city's community assistance manager, while emergency repairs are capped at $10,000 per household per year. Covered roof work includes leaking roof systems, badly deteriorated or structurally dangerous parts, and fixing structural code violations. Roof help is one-time, so a household that receives it cannot apply again. Applicants must have owned and lived in the home as their main residence for the year before applying, cannot be renting it out, and must fall under HUD income limits (for example, $74,800 for a four-person household under the limits effective June 15, 2023). Liquid assets of $50,000 or more disqualify an applicant. Applications go through the city's online portal and are handled in the order received.",
+   "src": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Social+Services/housing/Emergency+and+Roof+Repair+Program+Guidelines+and+App.pdf",
+   "src_name": "City of Scottsdale, Emergency and Roof Repair Program Guidelines and Application"
+  }
+ ]
+}

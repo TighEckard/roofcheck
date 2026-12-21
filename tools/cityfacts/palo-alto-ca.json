@@ -1,0 +1,35 @@
+{
+ "key": "Palo Alto|CA",
+ "office": "City of Palo Alto Development Center, 285 Hamilton Avenue (across from City Hall), phone 650-329-2496",
+ "src": "https://www.cityofpaloalto.org/files/assets/public/v/3/development-services/building-permits/residential-construction-guide-7.1.20.pdf",
+ "src_name": "City of Palo Alto Development Services, Residential Construction Guide (July 2020)",
+ "facts": [
+  "The guide says a building permit is needed for new construction, remodeling, additions and repairs, and lists re-roofing among the sub-permits that may also be required.",
+  "Re-roofing permit fees are set from the value of the whole job, counting both materials and labor.",
+  "Properties west of Interstate 280 are treated as a hazardous fire area and must have Class A fire-retardant roofs.",
+  "Inspectors ask to be called the day a re-roof starts; on a tear-off, call before any new material goes on. Sheathing and flashing are inspected before roofing is installed. Inspection requests go to (650) 329-2496.",
+  "Permits are issued to California-licensed contractors with the proper license class (who must show workers' compensation coverage) or to the owner under an Owner-Builder Declaration.",
+  "Work must start within 180 days of permit issuance, and unpermitted work can bring penalties and may have to be uncovered for inspection."
+ ],
+ "faq": "Yes, plan on it. Palo Alto's residential construction guide lists re-roofing among the permits the city may require, bases the fee on the full job value, and asks for an inspection call on the day a re-roof begins.",
+ "notes": [
+  {
+   "h": "Palo Alto's Eichler roofs",
+   "p": "Palo Alto has one of the largest concentrations of Eichler homes anywhere, and their roofs are unlike most of the city's other houses. The city's Eichler design guidelines, adopted in 2018, put the count at roughly 2,700 homes spread over 31 tracts built between 1949 and 1974, with the last one finished on Guinda Street in 1975. These houses use flat roofs, flat roofs combined with sheds or gables, or very shallow front gables, often pitched around 3 in 12. Most were originally covered with tar and gravel or rolled roofing that looks flat from the street, though a few tracts, such as the Community Center tract, have shingles. Because a low-slope roof drains slowly, the membrane, seams and drains matter more than they would on a steep roof. The guidelines are voluntary, but they recommend that additions keep the original low roof form and avoid arched shapes, which is worth keeping in mind when planning any roof change.",
+   "src": "https://www.paloalto.gov/files/assets/public/v/1/planning-amp-development-services/eichler-neighood-design-guidelines/2018-04-02_palo-alto-eichler-design-guidelines_adopted-design-guidelines.pdf",
+   "src_name": "City of Palo Alto, Eichler Design Guidelines (adopted April 2018)"
+  },
+  {
+   "h": "The New Year's Eve 2022 storm",
+   "p": "The storm of December 29, 2022 to January 1, 2023 was the heaviest rain event Palo Alto had seen in years. Valley Water's flood report for that winter shows the rain gauge at the Palo Alto Reclamation Plant recorded 1.10 inches in three hours, about a 10- to 25-year rate, and 2.52 inches over 24 hours, roughly a 10-year amount. San Francisquito Creek, which forms the city's border with Menlo Park, rose tenfold in about five hours early on December 31 and peaked at an estimated 5,880 cubic feet per second at the Stanford gauge, a flow the report rates at a 25- to 50-year return period. The creek went over its banks in many spots, flooding parts of Palo Alto, Menlo Park and East Palo Alto. For homeowners, intense bursts like this test gutters, downspouts and valleys; if they overflow, water can back up under roofing or pool against walls and foundations.",
+   "src": "https://assets.valleywater.org/files/2022-2023%20Flood%20Report%20Final.pdf",
+   "src_name": "Valley Water, 2022-2023 Flood Report"
+  },
+  {
+   "h": "Wind and falling trees on January 4, 2023",
+   "p": "Days after the New Year's Eve flooding, another atmospheric river hit Palo Alto on January 4, 2023, and this time trees were the big problem. Local coverage reported that the city's Public Works crews answered 33 calls about fallen trees and 22 about flooding and storm drains, while the city's own electric utility handled 10 outages, every one caused by trees or branches. An 80-foot tree closed Page Mill Road, a 60-foot tree came down on lines on Webster Street, and two eucalyptus trees fell on wires on Evergreen Drive. More than 3,000 Palo Alto customers lost power at the peak that night. The National Weather Service had warned of valley gusts of 40 to 50 mph, and the city logged about 1.1 inches of rain. Palo Alto's mature street and yard trees are part of its character, but large limbs over a roof are a real risk in winter storms. Having overhanging branches checked and trimmed before the rainy season is cheaper than a roof repair.",
+   "src": "https://paloaltoonline.com/news/2023/01/04/palo-alto-storm-watch-track-the-impact-of-the-jan-4-atmospheric-river-event",
+   "src_name": "Palo Alto Online, Storm watch: Jan. 4 atmospheric river event"
+  }
+ ]
+}

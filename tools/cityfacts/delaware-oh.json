@@ -1,0 +1,28 @@
+{
+ "key": "Delaware|OH",
+ "office": "City of Delaware Building Division, City Hall Annex, 1 South Sandusky Street, Delaware, OH 43015, 740-203-1600 (option 3)",
+ "src": "https://www.cityofdelawareoh.gov/Government/Departments/Planning-Community-Development/Building-Division",
+ "src_name": "City of Delaware, Building Division",
+ "facts": [
+  "The city says all new construction, alterations, improvements and replacements need an approved permit before work starts.",
+  "For roof permits, the Building Division's FAQ directs applicants to fill out the form on the city's online portal.",
+  "Fees follow the city's fee schedule and are invoiced after the application is reviewed.",
+  "Starting in 2026, contractors no longer have to register with the City of Delaware.",
+  "Inspection requests must be emailed to planning@cityofdelawareoh.gov by 12 p.m. the business day before, with the contact name, phone number, permit number and requested date."
+ ],
+ "faq": "Yes. The City of Delaware requires an approved permit before any replacement work begins, and roof permits are applied for through the city's online portal, with fees invoiced after review.",
+ "notes": [
+  {
+   "h": "Roofs in Delaware's downtown historic district",
+   "p": "If your building is in the City of Delaware's downtown historic district, a new roof needs one more approval than it would elsewhere in town. The city says City Council created the district in the 1990s and adopted Architectural Standards for it at the same time; those standards now sit in Chapter 1115 of the zoning code. Any exterior alteration in the district needs a Certificate of Appropriateness from the Historic Preservation Commission, a board of citizen members, and that is on top of the usual building or zoning permit. The good news for roofing is that the city lists roofs, along with paint and signs, among changes that are often approved by staff rather than at a commission hearing, while full renovations and facade work generally go before the board. Apply for the certificate before work begins: the city warns that skipping it can bring a penalty fee or code enforcement action.",
+   "src": "https://www.delawareohio.net/government/departments/planning-community-development/planning-zoning/zoning-development-forms/downtown-historic-district",
+   "src_name": "City of Delaware, Downtown Historic District"
+  },
+  {
+   "h": "The August 2016 tornado near Delaware Lake",
+   "p": "Even a weak tornado can bring trees down onto roofs, as the Delaware area saw in 2016. The National Weather Service office in Wilmington, Ohio, confirmed an EF0 tornado on the evening of August 20, 2016, with peak winds estimated at 75 mph. It touched down just south of Buckeye Valley Middle School, moved north-northeast through a residential area along Coover Road, and lifted before crossing US-23 just west of Delaware Dam, after a stretch on the ground at Delaware State Park and its marina. The path was 3.3 miles long and about 100 yards wide. The survey found a roof on Coover Road damaged by a falling tree, part of a barn roof caved in, and many snapped limbs and uprooted trees, some of them partly rotten. No one was hurt. Because falling trees did the roof damage in this storm, have weak or overhanging limbs removed and check shingles and gutters after any severe thunderstorm warning.",
+   "src": "https://www.weather.gov/iln/20160820_delaware",
+   "src_name": "National Weather Service Wilmington, OH, August 20, 2016 Delaware County Tornado"
+  }
+ ]
+}

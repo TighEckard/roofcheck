@@ -1,0 +1,33 @@
+{
+ "key": "La Mesa|CA",
+ "office": "City of La Mesa Building Division, City Hall, 8130 Allison Avenue, La Mesa, CA 91942",
+ "src": "https://www.cityoflamesa.gov/111/Building",
+ "src_name": "City of La Mesa, Building Division",
+ "facts": [
+  "The Building Division reviews plans and issues permits for residential and commercial work and enforces state and local building rules.",
+  "Permit applications and plans are submitted online through the city's MaintStar Permit Portal, where you can also pay invoices, schedule inspections and check a permit's status.",
+  "Work on homes built before 1978 requires EPA Lead-Safe Certification.",
+  "The Building Division is at 8130 Allison Avenue, phone 619.667.1176, email building@cityoflamesa.gov; hours are Monday to Thursday 7:30 am to 5:30 pm and Friday 7:30 am to 4:30 pm, closed alternate Fridays."
+ ],
+ "faq": "Check with the Building Division before you start: La Mesa says permits are generally required for alterations to a home, and its permit page asks you to call 619.667.1176 about your project and apply through the MaintStar Permit Portal.",
+ "notes": [
+  {
+   "h": "An older city, and what that means for La Mesa roofs",
+   "p": "La Mesa's housing is older than the San Diego County average. The city's 6th Cycle Housing Element reports that about 87% of La Mesa homes were more than 30 years old, compared with 72% across the county, and it notes that homes of that age are more likely to need roof repairs along with plumbing and foundation work. The same plan counts 659 occupied units, about 2.8% of the city's 23,298, as substandard under census measures, and says most problem housing sits in the older urban core, especially the western part of town north of University Avenue and south of Interstate 8. The city also has a historic preservation program: an early-1980s survey listed more than 375 buildings and sites that may be historic, and owners can seek local landmark status, which opens the door to Mills Act property tax relief. If your La Mesa house is a designated or possibly historic property, talk to the city before changing the roof's material or look.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/la-mesa-6th-draft062421.pdf",
+   "src_name": "City of La Mesa, 6th Cycle Housing Element (draft filed with California HCD)"
+  },
+  {
+   "h": "Rooftop solar permits in La Mesa",
+   "p": "La Mesa offers three routes for a home solar permit. Systems up to 38.4 kW AC, with or without a battery, can get instant approval through the Symbium online tool for a $25 expedited fee; you then submit that approval with your permit application online or at the City Hall counter. One- and two-family homes with up to 10 kW of solar electric, or 30 kW of solar water heating, can use regular expedited review at no extra fee by uploading the city's eligibility checklist and plans in MaintStar. Larger or unusual systems need full plans, including a roof plan showing fire access points and pathways. For any path, the city asks about the roof itself: the type of roof covering and how many layers are on it, rafter size and spacing, panel weight, and how the racks attach. That makes a solar project a good moment to check whether an aging La Mesa roof should be replaced first, since removing and reinstalling panels later adds cost.",
+   "src": "https://www.cityoflamesa.gov/1322/Residential-Rooftop-Solar",
+   "src_name": "City of La Mesa, Residential Rooftop Solar"
+  },
+  {
+   "h": "La Mesa's updated fire hazard maps",
+   "p": "Wildfire rules can affect which roofing materials are allowed, and La Mesa went through a map update in 2025. According to the city, CAL FIRE released new Fire Hazard Severity Zone maps for local responsibility areas on March 24, 2025. La Mesa took public comment from April 4 to May 5, 2025, held a public hearing on the adopting ordinance at the April 22, 2025 City Council meeting, and scheduled a second reading for May 13, 2025, with June 10, 2025 as a possible alternate date. After adoption, the ordinance goes to the state Board of Forestry and Fire Protection. The city's page links to the map itself. Before a reroof, look up your La Mesa address on that map. Homes inside a mapped fire hazard zone can face stricter requirements for fire-rated roof coverings and vents, so confirm your zone with the Building Division before you pick a material.",
+   "src": "https://www.cityoflamesa.gov/1868/Fire-Hazard-Severity-Zone-Maps",
+   "src_name": "City of La Mesa, Fire Hazard Severity Zone Maps"
+  }
+ ]
+}

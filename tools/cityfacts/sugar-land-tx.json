@@ -1,0 +1,28 @@
+{
+ "key": "Sugar Land|TX",
+ "office": "City of Sugar Land permits office, 2700 Town Center Blvd. North",
+ "src": "https://cityapps.sugarlandtx.gov/GreatHomesApp/docs/Permits%20Homeowner%20Brochure%20-%20Sugar%20Land.pdf",
+ "src_name": "City of Sugar Land, Permits Homeowner Brochure",
+ "facts": [
+  "The city's homeowner permit brochure lists repair and replacement of a roof among common home repairs that require a permit.",
+  "A homeowner can apply for a permit and act as their own contractor.",
+  "A permit is good for 180 days.",
+  "The city advises homeowners to confirm a contractor's licenses are current, that the contractor is registered with the state, and that the contractor is insured.",
+  "Permit questions go to 281-275-2270, or apply online through the city's website."
+ ],
+ "faq": "Yes. Sugar Land's homeowner permit brochure lists roof repair and roof replacement as work that requires a permit, which a homeowner or contractor can apply for and which stays valid for 180 days.",
+ "notes": [
+  {
+   "h": "The April 27, 2013 Sugar Land downpour",
+   "p": "In Sugar Land, a sudden cloudburst can be as hard on a roof as wind or hail. The National Weather Service office in Houston recorded heavy rain in Sugar Land on the afternoon of April 27, 2013, that flooded many roads in the city and caused the roof of a convenience store to collapse, with about $20,000 in property damage logged for that report. About 15 minutes later the same storms caused flash flooding across southwestern Harris County and eastern Fort Bend County, where 98 homes and 2 businesses took on water and damage was estimated at $1 million. Roofs fail under rain like this when water cannot drain fast enough and ponds on flat or low-slope sections. For Sugar Land homes with flat porch roofs, patio covers or low-slope additions, keep gutters, downspouts and scuppers clear before spring storm season, and check for sagging or ponding after any heavy downpour.",
+   "src": "https://www.weather.gov/media/hgx/stormdata/apr13hgx.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Storm Data for April 2013"
+  },
+  {
+   "h": "Hurricane Beryl's rain near Sugar Land",
+   "p": "Hurricane Beryl came ashore on the Texas coast in the early morning of July 8, 2024, and brought heavy rain inland to the Sugar Land area. The National Weather Service Houston/Galveston post-storm summary lists a mesonet gauge 2.2 miles southwest of Sugar Land with 13.32 inches of rain from the storm. The same report puts the highest measured gust in its forecast area at 97 mph, near State Highway 36 at the Brazos River, and the highest sustained wind at 64 mph at Surfside Beach, both closer to the coast than Sugar Land. For a Sugar Land roof, a storm like Beryl means hours of wind-driven rain, which tests flashing around chimneys, skylights and walls, along with any shingles that are already loose or curling. After a tropical storm, check the attic for wet insulation or stains, look for missing shingles and lifted ridge caps, and photograph any damage before repairs so it can be documented for an insurance claim.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Hurricane Beryl post-tropical cyclone report"
+  }
+ ]
+}
