@@ -25479,16 +25479,17 @@
 "yb": 1985
 },
 "voorhees|NJ": {
-"geo": "3476250",
-"hu": 641,
-"own": 49,
-"place": "Voorhees CDP",
-"pre1940": 4,
-"pre1980": 29,
-"pre2000": 49,
-"since2010": 29,
-"val": 388200,
-"yb": 2000
+"geo": "3400776220",
+"hu": 12772,
+"kind": "county subdivision",
+"own": 62,
+"place": "Voorhees township",
+"pre1940": 3,
+"pre1980": 38,
+"pre2000": 84,
+"since2010": 4,
+"val": 429700,
+"yb": 1983
 },
 "waco|TX": {
 "geo": "4876000",
