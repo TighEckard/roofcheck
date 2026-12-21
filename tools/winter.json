@@ -1,11 +1,245 @@
 [
  {
+  "slug": "2026-12-21-winter-storm-warning-spokane-wa",
+  "event": "Winter Storm Warning",
+  "office": "Spokane, WA",
+  "start": "2026-12-21T06:54:00-08:00",
+  "end": "2026-12-21T10:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 AM PST THIS MORNING",
+  "counties": [
+   "Northern Panhandle",
+   "Central Panhandle Mountains",
+   "Northeast Mountains",
+   "Okanogan Highlands"
+  ],
+  "cities": [
+   [
+    "Coeur d'Alene",
+    "ID"
+   ],
+   [
+    "Spokane",
+    "WA"
+   ],
+   [
+    "Spokane Valley",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.003.1"
+  ]
+ },
+ {
+  "slug": "2026-12-21-high-wind-warning-denver-co",
+  "event": "High Wind Warning",
+  "office": "Denver, CO",
+  "start": "2026-12-21T06:00:00-07:00",
+  "end": "2026-12-21T14:00:00-07:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 6 AM THIS MORNING TO 2 PM MST THIS AFTERNOON",
+  "counties": [
+   "Larimer and Boulder Counties Between 6000 and 9000 Feet"
+  ],
+  "cities": [
+   [
+    "Boulder",
+    "CO"
+   ],
+   [
+    "Fort Collins",
+    "CO"
+   ],
+   [
+    "Longmont",
+    "CO"
+   ],
+   [
+    "Loveland",
+    "CO"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c75ed453a98bb67b2bd2c7cbbfac4ebb3bddafa9.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-21-winter-storm-warning-hanford-ca",
+  "event": "Winter Storm Warning",
+  "office": "Hanford, CA",
+  "start": "2026-12-21T03:58:00-08:00",
+  "end": "2026-12-21T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST THIS AFTERNOON",
+  "counties": [
+   "Yosemite NP outside of the valley",
+   "Upper San Joaquin River",
+   "Kaiser to Rodgers Ridge",
+   "Kings Canyon NP",
+   "Sequoia NP",
+   "South End of the Upper Sierra"
+  ],
+  "cities": [
+   [
+    "Bakersfield",
+    "CA"
+   ],
+   [
+    "Clovis",
+    "CA"
+   ],
+   [
+    "Delano",
+    "CA"
+   ],
+   [
+    "Fresno",
+    "CA"
+   ],
+   [
+    "Madera",
+    "CA"
+   ],
+   [
+    "Porterville",
+    "CA"
+   ],
+   [
+    "Tulare",
+    "CA"
+   ],
+   [
+    "Visalia",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.313876755c5db95a7521faba3e25ec6aae02b2c7.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-21-winter-storm-warning-reno-nv",
+  "event": "Winter Storm Warning",
+  "office": "Reno, NV",
+  "start": "2026-12-21T03:55:00-08:00",
+  "end": "2026-12-21T10:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 AM PST THIS MORNING",
+  "counties": [
+   "Greater Lake Tahoe Area"
+  ],
+  "cities": [
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "Carson City",
+    "NV"
+   ],
+   [
+    "Reno",
+    "NV"
+   ],
+   [
+    "Sparks",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9bb94d0efb8589dce83ee71ec4b6d7bc0dd71e8e.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-21-winter-storm-warning-portland-or",
+  "event": "Winter Storm Warning",
+  "office": "Portland, OR",
+  "start": "2026-12-21T03:51:00-08:00",
+  "end": "2026-12-22T04:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST TUESDAY",
+  "counties": [
+   "South Washington Cascades",
+   "North Oregon Cascades",
+   "Cascades of Marion and Linn Counties",
+   "Cascades of Lane County",
+   "North Oregon Coast Range",
+   "Willapa Hills",
+   "West Columbia River Gorge of Oregon above 500 ft",
+   "Clackamas County Cascade Foothills",
+   "Cascade Foothills of Marion and Linn Counties",
+   "Lane County Cascade Foothills",
+   "South Washington Cascade Foothills"
+  ],
+  "cities": [
+   [
+    "Albany",
+    "OR"
+   ],
+   [
+    "Aloha",
+    "OR"
+   ],
+   [
+    "Beaverton",
+    "OR"
+   ],
+   [
+    "Eugene",
+    "OR"
+   ],
+   [
+    "Gresham",
+    "OR"
+   ],
+   [
+    "Hillsboro",
+    "OR"
+   ],
+   [
+    "Portland",
+    "OR"
+   ],
+   [
+    "Salem",
+    "OR"
+   ],
+   [
+    "Springfield",
+    "OR"
+   ],
+   [
+    "Tigard",
+    "OR"
+   ],
+   [
+    "Vancouver",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.004.1"
+  ]
+ },
+ {
   "slug": "2026-12-21-winter-storm-warning-los-angeles-oxnard-ca",
   "event": "Winter Storm Warning",
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-21T00:00:00-08:00",
   "end": "2026-12-22T09:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 9 AM PST TUESDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 9 AM PST TUESDAY",
   "counties": [
    "Northern Ventura County Mountains",
    "Interstate 5 Corridor"
@@ -239,7 +473,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72e9471c5e66b559983ad3f1b57f1b2ae4b10a58.001.1"
   ]
  },
  {
@@ -248,7 +483,7 @@
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-21T00:00:00-08:00",
   "end": "2026-12-22T18:00:00-08:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 4 PM MONDAY TO 6 PM PST TUESDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 6 PM PST TUESDAY",
   "counties": [
    "Western Antelope Valley Foothills",
    "Santa Barbara County Interior Mountains",
@@ -501,7 +736,9 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.003.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc41dbffcd7c29611b85b5c0951c93b91da5638d.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc41dbffcd7c29611b85b5c0951c93b91da5638d.002.1"
   ]
  },
  {
