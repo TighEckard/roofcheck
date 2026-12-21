@@ -1,0 +1,26 @@
+{
+ "key": "Petaluma|CA",
+ "office": "City of Petaluma Building Division",
+ "src": "https://cityofpetaluma.org/building-faqs",
+ "src_name": "City of Petaluma, Building FAQs",
+ "facts": [
+  "Re-roofing requires a building permit, and the city lists it as an over-the-counter permit that needs no plan review and is usually issued the same day or within a few days.",
+  "The permit cost depends on the project's valuation and material costs, and applications can be submitted online.",
+  "Inspections are requested online or by calling 707-778-4479, with at least 24 hours' notice."
+ ],
+ "faq": "Yes: Petaluma requires a building permit for re-roofing, issued over the counter without plan review, usually the same day or within a few days.",
+ "notes": [
+  {
+   "h": "Petaluma's three historic districts",
+   "p": "Petaluma has three historic districts, each with its own design guidelines. The \"A\" Street Historic District was created in 1986 by Ordinance 1666 N.C.S. and holds an eclectic mix of residences, offices, churches and apartments, nearly all built before 1925. The Oakhill-Brewster Historic District, locally designated in 1990 by Ordinance No. 1796 N.C.S., spans a great diversity of architectural styles from the 1850s through the 1980s, from mansions to modest homes. The Petaluma Historic Commercial District was listed on the National Register in 1995 and covers 96 contributing buildings on about 23 acres, with design guidelines adopted in 1999. For a homeowner in Oakhill-Brewster or along A Street, those guidelines can shape what a new roof should look like. Before choosing a material or color that differs from the original, or changing visible details like trim and roofline, check with the city's planning staff so any historic review is finished before the reroof permit is pulled.",
+   "src": "https://cityofpetaluma.org/historic-districts",
+   "src_name": "City of Petaluma, Historic Districts"
+  },
+  {
+   "h": "New fire hazard severity zone maps for Petaluma",
+   "p": "On February 24, 2025, CAL FIRE released updated Fire Hazard Severity Zone maps for Petaluma, and the Petaluma Fire Department received them the same day. The maps identify moderate, high and very high wildfire risk within the city's Local Responsibility Areas. The city opened a public comment period on March 24, 2025 that ran to April 24, 2025. Under state law, Government Code 51179(a), local agencies must designate the zones by ordinance within 120 days of receiving the State Fire Marshal's recommendations. The city says the maps inform land use planning, building code enforcement and wildfire risk mitigation. For Petaluma homeowners, the zone a house falls in can affect what a replacement roof has to meet, so it is worth looking up the address on the city's 2025 map before choosing materials. A house that lands in a higher zone may face stricter requirements for roofing, vents and gutters than one outside the mapped zones.",
+   "src": "https://cityofpetaluma.org/fire-hazard-severity-zone-maps",
+   "src_name": "City of Petaluma, New 2025 Fire Hazard Severity Zone (FHSZ) Maps"
+  }
+ ]
+}

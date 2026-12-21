@@ -1,0 +1,26 @@
+{
+ "key": "Bremerton|WA",
+ "office": "City of Bremerton Department of Community Development",
+ "src": "https://bremertonwa.gov/DocumentCenter/View/1753/When-is-a-Building-Permit-Required-PDF",
+ "src_name": "City of Bremerton, When is a Building Permit Required",
+ "facts": [
+  "A single-family re-roof is exempt from a building permit when the roof is less than 4,000 square feet, only the roofing material such as shingles is replaced, and no structural changes are made.",
+  "Work exempt from a permit must still meet shoreline, critical area and property line setback rules, and any type of work not on the exempt list requires a permit.",
+  "Permits are issued through the building official in the Department of Community Development at 345 6th Street, Suite 600, phone (360) 473-5275."
+ ],
+ "faq": "Usually not for a simple shingle swap: Bremerton exempts single-family re-roofs under 4,000 square feet where only the roofing material is replaced with no structural changes, but any work to the roof structure needs a permit from the Department of Community Development.",
+ "notes": [
+  {
+   "h": "The February 2019 Kitsap snowstorm",
+   "p": "Snow began falling across Kitsap County on the afternoon of Friday, February 8, 2019, grew heavier overnight and tapered off by Saturday morning. Much of the county ended up with at least 6 inches, and Port Orchard, just across Sinclair Inlet from Bremerton, had local reports of up to 11 inches. Across the water at SeaTac, 10.6 inches had fallen by 9 a.m. Saturday, making it the second snowiest February there on record behind 13.1 inches in 1949. The National Weather Service in Seattle expected another 1 to 3 inches the following Sunday and urged people to be ready for a week of winter conditions. Fallen trees closed part of a Port Orchard road. Snow on this scale is unusual enough in Bremerton that many roofs rarely carry it. Wet snow sitting on a low-slope porch or garage roof adds real weight, and as it melts against cold eaves it can form ice dams that push water under shingles. After the thaw, look for new ceiling stains along exterior walls.",
+   "src": "https://www.kitsapdailynews.com/2019/02/09/snowstorm-blankets-kitsap-county/",
+   "src_name": "Kitsap Daily News, Snowstorm blankets Kitsap County"
+  },
+  {
+   "h": "Trees, wind and the February 2017 outages",
+   "p": "On the night of February 9, 2017, about 7,359 Puget Sound Energy customers in Kitsap County were without power, and Bremerton was the hardest hit with 3,580 customers out. Poulsbo followed with 3,308. Many of the outages came from trees falling into power lines, and county crews closed roads where trees had come down on lines. The National Weather Service had a wind advisory in place through the next afternoon, calling for southwest winds of 20 to 35 mph with gusts to 50 mph, along with a coastal flood advisory for Puget Sound and Hood Canal and a landslide warning as heavy rain fell on melting snow. For a Bremerton homeowner with tall trees near the house, the lesson is plain. A limb that strikes a roof can crack shingles or puncture decking without being obvious from the ground. After a winter windstorm, check for torn or missing shingles, bent gutters and debris packed into valleys, since the rain that follows will find any opening quickly.",
+   "src": "https://kitsapdailynews.com/?p=60237",
+   "src_name": "Kitsap Daily News, Windstorm downs trees, causes outages; 7,300 in Kitsap without power late Feb. 9"
+  }
+ ]
+}

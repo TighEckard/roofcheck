@@ -1,0 +1,27 @@
+{
+ "key": "Oakland|CA",
+ "office": "City of Oakland Planning & Building Department",
+ "src": "https://www.oaklandca.gov/services/apply-for-re-roofing-insulation",
+ "src_name": "City of Oakland, Re-Roofing & Insulation Certificates",
+ "facts": [
+  "Reroofing is handled with a Re-Roofing Certificate, which may be obtained by a contractor licensed by the State of California with a classification appropriate for the work, or by the building owner or their legal representative.",
+  "Each Re-Roofing Certificate covers a single structure only, so multiple structures need separate certificates.",
+  "Certificates are valid for 180 days after issuance.",
+  "The applicant applies and pays fees through the Online Permit Center, completes the work to safety and code requirements, then fills out Section 2 and uploads the completed certificate to the permit record."
+ ],
+ "faq": "Yes: Oakland requires a Re-Roofing Certificate, issued through the city's Online Permit Center to a licensed contractor or the owner, for each structure being reroofed, and it is valid for 180 days.",
+ "notes": [
+  {
+   "h": "What the 1991 Oakland Hills fire taught about roofs",
+   "p": "The Oakland Hills fire of October 20, 1991 killed 25 people, injured 150 more and burned over 1,600 acres, according to the National Fire Protection Association's report on the disaster. The report counts nearly 2,449 single-family dwellings and 437 apartment and condominium units destroyed, with damage estimated at $1.5 billion. Wind drove the fire, with the summary describing average winds of 20 miles per hour and gusts up to 35 to 50 miles per hour. Roofs were a central part of the story. The report says untreated wood shingles were the predominant roof covering for homes in the area, and that over time rain, weathering and sun cracked and curled those shingles until they became effective ember catchers. It adds that virtually every major wildland and urban interface fire in recent years had spread faster because of wood shingle roofs. For an Oakland hills homeowner still under an old wood roof, replacing it with a fire-rated covering is one of the most meaningful upgrades available.",
+   "src": "https://www.caloes.ca.gov/wp-content/uploads/Fire-Rescue/Documents/NFPA-Oakland-Berkeley-Hills-Fire-Report.pdf",
+   "src_name": "Cal OES (NFPA), Oakland/Berkeley Hills Fire Report"
+  },
+  {
+   "h": "Home hardening in Oakland's wildfire zone",
+   "p": "The Oakland Fire Department treats the city's Very High Fire Hazard Severity Zone as its wildland and urban interface, and it recommends home hardening for every house inside it. For new construction in that WUI fire area, the department lists a Class A roof, fire-resistant siding and ember-resistant metal mesh vent covers. Older homes are not forced to retrofit, but the same steps are encouraged. Gutters get specific attention. The department warns that vinyl gutters can melt or catch fire, and it recommends metal gutters with a metal drip edge plus gutter covers that will not burn. It also asks owners to clear leaves and debris before fire season starts, and to repeat that every spring and fall. Standard vent screens should be swapped for metal mesh or for ember-resistant vents that meet the California Wildland-Urban Interface Code. If you live in the Oakland hills and are planning a reroof, folding in metal gutters, a drip edge and new vents at the same time costs far less than doing them as separate jobs later.",
+   "src": "https://www.oaklandca.gov/Public-Safety-Streets/Fire/Wildfire-District-Inspections/Home-Hardening",
+   "src_name": "City of Oakland, Oakland Fire Department, Home Hardening"
+  }
+ ]
+}
