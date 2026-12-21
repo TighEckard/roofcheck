@@ -1,0 +1,28 @@
+{
+ "key": "Leawood|KS",
+ "office": "City of Leawood Code Services / Building Permits, Leawood City Hall, 4800 Town Center Drive, Leawood, KS 66211, phone 913-663-9165",
+ "src": "https://www.leawood.org/161/Codes-Administration",
+ "src_name": "City of Leawood, Codes Administration",
+ "facts": [
+  "Re-roofing is one of the building permit types the city issues, and permits are applied for through the Access Leawood online portal.",
+  "All contractors need a City of Leawood business license, and roofing contractors also need a valid Johnson County, Kansas contractor's license; the city also links to Kansas roofing registration.",
+  "Re-roofs require a mid-phase roof inspection and a final inspection unless the final is waived at mid-phase; skipping the mid-phase inspection brings a Complete Without Inspection fee of at least $100.",
+  "All inspections are scheduled through the Access Leawood portal, and requests made before 8:00 pm are done the next business day.",
+  "Roofing must follow the 2018 International Residential Code with Leawood amendments and the Leawood Development Ordinance, using materials from the city's Approved Roofing List."
+ ],
+ "faq": "Yes. Leawood issues re-roof permits through its Access Leawood portal, requires a city business license plus a Johnson County contractor's license for roofers, and inspects re-roofs at mid-phase and final.",
+ "notes": [
+  {
+   "h": "Leawood's own roofing rules",
+   "p": "Leawood's residential roofing handout goes further than many cities in spelling out what a reroof must include. Materials have to come from the city's Approved Roofing List. A partial replacement must match the existing brand, type and color, and once more than 50% of a roof is replaced the city calls for a full reroof, though wood shakes and shingles can be swapped in smaller amounts if they match exactly. At the eaves, the city requires an ice barrier of either two cemented layers of underlayment or one self-adhering polymer-modified bitumen sheet, running from the lowest edge to 24 inches inside the exterior wall line. Chimneys or other penetrations wider than 30 inches need a cricket on the uphill side, sidewalls need kick-out flashing and base flashing at least 4 inches high and wide, and shingle roofs need drip edge fastened no more than 12 inches apart. Rusted or damaged flashings, edgings and vents have to be replaced, not reused.",
+   "src": "https://www.leawood.org/DocumentCenter/View/2100/Residential-Roofing-Permit-Information",
+   "src_name": "City of Leawood, Residential Roofing Permit Information"
+  },
+  {
+   "h": "The design loads behind a Leawood roof",
+   "p": "Leawood's amended building code sets the weather a house here has to be designed for, and several of those numbers bear directly on the roof. According to the city's roofing permit handout, Leawood uses a roof snow load of 20 pounds per square foot and a design wind speed of 90 mph, with a 36-inch frost line, a winter design temperature of 6 degrees Fahrenheit, severe weathering, and moderate-to-heavy termite exposure. Alongside those numbers, the same handout requires an ice barrier at the eaves of every Leawood reroof. The handout also sets the inspection rhythm for a reroof: a mid-phase inspection while the work is open and a final inspection, both booked through the Access Leawood portal. Missing the mid-phase inspection carries a fee of at least $100, so make sure the inspection is called in before the new roofing covers the deck and underlayment.",
+   "src": "https://www.leawood.org/DocumentCenter/View/2100/Residential-Roofing-Permit-Information",
+   "src_name": "City of Leawood, Residential Roofing Permit Information"
+  }
+ ]
+}

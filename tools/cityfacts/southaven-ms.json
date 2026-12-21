@@ -1,0 +1,27 @@
+{
+ "key": "Southaven|MS",
+ "office": "City of Southaven Building Department, City Hall, 8710 Northwest Dr., Southaven, MS 38671",
+ "src": "https://www.southaven.org/100/Building",
+ "src_name": "City of Southaven, Building Department",
+ "facts": [
+  "Southaven enforces the 2018 editions of the International Code Council codes.",
+  "Permits and inspection requests are handled through the city's Civic Access self-service portal, which replaced the old software on October 29, 2024.",
+  "The city's residential permit guide says a permit is required before a renovation, alteration or addition, all fees must be paid before a permit is issued, and a failed re-inspection or an inspection that is not ready when the inspector arrives costs $125.",
+  "The Building Department is at 8710 Northwest Dr., phone 662-393-4639, open Monday through Friday from 8 a.m. to 5 p.m."
+ ],
+ "faq": "Probably. Southaven's residential permit guide says a permit is needed before any renovation or alteration, though it does not list re-roofing by name, so call the Building Department at 662-393-4639 or check the Civic Access portal before work starts.",
+ "notes": [
+  {
+   "h": "Southaven's newer, but aging, housing",
+   "p": "Southaven grew quickly as a Memphis suburb, and most of its homes are relatively young. The city's Experience 2040 Comprehensive Plan, using 2013-2017 Census survey data, counts 20,087 housing units, of which 7,141, or about 36%, were built from 2000 to 2010 and another 4,249 in the 1990s. In all, the plan says about 59% of homes went up in 1990 or later. That still leaves a sizable older group: 2,723 homes from the 1970s, 2,142 from the 1960s and 879 from before 1960, which the plan describes as roughly 29% of the stock being at least 38 years old at the time. The share of renters also rose from about 28% in 2000 to 30% in 2010, and the plan ties rentals to more code enforcement problems. For a roof, this means many Southaven houses from the 1990s and 2000s are reaching the age when an original shingle roof wears out, while the 1960s and 1970s neighborhoods may need deck and ventilation work too.",
+   "src": "https://southaven.org/Archive.aspx?ADID=1142",
+   "src_name": "City of Southaven, Experience 2040 Comprehensive Plan (draft attached to August 4, 2020 Board of Aldermen agenda)"
+  },
+  {
+   "h": "A summer storm on Southaven's north side",
+   "p": "Summer thunderstorms can be a roof risk in Southaven, not only spring tornado outbreaks. On Sunday, July 13, 2025, storms moving through the area knocked down trees and lights along Airport Industrial Drive near Airways and Stateline Road, and a tractor trailer appeared to have been tipped over, WREG reported. There were no official wind readings yet, but radar suggested gusts of around 60 mph in the Southaven area, and parts of DeSoto and Shelby counties picked up an estimated 1 to 2 inches of rain. Winds in that range can lift and crease shingles, pull loose ridge caps and drop limbs on a roof without leaving obvious damage from the ground. After a storm like this, walk around the house, look for shingle pieces in the yard, dented gutters and fresh stains on ceilings, and get a closer inspection before the next round of storms.",
+   "src": "https://www.yahoo.com/news/storms-cause-damage-southaven-flooding-210103041.html",
+   "src_name": "WREG Memphis (via Yahoo News), Storms cause damage in Southaven, flooding in East Memphis"
+  }
+ ]
+}

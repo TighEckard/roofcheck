@@ -1,0 +1,28 @@
+{
+ "key": "Carson City|NV",
+ "office": "Carson City Building Division, 108 E. Proctor St., Carson City, NV 89701, 775-887-2310",
+ "src": "https://www.carsoncity.gov/government/departments-a-f/community-development/building-division",
+ "src_name": "Carson City, Community Development, Building Division",
+ "facts": [
+  "Re-roofs are handled as Express Permits, and starting March 23, 2026 the city requires a pre-roof inspection; call 775-887-2310 for details.",
+  "Residential permits are submitted through the city's online Permit Center (Civic Access) portal, listing the parcel number, owner, contractor name, license number and type, a description of the work and the cost of labor and materials.",
+  "Only the property owner, an authorized agent or a licensed contractor may sign and submit the application.",
+  "Inspections can be requested through the portal or by emailing inspections@carsoncity.gov by 4 pm the previous business day; work must be ready when the inspection is requested, and canceled inspections may be charged a re-inspection fee.",
+  "The Building Division is open Monday through Friday, 8:00 am to 4:00 pm, closed noon to 1:00 pm."
+ ],
+ "faq": "Yes. Carson City treats a re-roof as an Express Permit filed through its online Permit Center, and since March 23, 2026 the job also needs a pre-roof inspection.",
+ "notes": [
+  {
+   "h": "Roofing rules in Carson City's wildland-urban interface",
+   "p": "Carson City's Fire Department enforces a wildland-urban interface code for homes in the city's interface areas. The department's fire code page lists the 2018 International Wildland-Urban Interface Code, with Northern Nevada amendments, as the adopted standard and states plainly that a Class A roof covering is required and wood shakes or shingles are not allowed. The department says most interface locations fall under Class 1 ignition-resistant construction, and if gutters and downspouts are installed they must be noncombustible. The first five feet out from the foundation must be noncombustible material or fire-resistant plants. If your Carson City home is in the interface area and still has an old wood shake roof, replacing it brings the house in line with current local rules and removes one of the easiest places for embers to catch. Ask the city whether your address is in the interface area before you pick a material.",
+   "src": "https://www.carsoncity.gov/government/departments-a-f/fire-department/divisions/fire-prevention-division/fire-codes",
+   "src_name": "Carson City Fire Department, Fire Prevention Division, Fire Codes"
+  },
+  {
+   "h": "The 2004 Waterfall Fire",
+   "p": "The fire that shaped Carson City's approach to wildfire started before dawn on July 14, 2004, when a campfire near the waterfall in Kings Canyon got away. Looking back 20 years later, the Nevada Appeal reported that the Waterfall Fire burned more than 8,000 acres, destroyed 18 homes, and drew upward of 2,000 firefighters. Evacuations swept the west side of town from Lakeview to Voltaire Canyon, and neighborhoods including Kings Canyon and the Timberline area were in the fire's path. Wind-driven embers lit many spot fires and at one point surrounded crews near Timberline. Since then the city has added free defensible-space home inspections, a free dumpster and trailer program for clearing vegetation, Firewise neighborhood efforts and a full-time fuels crew. Because embers played such a large part in that fire, west side homeowners should keep gutters clear of pine needles and take advantage of the city's free inspection.",
+   "src": "https://nevadaappeal.com/news/2024/jul/13/carson-city-first-responders-recall-waterfall-fire-20-years-later",
+   "src_name": "Nevada Appeal, Carson City first responders recall Waterfall Fire 20 years later (July 13, 2024)"
+  }
+ ]
+}
