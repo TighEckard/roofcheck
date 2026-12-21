@@ -1,0 +1,28 @@
+{
+ "key": "Turlock|CA",
+ "office": "City of Turlock Building and Safety Division",
+ "src": "https://ci.turlock.ca.us/buildinginturlock/buildingsafety/buildingpermits",
+ "src_name": "City of Turlock, Building Permits",
+ "facts": [
+  "The City of Turlock lists re-roofs among the projects that require a building permit, and residential re-roofs can be applied for through the city's online permit system.",
+  "The property owner is responsible for getting the permit, though a licensed contractor or someone the owner authorizes may submit and sign the application; the permit must be issued before any work starts.",
+  "The application asks for the legal address of the property, the contractor's name, address and license number, and the estimated value of the project.",
+  "Fees for most projects are based on use and square footage rather than project valuation, and a free fee estimate is available through the city's Development Fee Estimate page; inspections are required at various stages of construction.",
+  "The Building and Safety Division is at 156 S. Broadway, Suite 130, Turlock; phone (209) 668-5560, email building@turlock.ca.us, open Monday to Friday, 8 AM to 5 PM."
+ ],
+ "faq": "Yes: the City of Turlock lists re-roofs among projects that need a building permit, and residential re-roof permits can be applied for online before work begins.",
+ "notes": [
+  {
+   "h": "City rehab loans that can pay for a new roof",
+   "p": "Turlock homeowners who are struggling to afford a roof replacement should look at the city's Housing Rehabilitation Loan, which is funded with federal Community Development Block Grant money and run by the city's Housing Program Services office. Roofing is on the list of eligible repairs, alongside electrical, plumbing, windows, foundation work and paint, and no down payment is required. The home has to be inside Turlock city limits, and owner-occupants must earn no more than 80 percent of the Stanislaus County median; under the limits effective June 1, 2026, that is $57,400 for one person and $82,000 for a family of four. Terms run up to 20 years. Owners can qualify for a forgivable loan at 0 percent interest up to $40,000, or a deferred loan with 0 percent interest for the first 10 years and 2 percent for the remaining 10. Investors renting to qualifying tenants can borrow at 3 percent, fully amortized. The office is at 156 S. Broadway, Suite 140, phone (209) 668-5610.",
+   "src": "https://ci.turlock.ca.us/housingprograms/housingrehabilitationloan",
+   "src_name": "City of Turlock, Housing Rehabilitation Loan"
+  },
+  {
+   "h": "The Denair tornado next door",
+   "p": "Tornadoes are rare in the Central Valley, but one touched down in Denair, the small community just east of Turlock, on a Sunday afternoon, according to the Turlock Journal. The National Weather Service confirmed it from video and eyewitness accounts and, after surveying the damage the next day, rated it an EF-1 with winds of 86 mph. The first touchdown came at 1:45 p.m. in Denair and a second at 2 p.m. between Denair and Hughson, with the track running about three miles near East Zeering Road. Stanislaus County emergency officials counted 21 damaged structures. Trees were uprooted, power lines came down, gas service was shut off to some homes, and one barn had its roof torn away; no one was hurt. For Turlock homeowners the lesson is that a short burst of strong wind can lift shingles and drop limbs well before anyone expects it, so loose or curling shingles and overhanging branches are worth dealing with ahead of storm season.",
+   "src": "https://www.turlockjournal.com/news/local/tornado-tears-through-denair",
+   "src_name": "Turlock Journal, Tornado tears through Denair"
+  }
+ ]
+}

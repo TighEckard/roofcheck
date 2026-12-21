@@ -1,0 +1,35 @@
+{
+ "key": "San Diego|CA",
+ "office": "City of San Diego Development Services Department",
+ "src": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/123",
+ "src_name": "City of San Diego, Information Bulletin 123: Reroofing",
+ "facts": [
+  "A building permit is not needed for roof renewal when the existing roof structure, including the diaphragm, is not altered (SDMC 129.0203).",
+  "A permit is required when the reroof needs structural framing, sheathing or foundation work, when wood shakes, wood shingles or asphalt shingles are replaced with roofing heavier than 6 pounds per square foot, when skip sheathing is removed and new decking installed, and always when the site is a designated historical resource or in a historic district.",
+  "On single-family homes, duplexes and townhouses, damaged sheathing can be replaced in kind without a permit if it covers no more than 25 percent of the roof area.",
+  "Replacements, alterations and repairs require a Class A roof covering, and if more than 25 percent of the roof is replaced within twelve months the entire roof must be a Class A assembly.",
+  "New roofing cannot go on until existing layers are removed where there are already two layers of asphalt shingles or built-up roofing; wood shake and shingle reroofs are not permitted except as the historical building code or SDMC 145.1510 allows.",
+  "Buildings 45 years or older need historic review unless the work is in-kind roof repair, typically about ten business days; plans are submitted electronically through the city's online portal, and questions go to 619-446-5000."
+ ],
+ "faq": "Often not: the City of San Diego exempts roof renewal that leaves the roof structure unaltered, but a permit is required for structural or decking work, heavier roofing, or homes that are historical resources or in historic districts.",
+ "notes": [
+  {
+   "h": "The record flood of January 22, 2024",
+   "p": "San Diego doesn't usually think of itself as a storm town, but January 22, 2024 changed that for many households. During an intense Monday rainstorm, the National Weather Service measured 2.72 inches at San Diego International Airport, making it the fourth-wettest day in the city's recorded history. Hundreds of people had to be rescued from homes and flooded streets, with Mountain View and Southcrest among the hardest-hit neighborhoods, along with areas near the San Diego River, low-lying coastal spots and the Tijuana River Valley. Stormwater pump stations hit capacity, the Central Library's underground garage flooded, and the mayor declared a local emergency. Rain that heavy finds every weak spot on a roof that rarely gets tested, from cracked tile and worn underlayment to clogged gutters and loose flashing at walls and chimneys. Before the rainy months, clear drains and gutters and have aging roofs looked over.",
+   "src": "https://www.insidesandiego.org/record-amount-rain-causes-widespread-flooding-city-san-diego",
+   "src_name": "City of San Diego, Inside San Diego: Record amount of rain causes widespread flooding"
+  },
+  {
+   "h": "Fire hazard zones and what they mean for a roof",
+   "p": "Large parts of San Diego border canyons and open space, and the city's fire hazard severity zones decide which wildfire building rules apply. Under the 2025 update, CAL FIRE's statewide model set the starting zones for local responsibility areas, and the city then adjusted them using its own GIS fire risk analysis, adding a 500-foot ember buffer around newly mapped areas. State law now requires local adoption of all three classes: Moderate, High and Very High. If any part of a lot falls in a Very High zone, Chapter 7A of the California Building Code applies to new buildings, additions and exterior alterations, and owners also face a 100-foot defensible space clearance and the city's brush management rules. For a reroof, that makes the zone lookup on the city's Fire-Rescue map a sensible first step, since it shapes the materials and details a new roof must meet.",
+   "src": "https://www.sandiego.gov/sites/default/files/2025-06/2025_lra_fhsz_faqs.pdf",
+   "src_name": "City of San Diego, 2025 Local Responsibility Area Fire Hazard Severity Zones FAQs"
+  },
+  {
+   "h": "Class A roofs, wood shakes and older homes",
+   "p": "San Diego's reroofing bulletin sets a few rules that catch homeowners by surprise. Any replacement, alteration or repair calls for a Class A fire-rated covering, and once more than a quarter of a roof is redone within a twelve-month window, the whole roof has to become a Class A assembly. Wood shake and wood shingle reroofs are generally off the table, allowed only under the historical building code or a specific municipal code exception, and new roofing cannot be laid over existing shakes. Where a house already has two layers of asphalt shingles, both must come off first. Age matters as well: a building 45 years or older needs historic review unless the job is an in-kind roof repair, and that review usually takes about ten business days. Homes that are designated resources or sit in a historic district always need a permit for a reroof.",
+   "src": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/123",
+   "src_name": "City of San Diego, Information Bulletin 123: Reroofing"
+  }
+ ]
+}

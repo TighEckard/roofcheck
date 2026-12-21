@@ -1,0 +1,28 @@
+{
+ "key": "South Whittier|CA",
+ "office": "Los Angeles County Public Works, Building and Safety",
+ "src": "https://pw.lacounty.gov/building-and-safety/homeowner",
+ "src_name": "LA County Public Works, Building and Safety: I Am a Homeowner",
+ "facts": [
+  "South Whittier is unincorporated, so building permits come from Los Angeles County Public Works, and homeowners in unincorporated areas apply and pay permit fees online through the county's EPIC-LA system.",
+  "The owner of a one- or two-family home can pull permits for work on the house that is their principal residence.",
+  "Inspections must be requested at least 24 hours ahead, normally by the permit holder (usually the licensed contractor), through EPIC-LA.",
+  "If a permit is canceled or expires before any work starts, the county says you can ask for a refund of 80 percent of the permit fee within one year of expiration.",
+  "Questions can go to your local Building and Safety district office by phone or in person, and contractor licenses can be checked with the Contractors State License Board."
+ ],
+ "faq": "South Whittier permits go through Los Angeles County Public Works on EPIC-LA, which does not list reroofing among work exempt from permits, so plan on a county permit and inspections for a roof replacement and confirm with the district office.",
+ "notes": [
+  {
+   "h": "What a county inspector checks on a reroof",
+   "p": "Because South Whittier sits in unincorporated Los Angeles County, a roof replacement is inspected by county Public Works staff, and the county has published a guide for doing reroof inspections remotely by live video, recorded video or photos. That guide is a useful checklist of what the inspector wants to see at each stage. At the sheathing stage, the camera has to start at the street address, then show every roof plane, the underside of the overhangs, the label on the shingle, tile or low-slope product, a tape measure across the chimney width, the roof pitch on a level or gauge, and nail spacing in five places when plywood or OSB is laid over old boards. At final, the inspector looks at every plane and valley, lifts the first course to confirm the underlayment laps over the drip edge, and checks flashing at the chimney, pipes, vents and walls. Working smoke and carbon monoxide alarms are part of the visit too.",
+   "src": "https://ladpw.org:443/building-and-safety/docs/RVI Reroofing.pdf",
+   "src_name": "LA County Public Works, Remote Virtual Inspection: Reroofing"
+  },
+  {
+   "h": "The 1987 Whittier Narrows earthquake",
+   "p": "On October 1, 1987, a magnitude 5.9 earthquake struck on a hidden thrust fault about 20 kilometers east of downtown Los Angeles, at a depth of about 14.6 kilometers, according to the Southern California Earthquake Data Center. It killed eight people and caused about $358 million in property damage. The worst damage was in older masonry districts, including Uptown Whittier just north of South Whittier. Across the area, many chimneys collapsed and some fell straight through roofs. Homes that fared worst tended to be masonry, not fully bolted to their foundations, or built over garages with wide door openings, while ordinary wood-frame houses came through with relatively little damage. For South Whittier homeowners, the lesson for the roof is the chimney: an old brick chimney is heavy and brittle, and when the roof is being replaced is a good time to have it checked, braced or capped, and to make sure the flashing around it is redone.",
+   "src": "https://scedc.caltech.edu/earthquake/whittier1987.html",
+   "src_name": "Southern California Earthquake Data Center, 1987 Whittier Narrows Earthquake"
+  }
+ ]
+}
