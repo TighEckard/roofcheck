@@ -1,0 +1,29 @@
+{
+ "key": "Eastpointe|MI",
+ "office": "City of Eastpointe Building Department",
+ "src": "https://cms9files.revize.com/eastpointemi/Roof%20Permit%20app.pdf",
+ "src_name": "City of Eastpointe, Roof Permit Application",
+ "facts": [
+  "The city's roof permit application covers both a full tear-off and recovering with an additional layer over the existing roof.",
+  "The application notes that the Michigan Residential Code does not allow more than two layers of roofing.",
+  "A homeowner's permit is only available when the property is owner occupied, and the owner signs an affidavit that they are doing the work on their own home.",
+  "Contractors must list their state license number and expiration date, along with federal ID, unemployment insurance and workers' compensation information.",
+  "Work may not be covered or enclosed until the building inspector has inspected and approved it, and the applicant is responsible for scheduling all required inspections.",
+  "Fees follow the city's fee schedule and are based on the job's value, which the application asks for."
+ ],
+ "faq": "Yes, Eastpointe's Building Department issues roof permits for both tear-offs and re-covers, and the work must be inspected and approved before it is covered.",
+ "notes": [
+  {
+   "h": "The June 25, 2023 windstorm",
+   "p": "On the afternoon and evening of June 25, 2023, a line of severe thunderstorms swept across Lower Michigan and caused wind damage across the Detroit area. The National Weather Service office for Detroit says most places saw straight-line gusts of roughly 50 to 65 mph, and nearly 80,000 customers in the state lost power. The strongest measured gust in its summary, 65 mph, came from the Grosse Pointe Shores Yacht Club, only a few miles from Eastpointe, while Lake St. Clair Metropark in Macomb County recorded 46 mph. In Eastpointe itself, a trained spotter reported a tree down and blocking a road at about 7:20 p.m. No tornadoes touched down in Southeast Michigan that day. Storms like this one are a reminder that the biggest threat to an Eastpointe roof in summer is often a falling limb or a gust that lifts older shingles, so trimming trees that overhang the house and checking the roof after a storm passes are worth doing.",
+   "src": "https://www.weather.gov/dtx/severeweather06252023",
+   "src_name": "National Weather Service Detroit/Pontiac, June 25, 2023 Severe Weather"
+  },
+  {
+   "h": "Macomb County help with roof repairs",
+   "p": "Eastpointe homeowners with low or moderate incomes may be able to get help with roof repairs through Macomb County's Comprehensive Housing Rehabilitation Program. The county lists roof repair among the eligible jobs, alongside plumbing, structural, electrical and energy efficiency work. Every Macomb municipality is covered except Warren, Sterling Heights, St. Clair Shores and Clinton Township, which run their own programs, so Eastpointe residents fall under the county program. Help is split evenly between a grant and a zero-interest deferred loan. No payments are due on the loan while the house stays the owner's primary residence; it is repaid when the title changes hands. To qualify, the home must be a single-family house the owner has lived in for at least a full year, it cannot be in a floodplain, and the owner must have current homeowners insurance and be up to date on taxes and the mortgage. Income limits are set each year by HUD, so applicants should call the county's Community Development office to check.",
+   "src": "https://www.macombgov.org/departments/planning-and-economic-development/housing-rehabilitation-program",
+   "src_name": "Macomb County, Housing Rehabilitation Program"
+  }
+ ]
+}

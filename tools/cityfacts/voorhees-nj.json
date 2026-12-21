@@ -1,0 +1,34 @@
+{
+ "key": "Voorhees|NJ",
+ "office": "Voorhees Township Construction Office",
+ "src": "https://voorheesnj.com/departments/construction/",
+ "src_name": "Voorhees Township, Construction Office",
+ "facts": [
+  "A permit is required to construct, alter or demolish a structure, subject to listed exceptions.",
+  "Repairing existing roofing material is treated as an ordinary repair without a permit only when it covers no more than 25% of the total roof area within any period.",
+  "Applications typically include a permit jacket, UCC Form F-100 and the applicable subcode form; a complete application usually takes under 10 business days.",
+  "Payment must be received before a permit is issued.",
+  "Inspection requests go by email or through the township's online portal at least 24 hours ahead, may take up to 3 business days, and are not accepted by phone."
+ ],
+ "faq": "Yes, in most cases: Voorhees treats roof repairs as permit-free ordinary repairs only when they cover no more than 25% of the roof area, so a full replacement goes through the township Construction Office.",
+ "notes": [
+  {
+   "h": "The July 2014 straight-line wind storm",
+   "p": "On the evening of Monday, July 14, 2014, a line of severe thunderstorms tore through Voorhees and nearby Burlington County towns. Winds approached 70 mph, uprooting dozens of trees, bringing down power lines, peeling siding off houses and breaking fences apart; a local fire chief described trees down along with missing roofs and siding, and one resident's shed ended up on a tree. The National Weather Service surveyed the region afterward and concluded the damage came from straight-line winds rather than a tornado, because there was no circulation on the ground. No injuries were reported. For Voorhees homeowners, the storm is a reminder that summer thunderstorms, not just hurricanes, can lift shingles and drop limbs on a roof. After a strong wind event, it is worth walking the property to look for lifted or missing shingles, torn siding and damaged gutters, photographing anything you find, and having the roof checked before small openings let water into the attic.",
+   "src": "https://6abc.com/post/storm-update-voorhees-damage-no-burlco-tornado/187331/",
+   "src_name": "6abc Action News, Storm update: Voorhees damage, no Burlco tornado"
+  },
+  {
+   "h": "Permits and inspections in Voorhees",
+   "p": "The Voorhees Township Construction Office treats small roof repairs differently from a full replacement. Its page lists repairing existing roofing material as an ordinary repair that needs no permit only when the work covers no more than 25% of the total roof area within any period, so a tear-off of the whole roof falls under the normal permit process. A typical application includes a permit jacket, the state UCC Form F-100 and the relevant subcode form, and a complete application usually takes fewer than 10 business days to process. The township must receive payment before the permit is issued. Inspections are requested by email or through the township's online portal rather than by phone, at least 24 hours in advance, and can take up to 3 business days to be scheduled. The office also links to a contractor license lookup, which homeowners can use to check a contractor before signing. Planning around these timelines helps keep a roofing job from stalling at the final inspection.",
+   "src": "https://voorheesnj.com/departments/construction/",
+   "src_name": "Voorhees Township, Construction Office"
+  },
+  {
+   "h": "Solar on a Voorhees roof: how net metering works",
+   "src": "https://cleanenergy.nj.gov/resources/net-metering-and-interconnection",
+   "src_name": "New Jersey Clean Energy Program, Net Metering and Interconnection",
+   "p": "Many Voorhees homes were built around 2000, so a lot of original roofs are reaching replacement age just as owners start looking at solar. That timing matters because of how New Jersey's net metering works. The state Board of Public Utilities requires regulated utilities to offer it to customers who generate renewable power, with one limit: the system may produce no more than the home's yearly use. For 12 months at a time, what the panels export is credited at the full retail rate against what the house draws. Any balance still left at the end of the year is credited at the wholesale value of electricity instead. The owner needs a signed interconnection agreement before the system goes live, and the Clean Energy Program certifies it only after the utility says it may be energized. Putting a new roof on first means the panels never have to come off for a tear-off."
+  }
+ ]
+}

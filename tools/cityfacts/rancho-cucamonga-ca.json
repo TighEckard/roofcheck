@@ -1,0 +1,37 @@
+{
+ "key": "Rancho Cucamonga|CA",
+ "office": "City of Rancho Cucamonga Building & Safety Services",
+ "src": "https://www.cityofrc.us/sites/default/files/2026-02/BSF-0029-Reroof-F.pdf",
+ "src_name": "City of Rancho Cucamonga, Building & Safety handout BSF-0029 Reroof",
+ "facts": [
+  "A re-roof or lift-and-relay over 400 square feet on a residential dwelling requires a Reroof Permit; smaller repairs under 400 square feet need a Roof Repair Permit.",
+  "Repairs covering more than 50% of the roof area of a detached residential structure also require a Reroof Permit.",
+  "Inspections include a tear-off inspection with the sheathing exposed and damaged wood replaced, a sheathing inspection when new sheathing goes on, and a final inspection after the roofing is installed.",
+  "At final inspection, smoke and carbon monoxide alarm self-certification must be given to the inspector, and an OSHA-approved ladder rated for at least 250 pounds must be available for access.",
+  "Only one asphalt-shingle overlay may be applied over an existing asphalt-shingle roof unless an engineering analysis justifies more.",
+  "Class A roofing is required in Very High Fire Hazard Severity Zones; elsewhere the minimum is Class B.",
+  "Roofing heavier than 6 pounds per square foot needs a structural evaluation by a licensed design professional, and changing the roof material type from the original requires Planning review.",
+  "Cool-roof values apply: asphalt shingles need solar reflectance/thermal emittance of 0.08/0.75 and other roofing products 0.10/0.75."
+ ],
+ "faq": "Yes: Rancho Cucamonga requires a Reroof Permit for any residential re-roof or lift-and-relay over 400 square feet, and a Roof Repair Permit for smaller repairs.",
+ "notes": [
+  {
+   "h": "City repair grants that can cover a new roof",
+   "p": "Rancho Cucamonga runs a Housing Rehabilitation Program for low- and moderate-income owners who live in their single-family home or mobile home inside city limits, and roof replacement is on its list of eligible repairs. The 2024-25 application describes three tiers. An Emergency Repair grant of up to $5,000 handles urgent conditions. A Minor Home Repair grant of up to $15,000 is available once every five years per homeowner. The Housing Rehab Loan option pairs that grant with a zero-interest deferred loan of $5,000 to $20,000, for as much as $35,000 combined, though loans are not offered for mobile homes. Income limits follow the Riverside-San Bernardino-Ontario area; for example, a four-person household could earn up to $82,000 at the 80% level. Money comes mainly from federal Community Development Block Grant funds and depends on each year's allocation, so applicants who are not funded go on a waiting list for the following year.",
+   "src": "https://cityofrc.us/sites/default/files/2024-09/HRP%20Program%20Application%20PY2024-25.pdf",
+   "src_name": "City of Rancho Cucamonga, Housing Rehabilitation Program Application PY2024-25"
+  },
+  {
+   "h": "The January 2025 windstorm",
+   "p": "Santa Ana winds are a recurring hazard in Rancho Cucamonga, and the January 2025 event showed how quickly they can disrupt the city. Rancho Cucamonga activated its Emergency Operations Center at 11:30 p.m. on January 7 as reports of fallen trees and power outages came in. By the next morning the city was reporting significant damage, including downed trees and broken fencing, and several school districts and Chaffey College closed for the day. Around midday on January 8, 2,846 properties were without power from a mix of storm-related outages and utility safety shutoffs. Public Works fielded more than 450 calls before the operations center stood down on January 9, and residents were warned to stay alert for another round of winds expected to peak on January 14. After any strong wind event, it is worth walking the property to look for lifted or missing shingles, displaced tiles and damage from branches before the next storm arrives.",
+   "src": "https://www.cityofrc.us/jan25-windstorm",
+   "src_name": "City of Rancho Cucamonga, January 2025 Windstorm Update"
+  },
+  {
+   "h": "Wildfire history in the foothills",
+   "p": "Rancho Cucamonga's northern neighborhoods back up against the San Gabriel foothills, and the fall of 2003 showed what that can mean. In late October 2003, the Old, Grand Prix and Padua fires burned together as one complex across roughly 125,000 acres, pushed by the dry, downslope Santa Ana winds, and threatened Rancho Cucamonga and San Bernardino. An economic case study of the complex counted 787 properties lost outright and 3,860 partially damaged. Its total cost topped $1.2 billion, including more than $576 million in insurance claims and about $61.3 million for fire suppression. Most of the expense came after the flames were out, in erosion control, grants, trauma services and insurance payouts. For homeowners near the foothills, the takeaway is that fire risk belongs in every roofing decision, from the covering itself to vents and gutters, so it pays to ask about fire ratings when it is time to replace a roof.",
+   "src": "https://headwaterseconomics.org/wp-content/uploads/full-wildfire-costs-old-grandprix-padua-casestudy.pdf",
+   "src_name": "Headwaters Economics, Full Community Costs of Wildfire: Old, Grand Prix and Padua Complex case study"
+  }
+ ]
+}

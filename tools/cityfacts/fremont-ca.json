@@ -1,0 +1,31 @@
+{
+ "key": "Fremont|CA",
+ "office": "City of Fremont Building & Safety",
+ "src": "https://www.fremont.gov/government/departments/building-safety/building-safety-faqs",
+ "src_name": "City of Fremont, Building & Safety FAQs",
+ "facts": [
+  "The city requires a building permit before a structure is altered, repaired or demolished, and its FAQ names re-roofing among the projects that need one.",
+  "Re-roof permits for mobile homes inside a mobile home park are not issued by the City of Fremont; the California Department of Housing and Community Development handles them."
+ ],
+ "faq": "Yes: Fremont's Building & Safety FAQ lists re-roofing among the projects that need a building permit, except for mobile homes in a park, which are permitted by the state Department of Housing and Community Development.",
+ "notes": [
+  {
+   "h": "Home repair help for Fremont owners",
+   "p": "Fremont homeowners who cannot easily pay for repairs can look to a program Habitat for Humanity East Bay/Silicon Valley runs in partnership with the City of Fremont. To qualify you must own the house and live in it, and your household income has to fall under the Alameda County limit for your family size, which ranges from $95,050 for one person to $179,200 for eight. Roofs are on the list of repairs the program can cover, along with siding, porches, plumbing, electrical work and accessibility changes. Free Minor Home Repair Grants are limited and focus on health and safety fixes, and grant-only applicants were being placed on a waitlist when the page was checked. Owners of mobile homes may qualify for loans of up to $35,000 at zero interest over 20 years, with part of the balance forgiven each year starting in year 11. Applying starts with a request-for-service form, followed by document checks and a contractor inspection to scope the work.",
+   "src": "https://www.habitatebsv.org/services/home-repair/fremont",
+   "src_name": "Habitat for Humanity East Bay/Silicon Valley, Home Repairs in Fremont"
+  },
+  {
+   "h": "Roof work on historic properties",
+   "p": "Fremont keeps a register of historic resources, and some neighborhoods carry a historical overlay district zoning designation set by the city council. Under the city's historic resources chapter of the zoning code, a permit application to alter a listed or potential register resource goes to the review board unless it qualifies for expedited review. Replacing or repairing a roof covering is one of the items that does qualify: city planning staff check the work against the Secretary of the Interior's Standards for historic properties, and the board's secretary can act on it without a public hearing. In-kind replacement of deteriorated historic features also gets this faster staff-level review. The code also obliges owners of register resources to keep their building exteriors in good repair. If your Fremont house is on the register or sits in an overlay district, plan for this extra review step before the building permit is issued, and lean toward materials that match the original roof.",
+   "src": "https://codepublishing.com/CA/Fremont/html/Fremont18/Fremont18175.html",
+   "src_name": "Fremont Municipal Code, Chapter 18.175 Historic Resources"
+  },
+  {
+   "h": "Living on the Hayward Fault",
+   "p": "Fremont sits along the Hayward Fault. On the fault's 150th anniversary in October 2018, an event held in Fremont taught residents how to get ready for the next big quake there. The 1868 earthquake on the Hayward Fault measured magnitude 6.8; it flattened large parts of Hayward and destroyed buildings as far away as San Francisco. Reporting at the time of the anniversary noted that about two million people live near the fault and that it has been creeping slowly ever since 1868, making it one of roughly a dozen faults worldwide known to move gradually. For Fremont homeowners, that steady movement and the chance of a sudden rupture are good reasons to keep heavy roof materials properly supported, have chimneys checked, and include the roof and attic framing in any seismic retrofit conversation with the city and a qualified professional.",
+   "src": "https://abc7news.com/amp/earthquake-hayward-fault-1886/4532697/",
+   "src_name": "ABC7 News, Event in Fremont held for 150th anniversary of Hayward Fault earthquake"
+  }
+ ]
+}

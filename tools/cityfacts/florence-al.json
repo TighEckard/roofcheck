@@ -1,0 +1,28 @@
+{
+ "key": "Florence|AL",
+ "office": "City of Florence Building Department",
+ "src": "https://florenceal.org/building-department/faqs/",
+ "src_name": "City of Florence, Alabama, Building Department FAQs",
+ "facts": [
+  "The Building Department lists roof replacement among the jobs that require a building permit.",
+  "Residential permit fees are based on square footage, and a contractor license fee is added to permits for work inside city limits; amounts are in the city's fee schedule.",
+  "The contractor is responsible for calling in inspection requests; morning requests are usually inspected that afternoon and afternoon requests the next weekday morning, with inspections between 9:00 a.m. and 3:30 p.m.",
+  "Permits in the 3-mile planning jurisdiction outside city limits do not require a city contractor license, but state licensing rules still apply.",
+  "Work must start within six months of the permit's issue date and show reasonable progress for the permit to stay valid."
+ ],
+ "faq": "Yes, the City of Florence Building Department lists roof replacement as work that requires a building permit, and the contractor calls in the inspections.",
+ "notes": [
+  {
+   "h": "Roofs in Florence's historic districts",
+   "p": "Florence has 11 local historic districts with roughly 750 properties, including Sannoner, Seminary-O'Neal, Walnut Street, Wood Avenue, McFarland Heights, College Place, Locust Street, Cherry Street, the Wilson Park Houses, East Florence (Sweetwater) and Downtown Florence. Inside these districts, the city requires a Certificate of Appropriateness before any exterior change, no matter how old the building is or what shape it is in, and the certificate normally has to be approved before a building permit is issued. A Design Review Committee looks at each application first and makes a recommendation, and the Historic Preservation Commission then votes on it. Reviews follow the city's Design Review Guidelines, adopted in July 2021, and the federal Secretary of the Interior's Standards. The city also publishes style guides for the house types common in these neighborhoods, from Queen Anne and Colonial Revival homes to bungalows, Tudor Revival, Prairie and American Foursquare houses, and ranch houses and the simple American Small House. If your house is in one of these districts, check with the city about roofing material and color before you order anything, and leave time in the schedule for monthly committee meetings.",
+   "src": "https://florenceal.org/administration/florence_historical_board/",
+   "src_name": "City of Florence, Alabama, Florence Historic Preservation Commission"
+  },
+  {
+   "h": "The April 2025 tornadoes around Florence",
+   "p": "Severe storms on the night of Saturday, April 5, 2025, produced several tornadoes in the Shoals area, according to National Weather Service surveys reported by WHNT. In Lauderdale County, which includes Florence, one EF-1 tornado tracked just over 9 miles through the Aqua Vista and Elgin areas with peak winds of 95 mph, snapping and uprooting trees and tearing shingles off homes along Bull Run Road. A second EF-1, near Center Star, reached about 90 mph and ripped part of the roof off a farm shed; the weather service confirmed it with drone video from the county emergency management agency. Just across the Tennessee River, a stronger EF-1 with winds near 105 mph cut a path of about 12.5 miles, mostly through Colbert County around Muscle Shoals and Tuscumbia, and five people were hurt near a trailer park. Even the weaker tornadoes did roof damage, which is why Florence homeowners should inspect shingles and flashing after spring storms, photograph any damage, and file insurance claims promptly.",
+   "src": "https://www.yahoo.com/news/breaking-3-ef-1-tornadoes-000914266.html",
+   "src_name": "WHNT (syndicated on Yahoo News), Multiple EF-1 tornadoes confirmed from Saturday night's storms across Tennessee Valley"
+  }
+ ]
+}

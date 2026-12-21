@@ -1,0 +1,27 @@
+{
+ "key": "Caldwell|ID",
+ "office": "City of Caldwell Building Safety Division",
+ "src": "https://codelibrary.amlegal.com/codes/caldwellid/latest/caldwell_id/0-0-0-19518",
+ "src_name": "Caldwell City Code, Title 12 Building Regulations (American Legal Publishing)",
+ "facts": [
+  "Under section 12-01-15 of the city code, no permit is required for a residential reroof when the new roof covering is not being applied over existing roof covering layers.",
+  "That exemption does not excuse a project from other legal requirements, including a certificate of appropriateness for work in a local historic district.",
+  "The city's amendments to the residential code set a design roof load of no less than a uniform snow load of 25 psf.",
+  "The city's design criteria table lists ice barrier underlayment as not required."
+ ],
+ "faq": "Usually not for a simple tear-off: Caldwell's city code says no permit is needed for a residential reroof when the new covering is not laid over existing layers, but going over an old layer or working in a local historic district brings other requirements.",
+ "notes": [
+  {
+   "h": "Caldwell's design numbers for roofs",
+   "p": "Caldwell's Building Safety Division lists the local design criteria that builders and roofers work from. The city has adopted the 2018 International Residential Code for houses. Roofs are designed for a snow load of 25 pounds per square foot, based on a basic ground snow load of 20 pounds per square foot, and the design wind speed is 115 miles per hour. Footings must reach a frost depth of 24 inches, and the city falls in Seismic Design Category B. In practice, these numbers mean a Caldwell roof has to carry real winter snow weight and also hold its shingles and flashing through strong thunderstorm gusts. When a roof is replaced with a heavier material, such as concrete tile over old asphalt, or when solar panels are added, it is worth asking whether the existing framing was sized for the added load. Contractors working in Caldwell also need an Idaho state contractor registration, which the city points homeowners to through the state licensing board.",
+   "src": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Code-Resources-FAQs",
+   "src_name": "City of Caldwell, Building Safety Division, Code Resources FAQs"
+  },
+  {
+   "h": "The June 2026 storm and disaster declarations",
+   "p": "Heavy downpours are unusual in Caldwell in early summer, which made a late-June 2026 storm stand out. A fast-moving system crossed the Treasure Valley on the night of Friday, June 26, bringing hail, flooding and strong winds. According to IdahoNews.com, the area normally sees about half an inch of rain in all of June, and some spots got nearly double that in a few hours. More than a foot of water covered two lanes of Interstate 84 late that night, and Nampa street crews cleaned up more than 532,000 gallons of floodwater. Caldwell's mayor declared a local disaster emergency after the storm damaged the city, and Canyon County commissioners followed with a county-wide disaster emergency. For homeowners, a storm like this is a good reason to clear gutters and downspouts, check low-slope roof sections and flashing where water can pond or back up, look for hail marks on shingles and vents, and photograph any damage before repairs begin.",
+   "src": "https://idahonews.com/news/local/weekend-storm-drops-nearly-double-junes-usual-rain-in-parts-of-the-treasure-valley",
+   "src_name": "IdahoNews.com (KBOI 2), Weekend storm drops nearly double June's usual rain in parts of the Treasure Valley"
+  }
+ ]
+}

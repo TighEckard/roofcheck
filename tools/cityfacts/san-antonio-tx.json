@@ -1,0 +1,35 @@
+{
+ "key": "San Antonio|TX",
+ "office": "City of San Antonio Development Services Department",
+ "src": "https://www.sa.gov/Directory/Departments/DSD/Constructing/Residential/Permits",
+ "src_name": "City of San Antonio Development Services, Residential Permits",
+ "facts": [
+  "A homeowner re-roofing with no change in roof pitch needs proof of ownership, and the permit is issued over the counter.",
+  "A re-roof that changes the roof pitch requires a full plan review.",
+  "Registered home improvement (non-structural) contractors can pull re-roof permits with no change in pitch, which require a site plan and are issued over the counter.",
+  "Re-roofs that change the pitch must be permitted by a registered residential building (structural) contractor or the homeowner, and require full plan review.",
+  "Registered contractors may obtain permits on the homeowner's behalf.",
+  "Permits are handled at the One Stop at 1901 S. Alamo St., open weekdays from 7:45 a.m. to 4:30 p.m.; fees follow the department's fee schedule."
+ ],
+ "faq": "Yes, San Antonio issues re-roof permits over the counter when the roof pitch is not changing, while a change in pitch requires full plan review.",
+ "notes": [
+  {
+   "h": "The April 12, 2016 hailstorm",
+   "p": "On the late evening of April 12, 2016, storms that formed along the Rio Grande moved east into the San Antonio area and dropped a broad swath of very large hail across Bexar County, just north of downtown. According to the National Weather Service office serving Austin and San Antonio, the largest hailstone measured 4.5 inches across, reported around 9:20 p.m. about 3 miles southeast of Helotes, and many other reports described stones 2 to 3 inches wide. By 9:41 p.m. the storm was near San Antonio International Airport. The weather service estimated damage at about $1.36 billion, an enormous toll for a single evening's storm. Stones that size can crack shingles, split tiles, dent metal and break skylights. For San Antonio homeowners, the storm is a strong argument for considering impact-rated roofing when replacing a roof, and for getting a roof inspected and photographed promptly after any hail event so damage is documented before filing a claim.",
+   "src": "https://www.weather.gov/media/ewx/wxevents/ewx-20160412.pdf",
+   "src_name": "National Weather Service Austin/San Antonio, April 12, 2016 Event Summary"
+  },
+  {
+   "h": "Under 1 Roof cool roof loans",
+   "p": "San Antonio's Neighborhood and Housing Services Department runs Under 1 Roof, a program that replaces worn roofs with energy-efficient cool roof shingles meant to keep homes in the city's hottest neighborhoods cooler. Help comes as a zero-interest, forgivable loan of up to $19,000, tied to a five-year restrictive covenant: part of the balance is forgiven each year the owner stays, but moving, renting or selling early means repaying what is left. Households must earn no more than 80% of area median income, which under the 2026 limits ranges from $56,350 for one person to $106,300 for eight. Homes in designated urban heat island areas have one path to eligibility, though owners elsewhere may still qualify on income. Applicants must own and live in a single-family home and have a homestead exemption, homeowners insurance and current taxes and mortgage payments. The city notes this is not an emergency program; closing can take about three months, and roof work usually takes about a week.",
+   "src": "https://www.sa.gov/Directory/Departments/NHSD/Housing-Support/Repair/Cool-Roofs-for-High-Heat-Areas",
+   "src_name": "City of San Antonio, Under 1 Roof: Cool Roofs for High-Heat Areas"
+  },
+  {
+   "h": "Roofs in historic districts",
+   "p": "Many older San Antonio homes sit in historic districts or carry landmark status, and that adds an extra step before exterior work begins. The city's Office of Historic Preservation says that any exterior modification or repair on a property with a historic zoning overlay, marked H, HS, HE or HL on the zoning map, needs a Certificate of Appropriateness. That rule covers side and rear yards and areas that cannot be seen from the street, so a roof on the back half of a house is not exempt. Minor work can usually be approved by staff, while requests that do not fit the design guidelines go to the Historic and Design Review Commission for a public hearing. The city's design guidelines include a maintenance chapter that covers roofs. There is no review fee for work on an existing single-family home, but starting without a certificate can lead to a stop work order and a $500 after-the-fact application fee. Owners can check their parcel on the city's map before hiring.",
+   "src": "https://www.sa.gov/Directory/Departments/OHP/Project-Review/Before-Getting-Started",
+   "src_name": "City of San Antonio Office of Historic Preservation, Before Getting Started"
+  }
+ ]
+}
