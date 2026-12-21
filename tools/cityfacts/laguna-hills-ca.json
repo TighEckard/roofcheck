@@ -1,0 +1,32 @@
+{
+ "key": "Laguna Hills|CA",
+ "office": "City of Laguna Hills Community Development, Building Division",
+ "src": "https://www.lagunahillsca.gov/DocumentCenter/View/7844/Common-Projects-Exempt-from-Permits",
+ "src_name": "City of Laguna Hills, Common Projects Exempt from Permits",
+ "facts": [
+  "Roof repairs or replacements are exempt from a permit only when they cover less than 10% of the existing roof, do not involve the underlying framing, and happen no more than once in a 12-month period.",
+  "Work that significantly changes the site or the configuration of walls, pipes, roofs or major appliances needs a permit and inspection.",
+  "The Building Division is at 24035 El Toro Road, Laguna Hills, CA 92653; phone (949) 707-2600."
+ ],
+ "faq": "Usually yes: Laguna Hills only exempts roof repairs or replacements under 10% of the existing roof that do not touch the framing and happen no more than once in 12 months; larger roof work needs a permit and inspection.",
+ "notes": [
+  {
+   "h": "The 10 percent rule for roof work",
+   "p": "Laguna Hills publishes a short list of common projects that can skip a building permit, and roofing appears on it with tight limits. A roof repair or replacement is exempt only if three things are all true: the work covers less than 10 percent of the existing roof, it does not involve the framing underneath, and it is not repeated more than once in a 12-month period. Miss any one of those and the job needs a permit and an inspection. The city's general rule is that projects changing the configuration of walls, pipes, roofs or major appliances fall outside the exemption list. In practice this means a full tear-off and replacement, or any repair where rotted rafters or sheathing supports have to be opened up, goes through the Building Division at City Hall on El Toro Road. Splitting a larger job into several small repairs over a year will not avoid the permit, because the once-per-year limit is written into the exemption itself.",
+   "src": "https://www.lagunahillsca.gov/DocumentCenter/View/7844/Common-Projects-Exempt-from-Permits",
+   "src_name": "City of Laguna Hills, Common Projects Exempt from Permits"
+  },
+  {
+   "h": "Updated fire hazard zones in Laguna Hills",
+   "p": "The state recently redrew the fire hazard severity zone maps that cover Laguna Hills, the first update since 2007, and the city has posted what each zone means for property owners. Three levels apply locally: Moderate, High and Very High. In a Very High zone, new buildings must meet the ignition-resistant construction rules in Chapter 7A of the California Building Code, keep a 100-foot defensible space buffer, and sellers must give a natural hazard disclosure. In a High zone, new buildings also need Chapter 7A construction and the disclosure at sale, though the city says defensible space rules do not currently apply there. The Moderate zone carries no added requirements. Under state law the city must post map updates for public review within 30 days and designate the zones by ordinance within 120 days. Because Chapter 7A sets ignition-resistance rules for exterior construction, it is worth checking your zone before picking materials for a new or rebuilt roof.",
+   "src": "https://lagunahillsca.gov/591/Fire-Hazard-Severity-Zone",
+   "src_name": "City of Laguna Hills, Fire Hazard Severity Zone"
+  },
+  {
+   "h": "Help paying for roof repairs",
+   "p": "The city's housing resources page points homeowners to two outside programs that can cover roof work. Safe Homes for O.C. Seniors offers grants of up to $20,000 for health, safety, accessibility and home repairs, and its list of eligible work names roof repairs alongside plumbing, electrical, heating, energy efficiency and code corrections. To qualify, a homeowner must be at least 62, own and live in the home, meet household income limits, and live in Laguna Hills or another participating Orange County community. The program is funded by Orange County Housing and Community Development and run by an outside administrator. The second option is the CalHome program, offered through a grant to Habitat OC. It provides deferred-payment loans for housing rehabilitation as well as first-time homebuyer help, aimed at low- and very low-income households who want to buy or keep a home. The city page does not list a CalHome loan amount, so contact Habitat OC directly for current terms.",
+   "src": "https://lagunahillsca.gov/590/Housing-Information-Resources",
+   "src_name": "City of Laguna Hills, Housing Information & Resources"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "key": "Charleston|WV",
+ "office": "City of Charleston Building Department",
+ "src": "https://www.charlestonwv.gov/node/1323",
+ "src_name": "City of Charleston, How to obtain permits",
+ "facts": [
+  "All construction work in the City of Charleston requires a permit before work begins, and roofs are specifically listed among the work the Building Department permits.",
+  "Construction permit fees follow the city's Schedule of Permit Fees and are waived when the total job cost is $2,500 or less.",
+  "A Contract Certification is needed for jobs over $10,000 where there is no existing contract.",
+  "Homeowners may do their own work if they obtain the permits and pass inspection, but should never pull a permit on someone else's behalf.",
+  "Working without a permit carries a penalty of at least $100 or twice the normal permit fee, whichever is greater, and contractors face at least a three-month license suspension.",
+  "All required inspections, including the final inspection, must be completed.",
+  "Applications go to the Permit Coordinator, City of Charleston Building Department, 915 Quarrier St., Suite 5, Charleston, WV 25301; Permit Office phone 304-348-6833."
+ ],
+ "faq": "Yes: Charleston requires a permit for all construction work, and roofs are specifically listed; permit fees are waived for jobs costing $2,500 or less, but the permit itself is still needed.",
+ "notes": [
+  {
+   "h": "Charleston's permit rule covers every roof job",
+   "p": "Charleston keeps its permit rule simple: any construction work inside city limits needs a permit before it starts, and the Building Department names roofs directly on its list of permitted work, alongside siding and replacement windows. Smaller jobs are not exempt from the permit, but they can be exempt from the fee, since construction permit fees are waived when the total job cost stays at or under $2,500. Larger jobs bring extra paperwork, with a Contract Certification required above $10,000 when there is no existing contract. Homeowners may reroof their own house if they pull the permit themselves and the work passes inspection, though the city warns against pulling a permit for someone else. Skipping the permit is costly: the penalty is at least $100 or double the normal fee, whichever is more, and a contractor's license can be suspended for at least three months. Every required inspection, including the final, must be completed.",
+   "src": "https://www.charlestonwv.gov/node/1323",
+   "src_name": "City of Charleston, How to obtain permits"
+  },
+  {
+   "h": "The June 2012 derecho at Yeager Airport",
+   "p": "The derecho of June 29, 2012 hit Charleston harder than almost anywhere else the local National Weather Service office covers. The automated weather station at Yeager Airport recorded a 78 mph gust at 7:10 pm, which the Weather Service noted was 10 mph stronger than any other measured reading in its forecast and warning area. The strongest part of the storm line crossed the airport after merging with storms ahead of it, damaging a hangar and flipping a small plane on the tarmac. The storm arrived on a day when Charleston had reached 103 degrees, and roughly 670,000 West Virginia customers lost power, many for more than a week. Gusts like these can lift shingles, tear off ridge caps and drop limbs onto roofs. After any severe line of storms, it is worth checking the roof edges, ridge and flashing from the ground before small damage turns into a leak.",
+   "src": "https://www.weather.gov/rlx/SVR062912",
+   "src_name": "National Weather Service Charleston, June 29, 2012 Derecho"
+  }
+ ]
+}

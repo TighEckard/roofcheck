@@ -1,0 +1,34 @@
+{
+ "key": "Olive Branch|MS",
+ "office": "City of Olive Branch Building and Permit Office",
+ "src": "https://obms.us/266/Permits",
+ "src_name": "City of Olive Branch, Permits",
+ "facts": [
+  "The Building and Permit Office is on the ground level of City Hall, 9200 Pigeon Roost, Olive Branch, MS 38654; phone 662-892-9200, Monday through Friday, 8 a.m. to 5 p.m.",
+  "The city's permit FAQ lists re-roofing among the commercial and industrial activities that need a permit; residential roofing is not named in that list, so confirm with the Building Department before starting.",
+  "Olive Branch has adopted the 2018 International Residential Code and the 2018 International Building Code.",
+  "Inspections are scheduled by calling the Building Department at 662-892-9333 before 4 p.m. for the next business day.",
+  "A homeowner acting as their own general contractor must file a notarized Property Owner Certificate with a permit application for new construction, additions or renovations.",
+  "Fees come from the Building Department's fee chart; online payments add $1.95 for e-checks or 3.75% (minimum $2.50) for credit cards."
+ ],
+ "notes": [
+  {
+   "h": "What the city says about roofing permits",
+   "p": "Olive Branch's permit FAQ is specific about commercial work: re-roofing appears on the list of commercial and industrial activities that require a permit from Planning and Building. Residential roofing does not appear on that list, which leaves homeowners with a gap the city's pages do not fill, so a quick call to the Building Department before a tear-off is the safe move. The city builds to the 2018 International Residential Code for houses and the 2018 International Building Code for other buildings. If a permit is needed, inspections are booked by calling 662-892-9333 before 4 p.m. for a next-business-day visit. Homeowners who plan to run a renovation themselves instead of hiring a licensed general contractor must submit a notarized Property Owner Certificate with the application. The Building and Permit Office sits on the ground floor of City Hall on Pigeon Roost and keeps weekday hours from 8 a.m. to 5 p.m.",
+   "src": "https://obms.us/m/faq?cat=22",
+   "src_name": "City of Olive Branch, Planning and Building FAQ"
+  },
+  {
+   "h": "Roof work in the Old Towne District",
+   "p": "Olive Branch's original village center is managed as the Old Towne District, and exterior work there gets an extra layer of review. The city's Old Towne Design Review Committee looks at construction, reconstruction, alteration, rehabilitation, repair, moving or demolition of structures in the district, along with new or changed fences, signs, landscaping and parking areas. Roofing is not called out by name on the committee's page, but because repair and alteration of buildings are both in its scope, owners of Old Towne properties should check with the Planning Department before replacing a roof or changing its material or color. The committee meets at 10:30 a.m. on the fourth Friday of the month at City Hall, 9200 Pigeon Roost Road, unless the date conflicts, and the city calls to confirm when an agenda is planned. Building that meeting date into a reroof schedule can prevent delays once materials are ordered.",
+   "src": "https://obms.us/232/Old-Towne-Design-Review-Committee",
+   "src_name": "City of Olive Branch, Old Towne Design Review Committee"
+  },
+  {
+   "h": "A dawn EF-0 along Hacks Cross Road",
+   "p": "Even weak tornadoes find Olive Branch. Local news coverage of one early-morning event reported that radar picked up debris along Hacks Cross Road around 6:05 a.m., about 15 minutes after a Tornado Warning took effect. The National Weather Service survey that followed confirmed an EF-0 tornado with peak winds near 70 mph and a path of about 1.4 miles, touching down near Polk Lane and Silo Drive, just south of Goodman Road. Damage was minor: homes and trees took hits, branches snapped and an aluminum carport was torn apart, and no injuries were reported. Winds around 70 mph are strong enough to unseal and lift older asphalt shingles, peel loose ridge caps and bend gutters, so a short check of the roof edges and ridge after a warned storm is worth doing even when the house looks fine from the street. Torn carports and sheds can also send debris into nearby roofs.",
+   "src": "https://localmemphis.com/article/weather/desoto-county-olive-branch-tornado-mississippi/522-338ec827-6dc1-4742-9602-41294f88ae6b",
+   "src_name": "Local 24 Memphis, EF-0 tornado confirmed near Olive Branch"
+  }
+ ]
+}

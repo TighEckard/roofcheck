@@ -1,0 +1,35 @@
+{
+ "key": "Massillon|OH",
+ "office": "Massillon Building Department",
+ "src": "https://massillonohio.gov/wp-content/uploads/Permits-101-FAQ-Building-Permit-Application.pdf",
+ "src_name": "City of Massillon, Permits 101 FAQ and Building Permit Application",
+ "facts": [
+  "A building permit is required for re-roofing a house or a garage.",
+  "When a permit is issued, the city checks that the contractor holds a valid contractor's license with the City of Massillon.",
+  "Permit fees are $5.00 per $1,000 of job cost plus a $50.00 base fee, dropping to $1.00 per $1,000 for job cost above $100,000.",
+  "A state assessment of 1% for residential and 3% for commercial work is added to the permit fee.",
+  "The base fee covers the final inspection; other inspections are $30 each, and the applicant is responsible for arranging all inspections.",
+  "The Massillon Building Department can be reached at (330) 830-1724, Monday through Friday, 8:30 a.m. to 4:30 p.m."
+ ],
+ "faq": "Yes: Massillon's permit FAQ lists re-roofing of a house or garage among the jobs that require a building permit, and the contractor must hold a valid City of Massillon contractor's license.",
+ "notes": [
+  {
+   "h": "Massillon requires a permit to reroof",
+   "p": "Massillon's Permits 101 handout leaves no doubt: re-roofing a house or a garage is on the list of work that requires a building permit, and the handout lists no exemption for it. The only roof-related carve-out concerns patios, where an open patio or porch needs no permit but adding a covered roof does. Before a permit is issued, city officials confirm that the contractor holds a valid contractor's license with the City of Massillon, so hiring someone without that local license can stall the job. Fees are figured on the cost of the work: a $50 base fee plus $5 for every $1,000 of job cost, with a lower rate above $100,000, and a state assessment of 1 percent is added for residential projects. The base fee includes the final inspection, and any additional inspection costs $30. The applicant is responsible for scheduling inspections. The Building Department answers at (330) 830-1724 on weekdays from 8:30 to 4:30.",
+   "src": "https://massillonohio.gov/wp-content/uploads/Permits-101-FAQ-Building-Permit-Application.pdf",
+   "src_name": "City of Massillon, Permits 101 FAQ and Building Permit Application"
+  },
+  {
+   "h": "City repair help that can cover a roof",
+   "p": "Massillon runs owner-occupied housing programs through its Housing Department in the Municipal Government Annex at 151 Lincoln Way East. Under the program guidelines revised in January 2020, homeowners must live in a single-family house inside city limits, have owned and occupied it for at least a year, earn below 80 percent of the area median income for Stark County, and be current on taxes and other government debts. The Emergency program is a grant with no lien, aimed at problems that arose within the last 90 days and threaten health or safety, and it caps roof assistance at $9,500. A Minor Repair grant can reach $15,000, also without a lien. Larger Housing Rehabilitation jobs use a deferred loan of up to $25,000, or $30,000 with lead abatement, secured by a 10-year lien that comes due on sale, transfer or refinance. Inspectors write the work scope and pre-approved contractors bid, and applications can be paused when the waiting list is long.",
+   "src": "https://massillonohio.gov/wp-content/uploads/Housing-Program-Guidelines-Revised-January-2020.pdf",
+   "src_name": "City of Massillon, Housing Program Guidelines (revised January 2020)"
+  },
+  {
+   "h": "The 2002 tornado that unroofed homes downtown",
+   "p": "The National Weather Service office in Cleveland documented an F1 tornado that cut through Massillon in 2002. Its path ran about 3 miles and only 25 yards wide, starting in downtown near Tremont Avenue SW and Lincoln Way West by State Route 21, then crossing into Perry Township north of Valerie Street NW, over Jackson Street toward Perry Street and Harris Avenue. Narrow as it was, the storm did about $850,000 in property damage. Four homes between Nottingham and List Streets lost their entire roofs, and on List Street alone 23 properties reported roof or siding damage or fallen trees. Several downtown businesses had window and roof damage, and a semi truck and several large signs were blown over. No one was killed or hurt. Whole roofs lifting off at F1 strength usually points to weak connections between rafters and walls, which is worth having checked during any full roof replacement on an older house.",
+   "src": "https://www.weather.gov/cle/event_20021002_tornado_outbreak_massillon",
+   "src_name": "National Weather Service Cleveland, Massillon tornado summary"
+  }
+ ]
+}
