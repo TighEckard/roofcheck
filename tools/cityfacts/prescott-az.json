@@ -1,0 +1,33 @@
+{
+ "key": "Prescott|AZ",
+ "office": "City of Prescott Building Division",
+ "src": "https://prescott-az.gov/wp-content/uploads/2026/01/BLD-FORMS_2026-WHAT-NEEDS-A-PERMIT-20260101.pdf",
+ "src_name": "City of Prescott, What Needs a Permit (2026)",
+ "facts": [
+  "A complete roof tear-off with sheathing replacement needs a building permit for both residential and commercial buildings.",
+  "Adding a second layer of shingles on a home does not need a residential permit unless the home is in a historic district; on commercial buildings it does need a permit.",
+  "Neither type of roof job needs a right-of-way permit.",
+  "The Building Division is part of the Community Development Department at 201 N Montezuma Street, Prescott, AZ 86301; phone 928-777-1371."
+ ],
+ "faq": "Yes for a full tear-off: Prescott requires a building permit for a complete roof tear-off and sheathing replacement, while a second shingle layer on a home needs one only in a historic district.",
+ "notes": [
+  {
+   "h": "Historic districts and Territorial-era roofs",
+   "p": "Prescott's history goes back to May 30, 1864, when it became the territorial capital, and its housing shows it. The city's Historic Preservation Master Plan counts 11 local preservation districts and 8 National Register districts, with more than 500 structures and objects found eligible for listing. House styles run from simple frame cottages of the 1860s and 1870s through Queen Anne, Shingle Style and Victorian homes of the late 1800s to Craftsman bungalows, Tudor Revival and Spanish Colonial homes built before 1940. Many of those styles have steep, complex roofs with cross gables, while Spanish Colonial houses often have flat roofs and red clay tile. In local districts, the Preservation Commission reviews exterior work that needs a building permit, though minor maintenance and repair usually are not reviewed. Because even a shingle overlay needs a permit in a historic district, call the city before any roof work on an older home in one of these areas.",
+   "src": "https://prescott-az.gov/wp-content/uploads/2024/01/BLD-HPMPIntro-20230720.pdf",
+   "src_name": "City of Prescott, Historic Preservation Master Plan: Introduction"
+  },
+  {
+   "h": "Design numbers under the 2024 codes",
+   "p": "Prescott builds to the 2024 International Residential and Building Codes with city amendments, and the Building Division publishes the design criteria that go with them. For houses, the design wind speed is 105 mph (3-second gust) with Exposure C, which means open terrain with few obstructions. Snow load is not a single citywide number: the city says ground snow load varies by site and must come from a report generated with the ASCE Hazard Tool. In practice, two homes in different parts of town may be designed for different snow loads, so the number for one address does not carry over to the next. Other figures on the sheet include a residential seismic design category of C, a frost depth of 18 inches and a winter design temperature of 20 degrees. If a re-roof includes new sheathing or framing changes, expect the snow load for your exact address to be part of the review.",
+   "src": "https://prescott-az.gov/wp-content/uploads/2026/01/BLD-FORMS_2026_2024-CODE-DESIGN-CRITERIA-20260101.pdf",
+   "src_name": "City of Prescott, 2024 Codes Design Criteria"
+  },
+  {
+   "h": "Wildland-urban interface roofing rules",
+   "p": "Wildfire is part of the building code in Prescott: the city has adopted the 2024 International Wildland-Urban Interface Code. Its Building Division checklist for that code spells out what a roof needs on covered buildings. The covering must carry a Class A fire rating under ASTM E108 or UL 790. Valley flashing has to be corrosion-resistant metal at least 0.019 inch thick, which is No. 26 galvanized sheet gauge. Eaves and soffits must be protected with ignition-resistant materials, gutters must be noncombustible and kept free of debris, and attic vents must be listed vents tested to ASTM E2886. The checklist also says attic vents may not be placed in soffits, in eave overhangs or between rafters at the eaves. It includes a section on replacing the covering of roofs that existed before the code was adopted. Before you choose materials, ask the city whether your lot falls under these rules and check the Fire Department requirements the checklist points to.",
+   "src": "https://prescott-az.gov/wp-content/uploads/2026/08/BLD-Wildland_Urban_Interface_Zone_2-20260824.pdf",
+   "src_name": "City of Prescott, Wildland Urban Interface plan review and inspection checklist"
+  }
+ ]
+}

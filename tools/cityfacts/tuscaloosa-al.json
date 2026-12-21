@@ -1,0 +1,34 @@
+{
+ "key": "Tuscaloosa|AL",
+ "office": "City of Tuscaloosa Building and Inspections",
+ "src": "https://www.tuscaloosa.com/doineedapermit",
+ "src_name": "City of Tuscaloosa, Do I Need a Permit?",
+ "facts": [
+  "Roofing appears on the city's list of building permit work types, but the page does not spell out when a roof job needs one.",
+  "The city says routine maintenance and ordinary repairs generally do not require a permit, while removing or altering walls, beams or structural supports does.",
+  "A city general contractor's license number is required on all permit applications unless the contractor qualifies for an exception.",
+  "Residential projects valued at $10,000 or more require a State Homebuilders License.",
+  "City Hall is at 2230 7th Street, Tuscaloosa, AL 35401; dial 311 inside city limits or 205-248-5311."
+ ],
+ "faq": "Often yes: roofing is on Tuscaloosa's permit list and small repairs may be exempt, so call 311 (205-248-5311) to confirm, and note that residential jobs of $10,000 or more need a contractor with a State Homebuilders License.",
+ "notes": [
+  {
+   "h": "The April 27, 2011 tornado",
+   "p": "No storm shaped Tuscaloosa's housing more than the EF-4 tornado of April 27, 2011. According to the National Weather Service office in Birmingham, it touched down about 4:43 p.m. southwest of the city and stayed on the ground for 80.68 miles before lifting near Birmingham around 6:14 p.m., with peak winds estimated at 190 mph and a widest point of 2,600 yards. It killed 65 people and injured about 1,500. In Tuscaloosa, many cinder block homes in Cedar Crest were leveled, Alberta City lost its elementary school and shopping center, apartment buildings near the north end of 34th Avenue East were destroyed, and businesses around 15th Street East and McFarland Boulevard were flattened. Any roof put on during the cleanup that followed is now more than 15 years old, so homes repaired or rebuilt after 2011 are reaching the age when a close inspection makes sense.",
+   "src": "https://www.weather.gov/bmx/event_04272011tuscbirm",
+   "src_name": "National Weather Service Birmingham, Tuscaloosa-Birmingham EF-4 Tornado, April 27, 2011"
+  },
+  {
+   "h": "Historic district homes need commission approval first",
+   "p": "Tuscaloosa has a Historic Preservation Commission, and owners in its districts face an extra step before roofing work. The city's Certificate of Appropriateness page says the application must be filed before you apply for any building permit, and that major work is considered at a public hearing, with deadlines set by the commission's calendar. The commission does not review interior work with no exterior effect or repainting of surfaces that were already painted, but a roof is part of the exterior, so ask planning staff at City Hall on 7th Street whether your project counts as major work. One useful safeguard: if the commission does not act within 60 days after a complete application is filed, the city treats that as approval. Owners of older homes in these districts should start the paperwork well before the roofer's start date, since a permit cannot be pulled until the certificate step is done.",
+   "src": "https://www.tuscaloosa.com/hpc/coa",
+   "src_name": "City of Tuscaloosa Historic Preservation Commission, Certificate of Appropriateness"
+  },
+  {
+   "h": "Let's Paint Let's Renovate repair help",
+   "p": "The city's Office of Community and Neighborhood Services runs Let's Paint Let's Renovate, a repair program started in 2022 and paid for with federal Community Development Block Grant money. It helps lower-income owners fix up the home they live in, and each project has to address at least one major system: mechanical, electrical, plumbing, structural or accessibility. The announcement does not list roofs by name, so ask staff whether roof repairs fit under the structural category. To qualify, the home must be inside city limits and owner-occupied, the mortgage and property taxes must be current, the house must carry homeowners insurance, and household income must be below 80% of the area median. Applicants also have to complete a HUD-certified housing counseling program, and homes built before 1978 need lead paint paperwork. The most recent application window ran July 20 to 24, 2026; questions go to the office at 205-248-5080.",
+   "src": "https://www.tuscaloosa.com/posts/2026/07/13/office-of-community-and-neighborhood-services-to-accept-applications-for-lets-paint-lets-renovate-program",
+   "src_name": "City of Tuscaloosa, Let's Paint Let's Renovate application announcement"
+  }
+ ]
+}

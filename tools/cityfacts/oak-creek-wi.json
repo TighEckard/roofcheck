@@ -1,0 +1,25 @@
+{
+ "key": "Oak Creek|WI",
+ "office": "City of Oak Creek (Licenses & Permits)",
+ "src": "https://www.oakcreekwi.gov/government/licenses-permits",
+ "src_name": "City of Oak Creek, Licenses & Permits",
+ "facts": [
+  "The city lists \"Re-roofing - Residential\" and \"Re-roofing - Non-Residential\" as separate permit types, alongside \"Remodel - Residential.\"",
+  "The city notes that it updated its permits and fees as of January 1, 2025."
+ ],
+ "faq": "Plan on it: the City of Oak Creek lists residential re-roofing as its own permit type, so check with the city's permit office before work starts.",
+ "notes": [
+  {
+   "h": "From orchards to a suburban city",
+   "p": "Most of Oak Creek's houses are younger than the city's farm roots might suggest. The Encyclopedia of Milwaukee explains that farming was the main way of life here into the 1950s, with four large apple orchards operating in the town. When Wisconsin Electric began its power plant in 1953, Milwaukee tried to annex the area, and residents pushed back. Too sparsely settled to become a village, Oak Creek incorporated as a city on December 16, 1955, under a special state law that became known as the Oak Creek Law. Growth followed. The population went from 4,807 in 1950 to 9,372 in 1960 and 13,928 in 1970, and most of the old orchards became housing. Housing units roughly doubled between 1980 and 2000, from 5,706 to 11,897. That means a large share of Oak Creek homes date from the 1980s and 1990s, and many roofs on those houses are on their first or second replacement cycle by now.",
+   "src": "https://emke.uwm.edu/entry/city-of-oak-creek/",
+   "src_name": "Encyclopedia of Milwaukee (UW-Milwaukee), City of Oak Creek"
+  },
+  {
+   "h": "Hail on May 7, 2024",
+   "p": "Oak Creek's spring storms can bring hail big enough to damage shingles. On May 7, 2024, a round of severe thunderstorms moved across southern Wisconsin and northern Illinois, and the National Weather Service office in Milwaukee/Sullivan logged several hail reports from Oak Creek. The largest was a measured 1.50-inch stone at 3:31 p.m., about the size of a ping pong ball. The same storms dropped 1.90 inches of rain on Oak Creek by early the next morning, while tornadoes touched down farther west in Walworth County and in Boone County, Illinois. Hail around an inch and a half can bruise or crack asphalt shingles, knock off the protective granules and dent gutters, vents and flashing, even when nothing looks wrong from the ground. After a hail storm like this, have the roof looked at up close and take dated photos, since insurers usually want damage tied to a specific storm date.",
+   "src": "https://www.weather.gov/mkx/7May2024_tornado",
+   "src_name": "National Weather Service Milwaukee/Sullivan, May 7, 2024 Severe Weather"
+  }
+ ]
+}

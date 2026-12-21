@@ -1,0 +1,32 @@
+{
+ "key": "Simi Valley|CA",
+ "office": "City of Simi Valley Building and Safety Division",
+ "src": "https://simivalley.org/departments/environmental-services/building-safety-division/building-construction-overview",
+ "src_name": "City of Simi Valley, Building Construction Overview",
+ "facts": [
+  "The city says construction permits must be obtained before building a new structure or remodeling or adding to an existing one in Simi Valley.",
+  "The overview page does not address roofing or re-roofing by name, so check with the Building and Safety Division before a roof job.",
+  "The Building and Safety Division can be reached at (805) 583-6723."
+ ],
+ "faq": "Check first: Simi Valley requires permits before remodeling or adding to an existing building, but its overview page does not name re-roofing, so call Building and Safety at (805) 583-6723 to confirm what your roof job needs.",
+ "notes": [
+  {
+   "h": "The Easy Fire of October 2019",
+   "p": "Wildfire is a real roofing concern in Simi Valley, and the Easy Fire showed how fast it can arrive. CAL FIRE's incident page says the fire started at 7:45 a.m. on October 30, 2019, near West Easy Street and West Los Angeles Avenue on the west side of the city. It burned 2,375 acres before it was fully contained on the evening of November 2, three days later, with the Ventura County Fire Department leading the response. CAL FIRE counts one structure destroyed and one damaged, a low toll for a fire that ran so close to neighborhoods. Homes that back onto the brushy hills around the valley face embers in every fire season, and the roof is one of the main places those embers land. If you are replacing a roof near open slopes, ask about fire-rated roof coverings and ember-resistant vents, and keep gutters and roof valleys clear of dry leaves.",
+   "src": "https://www.fire.ca.gov/incidents/2019/10/30/easy-fire",
+   "src_name": "CAL FIRE, Easy Fire incident page"
+  },
+  {
+   "h": "City home rehabilitation loans that cover roofing",
+   "p": "Simi Valley's housing staff runs a Home Rehabilitation Program that offers low-interest, deferred-payment loans to lower-income owners of single-family detached homes inside city limits. Roofing is named on the list of eligible repairs, along with structural work, siding, windows, gutters, plumbing, electrical and heating and cooling, and parts likely to fail within five years can qualify too. The minimum loan is $15,000, and total financing cannot go above 80% of the home's value after the work is done. Household income has to be at or below 80% of the Ventura County area median, adjusted for family size, and the owner must live in the home for the full loan term. Owners who already have a city loan, or received one in the past 15 years, are not eligible. When this page was checked the city was not taking new applications but kept an interest list; housing staff can be reached at (805) 583-6779.",
+   "src": "https://www.simivalley.org/departments/neighborhood-services-division/housing-section-planning-division/home-rehabilitation-program",
+   "src_name": "City of Simi Valley, Home Rehabilitation Program"
+  },
+  {
+   "h": "A city of homeowners at the edge of the hills",
+   "p": "Simi Valley is mostly a town of owner-occupied houses. The city's At a Glance page puts the population at about 126,380, making it the third largest of Ventura County's ten cities, spread across roughly 42 square miles next to the San Fernando Valley and 37 miles northwest of downtown Los Angeles. Census figures quoted by the city show 72% of homes are owner-occupied, with a median household income of $99,152 in 2019 dollars. The city itself is fairly young, incorporating in 1969, though the valley's history goes back to Chumash villages and a 1795 Spanish land grant of about 113,000 acres. Because so many residents own the homes they live in, roof decisions here usually fall to the household rather than a landlord. That makes it worth keeping records of each roof's age, material and permit history, which help with insurance questions and with any future sale.",
+   "src": "https://www.simivalley.org/our-city/at-a-glance",
+   "src_name": "City of Simi Valley, At a Glance"
+  }
+ ]
+}
