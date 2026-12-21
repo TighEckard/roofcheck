@@ -1,0 +1,17 @@
+{
+ "key": "Parkland|FL",
+ "notes": [
+  {
+   "h": "Hurricane Irma's winds in north Broward",
+   "p": "Hurricane Irma made landfall in the Florida Keys as a Category 4 storm on the morning of September 10, 2017, then came ashore again at Marco Island that afternoon. Even though the center stayed on Florida's west coast, its broad wind field reached across Broward County. The National Weather Service office in Miami recorded an 82 mph gust at a WeatherBug station in Parkland and 89 mph next door in Coral Springs. The office says most Broward gusts fell between 80 and 100 mph, with a few spots reaching 100 to 110 mph, such as 111 mph in Deerfield Beach. Across Southeast Florida, structural damage was mostly minor and concentrated on roof coverings and screened patios, while trees and fences took the worst of it. For Parkland homeowners, Irma showed that a storm does not need to make landfall nearby to loosen tiles, lift shingles and damage screen enclosures, so a post-storm roof check is worthwhile even after a near miss.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "High-Velocity Hurricane Zone roofing paperwork",
+   "p": "Broward County, which includes Parkland, falls within Florida's High-Velocity Hurricane Zone, where reroofing follows stricter rules than most of the state. The county's Building Code Division publishes an HVHZ roofing packet that shows what the work involves. The uniform roofing permit application asks whether the roof is low slope or steep slope, whether the job is a reroof or a recover, and, for steep-slope roofs, the product's Notice of Acceptance number, the minimum design wind pressures for each roof zone, the underlayment, the fastener type and spacing, the mean roof height and the drip edge. A separate owner notification form requires the roofing contractor to hand the permit to the owner and explain items such as renailing the wood deck, ponding water, overflow scuppers and attic ventilation, which may not be reduced. The packet also covers roof-to-wall connection retrofits under the existing building code; when one is needed, a separate structural sub-permit is required and the work must be confirmed before the final building inspection.",
+   "src": "https://www.broward.org/Building/Elevators/Documents/2020%20Roof%20Package.pdf",
+   "src_name": "Broward County Building Code Division, HVHZ Roofing Package (FBC 2020)"
+  }
+ ]
+}

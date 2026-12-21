@@ -1,0 +1,38 @@
+{
+ "key": "Oro Valley|AZ",
+ "office": "Town of Oro Valley Community and Economic Development, Permitting Division",
+ "src": "https://www.orovalleyaz.gov/Government/Departments/Community-and-Economic-Development/Do-I-Need-a-Permit",
+ "src_name": "Town of Oro Valley, Do I Need a Permit?",
+ "facts": [
+  "A permit is not required to replace a roof covering (shingles, tile, etc.) when no roof sheathing is replaced.",
+  "A permit is required for roof repairs that replace 2 or more sheathing sheets.",
+  "Homeowners can call a Plans Examiner at 520-229-4800 to review a specific scope of work."
+ ],
+ "faq": "Not always: Oro Valley does not require a permit to replace shingles, tile or other roof covering without replacing sheathing, but a permit is needed once 2 or more sheathing sheets are replaced.",
+ "notes": [
+  {
+   "h": "The 2020 Bighorn Fire above town",
+   "p": "On the night of June 5, 2020, lightning sparked a fire in the Santa Catalina Mountains that would become the Bighorn Fire. Over the next several weeks it burned 119,987 acres before it was declared out on July 23, 2020, and damage was put at about $37 million. As the fire moved along the front range, evacuation orders reached the Catalina Foothills and then the Oro Valley portion of the foothills, and the fire was described as threatening hundreds of homes. For Oro Valley homeowners whose lots back up to the mountains or open desert, the Bighorn Fire is a clear reason to think about wind-blown embers when choosing roofing. Tile, metal and other fire-rated coverings resist embers better than worn materials, and clearing leaves and debris from gutters, roof valleys and the areas around vents reduces spots where embers can catch. Keeping brush trimmed back from the house matters as much as the roof itself.",
+   "src": "https://en.wikipedia.org/wiki/Bighorn_Fire",
+   "src_name": "Wikipedia, Bighorn Fire"
+  },
+  {
+   "h": "Monsoon wind damage in August 2023",
+   "p": "Oro Valley's summer monsoon can turn an ordinary evening into a damaging one. After a storm swept through town on a Wednesday evening in mid-August 2023, KGUN 9 reported that restoration crews were working on several homes where trees had fallen; one restoration worker counted two or three trees resting on houses. At another home, the wind shattered a large living room window and pushed heavy backyard items, including a grill, across the yard, leaving the owners to deal with broken glass and water that got inside. Another resident spent the next morning clearing several downed trees. Storms like this are why it pays to look over the roof after each monsoon event, even when nothing seems wrong from the ground. Check for tiles that have cracked or slipped, lifted shingles, damaged flashing around vents and skylights, and limbs that have scraped the surface, and trim trees that hang over the house before the next season begins.",
+   "src": "https://www.kgun9.com/news/local-news/monsoon-storm-leaves-damage-in-oro-valley",
+   "src_name": "KGUN 9, Monsoon storm leaves damage in Oro Valley"
+  },
+  {
+   "h": "Fast solar permits through SolarAPP+",
+   "p": "Oro Valley homeowners adding rooftop solar can get their permit through SolarAPP+, a third-party program that automatically checks a residential photovoltaic design against code. The contractor applies for a residential building permit in the town's customer portal, picks either the SolarAPP+ option without storage or the one with battery storage, enters the system details, uploads the SolarAPP+ approved plans and pays the town's fees. When those steps are complete, the town issues the permit within 24 hours, not counting weekends and holidays, compared with a typical review time of 10 business days. The town's own building inspectors still visit the site, and inspections are requested through the same customer portal. Because the paperwork moves so quickly, the slowest part of a solar project is often the condition of the roof underneath. If tile underlayment or shingles are near the end of their life, replacing them before the panels go on avoids paying later to remove and reinstall the array.",
+   "src": "https://www.orovalleyaz.gov/Government/Departments/Community-and-Economic-Development/Services/SolarAPP-Residential-Solar-Permits",
+   "src_name": "Town of Oro Valley, SolarAPP+ Residential Solar Permits"
+  },
+  {
+   "h": "Oro Valley's move to the 2024 building codes",
+   "p": "Oro Valley switched to newer construction codes at the start of 2026. Under the town's update, the 2024 editions of the building codes and the 2023 National Electrical Code took effect on January 1, 2026, while the town kept the 2018 International Energy Conservation Code. Applications submitted on or after that date are reviewed under the 2024 codes. Complete, active applications filed before January 1, 2026 may still be reviewed under the 2018 codes, and permits issued under the old codes can generally get one 180-day extension, or one 90-day extension if the permit has not been issued yet. Expired or abandoned 2018 permits generally have to be brought up to the 2024 codes, though the building official may make limited exceptions. For homeowners, this matters if a roofing or solar project was planned in 2025 and then delayed: it is worth confirming which code edition applies before ordering materials, since the answer depends on when the application was filed.",
+   "src": "https://www.orovalleyaz.gov/Government/Departments/Community-and-Economic-Development/Building-Codes-and-Amendments/Building-Code-Update-Frequently-Asked-Questions-FAQ",
+   "src_name": "Town of Oro Valley, Building Code Update Frequently Asked Questions"
+  }
+ ]
+}

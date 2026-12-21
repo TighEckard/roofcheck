@@ -1,0 +1,27 @@
+{
+ "key": "Altadena|CA",
+ "office": "Los Angeles County Public Works, Building and Safety (Altadena office)",
+ "src": "https://pw.lacounty.gov/building-and-safety/homeowner",
+ "src_name": "LA County Public Works, Building and Safety: I Am a Homeowner",
+ "facts": [
+  "Owners of a one- or two-family home can pull permits for their principal residence as an owner-builder, but then take on the general contractor's duties, including supervising subcontractors and providing workers' compensation insurance.",
+  "The county says most construction projects require qualified, licensed contractors; the minor-work licensing exemption applies only to jobs under $500 in total contract price that are not part of a larger project.",
+  "Inspections are requested by the permit holder through EPIC-LA or the local district office, at least 24 hours in advance, and are done only during regular working hours.",
+  "If a permit is required, the applicant completes an application and pays fees; a permit fee refund of 80 percent is possible only if no work has started."
+ ],
+ "faq": "Usually yes: Altadena roof replacements are permitted by LA County Public Works Building and Safety, and the permit holder must request inspections through EPIC-LA at least 24 hours ahead.",
+ "notes": [
+  {
+   "h": "The Eaton Fire of January 2025",
+   "p": "The Eaton Fire started at 6:17 p.m. on January 7, 2025, and within about two hours it had doubled in size. High winds soon grounded every firefighting aircraft in the county. By the time it was put out 25 days later, the fire had burned roughly 22 square miles, and Cal Fire counted 9,413 homes, businesses and other buildings destroyed in Altadena, with 19 people killed. A year later, only 10 homes had been rebuilt across the county, most of them in Altadena, which shows how slow recovery from a loss this size can be. For homeowners whose houses survived, the fire is a hard lesson that embers, not just flames, decide which houses burn. Roofs, gutters, vents and eaves are where wind-driven embers land and collect, so the condition of those parts of the house matters as much as anything else when the next wind-driven fire comes.",
+   "src": "https://www.pbs.org/newshour/nation/a-year-after-the-la-wildfire-disaster-key-numbers-show-how-it-unfolded-and-the-toll-left-behind",
+   "src_name": "PBS NewsHour, A year after the LA wildfire disaster, key numbers show how it unfolded"
+  },
+  {
+   "h": "Ember-resistant roofs for Altadena rebuilds",
+   "p": "LA County's wildfire recovery guidance urges Altadena owners who are rebuilding or reroofing to choose Class A roof coverings, the rating that holds up best against fire. Examples it lists include fiberglass asphalt composition shingles, standing seam metal, clay, concrete, and flat or barrel tile. The county also recommends a simple roof shape, since extra valleys, dormers and corners give embers more places to pile up. Eaves and fascias should be enclosed, and soffit and roof vents should be covered with metal mesh with openings of 1/8 inch or smaller, or replaced with baffled vents, so embers cannot get into the attic. Gutters should be screened with noncombustible guards and kept clear of leaves and needles, along with roof corners and solar panel mounts. The guidance points to Chapter 7 of the county building code for exterior fire-exposure rules and notes that embers can travel more than a mile on the wind, so even houses outside mapped high-hazard zones may want to go beyond the code minimum. A limited cool-roof waiver exists for like-for-like rebuilds in the Eaton burn area.",
+   "src": "https://recovery.lacounty.gov/resilient-rebuilding/resilient-rebuilding-buildings",
+   "src_name": "LA County Recovery, Resilient Rebuilding: Buildings"
+  }
+ ]
+}

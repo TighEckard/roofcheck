@@ -1,0 +1,34 @@
+{
+ "key": "Lawrence|KS",
+ "office": "City of Lawrence Planning & Development Services",
+ "src": "https://assets.lawrenceks.org/pds/devservices/bsd/pds_bsd_roof_guidelines_2023.pdf",
+ "src_name": "City of Lawrence, Planning & Development Services Roof Guidelines (2023)",
+ "facts": [
+  "Under the 2018 IRC as amended by the city, no permit is required for re-roofing, recovering, replacing an existing roof covering, or re-decking.",
+  "A permit is required for new materials that will change the loads on the roof, for roof framing and framing repair, and on request for insurance purposes.",
+  "A recover (new covering over an existing one) is allowed over only one layer of existing material; a full replacement requires removing the existing layers down to the roof deck.",
+  "Ice barrier underlayment is not required, as amended in the city code.",
+  "All roofing construction requires a licensed contractor; a Class D Roofing Contractor License covers roofing, roof repair, sheathing and skylights."
+ ],
+ "faq": "Usually not: Lawrence's roof guidelines say re-roofing, recovering or replacing an existing roof covering and re-decking need no permit, but work that changes roof loads or framing does, and the roofer must hold a city contractor license.",
+ "notes": [
+  {
+   "h": "The May 2019 tornado through southeast Lawrence",
+   "p": "On the evening of May 28, 2019, a large tornado touched down at about 6:05 p.m. in southwestern Douglas County, south of Clinton Lake. According to the National Weather Service office in Kansas City/Pleasant Hill, it tracked across the southeastern part of Lawrence, crossed into Leavenworth County, plowed through Linwood and continued toward the area west of Bonner Springs before weakening near the western Kansas City metro. The survey rated it EF-4, with peak winds estimated at 170 mph, a path 31.82 miles long and a maximum width of one mile. Eighteen people were injured and no one was killed. Surveyors found EF-3 damage in northeastern Douglas County, with the most intense EF-4 damage to a home near Linwood. The storm is a reminder for Lawrence homeowners that severe spring weather here can be violent, and that keeping photos and records of the roof's condition makes insurance claims easier after a storm.",
+   "src": "https://www.weather.gov/eax/28May2019_Tornadoes",
+   "src_name": "National Weather Service Kansas City/Pleasant Hill, May 28, 2019 Tornadoes"
+  },
+  {
+   "h": "Forgivable repair loans from the city",
+   "p": "The City of Lawrence uses federal Community Development Block Grant money for a Homeowner Housing Rehabilitation Program, and roofing is one of the repairs it can pay for. Emergency repair loans of up to $24,000 target immediate health and safety hazards and can be fully forgiven over five years. Comprehensive repair loans of up to $60,000 cover broader rehab, including weatherization and energy work, and can be fully forgiven over seven years. Neither loan charges interest or requires monthly payments. To qualify, the home must be inside city limits, the owner must have lived there for at least a year, and property taxes and mortgage payments must be current. Household income cannot exceed 80% of area median income; the 2025 caps ranged from $58,000 for one person to $109,300 for eight. Mobile homes are not eligible, nor are properties that received comprehensive rehab within the past five years.",
+   "src": "https://lawrencekstimes.com/2025/07/10/city-home-repair-loans/",
+   "src_name": "The Lawrence Times, City of Lawrence offering forgivable loans for property owners to repair their homes"
+  },
+  {
+   "h": "Historic review before roof work",
+   "p": "Lawrence has a strong preservation program, and homeowners in a historic district, owners of a local landmark, and owners of properties within the environs of a listed property all fall under local design review. Any construction, alteration, demolition or removal on those properties is reviewed. The city's Historic Resources Administrator decides whether a project is minor or major. Minor work generally means maintenance, repair or replacement with identical materials, and the Administrator can approve it directly, after which the building permit is handled by the Building Inspections Division. Projects that use different materials or change the building's appearance are treated as major and go to the Historic Resources Commission, which usually meets on the third Thursday of the month and can approve, add conditions or deny. Appeals go to the City Commission and must be filed within 15 days of the decision. Swapping a roof for a different material on a historic house can therefore mean waiting for the next monthly commission meeting before work begins.",
+   "src": "https://lawrenceks.gov/pds/hr-hplocaldesign/",
+   "src_name": "City of Lawrence, Historic Preservation - Local Design Review"
+  }
+ ]
+}

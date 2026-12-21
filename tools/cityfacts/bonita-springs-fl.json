@@ -1,0 +1,29 @@
+{
+ "key": "Bonita Springs|FL",
+ "office": "City of Bonita Springs Community Development (Building)",
+ "src": "https://bonitasprings.hosted.civiclive.com/services___departments/communications_department/emergency_resources/post_storm_permitting_guide",
+ "src_name": "City of Bonita Springs, Post-Storm Permitting Guide",
+ "facts": [
+  "Roof replacements and substantial roof repairs require a permit; skipping a required permit violates the Florida Building Code and Bonita Springs City Code, even when the owner does the work.",
+  "Temporary work to secure a building or prevent further damage, such as boarding openings or removing wet materials, does not need a permit.",
+  "In flood hazard areas, if repair costs reach 50% or more of the building's pre-damage value (excluding land), the building must be brought up to current flood code requirements.",
+  "Inspections are required based on the scope of work; phone requests received by noon, or online requests submitted before 4 p.m., are scheduled for the next business day.",
+  "Permit fees follow the city's adopted fee schedule; storm-repair plan review and permit fees can be reduced or waived only if City Council adopts a resolution, and waivers do not cover Notice of Commencement recording or reinspection fees.",
+  "Owner-builder permits require an owner-builder affidavit; rental properties and properties owned by LLCs or corporations cannot use owner-builder permits and need a licensed contractor."
+ ],
+ "faq": "Yes. Bonita Springs requires a permit for roof replacements and substantial roof repairs, including work done by the owner, while temporary measures to secure the house or prevent further damage are exempt.",
+ "notes": [
+  {
+   "h": "Hurricane Ian's surge in Bonita Springs",
+   "p": "Hurricane Ian struck Southwest Florida as a Category 4 storm in the fall of 2022, and in Bonita Springs the worst damage came from water pushed in from the Gulf. A WGCU report published October 1, 2022, described boats swept off a rental business and onto Bonita Beach Road, with roughly 50 of one operator's 80 boats moved and the farthest landing about a quarter mile away. A beachfront restaurant near Barefoot Beach was reduced to debris, and a nearby store lost most of the contents of its building, worth more than $2 million, with only about a tenth of that insured. In the Bonita Shores neighborhood, one homeowner measured about two feet of water outside and in the garage and about a foot inside the house. For local homeowners, Ian is a reminder that flood and wind are covered differently by insurance, that roof and wall damage should be photographed before cleanup starts, and that rebuilding in flood zones brings its own permit rules.",
+   "src": "https://www.wgcu.org/2022-10-01/bonita-springs-residents-and-business-owners-try-to-recover-from-hurricane-ians-storm-surge",
+   "src_name": "WGCU News, Bonita Springs residents and business owners try to recover from Hurricane Ian's storm surge"
+  },
+  {
+   "h": "Repairs after a storm and the 50% rule",
+   "p": "Bonita Springs publishes a post-storm permitting guide that explains what homeowners can do right away and what needs approval. Securing the house, such as boarding up openings, and steps that stop more damage, like pulling out soaked materials, can be done without a permit. A roof replacement or a substantial roof repair cannot: it needs a permit even if the owner does the work. Homes in flood hazard areas face an extra test. If the total cost of repairs, counting labor, materials, overhead and profit, reaches 50% or more of the building's pre-damage value, not counting the land, the whole building must be brought up to current flood code. The city uses Lee County Property Appraiser values but lets owners submit a private appraisal of depreciated replacement value. Owner-builder permits require a signed affidavit and are not allowed for rentals or for homes owned by an LLC or corporation. Inspections requested online before 4 p.m. are usually scheduled for the next business day.",
+   "src": "https://bonitasprings.hosted.civiclive.com/services___departments/communications_department/emergency_resources/post_storm_permitting_guide",
+   "src_name": "City of Bonita Springs, Post-Storm Permitting Guide"
+  }
+ ]
+}

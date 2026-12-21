@@ -1,0 +1,33 @@
+{
+ "key": "Fairfield|CT",
+ "office": "Town of Fairfield Building Department",
+ "src": "https://fairfieldct.gov/service/building_department/index.php",
+ "src_name": "Town of Fairfield, Building Department",
+ "facts": [
+  "The Building Department issues permits for new construction and remodeling and has handled permit applications online through the CitySquared system since March 1, 2022.",
+  "Since April 1, 2024, building and trade permit fees are $58.26 for the first $1,000 of construction value plus $16.26 for each additional $1,000, plus a state education fee of 26 cents per $1,000, rounded up to the nearest dollar.",
+  "Inspections are scheduled by calling the department at 203-256-3036.",
+  "The town says homeowners are responsible for making sure their contractors obtain permits, and violations of Connecticut statutes can bring fines of up to $1,000 and possible imprisonment; the page links to state contractor registration and licensing information."
+ ],
+ "faq": "Fairfield's Building Department permits construction and remodeling work through its online CitySquared system and makes homeowners responsible for ensuring their contractor pulls the needed permits, so confirm the requirement for your roof with the department at 203-256-3036 before work starts.",
+ "notes": [
+  {
+   "h": "Coastal flooding history at Fairfield Beach",
+   "p": "The National Weather Service tracks coastal flooding along southern Fairfield County using the Bridgeport tide gauge, and Fairfield shows up again and again in its impact records. Hurricane Sandy set the gauge record at 13.3 feet above mean lower low water, and the weather service lists Fairfield, along with Bridgeport, among the places with the most widespread major damage. The December 1992 nor'easter reached 12.0 feet; it pushed several feet of water and sand over Fairfield Beach Road, reaching half a mile inland in spots, required rescues by payloader, boat and Coast Guard helicopter, and left about 60 buildings too damaged to re-enter. More recent events still cause trouble: in October 2018 the fire department evacuated Fairfield Beach Road residents, and in December 2022 water covered Beach Road again. For shoreline homes, roofs, flashing and attic spaces should be checked after every major surge and wind event.",
+   "src": "https://www.weather.gov/media/okx/coastalflood/Bridgeport%20impacts.pdf",
+   "src_name": "National Weather Service New York, Bridgeport coastal flood impacts"
+  },
+  {
+   "h": "Tropical Storm Irene in August 2011",
+   "p": "Irene reached Fairfield on the night of Saturday, August 27, 2011, and the town woke up Sunday to flooding and fallen trees. Local reporting the following day described at least two severely damaged houses in the Fairfield Beach area, ankle-deep water still covering roads that lead south to the shore, and Fairfield Beach Road closed to all traffic. Police kept non-residents out of the streets between Quincy Road and Fairfield Beach Road while the town building department prepared to assess whether people could safely go home. At 5 p.m. Sunday, 70 residents were still staying at the emergency shelter at Fairfield Ludlowe High School. Power losses were widespread: by 11 p.m. Sunday, 13,947 United Illuminating customers in town, about 64 percent of the total, were in the dark. No serious injuries were reported. One family returned to find a collapsed tree leaning against their house, a reminder to keep large limbs trimmed back from the roof.",
+   "src": "https://dailyvoice.com/connecticut/fairfield/news/irene-brings-floods-damages-homes-in-fairfield/437469",
+   "src_name": "Fairfield Daily Voice, Irene Brings Floods, Damages Homes in Fairfield"
+  },
+  {
+   "h": "Roofing in Fairfield's historic districts",
+   "p": "Fairfield has three local historic districts: Old Post Road, created in 1962, and Greenfield Hill and Southport, both created in 1966, with Southport enlarged in 1994 and 2007. Their housing spans centuries, from Georgian, Federal and Greek Revival homes through Italianate, Queen Anne and Colonial Revival to mid-20th-century ranches and split-levels. Inside a district, exterior changes visible from a public way need a Certificate of Appropriateness from the Historic District Commission, and the town's design guidelines specifically list changes in roofing material, changes in roof pitch, skylights and solar panels. Routine roof maintenance and repair that does not change design, scale or appearance can be handled through a simpler repair order without a hearing, and re-roofing with certain asphalt shingle colors is generally exempt. Because the commission makes the final call on what is exempt, the guidelines advise homeowners to contact the chair before starting any roof project in Greenfield Hill, Old Post Road or Southport.",
+   "src": "https://cms3.revize.com/revize/fairfield/FairfieldCT-HDC%20DesignGuidelines_121125.pdf",
+   "src_name": "Town of Fairfield Historic District Commission, Design Guidelines"
+  }
+ ]
+}

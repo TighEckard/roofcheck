@@ -1,0 +1,29 @@
+{
+ "key": "Santa Ana|CA",
+ "office": "City of Santa Ana Building Safety Division",
+ "src": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2022/03/BLD-02-2023-04-Roofing-Requirements.pdf",
+ "src_name": "City of Santa Ana, Roofing Requirements (BLD-02)",
+ "facts": [
+  "A permit is required for all reroofing except repairs totaling less than 100 square feet.",
+  "Replacing a roof means removing all existing layers down to the roof deck; a recover over the existing roof is not allowed if it is water soaked or deteriorated, is slate, clay, cement or asbestos-cement tile, or already has two or more applications.",
+  "Residential reroofs that replace more than 50% of the roof must use a CRRC-certified cool roof product.",
+  "Tile and other roofing over 6 pounds per square foot requires structural engineering.",
+  "Plan check submittals list the floor plan, cool roof compliance, whether a tear-off is included, the number of squares, sheathing type and thickness, and felt weight.",
+  "A pre-roofing inspection checks framing, sheathing, existing layers and deck condition before covering, followed by a final inspection; inspections must be scheduled at least 24 hours ahead and the owner must provide a ladder."
+ ],
+ "faq": "Yes, Santa Ana requires a permit for all reroofing except repairs under 100 square feet, with a pre-roofing inspection and a final inspection.",
+ "notes": [
+  {
+   "h": "Cool roof rules for Santa Ana reroofs",
+   "p": "California's energy code reaches into most Santa Ana roof replacements. The city's Building Safety Division says a residential reroof that replaces more than half of the roof must use a cool roof product certified by the Cool Roof Rating Council, and inspectors look for proof of that certification. For the sloped roofs found on most houses, steeper than 2 in 12, the product needs an aged solar reflectance of at least 0.20 and a thermal emittance of 0.75, or a solar reflectance index of 16. Low-slope roofs face a much tougher bar: an aged reflectance of 0.63, emittance of 0.75 or an index of 75. Homeowners should confirm a product's rating before ordering, since color and finish affect whether it qualifies. The city also asks for structural engineering when tile or another covering weighs more than 6 pounds per square foot, which matters when switching from asphalt shingles to heavier concrete or clay tile.",
+   "src": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2022/03/BLD-02-2023-04-Roofing-Requirements.pdf",
+   "src_name": "City of Santa Ana, Roofing Requirements (BLD-02)"
+  },
+  {
+   "h": "Historic homes and the Certificate of Appropriateness",
+   "p": "Santa Ana protects a good share of its older homes through local and national historic listings. Two areas are listed on the National Register of Historic Places as districts: Downtown Santa Ana, listed in 1984, and the French Park neighborhood, listed in 1999. Heninger Park is not a National Register district but is protected through its own specific development zoning. In 1998 the city also created the Santa Ana Register of Historical Properties under Chapter 30 of its municipal code. According to the city's historic preservation page, any alteration to a property on the local register, or to a contributing home in a historic district, has to meet the Secretary of the Interior's Standards for Rehabilitation and needs a Certificate of Appropriateness. Major alterations go before the Historic Resources Commission. Because a roof is part of a home's exterior, owners of older houses should check their property's status with the city before choosing a new roofing material or color. The city also offers Mills Act contracts, which can lower property taxes for owners who maintain historic homes.",
+   "src": "https://www.santa-ana.org/historic-preservation",
+   "src_name": "City of Santa Ana, Historic Preservation"
+  }
+ ]
+}
