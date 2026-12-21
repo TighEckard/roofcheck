@@ -12,6 +12,12 @@
    "p": "The same state report shows how much of Toms River sits in mapped flood hazard areas. Preliminary maps placed about 16 percent of the township's land in the AE zone and about 7 percent in the VE zone, where high-velocity wave action is expected. Most of Ortley Beach is less than ten feet above sea level, and the lagoon and Fischer Boulevard neighborhoods sit at or just above it. After Sandy the township adopted Advisory Base Flood Elevation maps dated December 12, 2012, through an ordinance passed in March 2013, and a separate ordinance changed how building height is measured in flood zones, counting from the base flood elevation up to the roof. The county hazard plan recommended elevating 2,819 homes. For roofing, that means a raised house can be taller and more exposed to wind, and any project tied to elevation work should be coordinated with the township's flood rules.",
    "src": "https://www.nj.gov/dca/divisions/lps/SRPRs/Toms River_SRPR.pdf",
    "src_name": "NJ Department of Community Affairs, Toms River Strategic Recovery Planning Report"
+  },
+  {
+   "h": "Hooking up rooftop solar in Toms River",
+   "p": "Toms River is in Jersey Central Power & Light territory, so home solar here follows JCP&L's interconnection process rather than PSE&G's. JCP&L puts most residential systems in Level 1, defined as inverter-based units of 10 kW or less certified to UL 1741. The Level 1 fee is $50 plus $1 per kW AC of nameplate capacity, capped at $100. After the application is filed, the utility's engineers usually respond within 10 to 30 days. Once the system is built, the owner needs a UCC certificate from an authorized inspection agency, and the array can be energized only after an electrical inspection and JCP&L's Approval to Operate. The utility then swaps in a bi-directional meter, which can take several weeks, and excess generation is not credited until it is installed. New Jersey's ADI program pays a state-set value per SREC-II on top of net metering. Shore weather is hard on roofs, so if a Toms River roof is older or was patched after past storms, replace it before panels go up. Removing and remounting an array later is an extra cost.",
+   "src": "https://firstenergycorp.com/feconnect/jcpl.html",
+   "src_name": "FirstEnergy, New Jersey Interconnection (JCP&L)"
   }
  ]
 }

@@ -1,0 +1,24 @@
+{
+ "key": "Shawnee|KS",
+ "office": "City of Shawnee Community Development, Building Permits and Inspections",
+ "src": "https://cityofshawnee.hosted.civiclive.com/Departments/Community_Development/Building_Permits_and_Inspections/FAQs",
+ "src_name": "City of Shawnee, Building Permits and Inspections FAQs",
+ "facts": [
+  "For a roof replacement, the city's FAQ says a permit is required only if the sheathing needs to be added to or replaced."
+ ],
+ "faq": "Usually not: the City of Shawnee says a reroof needs a permit only when roof sheathing has to be added or replaced.",
+ "notes": [
+  {
+   "h": "Baseball-sized hail in March 2024",
+   "p": "On the night of Wednesday, March 13, 2024, a storm pelted Shawnee with hail the size of golf balls, tennis balls and baseballs, according to KSHB 41. Residents in the Woodsonia area said the hail lasted about nine minutes. One homeowner reported roof damage and dented gutters, with the worst of it on the south and southwest sides of the house, and another counted five dented cars in one driveway, while a car sunroof nearby was shattered. Hail that large can crack or bruise asphalt shingles without leaving an obvious hole, so damage is easy to miss from the ground. In Shawnee, a straight reroof over sound decking usually does not need a city permit, but if an inspection finds soft or broken sheathing that has to be replaced, the city does require one. Homeowners filing a claim after a storm like this should ask whether decking replacement is part of the scope, since that changes the paperwork.",
+   "src": "https://kshb.com/news/local-news/your-voice/shawnee-neighbors-pick-up-pieces-after-baseball-sized-hail-pelts-their-homes-vehicles",
+   "src_name": "KSHB 41, Shawnee neighbors pick up pieces after baseball-sized hail pelts their homes, vehicles"
+  },
+  {
+   "h": "Tree damage after the May 2024 storms",
+   "p": "Severe storms in May 2024 left a path of damage across Johnson County, and KCTV5 reported on May 20, 2024 that Shawnee officials saw the most tree debris in areas north of Shawnee Mission Parkway. Shawnee public works said the worst damage in the city ran along Johnson Drive from Rosehill to Long Avenue, where a fallen tree brought down a power line and the road stayed closed while crews waited on Evergy. On Caenen Street, a tree split and fell onto a house, punching holes in the roof that let rain inside, breaking windows and wrecking a front deck. The city opened a debris drop site at Renner and Johnson Drive for residents. Many Shawnee neighborhoods north of the parkway have large, mature trees close to houses, so trimming limbs that hang over the roof, and having the roof checked for punctures after a windstorm, can prevent a small hole from turning into ceiling and insulation damage.",
+   "src": "https://www.kctv5.com/2024/05/20/severe-storms-leave-path-destruction-johnson-county/?outputType=amp",
+   "src_name": "KCTV5, Severe storms leave path of destruction in Johnson County"
+  }
+ ]
+}

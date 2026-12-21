@@ -1,0 +1,27 @@
+{
+ "key": "Newington|CT",
+ "office": "Town of Newington Building Department",
+ "src": "https://www.newingtonct.gov/DocumentCenter/View/106/Roofing-Siding-Permit-PDF",
+ "src_name": "Town of Newington, Roofing/Siding Permit Application",
+ "facts": [
+  "Reroofing uses the town's roofing and siding permit application, and one application can cover both jobs.",
+  "The form asks for roofing material, number of squares, number of existing roof layers, whether the old roof will be stripped, a disposal location, and roofing specifications, and it references the 2012 IRC (R905 and R301.2) and 100 MPH wind requirements.",
+  "Work may not begin until the Building Department issues the permit, and permits are subject to field inspections requested with 24 hours notice.",
+  "A contractor who pulls the permit must hold a current Connecticut Home Improvement license; asbestos removal, if done, requires a form from the Health Director and a demolition permit application."
+ ],
+ "faq": "Yes: Newington's Building Department issues a roofing permit before reroofing starts, the job is subject to field inspections, and a contractor pulling it must hold a current Connecticut Home Improvement license.",
+ "notes": [
+  {
+   "h": "The July 22, 2016 storm on Newington's north side",
+   "p": "On the night of Friday, July 22, 2016, a line of powerful storms hit Newington harder than most towns around it, with the north side taking the worst of it. Gusts of 40 mph brought down telephone poles, snapped power lines and crushed cars, and crews spent the next day clearing debris from Francis Avenue and Main Street. On Sunnyside Road, three trees fell in one yard around 10:30 p.m. and two struck a house, leaving branches stuck through a garage roof. On Brookside Road, falling limbs caved in a roof and collapsed a chimney, and the owner reported large cracks in ceilings and walls. A tree on Mountainview Drive that neighbors said the town put at upwards of 300 years old ended up across the road. Hundreds of homes lost power while Eversource crews worked to restore it ahead of the next day's heat. The lesson for Newington owners is that big, old shade trees are the main roof threat in summer storms, so trimming limbs that hang over the house is worth doing before storm season.",
+   "src": "https://www.nbcconnecticut.com/news/local/newington-picks-up-after-powerful-storms/1981357/?amp=1",
+   "src_name": "NBC Connecticut, Newington Picks Up After Powerful Storms"
+  },
+  {
+   "h": "An owner-occupied town",
+   "p": "Newington is a town where most households own the house they live in, which means most roof decisions here are made and paid for by the people under them. The town's 2020 planning baseline, prepared for its Plan of Conservation and Development and affordable housing work, cites a 2010 Census count of 13,011 housing units. Its American Community Survey table lists 9,586 owner-occupied units, compared with 2,661 renter-occupied units paying rent and another 147 where no rent is paid. The town notes that these survey figures are estimates with a margin of error. For an owner, the practical side of that is planning ahead: Newington's roofing permit form asks how many layers are already on the roof and whether the old roof will be stripped, so it helps to know your roof's history before you call for quotes. If a previous owner already laid a second layer over the first, a tear-off down to the deck is usually the cleaner job, and it lets the inspector and the crew see the sheathing before new shingles go on.",
+   "src": "https://www.newingtonct.gov/DocumentCenter/View/8735/Briefing-Booklet-02-Baseline-Information-070620",
+   "src_name": "Town of Newington, POCD Briefing Booklet 02: Baseline Information"
+  }
+ ]
+}

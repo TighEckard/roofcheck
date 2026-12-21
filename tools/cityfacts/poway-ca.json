@@ -1,0 +1,26 @@
+{
+ "key": "Poway|CA",
+ "office": "City of Poway Development Services Department, Building Division",
+ "src": "https://www.poway.org/DocumentCenter/View/11773/Building-Permit-Checklist-PDF",
+ "src_name": "City of Poway, Building Permit Checklist",
+ "facts": [
+  "The Building Division's plan submittal checklist states that roofing must be rated Class A.",
+  "Submitted roof plans must show the roofing type and underlayment and the roof pitch, and exterior elevations must call out the type of roof covering.",
+  "The checklist also asks for approved landscape plans showing fire management zones and fire mitigation measures, or a Vegetation Management Plan where no landscape plan is provided."
+ ],
+ "faq": "Check with the Poway Building Division at City Hall on Civic Center Drive before starting, and expect any roofing shown on plans to be Class A, since the city's building permit checklist states that roofing must be rated Class A.",
+ "notes": [
+  {
+   "h": "The Witch Fire reached Poway in October 2007",
+   "p": "The wildfires that began burning across Southern California on October 20, 2007 destroyed at least 1,500 homes and burned over 500,000 acres between Santa Barbara County and the Mexican border, according to the National Institute of Standards and Technology. The largest of them, the Witch Fire, started in Witch Creek Canyon near Santa Ysabel and spread into San Diego Country Estates, Ramona, Rancho Bernardo, Escondido and Poway. Residents of the nearby San Pasqual Valley reported wind gusts of over 100 mph. NIST sent a team into The Trails, a neighborhood just west of Poway in Rancho Bernardo, where 74 homes were completely destroyed and 16 were partly damaged, and the team recorded roof type at each house as part of its survey. For Poway homeowners near open brush and canyons, the lesson is that the roof is one of the first surfaces wind-driven fire attacks. A tile, metal or Class A rated shingle roof with closed eave ends and clean gutters gives a house a much better chance when the next Santa Ana fire comes through.",
+   "src": "https://www.nist.gov/el/california-witch-and-guejito-wui-fires-2007",
+   "src_name": "NIST, California Witch and Guejito WUI Fires 2007"
+  },
+  {
+   "h": "Cedar Fire embers and the end of shake roofs",
+   "p": "Poway's southern edge borders Scripps Ranch, one of the San Diego neighborhoods hit hardest by the Cedar Fire. That fire started on October 25, 2003 in the Cleveland National Forest and, pushed by Santa Ana winds, burned 427 square miles over four days. KPBS reports that more than 2,800 homes and businesses were lost and 15 people were killed. The fire jumped Interstate 15, the freeway that runs along Poway's western side. Residents recalled that embers flew far ahead of the flames, lodged in eaves and set roofs alight, and one resident estimated that 235 houses were lost in Scripps Ranch alone. Building codes were rewritten afterward: shake shingle roofs, once common in the area, are no longer allowed, and new homes cannot have exposed eaves. Poway houses built before 2003 may still have older roofing or open rafter tails. When it is time to reroof one of them, choosing a fire rated covering and enclosing open eaves is a practical step, along with keeping firewood stacked away from the walls.",
+   "src": "https://www.kpbs.org/news/local/2023/10/24/twenty-years-later-san-diego-reflects-on-the-hard-lessons-of-the-cedar-fire",
+   "src_name": "KPBS, Twenty years later, San Diego reflects on the hard lessons of the Cedar Fire"
+  }
+ ]
+}
