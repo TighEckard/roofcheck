@@ -1,0 +1,28 @@
+{
+ "key": "Norwalk|CT",
+ "office": "City of Norwalk Planning & Zoning and Code Enforcement",
+ "src": "https://www.norwalkct.gov/DocumentCenter/View/1571/Permits-What-Permits-Revised-2011",
+ "src_name": "City of Norwalk, Permits? What Permits? (revised 2011)",
+ "facts": [
+  "Norwalk's permit handout lists reroofing among the jobs that do not need a zoning permit.",
+  "It adds that some work may still need approval from other agencies, and it does not say whether reroofing needs a building permit.",
+  "Building permits are handled by Code Enforcement.",
+  "The property owner is ultimately responsible for permits, so ask for a copy if a contractor obtains one.",
+  "Work done without a required permit can bring a cease and desist order and a civil penalty of up to $2,500."
+ ],
+ "faq": "Norwalk's handout says reroofing does not need a zoning permit, but it does not settle the building permit question, so confirm that with the city's Code Enforcement office before work starts.",
+ "notes": [
+  {
+   "h": "July 4 gusts off Rowayton",
+   "p": "Fireworks night in 2026 came with a line of strong thunderstorms on the Norwalk shore. The National Weather Service logged a 58 mph gust at 8:35 p.m. on July 4 and a 64 mph gust five minutes later, both from the Greens Ledge Light station about two miles off Rowayton. Closer to the city center, a mesonet station just east-southeast of Norwalk showed 49 mph at 8:44 p.m. The gap between those readings shows how much exposure matters here: a roof facing open Long Island Sound can take a harder push than one a short distance inland. The same cold front brought down numerous trees and wires across the region, with interior Fairfield County among the harder-hit areas. The weather service's report table for the event has no hail entries, so wind and falling limbs are the likelier explanation for roof damage dating from that evening. Owners near the water should pay particular attention to the edges and ridge on the side facing the Sound.",
+   "src": "https://www.weather.gov/okx/20260704",
+   "src_name": "National Weather Service New York, July 4, 2026 severe weather"
+  },
+  {
+   "h": "Another 60 mph reading in 2025",
+   "p": "Greens Ledge Light, the offshore station south of Rowayton, also caught a strong gust the previous year. On September 6, 2025, it recorded 60 mph at 3:37 p.m. as thunderstorms moved along a front. Four minutes earlier, the mesonet station near Norwalk itself had reached 48 mph. The National Weather Service described wind damage from the afternoon storms as localized, and its Fairfield County damage report came from Newtown, where a tree caused a power outage, not from Norwalk. Rain then continued into Sunday, September 7, and three Norwalk observers reported between 1.25 and 1.44 inches. For a homeowner, an event like this is easy to overlook because it leaves no dramatic scene on the street. It is still a good date to write down if a ceiling stain appeared that weekend, since an insurer will usually ask when the damage happened and what the weather was doing.",
+   "src": "https://www.weather.gov/okx/20250906_07",
+   "src_name": "National Weather Service New York, September 6-7, 2025 event"
+  }
+ ]
+}

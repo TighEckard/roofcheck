@@ -1,0 +1,33 @@
+{
+ "key": "Manhattan|NY",
+ "office": "NYC Department of Buildings",
+ "src": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf",
+ "src_name": "NYC Department of Buildings, 1 RCNY 101-14 (work not requiring a permit)",
+ "facts": [
+  "New membrane, roof covering, cant strip or insulation laid above the existing deck does not need a Department of Buildings permit, unless the energy code calls for additional roof insulation.",
+  "Once the job includes the roof deck or sheathing, a permit is required.",
+  "Swapping exterior gutters and leaders for the same kind is also permit-free.",
+  "The exemption does not remove the duty to file with other agencies, including the Landmarks Preservation Commission."
+ ],
+ "faq": "It depends on how deep the work goes: in Manhattan a new covering, membrane or above-deck insulation usually needs no Department of Buildings permit unless the energy code requires more insulation, but replacing the deck or sheathing does, and landmarked buildings may need separate approval.",
+ "notes": [
+  {
+   "h": "Landmark rules depend on height and on what the street can see",
+   "p": "The Landmarks Preservation Commission treats a six-story row house and a tall apartment building differently. Its permit guidebook says original or historic roofing that is visible from a public thoroughfare on a building of six stories or fewer, mostly gables and mansards, has to be replaced in kind. At seven stories or more, a substitute is possible if nobody can tell the difference from the street. Flat roofs and others that cannot be seen have more freedom, and replacing a flat roofing system is listed as work that needs no commission permit. Individual landmarks are stricter: a substitute cannot take the place of original or historic roofing there. Where the old material disappeared years ago, architectural asphalt shingles are commonly approved if they recall it better than what is there now. Visible historic flashing, gutters and leaders are to be replaced in kind. So a Manhattan owner with a slate mansard in front and a flat roof behind may face two sets of rules on one house.",
+   "src": "https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter1_Restoration.pdf",
+   "src_name": "NYC Landmarks Preservation Commission, Permit Guidebook, Chapter 1: Restoration"
+  },
+  {
+   "h": "When a full roof replacement brings in solar or planting",
+   "p": "Local Laws 92 and 94 of 2019 can turn a Manhattan re-roof into a larger project. They cover new buildings, roofs created by enlargements, and existing buildings that replace an entire roof deck or roof assembly. The space that counts, called the Sustainable Roofing Zone, must then be fully covered by solar, a green roof or a combination. Crowded rooftops get some relief: mechanical equipment, parapets, fire access paths, blue roofs that meet city standards, and recreation space integral to the building's use are left out of the zone. Terraces on setbacks are left out too when they are smaller than 25% of the largest floor plate. Filings go through DOB NOW with a registered design professional, and solar also needs a licensed electrician. The city's green roof tax abatement was renewed in June 2024 and runs to June 20, 2027. A co-op or condo board should ask its architect to map the zone before it prices the roof.",
+   "src": "https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page",
+   "src_name": "NYC Department of Buildings, Local Laws 92/94: Solar & Green Roofs"
+  },
+  {
+   "h": "Parapet work has its own permit list",
+   "p": "Flat roofs in Manhattan usually end at a parapet, and the city's permit rule splits that work into small pieces. Tearing down and rebuilding a parapet needs a Department of Buildings permit. So does making one taller, adding a new guardrail to it, or covering its exposed faces with sheet metal cladding. Other jobs are exempt: new masonry coping stones and a sheet metal coping cover are both listed as permit-free. Rebuilding a masonry parapet at the same height is exempt only for small patches, up to 10 square feet in any 100 square feet of continuous vertical surface. Flashing can cross the line as well, because cutting reglets or taking out brick courses beyond the masonry limits calls for a permit. The practical point is that a roof covering may be exempt while the wall around it is not. Ask for parapet, coping and flashing work to be listed as separate items in the bid.",
+   "src": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf",
+   "src_name": "NYC Department of Buildings, 1 RCNY 101-14"
+  }
+ ]
+}
