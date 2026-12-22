@@ -22,11 +22,22 @@ from places import slug  # noqa: E402
 
 KEEP_POP = 50000
 KEEP_IMPRESSIONS = 10
+# Research order only (never affects which pages are indexed): where quote requests are worth the most.
+# South Florida (Palm Beach, Broward, Miami-Dade, Monroe) and Philadelphia through New England, then the
+# rest of Florida, then everywhere else.
+NORTHEAST = {"PA", "NJ", "DE", "MD", "NY", "CT", "MA", "RI", "NH", "VT", "ME"}
+SOUTH_FL_COUNTIES = {"Palm Beach", "Broward", "Miami-Dade", "Monroe"}
+
+
+def area(c):
+    if c["st"] in NORTHEAST or (c["st"] == "FL" and c.get("county") in SOUTH_FL_COUNTIES): return 0
+    return 1 if c["st"] == "FL" else 2
 
 
 def main():
     cities = json.load(open(os.path.join(HERE, "cities.json")))
     pop = {f"/roofers/{slug(c['n'])}-{c['st'].lower()}/": c["pop"] for c in cities}
+    areas = {f"/roofers/{slug(c['n'])}-{c['st'].lower()}/": area(c) for c in cities}
     gsc = {}
     with open(os.path.join(HERE, "reports", "gsc-pages.csv")) as f:
         for r in csv.DictReader(f):
@@ -46,16 +57,16 @@ def main():
         if pop[u] >= KEEP_POP or gsc.get(u, 0) >= KEEP_IMPRESSIONS or u in researched:
             continue
         out.append(u)
-    # Research queue: pages Google still indexes first (most impressions first), then hidden pages
-    # (biggest towns first). Research runs take the next unresearched rows from the top.
+    # Research queue: priority areas first (see area()). Within an area, pages Google still indexes come
+    # first (most impressions first), then hidden pages (biggest towns first). Research runs take the next unresearched rows from the top.
     rows = []
     for u in urls:
         if not (u.startswith("/roofers/") and u.count("/") == 3) or u not in pop or u in researched: continue
-        rows.append((0 if u not in out else 1, -gsc.get(u, 0), -pop[u], u))
+        rows.append((areas[u], 0 if u not in out else 1, -gsc.get(u, 0), -pop[u], u))
     rows.sort()
     with open(os.path.join(HERE, "reports", "research-queue.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["url", "google", "impressions_90d", "population"])
-        for hidden, imp, p, u in rows: w.writerow([u, "hidden" if hidden else "indexed", -imp, -p])
+        for _, hidden, imp, p, u in rows: w.writerow([u, "hidden" if hidden else "indexed", -imp, -p])
     out.sort()
     with open(os.path.join(HERE, "noindex.json"), "w") as f:
         json.dump({"_about": "City pages hidden from Google only (googlebot noindex,follow) during the Dec 2026 recovery. Made by tools/indexing_plan.py.",
