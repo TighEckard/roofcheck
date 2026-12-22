@@ -1,0 +1,28 @@
+{
+ "key": "Lacey|WA",
+ "office": "City of Lacey permitting staff",
+ "src": "https://cityoflacey.org/construction-permits/permitting/",
+ "src_name": "City of Lacey, Permitting",
+ "facts": [
+  "Residential roof permits can be applied for online, and the city says to allow 24 to 48 hours for review and issue.",
+  "The city names residential re-roofing as an example of a permit that can be issued over the counter once the fee is paid.",
+  "Inspections are scheduled by email or phone at least one day ahead, and inspectors do not give exact arrival times.",
+  "A $47 re-inspection fee applies if the job is not ready when the inspector arrives.",
+  "The city warns about fake permit fee requests."
+ ],
+ "faq": "Lacey requires a permit to repair or alter a structure unless a code exemption applies, and it issues residential roof permits online, so check with the city before work starts.",
+ "notes": [
+  {
+   "h": "The May 2017 storm that led to an emergency order",
+   "p": "A powerful storm hit Lacey on Thursday, May 4, 2017, and the city declared an emergency the next afternoon. FOX 13 Seattle reported that the city pointed to extensive power outages, damaged homes and flooding. The National Weather Service said the damage was not from a tornado. It was likely from a microburst or straight-line winds. Falling trees caused much of the reported harm: one went through a home near Ruddell Road SE, and a group of trees fell onto a garage near Steilacoom Road SE. Firefighters answered more than 100 storm calls, with no serious injuries reported. The emergency order was set to last 30 days, and the city planned a faster building permit process for repairs. The report gives no measured wind speed. For owners, the lesson is that tall trees close to the house can be as big a roof risk as the wind itself. Take dated photos of your roof and nearby trees before storm season, so you can show what changed.",
+   "src": "https://www.fox13seattle.com/news/lacey-declares-emergency-after-powerful-storms-cause-damage-flooding",
+   "src_name": "FOX 13 Seattle, Lacey declares emergency after powerful storms (May 5, 2017)"
+  },
+  {
+   "h": "Lacey's snow and wind design numbers",
+   "p": "The City of Lacey publishes the local numbers that builders must design for. The ground snow load is 25 pounds per square foot, and the roof snow load is also 25 pounds per square foot. The listed wind speed is 85 mph with Exposure B. The city also lists Seismic Design Category D1 and a frost depth of 12 inches. On the same page it names the 2021 editions of the International Residential Code, the International Building Code and the Washington State Energy Code. These figures matter most when a job changes the weight on the roof or its frame. If you plan to swap light shingles for a heavier material, add solar panels or replace damaged rafters, ask who will check the framing against the 25 pound snow load. For a plain shingle job, ask the bidder to show that the product's wind rating meets the local number. The page does not give separate rules for reroofing, so put those questions to the city.",
+   "src": "https://cityoflacey.org/construction-codes/",
+   "src_name": "City of Lacey, Building Codes"
+  }
+ ]
+}

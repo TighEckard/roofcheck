@@ -1,0 +1,27 @@
+{
+ "key": "Spring Hill|TN",
+ "office": "City of Spring Hill Codes Department",
+ "src": "https://springhilltn.org/m/faq?cat=15",
+ "src_name": "City of Spring Hill, Building and Codes FAQs",
+ "facts": [
+  "A permit is needed to build, enlarge, alter, repair, move or demolish a structure.",
+  "The city's list of work that needs no permit includes painting, cabinets and replacing windows or doors. It does not mention roofs.",
+  "For projects not on its lists, the city says to call the Codes Department.",
+  "Permits can be applied for online, and inspection requests are due by 2:30 p.m."
+ ],
+ "faq": "The city requires permits to alter or repair a structure but its FAQ does not mention roofs, so call the Codes Department before work starts.",
+ "notes": [
+  {
+   "h": "The EF-3 tornado of May 8, 2024",
+   "p": "The National Weather Service review of the May 8 and 9, 2024 storms includes a tornado it lists under Columbia and Spring Hill. It was rated EF-3, with peak winds estimated at 140 mph. It was on the ground from 5:37 to 6:07 p.m. on May 8, along a path of about 12.5 miles, and was up to 900 yards wide. One person died and 12 were injured. The survey notes that large sections of roof were removed from houses on Old Highway 99 and Blackburn Lane. A few hours later, early on May 9, straight-line winds estimated at 75 mph brought trees down onto homes and buildings at Culleoka, also in Maury County. When a whole section of roof is lost, new shingles alone do not solve the problem. If you are rebuilding or replacing a roof, ask how the decking is nailed and how the rafters or trusses are tied to the walls, and get the answer in writing.",
+   "src": "https://www.weather.gov/ohx/20240508",
+   "src_name": "National Weather Service Nashville, May 8-9, 2024 Tornadoes, Severe Storms, and Flooding"
+  },
+  {
+   "h": "A weak tornado still stripped shingles in June 2025",
+   "p": "Not every tornado in Spring Hill is a major one. On Friday, June 6, 2025, just before 9 p.m., a tornado touched down in a subdivision off Ray Williams Drive. National Weather Service surveyors rated it EF-0. It moved southeast, crossed Saturn Parkway, went on east along Jim Warren Road and crossed I-65 before it lifted near Crafton Road. Several structures were damaged. Shingles were ripped off, parts of the fascia were torn away, a few windows broke, and flying debris marked the siding on several buildings. Trees were uprooted as well. The local news report does not give a wind speed or a number of homes. For owners, it shows that the edges of a roof deserve a look after even a weak storm. Check the fascia, the gutters and the first rows of shingles from the ground, then the siding below. Loose edges can let water in later, long after the storm has left the news.",
+   "src": "https://www.wsmv.com/2025/06/10/ef-0-tornado-confirmed-spring-hill-area/?outputType=amp",
+   "src_name": "WSMV Nashville, June 10, 2025"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "key": "Stanton|CA",
+ "office": "City of Stanton Building Division",
+ "src": "https://stantonca.gov/departments/community_development/building_regulations/",
+ "src_name": "City of Stanton, Building Division",
+ "facts": [
+  "Inspections are done Monday through Thursday, 9 a.m. to 4 p.m.",
+  "Inspections must be scheduled at least 48 hours in advance.",
+  "The public counter needs an appointment if you are requesting three or more permits.",
+  "A 2.6% convenience fee has applied to debit and credit card payments since March 15, 2025."
+ ],
+ "faq": "The Building Division page does not spell out a rule for roof replacement, so ask the City of Stanton Building Division about your job before work starts.",
+ "notes": [
+  {
+   "h": "The design numbers Stanton gives for buildings",
+   "p": "Stanton lists its basic design figures on the Building Division's question page. The design wind speed is 85 mph for residential work and 110 mph for commercial work. The city lists exposure C, seismic zone D and climate zone 8. These figures are meant for people preparing plans, but they help a roof owner too. Wind speed and exposure are the figures to have in hand when you compare what different roofing products are rated for. The seismic zone is a reason to ask about weight before you swap a light roof for a heavy one such as tile. The climate zone is the figure to quote when you ask about energy rules for roofing. The page does not cover reroofing itself, so it does not say which of these figures a simple replacement must meet. Ask the Building Division that question. The page also says contractors need a business license, and so do subcontractors who work for a general contractor.",
+   "src": "https://www.stantonca.gov/departments/community_development/building_regulations/faq.php",
+   "src_name": "City of Stanton, Building & Safety Frequently Asked Questions"
+  }
+ ]
+}
