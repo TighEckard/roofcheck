@@ -1,0 +1,27 @@
+{
+ "key": "Keizer|OR",
+ "office": "City of Keizer Building Department",
+ "src": "https://www.keizer.org/building-permit-faq",
+ "src_name": "City of Keizer, Building Permit FAQ",
+ "facts": [
+  "Permits are required for new construction and for alterations and additions, including structural work, with some exceptions.",
+  "Each structure needs its own permit.",
+  "Permits must be applied for at the City of Keizer's Building Department.",
+  "The city and Marion County Building Inspection issue permits only to contractors who are properly licensed and bonded."
+ ],
+ "faq": "The city's permit FAQ requires permits for structural work and alterations but does not mention roofs, so ask the Keizer Building Department about your job before work starts.",
+ "notes": [
+  {
+   "h": "Wind and snow design figures in Marion County",
+   "p": "Keizer is in Marion County, and the county's 2021 design sheet shows what buildings there are planned for. It lists design wind speeds from the 2019 Oregon Structural Specialty Code by risk category: 92 mph for category I, 98 mph for category II, 104 mph for category III and 108 mph for category IV. For houses, it names the 2021 Oregon Residential Specialty Code. The sheet does not print one snow load for the whole county. It sends people to an online lookup tool instead, so the answer has to be checked for each address. Single-family homes and duplexes fall in seismic design category C, D0 or D1, depending on location. The sheet dates from 2021, and newer code editions may have replaced it, so confirm the current figures before you rely on them. If you plan to move to a heavier roof, ask your contractor to show the snow load and the seismic category they used for your address.",
+   "src": "https://www.co.marion.or.us/PW/BuildingInspection/Documents/Building%20Codes%20and%20Design%20Information%20for%20Marion%20County%20Oregon%202021.pdf",
+   "src_name": "Marion County Building Inspection, Building Codes and Design Information (2021)"
+  },
+  {
+   "h": "The February 2021 ice storm",
+   "p": "A two-day ice storm hit Keizer in February 2021, and the local paper called it record-breaking for the Salem and Keizer area. One family lost power at 1:30 a.m. on Saturday, February 13, and waited ten days for it to come back. Two of their cars were crushed by large trees that fell under the ice. The city expected its recovery to cost at least $340,000. About $225,000 of that was for removing fallen and hanging branches from streets. The public debris site filled around 144 large containers, roughly 4,300 cubic yards of branches and wood. The report does not count damaged roofs or give an ice thickness. For a roof owner, the lesson is that ice does much of its harm through trees. Have large limbs over the house looked at before winter. After an ice storm, stay clear of hanging branches, then check the ridge, vents and gutters from the ground and look in the attic for wet wood.",
+   "src": "https://oregonnews.uoregon.edu/lccn/sn00063621/2021-03-05/ed-1/seq-1/ocr/",
+   "src_name": "Keizertimes, March 5, 2021, page 1 (Historic Oregon Newspapers)"
+  }
+ ]
+}

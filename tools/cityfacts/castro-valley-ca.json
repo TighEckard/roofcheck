@@ -1,0 +1,27 @@
+{
+ "key": "Castro Valley|CA",
+ "office": "Alameda County Public Works Agency (unincorporated area)",
+ "src": "https://www.acpwa.org/acpwa-assets/docs/permits/forms-and-handouts/2023/QandA_Permit_Exemptions_2022-CBC.pdf",
+ "src_name": "Alameda County Public Works Agency, Q&A on Permit Exemptions (2022 CBC)",
+ "facts": [
+  "In unincorporated Alameda County, no building permit is required to repair less than 200 square feet of total roof area on a previously permitted roof.",
+  "An exemption from the permit does not allow work that breaks the building code or other county laws.",
+  "Other county agencies may still need to approve work that is exempt from a building permit.",
+  "The handout is based on the 2022 California Building Code, in effect from January 1, 2023."
+ ],
+ "faq": "Expect to for a full roof: the county's exemption handout for unincorporated areas only frees repairs of less than 200 square feet of a previously permitted roof, so confirm a full replacement with Alameda County Public Works.",
+ "notes": [
+  {
+   "h": "Fire risk changes from street to street",
+   "p": "Fire risk in Castro Valley depends a lot on where the house sits. After CalFire released revised Bay Area maps on February 25, the Castro Valley Forum described how the zones fall locally. Wooded areas coming down from Lake Chabot, Cull Canyon, Crow Canyon and Five Canyons Park are in the high or very high categories. Some of the northernmost and easternmost hillside homes are rated very high, and the rating drops to high, then moderate, then no unusual risk as you go downhill. Along Lake Chabot Road, homes go from very high to no increased risk by Sydney Way. Homes south of Seven Hills Drive and Seaview Avenue, and west of Greenridge Road, are generally not high risk. The article mentions draft rules that may call for mesh over house vents to keep embers out, but it gives no roof rules. Look up your own address on the CalFire map before you ask for roof quotes, and share the result with each bidder.",
+   "src": "https://mycvforum.com/recent-headlines/new-maps-show-fire-risk-in-castro-valley",
+   "src_name": "Castro Valley Forum, New Maps Show Fire Risk in Castro Valley"
+  },
+  {
+   "h": "County home repair programs that list Castro Valley",
+   "p": "Castro Valley is unincorporated, so local repair help runs through Alameda County and not a city hall. The county's Healthy Homes Department names Castro Valley as a service area for two programs in an undated flyer. The Minor Home Repair Program covers small plumbing, carpentry and electrical repairs, plus items such as railings, grab bars, doors, locks and water heaters. It includes mobile homes. You must own the home, and household income must be at or below HUD limits. The second program offers lead hazard repair grants for family housing built before 1960, with low-income occupants. An owner-occupied home must house a pregnant woman or a child under six, or have regular visits from a child that age. The flyer does not mention roof work or grant amounts, and it does not say if money is available now. Call the department at (510) 567-8280 to ask about a leaking roof before you count on any help.",
+   "src": "https://www.achhd.org/documents/UnincorporatedCountyHomeRepairPrograms.pdf",
+   "src_name": "Alameda County Healthy Homes Department, Unincorporated County Home Repair Programs"
+  }
+ ]
+}

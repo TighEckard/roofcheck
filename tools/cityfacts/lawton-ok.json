@@ -1,0 +1,27 @@
+{
+ "key": "Lawton|OK",
+ "office": "City of Lawton License & Permit Center",
+ "src": "https://lawtonok.gov/home/showpublisheddocument/680/638272574229530000",
+ "src_name": "City of Lawton, Building Permit Application",
+ "facts": [
+  "Lawton's building permit application lists roofing under trade work, with a line for the roofing subcontractor.",
+  "The form says work may not start until the building permit has been issued.",
+  "Inspections are requested as needed during the work.",
+  "The fee section lists a $4.00 state permit charge and a $0.50 admin cost per unit, on top of other permit costs."
+ ],
+ "faq": "Lawton's building permit form lists roofing as trade work and bars work before a permit is issued, but it does not say which roof jobs need one, so ask the License & Permit Center first.",
+ "notes": [
+  {
+   "h": "Four-inch hail in Lawton on June 15, 2023",
+   "p": "The National Weather Service in Norman logged a long list of hail reports in and around Lawton on the afternoon of June 15, 2023. The largest in Comanche County was 4.00 inches, in Lawton at 4:00 PM, taken from an image posted on Twitter. Another report 1 mile northwest of Lawton at the same time was 1.75 inches. Fort Sill had 2.50 inches at 3:33 PM, and a spot 1 mile east of Fort Sill had 3.00 inches at 3:45 PM. Tree damage was also reported about 2 miles west-southwest of Lawton. Farther south, an EF0 tornado near Faxon ran for 4 miles, and light roof damage to a home was reported in that area. The range of sizes shows why damage can differ from one street to the next. If your roof is older than this storm, ask an inspector to check for old hail bruises, and keep any 2023 photos or repair bills.",
+   "src": "https://weather.gov/oun/events-20230615",
+   "src_name": "NWS Norman, Severe Weather Events of June 15, 2023"
+  },
+  {
+   "h": "Lawton's emergency repair grant for homeowners",
+   "p": "Lawton's Housing and Community Development office describes a Homeowner Emergency Repair grant. The page does not mention roofs by name. Staff decide whether a problem counts as an emergency, so a leaking roof is something to ask about, not something to assume. Household income can be no more than 50 percent of the area median. You must own the home, live in it as your main residence and have clear title. Property taxes, the water bill and any mortgage must be current, and there can be no open code violations or liens. If the repair costs more than $5,000, you pay the difference first, and you also pay for the contractor's quote. A covered repair must go through your home insurance before the city helps. The grant is not repaid, but you must stay in the home for at least one year afterward. Only one repair is allowed in 12 months. The page does not say whether funds are available now.",
+   "src": "https://lawtonok.gov/departments/community-services/housing/homeowner-emergency-repair",
+   "src_name": "City of Lawton, Homeowner Emergency Repair"
+  }
+ ]
+}

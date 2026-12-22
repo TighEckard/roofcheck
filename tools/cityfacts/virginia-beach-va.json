@@ -1,0 +1,27 @@
+{
+ "key": "Virginia Beach|VA",
+ "office": "City of Virginia Beach Permits and Inspections",
+ "src": "https://planning.virginiabeach.gov/permits/building/residential-building-permits",
+ "src_name": "City of Virginia Beach, Residential Building Permits",
+ "facts": [
+  "The city lists roofing replacement among the home projects that need a permit.",
+  "The city's general inspection table shows only a final inspection for roofing.",
+  "Inspections can be scheduled up to five working days ahead, and must be scheduled before 8 a.m. on the day you want.",
+  "The permit holder must supply a ladder or other safe way up if the inspector needs to reach the roof or attic."
+ ],
+ "faq": "Yes, the City of Virginia Beach lists roofing replacement as work that needs a permit, and its general inspection table shows a final inspection.",
+ "notes": [
+  {
+   "h": "The EF-3 tornado of April 30, 2023",
+   "p": "A tornado crossed part of Virginia Beach on April 30, 2023, from 5:48 to 5:53 in the evening. The National Weather Service rated it EF-3, with estimated peak winds of 145 mph, a path 4.5 miles long and a greatest width of 350 yards. It formed over the eastern branch of the Lynnhaven River, moved up River Road, and grew stronger in the Chelsea neighborhood. The worst damage was on Haversham Close, where several homes shifted off their foundations and lost their roofs and upper walls. It then crossed Broad Bay and eastern Bay Island before reaching First Landing State Park and Fort Story. The city counted about 115 damaged homes, and no one was hurt or killed. It was the first EF-3 in Virginia since April 2019. If your home was near this path, ask for records of any roof repair done afterward, and have the attic side checked as well as the shingles.",
+   "src": "https://weather.gov/akq/april302023_tornado",
+   "src_name": "National Weather Service Wakefield, April 30, 2023 Virginia Beach Tornado"
+  },
+  {
+   "h": "Roof work in the city's historic and cultural districts",
+   "p": "Virginia Beach has a set of small historic and cultural districts, many of them centered on a single old house or church. The city's map list includes the Adam Thoroughgood House, Lynnhaven House, Francis Land House, Ferry Plantation House, Upper Wolfsnare House, Old Donation Church, Nimmo Church, the Courthouse area, Church Point Manor and Pembroke Manor. Owners in these districts need approval from the Historical Review Board for exterior changes, repairs and maintenance. The approval is called a certificate of appropriateness, and it must be in hand before a permit can be issued. The board looks at whether the design and materials fit the district, using guidelines from 2021. Applications are due by the 10th of each month and there is no fee. The page does not mention roofs by name, so ask city planning staff how the rule applies to a like-for-like shingle job. Settle that before you order materials or set a start date.",
+   "src": "https://planning.virginiabeach.gov/boards-commissions/historical-review-board",
+   "src_name": "City of Virginia Beach, Historical Review Board"
+  }
+ ]
+}

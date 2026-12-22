@@ -1,0 +1,27 @@
+{
+ "key": "Warren|MI",
+ "office": "City of Warren",
+ "src": "https://warrenmi.qscend.com/311/knowledgebase/article/506",
+ "src_name": "City of Warren, resident questions: re-roofing (updated March 2013)",
+ "facts": [
+  "The city says the building code has specific requirements for re-roofing homes.",
+  "No more than two layers of shingles are allowed.",
+  "Felt paper and rain shield are required, along with proper flashing and venting.",
+  "The city says inspections check that the roof is built properly."
+ ],
+ "faq": "The city's re-roofing answer points to code requirements and inspections, including a two-layer limit on shingles, but it dates from 2013, so confirm the current permit steps with the City of Warren at 586-574-4500.",
+ "notes": [
+  {
+   "h": "Most Warren houses date from 1950 to 1979",
+   "p": "Warren is largely a city of detached houses from the decades after the war. Its housing plan for 2022 to 2026 says 75% of residential properties are detached single-family homes, and another 7% are attached ones. Of the homes that owners live in, 78% were built between 1950 and 1979. Counting everything before 1980, the share rises to 89%, or 33,075 homes. The plan says most families live in decent and safe housing, but that many homes still need repair work. It does not describe roof types. For an owner, the age is the useful part. A house from the 1950s or 1960s may have had several roofs already, so ask how many layers are up there now, because the city allows no more than two layers of shingles. Ask too for a price per sheet to replace bad decking, since its condition often shows only after the old shingles come off. Attic venting is also worth checking on a house of that age.",
+   "src": "https://www.cityofwarren.org/wp-content/uploads/2026/03/22-26-Con-Plan-Final.pdf",
+   "src_name": "City of Warren, 2022-2026 Consolidated Plan"
+  },
+  {
+   "h": "Zero-interest repair loans from the city",
+   "p": "Warren runs a rehabilitation program that lends money to homeowners with low to moderate incomes. The loans carry 0% interest, payment is deferred, and the most you can borrow is $35,000. They can cover code violations, limited general improvements and changes for disability access. The page does not mention roofs by name, so ask whether yours would count. The home must be an owner-occupied single-family house worth no more than $238,000, which the city works out as twice the State Equalized Value. Condos and mobile homes are left out. Your last six house payments must have been on time, property taxes and water bills must be paid, and you need homeowner's insurance. The page, which lists 2026 tax dates, gives a wait of 1 to 6 months, then at least 1 to 3 months of processing. A danger to life or health may move an application up. With a roof that leaks now, ask about that, and do not leave it open while you wait.",
+   "src": "https://www.cityofwarren.org/government/c-e-d-development/community-development-block-%20grant-property-rehabilitation-program",
+   "src_name": "City of Warren, CDBG Property Rehabilitation Program"
+  }
+ ]
+}

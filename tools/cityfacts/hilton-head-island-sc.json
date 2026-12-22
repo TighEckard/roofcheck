@@ -1,0 +1,26 @@
+{
+ "key": "Hilton Head Island|SC",
+ "office": "Town of Hilton Head Island building permit staff",
+ "src": "https://www.hiltonheadislandsc.gov/building/misc.cfm",
+ "src_name": "Town of Hilton Head Island, Miscellaneous Building Permits",
+ "facts": [
+  "The town lists roofing among the jobs that use its miscellaneous building permit application.",
+  "A building permit checklist is required with every application.",
+  "Inspections are scheduled online or by phone at 843-341-4757."
+ ],
+ "faq": "Yes, the Town of Hilton Head Island lists roofing among the work covered by its miscellaneous building permit application.",
+ "notes": [
+  {
+   "h": "The town's roofing certificate uses a 140 mph wind",
+   "p": "Hilton Head Island has its own certificate for roof fasteners, underlayment and shingles. The form, created in August 2025, is based on a 140 mph wind measured as a 3-second gust. A licensed roof contractor signs it to state that the work meets the International Residential Code, the designer's specifications and the shingle maker's instructions. The form asks for the type and number of fasteners. It also asks if the underlayment follows a two-layer method. That method starts with a 19-inch strip at the eaves, followed by 36-inch sheets that each overlap the one below by 19 inches. End laps are 4 inches and are offset by 6 feet. This gives owners a useful checklist for comparing quotes. Ask each bidder to write down the fastener type, the number of fasteners and the underlayment method, then compare those lines with the form. Ask the town whether your job needs the certificate, and keep a signed copy if it does.",
+   "src": "https://hiltonheadislandsc.gov/forms/bldgdev/RoofingCertificate.pdf",
+   "src_name": "Town of Hilton Head Island, Roofing Certificate (form created August 2025)"
+  },
+  {
+   "h": "Town help with roof repairs for lower-income owners",
+   "p": "The Town of Hilton Head Island has a Home Safety and Repair Program that names roofs among the repairs it can cover. The town's flyer describes up to $15,000 in eligible repairs for homeowners who live within town limits. Household income must be at or below 60% of the area median income for Beaufort County. Applicants need to show proof of income and proof that they own the property. Besides roofs, the program covers windows, doors and other parts that keep a home safe and dry. It can also pay to trim or remove trees that threaten the project. The money came from the federal American Rescue Plan Act. The flyer has no date and does not say if applications are being taken now, so call Town Hall at 843-341-4600 before you count on it. If ownership papers are missing or still in a relative's name, ask what proof the town will accept, because that step can take time.",
+   "src": "https://www.hiltonheadislandsc.gov/programs/homesafety/HomeSafetyRepair.pdf",
+   "src_name": "Town of Hilton Head Island, Home Safety and Repair Program flyer"
+  }
+ ]
+}

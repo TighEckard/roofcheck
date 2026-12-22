@@ -1,0 +1,28 @@
+{
+ "key": "Orangevale|CA",
+ "office": "Sacramento County Building Permits and Inspection",
+ "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+ "src_name": "Sacramento County, Building Permits and Inspection Frequently Asked Questions",
+ "facts": [
+  "The county lists a re-roof among the typical projects that need a building permit.",
+  "A residential re-roof with no structural changes can be issued automatically online once the fee is paid.",
+  "To get an inspection for the next day, schedule it by 5 p.m. the day before.",
+  "An OSHA approved ladder must be on site when the inspector needs to reach the roof or attic.",
+  "The county says to call for an inspection before covering any part of the construction."
+ ],
+ "faq": "Yes, Sacramento County lists a re-roof as work that needs a permit, and a home re-roof with no structural changes can be issued online after payment.",
+ "notes": [
+  {
+   "h": "A fallen tree on Madison Avenue in March 2023",
+   "p": "On Thursday, March 16, 2023, a large tree came down on an apartment building in the 9200 block of Madison Avenue in Orangevale. At least two units were damaged and two families had to leave. Metro Fire of Sacramento crews responded, no injuries were reported, and the Red Cross was helping the families. The news report that evening said it was unclear what made the tree fall. It did not describe the damage to the roof or give a wind speed, so it should not be read as a measured windstorm. For a roof owner, the useful point is that a tree can be a threat to a building even when nobody can name the cause. Look at which large trees could reach your roof. If one does hit, stay out of the damaged rooms, take photos when it is safe, and have the roof framing checked as well as the surface.",
+   "src": "https://www.cbsnews.com/amp/sacramento/news/orangevale-large-tree-falls-madison-ave-2-families-displaced",
+   "src_name": "CBS Sacramento, Large tree falls onto Orangevale apartment building, displacing 2 families (March 16, 2023)"
+  },
+  {
+   "h": "Roof shapes in the downtown Orangevale guidelines",
+   "p": "Commercial owners in central Orangevale have a local design document to check. Sacramento County's Downtown Orangevale Commercial Design Guidelines were adopted on January 12, 2016. They cover properties along Greenback Lane from Chestnut Avenue to the Folsom city limits, plus commercial lots on Main Avenue between Orangevale Avenue and Madison Avenue. For new development, the guidelines ask for low-pitched gable roofs with deep eaves. They describe three building styles: Town and Country, California Rancho and Mid-Century Modern. The Rancho style is long and low, one or two stories, and mixes ranch house and hacienda features. The document also recalls Greenback Lane in the 1950s as a palm-lined boulevard with a country feel. We did not find any roofing material named in it. It is aimed at commercial property, not at houses elsewhere in the community. If you own a shop or office on these streets and want to change the roof shape or add a parapet, ask county planning staff first whether the guidelines apply to your project.",
+   "src": "https://planning.saccounty.gov/LandUseRegulationDocuments/Documents/SPA_NPA%20_TitleIV/SPA_NPA_Support_Docs/Downtown%20Orangevale%20Commercial%20Design%20Guidelines%20-%20Final%20Version.pdf",
+   "src_name": "Sacramento County, Downtown Orangevale Commercial Design Guidelines (2016)"
+  }
+ ]
+}

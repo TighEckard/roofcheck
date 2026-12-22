@@ -1,0 +1,29 @@
+{
+ "key": "Huntington|WV",
+ "office": "City of Huntington building permits",
+ "src": "https://www.cityofhuntington.com/assets/pdf/Building_Permit_Application_4.1.24.pdf",
+ "src_name": "City of Huntington, Building Permit Application (April 2024)",
+ "facts": [
+  "Roofing is one of the permit types listed on the city's building permit application.",
+  "All building permits include a $20 application fee.",
+  "Permits are valid for six months.",
+  "The form asks for the contractor's Huntington contractor license number.",
+  "False, incomplete or misleading information on the application is subject to a $500 fine.",
+  "Permit questions go to 304-696-5540 ext. 2003 or permits@huntingtonwv.gov."
+ ],
+ "faq": "Expect to: roofing is a listed permit type on Huntington's building permit application, which carries a $20 application fee, so confirm your job with the permit office at 304-696-5540 ext. 2003.",
+ "notes": [
+  {
+   "h": "Record 92 mph gust on April 2, 2024",
+   "p": "The storms of April 2, 2024 set a wind record at Huntington Tri-State Airport. The weather station there measured a gust of 92 mph, the highest ever recorded at that station and the highest official gust of the event. The National Weather Service found a path of straight-line wind damage from the airport east to Harvey Road. At 10:34 AM an EF1 tornado with peak winds of 100 mph hit along 5th Street Road, on the Wayne and Cabell county line, where several structures were damaged or destroyed. Minutes later a second EF1, with peak winds of 105 mph, ran 4.2 miles north of Pea Ridge in Cabell County. It lifted part of a business roof, and a fallen tree damaged the roof of an apartment complex. In all, 17 tornadoes were confirmed that day in the area this weather office covers. If your roof dates from before the storm, ask a roofer to look for creased or loose shingles and lifted flashing.",
+   "src": "https://www.weather.gov/rlx/2024-April-2-Severe",
+   "src_name": "National Weather Service Charleston WV, April 2, 2024 Tornadoes and Wind Damage"
+  },
+  {
+   "h": "Slate and tile roofs around Ritter Park",
+   "p": "The Ritter Park Historic District shows how varied older roofs in Huntington can be. The city bought the park land in 1908, and the park opened in September 1913. Most houses in the district were built between about 1913 and 1925, with some later ones into the 1930s. The National Register nomination lists 73 contributing resources, and the styles include Colonial Revival, Tudor Revival, Craftsman, Prairie School and Italian Renaissance Revival. Several houses are described with slate roofs, and others have red or green tile. The document also notes tin on some porches, flat roofs on some garages, and hipped, gabled and gambrel shapes. A house with a slate main roof and a metal porch roof needs two kinds of repair, so ask for a separate price for each part. Before you give up on old slate or tile, get a quote for replacing only the broken pieces. Also ask the city if any historic review applies to your address.",
+   "src": "https://wvculture.org/wp-content/uploads/2021/03/Ritter-park-historic-district.pdf",
+   "src_name": "West Virginia Department of Arts, Culture and History, Ritter Park Historic District nomination"
+  }
+ ]
+}
