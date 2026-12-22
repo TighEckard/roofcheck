@@ -1,0 +1,28 @@
+{
+ "key": "Germantown|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Germantown is unincorporated, so Montgomery County's permitting department sets the rules.",
+  "The county lists a roof job that replaces the covering only under work that needs no permit.",
+  "Exempt work must still meet the building code and other local requirements.",
+  "Homeowners association rules also apply, even when no county permit is needed.",
+  "For permit questions, the county says to call MC 311 at 240-777-0311."
+ ],
+ "faq": "Not if only the roof covering is being replaced: Germantown is unincorporated, and Montgomery County lists \"roof (covering only)\" among projects that need no permit.",
+ "notes": [
+  {
+   "h": "Tornadoes next door on June 5, 2024",
+   "p": "Germantown sits close to two places struck by tornadoes on June 5, 2024: Poolesville and Gaithersburg. The National Weather Service rated both EF-1. The Poolesville tornado came first, from 7:01 PM to 7:27 PM, with estimated peak winds of 105 mph along a 9.1-mile path. The Gaithersburg one began at 7:27 PM and lasted until 8:03 PM, reaching an estimated 95 mph over 15.2 miles. Its survey tells the more important story for homeowners. Seven houses were condemned after trees and branches fell on them, and five people were hurt when a tree came down on a home on Dogwood Drive. The survey summary does not list a separate Germantown tornado, so these figures belong to its neighbors. Still, the lesson carries over to any Germantown lot with tall trees near the house: have weak or leaning trees looked at before storm season, because the roof covering can do little against a falling trunk.",
+   "src": "https://weather.gov/lwx/June052024Tornado",
+   "src_name": "National Weather Service Baltimore/Washington, June 5, 2024 Tornadoes"
+  },
+  {
+   "h": "The county repair loan is paused",
+   "p": "Montgomery County has a Single-Family Rehabilitation Loan Program that lists roofing among the repairs it can pay for, and Germantown homes fall inside its area. Right now it is closed. The county housing department says it is not taking new applications until further notice and tells people to watch the program page for a restart. It is worth knowing the terms in case it reopens. There is no fixed maximum loan; a county specialist sets the amount from the repairs the house needs. Interest is described as low, terms go up to 20 years and monthly payments follow the owner's ability to pay. Applicants must own the home, must have lived in it for at least two years and must be within the income limits. The home's latest tax assessed value cannot be above $450,000, a cap that may rule out some detached houses. Anyone with an active leak should not plan around this money until the county announces a new round.",
+   "src": "https://montgomerycountymd.gov/DHCA/housing/singlefamily/singlefamily_rehab",
+   "src_name": "Montgomery County DHCA, Single-Family Rehabilitation Loan Program"
+  }
+ ]
+}

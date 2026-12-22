@@ -1,0 +1,26 @@
+{
+ "key": "Portland|ME",
+ "office": "City of Portland Permitting and Inspections Department",
+ "src": "https://content.civicplus.com/api/assets/27a37d0e-5c83-430a-992b-f1941fd2f302",
+ "src_name": "City of Portland, Maine, Building Permit Frequently Asked Questions (rev. 12/1/2025)",
+ "facts": [
+  "Portland does not require a building permit to re-shingle a roof, as long as nothing structural changes.",
+  "Work that is exempt from a permit still has to meet the building code.",
+  "Historic preservation standards can apply even when no building permit is needed."
+ ],
+ "faq": "No, the city says re-shingling a roof in Portland, Maine is exempt from a building permit if no structural changes are made, though code and historic preservation rules can still apply.",
+ "notes": [
+  {
+   "h": "Portland's strongest gusts on record",
+   "p": "The National Weather Service keeps a list of Portland's strongest wind gusts, drawn from records that go back to 1872. At the top is 78 mph on February 25, 2010, and the true peak may have been higher because the power failed after that reading. Three storms share second place at 76 mph: November 20, 1945, March 3, 1947, and Hurricane Donna on September 12, 1960. Hurricane Gloria reached 70 mph in September 1985. More recent entries include 69 mph on October 30, 2017, 62 mph on October 17, 2019, and 64 mph on December 23, 2022. What stands out is the calendar. Named hurricanes make up only part of the list, and several of the highest readings came between late October and early March, when cold shingles are brittle and repairs are harder to schedule. An early fall look at ridge caps, flashing and loose tabs fits that pattern better than waiting for spring.",
+   "src": "https://www.weather.gov/media/gyx/climo/PWM_Strongest_Wind_Gusts.pdf",
+   "src_name": "National Weather Service Gray, PWM Strongest Wind Gusts"
+  },
+  {
+   "h": "New design manual for historic properties",
+   "p": "Owners in Portland's historic districts should check which edition of the city's design manual applies before choosing roof materials. The Historic Resources Design Manual explains how the preservation standards in the land use code are applied. It first took effect in 1990 with the start of the Historic Preservation Program, got a light update in 1992, and had no full revision after that. The city held four Historic Preservation Board workshops between November 2024 and November 2025, then released a final draft on January 7, 2026. Public comments closed on January 31, 2026. The project page says edits would follow before a public hearing on adoption, and it did not list a hearing date when we checked. The rewrite has separate chapters for changes to contributing and noncontributing properties, so a building's status matters. Ask the city's preservation staff for that status and the current manual before ordering anything visible from the street.",
+   "src": "https://engage.zencity.io/portland/en/projects/historic-resources-design-manual-update",
+   "src_name": "City of Portland, Maine, Historic Resources Design Manual Update"
+  }
+ ]
+}

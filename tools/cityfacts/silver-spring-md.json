@@ -1,0 +1,27 @@
+{
+ "key": "Silver Spring|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Silver Spring has no city government of its own, so Montgomery County handles building permits.",
+  "\"Roof (covering only)\" appears on the county's list of home projects that do not need a permit.",
+  "Work without a permit still has to follow the building code and other local rules.",
+  "The county takes permit questions through MC 311 at 240-777-0311."
+ ],
+ "faq": "No county permit is needed when only the roof covering is replaced, according to Montgomery County, which handles permits for unincorporated Silver Spring.",
+ "notes": [
+  {
+   "h": "One minute on Dennis Avenue",
+   "p": "On Monday, June 19, 2017, a tornado touched down along Dennis Avenue in Silver Spring. It lasted from 3:48 p.m. to 3:49 p.m., and its estimated peak winds were only 70 mph, which put it at EF-0, the bottom of the scale. The harm was still serious. FOX 5 reported that the worst of the storm went through the Northwood Park neighborhood, where the roof of one home caved in and a side wall appeared to have shifted off its foundation. Two homes were condemned. Two people went to the hospital as a precaution and were later released. A low rating, in other words, did not mean light damage for the houses in the way. If a storm passes over your street, check the attic with a flashlight for new daylight, wet insulation or cracked rafters, and stay out of any room where the ceiling is sagging until someone qualified has looked at it.",
+   "src": "https://fox5dc.com/weather/tornado-confirmed-in-silver-spring",
+   "src_name": "FOX 5 DC, Tornado confirmed in Silver Spring"
+  },
+  {
+   "h": "Solar on a roof in the Linden district",
+   "p": "Parts of Silver Spring are county historic districts, and roof changes there can need a Historic Area Work Permit. A June 26, 2024 case from the Linden Historic District gives a good picture of how solar is handled. The owner of a 1959 former ranch house on Salisbury Road, which had gained a second story in 2023, asked to put 31 panels on an asphalt shingle roof. The house counts as non-contributing, meaning it is not one of the buildings that give the district its historic character. County preservation staff recommended approval with one condition: the applicant had to confirm that a rear panel that seemed to cross a roof valley could really be installed. The staff report also points to a county policy, numbered 20-01, that sets out preferred panel locations and deals with permits for panels on visible front or side slopes. Before signing a solar contract in Linden, have the layout drawn with valleys and street-facing slopes clearly marked.",
+   "src": "https://montgomeryplanning.org/wp-content/uploads/2024/06/I.J-2106-Salisbury-Road-Silver-Spring-1073361.pdf",
+   "src_name": "Montgomery County Historic Preservation Commission, 2106 Salisbury Road staff report"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "key": "Amherst|NY",
+ "office": "Town of Amherst Building Department",
+ "src": "https://amherst.ny.us/pdf/building/pa/250114_pa_roofing.pdf",
+ "src_name": "Town of Amherst, Roofing permit application (2025)",
+ "facts": [
+  "The town uses a dedicated roofing permit, which must be processed before any work starts.",
+  "An overlay is allowed only up to a maximum of two layers.",
+  "The 2025 form sets the residential fee at $75.",
+  "Inspection requests need 24 hours' notice, and the town may reject work that was covered up or finished without inspection.",
+  "Contractors must show proof of workers' compensation and state disability insurance."
+ ],
+ "faq": "Yes, the Town of Amherst requires a roofing permit to be processed before work starts, and its 2025 form lists a $75 residential fee.",
+ "notes": [
+  {
+   "h": "Interest-free town loans of up to $30,000",
+   "p": "Amherst's Housing Rehabilitation Program names roof and gutter replacement among its typical repairs. Eligible owners can borrow up to $30,000, or their available equity, without interest or monthly payments. The balance comes due when the home is sold, refinanced, transferred or no longer the owner's main residence. Veterans, active military members and surviving spouses may receive the first $5,000 as a grant that is forgiven at 20% a year, while funds last. The June 2026 sheet sets the household income limit at $56,850 for one person and $81,200 for four. You must have owned the one- or two-family home for at least two years, be current on taxes and loans, and have no reverse mortgage. Homes in the Village of Williamsville also qualify. A roof leak that is damaging living space is treated as an emergency, so mention it when you call, since a waiting list can apply.",
+   "src": "https://www.amherst.ny.us/pdf/commdev/260603_hrp.pdf",
+   "src_name": "Town of Amherst, Housing Rehabilitation Program information sheet (June 2026)"
+  },
+  {
+   "h": "When wind opened the UB bookstore roof",
+   "p": "On Sunday, February 24, 2019, a windstorm pulled apart the roof of the University at Buffalo bookstore on the north campus in Amherst. The local public radio station reported that the store was closed at the time and nobody was hurt. The university then kept it shut until further notice while the damage was reviewed, and some of the skylights had to be replaced. Elsewhere at UB, mostly on the same campus, the storm blew out a couple of windows and damaged doors, at a cost of about $10,000. The story gives no wind speed for the campus. For homeowners in town, the skylights are a useful detail: roof openings have their own flashing and seals, and they can suffer even when the damage began somewhere else on the roof. After a big blow, check around skylights, vents and edges as well as the open shingle field.",
+   "src": "https://www.btpm.org/education/2019-02-25/ubs-bookstore-roof-pulled-apart-by-wind-storm-on-amherst-campus",
+   "src_name": "Buffalo Toronto Public Media (WBFO), UB's bookstore roof pulled apart by wind storm on Amherst campus"
+  },
+  {
+   "h": "What the roofing form asks you to know",
+   "p": "Amherst's roofing application wants more than an address and a price. The 2025 version asks for the number of squares, roof pitch, shingle manufacturer, warranty, deck material and weight per square. It also asks for the wind rating under ASTM D3161, a test standard for shingles, and for the linear feet of ice and water shield. You have to mark the job as a full tear-off, partial tear-off, overlay or repair. Flat roofs need a slope of at least a quarter inch per foot. The form also covers asbestos: a survey is generally expected before work begins, with exemptions that include structures begun on or after January 1, 1974, and owners of one- and two-family homes who hire a contractor without directing the work. That 2025 form expired on December 31, 2025, so get the current one. A written quote that already contains these details makes the paperwork much easier.",
+   "src": "https://amherst.ny.us/pdf/building/pa/250114_pa_roofing.pdf",
+   "src_name": "Town of Amherst, Roofing permit application (2025)"
+  }
+ ]
+}

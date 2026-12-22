@@ -1,0 +1,27 @@
+{
+ "key": "Nashua|NH",
+ "office": "City of Nashua Department of Building Safety",
+ "src": "https://nashuanh.gov/FAQ.aspx?QID=88",
+ "src_name": "City of Nashua, Building Safety FAQs",
+ "facts": [
+  "Nashua does not require a permit to re-roof a one- or two-family home, but the work must follow the current building code.",
+  "New shingles may go over old ones only if there is a single existing layer.",
+  "If the roof is stripped, ice and water shield is required on the first 3 feet, with at least 15-pound felt under the rest of the shingles.",
+  "Commercial roofs and residential buildings with more than two units need a permit and a structural engineer's letter saying the building can carry the new roofing."
+ ],
+ "faq": "No permit is required to re-roof a one- or two-family home in Nashua, but larger residential buildings and commercial roofs do need one.",
+ "notes": [
+  {
+   "h": "Sixty pounds of snow per square foot",
+   "p": "Nashua publishes the loads that buildings in the city have to be designed for. The ground snow load is 60 pounds per square foot at an elevation of 400 feet. That is not the same as the load on your roof. The city explains that the roof figure is worked out by applying adjustment factors from the ASCE/SEI 7 standard and the International Building Code to the ground number. The ultimate design wind speed is listed as 100 mph, taken from the 2024 edition of the building code. Frost is assumed to reach at least 48 inches below grade, which matters for porch and addition footings more than for shingles. These numbers become important if you plan to add weight, such as a second layer of roofing, heavier material or solar panels. In that case, ask for the load calculation in writing and check that it starts from the city's 60-pound figure.",
+   "src": "https://nashuanh.gov/283",
+   "src_name": "City of Nashua, What are the Structural Loads for Nashua?"
+  },
+  {
+   "h": "West Hollis Street, August 2020",
+   "p": "A line of strong storms crossed Greater Nashua on the afternoon of Sunday, August 23, 2020. In the city, trees and a utility pole fell on West Hollis Street at Skyline Drive and closed the road, with traffic sent around through Westgate Village, Main Dunstable Road and Gilson Road. A large tree also blocked River Pines Boulevard in the River Pines mobile home park. The Nashua Telegraph reported about 1,000 Eversource outages among the utility's roughly 43,000 Nashua customers. Some residents thought they had seen a microburst, a short and intense burst of wind, but the article gave no measured wind speed. It did not report roof damage in Nashua either. The lesson for homeowners is about trees: summer wind here brought down large ones on a main road and inside a residential park. Have limbs that reach over the roof checked before thunderstorm season.",
+   "src": "https://www.nashuatelegraph.com/local-news-test/2020/08/24/strong-sunday-afternoon-storms-wreak-havoc-in-greater-nashua/",
+   "src_name": "Nashua Telegraph, Strong Sunday afternoon storms wreak havoc in Greater Nashua"
+  }
+ ]
+}

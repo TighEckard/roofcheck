@@ -1,0 +1,33 @@
+{
+ "key": "Deerfield Beach|FL",
+ "office": "City of Deerfield Beach Building Department",
+ "src": "https://www.deerfield-beach.com/DocumentCenter/View/20481/DFB-Roofing-Checklist",
+ "src_name": "City of Deerfield Beach, Roofing Checklist",
+ "facts": [
+  "The city has a roofing permit checklist that calls for a signed, notarized Broward County permit application plus the HVHZ Uniform Roof Permit Application.",
+  "Roof coverings and rooftop products such as vents and skylights need a Florida Product Approval or a Miami-Dade NOA.",
+  "A Notice of Commencement is due before the first inspection when the work is over $5,000.",
+  "The job value must be on the application, and the city may ask for an itemized cost breakdown."
+ ],
+ "faq": "Yes, Deerfield Beach handles roofing through a building permit, and its checklist asks for a notarized Broward County application and the hurricane zone roof form.",
+ "notes": [
+  {
+   "h": "Paperwork for a hurricane zone roof",
+   "p": "Deerfield Beach reviews roofs under Florida's High-Velocity Hurricane Zone rules, and its roofing checklist shows what that means in practice. Along with the permit forms, the file must include an owner's notification on roofing considerations and an asbestos statement. Wind pressures have to come from the RAS 127 or RAS 128 standards or from engineering calculations. Tile roofs get extra scrutiny. One of the accepted calculation methods, Method 2, can be used only in Broward's Exposure C, while Method 3 compares the uplift resistance in the product approval with the resistance the roof needs. For homes insured for $300,000 or more, there is also a hurricane mitigation affidavit, which has to be completed before the final building inspection. If your home is near that value, raise the affidavit when you ask for bids, because the extra work it may bring can change the price. Ask to see the product approval for your exact tile, shingle or metal panel too.",
+   "src": "https://www.deerfield-beach.com/DocumentCenter/View/20481/DFB-Roofing-Checklist",
+   "src_name": "City of Deerfield Beach, Roofing Checklist"
+  },
+  {
+   "h": "Wilma's gusts just to the south",
+   "p": "Hurricane Wilma reached Deerfield Beach from the west. It came ashore on Florida's southwest coast as a Category 3 storm shortly before 7 AM on Monday, October 24, 2005, then crossed the state. The National Weather Service in Miami has no reading for Deerfield Beach on its Wilma page, but the stations nearby are telling. Pompano Beach, the next city south, had sustained winds of 83 mph and a peak gust of 98 mph before its instrument failure left the record incomplete. Fort Lauderdale logged a 99 mph gust at 8:30 AM. To the north, Palm Beach International reached 101 mph at 9:14 AM. The agency found the heaviest structural damage in Broward and Palm Beach counties, and Deerfield Beach lies right by the line between them. Homeowners who watch only the ocean side should take note: a storm from the Gulf can test the west-facing slopes first, so those edges and ridges deserve the same care.",
+   "src": "https://www.weather.gov/mfl/wilma",
+   "src_name": "National Weather Service Miami, Hurricane Wilma"
+  },
+  {
+   "h": "The 2016 storm on NW 2nd Way",
+   "p": "It does not take a hurricane to tear up a roof in Deerfield Beach. Around 5:15 p.m. on Wednesday, May 18, 2016, a thunderstorm swept through the 400 block of NW 2nd Way. CBS Miami reported that the wind pulled a carport off one house and threw it onto the house next door. A neighbor described seeing the roof snatched up into the air. The same storm snapped a couple of trees and tossed a large shed from one yard into another. No one was hurt, and the report gives no measured wind speed. What stands out is that the loose structures did the harm. Carports, patio covers and sheds catch wind from below, and once they break free they can land on a perfectly sound roof. Before the summer storm season, check how your carport is tied to the house and to its posts, and look over the flashing where the two roofs meet.",
+   "src": "https://cbsnews.com/miami/news/thunderstorm-wind-damage-in-deerfield-beach-damages-a-few-homes-property",
+   "src_name": "CBS Miami, Thunderstorm Wind Damage In Deerfield Beach Damages A Few Homes, Property"
+  }
+ ]
+}

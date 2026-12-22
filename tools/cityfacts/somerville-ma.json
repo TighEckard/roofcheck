@@ -1,0 +1,29 @@
+{
+ "key": "Somerville|MA",
+ "notes": [
+  {
+   "h": "City loans that name leaking roofs",
+   "p": "Missing shingles, damaged shingles and roof leaks are all named as health and safety repairs in Somerville's Home Improvement Program. That category allows a loan of up to $50,000 per unit. The program fits the city's multifamily housing, since buildings with up to seven units can qualify whether the owner lives there or rents them out. Income is capped at 80% of the area median, shown as $96,000 for one person and $137,100 for four. In most buildings, 51% of the units must be occupied by eligible households; in a two-unit building, one is enough. Rents in participating units must stay at affordable levels. Nothing is due until the property is sold, transferred or refinanced for cash, and a mortgage is recorded to secure the loan. The page does not state an interest rate. Interested owners fill in an online form and go on a waitlist, so this is not a route for a roof that is leaking tonight.",
+   "src": "https://www.somervillema.gov/housingrehabilitation",
+   "src_name": "City of Somerville, Home Improvement Program"
+  },
+  {
+   "h": "A metal roof that went before the preservation commission",
+   "p": "One recent case shows how Somerville handles roofing on a locally designated historic house. The owner of a Victorian Gothic house near Davis Square, dating from around 1860, replaced an asphalt roof with aluminum shingles in December 2025. City staff wrote it up in a March 2026 memo as a request for approval after the fact, because the material had changed. The memo cites the city's design guidelines, which ask owners to keep the original covering where they can and otherwise to match the old roof in composition, color, size, shape, texture and detail. Staff found that the roof's shape, eaves and ridge were kept but that the new material did not match in composition. The memo predates the April 7, 2026 hearing and does not give the outcome. If your house is a local historic property, get the commission's answer before the old shingles come off, especially when you want metal in place of asphalt.",
+   "src": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-03/Morrison197_HP25-000116_StaffMemo03302026.pdf",
+   "src_name": "City of Somerville, Historic Preservation Commission staff memo (March 30, 2026)"
+  },
+  {
+   "h": "Who can pull the permit on a two-family or a triple-decker",
+   "p": "In Somerville the number of units decides who may apply for a building permit. An owner who lives in a one- or two-family home can apply personally. With three or more units, or a commercial building, a licensed contractor has to do it. The Building Division says a permit is required to alter or repair a structure, must be in hand before work begins, and must be displayed at the site. Its page exempts ordinary repairs such as painting and tiling but does not mention roofing, so call to confirm what your job needs. Applications go through the city's CitizenServe portal. Contractors submit a construction supervisor license, proof of insurance and a signed contract, plus home improvement registration when the building has one to four units and is owner-occupied. Work is allowed from 7 a.m. to 7 p.m. on weekdays and from 9 a.m. to 7 p.m. on Saturdays, which is worth telling close neighbors before a tear-off.",
+   "src": "https://somervillema.gov/departments/isd/building-division",
+   "src_name": "City of Somerville, ISD Building Division"
+  },
+  {
+   "h": "Design loads for flat roofs and stepped additions",
+   "p": "Snow is the number to check first on a flat Somerville roof. The state building code, now in its 10th edition, lists the city at 40 pounds per square foot of ground snow and sets 30 as the least a flat roof may be designed for. If the engineer's calculation from the ground figure comes out higher, the higher value wins. Buildings with roofs at different heights get extra attention, because wind can pile a drift against the taller wall and the code adds a surcharge on the lower roof for it. That applies to a rear addition below the main roof, or a low building beside a tall one. Listed wind speeds are 109, 119, 128 and 133 mph for risk categories I through IV. Before adding a deck, solar panels or another roofing layer, ask an engineer whether the existing framing meets those loads.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Massachusetts 780 CMR, 10th Edition, Chapter 16 Structural Design"
+  }
+ ]
+}
