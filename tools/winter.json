@@ -5,7 +5,7 @@
   "office": "Twin Cities/Chanhassen, MN",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T12:00:00-06:00",
-  "headline": "WINTER STORM WARNING NOW IN EFFECT FROM 6 AM WEDNESDAY TO 6 AM CST THURSDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 3 AM WEDNESDAY TO 9 AM CST THURSDAY",
   "counties": [
    "Chisago",
    "Hennepin",
@@ -119,7 +119,10 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a906de35993cb369d96c826a1250566433acf07a.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a906de35993cb369d96c826a1250566433acf07a.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a906de35993cb369d96c826a1250566433acf07a.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a906de35993cb369d96c826a1250566433acf07a.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.002.1"
   ]
  },
  {
@@ -178,6 +181,264 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b39b25530b72cf2e220f8d7e3b6188abcfa2e35a.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6871cb44fb97e4a580e887bb40b4137c974bc7dd.003.1"
+  ]
+ },
+ {
+  "slug": "2026-12-22-high-wind-warning-los-angeles-oxnard-ca",
+  "event": "High Wind Warning",
+  "office": "Los Angeles/Oxnard, CA",
+  "start": "2026-12-22T10:37:00-08:00",
+  "end": "2026-12-22T18:00:00-08:00",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 6 PM PST THIS EVENING",
+  "counties": [
+   "Western Antelope Valley Foothills",
+   "Santa Ynez Mountains Eastern Range",
+   "Santa Barbara County Interior Mountains",
+   "Southern Ventura County Mountains",
+   "Western San Gabriel Mountains and Highway 14 Corridor",
+   "Eastern San Gabriel Mountains"
+  ],
+  "cities": [
+   [
+    "Alhambra",
+    "CA"
+   ],
+   [
+    "Altadena",
+    "CA"
+   ],
+   [
+    "Arcadia",
+    "CA"
+   ],
+   [
+    "Azusa",
+    "CA"
+   ],
+   [
+    "Baldwin Park",
+    "CA"
+   ],
+   [
+    "Bell Gardens",
+    "CA"
+   ],
+   [
+    "Bellflower",
+    "CA"
+   ],
+   [
+    "Burbank",
+    "CA"
+   ],
+   [
+    "Camarillo",
+    "CA"
+   ],
+   [
+    "Carson",
+    "CA"
+   ],
+   [
+    "Cerritos",
+    "CA"
+   ],
+   [
+    "Compton",
+    "CA"
+   ],
+   [
+    "Covina",
+    "CA"
+   ],
+   [
+    "Diamond Bar",
+    "CA"
+   ],
+   [
+    "Downey",
+    "CA"
+   ],
+   [
+    "East Los Angeles",
+    "CA"
+   ],
+   [
+    "El Monte",
+    "CA"
+   ],
+   [
+    "Florence-Graham",
+    "CA"
+   ],
+   [
+    "Gardena",
+    "CA"
+   ],
+   [
+    "Glendale",
+    "CA"
+   ],
+   [
+    "Glendora",
+    "CA"
+   ],
+   [
+    "Hacienda Heights",
+    "CA"
+   ],
+   [
+    "Hawthorne",
+    "CA"
+   ],
+   [
+    "Huntington Park",
+    "CA"
+   ],
+   [
+    "Inglewood",
+    "CA"
+   ],
+   [
+    "La Mirada",
+    "CA"
+   ],
+   [
+    "La Puente",
+    "CA"
+   ],
+   [
+    "Lakewood",
+    "CA"
+   ],
+   [
+    "Lancaster",
+    "CA"
+   ],
+   [
+    "Lompoc",
+    "CA"
+   ],
+   [
+    "Long Beach",
+    "CA"
+   ],
+   [
+    "Los Angeles",
+    "CA"
+   ],
+   [
+    "Lynwood",
+    "CA"
+   ],
+   [
+    "Montebello",
+    "CA"
+   ],
+   [
+    "Monterey Park",
+    "CA"
+   ],
+   [
+    "Norwalk",
+    "CA"
+   ],
+   [
+    "Oxnard",
+    "CA"
+   ],
+   [
+    "Palmdale",
+    "CA"
+   ],
+   [
+    "Paramount",
+    "CA"
+   ],
+   [
+    "Pasadena",
+    "CA"
+   ],
+   [
+    "Pico Rivera",
+    "CA"
+   ],
+   [
+    "Pomona",
+    "CA"
+   ],
+   [
+    "Rancho Palos Verdes",
+    "CA"
+   ],
+   [
+    "Redondo Beach",
+    "CA"
+   ],
+   [
+    "Rosemead",
+    "CA"
+   ],
+   [
+    "Rowland Heights",
+    "CA"
+   ],
+   [
+    "San Gabriel",
+    "CA"
+   ],
+   [
+    "Santa Barbara",
+    "CA"
+   ],
+   [
+    "Santa Clarita",
+    "CA"
+   ],
+   [
+    "Santa Maria",
+    "CA"
+   ],
+   [
+    "Santa Monica",
+    "CA"
+   ],
+   [
+    "Simi Valley",
+    "CA"
+   ],
+   [
+    "South Gate",
+    "CA"
+   ],
+   [
+    "South Whittier",
+    "CA"
+   ],
+   [
+    "Thousand Oaks",
+    "CA"
+   ],
+   [
+    "Torrance",
+    "CA"
+   ],
+   [
+    "Ventura",
+    "CA"
+   ],
+   [
+    "West Covina",
+    "CA"
+   ],
+   [
+    "Whittier",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01abf8eed76a314040fd8855113ef51e70ac2ee5.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01abf8eed76a314040fd8855113ef51e70ac2ee5.005.1"
   ]
  },
  {
