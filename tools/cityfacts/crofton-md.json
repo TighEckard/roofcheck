@@ -1,0 +1,27 @@
+{
+ "key": "Crofton|MD",
+ "office": "Anne Arundel County Department of Inspections and Permits",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "Crofton is unincorporated, so roof permits are an Anne Arundel County matter.",
+  "The county says replacing shingles only does not require a permit.",
+  "A building permit is required when both sheathing and shingles are replaced, or when trusses are replaced.",
+  "That work goes under the county's Residential Single Family Dwelling Permit."
+ ],
+ "faq": "Not for shingles alone: Anne Arundel County, which covers unincorporated Crofton, requires a building permit only when the job also replaces sheathing or involves new trusses.",
+ "notes": [
+  {
+   "h": "Two building waves, and as many townhouses as detached homes",
+   "p": "Crofton's houses arrived in two big waves. The 2020-2024 American Community Survey estimates 10,850 homes here, with 27.5 percent built in the 1970s and 28.1 percent in the 1990s. Another 12.4 percent date from the 1960s, and almost nothing is older than that. The split by type is just as striking: 45.8 percent are detached houses and 45.9 percent are attached homes such as townhouses. About 82 percent of occupied homes are lived in by their owners. For a roof, the type of house matters as much as the decade. A detached house has its own edges all the way around. A townhouse roof usually meets a neighbor's at a shared wall, so flashing and shingle lines have to work for both sides. If you own an attached home, photograph that joint before work starts and tell the neighbor the dates. In a house from the 1970s, ask how many times the roof has been replaced and whether the original decking is still there.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2420875_ACS_2020-2024.PDF",
+   "src_name": "Maryland Department of Planning, 2020-2024 American Community Survey, Crofton CDP"
+  },
+  {
+   "h": "Check the Crofton covenants as well as the county",
+   "p": "A county answer of no permit may not be the last word in Crofton. The Crofton Civic Association runs a Covenant Review Committee, known as the CRC, and its May 2017 newsletter reminded residents that home improvement projects may need the committee's review. The newsletter pointed owners to the association's website for a summary of what to submit to get a project approved. It also urged people to be careful in choosing a contractor. The newsletter does not mention roofs by name, and it is several years old, so ask the association two things before you order materials: does your address fall under its covenants, and does a new roof need review? Raise the question even for a like-for-like job, and be ready to name the shingle style and color. Some homes may answer to a separate townhouse or condominium association instead. Get any approval in writing and keep it with your contract, since a permit rule and a covenant are two separate things.",
+   "src": "https://www.croftoncommunity.org/_files/ugd/c759a7_799129d014c94db6b635d1a3dee577e5.pdf",
+   "src_name": "Crofton Civic Association, May 2017 newsletter"
+  }
+ ]
+}

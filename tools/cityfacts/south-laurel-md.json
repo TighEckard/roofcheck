@@ -1,0 +1,26 @@
+{
+ "key": "South Laurel|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",
+ "src": "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/when-permit-required",
+ "src_name": "Prince George's County DPIE, When Is a Permit Required?",
+ "facts": [
+  "South Laurel lies outside the City of Laurel, so permits come from Prince George's County, not Laurel city hall.",
+  "The county's chart shows no permit and no plans for replacing roof shingles when no structural repair is involved.",
+  "Replacing roof sheathing is listed as needing a building permit, with plans."
+ ],
+ "faq": "Not for shingles alone with no structural repair, according to Prince George's County, which covers unincorporated South Laurel; replacing the roof sheathing does need a building permit.",
+ "notes": [
+  {
+   "h": "More than half of South Laurel's homes are in larger buildings",
+   "p": "South Laurel has a Laurel address but a housing mix of its own. The 2019-2023 American Community Survey estimates 11,450 homes in the community, and about 53 percent of them are in buildings with five or more units. Detached houses make up 29.5 percent and attached homes 15.1 percent. Owners live in roughly 40 percent of occupied homes. The busiest building years were the 1970s, with 25.9 percent of homes, followed by the 1960s with 19.6 percent. So the first roof question here is often who is responsible for it. In a condominium building the association normally looks after the roof, and a leak on the top floor should be reported to it in writing right away. Owners of townhouses should read their documents, because the duty can fall either way. If you own a detached house from the 1960s or 1970s, it has probably had more than one roof already, so ask for the decking to be checked before a price is fixed.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2019-2023/PLACE_2473650_ACS_2019-2023.PDF",
+   "src_name": "Maryland Department of Planning, 2019-2023 American Community Survey, South Laurel CDP"
+  },
+  {
+   "h": "Three county historic sites show three old roof shapes",
+   "p": "Some of the oldest roofs around South Laurel belong to houses in the county's inventory of historic sites, which places all three below in the Laurel vicinity. Montpelier, at 9650 Muirkirk Road, dates from about 1783 and is now a house museum. Its center block has a hip roof, meaning all four sides slope down to the walls. Snow Hill, at 13301 Laurel-Bowie Road, was built between 1799 and 1801 with a gambrel roof, the barn-like shape with two slopes on each side, broken up by shed-roofed dormers. Oaklands, on Oaklands Manor Drive, went up in 1792 and gained a mansard roof around 1870, which turned its top level into a full third floor. The same shapes turn up on much newer houses. Each has its own weak spots: the long ridges on a hip, the change of slope on a gambrel, and the joints where dormers meet the roof. If your house has any of these, ask for those areas to be photographed during an inspection.",
+   "src": "https://www.pgplanning.org/wp-content/uploads/2024/04/Historic-Sites-pp.024-080-compressed.pdf",
+   "src_name": "Prince George's County Planning Department, inventory of historic sites, pages 24-80"
+  }
+ ]
+}

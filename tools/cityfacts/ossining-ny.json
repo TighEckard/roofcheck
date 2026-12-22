@@ -1,0 +1,31 @@
+{
+ "key": "Ossining|NY",
+ "office": "Village of Ossining Building Department",
+ "src": "https://www.villageofossiningny.gov/building-department",
+ "src_name": "Village of Ossining, Building Department",
+ "facts": [
+  "The Village of Ossining takes building permit applications online through Municity/CitySquared.",
+  "The department's main page does not say whether a roof replacement needs a permit, so ask before work starts: Permits@villageofossiningny.gov or (914) 941-3199.",
+  "Inspection requests have their own address, PermitInspections@villageofossiningny.gov."
+ ],
+ "notes": [
+  {
+   "h": "The microburst of July 2011",
+   "p": "At the end of July 2011 a violent storm tore through Ossining, and the National Weather Service concluded it was a microburst, a tight column of air that drops fast and spreads out when it hits the ground. Patch traced its path in a report posted July 31, 2011. It began on the Croton River along Route 9 and pushed southeast into central Ossining. Trees were ripped apart on Cedar Lane Terrace and Meadowbrook Drive. Route 9 stayed shut for a second evening between Cedar Lane and the Croton border, and Croton Avenue was closed too. Thousands of customers in Ossining and Croton lost power at first, though by 8:30 p.m. on the evening covered by the report only 22 in the village were still out. The report gives no wind speed. Damage from this kind of storm can be very patchy, so one street may lose limbs while the next looks untouched. After a storm like that, check your own roof instead of judging by the block.",
+   "src": "https://patch.com/new-york/ossining/microburst-to-blame-for-ossining-storm-damage",
+   "src_name": "Ossining Patch, Microburst to blame for Ossining storm damage"
+  },
+  {
+   "h": "Old buildings, two historic districts",
+   "p": "Ossining keeps a public list of its landmarks, and it is worth a look before you plan exterior work on an older house. The village has two local historic districts. Sparta was designated on May 6, 1975. The Downtown Historic District received local status on August 2, 2011, after joining the National Register in 1989, and its National Register listing was expanded in January 2013. Single buildings are on the list as well, among them the Jug Tavern at 74 Revolutionary Road, Highland Cottage at 36 South Highland Avenue and the former Brandreth Pill Factory at 36 Water Street. Local landmarks are named by ordinance of the Village Board, which is a separate process from the federal listing, so a building can have one status without the other. The page does not spell out what owners must do before changing a roof. If your address is in Sparta or downtown, ask the village which rules apply before you choose a new material or color.",
+   "src": "https://www.villageofossiningny.gov/historic-preservation-commission/pages/ossinings-landmark-structures",
+   "src_name": "Village of Ossining, Ossining's Landmark Structures"
+  },
+  {
+   "h": "How deep the 2026 blizzard was here",
+   "p": "The blizzard of February 22, 2026 left 21.3 inches of snow in Ossining, according to National Weather Service reports carried by ABC7 New York. Readings around the village varied more than you might expect. A spotter two miles to the north-northeast had 23.2 inches, one two miles east had 22.5, and one four miles northeast had only 18.0. Croton-on-Hudson, just upriver, came in at 21.5 inches, while Peekskill's reports ran from 12.0 to 18.3. Down the county, the city of White Plains logged 15.0. The figures measure depth and not weight, so they cannot tell you what load a roof held. Drifts matter as well, since wind can pile snow against a dormer, a chimney or the wall above a porch roof. Those are the spots to check from inside the attic: look for damp insulation, dark streaks on the wood and rusted nail tips. Low porch roofs and flat sections deserve the same look, because snow tends to linger there.",
+   "src": "https://abc7ny.com/post/how-snow-winter-blizzard-22226-snowfall-totals-nyc-ny-nj-ct/18636536/",
+   "src_name": "ABC7 New York, Snowfall totals from the blizzard of 2026 (National Weather Service reports)"
+  }
+ ]
+}
