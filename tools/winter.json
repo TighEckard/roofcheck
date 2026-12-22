@@ -1,5 +1,172 @@
 [
  {
+  "slug": "2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn",
+  "event": "Winter Storm Warning",
+  "office": "Twin Cities/Chanhassen, MN",
+  "start": "2026-12-23T00:00:00-06:00",
+  "end": "2026-12-24T12:00:00-06:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 6 AM WEDNESDAY TO NOON CST THURSDAY",
+  "counties": [
+   "Chisago",
+   "Hennepin",
+   "Anoka",
+   "Ramsey",
+   "Washington",
+   "Scott",
+   "Dakota",
+   "Goodhue",
+   "Polk",
+   "Barron",
+   "St. Croix",
+   "Pierce",
+   "Dunn",
+   "Pepin",
+   "Le Sueur",
+   "Rice",
+   "Blue Earth",
+   "Waseca",
+   "Steele",
+   "Faribault",
+   "Freeborn"
+  ],
+  "cities": [
+   [
+    "Apple Valley",
+    "MN"
+   ],
+   [
+    "Blaine",
+    "MN"
+   ],
+   [
+    "Bloomington",
+    "MN"
+   ],
+   [
+    "Brooklyn Park",
+    "MN"
+   ],
+   [
+    "Burnsville",
+    "MN"
+   ],
+   [
+    "Coon Rapids",
+    "MN"
+   ],
+   [
+    "Eagan",
+    "MN"
+   ],
+   [
+    "Eden Prairie",
+    "MN"
+   ],
+   [
+    "Edina",
+    "MN"
+   ],
+   [
+    "Lakeville",
+    "MN"
+   ],
+   [
+    "Mankato",
+    "MN"
+   ],
+   [
+    "Maple Grove",
+    "MN"
+   ],
+   [
+    "Maplewood",
+    "MN"
+   ],
+   [
+    "Minneapolis",
+    "MN"
+   ],
+   [
+    "Minnetonka",
+    "MN"
+   ],
+   [
+    "Plymouth",
+    "MN"
+   ],
+   [
+    "Saint Louis Park",
+    "MN"
+   ],
+   [
+    "St. Paul",
+    "MN"
+   ],
+   [
+    "Woodbury",
+    "MN"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.002.2"
+  ]
+ },
+ {
+  "slug": "2026-12-23-winter-storm-warning-des-moines-ia",
+  "event": "Winter Storm Warning",
+  "office": "Des Moines, IA",
+  "start": "2026-12-23T00:00:00-06:00",
+  "end": "2026-12-24T06:00:00-06:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM MIDNIGHT TUESDAY NIGHT TO 6 AM CST THURSDAY",
+  "counties": [
+   "Worth",
+   "Cerro Gordo",
+   "Wright",
+   "Franklin",
+   "Butler",
+   "Hamilton",
+   "Hardin",
+   "Grundy",
+   "Boone",
+   "Story",
+   "Marshall",
+   "Dallas",
+   "Polk",
+   "Jasper",
+   "Madison",
+   "Warren",
+   "Union",
+   "Clarke",
+   "Ringgold"
+  ],
+  "cities": [
+   [
+    "Ames",
+    "IA"
+   ],
+   [
+    "Ankeny",
+    "IA"
+   ],
+   [
+    "Des Moines",
+    "IA"
+   ],
+   [
+    "Urbandale",
+    "IA"
+   ],
+   [
+    "West Des Moines",
+    "IA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b39b25530b72cf2e220f8d7e3b6188abcfa2e35a.002.2"
+  ]
+ },
+ {
   "slug": "2026-12-21-winter-storm-warning-spokane-wa",
   "event": "Winter Storm Warning",
   "office": "Spokane, WA",
@@ -230,7 +397,11 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.006.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.005.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.004.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.003.1"
   ]
  },
  {
