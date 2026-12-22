@@ -1,0 +1,34 @@
+{
+ "key": "West Seneca|NY",
+ "office": "Town of West Seneca Code Enforcement Office",
+ "src": "https://westseneca.net/departments-and-services/public-works/building-plumbing",
+ "src_name": "Town of West Seneca, Code Enforcement",
+ "facts": [
+  "West Seneca is a town, and its own Code Enforcement Office at Town Hall, 1250 Union Road, Room 210, handles building permits.",
+  "The town's page lists additions and renovations among the work that needs a permit, but it does not mention roofing by name.",
+  "Permit fees are doubled if work starts before the permit is obtained.",
+  "The permit must be posted at the job site.",
+  "Inspections need 24 hours' notice; the office number is (716) 558-3242."
+ ],
+ "faq": "West Seneca's permit page covers renovations but does not name roofing, so call Code Enforcement at (716) 558-3242 before work starts, because fees double if a required permit is late.",
+ "notes": [
+  {
+   "h": "57 inches in the November 2014 lake storm",
+   "p": "West Seneca was directly in the path of a two-day lake effect storm in 2014. The National Weather Service review of the November 17 to 19, 2014 storm lists 57 inches for the town. Around 9 p.m. on the first evening, the band settled over a line from Lackawanna and Hamburg through West Seneca toward Lancaster and Alden. Along its northern edge, snow fell at more than 3 inches an hour, and close to 6 in places. A second round on November 19 and 20 dropped another 1 to 4 feet near the same area. Across the storm region, the agency counted hundreds of major roof collapses and structural failures. For a homeowner, the message is to treat a sagging ridge or cracked rafter as urgent before winter. During a deep snowfall, doors that suddenly stick or new cracks in upstairs ceilings are reasons to leave and call for help. Do not climb up to shovel; hire an insured crew or use a roof rake from the ground.",
+   "src": "https://www.weather.gov/buf/lake1415_stormb.html",
+   "src_name": "National Weather Service Buffalo, Lake effect storm B, November 2014"
+  },
+  {
+   "h": "An October tornado near Orchard Park Road",
+   "p": "Tornadoes are not only a Plains problem. On Saturday, October 20, 2018, a small one touched West Seneca. The National Weather Service rated it EF-0, the weakest class, with estimated winds of 65 to 75 mph, according to the local public radio station. Two witnesses on Greenmeadow Drive, near Orchard Park Road, described a funnel cloud with debris swirling in it. Only a very small part of the town was affected, but the roof of a condominium complex was damaged, windows and shutters were broken, and trees were uprooted. Even a storm in the lowest class can find a weak roof edge. After a windy night, look from the ground for lifted tabs, missing ridge caps and bent flashing, and take dated photos. Condo owners have one more step: read the association's documents to see whether the roof is a shared responsibility, then report damage to the board as well as to your own insurer.",
+   "src": "https://www.btpm.org/local/2018-10-21/weak-tornado-causes-minor-damage-in-west-seneca",
+   "src_name": "Buffalo Toronto Public Media, Weak tornado causes minor damage in West Seneca"
+  },
+  {
+   "h": "Reroofing loans at 0% or 3%",
+   "p": "Reroofing is named as eligible work in the rehabilitation loan program described on West Seneca's website and overseen by Erie County housing staff. It serves owner-occupied homes with one to four units inside the town. The fixed rate is either 0% or 3%, depending on household income. A standard loan is repaid over 1 to 15 years, starting 30 days after the work is done. Low-income households may qualify for a deferred loan, with nothing due until the house is sold or transferred. Applicants need hazard insurance and must be current on property and school taxes. Contractors submit competitive bids, the owner picks one, and county staff supervise the job. Homes built before 1978 are checked for lead paint, which could add steps to the schedule. The page is undated and does not say how much can be borrowed or whether money is available now, so confirm the income limits and current funding with the county at 858-8390.",
+   "src": "https://westseneca.net/residents/rehabilitation-program",
+   "src_name": "Town of West Seneca, Rehabilitation Program"
+  }
+ ]
+}

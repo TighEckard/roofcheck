@@ -1,0 +1,28 @@
+{
+ "key": "Aspen Hill|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Aspen Hill is an unincorporated community, so the permit authority is Montgomery County rather than a city hall.",
+  "The county puts \"Roof (covering only)\" in its No Permits Required group.",
+  "Gutters and downspouts are in the same no-permit group.",
+  "The county's list leaves out homeowner association rules and tells owners to check their own bylaws.",
+  "The permit lobby at 2425 Reedie Drive in Wheaton takes walk-in questions on weekdays from 7:30 a.m. to 4 p.m."
+ ],
+ "faq": "A new roof covering by itself is on Montgomery County's no-permit list, and the county is the permit authority for unincorporated Aspen Hill; check association rules separately.",
+ "notes": [
+  {
+   "h": "Which decade is your street from?",
+   "p": "The county's 1994 master plan tells the story of Aspen Hill street by street, and it helps explain why roofs here differ so much. The first land was subdivided in 1926, when the Manor Country Club sold some of its property for homes. By 1945 there were houses along Homecrest Road and Gayfields Road. A bigger wave followed in the early 1950s along Aspen Hill Road, then another along Georgia Avenue in the second half of that decade. Leisure World, the retirement community, was built in 1966, and the Strathmore at Bel Pre subdivision came in 1968. An owner in one of the 1950s sections has a house that has probably been reroofed more than once. Ask bidders to look from the attic side as well as the top, count the existing layers, and give a per-sheet price for replacing bad decking. That way a surprise under the shingles does not become an argument on tear-off day.",
+   "src": "https://montgomeryplanning.org/wp-content/uploads/2016/09/AspenHillMasterPlan1994ocr300.pdf",
+   "src_name": "Montgomery Planning, Aspen Hill Master Plan (1994)"
+  },
+  {
+   "h": "Detached house or shared roof: two ZIP codes compared",
+   "p": "Who decides on a new roof depends on what kind of home you own, and the two ZIP codes in a 2014 county planning study look quite different. In 20853, 268 of the 302 homes sold between February 2013 and February 2014 were detached. In 20906, detached homes were only 323 of 857 sales, while 441 were condominiums or co-ops. The study also says most attached homes in 20906 were built in the 1970s or earlier. Both ZIP codes reach past Aspen Hill itself, and the figures are more than ten years old, so read them as background and not as a current count. If you own a detached house, the decision is normally yours. If you own a townhouse or condo, read the association documents before calling anyone. Find out who pays for the roof, who chooses the shingle color, and whether a leak inside your unit has to be reported to the manager first.",
+   "src": "https://www.montgomeryplanning.org/research/documents/AspenHillMinorMasterPlanAmendment-ResidentialMarketStudy.pdf",
+   "src_name": "Montgomery Planning, Aspen Hill Residential Market Study (2014)"
+  }
+ ]
+}

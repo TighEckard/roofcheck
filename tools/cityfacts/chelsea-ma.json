@@ -1,0 +1,28 @@
+{
+ "key": "Chelsea|MA",
+ "office": "City of Chelsea Inspectional Services Department",
+ "src": "https://www.chelseama.gov/Document_Center/Departments/Housing%20&%20Community%20Development/Chealsea_Permittting_Guide_2023-WEB_singlepages.pdf",
+ "src_name": "City of Chelsea, Permitting Guide (2023)",
+ "facts": [
+  "Chelsea's 2023 permitting guide says the Inspectional Services Department handles building, electrical, plumbing and gas permits.",
+  "The guide lists a workers' compensation insurance affidavit among the required documents.",
+  "Applications ask for the map and lot number, zoning district, a description of the work and the contractor's details.",
+  "Every permit carries a fee, and the guide advises checking that the amount has not changed since the form was printed.",
+  "The guide has no section on roofing, so confirm the rules for your job with the department."
+ ],
+ "faq": "Ask Chelsea's Inspectional Services Department before work starts: it issues the city's building permits, but its 2023 permitting guide does not spell out a rule for roof replacement.",
+ "notes": [
+  {
+   "h": "How the 1908 fire shaped the city's roofs",
+   "p": "On April 12, 1908, a fire destroyed nearly half of Chelsea and left about 15,000 people homeless. The state's 1980 survey of the city explains what came next: the burned area, including Mount Bellingham, was rebuilt largely with triple-deckers, apartments and some two-family houses. Older buildings survive elsewhere. The survey notes mansard cottages in the northern neighborhoods, more elaborate mansard houses on Franklin Street, and bowfront rowhouses from the 1870s to 1890s on south Broadway. Those building types call for different roofing plans. A mansard has a steep, highly visible lower slope and a shallow top, so a bid should price the two parts separately. If your building has a low-slope roof, ask about the membrane, the drains and the edge metal, not shingles. On an attached rowhouse, have the roofer explain how the new roof will meet the neighbor's wall or roof. Photos of all of these spots belong in the written estimate.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/cls.pdf",
+   "src_name": "Massachusetts Historical Commission, Chelsea town report"
+  },
+  {
+   "h": "When wind pushed a power line into a triple-decker",
+   "p": "A storm in early December 2021 showed that wind can hurt a house without lifting a single shingle. CBS Boston reported on December 3 that wind and rain had pushed a high-tension line into the siding of a triple-decker on Marginal Way at about 10:30 on Thursday night. The fire department said the contact started a fire in the attic and in other spots on the building. Five adults and four children had to leave their apartments, and one firefighter was treated for minor injuries. Overhead wires deserve a place in any roofing plan on a close-built street. Before staging or ladders go up, ask the contractor how the crew will stay clear of the service line and whether the electric utility needs to be called. After a windy night, look from the ground for sagging or rubbing wires. If you see one touching the house, keep everyone away and call the fire department.",
+   "src": "https://cbsnews.com/boston/news/chelsea-massachusetts-fire-marginal-way-high-voltage-power-line-hits-house",
+   "src_name": "CBS Boston, Wind pushes high voltage line into Chelsea home"
+  }
+ ]
+}

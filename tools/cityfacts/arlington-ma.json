@@ -1,0 +1,27 @@
+{
+ "key": "Arlington|MA",
+ "office": "Town of Arlington Inspectional Services Department",
+ "src": "https://www.arlingtonma.gov/departments/inspectional-services",
+ "src_name": "Town of Arlington, Inspectional Services",
+ "facts": [
+  "Arlington's Inspectional Services Department enforces the Massachusetts building code and the town's zoning bylaws.",
+  "Permit applications go through the town's online permitting system, where one account covers future applications and shows their status.",
+  "Checks or money orders can be dropped off at 51 Grove Street, but cash is not accepted.",
+  "The department publishes a schedule of building permit fees. Its main page does not discuss roofing, so confirm the fee and form for your job."
+ ],
+ "faq": "Check with Arlington Inspectional Services before work begins: it handles building permits online, but its main page does not state a separate rule for roof replacement.",
+ "notes": [
+  {
+   "h": "Seven historic districts, with rules for slate and solar",
+   "p": "Arlington has seven local historic districts, and their design guidelines, revised in January 2024, speak directly to roofs. Slate and terra cotta tile should be repaired or matched in kind. Rubber membrane should not be used where it can be seen, and the pattern and texture of an asphalt roof should stay the same. Bubble-style skylights will not be approved. Solar is judged case by case. The commission prefers panels on a detached structure or a less prominent side, with the main front as the last choice, and it asks that they sit flat without changing the roof slope. Removing historic roofing to make room for panels is not recommended. Like-for-like replacement, or work the public cannot see, may qualify for a Certificate of Non-Applicability. Either way, exterior work in a district needs the right certificate before a building permit can be issued. Settle that step before you pay a deposit on shingles or panels.",
+   "src": "https://arlingtonma.gov/home/showpublisheddocument/56715/638605533658900000",
+   "src_name": "Arlington Historic District Commissions, Design Guidelines for Local Historic Districts"
+  },
+  {
+   "h": "The July 2012 microburst in East Arlington",
+   "p": "East Arlington took a direct hit from a microburst in July 2012. The National Weather Service confirmed it after a severe thunderstorm outbreak, and CBS Boston reported winds of roughly 70 to 80 mph along a path about one mile long. The worst damage ran from the area of Massachusetts Avenue and Broadway east to Route 16, near the Cambridge line. Trees and limbs fell throughout, and multiple homes and cars were significantly damaged. A microburst is sinking air that hits the ground and spreads in a straight line, so its damage tends to point one way, unlike the twisting pattern left by a tornado. That is useful to know when you inspect a house afterward. Begin with the side that faced the wind, then check the ridge and the places where branches landed. Take dated photos before anyone puts up a tarp, and keep receipts for emergency work so your insurer can see the whole story.",
+   "src": "https://www.cbsnews.com/boston/news/arlington-microburst-wind-speeds-reached-close-to-80-mph",
+   "src_name": "CBS Boston, Arlington microburst wind speeds reached close to 80 mph"
+  }
+ ]
+}

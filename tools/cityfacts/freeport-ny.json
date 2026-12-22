@@ -1,0 +1,27 @@
+{
+ "key": "Freeport|NY",
+ "office": "Village of Freeport Building Department",
+ "src": "https://www.freeportny.gov/m/faq?cat=5",
+ "src_name": "Village of Freeport, Building Department FAQ",
+ "facts": [
+  "Freeport is an incorporated village, and its own Building Department answers roof permit questions.",
+  "The village FAQ says no permit is needed if you are only replacing the shingles.",
+  "A building permit is needed if any plywood is being replaced.",
+  "Homeowners may not do their own electrical work, and a licensed electrician must file an electric permit before that work starts."
+ ],
+ "faq": "Not for shingles alone, according to the Village of Freeport FAQ, but you do need a building permit if any plywood is replaced.",
+ "notes": [
+  {
+   "h": "Bay flooding, measured in feet",
+   "p": "South Freeport floods from the bay, and the National Weather Service keeps a list of past high water at Freeport. Its top entry, which the sheet leaves undated, is a flood that went higher than Hurricane Irene and the 1991 and 1992 nor'easters. Surge in that event was about 8 to 9 feet, low ground was left under 3 to 5 feet of water, and Freeport is named among the places with major residential damage. Measured against the low-tide datum the sheet calls MLLW, the peak was 11.7 feet. Hurricane Irene reached 8.9 feet on August 28, 2011. The tide of December 23, 2022 reached 8.5 feet, and January 13, 2024 brought 7.9 feet. A roof cannot stop tidal water, but the two problems meet in an insurance claim. Flood water rising from below and rain entering from above are commonly handled under separate policies. Take dated photos of the roof, attic and ceilings each fall, so you can later show which damage came from which direction.",
+   "src": "https://www.weather.gov/media/okx/coastalflood/Freeport%20impacts.pdf",
+   "src_name": "National Weather Service New York, Freeport coastal flood impacts"
+  },
+  {
+   "h": "Raised houses and leftover Sandy damage",
+   "p": "Ten years after Superstorm Sandy, public radio station WSHU went back to Freeport and found a changed waterfront. Its October 28, 2022 report said most buildings in the area it visited had been raised. Owners of badly damaged property had to lift it to receive government funding, and some others did so to avoid high flood insurance premiums. Some foundations had collapsed under wave action, and homes were re-engineered to be stronger. Not everyone finished. The report counted 160 vacant homes left in the village, most of them damaged by Sandy. For a roofing job, a lifted house means longer ladders or staging, more fall protection and a longer drop for old shingles, so let bidders see the site before they price it. If you are buying a house that sat empty after the storm, have the roof deck checked from inside the attic. Finding bad plywood early also tells you whether the village will want a permit.",
+   "src": "https://www.wshu.org/long-island-news/2022-10-28/battered-and-burned-freeport-learned-to-rebuild-after-sandy",
+   "src_name": "WSHU, Battered and burned, Freeport learned to rebuild after Sandy"
+  }
+ ]
+}
