@@ -1,0 +1,28 @@
+{
+ "key": "Glen Burnie|MD",
+ "office": "Anne Arundel County Inspections and Permits",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "Glen Burnie is unincorporated, so Anne Arundel County, not a city hall, issues building permits.",
+  "Replacing only the shingles does not require a permit.",
+  "A building permit is required when sheathing is replaced along with the shingles, or when trusses are replaced.",
+  "New rooftop solar needs a Residential Solar Permit.",
+  "Permit questions: (410) 222-7730 or permitcenterhelp@aacounty.org."
+ ],
+ "faq": "Not if only the shingles are replaced; Anne Arundel County, which covers unincorporated Glen Burnie, does require a building permit when sheathing or trusses are replaced too.",
+ "notes": [
+  {
+   "h": "Most roofs here sit on houses from before 1980",
+   "p": "Census figures show how much of Glen Burnie went up in the decades after World War II. The 2019-2023 American Community Survey estimates 30,343 housing units in the community. The 1970s added the largest share, 20.2 percent, followed by the 1950s at 17.9 percent and the 1960s at 14.6 percent. Another 6 percent date from the 1940s. By contrast, only 6.9 percent were built from 2010 to 2019. Just over half of all units, 52.8 percent, are detached houses, and 14.7 percent are attached homes such as townhouses. For a buyer or a longtime owner, that means the roof has probably been replaced before, perhaps more than once. Ask how many layers are up there now and what the decking looks like from the attic. In an attached home, also find out how the shingles and flashing meet the neighbor's side, since one roof often runs straight into the next.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2019-2023/PLACE_2432650_ACS_2019-2023.PDF",
+   "src_name": "Maryland State Data Center, Glen Burnie CDP, 2019-2023 American Community Survey"
+  },
+  {
+   "h": "Solar panels complicate a simple shingle job",
+   "p": "A plain shingle replacement needs no county permit in Glen Burnie, but panels on the roof change that. Anne Arundel County sorts solar work into three cases. Taking panels off for good requires no permit. Taking them off and putting the same ones back does not call for a building permit, yet it does call for an electrical permit. A brand new system needs a Residential Solar Permit. Most re-roofs on a solar house fall into the middle case, because the panels have to come down before the old shingles can. Get this settled before the tear-off date. The contract should say who removes the panels, where they will be stored, who files for the electrical permit and who tests the system afterward. If you are only thinking about solar, have the roof's remaining life checked first. Paying to remove and reset nearly new panels a few years later is an avoidable cost.",
+   "src": "https://www.aacounty.org/node/6751",
+   "src_name": "Anne Arundel County, Do I Need a Permit?"
+  }
+ ]
+}

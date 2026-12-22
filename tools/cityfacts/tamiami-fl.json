@@ -1,0 +1,34 @@
+{
+ "key": "Tamiami|FL",
+ "office": "Miami-Dade County Building (unincorporated area)",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "Tamiami is a census-designated community in unincorporated Miami-Dade, so permits come from the county and not from a city.",
+  "Roof forms follow the High Velocity Hurricane Zone sections: low-slope systems in Section C, shingle, metal and tile in Section D, and tile calculations in Section E.",
+  "Replacing an existing roof may require hurricane mitigation or secondary waterproofing, with affidavits for single-family roof decking and roof-to-wall connections.",
+  "Flue vents present during a re-roof must be certified.",
+  "An owner acting as the builder has to file one more form in addition to the standard roofing forms."
+ ],
+ "faq": "Yes. Tamiami has no city building department, so the roofing permit comes from Miami-Dade County, which requires its Uniform Roofing Permit Application for all roofing permits.",
+ "notes": [
+  {
+   "h": "Irma's 81 mph gust at Tamiami Park",
+   "p": "Few neighborhoods have a hurricane wind reading taken so close to home. During Hurricane Irma in September 2017, a gust of 81 mph was logged at the Tamiami Park and FIU site at 1:08 p.m., according to the National Weather Service in Miami. The table lists no sustained wind for that spot. Across Miami-Dade, about 1,585 structures were damaged, roughly 1,000 of them significantly, though no homes were reported completely destroyed. Trees and fences took the worst of it. Insurers still received 55,012 claims in the county. Those numbers are countywide, so they do not show how many Tamiami roofs were hurt. They do show that a storm can leave houses standing and still produce a long line of repair requests. If your roof was already in place in 2017, look for patched tiles, mismatched shingles or old water marks in the attic, and ask any seller what was fixed after Irma and whether a county permit was closed for the work.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "The canal, the basin and a flat yard full of water",
+   "p": "Water management matters as much as wind along the Tamiami Canal, also called the C-4. Hurricane Irene in 1999 and the so-called No Name Storm in 2000 flooded the area, and the South Florida Water Management District answered with a string of projects. They include a 900-acre emergency detention basin in west Miami-Dade, the S-25B and S-26 pump stations, canal bank improvements, and flood walls and earthen berms. One section runs from SW 122nd to SW 130th Avenue. The district says the work protects about 500,000 residents and 5,000 homes and businesses in Sweetwater and unincorporated Miami-Dade. None of that keeps rain off your ceiling, but it is a reason to plan where roof water goes. When you replace a roof, have the gutters, downspouts and any flat-roof drains checked at the same time, and send the discharge away from the foundation. Also keep roof leaks and rising water separate in your photos and notes, since a standard homeowner policy generally treats them differently.",
+   "src": "https://www.sfwmd.gov/our-work/tamiami-canal-flood-protection",
+   "src_name": "South Florida Water Management District, Tamiami Canal Flood Protection"
+  },
+  {
+   "h": "Tile roofs: the ridge and the first row fail first",
+   "p": "After Hurricane Wilma, a Miami-Dade County assessment looked at which roofs had held and why. Their report does not single out Tamiami, but its findings on tile are useful to anyone under a concrete or clay roof here. The weak points were the edges. Hip and ridge caps blew off, and caps held only by mortar performed poorly, with clay the most affected. On roofs where tiles were mechanically attached, the first row at the eave, which typically hangs over by two inches, was lost in many cases. Overall, the county concluded that the losses appeared to come from installation deficiencies. So ask pointed questions before signing a tile contract. How will the hip and ridge caps be fastened? What holds down the eave row? Which approved system is being used, and will the crew follow it exactly? On an older tile roof, a loose or rocking ridge cap deserves a repair before hurricane season. Do not walk the tiles yourself to check, since they crack easily and are slippery.",
+   "src": "https://www.miamidade.gov/building/library/reports/wilma-assessment.pdf",
+   "src_name": "Miami-Dade County, Hurricane Wilma roof assessment"
+  }
+ ]
+}

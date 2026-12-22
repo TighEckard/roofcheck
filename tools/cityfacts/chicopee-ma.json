@@ -1,0 +1,33 @@
+{
+ "key": "Chicopee|MA",
+ "office": "City of Chicopee Building Department",
+ "src": "https://ecode360.com/6479108",
+ "src_name": "City of Chicopee Code, Chapter 122 (fees)",
+ "facts": [
+  "No permit is issued for alteration or other building work until the required fees are paid.",
+  "Work started before getting a permit is charged double the normal fee, except in emergencies as determined by the Building Commissioner.",
+  "The fee schedule lists roofing for multifamily and commercial buildings; it has no separate residential roofing line.",
+  "A reinspection costs $30."
+ ],
+ "faq": "Chicopee's code sets roofing permit fees for multifamily and commercial buildings and doubles the fee for work started without a permit; it has no separate line for house roofs, so confirm yours with the Building Department.",
+ "notes": [
+  {
+   "h": "Brick mill rows, two-families and hip-roofed bungalows",
+   "p": "Chicopee's housing tells the story of its mills. A 1982 state survey found many early workers' houses still standing, mostly brick, between Front and Center Streets, with smaller groups at Chicopee Falls and Willimansett. They include double houses, rowhouses and long tenements. From 1870 to 1915 the mix shifted to wood-frame two-families and three-deckers in Cabotville, Chicopee Falls and Willimansett. Bungalow-type cottages and more two-families came next, many with hip roofs, and Aldenville saw the most building between 1915 and 1940. In a brick row, the roof may meet a neighbor's wall or roof, so settle who pays for shared flashing before work begins. Hip roofs have more ridges to cap than a plain gable, and they leave less ridge length for a vent, so ask how the attic will breathe. On a three-decker, ask how old roofing will be lowered safely past the porches and where the dumpster will sit.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/archives/chi.pdf",
+   "src_name": "Massachusetts Historical Commission, Chicopee town report (1982)"
+  },
+  {
+   "h": "Snow weighs heavily in Chicopee's design figures",
+   "p": "For flat roofs, the state code asks a bit more of Chicopee than of some towns near Boston. Its minimum flat roof snow load is 35 pounds per square foot, compared with 30 for Medford and Brookline, even though their ground snow figure is higher. Chicopee's ground snow load is also 35. The basic wind speed is 115 mph for Risk Category II buildings. A site that sits higher than the town's mean elevation needs a larger ground snow figure, so a hilltop lot may not match the table. These numbers guide the design of framing, and they are not a signal to shovel at a certain depth. Watch for warning signs instead: new ceiling cracks, sagging, or doors that suddenly stick during a snowy stretch. If you see them, leave the space and call for help. Before adding a second roof layer or solar panels to an older flat roof, have someone qualified check what the framing can carry.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 10th edition building code, Chapter 16"
+  },
+  {
+   "h": "What the city charges to reroof a multifamily building",
+   "p": "Landlords in Chicopee can look up the roofing permit fee before they call for bids. The city code sets it at $170 per building for multifamily property. For commercial buildings, nonstructural roofing costs $20 plus 5 cents per square foot, with a $170 minimum. The same chapter doubles the normal fee when work starts before the permit is issued, although the Building Commissioner can treat a true emergency differently. That makes a rushed start a poor way to save time. If a storm opens the roof on a weekend, cover the hole, take photos, and contact the Building Department as soon as it opens to explain what was done. House roofs do not have their own line in the schedule, so ask which fee applies to a one- or two-family home. Fees can change, so check the current amount before you budget, and have the contract say who files the application and who pays for it.",
+   "src": "https://ecode360.com/6479108",
+   "src_name": "City of Chicopee Code, Chapter 122 (fees)"
+  }
+ ]
+}

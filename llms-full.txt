@@ -357,7 +357,7 @@ Homeowner guide
 
 # Roof replacement cost calculator
 Enter your home's size, roof pitch and material for a ballpark price range, then get a real quote from a local roofer.
-Updated December 17, 2026 · By the Bedrock Roof team
+Updated December 22, 2026 · By the Bedrock Roof team
 
 Quick answer: A new roof in the U.S. costs about $9,500 on average, and most jobs fall between about $5,800 and $46,000, or roughly $4 to $11 per square foot of roof with typical materials. Use the calculator below to scale that to your home. Source: Angi data, as reported by NerdWallet.
 
@@ -441,6 +441,40 @@ Very steep (12/12+) | ×1.41 | Most material and labor |
 
 Prices per roofing square (100 sq ft): asphalt shingles run about $400 to $1,100 per square installed, metal about $600 to $1,600 and tile about $1,000 to $2,000, using the same per-square-foot data.
 
+## Why "average" roof prices online don't match
+
+Three well-known sources give very different numbers for an asphalt shingle roof. None of them is a quote for your house.
+
+Source | Asphalt shingles | Metal | 
+
+NerdWallet, from Angi customer data | $4 to $11 per sq ft | $6 to $16 per sq ft | 
+
+This Old House, new roof cost (December 2026), from Homewyse estimates | $10,320 for 2,000 sq ft | $38,600 for 2,000 sq ft | 
+
+JLC, 2025 Cost vs. Value report, national average for a set project | $31,871 | $51,865 | 
+
+The gap comes from what is being measured: past customers' bills, a cost database, or one fixed project. Our calculator uses the first. If a quote lands near the top of our range, that alone doesn't make it a bad price. Compare what is included before you compare totals.
+
+## Will you get the money back when you sell?
+
+Part of it. JLC's 2025 report puts the resale value of a new asphalt roof at about 68% of its cost, and a new metal roof at about 50%. A roof that is leaking or too old to insure can also hold up a sale, which those averages don't show. Source: JLC, 2025 Cost vs. Value report.
+
+## What a roof permit adds
+
+Permit fees are set locally, and we have read many of the official pages. A few examples show the spread:
+
+- Weymouth, MA: $10 per $1,000 of work on a single-family home, so $150 on a $15,000 roof. Source: Town of Weymouth.
+
+- Framingham, MA: building permits run $15 per $1,000 of actual cost, or $225 on $15,000. Source: City of Framingham.
+
+- Glen Burnie, MD: no permit if only the shingles are replaced; one is required if sheathing is replaced too. Source: Anne Arundel County.
+
+Look up your area in our roof permit guide.
+
+## Adding solar later? Price the roof first
+
+If panels are in your plans, run this estimate before you sign a solar contract. Taking an array off and putting it back for a reroof costs about $200 to $300 per panel, so a 20-panel system adds roughly $4,000 to $6,000 to the roof job. Source: EnergySage. See roof before solar.
+
 ## How to get a free new roof quote
 
 A calculator gets you in the ballpark; a written estimate after someone has been on (or measured) your roof is the real number. A good roof quote lists:
@@ -455,7 +489,7 @@ Enter your ZIP code below and we'll pass your request to one independent local r
 
 ## Why your real quote may differ
 
-- Local labor. Labor is often more than half the bill and runs higher in expensive metros and right after big storms.
+- Local labor. Labor makes up about 65% of a roofing bill in This Old House's 2026 homeowner survey, so local wages move the price more than the shingles do. Source: This Old House, new roof cost (December 2026).
 
 - Tear-off. Removing one or more old layers adds labor and disposal.
 
@@ -483,6 +517,12 @@ Roofers in Port Saint Lucie, FLRoofers in McAllen, TXRoofers in Abilene, TXRoofe
 All states and cities →
 
 ## Frequently asked questions
+
+### Does a new roof add value to a house?
+Some of its cost. JLC's 2025 Cost vs. Value report estimates that sellers recoup about 68% of the cost of a new asphalt shingle roof and about 50% of a metal one.
+
+### How much of a roof quote is labor?
+About 65%, according to This Old House's 2026 survey of 1,000 homeowners who replaced a roof in the past five years.
 
 ### How accurate is a roof cost calculator?
 It gives a ballpark range based on national data. Your actual price depends on local labor, your roof's shape, how many layers need to come off and whether the decking needs repair. Only a written quote after an inspection is exact.
@@ -3416,9 +3456,9 @@ For businesses, warehouses, churches and apartment buildings, the permit set oft
 
 Want a roofer who handles the permit for you? Get free quotes from local roofers, and ask each one to list the permit on the estimate.
 
-## Roof permit rules in 591 U.S. cities
+## Roof permit rules in 609 U.S. cities
 
-We read the building department pages of 591 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. 204 of them publish a fee or fee rule. Rules change, so confirm with the office before work starts.
+We read the building department pages of 609 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. 206 of them publish a fee or fee rule. Rules change, so confirm with the office before work starts.
 
 Find your city
 No researched city matches yet. Most U.S. cities still require a permit for a full reroof; your roofer can tell you which office handles yours.
@@ -3561,10 +3601,11 @@ Get a free quote from a roofer who pulls the permit
 - Thornton (City of Thornton Building Inspection): Replacing one square (100 square feet) of roofing or less does not require a permit; larger replacements do. Official source
 - Westminster (City of Westminster Building Division): Re-roof permits are required for full replacement, and full replacement is required once cumulative damage passes one square (100 square feet). Official source
 
-### Connecticut (11 cities)
+### Connecticut (12 cities)
 
 - Bridgeport (City of Bridgeport Building Department): The Building Department's FAQ states that under the building code no work can begin until the proper permits are issued, and work done without permits and inspections is a code violation that can bring fines. Official source
 - Bristol (City of Bristol Building Department): Roof repairs limited to 25 percent of the roof covering within one calendar year are listed among projects that do not need a building permit. Official source
+- East Hartford (Town of East Hartford Inspections and Permits): An owner or authorized agent must get a permit before building, altering or demolishing a structure. Official source
 - Fairfield (Town of Fairfield Building Department): The Building Department issues permits for new construction and remodeling and has handled permit applications online through the CitySquared system since March 1, 2022. Fee: Since April 1, 2024, building and trade permit fees are $58.26 for the first $1,000 of construction value plus $16.26 for each additional $1,000, plus a state education fee of 26 cents per $1,000, rounded up to the nearest dollar. Official source
 - Glastonbury (Town of Glastonbury Building Department (Building Inspection & Zoning)): A building permit is required for new roofs and for re-roofing that covers more than 25% of the roof area. Fee: Permit fees are based on the estimated value of the work, including labor and materials: $34.26 for the first $1,000 and $17.26 for each additional $1,000 or any part of it. Official source
 - Hartford (City of Hartford Development Services (Licenses & Inspections)): For a re-roof, Hartford's permit application must list the shingle weight per square foot so the city can check the roof's dead load limit; replacing rafters requires a drawing showing rafter size, spacing and attachment. Official source
@@ -3582,7 +3623,7 @@ Get a free quote from a roofer who pulls the permit
 - Middletown (Town of Middletown Permits, Licensing and Inspections): The town requires a permit for replacing or repairing roofing. Official source
 - Newark (City of Newark, Building Permits and Licenses): Properties whose New Castle County parcel number begins with 18 need a City of Newark permit; other parcels apply to New Castle County. Fee: The application page does not specifically address roofing, exemptions, inspections or fees. Official source
 
-### Florida (66 cities)
+### Florida (72 cities)
 
 - Altamonte Springs (City of Altamonte Springs Building and Fire Safety Department): Replacing more than 100 square feet of roof shingles needs a permit, as does major or structural roof work; replacing 100 square feet or less does not. Official source
 - Boca Raton (City of Boca Raton Building Department, 200 NW 2nd Avenue, Boca Raton, FL 33432, (561) 393-7930): The over-the-counter permit only covers re-roofing single-family homes with like materials. Official source
@@ -3591,6 +3632,8 @@ Get a free quote from a roofer who pulls the permit
 - Brandon (Hillsborough County Development Services): When applying for a re-roofing permit, the contractor of record or an authorized representative must agree to an attestation that the decking, underlayment and covering will meet the Florida Building Code (or Florida Existing Building Code, if applicable). Official source
 - Cape Coral (City of Cape Coral Building Division): The push-button re-roof permit covers a complete re-roof of a one or two family home going shingle or metal to shingle or metal, or tile to tile. Re-covers, repairs, flat roofs and shingle or metal to tile use a separate Roofing Various permit. Fee: The roofing permit fee is $75 plus a surcharge, and the permit expires after six months. Official source
 - Clearwater (City of Clearwater Planning & Development Department): A permit is required for roofing jobs over $500. Fee: Permits must be obtained before work starts; in an emergency, notify the department and apply for an after-the-fact permit, with no penalty fee if done within three work days. Official source
+- Coconut Creek (City of Coconut Creek Building Department): A building permit is needed for new construction, alterations, replacements and removals under the Florida Building Code. Official source
+- Coral Gables (City of Coral Gables Development Services): For a typical building permit, the board gives preliminary and final approval before the permit is issued. Official source
 - Coral Springs (City of Coral Springs Community Development): Check with your HOA first, then apply for a roof or re-roof permit online, by email or in person. Official source
 - Daytona Beach (City of Daytona Beach Permits and Licensing): Reroof permit applications in Daytona Beach include a roof supplemental form that records the roof size in squares, where one square is a 10 by 10 foot area. Official source
 - DeLand (City of DeLand Building Department, 120 S. Florida Ave., DeLand, FL 32720): Roof permits in DeLand require four inspections: sheathing, dry-in, in-progress and final. Official source
@@ -3604,6 +3647,7 @@ Get a free quote from a roofer who pulls the permit
 - Hollywood (City of Hollywood Building Division): Roof-to-wall retrofit work is capped at a 15% increase in the cost of the reroof, and homes whose original permits already required these connections are exempt. Official source
 - Homestead (City of Homestead Development Services, Building Division): Reroof permit documents are submitted electronically to Permits@homesteadfl.gov, starting with a permit application signed by both the owner and the contractor, with signatures notarized, and showing the property's folio number. Official source
 - Jacksonville (City of Jacksonville Building Inspection Division, 214 N. Hogan St., (904) 255-8500 option 4 for homeowner permits): A contractor doing subcontracted work that requires a permit, such as roofing, must get its own permit linked to the homeowner's building permit. Official source
+- Kendale Lakes (Miami-Dade County Building (unincorporated area)): Kendale Lakes has no city hall of its own; it is unincorporated, so Miami-Dade County issues its roofing permits. Official source
 - Kendall (Miami-Dade County Department of Regulatory and Economic Resources (Building)): Kendall is unincorporated, so roofing permits are handled by Miami-Dade County's Department of Regulatory and Economic Resources. Official source
 - Kissimmee (City of Kissimmee Development Services, Permitting Division): Under the city's permitting rules that took effect July 1, 2026, roofing is on the list of projects that always need a building permit, alongside windows, exterior doors and siding. Official source
 - Lake Worth (City of Lake Worth Beach Community Sustainability Office (Building)): The city offers an online service for completing the most common steps of the building permit process, for both owner-builders and contractors. Official source
@@ -3627,6 +3671,7 @@ Get a free quote from a roofer who pulls the permit
 - Orlando (City of Orlando Permitting Services Division): Replacing or repairing the roof on a home requires a building permit from the City of Orlando. Official source
 - Oviedo (City of Oviedo Building Services): Oviedo exempts some single-family residential work valued under $7,500 from permits, but re-roofing (structural components and cladding) is listed as not eligible for that exemption. Fee: Building permit fees are $8.00 per $1,000 of valuation or fraction thereof, with a $50.00 minimum (effective 10/1/22, Resolution 4248-22). Official source
 - Palm Bay (City of Palm Bay Building Department): The city's building permits FAQ lists re-roofing among types of work that may need a building permit. Official source
+- Palm Beach Gardens (City of Palm Beach Gardens Building Division): Roof replacement is on the city's list of work that needs a building permit. Fee: There is no flat price; the city offers a Permit Fee Estimator based on project value, square footage and a short questionnaire. Official source
 - Palm Harbor (Pinellas County Building and Development Review Services, 440 Court Street, Clearwater, FL 33756): Palm Harbor is unincorporated, so roof permits are issued by Pinellas County Building and Development Review Services. Fee: Fees are paid online; the County's building fee schedule for inspection and private provider fees changed on July 1, 2026 under state law. Official source
 - Panama City (City of Panama City Building Services): A permit must be obtained before starting work that alters building systems, and the city lists roofing among those systems. Fee: A permit becomes invalid if work does not start within 6 months of issuance, or if work is suspended or abandoned for 6 months after it starts; extensions must be requested in writing with justifiable cause, and a fee applies. Official source
 - Pinellas Park (City of Pinellas Park Building Development Division): Work done without a required permit gets a Stop Work Order, and the owner must then apply for the permit and pay double the original permit fee; covered work may have to be opened up for inspection. Official source
@@ -3642,7 +3687,9 @@ Get a free quote from a roofer who pulls the permit
 - Sunrise (City of Sunrise Building Division, (954) 572-2354): Permit applications for re-roofing do not have to be evaluated by Planning & Development and can go directly to the Building Division. Fee: Permit fees, and zoning fees if they apply, are due at the time the application is submitted. Official source
 - Tallahassee (City of Tallahassee Growth Management, Building Inspection): The city's re-roofing Q&A explains that permits applied for after October 1, 2007 must meet the state re-roofing rules for existing single-family homes built before March 1, 2002. Official source
 - Tamarac (City of Tamarac Building Department): A permit is required to replace a roof or to make structural roof repairs, including work on trusses and roof decking. Fee: For 180 days after a declared hurricane or tropical storm emergency, the city will not raise building permit or inspection fees. Official source
+- Tamiami (Miami-Dade County Building (unincorporated area)): Tamiami is a census-designated community in unincorporated Miami-Dade, so permits come from the county and not from a city. Official source
 - Tampa (City of Tampa Construction Services Division): Installing a new roof covering, or recovering, re-roofing or repairing an existing roof covering, is exempt from permits when the work is 500 square feet or less. Official source
+- The Hammocks (Miami-Dade County Building (unincorporated area)): The Hammocks is unincorporated, which makes Miami-Dade County the permit office; the homeowners association does not issue building permits. Official source
 - Titusville (City of Titusville Building Department (Community Development)): Building permit fees are set from the fee table based on the actual construction cost provided by the applicant. Fee: Re-roofs are listed among the jobs exempt from plan review fees, along with A/C change-outs, duct replacement and window or door replacement. Official source
 - Valrico (Hillsborough County Development Services (Valrico is unincorporated, so permits go through the county's HillsGovHub)): When applying for a re-roofing permit, the contractor of record or an authorized representative must agree to an attestation, under penalty of perjury, that the work will meet the Florida Building Code and that the application is true and complete; false information voids the permit request. Official source
 - West Palm Beach (City of West Palm Beach Development Services, Building Division): The Building Division's permit FAQ says roofing work may call for roof framing, roof metal or tin tag, roof sheathing, roofing in progress and final inspections, with the final pass or fail left to the building inspector. Official source
@@ -3753,15 +3800,19 @@ Get a free quote from a roofer who pulls the permit
 
 - Portland (City of Portland Permitting and Inspections Department): Portland does not require a building permit to re-shingle a roof, as long as nothing structural changes. Official source
 
-### Maryland (18 cities)
+### Maryland (23 cities)
 
 - Annapolis (City of Annapolis Department of Planning and Zoning): Anyone who plans to alter or repair a building must first apply to the Director for any permit the City Code requires. Fee: Applicable permit fees must be paid, and permits can be applied for through the City's online permit services. Official source
 - Baltimore (Baltimore City Department of Housing & Community Development, Permits and Inspections): The city's list of work exempt from permit includes replacing roof shingles and replacing roof tarring, for one- and two-family homes and for other buildings. Official source
 - Bel Air South (Harford County Department of Inspections, Licenses and Permits, Building Services Division): Installing roofing or sheathing materials that were not previously approved for the house requires a building permit before work starts. Official source
+- Bethesda (Montgomery County Department of Permitting Services): Bethesda is unincorporated, so Montgomery County issues its building permits. Official source
 - Bowie (Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)): The county's homeowner guide lists roofing installation among the work exempt from a building permit, as long as no construction is involved. Fee: DPIE Permitting and Licensing answers questions on applications, fees and permit status at 301-636-2050; Building Plan Review is 301-636-2070 and Inspections is 301-636-2080. In-person fee payment is at the DPIE Cashier's Office, 9400 Peppercorn Place, First Floor, Largo. Official source
 - Catonsville (Baltimore County Department of Permits, Approvals and Inspections): Permits and approved plans must be available at the job site for inspections, and inspections are scheduled through the county's online applicant portal. Fee: The county calculates fees once an application is complete and accepts only Mastercard, Visa and PayPal. Official source
+- Dundalk (Baltimore County Department of Permits, Approvals and Inspections): Dundalk is unincorporated, so Baltimore County handles its building permits. Official source
 - Eldersburg (Carroll County Department of Public Works, Permits and Inspections): Carroll County's Permits and Inspections FAQ states that re-roofing and re-siding do not require a permit. Official source
+- Gaithersburg (City of Gaithersburg Permitting & Inspections): The city lists roof sheathing replacement among the work that needs a Residential Improvement Permit. Official source
 - Germantown (Montgomery County Department of Permitting Services): Germantown is unincorporated, so Montgomery County's permitting department sets the rules. Official source
+- Glen Burnie (Anne Arundel County Inspections and Permits): Glen Burnie is unincorporated, so Anne Arundel County, not a city hall, issues building permits. Official source
 - Hagerstown (City of Hagerstown Permits Office): A permit is required to repair or replace a roof when more than 20% of the roof sheathing or decking will be replaced. Official source
 - Hanover (Anne Arundel County Department of Inspections and Permits): Hanover's Anne Arundel County portion is permitted by the county, whose permit guide lists residential roof replacement and repair under the Residential Single Family Dwelling Permit. Official source
 - Odenton (Anne Arundel County Department of Inspections and Permits, Permit Center): Residential roof replacement and repair is listed as requiring a permit, but replacing shingles only does not require one. Official source
@@ -3773,25 +3824,31 @@ Get a free quote from a roofer who pulls the permit
 - Severna Park (Anne Arundel County Inspections and Permits (Permit Center)): Severna Park is unincorporated, so roofing permits come from Anne Arundel County. Official source
 - Silver Spring (Montgomery County Department of Permitting Services): Silver Spring has no city government of its own, so Montgomery County handles building permits. Official source
 - Towson (Baltimore County Department of Permits, Approvals and Inspections): Towson is unincorporated, so building permits are issued by Baltimore County. Official source
+- Waldorf (Charles County Planning and Growth Management): Waldorf is unincorporated, so Charles County handles its building permits. Official source
 
-### Massachusetts (16 cities)
+### Massachusetts (21 cities)
 
 - Barnstable (Town of Barnstable Building Division): Barnstable uses a short-form building permit application that is only for roofs, siding, windows, doors, tents, stoves and weatherization; it has a line for roof work with no header change. Official source
 - Billerica (Town of Billerica Building Department): Billerica groups roofing with siding, windows and insulation on its residential permit checklist. Official source
 - Boston (City of Boston Inspectional Services): Boston handles repair of an existing roof through a Short-Form Permit when no other structural changes are being made. Official source
 - Braintree (Town of Braintree Building Division): Braintree does not list a separate roofing permit; roofing is handled under its Interior Alterations and Interior/Exterior Repairs (Roofing & Siding) permit category. Official source
+- Brookline (Town of Brookline Building Department): A permit is required to construct, alter, repair, remove or demolish a building or structure. The FAQ does not single out roofing. Official source
 - Cambridge (City of Cambridge Inspectional Services Department, 831 Massachusetts Avenue, Cambridge, MA 02139): Building permits are issued to construction supervisors licensed by the City of Cambridge or the State of Massachusetts; the State license is only valid for work on structures of less than 35,000 cubic feet. Official source
 - Chelmsford (Town of Chelmsford Building Department): Contractors applying for a building permit upload their Construction Supervisor License (CSL), Home Improvement Contractor (HIC) registration, the contract with the homeowner and any drawings or specifications. Fee: Building permit fees are $15.00 per $1,000 of estimated cost, counting materials, labor, site work and subcontractor work, with a $150 minimum for residential and $350 for nonresidential projects. Official source
+- Chicopee (City of Chicopee Building Department): No permit is issued for alteration or other building work until the required fees are paid. Fee: Work started before getting a permit is charged double the normal fee, except in emergencies as determined by the Building Commissioner. Official source
 - Fitchburg (City of Fitchburg Building and Zoning Division): Building permits can be applied for and paid for online through the city's OpenGov permitting software, which is the city's preferred method; paper applications can still be mailed or dropped off. Fee: The city notes that its building department fees were updated as of April 14, 2026. Official source
 - Holyoke (City of Holyoke Building Department): The residential (one- and two-family) roofing permit fee is $50.00. Fee: Re-inspection fees for incomplete, partial or missed work must be paid before the re-inspection and are no less than $40.00. Official source
 - Lawrence (City of Lawrence Inspectional Services): Lawrence's Inspectional Services Department processes and issues the city's permits, licenses and certificates, and permit applications are filed online through the city's Citizenserve system. Official source
 - Lowell (City of Lowell Division of Development Services): Roofing is listed among the types of work that need a building permit in Lowell, and permits are also required to repair or alter structures generally. Official source
 - Lynn (City of Lynn Inspectional Services Department): Building permits go to licensed contractors, except that owners may apply for a one- or two-family home they live in. Official source
 - Marlborough (City of Marlborough Building Department): The form has spaces for a permit number, a license number and the completion date. Official source
+- Medford (City of Medford Building Department): Building permit applications are filed online through the city's Citizenserve portal. Official source
 - New Bedford (City of New Bedford Department of Inspectional Services, Building Department): Under the Massachusetts State Building Code, a permit is required to construct, alter, repair, or demolish a structure; only ordinary repairs as defined in the code are exempt. Official source
 - Peabody (City of Peabody Building Inspectors (Inspectional Services Department)): Anyone who will construct, alter or demolish a structure needs a permit before work starts, and the permit must be posted at the job site. Fee: Work must start within six months of the permit being issued; fees are listed in the city's Permit Fees document. Official source
 - Randolph (Town of Randolph Building Department): Permit applications go through the town's online Permit Center, and a public view of permits and a fee schedule are linked from the department page. Official source
+- Revere (City of Revere Building Department): The city has a dedicated permit application for roofing, siding and window work. Official source
 - Westfield (City of Westfield Building Department): The Building Department FAQ lists roofing among the work that needs a permit. Official source
+- Weymouth (Town of Weymouth Department of Municipal Licenses and Inspections): Roofing is on the town's list of projects that need a building permit. Official source
 
 ### Michigan (12 cities)
 
@@ -3922,7 +3979,7 @@ Get a free quote from a roofer who pulls the permit
 - Rio Rancho (City of Rio Rancho Building Inspection Division): All re-roofs require a building permit before the re-roofing work starts, and the work must be inspected. Fee: Permit fees may not cover every charge, so ask the Permit Technicians about other applications and fees; the division is at 3200 Civic Center Circle NE, phone 505-891-5005. Official source
 - Santa Fe (City of Santa Fe Land Use Department): The city uses a dedicated re-roof permit application for both residential and commercial roofs, and re-roof permits must be submitted online through the city's online CSS portal. Fee: Plan check, water budget and permit fees apply, with payment instructions sent by email once the permit is approved. Official source
 
-### New York (12 cities)
+### New York (13 cities)
 
 - Albany (City of Albany Department of Buildings & Regulatory Compliance): Roof repair and replacement are listed among projects that need a building permit; repairs that only restore a structure to its original condition generally do not. Fee: The permit fee for roofs, listed under residential improvements, is $100.00, and roofing permits may be issued over the counter. Official source
 - Amherst (Town of Amherst Building Department): The town uses a dedicated roofing permit, which must be processed before any work starts. Fee: The 2025 form sets the residential fee at $75. Official source
@@ -3931,6 +3988,7 @@ Get a free quote from a roofer who pulls the permit
 - New York City (NYC Department of Buildings): Most construction in New York City requires approval and permits from the Department of Buildings. Official source
 - Niagara Falls (City of Niagara Falls Code Enforcement): The city's 2023 fee schedule has its own line for new roofing or siding. Fee: The fee is $50 for the first 10 squares (1,000 square feet) or less. Official source
 - Rochester (City of Rochester Bureau of Zoning & Permitting, Neighborhood and Business Development): The re-roof permit application requires removing all water-soaked roof coverings, wood shakes or shingles, slate, clay, cement or asbestos cement tile, and any roof with two or more applications of roof covering, and replacing deteriorated sheathing; otherwise manufacturer instructions and a detailed scope of work must be submitted. Official source
+- Schenectady (City of Schenectady Code Enforcement Officer): A building permit is required for any work that must conform to the state Uniform Code or Energy Code, and work cannot start until the permit is issued. Official source
 - Staten Island (NYC Department of Buildings): Staten Island follows the citywide Department of Buildings rule on which roof jobs need a permit. Official source
 - Syracuse (City of Syracuse Central Permit Office): The City of Syracuse lists roof work under residential projects that require a permit, and applications are filed through the city's online portal or at the Central Permit Office kiosk. Fee: A base filing fee is paid up front; additional fees are calculated after review based on project type and estimated construction cost for labor and materials, and checks must be paid in person to the Commissioner of Finance. Official source
 - The Bronx (NYC Department of Buildings): Roof repair and reroofing limited to the membrane, roof covering, cant strip and insulation above the deck or sheathing does not need a Department of Buildings permit, as long as the NYC Energy Conservation Code does not require additional roof insulation. Official source
@@ -4160,7 +4218,7 @@ Get a free quote from a roofer who pulls the permit
 - Cheyenne (City of Cheyenne Building Safety (Compliance Division)): Permits are generally required for renovations, including roofing and siding; homeowners can ask their contractor for proof of a permit. Official source
 - Laramie (City of Laramie Building Department (Code Administration Division)): Laramie's contractor licensing rules include a Class C general contractor license (GC-C) that allows permits for roof assemblies, covering new roofs, repairs, removal and replacement, and re-shingling an existing roof. Official source
 
-Download all 591 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
+Download all 609 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
 
 ## Thanks, we got your request.
 A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.
@@ -4855,29 +4913,88 @@ URL: https://bedrockroof.com/wind-mitigation-inspection/
 Homeowner guide
 
 # Wind mitigation inspections: how they can lower your insurance
-Common in Florida and other hurricane-prone areas, a wind mitigation inspection documents the features that help your home resist wind.
- Updated December 17, 2026 · By the Bedrock Roof team
+Florida replaced its inspection form on April 1, 2026. Here's what each question asks, what a new roof can change, and what to have ready.
+ Updated December 22, 2026 · By the Bedrock Roof team
 
- Quick answer: A wind mitigation inspection documents how well your home's roof and openings resist hurricane winds. In Florida, insurers are required by law to offer discounts for qualifying wind-resistant features, and the inspection is usually recorded on the state's standard form (OIR-B1-1802). A new roof installed to current code, with the right nailing, secondary water barrier and roof-to-wall connections, can improve your results.
+ Quick answer: A wind mitigation inspection records how your roof and openings are built to resist wind, so your insurer can apply its windstorm discounts. Florida uses one state form, OIR-B1-1802. Inspections done on or after April 1, 2026 must use the new version (Rev. 04/26), and a report is good for up to five years if nothing important changes. Source: Florida Office of Insurance Regulation, wind mitigation resources; Citizens Property Insurance, inspection form changes (March 2026).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
 Get a free quote
 
-## What the inspector checks
+## What changed on April 1, 2026
 
-- Roof covering and whether it meets current building code, with permit date.
-- Roof deck attachment: nail size and spacing holding the decking to the rafters.
-- Roof-to-wall attachment: toe nails, clips, single or double wraps (hurricane straps).
-- Roof shape: hip roofs generally score better than gable roofs.
-- Secondary water resistance: a sealed roof deck under the covering.
-- Opening protection: impact windows, doors and shutters.
+- FORTIFIED certificates count. A FORTIFIED Home Roof, Silver or Gold certificate can now stand as proof for several questions.
 
-## Who does it
-Licensed home inspectors, contractors, engineers and other professionals allowed by your state. Fees vary; ask before booking.
+- Region is based on design wind speed: the High-Velocity Hurricane Zone (Miami-Dade and Broward), then 140 mph and up, 130 to 139 mph, and under 130 mph.
 
-## Timing with a new roof
-If you're replacing your roof, ask the roofer about upgrades that affect the report, such as sealing the deck and re-nailing the decking to current code. Then get a new inspection after the permit passes and send it to your insurer.
+- Roof slope is recorded as 6:12 and steeper, or lower than 6:12.
 
-More: Florida roofers and licensing and after storm damage.
+- Tested strength can count for roof-to-wall connectors, which helps retrofits that don't wrap over the truss.
+
+- Credits did not change. Citizens told its agents the new form doesn't affect the credits available.
+
+Have an older report? Citizens still accepts the 2012 version if it was completed within the five years before April 1, 2026 and the house hasn't changed. Other insurers can tell you their own rule. Source: Citizens Property Insurance, inspection form changes (March 2026); Florida form OIR-B1-1802 (Rev. 04/26).
+
+## What the inspector checks, and what a new roof can change
+
+Question on the form | What scores better | Can a reroof change it? | 
+
+Roof covering | A product with Florida or Miami-Dade approval, or a permit dated March 1, 2002 or later | Yes. Keep the permit and product approval number. | 
+
+Roof deck attachment | 8d nails every 6 inches, instead of staples or 6d nails spaced up to 12 inches | Yes. The deck can be re-nailed while the old roof is off. | 
+
+Roof-to-wall connection | Clips, then single wraps, then double wraps; toenails score lowest | Sometimes, as a separate retrofit | 
+
+Roof shape | A hip roof, with other shapes on no more than 10% of the roof perimeter | No, short of rebuilding the frame | 
+
+Sealed roof deck | Taped deck seams, a peel-and-stick membrane, or a qualifying double underlayment | Yes. This is the cheapest time to do it. | 
+
+Openings | Every window, door, garage door and skylight rated for impact and pressure | Only skylights | 
+
+The form scores the weakest deck and roof-to-wall attachment it finds. One porch or addition held by toenails can pull down the answer for the whole house. Ordinary felt underlayment does not count as a sealed deck. Source: Florida form OIR-B1-1802 (Rev. 04/26).
+
+### Roof-to-wall strength, in pounds
+
+Connection | Tested uplift needed for a purpose-made connector | 
+
+Clip | 386 lb | 
+Single wrap | 535 lb | 
+Double wrap | 891 lb | 
+
+Source: Florida form OIR-B1-1802 (Rev. 04/26).
+
+## What to have ready
+
+Each feature marked on the form needs at least one photo or document behind it. Before the visit, gather:
+
+- The roof permit number and the date it was finaled.
+- The product approval number for the shingles, tile or metal.
+
+- Photos of the deck nailing and sealed seams, taken before the new roof covered them.
+- Labels or paperwork for impact windows, doors and shutters.
+- A clear path to the attic hatch. If the inspector can't get in, the attic questions are marked "no attic access."
+
+Those deck photos can't be taken later, so put them in the roofing contract.
+
+## Who can sign the form in Florida
+
+Licensed home inspectors with hurricane mitigation training, building code inspectors, licensed contractors, professional engineers and architects can certify it, along with others the insurer accepts. Turning in a false form to get a discount is a first-degree misdemeanor, so be wary of anyone who promises a result before looking. Source: Florida form OIR-B1-1802 (Rev. 04/26).
+
+## Miami-Dade and Broward homes
+
+These two counties make up the High-Velocity Hurricane Zone, which has its own answers on the form. For the roof covering, that answer accepts a Miami-Dade approval at the time of installation, a permit dated between September 1, 1994 and March 1, 2002, or an original roof on a home built in 1997 or later. Newer roofs can qualify under the statewide answer in the table above. If your roof went on in the 1990s, dig out the permit before the visit. Source: Florida form OIR-B1-1802 (Rev. 04/26).
+
+## State grants for wind upgrades
+
+My Safe Florida Home pays $2 for every $1 the owner spends, up to $10,000, and low-income owners can get up to $10,000 without a match. The statute covers stronger deck attachment, roof-to-wall connections, secondary water resistance and opening protection. Money runs out and rules change, so check whether applications are open. See Florida roof help. Source: Florida Statutes s. 215.5586.
+
+## The order that saves money
+
+- Get the current report, or read the one you have, and find the lowest answers.
+- Ask roofers to price deck re-nailing and a sealed deck as separate lines.
+- Finish the job and get the permit closed.
+- Order a new inspection on the 2026 form and send it to your insurer.
+
+Planning solar as well? Do the roof and the deck upgrades first, since the array will cover the work for decades. See roof before solar.
 
 ## Thanks, we got your request.
 A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.
@@ -4900,16 +5017,22 @@ All states and cities →
 ## Frequently asked questions
 
 ### How much can a wind mitigation inspection save?
-It depends on your insurer, home and features found. Some homeowners see meaningful savings on the windstorm portion of their premium; others see little change.
+It depends on the insurer, the home and the features found. The credits apply to the windstorm part of the premium. Florida insurers must describe their hurricane mitigation discounts on their websites, so compare yours before paying for upgrades.
 
 ### How long is a wind mitigation report valid?
-In Florida, insurers generally accept the report for up to five years, as long as nothing material changes. Check with your insurer.
+Up to five years in Florida, as long as the house has no material changes and the form has no errors. A new roof is a change worth reporting, so get a new inspection after it.
+
+### Is there a new Florida wind mitigation form?
+Yes. Form OIR-B1-1802 (Rev. 04/26) is required for inspections on or after April 1, 2026. Citizens still accepts the 2012 version if it was completed within the five years before that date and the home hasn't changed.
+
+### Does a hip roof get a better result?
+Yes. The form counts a roof as hip only if other shapes make up no more than 10% of the total roof perimeter, so a hip roof with a large gable may not qualify.
 
 ### Do I need a wind mitigation inspection outside Florida?
-Some insurers in other coastal states offer similar discounts, such as for roofs built to FORTIFIED standards. Ask your agent.
+The OIR-B1-1802 form is Florida's. Some insurers in other coastal states offer discounts for roofs built to FORTIFIED standards, so ask your agent.
 
 ### Does a new roof automatically lower my premium?
-Not automatically. Send your insurer the permit and, where applicable, an updated wind mitigation report.
+No. Send your insurer the closed permit and an updated wind mitigation report so it can apply any credit.
 
 ## Ready for a quote?
 Tell us about your roof and a local roofer will reach out. Free, no obligation.
@@ -12415,7 +12538,7 @@ Homeowner guide
 
 # Does homeowners insurance cover a roof leak?
 What decides whether a leak is covered, what the payout looks like, and how to file without hurting your claim.
- Updated December 18, 2026 · By the Bedrock Roof team
+ Updated December 22, 2026 · By the Bedrock Roof team
 
  Quick answer: Usually yes if a covered event caused it, and no if the roof simply wore out. Leaks from hail, strong wind, falling trees, fire, lightning and the weight of ice, snow or sleet are commonly covered, up to your limit and minus your deductible. Leaks from age, wear and tear, lack of maintenance, animals or rot generally aren't. Source: Progressive, roof leak coverage (2025); NerdWallet, roof leak coverage (2026, citing Angi).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -12458,6 +12581,40 @@ Source: Insurance Information Institute, homeowners losses by cause 2020-2024 (V
 ## "Sudden and accidental" vs. "gradual": the word that decides most leak claims
 
 Policies generally pay for damage that happens suddenly, and exclude damage that builds slowly from wear, rot or a leak left alone. Source: Progressive, roof leak coverage (2025); NerdWallet, roof leak coverage (2026, citing Angi). In practice the adjuster looks for clues of age: dark rings on the ceiling from many wet-dry cycles, rotten decking around the leak, mold growth, or shingles that are worn bare across the roof. A fresh stain that appeared the morning after a windstorm, with missing shingles on the roof, points the other way. Report a new leak promptly and keep the dated photos; a claim filed months after the water first showed up is much easier to call "gradual."
+
+State regulators give the same warning. Washington's insurance commissioner tells homeowners that damage developing over more than a couple of days usually isn't covered, that storm damage to a roof is usually covered only if you repair it quickly to stop more water, and that damage caused by putting off repairs usually isn't. Mold coverage is often limited and tied to a covered loss. Source: Washington State Insurance Commissioner, leaks, water damage and mold.
+
+## Is the leak worth a claim? Run the numbers first
+
+A percentage deductible is based on the insured value of the house, not on the size of the damage. That makes many small leaks a bill you pay yourself.
+
+Home insured for | 1% wind/hail deductible | 2% | 5% | 
+
+$250,000 | $2,500 | $5,000 | $12,500 | 
+
+$400,000 | $4,000 | $8,000 | $20,000 | 
+
+$600,000 | $6,000 | $12,000 | $30,000 | 
+
+So a $1,500 leak repair on a home insured for $400,000 with a 2% wind deductible pays nothing, while $15,000 of soaked ceilings, floors and decking would pay about $7,000 before any depreciation. Find the deductible on your declarations page; wind or hail may have its own line.
+
+## Five common leaks, sorted
+
+What happened | How insurers usually see it | Best first step | 
+
+Wind tore off shingles and it rained that night | Sudden storm damage | Photos, tarp, then call the insurer | 
+
+A rubber pipe boot cracked with age | Wear and tear | Pay for the small repair now | 
+
+A limb punched through the deck | Sudden, usually covered | Keep the limb photos and the tree crew's invoice | 
+
+A ceiling stain that has grown for months | Gradual | Fix the source; ask the insurer before assuming | 
+
+Ice dam backed water under the shingles | Varies by policy | Read the ice and water wording, take photos of the ice | 
+
+## Don't wait: claim deadlines
+
+Policies set their own notice rules, and some states add a hard limit. In Florida, a new or reopened claim must be reported within one year of the date of loss and a supplemental claim within 18 months, or it is barred. Source: Florida Statutes s. 627.70132. Elsewhere, look for the "duties after loss" section of your policy.
 
 ## What the payout looks like
 
@@ -12503,6 +12660,9 @@ All states and cities →
 
 ### How common are water damage claims on homeowners insurance?
 Very common. Water damage and freezing made up 22.2% of homeowners insurance losses in 2024, second only to wind and hail at 46.4%, and the average water claim paid from 2020 to 2024 was $17,240 (Insurance Information Institute, Verisk/ISO data).
+
+### How long do I have to file a roof leak claim in Florida?
+One year from the date of loss for a new or reopened claim and 18 months for a supplemental claim, under Florida Statutes s. 627.70132. For a hurricane, the date of loss is the day it made landfall.
 
 ### Is a slow roof leak covered by insurance?
 Usually not. Policies cover sudden, accidental damage and generally exclude damage that develops gradually from wear, rot or a leak that was left unrepaired. Report a new leak right away and keep dated photos.
@@ -15336,7 +15496,7 @@ Homeowner guide
 
 # Soffit repair and replacement: cost, signs of damage and fixes
 The boards along your roof's edge hold gutters, ventilate the attic and keep animals out. Here's when they need work and what it costs.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 22, 2026 · By the Bedrock Roof team
 
  Quick answer: Angi's 2025 data puts soffit and fascia repair at about $3,300 on average, with a typical range of $600 to $6,000. Fascia repair runs about $1 to $20 per linear foot depending on material (wood cheapest, aluminum highest). Rot usually starts where gutters overflow or the roof edge lacks drip edge, so fix the water source too. Source: Angi, soffit and fascia repair cost (2025 data).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -15402,7 +15562,35 @@ Labor is typically $5 to $20 per linear foot. Source: Angi, soffit replacement c
 
 ## Can I repair soffit myself?
 
-A single vinyl panel on a one-story house is a reasonable DIY job: panels slide into J-channel and nail to the fascia. Work at second-story height, rotten rafter tails, animals living in the overhang, or anything behind the gutters is better left to a roofer or carpenter, since ladder falls are a leading cause of home injuries. Saving labor averages about $1,300 on a full replacement, per Angi.
+A single vinyl panel on a one-story house is a reasonable DIY job: panels slide into J-channel and nail to the fascia. Leave second-story work, rotten rafter tails, animals in the overhang and anything behind the gutters to a roofer or carpenter. Doing it yourself saves about $1,300 on average on a full replacement. Source: Angi, soffit replacement cost (2025 data).
+
+## Work out your own ballpark
+
+Walk the outside of the house and add up the length of overhang in feet, then multiply by the per-foot range for your material. These examples use the installed ranges above.
+
+Length of soffit | Vinyl ($7–$20/ft) | Wood ($5–$17/ft) | Aluminum ($9–$30/ft) | 
+
+20 ft (one short wall) | $140–$400 | $100–$340 | $180–$600 | 
+
+80 ft (front and back eaves) | $560–$1,600 | $400–$1,360 | $720–$2,400 | 
+
+150 ft (all the way around) | $1,050–$3,000 | $750–$2,550 | $1,350–$4,500 | 
+
+Small jobs usually cost more than the math because contractors have a minimum charge. Rotten rafter tails, a second story and wide overhangs push the price up.
+
+## Soffits in hurricane country
+
+When wind strips a soffit panel, it opens the attic to driven rain, even if every shingle stays on. After Hurricane Charley in 2004, about 75% of the houses assessed had lost soffit material. Source: Journal of Light Construction, Securing Soffits. A survey of 195 homes after that year's Florida storms found soffit damage on about 25% of homes built from 2002 to 2004 and 45% of those built from 1994 to 1998. Source: University of Florida soffit study for the Florida Building Commission (2012, preliminary).
+
+- Width matters. In lab tests, most 1-foot overhangs held. Aluminum panels on 2-foot overhangs failed below their design pressure.
+
+- Corners are weak. Six of nine aluminum corner sections and two of nine vinyl ones failed below design pressure. Source: University of Florida soffit study for the Florida Building Commission (2012, preliminary).
+
+- No staples in vinyl. Tests found they split it in almost every case.
+
+- Long panels need blocking behind them, a step that is often skipped. Source: Journal of Light Construction, Securing Soffits.
+
+In coastal Florida and along the Gulf and Atlantic, ask the installer which product approval covers your overhang width and how the panels fasten at the wall, not only at the fascia. After a storm, look for panels hanging or missing and check the attic insulation below them for damp spots.
 
 ## Commercial buildings
 
@@ -15457,6 +15645,12 @@ Angi's 2025 data shows $6 to $30 per linear foot installed: about $5 to $17 for 
 
 ### How much does it cost to replace all the soffit on a house?
 About $2,200 on average, with most homeowners paying $1,000 to $4,000 depending on overhang length, material and stories (Angi, 2025 data).
+
+### How do I estimate the cost to replace soffit on my house?
+Measure the overhang in feet and multiply by the installed range for your material. At Angi's $7 to $20 per foot for vinyl, 150 feet works out to about $1,050 to $3,000.
+
+### Why do soffits blow out in hurricanes?
+Panels usually unlock from each other or pull free of their channel, most often at corners and on wide overhangs. Once a panel is gone, rain blows straight into the attic.
 
 ### Does homeowners insurance cover soffit damage?
 Sudden damage from wind, hail, a falling tree or fire is often covered. Rot, wear and pest damage usually are not.
@@ -18682,7 +18876,7 @@ Homeowner guide
 
 # Florida's roof age insurance law explained
 Florida limits when insurers can turn you down over roof age. Here's what the law says and how to use it.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 22, 2026 · By the Bedrock Roof team
 
  Quick answer: Under Florida Statutes s. 627.7011, an insurer may not refuse to issue or renew a homeowners policy solely because of roof age if the roof is less than 15 years old. For roofs 15 years or older, the insurer must allow an inspection by an authorized inspector (at the homeowner's expense) before requiring replacement, and may not refuse or non-renew solely for age if the inspection shows 5 or more years of useful life remaining. It applies to policies issued or renewed on or after July 1, 2022. Source: Florida Statutes s. 627.7011.
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -18696,9 +18890,37 @@ Get a free quote
 
 - Who can inspect: licensed home inspectors, certified building code inspectors, licensed general, building, residential or roofing contractors, licensed engineers or architects, or others the insurer recognizes.
 
-- How age is counted: from the last date the full roof surface was built or replaced to code.
+- How age is counted: from the last date 100% of the roof surface was built or replaced to the code in force then. If the roof was replaced in stages, the clock starts with the first of the partial jobs that together covered all of it.
 
 Source: Florida Statutes s. 627.7011.
+
+## Your roof's age, and what it means
+
+Roof age | What state law says | What Citizens asks for | 
+
+Under 15 years | No refusal or non-renewal for age alone | No remaining-life proof for age | 
+
+15 to 25 years | You can get an inspection; 5 or more years of life left blocks an age-only refusal | No remaining-life proof for age | 
+
+Over 25 years, shingle or other soft roof | Same inspection right | Proof of at least 5 years of life left, or a full replacement | 
+
+Over 50 years, tile, slate, concrete or metal | Same inspection right | Proof of at least 5 years of life left, or a full replacement | 
+
+Citizens is the state-backed insurer; private companies set their own cutoffs within the law. Any insurer can still act on damage or poor condition. Citizens also requires a four-point inspection on homes more than 20 years old. Source: Florida Statutes s. 627.7011; Citizens Property Insurance, inspections.
+
+## Did the law change in 2026?
+
+No. A 2026 bill, SB 808, and its House twin, HB 815, would have barred insurers from refusing a home only because its roof was past a set age, and would have let more kinds of roof specialists do the inspection. Both died in committee on March 13, 2026, so the 15-year rule above still stands. Source: Florida Senate, SB 808 (2026).
+
+## How to prove how old your roof is
+
+- Search the permit record. Look up your address on your city or county building portal and find the roof permit that was closed with a final inspection. Older records may need a public records request.
+
+- Check what the insurer already has. Since July 2026, Citizens' system can pull the year of the last roof update from a data service when an agent starts a new application. If that year is wrong, the agent can correct it, but has to send proof. Source: Citizens, automatic roof age retrieval (July 2026).
+
+- Keep the paid contract and final permit. A listing that says "newer roof" proves nothing.
+
+A partial repair does not restart the clock. If one slope was replaced after a storm and the rest was not, the roof's age still runs from the last time all of it was done.
 
 ## What it doesn't do
 
@@ -18715,6 +18937,14 @@ Insurers can still decline or non-renew for other lawful reasons or underwriting
 - If the roof truly needs replacement, get quotes and keep the permit and product approvals for your insurer. See four-point inspection.
 
 - Contact the Florida Department of Financial Services consumer helpline if you believe the law isn't being followed.
+
+## Putting solar on an older Florida roof
+
+An insurance deadline can arrive long before solar panels wear out. If your shingle roof is past 15 years, settle the roof question first, because taking the array down for a forced replacement is a separate bill. See roof before solar.
+
+## Storm damage on an older roof: one year to report it
+
+Florida gives you one year from the date of loss to report a new or reopened property claim, and 18 months for a supplemental claim. For a hurricane, the date of loss is the day it made landfall. After that the claim is barred, so have an older roof checked soon after any big storm. Source: Florida Statutes s. 627.70132.
 
 ## Get a roof inspection
 
@@ -18744,6 +18974,15 @@ Florida Statutes s. 627.7011 bars insurers from refusing or non-renewing homeown
 
 ### Who pays for the roof inspection?
 Under the law, the inspection for roofs 15 years or older is at the homeowner's expense.
+
+### Did Florida change the roof age law in 2026?
+No. SB 808 and HB 815 would have widened the protection, but both died in committee on March 13, 2026. The 15-year rule in s. 627.7011 still applies.
+
+### Does replacing part of my roof reset its age?
+Not by itself. The law counts from the last date 100% of the roof surface was built or replaced to code, or from the start of partial jobs that together replaced all of it.
+
+### How old can a roof be for Citizens Insurance?
+Citizens asks for proof of at least five years of remaining life on shingle and other soft roofs over 25 years old and on tile, slate, concrete or metal roofs over 50.
 
 ### Can insurers still refuse for roof condition?
 Yes. The law addresses age alone; insurers can still act on damage, leaks or other underwriting reasons.

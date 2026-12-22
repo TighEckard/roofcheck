@@ -1,0 +1,28 @@
+{
+ "key": "Revere|MA",
+ "office": "City of Revere Building Department",
+ "src": "https://www.revere.org/docs/dm/Roofing_Siding_Windows_Updated.pdf",
+ "src_name": "City of Revere, Roofing, Siding and Windows permit application",
+ "facts": [
+  "The city has a dedicated permit application for roofing, siding and window work.",
+  "A reroof over existing material is limited to a maximum of two layers on the roof.",
+  "The form asks for the number of layers and squares and whether the old roof will be stripped.",
+  "One- and two-family homes: a Home Improvement Contractor registration ID is required for a roofing permit.",
+  "Three-family and commercial buildings: a Construction Supervisor License is required."
+ ],
+ "faq": "Yes, Revere issues roofing permits through its Building Department, using an application that covers roofing, siding and windows.",
+ "notes": [
+  {
+   "h": "Four minutes on a Monday morning: the 2014 tornado",
+   "p": "At about 9:32 a.m. on July 28, 2014, a tornado touched down in Revere. It stayed on the ground for only four minutes, yet it cut a path about 2 miles long and three-eighths of a mile wide. The National Weather Service rated it EF2, with top gusts estimated at 100 to 120 mph. More than a hundred homes were damaged. Some lost siding, and others had parts of the roof lifted or blown away. One roof on Revere Beach Parkway came off completely, and town hall had broken windows and heavy roof damage. Radar did not show a classic tornado signature until 9:34, when the storm was already on the ground. If your house stood in the path, ask what was done to the roof afterward. A patch, a new layer of shingles and a full replacement with new decking are very different repairs. Past permits and attic photos can help show which one you have.",
+   "src": "https://www.weather.gov/media/box/prevailing_winds/2014_10_prevailing_winds.pdf",
+   "src_name": "National Weather Service Boston, Prevailing Winds newsletter, October 2014"
+  },
+  {
+   "h": "Two-family or three-family? The license changes",
+   "p": "Revere's roofing application treats small homes and larger buildings differently. For a one- or two-family house, the contractor must supply a Home Improvement Contractor registration ID. For a three-family or commercial building, the city asks for a Construction Supervisor License instead. Owners of triple-deckers should check this early, because a roofer who can pull the permit for the duplex next door may not have the right credential for their building. The form also asks how many layers are up there, how many squares the job covers and whether the old roof will be stripped. The limit is two layers, so a house that already has two needs a tear-off. The city uses its own cost yardstick on the form: $250 a square for stripping and reroofing, or $150 a square for going over an existing layer. Those figures are far from a real quote, so don't use them to judge a bid. Have the contractor write the layer count and the disposal plan into the contract.",
+   "src": "https://www.revere.org/docs/dm/Roofing_Siding_Windows_Updated.pdf",
+   "src_name": "City of Revere, Roofing, Siding and Windows permit application"
+  }
+ ]
+}

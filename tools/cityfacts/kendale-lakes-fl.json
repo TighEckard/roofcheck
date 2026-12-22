@@ -1,0 +1,28 @@
+{
+ "key": "Kendale Lakes|FL",
+ "office": "Miami-Dade County Building (unincorporated area)",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "Kendale Lakes has no city hall of its own; it is unincorporated, so Miami-Dade County issues its roofing permits.",
+  "Every roofing permit uses the county's Uniform Roofing Permit Application.",
+  "Plan review calls for a ridge ventilation calculation, and soffit or under-eave ventilation must equal or exceed the ridge ventilation.",
+  "Solar panels have their own county checklists and forms, including an affidavit for putting an existing system back.",
+  "Contractors can file certain roofing permits for unincorporated Miami-Dade online through E-Permitting."
+ ],
+ "faq": "Yes. Kendale Lakes is unincorporated, so a roof replacement there needs a roofing permit from Miami-Dade County, filed on the county's Uniform Roofing Permit Application.",
+ "notes": [
+  {
+   "h": "What Katrina's first landfall brought to this side of the county",
+   "p": "Most people connect Katrina with the Gulf Coast, but the storm crossed Miami-Dade first. Its center came ashore around 6:30 p.m. on Thursday, August 25, 2005, near the Broward and Miami-Dade line, then turned southwest across the central and southwest parts of the county. The closest official reading to Kendale Lakes in the National Weather Service report is from Tamiami Airport in West Kendall, where the peak gust was 76 mph and the sustained wind reached 50 mph. Rain was uneven. Perrine, farther south, collected 16.33 inches, the highest storm total, while most of the county outside the hardest-hit southern communities had roughly 2 to 4 inches. The report has no separate figure for Kendale Lakes and does not count damaged roofs. For a homeowner here, the useful lesson is that a storm heading somewhere else can still test shingles, tiles and flashing. After a blow like that, look for lifted edges from the ground and check the attic for fresh stains before the next rain.",
+   "src": "https://www.weather.gov/mfl/katrina",
+   "src_name": "National Weather Service Miami, Hurricane Katrina"
+  },
+  {
+   "h": "Adding solar? Settle the roof question first",
+   "p": "Miami-Dade's solar permit form for the High Velocity Hurricane Zone asks about the roof almost as much as the panels. Because Kendale Lakes is unincorporated, the county reviews these applications. The form wants the roof type, deck type, slope and mean height, and whether the roof is new, being replaced or existing. A new roof or a re-roof needs its own separate roof permit. Attachments must be embedded at least 2.5 inches, with a pilot hole, and the applicant lists the spacing between mounts for the middle and the perimeter of the roof. Modules may not go in the corner zones of any roof or roof section, which can shrink the usable area on a house with many hips and valleys. If your roof is near the end of its life, replace it before the panels go on, so you avoid paying to remove and reset them. The copy we reviewed may not be the latest version, so ask the county for the current form before anyone draws a layout.",
+   "src": "https://www.miamidade.gov/permits/library/solar-roof.pdf",
+   "src_name": "Miami-Dade County, HVHZ Electronic Solar Permit Form"
+  }
+ ]
+}

@@ -11,6 +11,9 @@ FL_CFO = _a("https://www.myfloridacfo.com/docs-sf/insurance-consumer-advocate-li
 FL_STAT = _a("https://flsenate.gov/Laws/Statutes/2025/627.7011", "Florida Statutes s. 627.7011")
 CITIZENS = _a("https://www.citizensfla.com/inspections", "Citizens Property Insurance, inspections")
 USDA = _a("https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants", "USDA Rural Development, home repair loans and grants")
+CIT_RUL = _a("https://www.citizensfla.com/-/20260701-automatic-roof-age-retrieval-for-new-business", "Citizens, automatic roof age retrieval (July 2026)")
+SB808 = _a("https://flsenate.gov/Session/Bill/2026/808/ByVersion", "Florida Senate, SB 808 (2026)")
+CLAIM_1Y = _a("https://www.flsenate.gov/Laws/Statutes/2025/627.70132", "Florida Statutes s. 627.70132")
 NW_ROOF = _a("https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost", "NerdWallet, citing Angi data")
 
 G9B = [
@@ -53,8 +56,22 @@ G9B = [
 <ul><li><b>Under 15 years:</b> roof age alone isn't a lawful reason to refuse or non-renew.</li>
 <li><b>15 years or older:</b> you can get an inspection; 5+ years of remaining life protects you from an age-only refusal.</li>
 <li><b>Who can inspect:</b> licensed home inspectors, certified building code inspectors, licensed general, building, residential or roofing contractors, licensed engineers or architects, or others the insurer recognizes.</li>
-<li><b>How age is counted:</b> from the last date the full roof surface was built or replaced to code.</li></ul>
+<li><b>How age is counted:</b> from the last date 100% of the roof surface was built or replaced to the code in force then. If the roof was replaced in stages, the clock starts with the first of the partial jobs that together covered all of it.</li></ul>
 <p>{_src(FL_STAT)}</p>
+<h2 id="by-age">Your roof's age, and what it means</h2>
+<table><thead><tr><th>Roof age</th><th>What state law says</th><th>What Citizens asks for</th></tr></thead><tbody>
+<tr><td>Under 15 years</td><td>No refusal or non-renewal for age alone</td><td>No remaining-life proof for age</td></tr>
+<tr><td>15 to 25 years</td><td>You can get an inspection; 5 or more years of life left blocks an age-only refusal</td><td>No remaining-life proof for age</td></tr>
+<tr><td>Over 25 years, shingle or other soft roof</td><td>Same inspection right</td><td>Proof of at least 5 years of life left, or a full replacement</td></tr>
+<tr><td>Over 50 years, tile, slate, concrete or metal</td><td>Same inspection right</td><td>Proof of at least 5 years of life left, or a full replacement</td></tr></tbody></table>
+<p>Citizens is the state-backed insurer; private companies set their own cutoffs within the law. Any insurer can still act on damage or poor condition. Citizens also requires a four-point inspection on homes more than 20 years old. {_src(FL_STAT, CITIZENS)}</p>
+<h2 id="2026">Did the law change in 2026?</h2>
+<p>No. A 2026 bill, SB 808, and its House twin, HB 815, would have barred insurers from refusing a home only because its roof was past a set age, and would have let more kinds of roof specialists do the inspection. Both died in committee on March 13, 2026, so the 15-year rule above still stands. {_src(SB808)}</p>
+<h2 id="prove-age">How to prove how old your roof is</h2>
+<ol><li><b>Search the permit record.</b> Look up your address on your city or county building portal and find the roof permit that was closed with a final inspection. Older records may need a public records request.</li>
+<li><b>Check what the insurer already has.</b> Since July 2026, Citizens' system can pull the year of the last roof update from a data service when an agent starts a new application. If that year is wrong, the agent can correct it, but has to send proof. {_src(CIT_RUL)}</li>
+<li><b>Keep the paid contract and final permit.</b> A listing that says "newer roof" proves nothing.</li></ol>
+<p>A partial repair does not restart the clock. If one slope was replaced after a storm and the rest was not, the roof's age still runs from the last time all of it was done.</p>
 <h2>What it doesn't do</h2>
 <p>Insurers can still decline or non-renew for other lawful reasons or underwriting criteria, such as damage, leaks or poor condition. {_src(FL_STAT)} Some insurers also use roof age in pricing or in how they pay roof claims. See <a href="/old-roof-insurance/">older roofs and insurance</a> and <a href="/recoverable-depreciation/">ACV vs. replacement cost</a>.</p>
 <h2>If your insurer says your roof is too old</h2>
@@ -63,12 +80,19 @@ G9B = [
 <li>Get an inspection from an authorized inspector showing remaining life.</li>
 <li>If the roof truly needs replacement, get quotes and keep the permit and product approvals for your insurer. See <a href="/four-point-inspection/">four-point inspection</a>.</li>
 <li>Contact the Florida Department of Financial Services consumer helpline if you believe the law isn't being followed.</li></ol>
+<h2 id="solar">Putting solar on an older Florida roof</h2>
+<p>An insurance deadline can arrive long before solar panels wear out. If your shingle roof is past 15 years, settle the roof question first, because taking the array down for a forced replacement is a separate bill. See <a href="/replace-roof-before-solar/">roof before solar</a>.</p>
+<h2 id="claims">Storm damage on an older roof: one year to report it</h2>
+<p>Florida gives you one year from the date of loss to report a new or reopened property claim, and 18 months for a supplemental claim. For a hurricane, the date of loss is the day it made landfall. After that the claim is barred, so have an older roof checked soon after any big storm. {_src(CLAIM_1Y)}</p>
 <h2>Get a roof inspection</h2>
 <p><a href="#quote">Request a free roof inspection</a> through Bedrock Roof. This page is general information, not legal advice.</p>""",
  "Florida roof age law", "home5",
  [("Can Florida insurers drop me because my roof is old?", "Not solely for age if the roof is under 15 years old. For older roofs, an inspection showing 5+ years of remaining life prevents an age-only refusal."),
   ("What is the Florida 15-year roof law?", "Florida Statutes s. 627.7011 bars insurers from refusing or non-renewing homeowners policies solely because a roof is under 15 years old."),
   ("Who pays for the roof inspection?", "Under the law, the inspection for roofs 15 years or older is at the homeowner's expense."),
+  ("Did Florida change the roof age law in 2026?", "No. SB 808 and HB 815 would have widened the protection, but both died in committee on March 13, 2026. The 15-year rule in s. 627.7011 still applies."),
+  ("Does replacing part of my roof reset its age?", "Not by itself. The law counts from the last date 100% of the roof surface was built or replaced to code, or from the start of partial jobs that together replaced all of it."),
+  ("How old can a roof be for Citizens Insurance?", "Citizens asks for proof of at least five years of remaining life on shingle and other soft roofs over 25 years old and on tile, slate, concrete or metal roofs over 50."),
   ("Can insurers still refuse for roof condition?", "Yes. The law addresses age alone; insurers can still act on damage, leaks or other underwriting reasons.")],
  "Under 15 years, 5 years of life left, and inspections.",
  ["/four-point-inspection/", "/old-roof-insurance/", "/wind-mitigation-inspection/", "/hurricane-roof-preparation/"]),
