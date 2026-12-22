@@ -1,0 +1,28 @@
+{
+ "key": "South Gate|MD",
+ "office": "Anne Arundel County Inspections and Permits",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "South Gate has no city government, so permits come from Anne Arundel County.",
+  "The county does not require a permit when shingles are the only thing replaced.",
+  "Replacing sheathing along with shingles, or replacing trusses, does require a building permit.",
+  "Taking solar panels off and putting the same ones back needs an electrical permit but not a building permit.",
+  "The county permit center can be reached at (410) 222-7730."
+ ],
+ "faq": "No permit is needed for new shingles alone in South Gate, but Anne Arundel County requires one if sheathing or trusses are replaced as well.",
+ "notes": [
+  {
+   "h": "Built mainly in the 1970s and 1980s",
+   "p": "South Gate filled in fast. The 2000 census profile, the detailed count we could find for this community, shows 11,773 housing units, with 38.7 percent built in the 1970s and 23.1 percent in the 1980s. Only 1.1 percent dated from 1939 or earlier. Those figures are more than two decades old, so newer homes are missing from them. The mix of buildings stands out too. Detached houses were just 33.7 percent of the total and attached homes 24 percent, while buildings with 10 to 19 units held 26.8 percent. What you do about a leak depends on which kind of home you have. In a condo building, the association may own the roof, so report the problem in writing before hiring anyone. In a townhouse, read the community documents to see who pays for the roof and whether shingle color is controlled. In a detached house the choice is yours, but a home from the 1970s deserves a careful look at attic airflow and at the wood under the shingles when the old roof comes off.",
+   "src": "https://planning.maryland.gov/MSDC/documents/census/cen2000/sf3/sumyprof/DP1_4/1602473550.pdf",
+   "src_name": "Maryland State Data Center, South Gate CDP, Census 2000 Profile (DP-1 to DP-4)"
+  },
+  {
+   "h": "A state loan that lists roofs and gutters",
+   "p": "South Gate homeowners who cannot pay for a failing roof can look at the Maryland Housing Rehabilitation Program. The state housing department names roofs and gutters among the repairs it can fund. Loans go up to $50,000 for as long as 30 years, at 0 to 6 percent interest depending on what the household can afford, and payments may be deferred for those at or below 50 percent of median income. The loan is secured by a deed of trust on the house. To qualify, you must own a single-family home, live in it as your main residence and have a household income at or below 80 percent of the median. The application needs photos of the problem and a work proposal from a licensed, insured home improvement contractor. The state page listed the program as open when we read it in December 2026. Start with your local housing office, or call the Special Loan Programs team at 301-429-7409. Since this is a debt against the home, compare it with a smaller repair first.",
+   "src": "https://dhcd.prod.maryland.gov/energy-home-repair/homeowner-repair-loans-grants/housing-rehabilitation",
+   "src_name": "Maryland Department of Housing and Community Development, Housing Rehabilitation Program"
+  }
+ ]
+}

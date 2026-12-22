@@ -1,0 +1,26 @@
+{
+ "key": "New City|NY",
+ "office": "Town of Clarkstown Building Department (New City is a hamlet in the town)",
+ "src": "https://www.clarkstown.gov/building/building-permits/",
+ "src_name": "Town of Clarkstown, Building Permits",
+ "facts": [
+  "Clarkstown says re-shingling a roof does not need a building permit unless rafters or sheathing are also being replaced.",
+  "Minor roof repairs count as ordinary repairs, and gutters and downspouts are also on the town's no-permit list.",
+  "When a permit is needed, the listed fee is $150 for the first $1,000 of estimated cost plus $18 for each further $1,000 or part of it."
+ ],
+ "faq": "Not for plain re-shingling: the Town of Clarkstown, which covers New City, asks for a permit only if you are also replacing rafters or sheathing.",
+ "notes": [
+  {
+   "h": "The sheathing question decides the paperwork",
+   "p": "New City has no city hall of its own for building matters, so the Town of Clarkstown sets the rules. Its permit page draws a clear line for roofs. New shingles alone need no permit, but the job crosses into permit territory once rafters or sheathing are replaced too. The trouble is that nobody can be sure about the wood until the old shingles are off. Raise this before signing. Ask the roofer to look at the deck from inside the attic, to quote a price per sheet for replacing bad boards, and to say who will contact the Building Department if the plan changes halfway through. The money is worth knowing as well. At the town's listed rate of $150 for the first $1,000 and $18 for each $1,000 after that, a job valued at $15,000 would work out to $402 by our math. Clarkstown also notes that historic sites and landmark buildings have special standards, so owners of older listed houses should call first.",
+   "src": "https://www.clarkstown.gov/building/building-permits/",
+   "src_name": "Town of Clarkstown, Building Permits"
+  },
+  {
+   "h": "The June 2024 thunderstorms",
+   "p": "Severe thunderstorms crossed the Hudson Valley on Wednesday, June 26, 2024. Patch reported that night that about 57,000 utility customers had lost power across the region. By 10:30 p.m. Orange and Rockland Utilities counted 9,203 of them in Rockland County. Within Clarkstown, the town that includes New City, a large tree came down on a police car in Congers while an officer was there on another call. The officer was not hurt, but the car was badly damaged. The report gives no wind speeds and no count of damaged houses, so it cannot tell you what your own street went through. It does show that falling trees are a real part of storm risk here. After a night like that, look at the roof from the ground first, and check the attic for daylight or damp insulation. Keep well away from any branch touching a wire, since officials warned that downed lines can be hidden in fallen trees and should be treated as live.",
+   "src": "https://new.patch.com/new-york/newcity/57k-lose-power-after-severe-thunderstorms-strike-hudson-valley",
+   "src_name": "New City Patch, 57K lose power after severe thunderstorms strike Hudson Valley"
+  }
+ ]
+}

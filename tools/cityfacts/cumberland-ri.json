@@ -1,0 +1,26 @@
+{
+ "key": "Cumberland|RI",
+ "office": "Town of Cumberland Building & Zoning",
+ "src": "https://www.cumberlandri.gov/186",
+ "src_name": "Town of Cumberland, Building & Zoning",
+ "facts": [
+  "Cumberland takes permit applications only through its OpenGov online system, and a public workstation is available at the Building Department office.",
+  "Inspections need 48 hours' notice, not counting weekends and holidays.",
+  "No inspection is done without a permit number, and the house number must be visible from the street."
+ ],
+ "faq": "The town's building page does not mention re-roofing specifically, so confirm with Cumberland Building & Zoning before work starts; any permit application goes through the town's OpenGov system.",
+ "notes": [
+  {
+   "h": "Seven local historic districts",
+   "p": "Before changing a roof in an older part of Cumberland, find out whether the house sits in a local historic district. The town's owner guide lists seven: Ashton Village, Town Hall, Lonsdale, Old West Wrentham Road, Tower Hill Road, Upper Scott Road and Diamond Hill Road. Re-roofing that matches what is already there does not need commission review. A lasting change to the look of the roof does, and the certificate has to be granted before a building permit can be issued. The guide expects slate to be replaced with slate and wood shingle with wood shingle, and accepts asphalt where the roof is already asphalt. It wants the original pitch kept and discourages re-roofing without enough ventilation. Solar panels belong on a rear slope that cannot be seen from a public way. Filing is free, and the commission meets on the second Tuesday of each month, after a meeting with the Planning Department. Build that monthly calendar into your schedule if you are thinking of switching materials, and leave more time if the roof is slate.",
+   "src": "https://www.cumberlandri.gov/DocumentCenter/View/171/Cumberland-Historic-District-Property-Owner-Guide-PDF",
+   "src_name": "Town of Cumberland, Historic District Property Owner Guide"
+  },
+  {
+   "h": "A late-night tornado in June 2024",
+   "p": "Cumberland was in the middle of a tornado track on June 26, 2024. The National Weather Service office in Boston rated it EF-1, with peak winds estimated at 100 mph. It touched down near Breakneck Hill Road in Lincoln at 11:23 p.m., crossed Cumberland and lifted in North Attleborough, Massachusetts, at 11:30 p.m. The whole path was 4.30 miles long and at most 100 yards wide. Large hardwoods were uprooted, and some landed on homes and other structures in Lincoln and Cumberland. The survey summary does not give a separate wind speed for the Cumberland stretch. A track that narrow can leave one street littered with trunks and the next untouched, so a quiet block is no proof that a particular roof was spared. If a tree or heavy limb has ever hit your house, have the decking and rafters checked from inside the attic, not only the shingles from outside. Look for cracked wood, daylight and stains. Keep the photos and any repair bills together for a future insurance claim or sale.",
+   "src": "https://www.weather.gov/media/box/NWSBoston_24Jun26_SevereEvents.pdf",
+   "src_name": "National Weather Service Boston, June 26, 2024 severe events"
+  }
+ ]
+}

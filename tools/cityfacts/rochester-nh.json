@@ -1,0 +1,34 @@
+{
+ "key": "Rochester|NH",
+ "office": "City of Rochester Building and Licensing Services",
+ "src": "https://www.rochesternh.gov/building-licensing-services/pages/permits",
+ "src_name": "City of Rochester NH, Building and Licensing Services, Permits",
+ "facts": [
+  "Rochester has an Express Building Permit that covers re-shingling only; other roofing work does not fit under it.",
+  "The permit fee is $9 per $1,000 of construction cost, rounded up to the next thousand, plus a $10 application fee. The city's own example is $55 for a $4,300 job.",
+  "Jobs with a construction cost under $1,000 pay a flat $20 permit fee.",
+  "Fees are due when you apply, and approval is still needed before work starts.",
+  "Building and Licensing is at City Hall Annex, 33 Wakefield Street, phone (603) 332-3508."
+ ],
+ "faq": "Yes, Rochester handles re-shingling through its Express Building Permit, and approval is needed before work starts; roofing work beyond re-shingling does not fit the express permit.",
+ "notes": [
+  {
+   "h": "Seventy pounds of snow at 500 feet",
+   "p": "For snow, Rochester has a figure of its own. A 2002 study by the Army's cold regions laboratory went through New Hampshire town by town and gave Rochester a ground snow load of 70 pounds per square foot at an elevation of 500 feet. The value shifts with height, by 2.1 pounds for every 100 feet up or down. By our math, a house at 200 feet would come out near 64 pounds. These loads have a 2 percent chance of being exceeded in any year, and the authors call them minimums that can be raised where judgment calls for it. Ground snow load is a starting point for design, not the weight your roof can hold, so ask the building office which figure it applies to your address today. The number matters most when a roof changes, as with a new porch, a dormer or a heavier covering. On an older house, look for sagging ridges, cracked rafters and doors that stick in midwinter, and have those checked before new shingles go on.",
+   "src": "https://apps.dtic.mil/sti/pdfs/ADA399953.pdf",
+   "src_name": "U.S. Army Corps of Engineers CRREL, Ground Snow Loads for New Hampshire (TR-02-6, February 2002)"
+  },
+  {
+   "h": "Downtown historic rules, and who is exempt",
+   "p": "Rochester has a historic overlay district with its own review commission, but many homeowners can relax. The ordinance exempts work on single-family and duplex buildings. Owners of larger or commercial buildings inside the boundary are the ones who need to plan ahead, since the code counts the roof as part of a building's exterior appearance. Applications go through the Planning and Development office at least 10 days before a commission meeting, and there is no fee. Drawings, photos and material samples can be part of the package. The commission has 65 days to act once it accepts an application as complete, and an approval lasts two years. There is a quicker path as well: the planning director can sign off within 14 days on jobs such as replacing a feature with no change in how it looks. A matching roof may fit that description, so ask about it first. The same ordinance lets the city order repairs when roofs or their coverings are left to deteriorate, which is one more reason not to let a leak run on.",
+   "src": "https://ecode360.com/34189620",
+   "src_name": "City of Rochester NH Code, Historic Overlay District"
+  },
+  {
+   "h": "A change of code editions at the start of 2027",
+   "p": "Rochester is moving from one set of building codes to the next. The city's list of enforced codes says New Hampshire adopted the 2024 family of International Codes on July 1, 2026, with a six-month grace period. Until January 1, 2027, applicants may pick either the 2021 or the 2024 edition. The International Residential Code, which covers ordinary houses, is on the list in both versions, and so is the existing building code. Energy rules still point to the 2018 edition. The city sends readers to the State Building Code Review Board for current state amendments. For a homeowner, the practical step is small but useful. Ask that the written estimate name the code edition the job will follow, especially if it was priced in 2026 and the work will happen in 2027. Then check that it covers ice barrier, underlayment, flashing and ventilation in plain terms. If a bid only says the work will be done to code, ask which code, and get the answer in writing before you sign.",
+   "src": "https://www.rochesternh.gov/building-licensing-services/pages/codes-currently-enforced",
+   "src_name": "City of Rochester NH, Codes Currently Enforced"
+  }
+ ]
+}

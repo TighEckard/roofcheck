@@ -1,0 +1,26 @@
+{
+ "key": "Gloucester|MA",
+ "office": "City of Gloucester Inspectional Services",
+ "src": "https://www.gloucester-ma.gov/895/Online-Permitting",
+ "src_name": "City of Gloucester, Online Permitting",
+ "facts": [
+  "Gloucester's Inspectional Services has moved its permitting online, including the full building permit and a short-form building permit.",
+  "You can apply online and still pay in person during the department's office hours.",
+  "Paying a permit fee by credit card adds 2.99% plus $0.99, while an electronic check adds a flat $5.50."
+ ],
+ "faq": "The city's online permitting page does not say which permit a re-roof needs, so ask Gloucester Inspectional Services whether the job goes on the building permit or the short form before work starts.",
+ "notes": [
+  {
+   "h": "Snow and wind numbers for Gloucester",
+   "p": "Massachusetts assigns structural loads town by town, and Gloucester has its own row in the state code. The table in Chapter 16 of the 10th edition gives a ground snow load of 50 pounds per square foot and a minimum flat roof snow load of 30. Basic wind speed depends on how critical the building is: 109 mph for Risk Category I, 119 for II, 128 for III and 132 for IV. The snow figure for a flat roof is a floor, not a fixed answer. Designers must use whichever is larger, that minimum or the value they calculate from the ground load. Gloucester is not marked as a special wind region in the table. These figures mostly matter when framing is being changed, a low-slope section is rebuilt or heavy equipment is going on top. For an ordinary shingle job, they are still a useful question to raise. Ask which wind rating the proposed shingles carry, how many nails each one gets, and whether that matches the maker's instructions for a windy site.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th edition, Chapter 16 Structural Design"
+  },
+  {
+   "h": "City repair loans: the waitlist is closed",
+   "p": "Gloucester has a housing rehabilitation program, but its page says new names are not being taken for the waitlist right now. Applications are due to reopen when federal housing money becomes available. When it is running, the program lends at 0% interest with payments deferred, for owner-occupied properties of one to seven units. A single-family house has to be lived in by its owner. Household income must fall within federal guidelines, and in a building with renters the tenants' income can count too. The money is meant for emergency repairs, building or health code violations, and other work that makes a home safer, easier to get around or more energy efficient. Roofs are not named on the page, so ask before assuming a replacement would qualify. The city gives grants@gloucester-ma.gov as the contact for emergencies. If your roof is leaking now, write to that address, describe the problem and attach photos. Also ask how the reopening will be announced, since a closed list may open with little warning.",
+   "src": "https://www.gloucester-ma.gov/499/Housing-Rehabilitation-Program",
+   "src_name": "City of Gloucester, Housing Rehabilitation Program"
+  }
+ ]
+}

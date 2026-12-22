@@ -1,0 +1,27 @@
+{
+ "key": "Tewksbury|MA",
+ "office": "Town of Tewksbury Building Department",
+ "src": "https://tewksbury-ma.gov/m/faq?cat=17",
+ "src_name": "Town of Tewksbury, Building Department FAQs",
+ "facts": [
+  "Tewksbury says a residential building permit is usually needed for renovations, repairs and additions.",
+  "Minor repairs, such as replacing a few shingles, do not need a permit.",
+  "Owners of one- and two-family homes can take out their own building permit by completing a Homeowners Affidavit.",
+  "A permit cannot be closed until the final inspection is done, and the town will not inspect under an expired permit."
+ ],
+ "faq": "Replacing a few shingles does not need a permit in Tewksbury, but the town says one is usually required for home repairs and renovations, so expect to need one for a full roof.",
+ "notes": [
+  {
+   "h": "Trull Road blocked after an April 2018 windstorm",
+   "p": "Late on Wednesday, April 4, 2018, strong winds brought down trees in several towns, and Tewksbury had some of the trouble. CBS Boston reported that one tree fell onto power lines and damaged three utility poles. Trull Road was closed between Mount Joy Drive and the northern end of Cleghorn Lane, wires were also reported down on Wisconsin Road, and about 300 customers lost power. Gusts across the region were close to 50 mph overnight. The report does not mention damaged roofs, but wind of that strength can still find a weak spot, such as shingles whose seal strips have let go or a ridge cap held by old nails. A walk around the house the next morning costs nothing. Look for tabs on the lawn, a dark patch where a shingle used to be, or metal edging that has pulled loose. Dealing with a small gap quickly is much cheaper than fixing wet decking later. If wires are down near the house, leave the inspection until the utility has cleared them.",
+   "src": "https://www.cbsnews.com/amp/boston/news/tewksbury-tree-damage-winds",
+   "src_name": "CBS Boston, Strong Winds Bring Down Trees In Tewksbury"
+  },
+  {
+   "h": "Silver Lake cottages and North Tewksbury farmhouses",
+   "p": "Tewksbury's older housing falls into a few distinct groups, according to a state historical survey from 1980. Around Silver Lake, a cottage colony was followed by very modest bungalows and cottages. North Tewksbury is where most of the surviving colonial houses are found, and it later gained suburban Queen Anne and Colonial Revival homes, as did the town center. The survey also points out some rarer roofs, including one gambrel house from about 1770, several twin-chimney houses with gable-on-hip roofs, and Federal examples with a hip roof topped by a raised monitor. If you own a former cottage, ask the roofer to look at the framing and at any porch or addition, since small seasonal buildings were often enlarged in stages and the joints between sections can leak. In an old farmhouse, expect uneven boards under the shingles, and get a price per sheet for new decking in writing before work starts. The survey is decades old and some of these buildings may have changed or gone, so let an inspection of your own roof decide the plan.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/archives/tew.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Tewksbury"
+  }
+ ]
+}
