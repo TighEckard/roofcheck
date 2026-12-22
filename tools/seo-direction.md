@@ -25,12 +25,13 @@ Last updated: 2026-12-21 (weekly review #2).
   "crawled - currently not indexed" (pause that type and improve it). Any manual action: stop new pages, improve only.
 
 ## What to build, in order
-1. Research + rewrite existing city pages in tools/reports/research-queue.csv order (Google-indexed pages by
-   impressions first, then hidden towns by population). Each city: tools/cityfacts/<slug>.json with official permit
+1. Research + rewrite existing city pages in tools/reports/research-queue.csv order (since 12-22: South Florida and
+   Philadelphia-to-New-England first, then the rest of Florida, then everywhere else; within each, Google-indexed
+   pages by impressions, then hidden towns by population). Each city: tools/cityfacts/<slug>.json with official permit
    facts if found and 2-4 sourced notes for that city only. No invented facts. Skip repeat-fail rows.
 2. Run python3 tools/indexing_plan.py before building, so researched towns return to Google automatically.
 3. Upgrade existing guides (no new URLs), Sunwise priority first: solar-ready roofs, commercial roof + solar,
-   PA/NJ/DE pages. Then the biggest past-impression guides (storm-damage, roof-restoration, metal-roof-cost).
+   PA/NJ/DE and South Florida pages. Then the biggest past-impression guides (storm-damage, roof-restoration, metal-roof-cost).
 4. Lower shared text: target under 35% across city pages (36.0% now). Measure 8-gram share each run.
 
 ## Paused
