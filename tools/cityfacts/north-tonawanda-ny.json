@@ -1,0 +1,33 @@
+{
+ "key": "North Tonawanda|NY",
+ "office": "City of North Tonawanda Building Department",
+ "src": "https://www.northtonawanda.gov/building-inspector",
+ "src_name": "City of North Tonawanda, Building Department",
+ "facts": [
+  "North Tonawanda has its own building permit application form for roofing work.",
+  "All contractors must be licensed, and the city posts forms for new and renewed contractor licenses.",
+  "Most permits can be handled by email with the job address, scope of work, cost, contractor name and the contract if there is one.",
+  "The city warns that failing to call for inspections will result in fines."
+ ],
+ "faq": "Plan on one: North Tonawanda has a separate building permit application for roofing, and the Building Department at 716-695-8595 can confirm what your job needs.",
+ "notes": [
+  {
+   "h": "Home repair grants that included roofs",
+   "p": "Roof and gutter replacement were both on the list when a home repair grant opened to North Tonawanda and Lockport homeowners in spring 2026. Spectrum News reported on April 29 that the Niagara Orleans Regional Land Improvement Corp. was running it with money from a state land bank initiative. Grants went up to $20,000. Household income could be as much as 20 percent above the area median, which came to $120,000 or less for a family of four, so it reached further than many repair programs do. Chimneys, windows, furnaces and electrical service were eligible too. Applications were due May 29, so that round has closed. We found no word on whether another will follow. The land bank took applications through the home improvement page on its website, niagaraorleanslandbank.com, and that is the place to check for news. If a second round opens, having recent photos of the roof, proof of income and a written estimate ready should make applying quicker.",
+   "src": "https://spectrumlocalnews.com/nys/buffalo/news/2026/04/29/home-repair-grants-available-for-nt--lockport-residents",
+   "src_name": "Spectrum News Buffalo, Home repair grants available for NT, Lockport residents"
+  },
+  {
+   "h": "Getting the permit and license lined up",
+   "p": "City paperwork is fairly simple here if the contractor does their part. The Building Department says most permits can be processed by email, using the address, a description of the work, its cost, the contractor's name and the contract where one applies. Contractors are told to bring a signed contract, and every contractor must hold a license. Payment can be made by cash, check or credit card, but a contractor paying by check for a license and a permit together needs two separate checks. A property survey is required for additions, decks, sheds, garages, fences and pools, and roofing is not on that list. The page also says inspections are being done case by case, while warning that failing to call for one brings a fine. Ask the office which visits, if any, apply to your roof, then write into the contract who will book them. You can check a roofer's license with the same office before paying a deposit.",
+   "src": "https://www.northtonawanda.gov/building-inspector",
+   "src_name": "City of North Tonawanda, Building Department"
+  },
+  {
+   "h": "The February 2019 windstorm",
+   "p": "Winter wind deserves as much thought here as snow. On Sunday, February 24, 2019, a windstorm swept Western New York with gusts that the regional public broadcaster put at well over 60 mph. Buffalo Airport recorded 69 mph and Hamburg 72 mph. More than 44,000 customers were without power at one point on Monday morning, and crews could not work on lines until the wind fell below 40 mph. The report gives no reading or damage count for North Tonawanda itself, so take the numbers as regional. They still make a practical point: after a storm like that, help can be slow to arrive, and a small opening in a roof has time to become a ceiling stain. In autumn, look from the ground for lifted tabs, loose ridge caps and flashing that has pulled away. When you replace the roof, ask what wind rating the shingles carry and how many nails per shingle the maker requires to meet it.",
+   "src": "https://www.btpm.org/local/2019-02-25/fierce-wind-storm-leaves-damage-knocks-out-power-to-thousands",
+   "src_name": "Buffalo Toronto Public Media, Fierce wind storm leaves damage, knocks out power to thousands"
+  }
+ ]
+}

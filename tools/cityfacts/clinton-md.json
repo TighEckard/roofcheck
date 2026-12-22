@@ -1,0 +1,28 @@
+{
+ "key": "Clinton|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",
+ "src": "https://princegeorgescountymd.gov/sites/default/files/media-document/Homeowner%20Residential%20Permitting%20Guide%206-2025%20for%20website.pdf",
+ "src_name": "Prince George's County DPIE, Homeowner Residential Permitting Guide (June 2025)",
+ "facts": [
+  "Clinton is unincorporated, so Prince George's County issues its building permits.",
+  "The county guide says no permit is required when only the shingles are being replaced.",
+  "In-kind replacement of gutters and downspouts also counts as an ordinary repair.",
+  "Historic sites and property in the Chesapeake Bay Critical Area do not get these exemptions.",
+  "For permit questions, the county's Permitting and Licensing line is 301-636-2050."
+ ],
+ "faq": "Not for shingles alone, according to Prince George's County, which covers Clinton; ask the county first if the roof sheathing will be replaced or the house is a historic site.",
+ "notes": [
+  {
+   "h": "A community of detached houses",
+   "p": "Clinton is overwhelmingly a place of stand-alone homes. The 2020-2024 American Community Survey estimates 14,255 housing units here, and 85.2 percent of them are detached houses. Another 9.9 percent are attached homes. Owners live in 89.5 percent of the occupied units, so most roof decisions fall to the household underneath. Building was spread over several decades. The 1990s produced the biggest share at 22.6 percent, the 1970s added 17.3 percent, and 15.7 percent went up between 2000 and 2009. Homes from before 1950 make up less than 3 percent. A house from the 1990s or early 2000s could still be wearing its first set of shingles, or be only on its second. If you do not know which, look for an old invoice, ask the previous owner, or have someone check the edge of the roof for a second layer. On a detached house you can also walk all four sides with binoculars, which makes a twice-yearly look for lifted tabs and worn pipe boots easy to do.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2417900_ACS_2020-2024.PDF",
+   "src_name": "Maryland State Data Center, Clinton CDP, 2020-2024 American Community Survey"
+  },
+  {
+   "h": "Two county routes to help with a roof",
+   "p": "Because Clinton is unincorporated, repair help comes through Prince George's County, whose housing page describes two programs that list roof work. The Housing Rehabilitation Assistance Program lends up to $60,000 at 0 percent interest with no monthly payment. You must own and live in the home, meet household income limits, and be current on the mortgage, property taxes and insurance. Liens, judgments, a recent bankruptcy or an underwater mortgage can rule you out. Applications go through the nonprofit Housing Initiative Partnership. The second route, the Home Ownership Preservation Program, is run with Habitat for Humanity of Metro Maryland. It covers up to $30,000 of health, safety, energy and accessibility repairs, or up to $50,000 in services for households under 50 percent of the area median income. That one starts with an inquiry, online or by mail, and only people on the inquiry list receive an application. The number is 301-990-0014, extension 19. The county page does not say whether either program is taking new cases, so ask before you count on the money.",
+   "src": "https://www.princegeorgescountymd.gov/departments-offices/housing-community-development/community-grants-and-programs/housing-rehabilitation-assistance-programs",
+   "src_name": "Prince George's County DHCD, Housing Rehabilitation Assistance Programs"
+  }
+ ]
+}

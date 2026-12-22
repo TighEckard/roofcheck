@@ -1,0 +1,34 @@
+{
+ "key": "Long Beach|NY",
+ "office": "City of Long Beach Building Department",
+ "src": "https://www.longbeachny.gov/building",
+ "src_name": "City of Long Beach, Applying for a Building Permit",
+ "facts": [
+  "Long Beach is its own city, and its Building Department issues the permits.",
+  "The city lists installing or replacing a roof among the jobs that must have a permit.",
+  "Only a contractor licensed by the City of Long Beach or a homeowner can obtain a permit.",
+  "Siding and putting a dumpster on the street are also on the permit list.",
+  "The city does not post prices on that page and asks applicants to call (516) 431-1005 for current permit costs."
+ ],
+ "faq": "Yes, the City of Long Beach says you must apply for a permit to install or replace a roof.",
+ "notes": [
+  {
+   "h": "A nursing home lost its roof in 2020",
+   "p": "Tropical Storm Isaias tore the roof off the Beach Terrace Care Center, a nursing home in Long Beach, on August 4, 2020. The Herald's report the next day gave sustained winds of 30 to 50 mph with gusts over 70 mph. Trees fell on side streets, power went out in scattered spots, and signals were dark at several main intersections. The storm arrived at low tide, which kept flooding down, and a city official said Long Beach had come through intact. The story does not say what kind of roof the building had or why it failed, and it gives no number of damaged houses. The general lesson is that wind damage often begins at an edge, where air can get underneath. If you own a building with a flat or low-slope roof, have the metal edging and the membrane near it checked, along with anything bolted on top. On a shingled house, ask how the first row and the ridge will be fastened.",
+   "src": "https://liherald.com/stories/long-beach-cleaning-up-after-tropical-storm-isaias-causes-mayhem,126987",
+   "src_name": "Long Island Herald, Long Beach cleaning up after Tropical Storm Isaias"
+  },
+  {
+   "h": "The whole city is a flood zone",
+   "p": "There is no high ground to shop for in Long Beach. The city says FEMA maps in effect since September 11, 2009 place all of it in a flood zone, nearly all of that in zone AE, where lenders require flood insurance. Eligible policyholders receive a 15 percent discount on premiums because the city takes part in the Community Rating System. The page also suggests raising critical equipment such as electrical panels, and thinking about lifting the entire structure in places that flood again and again. That last point can affect the timing of a roof. If you expect to raise the house, ask the engineer and the house mover whether the new shingles should wait until it is back on its foundation. If you do not, keep roof and flood records separate. Rain that enters through a wind-damaged roof is commonly treated differently from water rising off the street, so ask your insurance agent which policy would answer for each.",
+   "src": "https://www.longbeachny.gov/flood",
+   "src_name": "City of Long Beach, Flood Information"
+  },
+  {
+   "h": "A tornado in Atlantic Beach, August 2026",
+   "p": "On the evening of August 20, 2026, an EF-1 tornado struck nearby Atlantic Beach. The National Weather Service timed it from 6:47 to 6:50 p.m., with estimated winds of 65 to 97 mph along a track about a third of a mile long and 100 yards wide. Surveyors found roof damage on 25 to 30 beach club bungalows, some of which had wall damage too. The summary lists no tornado damage in Long Beach itself, where one weather station logged 3.30 inches of rain by the following morning. Three minutes is not enough time to prepare, so anything useful has to be done beforehand. Bring in or tie down deck furniture, umbrellas and grills when storms are forecast, because loose items can hit roofs and windows. Ask a roofer whether the shingles you are considering carry a wind rating and what nailing pattern that rating depends on. For a beach cabana or shed, ask how the roof is tied to the walls, not just what covers it.",
+   "src": "https://www.weather.gov/okx/20260820_21",
+   "src_name": "National Weather Service New York, NY, August 20-21, 2026 storms"
+  }
+ ]
+}
