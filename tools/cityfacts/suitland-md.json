@@ -1,0 +1,26 @@
+{
+ "key": "Suitland|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",
+ "src": "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/when-permit-required",
+ "src_name": "Prince George's County DPIE, When Is a Permit Required?",
+ "facts": [
+  "Suitland has no city government, so Prince George's County decides when a roof needs a permit.",
+  "Under the county's home repair chart, new roof shingles need neither a permit nor plans if there is no structural repair.",
+  "Swapping out roof sheathing calls for a building permit and plans."
+ ],
+ "faq": "No permit is listed for replacing shingles without structural repair, but Prince George's County, which governs Suitland, does require a building permit to replace roof sheathing.",
+ "notes": [
+  {
+   "h": "The March 2018 windstorm that emptied an apartment complex",
+   "p": "A windstorm did serious damage in Suitland on March 2, 2018. NBC Washington reported that the gusts pulled down an entire wall and part of the roof on some buildings at an apartment complex in the community. About 250 people were forced out of their homes. The report did not give a wind speed or the street address, so treat it as a picture of what wind can do here, not as a measurement. The lesson carries over to smaller buildings. Wind tends to find an edge first, then peel back whatever is loose behind it. After a windy day, walk around the building and look at the eaves, the corners and the ridge from the ground. Lifted shingles, bent metal trim or fresh stains on a top-floor ceiling are reasons to call someone soon. Renters should send dated photos to the property manager. Owners should take the same photos before any temporary cover goes on, because an insurer will want to see the original damage.",
+   "src": "https://www.nbcwashington.com/news/local/roof-wall-flies-off-md-apartment-building-250-displaced_washington-dc/163897/?amp=1",
+   "src_name": "NBC Washington, Roof, Wall Flies Off Md. Apartment Building; 250 Displaced"
+  },
+  {
+   "h": "Mostly a 1960s and 1970s community, with a 1990s bump",
+   "p": "The 1960s left the biggest mark on Suitland. Of the 11,533 homes estimated in the 2020-2024 American Community Survey, 24.9 percent went up in that decade and 19.4 percent in the next. The 1950s account for 13.4 percent, and the 1990s brought a second, smaller wave of 16.3 percent. Only about one home in five, 21.6 percent, is a detached house. Another 17 percent are attached, and mid-sized buildings of 10 to 19 units hold 30.9 percent, the largest single group. That mix means very different roofs can sit within a short walk of each other. On a postwar house, check whether the deck is made of boards or plywood, since gaps between old boards can affect how shingles are nailed. Under county rules, new decking also changes the permit answer, so it pays to find out early. On a 1990s home that still has its first roof, age alone is a good reason for a close look.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2475725_ACS_2020-2024.PDF",
+   "src_name": "Maryland Department of Planning, 2020-2024 American Community Survey, Suitland CDP"
+  }
+ ]
+}

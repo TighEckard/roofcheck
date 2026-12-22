@@ -1,0 +1,26 @@
+{
+ "key": "Watertown|NY",
+ "office": "City of Watertown Code Enforcement",
+ "src": "https://www.watertown-ny.gov/departments/CodeEnforcement/CodeEnforcementFAQ",
+ "src_name": "City of Watertown, Code Enforcement FAQ",
+ "facts": [
+  "Watertown requires a Maintenance or Repair Permit for a new roof.",
+  "New siding needs that permit only when the old siding is being stripped off.",
+  "For building permits, applicants meet with an inspector to go over the scope of the project, and an online application is also available."
+ ],
+ "faq": "Yes, the City of Watertown says a Maintenance or Repair Permit is required for a new roof.",
+ "notes": [
+  {
+   "h": "Nearly four in ten homes date from 1939 or earlier",
+   "p": "Watertown's houses are old, and the city says so in its own planning papers. The draft Consolidated Plan for 2026 to 2030 estimates that 5,212 housing units in the city, or 38.8 percent, went up in 1939 or earlier. More than half were built before 1960. The plan describes better housing quality as a great need and reports a growing number of run-down and abandoned properties. It also says the city has put together a database of more than 250 homes to find the ones that need help most. For a homeowner, age matters most once the shingles come off. A house from that era may have had several roofs already, and the boards underneath may be gapped, patched or soft near the eaves. Ask for a price per sheet or per board for replacing bad decking before work starts, so a surprise on tear-off day does not turn into an argument. Have the chimney flashing checked during the same visit.",
+   "src": "https://www.watertown-ny.gov/media/PlanningZoning/CDBG/Consolidated%20Plans/DRAFT%20Consolidated%20Plan%202026-2030.pdf",
+   "src_name": "City of Watertown, Draft Consolidated Plan 2026-2030"
+  },
+  {
+   "h": "Where home repair money stands",
+   "p": "Watertown has a long-running repair program for owner-occupied homes, but fresh city money has been thin. A draft city report dated September 4, 2026 says 90 owner-occupied units have been rehabilitated since program year 2014. Only two were finished in the year that ended June 30, 2026, and those were left over from the 2023 round. The city put no new federal block grant money into the program in 2024 or 2025. The report points to another source: a $5 million grant, from the Targeted Housing Improvement Program, awarded to Neighbors of Watertown for owner-occupied rehab. That organization also runs the city's program. The report does not list income limits, a maximum award or whether roofs qualify, so those are the first three questions to ask. Call Neighbors of Watertown to confirm that applications are still being taken. Do that before you sign a roofing contract, because work already under way may not be eligible for help.",
+   "src": "https://www.watertown-ny.gov/media/PlanningZoning/CDBG/CAPER/City%20of%20Watertown%20CAPER%20PY%202025%20-%20DRAFT%209-4-26.pdf",
+   "src_name": "City of Watertown, Draft CAPER for Program Year 2025 (September 4, 2026)"
+  }
+ ]
+}

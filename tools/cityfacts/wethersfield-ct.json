@@ -1,0 +1,26 @@
+{
+ "key": "Wethersfield|CT",
+ "office": "Town of Wethersfield Building Department",
+ "src": "https://wethersfieldct.gov/building-inspection",
+ "src_name": "Town of Wethersfield, Building Inspection",
+ "facts": [
+  "Wethersfield requires a permit from anyone who intends to construct, enlarge, alter, repair, move or demolish a building or structure. The page does not mention roofing by name.",
+  "The property owner is responsible for getting the building permit.",
+  "The listed fee is $30.26 for the first $1,000 of estimated cost and $16.26 for each additional $1,000, rounded up.",
+  "Permit applications can be filed online."
+ ],
+ "notes": [
+  {
+   "h": "Shingle color can decide the paperwork in Old Wethersfield",
+   "p": "Wethersfield's historic district was created in 1962 and takes in about 1,200 structures, more than 150 of them built before 1850. Roofing there has its own rules, set out in the Historic District Commission's 2012 handbook. The town planner's office keeps a list of pre-approved asphalt shingle colors. Replace a roof with the same type of shingle in a matching color and no certificate of appropriateness is needed. Pick a color that does not match and you need one. The handbook encourages owners to keep slate and wood roofs, and it discourages asphalt where the old roofing is a decorative feature, as on a mansard. Dormers, chimneys, historic gutters and solar panels are reviewed as well. The commission has up to 65 days to decide once an application is officially received, and an approval lasts one year. So settle the color before you book a crew. Because the handbook is from 2012, check with the planner that the list and steps still apply.",
+   "src": "https://www.wethersfieldct.gov/filestorage/295/297/299/327/Handbook_2012-12.pdf",
+   "src_name": "Wethersfield Historic District Commission, Handbook (December 2012)"
+  },
+  {
+   "h": "A possible microburst on the Silas Deane Highway",
+   "p": "On Sunday, July 16, 2023, a burst of wind hit the Silas Deane Highway area at around 10 in the morning. The town's Emergency Operations Center called it a possible microburst, NBC Connecticut reported that day. Several small trees came down, others were damaged, and flashing was pulled off a building. The report gave no wind speed, and it did not say the cause had been confirmed. The same day brought a tornado watch, severe thunderstorm warnings and flooded roads to other parts of the state. The flashing is the detail homeowners should notice. Those thin metal strips seal the joints at chimneys, walls and roof edges, and a roof can lose one while its shingles still look fine from the lawn. After a sharp storm, walk around the house and look for bent or missing metal, then check the attic for damp spots near the chimney. Take dated photos before anyone makes a repair.",
+   "src": "https://www.nbcconnecticut.com/news/local/microburst-may-have-hit-silas-deane-highway-in-wethersfield-town-officials/3067656/?amp=1",
+   "src_name": "NBC Connecticut, Microburst May Have Hit Silas Deane Highway in Wethersfield"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Laurel|MD",
+ "office": "City of Laurel permit office",
+ "src": "https://laurelmd.gov/236/Permits",
+ "src_name": "City of Laurel, Permits",
+ "facts": [
+  "The City of Laurel handles its own permits, and its permit page names roof sheeting replacement for townhouses only.",
+  "The page does not spell out a rule for a shingles-only job, so ask the city before work starts.",
+  "Applications must come from the property owner or the owner's authorized contractor.",
+  "The city emails an invoice for permit fees after a first review, and nothing is approved until the fees are paid.",
+  "Extensive projects, including those in the Historic District, may take longer to review."
+ ],
+ "notes": [
+  {
+   "h": "The 2001 tornado took roofs off in Laurel",
+   "p": "On September 24, 2001, a tornado that began near College Park stayed on the ground into Laurel and then crossed the Patuxent River into Howard County. The National Weather Service storm record rates it F3 at its strongest, with winds of up to 200 mph earlier on its path. Laurel's losses were specific. The Harrison Building at 9th and Montgomery Streets lost its roof, and a church and a school close by were damaged. In Fairlawn, a home on 10th Street was destroyed after its roof and an outside wall came away. At Laurel High School, three classrooms in a six-room annex lost their roof, and debris injured three people. Across Prince George's County, the count was 861 damaged homes and 23 businesses. A house that stood through that day may have had its roof patched or rebuilt soon after. If yours is in the older streets near 9th and 10th, look in the attic for newer decking beside old boards, and ask the seller or neighbors what was repaired.",
+   "src": "https://www.weather.gov/media/lwx/stormdata/storm0901.pdf",
+   "src_name": "National Weather Service Baltimore/Washington, Storm Data, September 2001"
+  },
+  {
+   "h": "Historic District roofs need a city review",
+   "p": "Laurel's Historic District is made up of seven adjoining districts at the northern end of the city, and roofs there get extra attention. The Historic District Commission reviews exterior changes that can be seen from a street, sidewalk, alley or other public space. For roofs it looks at style, material, details, gutters, downspouts and color. Standing seam metal, slate, wood shingles, and asphalt or fiberglass shingles all appear in its guidelines, but on an existing building it recommends replacing like with like. In-kind work still goes to city staff for approval. Porch and addition roofs should match the main roof where possible. There is an upside: the packet describes a tax credit worth 10 percent of the cost of approved work. The commission normally meets on the third Tuesday of the month, with applications due about two weeks ahead. The packet carries a 2021 meeting schedule, so confirm the dates and the credit with city staff, and get approval before old metal or slate comes off.",
+   "src": "https://laurelmd.gov/DocumentCenter/View/914/HDC-Packet-PDF",
+   "src_name": "City of Laurel, Historic District Commission packet"
+  }
+ ]
+}

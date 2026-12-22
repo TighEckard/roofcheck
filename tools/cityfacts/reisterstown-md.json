@@ -1,0 +1,34 @@
+{
+ "key": "Reisterstown|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Reisterstown is unincorporated, so its building permits come from Baltimore County.",
+  "The county says roof repair does not need a permit unless the property is in a county historic district or on the Landmarks List.",
+  "On those historic properties, any exterior work needs a permit.",
+  "Structural work on an existing house needs a permit.",
+  "A private contractor doing residential alterations must supply a Maryland Home Improvement License number."
+ ],
+ "faq": "Usually not for roof repair, says Baltimore County, which issues permits for Reisterstown, but structural work and any exterior work on a county historic district or landmark property do need one; call 410-887-3900 to confirm for a full replacement.",
+ "notes": [
+  {
+   "h": "Metal roofs on Main Street",
+   "p": "Reisterstown was founded in 1758, and its historic district has been on the National Register since 1979. Most buildings there date from the mid-1700s to the mid-1900s, with the houses mainly wood frame and the shops mainly brick. Baltimore County's design guidelines for the area speak directly about roofs. They say an existing metal roof should be replaced with metal and not with asphalt shingles. Otherwise they suggest architectural-grade asphalt shingles, composite shingles or slate, or colored metal roofing in segments. They also ask that the main roof pitch stay close to that of neighboring buildings. The wording is advisory, built on \"should\" and \"encouraged\", and county zoning rules take priority. Being on the National Register is also not the same as being in a county historic district, which is what triggers the county's permit rule for exterior work. Check which one applies to your address before you order materials, especially if the house still has its old metal roof.",
+   "src": "https://publicshare.baltimorecountymd.gov/Planning/REVISED%20Final_Reisterstown%20Design%20Guidelines.pdf",
+   "src_name": "Baltimore County Department of Planning, Reisterstown Design Guidelines"
+  },
+  {
+   "h": "July 4 weekend, 2026: trees through a roof",
+   "p": "Storms over the Fourth of July weekend in 2026 brought two large trees down on one house in Reisterstown's Academy Acres neighborhood. Fox45 reported on July 6 that a big section of the roof gave way under the weight. Branches poked through it, insulation hung down into the rooms and debris covered the floors. A woman sitting at the kitchen table was hit when one of the trees came in, and she was expected to recover. Two neighboring homes were struck as well. Heavy rain and strong wind knocked out power to thousands of homes in the wider area. The report gives no wind speed. When a tree lands on a house, the visible hole is only part of the job. Rafters and wall framing nearby can crack or shift, so have the structure checked before anyone talks about shingles. In Baltimore County structural work needs a permit, even where an ordinary roof repair does not.",
+   "src": "https://foxbaltimore.com/news/local/family-survives-two-trees-crash-reisterstown-home-weekend-storms",
+   "src_name": "Fox45 Baltimore, Family survives after two massive trees crash into Reisterstown home"
+  },
+  {
+   "h": "Country Club Estates, July 2023",
+   "p": "Three summers earlier it was Country Club Estates that took the hit. On Friday, July 28, 2023, a storm put a tree on a house there and wrecked the back of it. WMAR reported that the sunroom, back porch, soffits and rain spouts were gone and the carport had collapsed. The tree was still resting on the roof when the station visited, and the owner did not know whether it would slide further. Nobody inside was hurt. Another tree came down near a second house and hit a car parked on the street, and the power went out. One resident said the emergency alert on her phone had warned of 80 mph wind, which is a warning figure and not a measured gust. Soffits and gutters are easy to dismiss as trim, but they matter to the roof. An open soffit lets wind and rain into the attic, and a missing gutter sends water down the fascia and wall.",
+   "src": "https://www.wmar2news.com/local/storms-damage-homes-in-reisterstown",
+   "src_name": "WMAR-2 News, Storms damage homes in Reisterstown"
+  }
+ ]
+}
