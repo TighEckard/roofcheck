@@ -1271,6 +1271,13 @@ FLAG_GUIDES = {"hail": ["/hail-damage-roof/", "/impact-resistant-shingles/", "/b
  "severe": ["/storm-damage/", "/emergency-roof-tarp/"]}
 CORE_GUIDES = ["/roof-replacement-cost/", "/roofing-materials/", "/roof-insurance-claim/", "/roofing-scams/", "/choosing-a-roofer/"]
 
+# Guides about one state's law or programs: only link them from that state's city pages.
+STATE_ONLY = {"/citizens-roof-claim/": "FL", "/florida-peninsula-roof-claim/": "FL", "/florida-roof-age-insurance-law/": "FL",
+              "/four-point-inspection/": "FL", "/roof-replacement-help-florida/": "FL", "/hail-damage-roof-claim-texas/": "TX",
+              "/roof-replacement-help-alabama/": "AL", "/roof-replacement-help-california/": "CA", "/roof-replacement-help-louisiana/": "LA",
+              "/roof-replacement-help-mississippi/": "MS", "/roof-replacement-help-north-carolina/": "NC",
+              "/roof-replacement-help-oklahoma/": "OK", "/roof-replacement-help-south-carolina/": "SC"}
+
 def city_guides(r, n_local=4, n_more=6):
     """Helpful guides on a city page: weather-matched guides, the core cost/insurance/hiring guides,
     then a rotating set (stable per city) so every guide gets links from some city pages."""
@@ -1286,8 +1293,12 @@ def city_guides(r, n_local=4, n_more=6):
     pool = [u for u, _, _ in GUIDES if u not in seen and not u.startswith("/roofers/")]
     if pool:
         k = zlib.crc32(f"{r['n']}|{r['st']}".encode()) % len(pool)
-        for i in range(n_more):
+        picked = 0
+        for i in range(n_more + len(STATE_ONLY)):
+            if picked == n_more: break
             u = pool[(k + i * 29) % len(pool)]
+            if STATE_ONLY.get(u, r["st"]) != r["st"]: continue
+            picked += 1
             if u not in seen: seen.append(u)
     return "".join(f'<a href="{u}">{t[u]}</a>' for u in seen)
 
@@ -2159,7 +2170,7 @@ def housing_html(c, st, avg):
         life = _pick(c, st, "life", [
             f"At about {age} years old, the median {c} home is likely on its <b>{_ord(rnd)} roof</b> by now.",
             f"Counting about 25 years per asphalt roof, a {age}-year-old {c} house would be on roughly its <b>{_ord(rnd)} roof</b>.",
-            f"After about {age} years, the typical {c} house has probably been reroofed more than once; our estimate puts it on its <b>{_ord(rnd)} roof</b>."])
+            f"After about {age} years, the typical {c} house has probably had at least one new roof already; our estimate puts it on its <b>{_ord(rnd)} roof</b>."])
     if yb <= 1960:
         p1 = _pick(c, st, "h1", [
             f"{c} is an old-house town. Half its homes were built in <b>{yb}</b> or earlier ({cmp}), and {d['pre2000']}% went up before 2000. {life}",

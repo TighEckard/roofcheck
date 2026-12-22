@@ -1,0 +1,34 @@
+{
+ "key": "The Hammocks|FL",
+ "office": "Miami-Dade County Building (unincorporated area)",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "The Hammocks is unincorporated, which makes Miami-Dade County the permit office; the homeowners association does not issue building permits.",
+  "The county requires contractors to tell owners about job-site conditions that can come up in a re-roof, using a notification form.",
+  "The Uniform Roofing Permit Application is required for all roofing permits.",
+  "Single-family re-roofs may need affidavits covering the roof deck and the roof-to-wall connections.",
+  "Inspections can be scheduled and tracked through the county's online tools."
+ ],
+ "faq": "Yes. The Hammocks is in unincorporated Miami-Dade, so you need a county roofing permit, and any association approval is a separate step.",
+ "notes": [
+  {
+   "h": "Eight things to initial before the tear-off",
+   "p": "Before a re-roof in The Hammocks, your contractor should walk you through a county form with eight items, and you initial each one. Several matter in a community with attached homes. If a townhouse or condo shares its roof with other units, the neighbors have to be notified. If you have open-beam ceilings, nails coming through the decking could show from inside, so raise that before work begins. The form also warns that an old wood deck may need to be renailed under hurricane zone rules, that ponding water can point to a structural problem an engineer should look at, and that overflow scuppers may be needed where walls block drainage. Attic ventilation cannot be reduced. Color and looks are left to you and the contractor, so write the exact product into the contract. If rooftop solar has to come off, putting it back takes a separate permit before the roofing permit can be finalized. Read the form at home first and bring questions, instead of initialing it in the driveway.",
+   "src": "https://www.miamidade.gov/permits/library/roof-owners-notification.pdf",
+   "src_name": "Miami-Dade County, Owner's Notification for Roofing Considerations"
+  },
+  {
+   "h": "A very large association sits alongside the county",
+   "p": "Many owners here answer to an association as well as to the county. In August 2023, the Miami Herald described the Hammocks association as Florida's largest, with about 6,500 homeowners in the area between SW 88th and SW 120th streets and between 147th and 162nd avenues. At that time it was being run by a court-appointed receiver, and the article reported that fees had jumped 300 to 400 percent the year before. It did not cover roof rules, and things have likely changed since then. For a roof project, get the association's current requirements in writing, including tile or shingle color, the application form and how long approval takes. If you live in a townhouse or condo, find out who pays for the roof, you or a smaller association, and ask for reserve and assessment records. Do this before you pay a deposit, because a county permit does not settle association approval.",
+   "src": "https://ca.news.yahoo.com/florida-largest-hoa-unraveling-mess-090000855.html",
+   "src_name": "Miami Herald via Yahoo News, Florida's largest HOA is unraveling the mess"
+  },
+  {
+   "h": "Shingle age made the difference after Wilma",
+   "p": "Miami-Dade's assessment of Hurricane Wilma damage found a clear split by age. Shingle roofs five years old or newer had little to no damage. Roofs dating from just after Hurricane Andrew, or earlier, had significant losses of shingle tabs, although whole shingles rarely came off. The report also notes that since 1994 the code has called for at least six ring shank nails in each shingle. The study covered Miami-Dade broadly and gives no separate count for The Hammocks. Still, it offers a simple way to judge a shingle roof here. Find out the year it was installed from the county permit record, not from a listing. Look for creased, missing or flapping tabs after windy days, since that is the kind of loss the report describes on older roofs. When comparing bids, ask each contractor to state the nail type and the number per shingle in writing. Photos taken during installation are helpful too, because the nails are hidden once the next row goes down.",
+   "src": "https://www.miamidade.gov/building/library/reports/wilma-assessment.pdf",
+   "src_name": "Miami-Dade County, Hurricane Wilma roof assessment"
+  }
+ ]
+}

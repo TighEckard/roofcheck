@@ -1,0 +1,34 @@
+{
+ "key": "Dundalk|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Dundalk is unincorporated, so Baltimore County handles its building permits.",
+  "The county says permits are not required for siding or roof repair.",
+  "A building permit is required for any exterior work on a property in a Baltimore County Historic District or on the Landmarks List.",
+  "Structural modifications to an existing dwelling do require a permit.",
+  "A private contractor doing residential alterations must supply a Maryland Home Improvement License number."
+ ],
+ "faq": "Usually not for roof repair, according to Baltimore County, which handles permits for unincorporated Dundalk; structural changes and exterior work on county historic properties do need one, so confirm a full replacement with the county.",
+ "notes": [
+  {
+   "h": "Ten minutes on May 16, 2025",
+   "p": "A tornado touched down in Baltimore at 5:51 p.m. on Friday, May 16, 2025, and lifted near Stansbury Park around 6:01 p.m. Dundalk took much of the damage in between. The National Weather Service rated it EF-1, with peak winds estimated at 110 mph along a path of about 5.8 miles. Nobody was hurt. In the northern part of the Dundalk historic district, several homes and apartments had significant roof and siding damage. A large section of roofing came off one row of apartments and landed in the next row. On Sunberry Road, a house roof was lofted onto Merritt Boulevard. At Holabird Industrial Park, warehouses were damaged mostly because wind got in through large bay doors. If your house was near that track, look for more than missing shingles. Ask a roofer to check the attic for shifted framing and loose decking, and see whether debris from a neighboring roof left punctures. Keep dated photos and repair invoices with your house papers.",
+   "src": "https://www.weather.gov/lwx/BaltimoreTornado05162025",
+   "src_name": "National Weather Service Baltimore/Washington, Baltimore Tornado May 16, 2025"
+  },
+  {
+   "h": "Slate and stucco in Old Dundalk",
+   "p": "The Old Dundalk residential area went up in 1918 and 1919, built by the federal Emergency Fleet Corporation. One architect planned the houses around nine basic types and varied the porches, plans and roof forms so the streets would not look identical. The result has an Arts and Crafts feel. There are rows, semidetached pairs and detached houses, all one and a half stories with five or six rooms. The walls are hollow tile finished in stucco, and the roofs were slate. Some houses on Flagship, Kinship and Township were later covered in aluminum siding. An owner here should first find out what is on the roof today, since a century allows plenty of time for changes. If slate remains, have someone who works with slate judge whether single pieces can be replaced before you agree to a tear-off. In a row or a pair, talk with the neighbor about the shared edge too, because flashing and water do not stop at the property line.",
+   "src": "https://sah-archipedia.org/buildings/MD-01-CM32",
+   "src_name": "Society of Architectural Historians Archipedia, Old Dundalk Residential Area"
+  },
+  {
+   "h": "A waterspout that came ashore in August 2026",
+   "p": "On Monday, August 10, 2026, a waterspout formed over the Patapsco River near Seagirt Marine Terminal and moved onto land as a tornado. The National Weather Service timed its start at 4:39 p.m. and its end in Dundalk at around 4:45 p.m. It was an EF-0 with peak winds estimated at 65 mph, and its path was two miles long and 90 yards wide. The track crossed Colgate Creek, where a power pole snapped on Ralls Avenue. Near Sollers Point Road a vehicle was moved out of place. An awning was torn off a Dundalk apartment building, and trees were uprooted. The local report does not describe roof losses, but the list is still useful to a homeowner. Awnings, porch covers and big trees are often the weak points around a sound roof. Check how awnings are fastened to the wall, have dead limbs over the house removed, and look at the shingles from the ground after any storm that drops branches.",
+   "src": "https://foxbaltimore.com/news/local/tornado-confirmed-baltimore-city-dundalk-severe-storms-national-weather-service-maryland",
+   "src_name": "FOX45 Baltimore, EF-0 tornado confirmed in Baltimore City, Dundalk"
+  }
+ ]
+}

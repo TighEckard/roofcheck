@@ -1,0 +1,27 @@
+{
+ "key": "Bethesda|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Bethesda is unincorporated, so Montgomery County issues its building permits.",
+  "The county lists roof covering only, along with gutters and downspouts, among projects that usually need no permit.",
+  "Exterior work on a historic property is on the list of projects that do need a permit.",
+  "The county's list does not include the rules of municipalities or homeowner associations, so check those separately."
+ ],
+ "faq": "Usually not if only the roof covering is being replaced, according to Montgomery County, which handles permits for unincorporated Bethesda; exterior work on a historic property is listed as needing a permit.",
+ "notes": [
+  {
+   "h": "Greenwich Forest has its own roof rules",
+   "p": "The Greenwich Forest historic district in Bethesda is a neighborhood of mostly Colonial Revival and Tudor Revival houses, and slate roofs are one of the features they share. The county council's 2011 guidelines treat roofing in two ways. Replacing a roof with its original material is strongly recommended and counts as maintenance, so no historic work permit is needed. Choosing something else, such as architectural asphalt shingles, does need a permit, and the new product should match the original in scale, texture and detail. Owners of slate or tile roofs may use substitutes that meet that test. Skylights and solar panels are not allowed on roof slopes that face forward. On other slopes, they are reviewed to make sure they cannot be seen from the street. Houses from the 1929 to 1949 development period are generally the contributing ones, and owners of non-contributing houses get more flexibility. Find out which group your house is in before asking for bids, then price both the original material and a close substitute.",
+   "src": "https://montgomerycountymd.gov/council/resources/files/res/2011/20110628_17-187.pdf",
+   "src_name": "Montgomery County Council, Resolution 17-187, Greenwich Forest Historic District"
+  },
+  {
+   "h": "Solar needs more paperwork than shingles",
+   "p": "Rooftop solar in Bethesda goes through Montgomery County, since the community has no city permit office. The county requires both a building permit and an electrical permit for a photovoltaic system. The plans must be signed and sealed by a professional engineer licensed in Maryland, who has to certify that the existing roof can carry the added load or show the structural changes it needs. Drawings must also show how the array is anchored to the framing and how every roof penetration will be sealed. A final inspection will not be approved without photos of the installation and a completed checklist. Order matters here. Taking panels off a house roof calls for its own alteration permit and electrical permit, so putting panels over tired shingles can mean paying for that process again later. Have the roof's condition checked before the engineer visits. If it is near the end of its life, replace it first, and give the solar installer the details of the new roof.",
+   "src": "https://www.montgomerycountymd.gov/DPS/Resources/Files/RCI/ResidentialPermitGuidelinesPhotovoltaicSystems.pdf",
+   "src_name": "Montgomery County DPS, Residential Permit Guidelines: Photovoltaic Systems"
+  }
+ ]
+}

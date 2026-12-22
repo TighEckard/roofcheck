@@ -17,6 +17,8 @@ GAF_SNOW = _a("https://www.gaf.com/en-us/blog/your-home/how-much-snow-can-a-roof
 NWS_ICE = _a("https://forecast.weather.gov/glossary.php?word=ice+storm", "National Weather Service glossary, ice storm")
 NWS_LWX = _a("https://www.weather.gov/lwx/IdentifyThreatsIce", "National Weather Service Baltimore/Washington, ice threats")
 PROG = _a("https://www.progressive.com/answers/does-home-insurance-cover-roof-leaks/", "Progressive, roof leak coverage (2025)")
+WA_OIC = _a("https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold", "Washington State Insurance Commissioner, leaks, water damage and mold")
+FL_1Y = _a("https://www.flsenate.gov/Laws/Statutes/2025/627.70132", "Florida Statutes s. 627.70132")
 III_HO = _a("https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance", "Insurance Information Institute, homeowners losses by cause 2020-2024 (Verisk/ISO data)")
 NW_LEAK = _a("https://www.nerdwallet.com/insurance/homeowners/learn/does-homeowners-insurance-cover-roof-leaks", "NerdWallet, roof leak coverage (2026, citing Angi)")
 
@@ -213,6 +215,23 @@ G7 = [
 <p>{_src(III_HO)} Two things follow for a leak. First, when a storm opens the roof, the claim is often filed as wind or hail damage, and the water damage inside rides along with it. Second, the average water claim is far larger than the typical $360 to $1,550 leak repair, because the expensive part is usually the soaked drywall, insulation, flooring and belongings, not the roof. That is why stopping the water fast matters more than anything else you do.</p>
 <h2 id="gradual">"Sudden and accidental" vs. "gradual": the word that decides most leak claims</h2>
 <p>Policies generally pay for damage that happens suddenly, and exclude damage that builds slowly from wear, rot or a leak left alone. {_src(PROG, NW_LEAK)} In practice the adjuster looks for clues of age: dark rings on the ceiling from many wet-dry cycles, rotten decking around the leak, mold growth, or shingles that are worn bare across the roof. A fresh stain that appeared the morning after a windstorm, with missing shingles on the roof, points the other way. Report a new leak promptly and keep the dated photos; a claim filed months after the water first showed up is much easier to call "gradual."</p>
+<p>State regulators give the same warning. Washington's insurance commissioner tells homeowners that damage developing over more than a couple of days usually isn't covered, that storm damage to a roof is usually covered only if you repair it quickly to stop more water, and that damage caused by putting off repairs usually isn't. Mold coverage is often limited and tied to a covered loss. {_src(WA_OIC)}</p>
+<h2 id="worth-it">Is the leak worth a claim? Run the numbers first</h2>
+<p>A percentage deductible is based on the insured value of the house, not on the size of the damage. That makes many small leaks a bill you pay yourself.</p>
+<table><thead><tr><th>Home insured for</th><th>1% wind/hail deductible</th><th>2%</th><th>5%</th></tr></thead><tbody>
+<tr><td>$250,000</td><td>$2,500</td><td>$5,000</td><td>$12,500</td></tr>
+<tr><td>$400,000</td><td>$4,000</td><td>$8,000</td><td>$20,000</td></tr>
+<tr><td>$600,000</td><td>$6,000</td><td>$12,000</td><td>$30,000</td></tr></tbody></table>
+<p>So a $1,500 leak repair on a home insured for $400,000 with a 2% wind deductible pays nothing, while $15,000 of soaked ceilings, floors and decking would pay about $7,000 before any depreciation. Find the deductible on your declarations page; wind or hail may have its own line.</p>
+<h2 id="examples">Five common leaks, sorted</h2>
+<table><thead><tr><th>What happened</th><th>How insurers usually see it</th><th>Best first step</th></tr></thead><tbody>
+<tr><td>Wind tore off shingles and it rained that night</td><td>Sudden storm damage</td><td>Photos, tarp, then call the insurer</td></tr>
+<tr><td>A rubber pipe boot cracked with age</td><td>Wear and tear</td><td>Pay for the small repair now</td></tr>
+<tr><td>A limb punched through the deck</td><td>Sudden, usually covered</td><td>Keep the limb photos and the tree crew's invoice</td></tr>
+<tr><td>A ceiling stain that has grown for months</td><td>Gradual</td><td>Fix the source; ask the insurer before assuming</td></tr>
+<tr><td>Ice dam backed water under the shingles</td><td>Varies by policy</td><td>Read the ice and water wording, take photos of the ice</td></tr></tbody></table>
+<h2 id="deadlines">Don't wait: claim deadlines</h2>
+<p>Policies set their own notice rules, and some states add a hard limit. In Florida, a new or reopened claim must be reported within one year of the date of loss and a supplemental claim within 18 months, or it is barred. {_src(FL_1Y)} Elsewhere, look for the "duties after loss" section of your policy.</p>
 <h2>What the payout looks like</h2>
 <ul><li><b>Deductible:</b> commonly $500 to $2,000. {_src(NW_LEAK)} Many coastal and hail-prone states use percentage deductibles for wind or hail.</li>
 <li><b>Repair vs. deductible:</b> an average roof leak repair runs about $360 to $1,550, so a small leak can cost less than your deductible. {_src(NW_LEAK)} See <a href="/roof-repair-cost/">roof repair cost</a>.</li>
@@ -228,6 +247,7 @@ G7 = [
 <p>Whether a leak is covered usually comes down to the cause. Bedrock Roof connects you with an independent local roofer for a <a href="#quote">free inspection</a> with photos you can give your insurer. Whether a claim is approved is always up to your insurance company.</p>""",
  "Roof leak insurance", "couple",
  [("How common are water damage claims on homeowners insurance?", "Very common. Water damage and freezing made up 22.2% of homeowners insurance losses in 2024, second only to wind and hail at 46.4%, and the average water claim paid from 2020 to 2024 was $17,240 (Insurance Information Institute, Verisk/ISO data)."),
+  ("How long do I have to file a roof leak claim in Florida?", "One year from the date of loss for a new or reopened claim and 18 months for a supplemental claim, under Florida Statutes s. 627.70132. For a hurricane, the date of loss is the day it made landfall."),
   ("Is a slow roof leak covered by insurance?", "Usually not. Policies cover sudden, accidental damage and generally exclude damage that develops gradually from wear, rot or a leak that was left unrepaired. Report a new leak right away and keep dated photos."),
   ("Does homeowners insurance cover a leaking roof?", "Usually, if a sudden covered event like hail, wind, a fallen tree or the weight of ice and snow caused the leak. Leaks from wear and tear, age or poor maintenance usually aren't covered."),
   ("Is a roof leak from an old roof covered?", "Generally not if the leak comes from age or wear. If a storm damaged an old roof, it may be covered, but actual cash value policies subtract depreciation for the roof's age."),

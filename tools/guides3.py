@@ -5,6 +5,9 @@ The calculator only does arithmetic on those published ranges; the method is sho
 NW = '<a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>'
 ANGI = '<a href="https://www.angi.com/articles/how-much-do-roof-repairs-cost.htm" rel="nofollow noopener">Angi</a>'
 
+JLC = '<a href="https://www.jlconline.com/cost-vs-value/2025/" rel="nofollow noopener">JLC, 2025 Cost vs. Value report</a>'
+TOH = '<a href="https://www.thisoldhouse.com/roofing/new-roof-cost" rel="nofollow noopener">This Old House, new roof cost (December 2026)</a>'
+
 # ------------------------------------------------------------------ calculator
 CALC_PATH = "/roof-cost-calculator/"
 CALC_TITLE = "Roof Replacement Cost Calculator 2026: Free New Roof Estimate & Quote | Bedrock Roof"
@@ -67,12 +70,29 @@ WIDGET
 <tr><td>Steep (about 9/12)</td><td>&times;1.25</td><td>More material, plus about $1,000 to $3,000 for safety and slower work</td></tr>
 <tr><td>Very steep (12/12+)</td><td>&times;1.41</td><td>Most material and labor</td></tr></tbody></table>
 <p>Prices per roofing square (100 sq ft): asphalt shingles run about <b>$400 to $1,100 per square</b> installed, metal about $600 to $1,600 and tile about $1,000 to $2,000, using the same per-square-foot data.</p>
+<h2 id="averages">Why "average" roof prices online don't match</h2>
+<p>Three well-known sources give very different numbers for an asphalt shingle roof. None of them is a quote for your house.</p>
+<table><thead><tr><th>Source</th><th>Asphalt shingles</th><th>Metal</th></tr></thead><tbody>
+<tr><td>{NW}, from Angi customer data</td><td>$4 to $11 per sq ft</td><td>$6 to $16 per sq ft</td></tr>
+<tr><td>{TOH}, from Homewyse estimates</td><td>$10,320 for 2,000 sq ft</td><td>$38,600 for 2,000 sq ft</td></tr>
+<tr><td>{JLC}, national average for a set project</td><td>$31,871</td><td>$51,865</td></tr></tbody></table>
+<p>The gap comes from what is being measured: past customers' bills, a cost database, or one fixed project. Our calculator uses the first. If a quote lands near the top of our range, that alone doesn't make it a bad price. Compare what is included before you compare totals.</p>
+<h2 id="resale">Will you get the money back when you sell?</h2>
+<p>Part of it. JLC's 2025 report puts the resale value of a new asphalt roof at about <b>68%</b> of its cost, and a new metal roof at about <b>50%</b>. A roof that is leaking or too old to insure can also hold up a sale, which those averages don't show. <span class="src">Source: {JLC}.</span></p>
+<h2 id="permits">What a roof permit adds</h2>
+<p>Permit fees are set locally, and we have read many of the official pages. A few examples show the spread:</p>
+<ul><li><b>Weymouth, MA:</b> $10 per $1,000 of work on a single-family home, so $150 on a $15,000 roof. <span class="src">Source: <a href="https://www.weymouth.ma.us/node/3141" rel="nofollow noopener">Town of Weymouth</a>.</span></li>
+<li><b>Framingham, MA:</b> building permits run $15 per $1,000 of actual cost, or $225 on $15,000. <span class="src">Source: <a href="https://framinghamma.gov/324/Building-Permit-Fees" rel="nofollow noopener">City of Framingham</a>.</span></li>
+<li><b>Glen Burnie, MD:</b> no permit if only the shingles are replaced; one is required if sheathing is replaced too. <span class="src">Source: <a href="https://www.aacounty.org/node/6751" rel="nofollow noopener">Anne Arundel County</a>.</span></li></ul>
+<p>Look up your area in our <a href="/roof-replacement-permit/">roof permit guide</a>.</p>
+<h2 id="solar">Adding solar later? Price the roof first</h2>
+<p>If panels are in your plans, run this estimate before you sign a solar contract. Taking an array off and putting it back for a reroof costs about $200 to $300 per panel, so a 20-panel system adds roughly $4,000 to $6,000 to the roof job. <span class="src">Source: <a href="https://www.energysage.com/solar/solar-panel-roof-replacement/" rel="nofollow noopener">EnergySage</a>.</span> See <a href="/replace-roof-before-solar/">roof before solar</a>.</p>
 <h2>How to get a free new roof quote</h2>
 <p>A calculator gets you in the ballpark; a written estimate after someone has been on (or measured) your roof is the real number. A good roof quote lists:</p>
 <ul><li>Roof area in squares and the exact shingle or panel product</li><li>Tear-off of existing layers and disposal</li><li>Underlayment, ice and water shield, drip edge and flashing</li><li>Price per sheet for any rotted decking found</li><li>Permit, cleanup, and both the manufacturer and workmanship warranties</li></ul>
 <p>Enter your ZIP code below and we'll pass your request to one independent local roofer for a free inspection and written quote, with no obligation. Already have a quote? Use the <a href="/roof-quote-checker/">roof quote checker</a> to see if it's fair.</p>
 <h2>Why your real quote may differ</h2>
-<ul><li><b>Local labor.</b> Labor is often more than half the bill and runs higher in expensive metros and right after big storms.</li>
+<ul><li><b>Local labor.</b> Labor makes up about 65% of a roofing bill in This Old House's 2026 homeowner survey, so local wages move the price more than the shingles do. <span class="src">Source: {TOH}.</span></li>
 <li><b>Tear-off.</b> Removing one or more old layers adds labor and disposal.</li>
 <li><b>Decking.</b> Soft or rotted boards are replaced per sheet once the old roof is off. Ask for that price in writing.</li>
 <li><b>Roof shape.</b> Valleys, dormers, chimneys and skylights add flashing work.</li>
@@ -80,6 +100,8 @@ WIDGET
 <h2>Commercial or flat roof?</h2><p>Commercial roofs are priced differently (membrane type, insulation, drains and rooftop units). See <a href="/commercial-roof-replacement-cost/">what drives commercial roof replacement cost</a> or ask for a free commercial inspection below.</p>"""
 
 CALC_FAQ = [
+ ("Does a new roof add value to a house?", "Some of its cost. JLC's 2025 Cost vs. Value report estimates that sellers recoup about 68% of the cost of a new asphalt shingle roof and about 50% of a metal one."),
+ ("How much of a roof quote is labor?", "About 65%, according to This Old House's 2026 survey of 1,000 homeowners who replaced a roof in the past five years."),
  ("How accurate is a roof cost calculator?", "It gives a ballpark range based on national data. Your actual price depends on local labor, your roof's shape, how many layers need to come off and whether the decking needs repair. Only a written quote after an inspection is exact."),
  ("How do I measure my roof area?", "Roofers measure it for you during an inspection, often from satellite imagery. As a rough guide, roof area is your home's footprint plus overhangs, multiplied by a factor for the pitch: about 1.05 for a low roof and up to about 1.41 for a very steep one."),
  ("What is a roofing square?", "A square is 100 square feet of roof. A 2,000 sq ft roof is 20 squares. Quotes and material orders are usually priced by the square."),

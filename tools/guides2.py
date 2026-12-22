@@ -3,6 +3,17 @@
 # Each: (path, title tag, h1, meta description, intro, body html, crumb, photo key, faq list, guide-list blurb, related paths)
 from guides6a import _state_cost_table
 
+def _wa(url, name):
+    return f'<a href="{url}" rel="nofollow noopener">{name}</a>'
+
+def _wsrc(*links):
+    return '<span class="src">Source: ' + "; ".join(links) + ".</span>"
+
+W_OIR = _wa("https://floir.gov/consumers/wind-mitigation-resources", "Florida Office of Insurance Regulation, wind mitigation resources")
+W_CIT = _wa("https://www.citizensfla.com/-/20260319-uniform-mitigation-verification-inspection-form-changes", "Citizens Property Insurance, inspection form changes (March 2026)")
+W_FORM = _wa("https://www.insurancejournal.com/app/uploads/2026/03/B1-1802-new-version.pdf", "Florida form OIR-B1-1802 (Rev. 04/26)")
+W_MSFH = _wa("https://www.flsenate.gov/Laws/Statutes/2025/215.5586", "Florida Statutes s. 215.5586")
+
 G2 = [
 ("/metal-roof-vs-shingles/", "Metal Roof vs Shingles: Which Is Better? | Bedrock Roof", "Metal roof vs. asphalt shingles: which is better?",
  "Metal roofing vs asphalt shingles compared: lifespan, up-front cost, hail and wind, noise, energy use and resale, plus who each one suits.",
@@ -248,18 +259,50 @@ G2 = [
 
 ("/wind-mitigation-inspection/", "Wind Mitigation Inspection: Lower Your Insurance | Bedrock Roof", "Wind mitigation inspections: how they can lower your insurance",
  "What a wind mitigation inspection is, what the inspector checks (roof deck, roof-to-wall connections, shape, openings), and how it can reduce home insurance premiums.",
- "Common in Florida and other hurricane-prone areas, a wind mitigation inspection documents the features that help your home resist wind.",
- """<div class="callout quick"><b>Quick answer:</b> A wind mitigation inspection documents how well your home's roof and openings resist hurricane winds. In Florida, insurers are required by law to offer discounts for qualifying wind-resistant features, and the inspection is usually recorded on the state's standard form (OIR-B1-1802). A new roof installed to current code, with the right nailing, secondary water barrier and roof-to-wall connections, can improve your results.</div>
-<h2>What the inspector checks</h2><ul><li><b>Roof covering</b> and whether it meets current building code, with permit date.</li><li><b>Roof deck attachment</b>: nail size and spacing holding the decking to the rafters.</li><li><b>Roof-to-wall attachment</b>: toe nails, clips, single or double wraps (hurricane straps).</li><li><b>Roof shape</b>: hip roofs generally score better than gable roofs.</li><li><b>Secondary water resistance</b>: a sealed roof deck under the covering.</li><li><b>Opening protection</b>: impact windows, doors and shutters.</li></ul>
-<h2>Who does it</h2><p>Licensed home inspectors, contractors, engineers and other professionals allowed by your state. Fees vary; ask before booking.</p>
-<h2>Timing with a new roof</h2><p>If you're replacing your roof, ask the roofer about upgrades that affect the report, such as sealing the deck and re-nailing the decking to current code. Then get a new inspection after the permit passes and send it to your insurer.</p>
-<p>More: <a href="/roofers/florida/">Florida roofers and licensing</a> and <a href="/storm-damage/">after storm damage</a>.</p>""",
+ "Florida replaced its inspection form on April 1, 2026. Here's what each question asks, what a new roof can change, and what to have ready.",
+ f"""<div class="callout quick"><b>Quick answer:</b> A wind mitigation inspection records how your roof and openings are built to resist wind, so your insurer can apply its windstorm discounts. Florida uses one state form, <b>OIR-B1-1802</b>. Inspections done on or after <b>April 1, 2026</b> must use the new version (Rev. 04/26), and a report is good for up to <b>five years</b> if nothing important changes. {_wsrc(W_OIR, W_CIT)}</div>
+<h2 id="new-form">What changed on April 1, 2026</h2>
+<ul><li><b>FORTIFIED certificates count.</b> A FORTIFIED Home Roof, Silver or Gold certificate can now stand as proof for several questions.</li>
+<li><b>Region is based on design wind speed:</b> the High-Velocity Hurricane Zone (Miami-Dade and Broward), then 140 mph and up, 130 to 139 mph, and under 130 mph.</li>
+<li><b>Roof slope is recorded</b> as 6:12 and steeper, or lower than 6:12.</li>
+<li><b>Tested strength can count for roof-to-wall connectors,</b> which helps retrofits that don't wrap over the truss.</li>
+<li><b>Credits did not change.</b> Citizens told its agents the new form doesn't affect the credits available.</li></ul>
+<p>Have an older report? Citizens still accepts the 2012 version if it was completed within the five years before April 1, 2026 and the house hasn't changed. Other insurers can tell you their own rule. {_wsrc(W_CIT, W_FORM)}</p>
+<h2 id="checklist">What the inspector checks, and what a new roof can change</h2>
+<table><thead><tr><th>Question on the form</th><th>What scores better</th><th>Can a reroof change it?</th></tr></thead><tbody>
+<tr><td>Roof covering</td><td>A product with Florida or Miami-Dade approval, or a permit dated March 1, 2002 or later</td><td>Yes. Keep the permit and product approval number.</td></tr>
+<tr><td>Roof deck attachment</td><td>8d nails every 6 inches, instead of staples or 6d nails spaced up to 12 inches</td><td>Yes. The deck can be re-nailed while the old roof is off.</td></tr>
+<tr><td>Roof-to-wall connection</td><td>Clips, then single wraps, then double wraps; toenails score lowest</td><td>Sometimes, as a separate retrofit</td></tr>
+<tr><td>Roof shape</td><td>A hip roof, with other shapes on no more than 10% of the roof perimeter</td><td>No, short of rebuilding the frame</td></tr>
+<tr><td>Sealed roof deck</td><td>Taped deck seams, a peel-and-stick membrane, or a qualifying double underlayment</td><td>Yes. This is the cheapest time to do it.</td></tr>
+<tr><td>Openings</td><td>Every window, door, garage door and skylight rated for impact and pressure</td><td>Only skylights</td></tr></tbody></table>
+<p>The form scores the <b>weakest</b> deck and roof-to-wall attachment it finds. One porch or addition held by toenails can pull down the answer for the whole house. Ordinary felt underlayment does not count as a sealed deck. {_wsrc(W_FORM)}</p>
+<h3>Roof-to-wall strength, in pounds</h3>
+<table><thead><tr><th>Connection</th><th>Tested uplift needed for a purpose-made connector</th></tr></thead><tbody>
+<tr><td>Clip</td><td>386 lb</td></tr><tr><td>Single wrap</td><td>535 lb</td></tr><tr><td>Double wrap</td><td>891 lb</td></tr></tbody></table>
+<p>{_wsrc(W_FORM)}</p>
+<h2 id="documents">What to have ready</h2>
+<p>Each feature marked on the form needs at least one photo or document behind it. Before the visit, gather:</p>
+<ul><li>The roof permit number and the date it was finaled.</li><li>The product approval number for the shingles, tile or metal.</li>
+<li>Photos of the deck nailing and sealed seams, taken before the new roof covered them.</li><li>Labels or paperwork for impact windows, doors and shutters.</li><li>A clear path to the attic hatch. If the inspector can't get in, the attic questions are marked "no attic access."</li></ul>
+<p>Those deck photos can't be taken later, so put them in the roofing contract.</p>
+<h2>Who can sign the form in Florida</h2>
+<p>Licensed home inspectors with hurricane mitigation training, building code inspectors, licensed contractors, professional engineers and architects can certify it, along with others the insurer accepts. Turning in a false form to get a discount is a first-degree misdemeanor, so be wary of anyone who promises a result before looking. {_wsrc(W_FORM)}</p>
+<h2 id="south-florida">Miami-Dade and Broward homes</h2>
+<p>These two counties make up the High-Velocity Hurricane Zone, which has its own answers on the form. For the roof covering, that answer accepts a Miami-Dade approval at the time of installation, a permit dated between September 1, 1994 and March 1, 2002, or an original roof on a home built in 1997 or later. Newer roofs can qualify under the statewide answer in the table above. If your roof went on in the 1990s, dig out the permit before the visit. {_wsrc(W_FORM)}</p>
+<h2 id="grants">State grants for wind upgrades</h2>
+<p>My Safe Florida Home pays $2 for every $1 the owner spends, up to $10,000, and low-income owners can get up to $10,000 without a match. The statute covers stronger deck attachment, roof-to-wall connections, secondary water resistance and opening protection. Money runs out and rules change, so check whether applications are open. See <a href="/roof-replacement-help-florida/">Florida roof help</a>. {_wsrc(W_MSFH)}</p>
+<h2>The order that saves money</h2>
+<ol><li>Get the current report, or read the one you have, and find the lowest answers.</li><li>Ask roofers to price deck re-nailing and a sealed deck as separate lines.</li><li>Finish the job and get the permit closed.</li><li>Order a new inspection on the 2026 form and send it to your insurer.</li></ol>
+<p>Planning solar as well? Do the roof and the deck upgrades first, since the array will cover the work for decades. See <a href="/replace-roof-before-solar/">roof before solar</a>.</p>""",
  "Wind mitigation", "home2",
- [("How much can a wind mitigation inspection save?", "It depends on your insurer, home and features found. Some homeowners see meaningful savings on the windstorm portion of their premium; others see little change."),
-  ("How long is a wind mitigation report valid?", "In Florida, insurers generally accept the report for up to five years, as long as nothing material changes. Check with your insurer."),
-  ("Do I need a wind mitigation inspection outside Florida?", "Some insurers in other coastal states offer similar discounts, such as for roofs built to FORTIFIED standards. Ask your agent."),
-  ("Does a new roof automatically lower my premium?", "Not automatically. Send your insurer the permit and, where applicable, an updated wind mitigation report.")],
- "What's checked and how it can cut premiums.",
+ [("How much can a wind mitigation inspection save?", "It depends on the insurer, the home and the features found. The credits apply to the windstorm part of the premium. Florida insurers must describe their hurricane mitigation discounts on their websites, so compare yours before paying for upgrades."),
+  ("How long is a wind mitigation report valid?", "Up to five years in Florida, as long as the house has no material changes and the form has no errors. A new roof is a change worth reporting, so get a new inspection after it."),
+  ("Is there a new Florida wind mitigation form?", "Yes. Form OIR-B1-1802 (Rev. 04/26) is required for inspections on or after April 1, 2026. Citizens still accepts the 2012 version if it was completed within the five years before that date and the home hasn't changed."),
+  ("Does a hip roof get a better result?", "Yes. The form counts a roof as hip only if other shapes make up no more than 10% of the total roof perimeter, so a hip roof with a large gable may not qualify."),
+  ("Do I need a wind mitigation inspection outside Florida?", "The OIR-B1-1802 form is Florida's. Some insurers in other coastal states offer discounts for roofs built to FORTIFIED standards, so ask your agent."),
+  ("Does a new roof automatically lower my premium?", "No. Send your insurer the closed permit and an updated wind mitigation report so it can apply any credit.")],
+ "What's checked, the 2026 form, and how it can cut premiums.",
  ["/storm-damage/", "/roof-insurance-claim/", "/roof-replacement-permit/", "/old-roof-insurance/"]),
 
 ("/replace-roof-before-solar/", "Should You Replace Your Roof Before Installing Solar? | Bedrock Roof", "Should you replace your roof before going solar?",

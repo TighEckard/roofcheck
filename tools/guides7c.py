@@ -16,6 +16,8 @@ HA_SOL = _a("https://www.homeadvisor.com/cost/energy-efficiency/solar-panel-remo
 ES_SOL = _a("https://www.energysage.com/solar/solar-panel-roof-replacement/", "EnergySage, roof replacement with solar (2026)")
 ANGI_SOF = _a("https://www.angi.com/articles/soffit-replacement-cost.htm", "Angi, soffit replacement cost (2025 data)")
 ANGI_SF = _a("https://angi.com/articles/how-much-does-it-cost-repair-fascia-and-soffit.htm", "Angi, soffit and fascia repair cost (2025 data)")
+UF_SOF = _a("https://floridabuilding.org/FBC/commission/FBC_0812/HRAC/Task_5_Final_Report-Soffit.pdf", "University of Florida soffit study for the Florida Building Commission (2012, preliminary)")
+JLC_SOF = _a("https://www.jlconline.com/how-to/exteriors/securing-soffits_o", "Journal of Light Construction, Securing Soffits")
 HG_DECK = _a("https://homeguide.com/costs/cost-to-replace-roof-decking", "HomeGuide, roof decking replacement cost")
 ANGI_DECK = _a("https://angi.com/articles/roof-sheathing-cost.htm", "Angi, roof sheathing cost (2026)")
 ANGI_CLEAN = _a("https://www.angi.com/articles/what-does-roof-cleaning-cost.htm", "Angi, roof cleaning cost (2026 data)")
@@ -384,7 +386,21 @@ G7C = [
 <ul><li><b>Repair</b> when damage is local: one rotten section under a bad gutter corner, a hole from animals, or a loose panel. The roofer cuts out the bad part, fixes the rafter tail or fascia behind it if needed, and patches in matching material.</li>
 <li><b>Replace</b> when rot or sagging runs along several walls, when painted wood keeps peeling, or when the attic needs more intake ventilation. Covering old wood with vinyl or aluminum soffit only works if the wood underneath is sound and dry.</li></ul>
 <h2>Can I repair soffit myself?</h2>
-<p>A single vinyl panel on a one-story house is a reasonable DIY job: panels slide into J-channel and nail to the fascia. Work at second-story height, rotten rafter tails, animals living in the overhang, or anything behind the gutters is better left to a roofer or carpenter, since ladder falls are a leading cause of home injuries. Saving labor averages about $1,300 on a full replacement, per Angi.</p>
+<p>A single vinyl panel on a one-story house is a reasonable DIY job: panels slide into J-channel and nail to the fascia. Leave second-story work, rotten rafter tails, animals in the overhang and anything behind the gutters to a roofer or carpenter. Doing it yourself saves about $1,300 on average on a full replacement. {_src(ANGI_SOF)}</p>
+<h2 id="estimate">Work out your own ballpark</h2>
+<p>Walk the outside of the house and add up the length of overhang in feet, then multiply by the per-foot range for your material. These examples use the installed ranges above.</p>
+<table><thead><tr><th>Length of soffit</th><th>Vinyl ($7&ndash;$20/ft)</th><th>Wood ($5&ndash;$17/ft)</th><th>Aluminum ($9&ndash;$30/ft)</th></tr></thead><tbody>
+<tr><td>20 ft (one short wall)</td><td>$140&ndash;$400</td><td>$100&ndash;$340</td><td>$180&ndash;$600</td></tr>
+<tr><td>80 ft (front and back eaves)</td><td>$560&ndash;$1,600</td><td>$400&ndash;$1,360</td><td>$720&ndash;$2,400</td></tr>
+<tr><td>150 ft (all the way around)</td><td>$1,050&ndash;$3,000</td><td>$750&ndash;$2,550</td><td>$1,350&ndash;$4,500</td></tr></tbody></table>
+<p>Small jobs usually cost more than the math because contractors have a minimum charge. Rotten rafter tails, a second story and wide overhangs push the price up.</p>
+<h2 id="hurricanes">Soffits in hurricane country</h2>
+<p>When wind strips a soffit panel, it opens the attic to driven rain, even if every shingle stays on. After Hurricane Charley in 2004, about 75% of the houses assessed had lost soffit material. {_src(JLC_SOF)} A survey of 195 homes after that year's Florida storms found soffit damage on about 25% of homes built from 2002 to 2004 and 45% of those built from 1994 to 1998. {_src(UF_SOF)}</p>
+<ul><li><b>Width matters.</b> In lab tests, most 1-foot overhangs held. Aluminum panels on 2-foot overhangs failed below their design pressure.</li>
+<li><b>Corners are weak.</b> Six of nine aluminum corner sections and two of nine vinyl ones failed below design pressure. {_src(UF_SOF)}</li>
+<li><b>No staples in vinyl.</b> Tests found they split it in almost every case.</li>
+<li><b>Long panels need blocking</b> behind them, a step that is often skipped. {_src(JLC_SOF)}</li></ul>
+<p>In coastal Florida and along the Gulf and Atlantic, ask the installer which product approval covers your overhang width and how the panels fasten at the wall, not only at the fascia. After a storm, look for panels hanging or missing and check the attic insulation below them for damp spots.</p>
 <h2>Commercial buildings</h2>
 <p>Strip malls, apartments and offices often have long runs of aluminum or stucco soffit. Damage there usually traces to roof drains, overflowing gutters or failed coping and edge metal. Fixing the soffit without fixing the roof edge brings the stain back. See <a href="/commercial-roof-leak/">commercial roof leaks</a>.</p>
 <h2>Fix the cause</h2>
@@ -402,6 +418,8 @@ G7C = [
   ("Why are soffit vents important?", "They let fresh air into the attic, which keeps it cool in summer and dry in winter, protecting shingles and decking."),
   ("How much does soffit repair cost per foot?", "Angi's 2025 data shows $6 to $30 per linear foot installed: about $5 to $17 for wood, $7 to $20 for vinyl and $9 to $30 for aluminum."),
   ("How much does it cost to replace all the soffit on a house?", "About $2,200 on average, with most homeowners paying $1,000 to $4,000 depending on overhang length, material and stories (Angi, 2025 data)."),
+  ("How do I estimate the cost to replace soffit on my house?", "Measure the overhang in feet and multiply by the installed range for your material. At Angi's $7 to $20 per foot for vinyl, 150 feet works out to about $1,050 to $3,000."),
+  ("Why do soffits blow out in hurricanes?", "Panels usually unlock from each other or pull free of their channel, most often at corners and on wide overhangs. Once a panel is gone, rain blows straight into the attic."),
   ("Does homeowners insurance cover soffit damage?", "Sudden damage from wind, hail, a falling tree or fire is often covered. Rot, wear and pest damage usually are not.")],
  "Costs, rot and pest signs, and fixing the water source.",
  ["/gutter-replacement/", "/roof-ventilation/", "/ridge-vent-vs-box-vent/", "/ice-dams/"]),

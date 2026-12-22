@@ -1,0 +1,35 @@
+{
+ "key": "Medford|MA",
+ "office": "City of Medford Building Department",
+ "src": "https://www.medfordma.org/departments/building-department",
+ "src_name": "City of Medford, Building Department",
+ "facts": [
+  "Building permit applications are filed online through the city's Citizenserve portal.",
+  "No work may start until a building permit card is issued.",
+  "Ordinary repairs that do not affect structure, egress, fire protection, energy provisions or utilities are listed as exempt; the page does not say how roofing is treated.",
+  "The building official has 30 days to act on an application, though most reviews are quicker.",
+  "A permit is void if work does not start within six months.",
+  "The city advises hiring a contractor with a construction supervisor's license, home improvement contractor registration for owner-occupied one- to four-family homes, and workers' compensation insurance."
+ ],
+ "faq": "Medford's building page does not address roofing by name; it exempts only ordinary repairs, so ask the Building Department before a replacement, and do not start until any required permit card is issued.",
+ "notes": [
+  {
+   "h": "Gambrels, three-deckers and two-families",
+   "p": "Medford's roofs span several centuries. The Peter Tufts House of 1678 is an early surviving example of a steep, narrow gambrel, and more gambrel houses from the mid-1700s stand along High Street, according to a 1980 state survey. Most of the city's growth came much later. Colonial Revival three-deckers went up along the Fellsway, while two-family houses filled Wellington, Medford Hillside and Main Street. Between 1915 and 1940, Dutch Colonial and Colonial Revival single-family homes were built on streets such as Winthrop, Playstead and Woburn. Those types call for different bids. On a flat-topped building, ask about drains, edge metal and the parapet. A gambrel has a break between its two slopes, where flashing and shingle layout need care. If you share a two-family or three-decker with other owners, agree in writing on the scope and how the cost will be split before anyone climbs a ladder. Ask what is under the old roofing as well, since boards in an older house may need repair.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/mdf.pdf",
+   "src_name": "Massachusetts Historical Commission, Medford town report (1980)"
+  },
+  {
+   "h": "The August 7, 2022 storm around Bradley Road",
+   "p": "Around 7:30 on a Sunday evening in August 2022, a violent thunderstorm crossed part of Medford. Local news described it as a possible microburst, and the report we found does not give a measured wind speed or an official finding. What it does show is tree damage. On Bradley Road, trees lay split and mangled, and crews used wood chippers to clear trunks and branches. Many areas were still without power late that night. The report does not describe damaged roofs, but the lesson for homeowners is plain: in a leafy neighborhood, the tree over the house can be the bigger risk. After a storm like this, look from the ground for lifted shingles, bent gutters and limbs resting on the roof. Check the attic for fresh stains or daylight. Take dated photos before cleanup starts, and stay clear of any branch touching a wire. Have large limbs over the roof looked at before the next summer storm season.",
+   "src": "https://nbcboston.com/news/local/microburst-thunderstorm-rips-through-medford-mass-knocks-trees-over/2801714",
+   "src_name": "NBC Boston, Medford thunderstorm report (August 2022)"
+  },
+  {
+   "h": "Homeowner permits stop at two-family homes",
+   "p": "Thinking of pulling the permit yourself? Medford limits that option to an owner who lives in the building, and only if it is a single- or two-family home. Someone who builds more than one home within two years does not qualify. Owners of three-deckers should plan on a licensed contractor applying instead. Contractors have to register their licenses with the city and include a driver's license to prove who they are, so ask early whether yours has already done that. Inspections are booked directly with the inspector who issued the permit, during that person's office hours, which makes it useful to know the name on the permit card. The city will not recommend a contractor. Buildings with three or more units also face a state-required periodic safety inspection of shared areas, separate from any roofing permit. Keep the permit card, the final sign-off and your contract together, because a buyer or insurer may ask for proof of when the roof was done.",
+   "src": "https://www.medfordma.org/departments/building-department",
+   "src_name": "City of Medford, Building Department"
+  }
+ ]
+}
