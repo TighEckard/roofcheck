@@ -1,0 +1,28 @@
+{
+ "key": "North Bethesda|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Building permits in North Bethesda are a Montgomery County matter because the area is unincorporated.",
+  "On the county's home project list, a roof job limited to the covering falls under No Permits Required.",
+  "The list does not say how roof framing or structural changes are treated, so ask the county before work of that kind.",
+  "Association and municipal rules are not part of the county list.",
+  "Questions can be put to MC 311 at 240-777-0311."
+ ],
+ "faq": "Montgomery County, which handles permits here, lists a covering-only roof job as needing no permit; ask the county first if framing will change.",
+ "notes": [
+  {
+   "h": "Towers, garden apartments and detached homes side by side",
+   "p": "North Bethesda has long been a mixed place to own a roof. The county's 1992 master plan for North Bethesda and Garrett Park, using a 1987 census update, put single-family detached houses at 46.5 percent of the housing. Garden apartments were 28.8 percent, high-rises 16.2 percent and townhouses 8.5 percent. The area had 8,859 homes in 1960 and about 15,700 households by 1990, so a large share of the building happened in those three decades. The numbers are old and cover the whole planning area, and later construction has changed the mix. The practical point still stands. A flat apartment roof, a townhouse row and a pitched roof on a detached house are three different jobs. When you ask for references, ask for recent work on your own type of building. In a townhouse row, also settle in writing how the new roof will meet the neighbor's older one at the party wall.",
+   "src": "https://montgomeryplanning.org/wp-content/uploads/2016/09/NorthBethesda-GarrettParkMasterPlan1992ocr300.pdf",
+   "src_name": "Montgomery Planning, North Bethesda-Garrett Park Master Plan (1992)"
+  },
+  {
+   "h": "A faster county track for simple solar jobs",
+   "p": "Homeowners planning panels should ask their installer one question early: does this project fit eSolar? That is Montgomery County's quicker permit route for basic rooftop systems on homes. A July 2024 report from the Maryland Association of Counties says the program accepts documents certified by approved outside services, including a tool called SolarAPP+, through the county's electronic plan system. The stated aim is a nearly instant permit when a project is compatible. Applications go through approved installers, and the county encourages owners to ask about the program. The report does not list every condition, so confirm with the county that your roof and equipment qualify. A fast permit does not make an old roof younger, though. Before you sign for panels, get a separate opinion on how many years the shingles have left, and ask the solar company for its written price to remove and reset the system if the roof needs replacing later.",
+   "src": "https://conduitstreet.mdcounties.org/2024/07/18/montgomery-touts-esolar-program-to-expedite-solar-on-rooftops/",
+   "src_name": "Maryland Association of Counties, Conduit Street: Montgomery eSolar program (July 2024)"
+  }
+ ]
+}

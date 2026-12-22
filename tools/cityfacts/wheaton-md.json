@@ -1,0 +1,28 @@
+{
+ "key": "Wheaton|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County DPS, Home Improvements: Permits Required or Not",
+ "facts": [
+  "Wheaton has no municipal building office; Montgomery County's Department of Permitting Services covers it.",
+  "That department's customer lobby is in Wheaton itself, at 2425 Reedie Drive, 7th Floor, and no appointment is needed.",
+  "Replacing the roof covering only is shown under No Permits Required on the county list.",
+  "Exterior work on a historic property is shown under Permits Required.",
+  "Being exempt from a permit does not exempt the work from the building code."
+ ],
+ "faq": "Not for the covering alone, according to Montgomery County, which is the permit authority for unincorporated Wheaton, but exterior work on a historic property does need a permit.",
+ "notes": [
+  {
+   "h": "Low-slope gables in Hammond Wood",
+   "p": "Hammond Wood is a small pocket of modernist houses bounded by Pendleton Drive, College View Drive and Highview Avenue. Its 58 homes were built between 1949 and 1951 and were set along curving streets that follow the hills and the existing trees. Some are split-levels made for sloping lots, some are one-story houses on concrete slabs, and some are larger two-story versions. What they share is a simple shape, big windows and a shallow-pitched gable roof. That low pitch matters when you collect bids. Water leaves a shallow roof slowly, so ask each bidder to measure the slope and show that the chosen product is approved by its maker for that pitch, along with the underlayment it calls for. The trees deserve attention too, since leaves sit longer on a gentle slope. A 1996 National Register registration form covers the neighborhood, so ask county preservation staff whether any local review applies before you change the look of the roof.",
+   "src": "https://sah-archipedia.org/node/85966",
+   "src_name": "Society of Architectural Historians Archipedia, Hammond Wood"
+  },
+  {
+   "h": "Ordinary 1950s streets and the few protected sites",
+   "p": "Most Wheaton houses are not landmarks, and a county planning paper on local history makes the difference clear. It describes 1950s neighborhoods such as Monterey Village, Wheaton Hills, Wheaton Crest and Wheaton Forest as modest houses on curving, tree-lined streets. The designated historic resources it discusses are of another kind: the 1939 to 1940 WTOP Transmitter Building on University Boulevard and the former Jenkins Broadcasting Station on Georgia Avenue. For a designated resource, the owner must get a Historic Area Work Permit before altering the building or the land included in its setting, and the Historic Preservation Commission reviews substantial exterior changes. The paper was written for a past sector plan, so check the current county list for your own address. For a modest 1950s house outside that list, spend the effort on the basics instead: attic airflow, the chimney flashing, and any place where a later addition meets the original roof.",
+   "src": "https://www.montgomeryplanning.org/community/wheaton/documents/WheatonAppendix6HistoricPreservation.pdf",
+   "src_name": "Montgomery Planning, Wheaton Sector Plan Appendix 6: Historic Preservation"
+  }
+ ]
+}

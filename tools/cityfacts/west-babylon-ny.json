@@ -1,0 +1,27 @@
+{
+ "key": "West Babylon|NY",
+ "office": "Town of Babylon Building Department",
+ "src": "https://townofbabylonny.gov/m/faq?cat=59",
+ "src_name": "Town of Babylon, Building Permits FAQ",
+ "facts": [
+  "West Babylon is an unincorporated hamlet, so building permits come from the Town of Babylon.",
+  "The town's list of projects that need a building permit includes roof replacement with removal of plywood.",
+  "Permitted work is subject to various town inspections.",
+  "Structures built without a building permit are subject to fines."
+ ],
+ "faq": "The Town of Babylon, which handles permits for West Babylon, lists roof replacement as needing a permit when plywood is removed; ask the town about a shingles-only job.",
+ "notes": [
+  {
+   "h": "Planning solar? One shingle layer matters",
+   "p": "Homeowners in West Babylon who want solar should look at the roof first. The Town of Babylon has a fast lane for standard home systems, set out in Article X of its building code and added in December 2011. To fit it, panels must go on a roof with a single layer of covering. A house with new shingles laid over old ones would not match that description. The panels must also sit flush with the roof, no more than six inches above the surface, with an 18-inch clearing at the ridge. The code sets a $25 permit fee and says the town will decide a standard application within 14 business days once the filing is complete. Starting before applying triples the fee. Installers must come from a prescreened list the code assigns to LIPA, so ask the town which list it uses today. If your roof is near the end of its life, a full tear-off before the panels go up avoids paying to remove them later.",
+   "src": "https://ecode360.com/15661604",
+   "src_name": "Town of Babylon Code, Chapter 89 Article X, Solar Power Incentive"
+  },
+  {
+   "h": "Green Homes money can fix the attic, not the shingles",
+   "p": "The Town of Babylon runs its own energy program, and one- and two-family homeowners in West Babylon fall within its area. The Green Homes FAQ lists insulation, air sealing, duct sealing, weatherstripping, heating upgrades and heat pumps as covered work. Roofing is not on that list. The town pays the contractor directly, up to $14,000 per home or up to $19,000 where heat pumps are involved, and the owner pays it back monthly. A 3% administrative fee is built into the payments, which are designed to be lower than the expected energy savings. The old $250 assessment fee has been dropped. You will need two years of utility records and an audit by a town-licensed contractor. The FAQ described the program as open when we checked in December 2026, but confirm before you count on it. If a new roof is also coming, talk about attic insulation and venting at the same time so one job does not undo the other.",
+   "src": "https://townofbabylonny.gov/926/Green-Homes-FAQs",
+   "src_name": "Town of Babylon, Green Homes FAQs"
+  }
+ ]
+}

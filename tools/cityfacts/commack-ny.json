@@ -1,0 +1,33 @@
+{
+ "key": "Commack|NY",
+ "office": "Town of Huntington Building Department (Huntington side of Commack only)",
+ "src": "https://www.huntingtonny.gov/filestorage/13749/13847/16804/16806/Building_Dept_Requirements_and_Guidelines_for_Filing_Applications.pdf",
+ "src_name": "Town of Huntington, Building Department Requirements and Guidelines for Filing Applications",
+ "facts": [
+  "Commack is a hamlet split between the Town of Huntington and the Town of Smithtown, so the permit office depends on which town your lot is in.",
+  "On the Huntington side, no building permit is required for roofing that is replaced in kind with no structural changes.",
+  "Huntington asks owners to contact its Building Department before working on structures.",
+  "The Huntington rule does not cover the Smithtown side; owners there should ask the Town of Smithtown Building Department."
+ ],
+ "faq": "On the Huntington side of Commack, an in-kind roof replacement with no structural changes needs no building permit; on the Smithtown side, ask the Town of Smithtown.",
+ "notes": [
+  {
+   "h": "Solar paperwork on the Huntington side",
+   "p": "Check your tax bill before you plan solar in Commack, because the hamlet is shared by two towns. These rules are Huntington's and do not apply to Smithtown lots. Huntington asks for two completed building permit applications plus its Fast Track Solar form. The fee is $60 for a standard installation, and the town says it will decide a complete standard residential filing within 14 business days. The roof gets real attention. A design professional must state in a letter that the roof system can handle the proposed load, and an engineer must certify that the installation will withstand sustained winds. For a standard job, panels may add no more than five pounds per square foot. An electrical inspection is also required, but the town does not do those itself. Ask who will arrange it and who pays. If the engineer finds weak rafters or worn decking, deal with that first and let the solar contract wait.",
+   "src": "https://www.huntingtonny.gov/311/knowledgebase/article/276521",
+   "src_name": "Town of Huntington Knowledge Base, residential solar panel permits"
+  },
+  {
+   "h": "Hail and wind on June 30, 2019",
+   "p": "An unexpected thunderstorm hit Commack on Sunday, June 30, 2019, with strong wind, heavy rain and hail. Patch reported the next day that cars and property were damaged and that trees and wires had come down. As of Monday afternoon, 4,932 Commack customers still had no electricity, and the utility expected to finish repairs on Tuesday evening. Early on Monday it had counted about 23,834 customers out across Long Island and the Rockaways. The article does not give a hail size or say how many roofs were hurt. That gap is common after a fast summer storm, and it is why your own records count. Write down the date and time, and photograph hailstones beside a coin or ruler. Then look at soft metal from the ground: gutters, downspouts and vent caps show dents sooner than shingles do. If you see marks there, ask for a close inspection of the slope that faced the storm.",
+   "src": "https://new.patch.com/new-york/commack/severe-storm-slams-commack-knocks-down-trees-wires-photos",
+   "src_name": "Patch Commack, Severe Storm Slams Commack"
+  },
+  {
+   "h": "Nearly 17 inches of snow in March 2018",
+   "p": "Spring had already started when Commack was buried in March 2018. A Patch report posted on the morning of March 22 put the hamlet at 16.7 inches, the third-highest total on Long Island at that point. Bay Shore led with 19.3 inches and Patchogue had 19. Amounts changed sharply over short distances: Smithtown reported 14.2 inches and Stony Brook just 9.1. The figures were unofficial, sent to the National Weather Service as of 5:24 a.m., and the article expected them to rise. Late snow can be wet and heavy, so do not judge the load by depth alone. Low-slope sections over a porch, dormer or rear addition deserve the first look. Clear them from the ground with a roof rake if you can do so safely, and leave a thin layer so the tool does not scrape the shingles. If the ceiling under one of those sections starts to sag or creak, get everyone out of the room and call for help.",
+   "src": "https://patch.com/new-york/commack/commack-records-3rd-highest-snow-total-long-island",
+   "src_name": "Patch Commack, Commack Records 3rd-Highest Snow Total On Long Island"
+  }
+ ]
+}
