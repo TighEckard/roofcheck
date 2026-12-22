@@ -1,0 +1,26 @@
+{
+ "key": "Harrison|NY",
+ "office": "Town/Village of Harrison Building Department",
+ "src": "https://www.harrison-ny.gov/building-department",
+ "src_name": "Town/Village of Harrison, Building Department",
+ "facts": [
+  "Harrison's Building Department page lists alterations and additions among the work that needs a permit, but it does not mention roofing by name.",
+  "The department says proper license and/or insurance is required for all permits.",
+  "The page asks for applications in person or by mail and says electronic submissions are not accepted."
+ ],
+ "faq": "Harrison requires permits for alterations but its Building Department page does not mention roofing by name, so ask the department about your job before work starts.",
+ "notes": [
+  {
+   "h": "Will the design board want a look?",
+   "p": "Changing how a house looks from the street can bring a second reviewer into the job. Harrison's Building Department says most residential construction needs approval from the Architectural Board of Review. The page does not say whether a plain shingle swap counts, so that is worth a phone call before you sign anything. Describe the job exactly: same material and color, a switch from asphalt to metal or slate, or a new dormer or roof line. Each could get a different answer. The same page says the department may ask for a final as-built survey after additions and other new construction, which matters if your roof work is part of a larger project. If board approval does turn out to be needed, have the product name, color and a sample ready, and hold off on ordering materials until the answer is in writing. A special-order color that gets turned down is an expensive mistake. The department also takes requests for a property's permit history, a handy way to see what was filed for earlier work.",
+   "src": "https://www.harrison-ny.gov/building-department",
+   "src_name": "Town/Village of Harrison, Building Department"
+  },
+  {
+   "h": "Detached, attached or two-family: why it matters here",
+   "p": "Not every Harrison roof sits on a stand-alone house. A Westchester County profile published in January 2018, using 2012 to 2016 census survey estimates, counted 8,949 homes in the town. Detached single-family houses made up 5,088 of them, or 56.9 percent. Another 1,693, or 18.9 percent, were in two-family buildings, 414 were attached houses, and 1,754 were in larger multi-family buildings. About a third of occupied homes, 34.7 percent, were rented. Those figures are sample-based and now several years old, but the mix shapes a roofing job. In an attached house, the flashing where your roof meets the neighbor's needs a plan both owners accept. With a two-family, tenants need notice about noise, parking and falling debris, and attic access may run through someone else's apartment. Condo owners should read the association's documents first, because the roof may not be theirs to replace. Tell each bidder which kind of building you have, and ask for shared walls, valleys and gutters to be priced as separate lines.",
+   "src": "https://planning.westchestercountyny.gov/images/stories/Census/MunProfiles/12-16MP-HAR.pdf",
+   "src_name": "Westchester County Department of Planning, Harrison municipal profile (2012-2016 ACS)"
+  }
+ ]
+}

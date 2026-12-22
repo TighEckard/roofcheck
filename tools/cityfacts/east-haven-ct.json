@@ -1,0 +1,27 @@
+{
+ "key": "East Haven|CT",
+ "office": "Town of East Haven Building Department",
+ "src": "https://www.easthaven-ct.gov/401/Do-I-need-a-Building-Permit",
+ "src_name": "Town of East Haven, Do I need a Building Permit",
+ "facts": [
+  "East Haven lists installing a new roof among the jobs that need a building permit.",
+  "Owners of a one-family house they live in may do the work themselves, but they still have to get the permits and schedule inspections.",
+  "Work on other buildings has to be done by licensed contractors.",
+  "The town may ask for a detailed description of the work plus license and insurance papers."
+ ],
+ "faq": "Yes, the Town of East Haven lists installation of a new roof among the work that needs a building permit.",
+ "notes": [
+  {
+   "h": "Irene's toll at Cosey Beach",
+   "p": "Irene struck the Cosey Beach neighborhood hard in August 2011. An Associated Press story carried by the Deseret News on August 29, 2011 reported that 25 homes there were lost, a figure given by the town's mayor at the time. Residents searched the rubble for keepsakes while helicopters passed overhead and utility crews worked on the lines. One destroyed summer house had been in the same family since 1943. The article is about whole houses, not shingles, and it does not break out roof damage. That is a fair warning about limits: a new roof helps with wind and rain, but it cannot protect a house from the sea. If you own near the beach, look at the building as one system. Ask how the roof is tied to the walls, and whether the metal parts chosen can stand up to salt air. Then ask your insurance agent which policy covers wind and which covers flood, since a coastal storm can bring both on the same night.",
+   "src": "https://www.deseret.com/2011/8/29/20212528/in-conn-irene-brings-floods-destroys-25-homes/",
+   "src_name": "Deseret News (AP), In Conn., Irene brings floods, destroys 25 homes"
+  },
+  {
+   "h": "Sandy came a year later",
+   "p": "Morgan Point and parts of Cosey Beach Avenue took the worst of Sandy in East Haven, according to a Patch report first posted on October 30, 2012. It counted two houses as total losses. One of them had been empty since Irene and was washed into the water. Three or four more had significant damage that officials thought could be repaired, and about a dozen had moderate damage. Officials said the flooding ran deeper than Irene's, although the surge did less harm. Power was the wider problem: outages peaked near 80 percent of the town, and 7,039 customers were still dark at 5 a.m. on Wednesday. No storm injuries were reported. The report does not mention roofs. A long outage still affects them, because a sump pump, attic fan or dehumidifier will not run while water is getting in. Keep a flashlight by the attic hatch, look for wet insulation as soon as it is safe, and open the space up to dry once the rain has stopped.",
+   "src": "https://patch.com/connecticut/easthaven/hurricane-sandy-east-haven-weathers-historic-storm-s-wrath",
+   "src_name": "East Haven Patch, Hurricane Sandy: East Haven weathers historic storm's wrath"
+  }
+ ]
+}

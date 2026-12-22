@@ -1,0 +1,26 @@
+{
+ "key": "Dracut|MA",
+ "office": "Town of Dracut Building Department",
+ "src": "https://dracutma.gov/564/Building-Permits",
+ "src_name": "Town of Dracut, Building Permits: When Are They Required?",
+ "facts": [
+  "Dracut says a permit is generally required to construct, alter, repair or remove a building or structure.",
+  "Ordinary repairs, as the state building code defines them, are exempt. The page does not mention roofing by name.",
+  "The paperwork listed includes a construction supervisor's license, a home improvement contractor registration and a workers' compensation certificate."
+ ],
+ "faq": "Dracut generally requires a permit to alter or repair a building and exempts only ordinary repairs; its page does not name roofing, so confirm with the Building Department before work starts.",
+ "notes": [
+  {
+   "h": "A tree through the roof on Passaconaway Drive",
+   "p": "In late September 2026, a Dracut homeowner found out what one tree can do. Boston 25 News reported on September 27, 2026 that a tree near a house on Passaconaway Drive fell during that Sunday's storm and pierced the roof in two places. The fire department and a building inspector came out and said it was safe to stay in the home. A crane was due the next morning to lift the tree away. The station called it a developing story, so later details may differ. The order of those steps is worth copying. First comes the safety check, then the removal, and only then the repair. Do not let anyone cut up a trunk that is resting on the rafters without a plan for its weight. Ask the crane crew and the roofer to be there on the same day if you can, so the holes are covered as soon as the tree is off. Save the inspector's note, the crane bill and the tarp receipt together for the claim.",
+   "src": "https://www.boston25news.com/news/local/tree-falls-top-dracut-home-piercing-roof-two-places/3HEGZZ7GRBFAHI4QJJ4R32TPIE/",
+   "src_name": "Boston 25 News, Tree falls on top of Dracut home, piercing the roof in two places"
+  },
+  {
+   "h": "Mill cottages, farmhouses and lake camps",
+   "p": "Where a Dracut house stands says a lot about how it was built. A town report by the Massachusetts Historical Commission, dated April 1980, traces the pattern up to 1940. Between 1830 and 1870, small cottages gathered near the mills on Pleasant Street and Lakeview Avenue, while two-story houses were more common at Dracut Center. Collinsville had side-hall cottages until about 1910 to 1920, followed by Colonial Revival double cottages. Big farmhouses went up in the east of town. Bungalows arrived after about 1910, and simple camps were built by the lakes from roughly 1925 to 1940. The report does not describe roof coverings, so treat it as a guide to age only. A lake camp that later became a year-round home deserves extra questions: were the rafters sized for full winter use, and is there any insulation or venting above the ceiling? On a double cottage, find out if both halves will be done together, since a seam down the middle is one more place to leak.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/dra.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Dracut"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Perry Hall|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Baltimore County, not a town government, handles building permits for Perry Hall.",
+  "The county's permit page says permits are not required for siding or roof repair.",
+  "Structural changes to a house do need a permit.",
+  "In a county historic district or on the Landmarks List, a permit is required for any work that affects the exterior appearance.",
+  "A private contractor doing residential alterations must supply a Maryland Home Improvement License number."
+ ],
+ "faq": "Usually not for roof repair: Baltimore County, which governs Perry Hall, says siding and roof repair need no permit, but structural work does, and so does exterior work on landmark or historic district homes. Ask the county to confirm for a full replacement.",
+ "notes": [
+  {
+   "h": "May 29, 2019: a macroburst, not a tornado",
+   "p": "Snapped telephone poles on Silver Spring Road helped the National Weather Service work out what hit Perry Hall on Wednesday, May 29, 2019. Its verdict, reported by Patch two days later, was a macroburst: a broad blast of air dropping out of a thunderstorm. Winds were estimated at 80 to 90 mph. Radar picked up the pattern at 5:55 p.m., and damage ran about 4 miles, from near Yvonne Avenue at Silver Spring Road east to Ebenezer and Bird River roads. Around 18 trees were damaged, and all of them fell toward the northeast. Trees and branches also came down along Saxon Circle, and thousands of people lost power. The matching direction of the trees was a clue that this was not a spinning storm. It is a useful clue for homeowners too. When wind arrives from one side, the slopes and edges facing it deserve the closest look, even if the rest of the roof seems fine. Photograph each side separately and label the pictures by compass direction for the adjuster.",
+   "src": "https://patch.com/maryland/perryhall/macroburst-hit-perry-hall-national-weather-service",
+   "src_name": "Patch Perry Hall, Macroburst Hit Perry Hall: National Weather Service"
+  },
+  {
+   "h": "The mansion that lost its red tile",
+   "p": "The house that shares the community's name has a roofing story of its own. Perry Hall, on Perry Hall Road, was begun in 1773 and has been on the National Register of Historic Places since April 23, 1980. According to the Maryland Historical Trust, its roof was originally red tile. A fire around 1824 destroyed the east wing and part of the main block, and what stands today largely reflects the repairs that followed. One detail is easy to miss: the chimney at the east end is a dummy, put there to balance the real one on the other side. The stuccoed brick house now sits in the middle of a subdivision, so most neighbors have much newer roofs to look after. Still, there is a lesson in it for any older home. Before replacing a roof, find out what was there first and whether each chimney is still in use. An unused one can sometimes be capped or removed, which leaves fewer flashing joints to leak. Check landmark status with Baltimore County beforehand.",
+   "src": "https://apps.mht.maryland.gov/nr/NRDetail.aspx?NRID=624",
+   "src_name": "Maryland Historical Trust, Maryland's National Register Properties: Perry Hall"
+  }
+ ]
+}

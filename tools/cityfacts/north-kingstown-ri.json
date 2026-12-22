@@ -1,0 +1,33 @@
+{
+ "key": "North Kingstown|RI",
+ "office": "North Kingstown Building Official's Office",
+ "src": "https://northkingstownri.gov/1190/Permit-Requirements-and-Construction-Gui",
+ "src_name": "Town of North Kingstown, Permit Requirements and Construction Guide",
+ "facts": [
+  "The town takes permit applications online.",
+  "Inspections must be booked with the Building Official's Office at least 24 hours ahead, and same-day requests are not taken.",
+  "Building inspections are done Monday to Friday.",
+  "The guide does not mention roof replacement by name."
+ ],
+ "faq": "North Kingstown's permit guide does not mention roof replacement by name, so ask the Building Official's Office before work starts, and check historic district rules if you are in Wickford.",
+ "notes": [
+  {
+   "h": "Reroofing in the Wickford Historic District",
+   "p": "In North Kingstown's historic districts, the key phrase is \"in kind.\" The Historic District Commission's rules, last revised in July 2025, treat roofs, gutters and chimneys as features that need a Certificate of Appropriateness when they change. Replacing something with no change in design, type of material or appearance counts as in kind, and town staff can handle that without a full hearing. Moving from wood to asphalt, for example, would not fit that description. Rooftop solar is on the list of reviewed work too. The commission normally meets on the first Monday of the month, and a complete application is due 15 calendar days earlier. Submissions for final approval need the maker's data sheets for the shingles. An approval lapses after one year unless you have a building permit or have begun. So settle the product before you book a crew, and send the paperwork well before the old roof becomes an emergency. If you are unsure whether your address is inside a district, the town can tell you.",
+   "src": "https://www.northkingstownri.gov/DocumentCenter/View/9524/Historic-District-Commission-Rules-and-Regulations",
+   "src_name": "Town of North Kingstown, Historic District Commission Rules and Regulations"
+  },
+  {
+   "h": "A torn roof at Quonset, July 2016",
+   "p": "Severe thunderstorms on Friday, July 15, 2016 ripped away part of a roof in the Quonset Business Park. Patch reported that the building, on Commerce Park Road, also took on water, and that it was closed until the roof could be repaired and the fire alarm reconnected. Nobody was hurt. The fire chief said that day that a tornado was possible, but the article came out before any finding and lists no wind speed. It is a commercial building, not a house, yet the order of events is familiar. Wind opens a gap, then rain does the expensive part. Homeowners can prepare for that second stage. Know where the attic hatch is, keep a few buckets and plastic sheets handy, and move stored boxes away from the eaves. If water gets in, shut off power to the wet rooms and photograph everything. Nobody should be on a roof with lightning around, so let a tarp wait until the storm has passed.",
+   "src": "https://patch.com/rhode-island/northkingstown/possible-tornado-damages-quonset-business",
+   "src_name": "North Kingstown Patch, Possible tornado damages Quonset business"
+  },
+  {
+   "h": "What the 2025 hazard plan says about wind and hail",
+   "p": "North Kingstown's July 2025 hazard mitigation plan offers a longer view than any single storm. Using Washington County records, it lists 36 events with hail over three quarters of an inch in 34 years, along with 26 strong wind events. Tornadoes are rare, with three in 72 years. The plan still calls a hurricane on the scale of 1938 or 1954 catastrophic. Water is the other worry: 1,130 of the town's 11,243 buildings, about one in ten, would be affected by a flood with a 1% chance in any year. Those hail and wind counts cover the county, so they do not tell you what hit your street. For that, note the date of each storm and take a few pictures of the roof, gutters and soft metal vents afterward. If your home is in the flood area, remember that wind and flood damage are usually covered by separate policies. Check both, including any special hurricane deductible, before the season begins.",
+   "src": "https://www.northkingstownri.gov/DocumentCenter/View/10987/July-2025-HAZARD-MITIGATION-for-TC-adoption",
+   "src_name": "Town of North Kingstown, Hazard Mitigation Plan (July 2025, for Town Council adoption)"
+  }
+ ]
+}
