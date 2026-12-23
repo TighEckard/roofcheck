@@ -2205,7 +2205,7 @@
 "pub": "2026-11-26"
 },
 "/roofers/bellingham-wa/": {
-"h": "e37d6ab6ee2184f5",
+"h": "db25eb1caffb891a",
 "mod": "2026-12-23",
 "pub": "2026-11-26"
 },
@@ -3260,8 +3260,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/chico-ca/": {
-"h": "f27899274f1c8a2b",
-"mod": "2026-12-22",
+"h": "f89d6f1d62ffdddd",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/chicopee-ma/": {
@@ -4430,7 +4430,7 @@
 "pub": "2026-11-26"
 },
 "/roofers/edmonds-wa/": {
-"h": "270ec864214a7705",
+"h": "64961f64ed2b7c4a",
 "mod": "2026-12-23",
 "pub": "2026-12-02"
 },
@@ -4455,8 +4455,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/el-dorado-hills-ca/": {
-"h": "da5e90498e811b83",
-"mod": "2026-12-22",
+"h": "bbb73d574a6a78a4",
+"mod": "2026-12-23",
 "pub": "2026-12-02"
 },
 "/roofers/el-mirage-az/": {
@@ -4670,7 +4670,7 @@
 "pub": "2026-12-02"
 },
 "/roofers/everett-wa/": {
-"h": "3e458bc9d85337ab",
+"h": "d7535ca477fbd9d7",
 "mod": "2026-12-23",
 "pub": "2026-11-26"
 },
@@ -7110,8 +7110,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/lincoln-ca/": {
-"h": "49a7a933f14d8477",
-"mod": "2026-12-22",
+"h": "7fb244e51fbd8c7d",
+"mod": "2026-12-23",
 "pub": "2026-12-01"
 },
 "/roofers/lincoln-ne/": {
@@ -7645,7 +7645,7 @@
 "pub": "2026-12-13"
 },
 "/roofers/marysville-wa/": {
-"h": "cbdc4f48153973f2",
+"h": "8e403ee5014c0fcf",
 "mod": "2026-12-23",
 "pub": "2026-11-26"
 },
@@ -10120,8 +10120,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/redding-ca/": {
-"h": "ea339b4407107164",
-"mod": "2026-12-22",
+"h": "901529fdf2906e46",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/redford-mi/": {
@@ -10340,8 +10340,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/rocklin-ca/": {
-"h": "6dc3e72bdc359477",
-"mod": "2026-12-22",
+"h": "c3f3e3139dd81354",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/rockville-centre-ny/": {
@@ -10460,8 +10460,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/roseville-ca/": {
-"h": "62d8682685fcb45c",
-"mod": "2026-12-22",
+"h": "7c1f32d391fde66e",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/roseville-mi/": {
@@ -10595,8 +10595,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/saint-cloud-mn/": {
-"h": "30b1e37f25f55cbb",
-"mod": "2026-12-22",
+"h": "e12550779bc07180",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/saint-george-ut/": {
@@ -13315,7 +13315,7 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "9dc6391203fe06a3",
+"h": "a816a0906365ec8d",
 "mod": "2026-12-23",
 "pub": "2026-12-02"
 },
@@ -13449,13 +13449,18 @@
 "mod": "2026-12-23",
 "pub": "2026-12-23"
 },
+"/storms/2026-12-23-high-wind-warning-seattle-wa/": {
+"h": "74dcc0c6322035a9",
+"mod": "2026-12-23",
+"pub": "2026-12-23"
+},
 "/storms/2026-12-23-winter-storm-warning-des-moines-ia/": {
 "h": "6d25f7e246b636cd",
 "mod": "2026-12-23",
 "pub": "2026-12-22"
 },
 "/storms/2026-12-23-winter-storm-warning-seattle-wa/": {
-"h": "1112ffebd7b8fd8a",
+"h": "ecb54d11f177ac11",
 "mod": "2026-12-23",
 "pub": "2026-12-23"
 },
@@ -13465,12 +13470,17 @@
 "pub": "2026-12-23"
 },
 "/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/": {
-"h": "391e601a6de6850d",
+"h": "18b5216465b23e97",
 "mod": "2026-12-23",
 "pub": "2026-12-22"
 },
 "/storms/2026-12-24-high-wind-warning-boston-norton-ma/": {
 "h": "264c28f97a2df9b5",
+"mod": "2026-12-23",
+"pub": "2026-12-23"
+},
+"/storms/2026-12-24-winter-storm-warning-sacramento-ca/": {
+"h": "3b7031a700cca498",
 "mod": "2026-12-23",
 "pub": "2026-12-23"
 },
