@@ -95,7 +95,7 @@ function row(t,fn){return '<tr><th scope="row">'+t+'</th>'+B.map(function(b){ret
 var h='<div class="qz-res '+r.c+'"><p class="qz-tag">Your bids compared</p><h3>'+esc(r.h)+'</h3><p>'+esc(r.p)+'</p>'+
 '<div class="bc-wrap"><table class="bc-t"><thead><tr><td></td>'+B.map(function(b){return '<th scope="col">Bid '+b.n+'</th>'}).join('')+'</tr></thead><tbody>'+
 row('Price',function(b){return '<b>$'+Math.round(b.price).toLocaleString('en-US')+'</b>'})+row('Per square',function(b){return '$'+Math.round(b.price/sq).toLocaleString('en-US')})+
-row('Compared with typical prices in '+esc(sn),function(b){return '<span class="hf-b '+VL[b.k][1]+'">'+VL[b.k][0]+'</span>'})+row('Typical range',function(b){return money(b.lo)+' to '+money(b.hi)})+
+row('Against typical prices in '+esc(sn),function(b){return '<span class="hf-b '+VL[b.k][1]+'">'+VL[b.k][0]+'</span>'})+row('Typical range',function(b){return money(b.lo)+' to '+money(b.hi)})+
 row('Material',function(b){return esc(b.matT)})+row('Old roof',function(b){return b.over?'Stays on':'Torn off'})+
 IK.map(function(k){return row(ROWL[k],function(b){return b.has[k]?'<span class="bc-y">Yes</span>':'<span class="bc-n">Not listed</span>'})}).join('')+'</tbody></table></div>'+
 '<h4>What to ask each roofer</h4>'+B.map(function(b){return '<div class="bc-q"><p><b>Bid '+b.n+'</b> <button type="button" class="lnk" data-copy="'+b.n+'">Copy questions</button></p><ul>'+questions(b).map(function(q){return '<li>'+esc(q)+'</li>'}).join('')+'</ul></div>'}).join('')+
