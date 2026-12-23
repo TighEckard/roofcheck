@@ -1,0 +1,25 @@
+{
+ "key": "Peekskill|NY",
+ "office": "City of Peekskill Building Department",
+ "src": "https://www.cityofpeekskillny.gov/227/Do-I-Need-A-Permit",
+ "src_name": "City of Peekskill, Do I Need A Permit?",
+ "facts": [
+  "Peekskill requires a permit for work that affects a building's structure, among other things. Solar work is on the list too.",
+  "The page does not mention roof replacement by name.",
+  "The city says only the Building Inspector can decide whether a permit is needed, and asks owners who are unsure to call 914-734-4140."
+ ],
+ "notes": [
+  {
+   "h": "When a new roof needs the landmarks board",
+   "p": "Peekskill's preservation law matters to a roof project in two ways. First, an owner in a designated historic district, or of a landmark, needs a certificate of appropriateness for any alteration that materially changes how an exterior feature looks. The code counts the kind, color and texture of building material as part of that look, and it says a building's roof shape should be compatible with the buildings around it. Ordinary maintenance and repair is allowed when design, material, color and outward appearance stay the same. Second, the code names deteriorating roofs as an example of serious disrepair, so leaving a bad roof alone can become a problem in itself. The board has 90 days to review a complete application, and a certificate lapses after 12 months if work has not begun. Fines run from $250 to $1,000 for each day a violation continues. Before you swap slate or a dark shingle for something different, get the city's answer in writing on whether your plan is a repair or a change.",
+   "src": "https://ecode360.com/6429733",
+   "src_name": "City of Peekskill Code, Chapter 322, Historic and Landmarks Preservation"
+  },
+  {
+   "h": "A treetop on a roof, July 4, 2026",
+   "p": "Holiday storms on July 4, 2026 put part of a tree on a roof near Peekskill. The National Weather Service log places the report one mile northeast of the city at 7:55 p.m. It says a large, healthy tree was sheared off at the top and landed on a roof. The report came from the public, and no wind speed was recorded with it. The closest thing to a yardstick in Westchester is a 58 mph gust ten minutes later, logged one mile west of Briarcliff Manor by a weather station at the Tappan Zee light. That is well down the river, so it should not be read as the wind in Peekskill. The word healthy is the useful part of this entry. Removing dead trees lowers the risk, but it does not end it. Know which rooms sit under your biggest trees, and after a hit look in the attic for cracked rafters as well as daylight, because a tarp hides a broken frame without fixing it.",
+   "src": "https://www.weather.gov/okx/20260704",
+   "src_name": "National Weather Service New York, July 4, 2026 storm reports"
+  }
+ ]
+}

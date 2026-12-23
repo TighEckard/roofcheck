@@ -1,0 +1,26 @@
+{
+ "key": "Burlington|MA",
+ "office": "Town of Burlington Building Department",
+ "src": "https://www.burlington.org/606/Building",
+ "src_name": "Town of Burlington, Building Department",
+ "facts": [
+  "Burlington takes building permit applications online through its OpenGov portal.",
+  "The Building Department is at 25 Center Street, phone 781-270-1615.",
+  "Listed hours are 8:00 a.m. to 4:30 p.m. on Monday, Tuesday and Thursday, 8:00 a.m. to 7 p.m. on Wednesday, and 8:00 a.m. to 1 p.m. on Friday.",
+  "The department's main page does not mention roofing, so ask the office what a roof replacement needs before work starts."
+ ],
+ "notes": [
+  {
+   "h": "A town of detached houses, with older ones disappearing",
+   "p": "About 65 percent of Burlington's homes are detached single-family houses, according to a housing needs assessment published in August 2022. Another 19 percent are duplexes, townhouses and small multi-family buildings, and 16 percent sit in buildings with 20 or more units. The study counted 10,674 homes in all. Owners live in 7,363 of them, or 69 percent. It also describes a clear trend: developers buy smaller, older houses, tear them down and put up much larger ones that usually sell for more than $1 million. The study does not cover roof types or roof ages. Still, the trend is worth a thought if you own one of those smaller houses. A costly, long-lasting roof makes sense if you plan to stay for many years. If you expect to sell soon, a buyer may care more about the land than the shingles. Decide how long you will keep the house first, then ask for prices on a repair and on a full replacement.",
+   "src": "https://www.mapc.org/wp-content/uploads/2022/08/Burlington-HNA_Final-08072022.pdf",
+   "src_name": "Metropolitan Area Planning Council, Burlington Housing Needs Assessment (August 2022)"
+  },
+  {
+   "h": "Why 50 pounds is the number to know",
+   "p": "Snow is the bigger design figure in Burlington. The state's residential building code lists a ground snow load of 50 pounds per square foot for the town, along with a minimum flat roof snow load of 30 and an ultimate wind speed of 118 mph. Those numbers guide engineers and builders. They do not predict what next winter will bring, and they do not say how much your present roof can hold. Ground load and roof load are different things as well, so a designer works out the roof figure from the 50 and may not go below the 30. The same chapter answers yes to the question of whether an ice barrier underlayment is required. That is the layer meant to stop water that backs up behind ice at the eaves. It disappears from view once the shingles are on. Ask for the ice barrier to appear as its own line in the written quote, and ask for a photo of it before it gets covered.",
+   "src": "https://www.mass.gov/doc/10th-edition-residential-chapter-3-building-planning/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th edition, Residential Chapter 3 Building Planning"
+  }
+ ]
+}

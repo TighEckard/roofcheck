@@ -1,0 +1,28 @@
+{
+ "key": "North Potomac|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County Department of Permitting Services, Home Improvements",
+ "facts": [
+  "North Potomac is unincorporated, so Montgomery County handles building permits.",
+  "The county puts 'Roof (covering only)' under 'No Permits Required' and says such work most likely will not need a permit.",
+  "Work without a permit must still meet the building code.",
+  "The county page does not cover homeowners association rules and tells owners to check them.",
+  "The page does not say what happens when roof sheathing is replaced, so ask the county if yours may need it."
+ ],
+ "faq": "Most likely not if you replace only the roof covering, which Montgomery County lists under 'No Permits Required', but check your homeowners association's rules as well.",
+ "notes": [
+  {
+   "h": "Built mostly in the 1980s and 1990s",
+   "p": "North Potomac is young by Maryland standards. The 2020-2024 American Community Survey estimates 8,402 homes here, and 3,649 of them, or 43.4 percent, were built in the 1980s. The 1990s added another 1,997, which is 23.8 percent. Only 43 homes are thought to date from 1939 or earlier. Detached houses make up 66.8 percent of the total, and attached homes such as townhouses are 21.9 percent. Owners live in 82.9 percent of the occupied homes. All of these are survey estimates with a margin of error. The survey does not record roof age or material, so it cannot tell you whether your house is still on its first roof. A house from the mid 1980s is about 40 years old now, and it may well have been re-roofed at least once. Look for an old invoice, a permit record or the seller's disclosure to pin down the year. If no one knows, ask an inspector to count the shingle layers at the edge.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2456875_ACS_2020-2024.PDF",
+   "src_name": "Maryland State Data Center, North Potomac CDP, 2020-2024 American Community Survey"
+  },
+  {
+   "h": "No county permit is not the same as no rules",
+   "p": "There is no city hall in North Potomac, so the county's home improvement page is the one to read first. It places a roof job that replaces the covering only under the heading 'No Permits Required' and says you most likely will not need a permit. Two warnings come with that. Work that is free of permits still may not break the building code. The list also leaves out the rules of homeowners associations, and the county tells owners to check those for themselves. For a house in an association, that second step can decide the color, the shingle style and when work may start. Send in the exact product name and color, not just a brand, and wait for a written yes before materials are ordered. The county page does not mention roof sheathing. If your attic shows stained or soft boards, call the county before the job and ask how replacing them would be treated. That is better than finding out with the roof open.",
+   "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+   "src_name": "Montgomery County Department of Permitting Services, Home Improvements"
+  }
+ ]
+}

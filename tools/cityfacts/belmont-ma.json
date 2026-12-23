@@ -1,0 +1,25 @@
+{
+ "key": "Belmont|MA",
+ "office": "Town of Belmont Building Division",
+ "src": "https://belmont-ma.gov/m/faq?cat=24",
+ "src_name": "Town of Belmont, Building Division FAQs",
+ "facts": [
+  "Belmont's FAQ treats minor work such as replacing a few shingles as an ordinary repair under the state code, with no permit needed.",
+  "The page does not say what a full roof replacement needs, so check with the Building Division before work starts.",
+  "Replacing windows does need a building permit in Belmont, because the state code treats it as an energy matter."
+ ],
+ "notes": [
+  {
+   "h": "Roof color counts in Belmont's historic districts",
+   "p": "Color alone can bring a roof before Belmont's Historic District Commission. Its rules list the color and material of roofing surfaces among the features that need approval. The design and material of gutters and downspouts are on the list too, and so are roof cresting, cupolas, chimney ornaments, cornices and solar panels. The rules apply in the local historic districts and to protected properties and designated landmarks. No building permit can be issued for covered work until the commission has given its certificate. There are exceptions. Parts of the house that cannot be seen from a public way are exempt. So is normal upkeep, as long as minor repairs keep the same style, color and materials. Regular meetings are generally on the second Tuesday of the month at 7 p.m. The official map is kept at the Town Clerk's office, so look up your address there first. If you are covered, settle the shingle color and the gutter material together and take both to the same meeting.",
+   "src": "https://www.belmont-ma.gov/DocumentCenter/View/2816/Rules-and-Regulations-PDF",
+   "src_name": "Town of Belmont Historic District Commission, Rules and Regulations"
+  },
+  {
+   "h": "Grove Street, Stults Road and Park Road, July 25, 2025",
+   "p": "Friday afternoon, July 25, 2025, brought a storm that broke big trees in several parts of Belmont. CBS Boston reported from three streets. Grove Street was closed off while crews cleared the debris. On Stults Road a tree landed on a parked car with no one inside. A neighbor there said another tree pulled down power lines and hit a house. On Park Road a large piece of a tree dropped onto a front porch and blocked the way in. The owner was not home. No injuries in Belmont were reported. The story has no wind speed for the town and no count of damaged houses. Porches are easy to forget after a storm like this, because people look up at the main roof first. Check where the porch roof meets the house wall. A hard blow can loosen the flashing there without breaking a single shingle, and the leak may only show at the next long rain. Use another door until someone has checked the posts.",
+   "src": "https://www.cbsnews.com/boston/news/storm-damage-belmont-fall-river-massachusetts",
+   "src_name": "CBS Boston, Strong storm brings down trees in Belmont"
+  }
+ ]
+}

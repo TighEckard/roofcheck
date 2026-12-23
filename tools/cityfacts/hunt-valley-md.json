@@ -1,0 +1,28 @@
+{
+ "key": "Hunt Valley|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Hunt Valley is unincorporated, and Baltimore County is the office that issues building permits.",
+  "Roof repair and siding are listed by the county as work that needs no permit. The page is silent on complete roof replacement.",
+  "Structural modifications and additions do require one.",
+  "For homes on the county Landmarks List or in a county historic district, exterior work needs a permit, repairs included.",
+  "A contractor altering a home must give a Maryland Home Improvement License number on the application."
+ ],
+ "faq": "Baltimore County, the permit office for Hunt Valley, says roof repair does not need a permit; its page does not address full replacement, so confirm at 410-887-3900.",
+ "notes": [
+  {
+   "h": "Snow load numbers in the county code",
+   "p": "Baltimore County wrote its own roof numbers into the building code that covers Hunt Valley. The amendments on file with the state, from Bill 40-15, took effect on July 1, 2015. They set the ground snow load at 30 pounds per square foot. The roof snow load is also 30, and the table adds that it may not be reduced because a roof is steep. The design wind speed is 115 mph. Weathering is rated severe, and ice barrier underlayment is marked as required. That barrier is a sealed layer beneath the shingles, meant to stop water that backs up behind ice. Newer codes may have replaced this version, so ask the county which edition applies on the day you sign. These figures matter most when weight is being added, for example with solar panels, slate or a second layer of shingles. In that case, ask who will confirm that the rafters or trusses can carry it. For a plain shingle job, check that the written quote names the ice barrier and says how far up from the eaves it will go.",
+   "src": "https://www.dllr.state.md.us/labor/build/doc/baltcounty-code-amendments.pdf",
+   "src_name": "Maryland Department of Labor, Baltimore County code amendments (Bill 40-15)"
+  },
+  {
+   "h": "Two neighbors, two snow depths",
+   "p": "Snow totals from the weekend of February 21 and 22, 2015 show why a regional figure says little about your own roof. Patch published unofficial National Weather Service observations that Sunday afternoon. Hunt Valley had 7.8 inches. Cockeysville, right next door, had 10. Elsewhere in Baltimore County the list ran from 5.1 inches in west Parkton to 10.5 in Owings Mills. These are depths on the ground, not weights, and the report says nothing about roof damage. Still, a gap of more than two inches between adjoining communities is a good reason to measure at home. Push a ruler into the snow at a few flat, open spots in the yard and write down the numbers with the date. Then compare them with what you can see on the roof from the ground, where wind may have piled snow in valleys or behind a chimney. If ceilings stain or doors start to stick while snow is up there, call for help. Do not climb up to clear it yourself.",
+   "src": "https://patch.com/maryland/huntvalley/hunt-valley-cockeysville-snow-totals-are",
+   "src_name": "Patch Hunt Valley-Cockeysville, snow totals (February 22, 2015)"
+  }
+ ]
+}

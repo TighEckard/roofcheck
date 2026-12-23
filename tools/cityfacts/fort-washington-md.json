@@ -1,0 +1,27 @@
+{
+ "key": "Fort Washington|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",
+ "src": "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/when-permit-required",
+ "src_name": "Prince George's County DPIE, When Is a Permit Required?",
+ "facts": [
+  "Fort Washington is unincorporated, and Prince George's County handles its building permits.",
+  "Replacing roof shingles with no structural repair needs neither a permit nor plans.",
+  "Replacing roof sheathing needs a building permit, and plans must be submitted.",
+  "The department's address is 1301 McCormick Drive, Largo, MD 20774."
+ ],
+ "faq": "Not for shingles alone without structural repair, according to Prince George's County, which covers Fort Washington; replacing the roof sheathing does need a building permit and plans.",
+ "notes": [
+  {
+   "h": "Almost every home is a detached house",
+   "p": "In Fort Washington, the roof over your head is almost certainly yours alone. Of the 8,854 housing units estimated in the 2019-2023 American Community Survey, 97.2 percent are detached houses. Attached homes account for only 1.4 percent. Owners live in 91.3 percent of the occupied homes. The 1970s were the busiest decade, with 24.4 percent of the housing, followed by the 1980s with 20 percent and the 1960s with 16.2 percent. Fewer than 2 percent of homes were built before 1950. The survey does not record roof type or roof age, so your own house has to fill that gap. Start in the attic with a flashlight. A house from the 1970s has very likely been re-roofed at least once, and old nail holes or patched boards can show where past leaks were. Look at the vents as well, since a blocked soffit traps heat and damp under the shingles. Write down what you find, with photos, and hand the same notes to each person who quotes, so that their prices cover the same work.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2019-2023/PLACE_2429525_ACS_2019-2023.PDF",
+   "src_name": "Maryland State Data Center, Fort Washington CDP, 2019-2023 American Community Survey"
+  },
+  {
+   "h": "Where a simple roof job turns into a permit job",
+   "p": "For a Fort Washington homeowner, the wood under the shingles decides how much paperwork a new roof involves. Prince George's County, which issues permits here, publishes a chart of common home projects. New shingles with no structural repair need no permit and no plans. Replacing the roof sheathing needs both. Adding a dormer or a masonry chimney also calls for a building permit with plans, while new exterior siding does not. The trouble is that rotten sheathing often stays hidden until the old shingles are off, and by then the house is open to the weather. Plan for that before the first day. Have the underside of the roof deck checked from the attic, especially around chimneys, vents and bathroom fans. Ask for a price per sheet of sheathing in the contract, and have it say who will contact the county if bad wood turns up. The chart lists sheathing replacement without giving a minimum size for it, so ask the county how it treats one or two damaged sheets.",
+   "src": "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/when-permit-required",
+   "src_name": "Prince George's County DPIE, When Is a Permit Required?"
+  }
+ ]
+}
