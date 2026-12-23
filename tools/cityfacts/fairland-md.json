@@ -1,0 +1,28 @@
+{
+ "key": "Fairland|MD",
+ "office": "Montgomery County Department of Permitting Services",
+ "src": "https://montgomerycountymd.gov/DPS/BSM2026/home-improvements.html",
+ "src_name": "Montgomery County Department of Permitting Services, Home Improvements",
+ "facts": [
+  "Fairland has no city government, and Montgomery County is the permit office.",
+  "A roof job limited to the covering appears on the county's 'No Permits Required' list, with the wording that you most likely will not need a permit.",
+  "Exempt work may not violate the building code.",
+  "Homeowners association rules are separate, and the county advises checking them.",
+  "Roof sheathing is not addressed on the page."
+ ],
+ "faq": "For the roof covering alone, Montgomery County says you most likely will not need a permit, though association rules may still apply.",
+ "notes": [
+  {
+   "h": "Townhouses outnumber detached houses",
+   "p": "In Fairland, a house that shares a wall is more common than one that stands alone. The 2019-2023 American Community Survey estimates 2,962 attached single homes, or 30.0 percent of the housing, against 2,307 detached ones, or 23.4 percent. Most of the rest is in apartment-style buildings, and 2,974 homes are in buildings with 10 to 19 units. The whole community has about 9,860 homes. These are sample estimates, not a full count. A shared wall changes a roof project. The surface often runs straight across the property line, so new shingles on your side must tie into old ones next door, and a leak may start on a neighbor's half. Find out from your deed or association papers whether you own the roof yourself or the association takes care of it. If it is yours, talk with the neighbors on both sides before you collect bids. Ask each roofer to show in writing how the joint at the shared wall will be sealed.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2019-2023/PLACE_2427250_ACS_2019-2023.PDF",
+   "src_name": "Maryland State Data Center, Fairland CDP, 2019-2023 American Community Survey"
+  },
+  {
+   "h": "One building boom, many roofs of the same age",
+   "p": "County planners studied housing in 2022 for the Fairland and Briggs Chaney Master Plan, and one decade stands out. Just under 48 percent of Fairland's housing units went up in the 1980s. In the smaller master plan area, 85 percent were built between 1970 and 1999. That area had about 6,931 units, and 70 percent of them were in multifamily buildings, compared with 42.4 percent for Fairland as a whole. The report is about housing supply and rents. It gives no figures on the condition of roofs. What it does suggest is that many streets and complexes were built at about the same time, so big repairs may come due close together. Owners in a condominium or townhouse association should ask for the latest reserve study and look for the roof line: the year of the last replacement, the expected year of the next one and the money set aside. A thin reserve can mean a special charge later, and it is better to know before you buy or budget.",
+   "src": "https://montgomeryplanningboard.org/wp-content/uploads/2022/07/FBC-Housing-Market-Assessment-Staff-Report_CL_7-22-22_FINAL.pdf",
+   "src_name": "Montgomery Planning, Fairland and Briggs Chaney Housing Market Assessment staff report (July 2022)"
+  }
+ ]
+}

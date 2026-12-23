@@ -1,0 +1,26 @@
+{
+ "key": "Reading|MA",
+ "office": "Town of Reading Building Department",
+ "src": "https://www.readingma.gov/186/Building-Department",
+ "src_name": "Town of Reading, Building Department",
+ "facts": [
+  "Reading's Building Department is at 16 Lowell Street. The phone number is 781-942-6613.",
+  "A building permit must be picked up before an inspection can be scheduled.",
+  "The department's main page does not mention roofs or list fees, so ask what a roof replacement needs before work starts.",
+  "Town Hall is closed on Fridays."
+ ],
+ "notes": [
+  {
+   "h": "Roofing is reviewed in the local historic district, gutters are not",
+   "p": "Owners in Reading's Local Historic District need to plan for one extra step. Roofing that can be seen from a public way is reviewed by the Historic District Commission. Its guidelines ask you to keep the original roof covering when you can. If it is too far gone, the new material should match the old in composition, color, size, shape and texture. A substitute may be considered in limited cases, for example when the historic material is unavailable or cannot be afforded. Several nearby items are exempt from review: gutters, downspouts, chimney caps, plumbing vents and solar panels. The building inspector cannot issue a permit for exterior work until the commission has issued its certificate. The commission has 14 days to decide whether a project needs review, and it holds a hearing within 45 days of getting an application. That can use up a good part of a season. Apply before you book a crew, and bring a sample of the shingle and a photo of the roof as it is now.",
+   "src": "https://www.readingma.gov/DocumentCenter/View/1617/Guidelines-for-Historic-District-PDF",
+   "src_name": "Town of Reading Historic District Commission, Design Guidelines"
+  },
+  {
+   "h": "Mansards near the center, bungalows from the 1920s",
+   "p": "House styles in Reading change with the street, and so do the roofs. A state historical survey from 1980 describes the pattern. Simple Stick, Mansard and Queen Anne houses, double houses and workers' cottages went up east of the center between 1870 and 1915, on Salem, John, South Main and Woburn streets. Larger Second Empire, Queen Anne, Shingle Style and Colonial Revival homes were built to the west. A few triple-deckers stood near the depot. Dutch Colonials came to Prospect Street between 1915 and 1940. Bungalows with cobbled basements date from the 1910s and 1920s, a form the survey calls fairly rare around Boston. Gambrel roofs on early houses are scarce, and Parker Tavern, a lean-to house, dates to 1694. The survey is an old one, so some buildings may have changed since. A mansard has a steep lower face and a much flatter top, and the two parts often need different materials. If you own one, ask for a quote that prices each part on its own line.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/archives/rea.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Reading (1980)"
+  }
+ ]
+}

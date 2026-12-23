@@ -1,0 +1,27 @@
+{
+ "key": "Newport|RI",
+ "office": "City of Newport Building Inspections",
+ "src": "https://www.newportri.gov/en-us/city-hall/departments/zoning-inspections/inspections/building-inspections",
+ "src_name": "City of Newport, Building Inspections",
+ "facts": [
+  "Newport lists replacing a roof covering among the jobs that need a building permit.",
+  "Building or general contractors must be registered with the state's Contractor Registration Board, and each gets a registration number on an ID card.",
+  "Owners who do the work themselves must sign a homeowner's affidavit and have it notarized.",
+  "Building Inspections is at 43 Broadway, phone (401) 845-5459."
+ ],
+ "faq": "Yes. The City of Newport lists replacing a roof covering among the work that requires a building permit.",
+ "notes": [
+  {
+   "h": "Repair comes first in the historic district",
+   "p": "Newport's Historic District Commission has a policy just for roofs, approved on September 17, 2019. It starts from the idea that a roof that helps define a building should be repaired where possible. For a contributing building, meaning one that counts toward the district's historic character, a total replacement has to be backed by a roofing expert the commission accepts. That opinion must be a signed letter on letterhead. If replacement is approved, the new roof should match the historic one in material and method, so slate goes back as slate. Imitation slate and tile are generally seen as unsuitable. Rubber or TPO membranes may be considered when they cannot be seen from the street. Owners of non-contributing buildings have more room: matching is encouraged but not demanded. Applications need product sheets, and exact samples go to the meeting. Before you ask for prices, find out from the city whether your building is listed as contributing, because that one word changes what you can put on it.",
+   "src": "https://www.newportri.gov/CityOfNewport/media/City-Hall/Boards-Commissions/Commissions/Historic%20District%20Commission/HDC-Policy-Statement-Roofing-Repair-and-Replacement-Sep-17-2019-APPROVED.pdf",
+   "src_name": "City of Newport, Historic District Commission policy statement on roofing repair and replacement"
+  },
+  {
+   "h": "A 68 mph gust in the February 2026 blizzard",
+   "p": "At 8:55 on the morning the February 2026 blizzard struck, the weather station at Newport Airport logged a gust of 68 mph. It was the highest of the three Newport County readings in a news report on the storm's strongest winds. Sakonnet Vineyards reached 59 mph and Fogland 58. Across the bay, Quonset Airport hit 74 mph, and the Block Island jetty recorded 73. The airport figure is one measurement at one spot. It does not show what blew along the harbor or on your street, and the report lists no roof damage in Newport. Wind like this can break the seal under a shingle without tearing it off, and the loosened tab may look normal from the ground. The next strong wind can then lift it. If your roof went through that morning and nobody has looked at it since, ask an inspector to test by hand whether the tabs along the edges and ridge are still stuck down.",
+   "src": "https://www.yahoo.com/news/articles/blizzard-winds-hit-hurricane-strength-191717004.html",
+   "src_name": "Yahoo News, Blizzard winds hit hurricane strength in Rhode Island"
+  }
+ ]
+}
