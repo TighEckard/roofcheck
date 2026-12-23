@@ -8,7 +8,11 @@ def _src(*links):
     return '<span class="src">Source: ' + "; ".join(links) + ".</span>"
 
 FL_CFO = _a("https://www.myfloridacfo.com/docs-sf/insurance-consumer-advocate-libraries/ica-documents/four-point-inspection-guide.pdf", "Florida Insurance Consumer Advocate, four-point inspection guide")
-FL_STAT = _a("https://flsenate.gov/Laws/Statutes/2025/627.7011", "Florida Statutes s. 627.7011")
+FL_STAT = _a("https://m.flsenate.gov/Statutes/627.7011", "Florida Statutes s. 627.7011 (2026)")
+FL_NOTICE = _a("https://m.flsenate.gov/statutes/627.4133", "Florida Statutes s. 627.4133 (2026)")
+FL_DED = _a("https://m.flsenate.gov/statutes/627.701", "Florida Statutes s. 627.701(10) (2026)")
+FL_25 = _a("https://m.flsenate.gov/statutes/553.844", "Florida Statutes s. 553.844(5) (2026)")
+FL_HELP = _a("https://www.myfloridacfo.com/Division/Consumers/contactus.htm", "Florida Department of Financial Services")
 CITIZENS = _a("https://www.citizensfla.com/inspections", "Citizens Property Insurance, inspections")
 USDA = _a("https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants", "USDA Rural Development, home repair loans and grants")
 CIT_RUL = _a("https://www.citizensfla.com/-/20260701-automatic-roof-age-retrieval-for-new-business", "Citizens, automatic roof age retrieval (July 2026)")
@@ -74,12 +78,22 @@ G9B = [
 <p>A partial repair does not restart the clock. If one slope was replaced after a storm and the rest was not, the roof's age still runs from the last time all of it was done.</p>
 <h2>What it doesn't do</h2>
 <p>Insurers can still decline or non-renew for other lawful reasons or underwriting criteria, such as damage, leaks or poor condition. {_src(FL_STAT)} Some insurers also use roof age in pricing or in how they pay roof claims. See <a href="/old-roof-insurance/">older roofs and insurance</a> and <a href="/recoverable-depreciation/">ACV vs. replacement cost</a>.</p>
+<h2 id="notice">How much warning you get: 120 days</h2>
+<p>An insurer that won't renew a Florida home policy has to tell you in writing at least <b>120 days</b> ahead and give the reason. The renewal price has to arrive at least 45 days ahead. If a declared hurricane damaged the house, the insurer generally can't drop you until <b>90 days after the repairs are done</b>, with exceptions such as not paying the premium or dragging out the repairs. {_src(FL_NOTICE)}</p>
 <h2>If your insurer says your roof is too old</h2>
 <ol><li>Check the roof's actual age (permit records help).</li>
 <li>Ask for a written reason.</li>
 <li>Get an inspection from an authorized inspector showing remaining life.</li>
 <li>If the roof truly needs replacement, get quotes and keep the permit and product approvals for your insurer. See <a href="/four-point-inspection/">four-point inspection</a>.</li>
-<li>Contact the Florida Department of Financial Services consumer helpline if you believe the law isn't being followed.</li></ol>
+<li>Call the state insurance helpline at 1-877-693-5236, weekdays 8 AM to 5 PM Eastern, if you believe the law isn't being followed. {_src(FL_HELP)}</li></ol>
+<h2 id="roof-deductible">The separate roof deductible: read this before you sign it</h2>
+<p>State law lets insurers offer a policy with its own, larger deductible for roof claims. It can be no more than <b>2% of your dwelling coverage or 50% of the cost to replace the roof, whichever is less</b>. The policy has to cost less in return, and you can turn it down by signing a form.</p>
+<table><thead><tr><th>Example home</th><th>2% of dwelling coverage</th><th>50% of a new roof</th><th>Most the roof deductible can be</th></tr></thead><tbody>
+<tr><td style="overflow-wrap:normal">$400,000 coverage, $30,000 roof</td><td style="overflow-wrap:normal">$8,000</td><td style="overflow-wrap:normal">$15,000</td><td style="overflow-wrap:normal">$8,000</td></tr>
+<tr><td style="overflow-wrap:normal">$700,000 coverage, $24,000 roof</td><td style="overflow-wrap:normal">$14,000</td><td style="overflow-wrap:normal">$12,000</td><td style="overflow-wrap:normal">$12,000</td></tr></tbody></table>
+<p>It does not apply to a hurricane loss, a total loss, a tree or other object that punches through the roof deck, or damage that needs less than half the roof repaired. When it does apply, the insurer can hold back the depreciation on the roof until you prove you paid the deductible. The home values above are examples. {_src(FL_DED, FL_STAT)}</p>
+<h2 id="25-percent">Do you have to replace the whole roof if 25% is damaged?</h2>
+<p>Not if the roof was built or replaced to the 2007 Florida Building Code or later. In that case only the part being repaired has to meet today's code, and a city or county can't override that. An older roof doesn't get this exception, which is one more reason to find your last roof permit. {_src(FL_25)}</p>
 <h2 id="solar">Putting solar on an older Florida roof</h2>
 <p>An insurance deadline can arrive long before solar panels wear out. If your shingle roof is past 15 years, settle the roof question first, because taking the array down for a forced replacement is a separate bill. See <a href="/replace-roof-before-solar/">roof before solar</a>.</p>
 <h2 id="claims">Storm damage on an older roof: one year to report it</h2>
@@ -89,6 +103,9 @@ G9B = [
  "Florida roof age law", "home5",
  [("Can Florida insurers drop me because my roof is old?", "Not solely for age if the roof is under 15 years old. For older roofs, an inspection showing 5+ years of remaining life prevents an age-only refusal."),
   ("What is the Florida 15-year roof law?", "Florida Statutes s. 627.7011 bars insurers from refusing or non-renewing homeowners policies solely because a roof is under 15 years old."),
+  ("How much notice must a Florida insurer give before non-renewing?", "At least 120 days, in writing, with the reason. After damage from a declared hurricane, the insurer generally can't drop the policy until 90 days after repairs are finished."),
+  ("Can I refuse a roof deductible in Florida?", "Yes. The insurer has to let you reject it by signing a form, both when the policy starts and if it is added at renewal. If you keep it, it can't be more than 2% of your dwelling coverage or half the cost of a new roof, whichever is less."),
+  ("What is Florida's 25% roof rule?", "If 25% or more of a roof is being repaired and the roof was built to the 2007 Florida Building Code or later, only the repaired part must meet the current code. Roofs older than that don't get the exception."),
   ("Who pays for the roof inspection?", "Under the law, the inspection for roofs 15 years or older is at the homeowner's expense."),
   ("Did Florida change the roof age law in 2026?", "No. SB 808 and HB 815 would have widened the protection, but both died in committee on March 13, 2026. The 15-year rule in s. 627.7011 still applies."),
   ("Does replacing part of my roof reset its age?", "Not by itself. The law counts from the last date 100% of the roof surface was built or replaced to code, or from the start of partial jobs that together replaced all of it."),

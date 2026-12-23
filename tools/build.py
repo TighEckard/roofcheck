@@ -278,7 +278,7 @@ home = f"""
 
 <section class="wrap narrow inform">{QCHECK}</section>
 
-<section class="cities wrap"><p class="kick">Find a roofer near you</p><h2>Popular cities</h2><p class="chips">TOPCITIES</p><p><a href="/roofers/">All states and cities &rarr;</a></p></section>
+<section class="cities wrap"><p class="kick">Find a roofer near you</p><h2>Popular cities</h2><p class="chips">TOPCITIES</p><p><a href="/roofers/">All states and cities &rarr;</a></p>RECENTCITIES</section>
 
 <section class="guides wrap"><p class="kick">Free homeowner guides</p><h2>Know before you hire</h2><div class="gcards">
 <a class="gcard" href="/roof-cost-calculator/">{pic(P['tearoff'], 'Old shingles being removed', 720, 0.6)}<h3>What will a new roof cost?</h3><p>Free calculator: a ballpark range by home size, pitch and material in 20 seconds.</p></a>
@@ -1868,7 +1868,7 @@ def state_page(st):
 def hub_page():
     rows = "".join(f'<div class="srow"><h3><a href="{state_path(st)}">{STATES[st][0]}</a></h3><p>' + " &middot; ".join(f'<a href="{city_path(x["n"], st)}">{x["n"]}</a>' for x in sorted([x for x in RECS if x["st"] == st], key=lambda x: -x["pop"])) + '</p></div>' for st in sorted(STATES, key=lambda k: STATES[k][0]))
     body = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Find a roofer</p><h1>Roofers near you, by state and city</h1><p class="sub">Homeowners anywhere in the U.S. can <a href="/get-quotes/">request a free quote</a>. Or start with your state below.</p>{zipgo()}</div></section>
-<div class="wrap narrow states">{rows}</div>{cta()}"""
+<div class="wrap narrow states">RECENTCITIES{rows}</div>{cta()}"""
     return "/roofers/", page("/roofers/", f"Find Roofers Near You by State and City | {BRAND}", "Find local roofers by state and city and get a free roof inspection and quote.", body, None, [("Find a roofer", "/roofers/")])
 
 # ------------------------------------------------------------------ storm pages (from tools/storms.json, made by tools/storms.py)
@@ -2336,6 +2336,9 @@ SOLAR_QA = [
     ("Is there a federal tax credit for home solar in 2026?", "No. The IRS says the 30% residential clean energy credit (Section 25D) is not allowed for expenditures made after December 31, 2025, and an expense counts as made when installation is completed. A roof replacement was never covered by it.", "IRS, FAQs on the 2025 changes to 25C and 25D", "/replace-roof-before-solar/"),
     ("How does solar net metering work in Pennsylvania?", "For home systems up to 50 kW, the utility credits each kWh at the full retail rate up to what you use, extra credits carry forward month to month, and any balance on the May bill is paid at the Price to Compare. Switching to a competitive supplier can end those utility credits.", "Pennsylvania PUC, Using Alternative Energy at Home (Feb 2024)", "/replace-roof-before-solar/"),
     ("What does New Jersey pay for home solar?", "Under the Administratively Determined Incentive (ADI) program, a residential net-metered system registered on or after July 27, 2026 earns $77 per SREC-II (one certificate per megawatt-hour produced), on top of net metering; registrations from March 13, 2023 until then get $85. Every month the panels are off the roof for a reroof is a month with no SREC-IIs.", "New Jersey BPU, Solar Successor Program fact sheet and ADI order of May 21, 2026", "/replace-roof-before-solar/"),
+    ("Does Florida have net metering for home solar?", "Yes, with investor-owned utilities. Extra power is credited against the next month's use for up to 12 months, and leftovers are paid at year end at a lower rate. Home solar adds nothing to the property tax assessment.", "Fla. Admin. Code 25-6.065; Fla. Stat. 193.624", "/replace-roof-before-solar/#pa-nj-de"),
+    ("Is there a New York solar tax credit?", "Yes: 25% of qualified solar equipment costs, up to $5,000, against state income tax for a system at your main home. Unused credit carries over for up to five years.", "New York Tax Department", "/replace-roof-before-solar/#pa-nj-de"),
+    ("What does Massachusetts pay for home solar?", "The SMART program pays $0.03 per kWh for systems of 25 kW or less ($0.06 for low income households) for 20 years. Applications for the 2027 program year open January 4, 2027.", "Massachusetts SMART 2027 program year report", "/replace-roof-before-solar/#pa-nj-de"),
     ("Are there solar grants in Delaware?", "The state Green Energy Program grants are open only to Delmarva Power customers. Nonresidential rebates launched August 10, 2026 include up to $100,000 for solar canopies or solar on brownfields. Delaware Electric Cooperative and municipal-utility customers should check their own utility's program.", "Delaware DNREC, Green Energy Program", "/replace-roof-before-solar/"),
     ("Should a business fix its flat roof before adding solar?", "Usually yes. Ballasted or attached arrays sit on the membrane for the life of the system, and pulling them off for a reroof means a crane, a solar crew and lost production. Get a core cut or infrared moisture survey before signing a solar lease or power purchase agreement, and ask who pays for removal if the roof fails.", "Bedrock Roof guide", "/replace-roof-before-solar/"),
     ("Can a church, school or city get the federal solar tax credit?", "Yes, as a cash elective payment from the IRS: 30% of the solar cost for systems under 1 megawatt (AC). Solar that begins construction after July 4, 2026 must be in service by December 31, 2027. Systems of 1 megawatt or more that begin construction in 2026 or later get no elective payment unless they meet U.S.-content rules or an exception.", "26 U.S.C. 48E and 45Y(g)(12); IRS Notice 2025-42; IRS elective pay FAQ", "/church-roofing/#solar"),
@@ -2611,6 +2614,28 @@ def top_cities():
     out = [f'<a class="chip" href="{city_path(c, st)}">{c}, {st}</a>' for c, st in TOP if (slug(c), st) in PAGE_KEYS]
     return "".join(out)
 
+# "Recently updated city guides" on the home page and /roofers/ (2026-12-23): a crawl path to researched city pages, because
+# Google crawls only ~25 pages a day here and mostly hasn't re-read the rewrites. Changes with the build date.
+RECENT_N, RECENT_DAYS, RECENT_START = 30, 45, _dt0.date(2026, 12, 23)
+
+def recent_cities(page_i, noindex):
+    """Links to researched city pages updated in the last RECENT_DAYS days: South Florida first, then Philadelphia through
+    New England, then everywhere else (biggest cities first). Each page (0 = home, 1 = /roofers/) shows its own RECENT_N,
+    and both move on every day, so 60 different cities are linked daily. Filled in after page_dates(), so the daily
+    change never touches a lastmod."""
+    from indexing_plan import NORTHEAST, SOUTH_FL_COUNTIES
+    today = _dt0.date.fromisoformat(TODAY)
+    since = (today - _dt0.timedelta(days=RECENT_DAYS)).isoformat()
+    def area(r): return 0 if r["st"] == "FL" and r.get("county") in SOUTH_FL_COUNTIES else 1 if r["st"] in NORTHEAST else 2
+    pool = sorted((area(r), -r["pop"], city_path(r["n"], r["st"]), f'{r["n"]}, {r["st"]}') for r in RECS
+                  if len((CITYFACTS.get(f'{r["n"]}|{r["st"]}') or {}).get("notes", [])) >= 2)
+    pool = [x for x in pool if x[2] not in noindex and DATES.get(x[2], {}).get("mod", "") >= since]
+    if not pool: return ""
+    start = ((today - RECENT_START).days * 2 + page_i) * RECENT_N
+    pick = [pool[(start + i) % len(pool)] for i in range(min(RECENT_N, len(pool)))]
+    return ('<div class="recent"><h2>Recently updated city guides</h2><p class="chips">'
+            + "".join(f'<a class="chip" href="{u}">{t}</a>' for _, _, u, t in pick) + "</p></div>")
+
 GUIDE_FLAGS = {}
 for _f, _us in FLAG_GUIDES.items():
     for _u in _us: GUIDE_FLAGS.setdefault(_u, set()).add(_f)
@@ -2751,6 +2776,7 @@ def main():
     if PREVIEW: google_noindex = set()
     gb = '<meta name="robots" content="index,follow,max-image-preview:large">'
     for path, doc in filled:
+        if "RECENTCITIES" in doc: doc = doc.replace("RECENTCITIES", recent_cities(0 if path == "/" else 1, google_noindex))
         doc = stamp(es.alt_links(path, doc), DATES[path])
         if path in google_noindex:  # Google recovery plan (tools/indexing_plan.py): hidden from Google only
             doc = doc.replace(gb, gb + '\n<meta name="googlebot" content="noindex,follow">', 1)
