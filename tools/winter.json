@@ -5,7 +5,7 @@
   "office": "Twin Cities/Chanhassen, MN",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T12:00:00-06:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 3 AM WEDNESDAY TO 9 AM CST THURSDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 6 AM WEDNESDAY TO 6 AM CST THURSDAY",
   "counties": [
    "Chisago",
    "Hennepin",
@@ -131,7 +131,7 @@
   "office": "Des Moines, IA",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T06:00:00-06:00",
-  "headline": "Winter Storm Warning issued December 22 at 3:55AM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM CST THURSDAY",
   "counties": [
    "Worth",
    "Cerro Gordo",
@@ -154,7 +154,10 @@
    "Ringgold",
    "Marion",
    "Lucas",
-   "Decatur"
+   "Decatur",
+   "Black Hawk",
+   "Tama",
+   "Bremer"
   ],
   "cities": [
    [
@@ -166,11 +169,19 @@
     "IA"
    ],
    [
+    "Cedar Falls",
+    "IA"
+   ],
+   [
     "Des Moines",
     "IA"
    ],
    [
     "Urbandale",
+    "IA"
+   ],
+   [
+    "Waterloo",
     "IA"
    ],
    [
@@ -180,7 +191,10 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b39b25530b72cf2e220f8d7e3b6188abcfa2e35a.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6871cb44fb97e4a580e887bb40b4137c974bc7dd.003.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6871cb44fb97e4a580e887bb40b4137c974bc7dd.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.004.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1"
   ]
  },
  {

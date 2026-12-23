@@ -1340,8 +1340,8 @@
 "pub": "2026-12-14"
 },
 "/roof-replacement-permit/": {
-"h": "eaec34d1ef0b8386",
-"mod": "2026-12-22",
+"h": "713625cf2e16862b",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
@@ -3055,8 +3055,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/cedar-falls-ia/": {
-"h": "85483dafbcded36a",
-"mod": "2026-12-22",
+"h": "2a176360dd5ea818",
+"mod": "2026-12-23",
 "pub": "2026-12-02"
 },
 "/roofers/cedar-hill-tx/": {
@@ -12440,8 +12440,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/waterloo-ia/": {
-"h": "313b315ace009953",
-"mod": "2026-12-22",
+"h": "973ce303aa15bc53",
+"mod": "2026-12-23",
 "pub": "2026-11-26"
 },
 "/roofers/watertown-ma/": {
@@ -13315,8 +13315,8 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "4b077547ef0f75b7",
-"mod": "2026-12-22",
+"h": "51e98def4611d78e",
+"mod": "2026-12-23",
 "pub": "2026-12-02"
 },
 "/storms/2026-12-01-aliso-viejo-ca/": {
@@ -13445,13 +13445,13 @@
 "pub": "2026-12-22"
 },
 "/storms/2026-12-23-winter-storm-warning-des-moines-ia/": {
-"h": "9fb823fca11fe3b2",
-"mod": "2026-12-22",
+"h": "f856b1ff9cf5f0b5",
+"mod": "2026-12-23",
 "pub": "2026-12-22"
 },
 "/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/": {
-"h": "f1aa4b0fbfe173b3",
-"mod": "2026-12-22",
+"h": "3bae5294adef6226",
+"mod": "2026-12-23",
 "pub": "2026-12-22"
 },
 "/synthetic-roofing/": {
