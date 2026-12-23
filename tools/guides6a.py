@@ -432,6 +432,15 @@ G6A = [
 <tr><td>2,500 sq ft</td><td>$10,000&ndash;$35,000</td></tr>
 <tr><td>3,000 sq ft</td><td>$12,000&ndash;$42,000</td></tr></tbody></table>
 <p>{_src(HA_FLAT)} Many residential flat roofs are much smaller, like a porch, garage or rear addition. Small jobs cost more per square foot because setup, flashing and minimum charges don't shrink with the roof.</p>
+<h3 id="small">Garage, porch and addition roofs</h3>
+<p>This table multiplies the HomeAdvisor per-square-foot ranges above by a small roof's area. Treat the low end as optimistic, since many roofers have a minimum charge.</p>
+<table><thead><tr><th>Roof area</th><th>Modified bitumen</th><th>EPDM rubber</th><th>TPO</th></tr></thead><tbody>
+<tr><td>200 sq ft (porch)</td><td>$800&ndash;$1,600</td><td>$800&ndash;$2,600</td><td>$800&ndash;$2,800</td></tr>
+<tr><td>400 sq ft (addition)</td><td>$1,600&ndash;$3,200</td><td>$1,600&ndash;$5,200</td><td>$1,600&ndash;$5,600</td></tr>
+<tr><td>600 sq ft (larger garage)</td><td>$2,400&ndash;$4,800</td><td>$2,400&ndash;$7,800</td><td>$2,400&ndash;$8,400</td></tr></tbody></table>
+<p>HomeGuide prices flat garage roofs by the number of cars: about $850 to $3,100 for one, $1,200 to $4,400 for two and $2,500 to $9,200 for three. <span class="src">Source: <a href="https://homeguide.com/costs/flat-roof-replacement-cost" rel="nofollow noopener">HomeGuide, flat roof replacement cost (2026)</a>.</span></p>
+<h3 id="per-square">Cost per square</h3>
+<p>Roofers often quote by the &ldquo;square,&rdquo; which is 100 square feet. At $4 to $15 per square foot, a flat roof runs about $400 to $1,500 per square. {_src(HA_FLAT)}</p>
 <h2 id="state">Flat roof replacement cost by state</h2>
 <p>{_RPP_NOTE}</p>
 """ + _state_cost_table("Flat roof replacement cost", 7400, 3300, 11500) + f"""
@@ -448,6 +457,16 @@ G6A = [
 <ul><li><b>Insulation above the deck:</b> a "warm roof" with rigid insulation over the deck costs about $6 to $11 per square foot, versus $4 to $9 for a "cold roof" insulated below. {_src(HA_FLAT)} Your local energy code may require a minimum level of insulation when the roof is replaced.</li>
 <li><b>Tapered insulation:</b> sloped boards that move water to drains or scuppers cost about $7 to $10 per square foot as a roof type. {_src(HA_FLAT)} If water sits on your roof for days after rain, ask about it.</li>
 <li><b>Drainage work:</b> adding or rerouting drains typically costs $600 to $1,000. {_src(HA_FLAT)}</li></ul>
+<h2 id="code">Code points that change the price</h2>
+<ul><li><b>Shingles are out below 2:12.</b> The residential code doesn't allow asphalt shingles on a slope under 2 inches per foot, so a low porch or addition needs a membrane even if the main roof is shingled. <span class="src">Source: <a href="https://eastpointga.gov/wp-content/uploads/2024/03/2018-IRC-Building-Guide_Residential-Re-Roof_EPv01.pdf" rel="nofollow noopener">East Point, GA, guide to the 2018 residential code</a>; <a href="https://grandrapidsmi.gov/files/sharedassets/public/gr-digital/digital-services/paper-forms/development-center/roof-assembly-requirements.pdf" rel="nofollow noopener">Grand Rapids, MI, residential roof code sheet (R905, R908)</a>.</span></li>
+<li><b>Two layers at most.</b> A roof that already has two coverings, or one that is water-soaked, has to be torn off. <span class="src">Source: <a href="https://eastpointga.gov/wp-content/uploads/2024/03/2018-IRC-Building-Guide_Residential-Re-Roof_EPv01.pdf" rel="nofollow noopener">East Point, GA, guide to the 2018 residential code</a>.</span></li>
+<li><b>Slope and drainage.</b> New low-slope roofs are designed to drain at a quarter inch per foot. A replacement can be let off that slope if the roof already drains properly, so ask the roofer to show where the water goes. <span class="src">Source: <a href="https://grandrapidsmi.gov/files/sharedassets/public/gr-digital/digital-services/paper-forms/development-center/roof-assembly-requirements.pdf" rel="nofollow noopener">Grand Rapids, MI, residential roof code sheet (R905, R908)</a>.</span></li>
+<li><b>Florida's 25% rule.</b> On a roof built to the 2007 code or later, repairing 25% or more doesn't force you to redo the rest. <span class="src">Source: <a href="https://m.flsenate.gov/statutes/553.844" rel="nofollow noopener">Florida Statutes s. 553.844(5) (2026)</a>.</span></li></ul>
+<p>Local codes differ; your building department has the final answer.</p>
+<h2 id="pitched">Should you convert a flat roof to a pitched roof?</h2>
+<p>Framing a new pitched roof over a flat one costs about $9,000 to $37,500, and it can mean new siding, longer vents and a taller chimney. <span class="src">Source: <a href="https://homeguide.com/costs/flat-roof-replacement-cost" rel="nofollow noopener">HomeGuide, flat roof replacement cost (2026)</a>.</span> That is more than most flat roof replacements, so it rarely pays just to stop leaks. Tapered insulation usually fixes ponding for less.</p>
+<h2 id="solar">Putting solar on a flat roof at home</h2>
+<p>Flat roofs suit solar because the racks can be angled toward the sun, but most membranes won't outlast 25-year panels. If yours is past about 10 years, have it checked first, and ask whether the racks will be weighted down or bolted through the membrane. See <a href="/replace-roof-before-solar/">roof before solar</a>.</p>
 <h2>When a coating is an option instead</h2>
 <p>A roof coating (silicone, acrylic or similar) can extend the life of a flat roof that's still dry and structurally sound, at a fraction of replacement cost. It won't fix wet insulation, rotted decking or a roof at the end of its life. Coatings need renewing; one guide recommends recoating a flat roof about every five years. {_src(TOH_FLAT)} Learn more in <a href="/commercial-roof-coatings/">roof coatings</a>; the same basics apply to homes.</p>
 <h2>How long a new flat roof lasts</h2>
@@ -463,6 +482,9 @@ G6A = [
 <p>Ask each roofer to quote the same material and insulation so you can compare fairly. Bedrock Roof can connect you with independent local roofers for a <a href="#quote">free inspection and quote</a>.</p>""",
  "Flat roof replacement cost", "roofsky",
  [("How much does it cost to replace a flat roof?", "HomeAdvisor's 2025 data puts the average at about $7,400, with most residential jobs between about $3,300 and $11,500, or roughly $4 to $15 per square foot depending on material."),
+  ("How much does it cost to replace a flat garage roof?", "About $850 to $3,100 for a one-car garage and $1,200 to $4,400 for a two-car garage, according to HomeGuide. Rotted decking, extra layers and hard access push it higher."),
+  ("Can you convert a flat roof to a pitched roof?", "Yes, but framing one costs about $9,000 to $37,500 (HomeGuide), usually more than a new flat roof. Tapered insulation is often a cheaper cure for standing water."),
+  ("Can you put shingles on a flat roof?", "Not on a slope below 2:12. The residential code requires a different covering there, such as modified bitumen, EPDM or TPO."),
   ("What is the cheapest flat roof material?", "Modified bitumen and fiberglass are often at the low end, at about $4 to $8 and $4 to $6 per square foot. EPDM rubber can also be economical."),
   ("Is TPO or EPDM better for a house?", "Both work on homes. TPO is white and reflective with heat-welded seams, which suits hot climates; EPDM is a rubber membrane with a long track record that suits colder areas and smaller budgets."),
   ("How long does a flat roof last?", "Typically about 15 to 25 years depending on material, drainage and maintenance. Modified bitumen is often rated around 30 years."),
