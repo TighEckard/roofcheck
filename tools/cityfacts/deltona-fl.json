@@ -1,0 +1,27 @@
+{
+ "key": "Deltona|FL",
+ "office": "City of Deltona Building Services",
+ "src": "https://www.deltonafl.gov/DocumentCenter/View/2879/Resolution-No-2026-53--2026-83-Master-Fee-Schedule",
+ "src_name": "City of Deltona, Master Fee Schedule (Resolution 2026-53)",
+ "facts": [
+  "The permit fee for a new roof or a re-roof is $72 or $2.80 per roofing square, whichever is greater.",
+  "If a permit is issued after work has started, the applicant pays an extra 100% of the permit fee on top of the regular fees.",
+  "A first reinspection costs $60, a second costs $100, and a third or later one for the same violation costs $200.",
+  "Two state surcharges are added to permit fees, one of 1.5% and one of 1%, each with a $2 minimum."
+ ],
+ "faq": "Plan on one: Deltona's fee schedule sets a re-roof permit fee of $72 or $2.80 per square, whichever is greater, and doubles the permit fee if the work starts first. The city's main line is 386-878-8100.",
+ "notes": [
+  {
+   "h": "Working out the permit line on a Deltona quote",
+   "p": "Deltona prices roof permits by size, not by what the job costs, so you can check that line of a bid yourself. The city charges $2.80 for each roofing square, with a floor of $72. A square is 100 square feet of roof. At 25 squares the math gives $70, so the $72 minimum applies. At 30 squares it is $84, and at 40 squares it is $112. Two state surcharges come on top, and on a permit this small each one lands at its $2 minimum. The schedule also lists plan review charges, so ask Building Services if any apply to your job. A bid that shows several hundred dollars for the permit deserves a question about what else is in that figure. Failed visits cost more than the permit in some cases: $60 for the first reinspection, then $100, then $200 for a third trip on the same violation. Settle in the contract who pays those. The city's FAQ adds that permits generally expire 180 days after they are issued, and that each passed inspection restarts the clock.",
+   "src": "https://www.deltonafl.gov/DocumentCenter/View/2879/Resolution-No-2026-53--2026-83-Master-Fee-Schedule",
+   "src_name": "City of Deltona, Master Fee Schedule, Resolution 2026-53 (permit expiry from the city's permit FAQ page)"
+  },
+  {
+   "h": "When Charley's eyewall reached Deltona",
+   "p": "Radar images kept by the National Weather Service office in Melbourne put the eyewall of Hurricane Charley at Deltona around 10:17 p.m. on August 13, 2004. It had been at Sanford about 20 minutes earlier and was near Lake Ashby 12 minutes later. The report gives no wind reading for Deltona itself. The closest thing it offers is the county picture. Across Volusia, 31 houses, 7 mobile homes, 12 businesses and an eight-unit apartment building were destroyed. About 300,000 people lost power, and the first damage estimate was $51.9 million. Those totals cover the whole county, including the coast, so they do not tell you what happened on your street. They do show that a storm from the Gulf side can still be a hurricane problem this far inland. If your house was standing in 2004, ask the seller or look in the city's permit records for a roof permit from the months after Charley. A roof put on then would now be more than 20 years old, which is worth knowing before you spend money on patching it.",
+   "src": "https://www.weather.gov/media/mlb/surveys/charley.pdf",
+   "src_name": "National Weather Service Melbourne, Hurricane Charley report"
+  }
+ ]
+}

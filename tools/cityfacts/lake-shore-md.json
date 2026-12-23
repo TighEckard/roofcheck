@@ -1,0 +1,27 @@
+{
+ "key": "Lake Shore|MD",
+ "office": "Anne Arundel County Inspections and Permits",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I Need a Permit?",
+ "facts": [
+  "Lake Shore has no town government of its own, so roof permits come from Anne Arundel County.",
+  "The county says replacing shingles only does not require a permit.",
+  "Replacing sheathing along with the shingles, or replacing trusses, requires a building permit.",
+  "Questions go to the county Permit Center at (410) 222-7730."
+ ],
+ "faq": "Not for a shingles-only job, according to Anne Arundel County, which handles permits in Lake Shore; new sheathing with the shingles, or new trusses, does require a building permit.",
+ "notes": [
+  {
+   "h": "A mix of 1980s houses and much older ones",
+   "p": "No single building boom explains Lake Shore. The 2020-2024 American Community Survey estimates 7,409 housing units here, and the 1980s are the largest group at 20.8 percent. Yet about 27 percent date from before 1960, including 482 homes from 1939 or earlier. Four in five are detached houses. Owners live in 90.9 percent of the occupied homes, and 1,261 households have been in the same place since 1989 or before. For an older house here, the useful question is what lies under the shingles. Ask the roofer to look at the deck from the attic before pricing, and to say whether it is plywood or individual boards. That answer matters more than usual, because the county wants a building permit once sheathing is replaced along with the shingles. Get a price per sheet for bad decking written into the contract, and agree who files for the permit if the tear-off turns up rot. These are survey estimates for the census area, so the edges may differ from what neighbors call Lake Shore.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2444975_ACS_2020-2024.PDF",
+   "src_name": "Maryland Department of Planning, 2020-2024 American Community Survey profile for Lake Shore CDP (permit rule from the Anne Arundel County permit page)"
+  },
+  {
+   "h": "Check the shoreline rules before cutting a tree over the roof",
+   "p": "Cutting back a tree that threatens the roof can need county approval first. Anne Arundel County's hazard tree fact sheet covers trees inside the 100-foot Critical Area buffer, the expanded buffer or a conservation easement. For those, it tells owners to send in a Vegetation Management Plan application before dealing with the tree. The sheet also says to have an arborist or tree expert examine it, and to consult several if you can. Commercial arborists must be licensed in Maryland. If your Lake Shore lot is close to the water, find out whether the buffer crosses it before you schedule the crew. Do this well ahead of the roof work, since a tree job done after new shingles are on puts them at risk from dropped limbs and ladders. Keep the arborist's written opinion with your application. The fact sheet does not explain what to do in an emergency or how long approval takes, so put both questions to the county's Forestry Section in Inspections and Permits.",
+   "src": "https://www.aacounty.org/sites/default/files/2023-05/hazard-tree-fact-sheet.pdf",
+   "src_name": "Anne Arundel County, Hazard Tree Fact Sheet"
+  }
+ ]
+}

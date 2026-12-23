@@ -1,0 +1,28 @@
+{
+ "key": "Rosedale|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration and Modification Permits",
+ "facts": [
+  "Rosedale is unincorporated, so Baltimore County handles its building permits.",
+  "The county page says permits are not required for siding or roof repair. It does not spell out full roof replacement.",
+  "Structural changes to an existing home need a permit. So does any exterior work on a house in a county historic district or on the Landmarks List.",
+  "An application for residential alterations by a private contractor must include the contractor's Maryland Home Improvement License number.",
+  "Call 410-887-3900, Monday to Friday, 8:30 a.m. to 4:30 p.m."
+ ],
+ "faq": "Baltimore County says roof repair needs no permit but does not spell out full replacement, so Rosedale owners should call 410-887-3900 to confirm, especially if the job changes the structure or the house is a county landmark.",
+ "notes": [
+  {
+   "h": "More than half of Rosedale went up in twenty years",
+   "p": "Rosedale is largely a place of the 1950s and 1960s. Of an estimated 7,838 housing units, 2,116 date from the 1950s and 2,255 from the 1960s. Together that is about 56 percent. Very little has been added lately, with only about 8 percent built since 1990. These figures come from the 2020-2024 American Community Survey. A house that age has probably been re-covered more than once, so its present roof may say little about the year it was built. Before you compare quotes, find out how many layers are up there. A roofer can check at the edge of the roof, and more layers mean more weight, more hauling and a higher tear-off cost. Attic airflow is the other thing to raise. Ask what intake and exhaust vents the house has now, and whether insulation added over the years has blocked the eaves. Have the answer put in the quote, with any new vents priced, instead of leaving it to be decided on the day.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2468400_ACS_2020-2024.PDF",
+   "src_name": "Maryland Department of Planning, 2020-2024 American Community Survey profile for Rosedale CDP"
+  },
+  {
+   "h": "When your roof touches the one next door",
+   "p": "Nearly one in five Rosedale homes shares a wall with another. The 2020-2024 American Community Survey counts 1,433 attached single-family units, or 18.3 percent of the total, next to 5,089 detached houses. If yours is attached, the line where two roofs meet deserves its own talk with the roofer. New shingles on one side have to tie into old ones on the other, and a leak at that seam can show up in either house. Ask for a drawing or photo of how the joint will be sealed, and who comes back if it fails. Then speak to your neighbor. Two owners who replace at the same time can avoid that patched seam and may get a better price. Many people here have known their neighbors for a while, since about 32 percent of households moved in before 2000. If you rent, as 26.5 percent of Rosedale households do, send the landlord dated photos of any ceiling stain, because the leak may start on the other side of the wall.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2468400_ACS_2020-2024.PDF",
+   "src_name": "Maryland Department of Planning, 2020-2024 American Community Survey profile for Rosedale CDP"
+  }
+ ]
+}
