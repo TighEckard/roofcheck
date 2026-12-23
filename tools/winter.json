@@ -1,11 +1,295 @@
 [
  {
+  "slug": "2026-12-24-high-wind-warning-boston-norton-ma",
+  "event": "High Wind Warning",
+  "office": "Boston/Norton, MA",
+  "start": "2026-12-24T07:00:00-05:00",
+  "end": "2026-12-25T01:00:00-05:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 7 AM THURSDAY TO 1 AM EST FRIDAY",
+  "counties": [
+   "Western Norfolk",
+   "Eastern Norfolk",
+   "Northern Bristol",
+   "Western Plymouth",
+   "Eastern Plymouth",
+   "Southern Bristol",
+   "Southern Plymouth",
+   "Barnstable",
+   "Dukes",
+   "Nantucket",
+   "Northwest Providence",
+   "Southeast Providence",
+   "Western Kent",
+   "Eastern Kent",
+   "Bristol",
+   "Washington",
+   "Newport",
+   "Block Island"
+  ],
+  "cities": [
+   [
+    "Attleboro",
+    "MA"
+   ],
+   [
+    "Barnstable",
+    "MA"
+   ],
+   [
+    "Brockton",
+    "MA"
+   ],
+   [
+    "Brookline",
+    "MA"
+   ],
+   [
+    "Fall River",
+    "MA"
+   ],
+   [
+    "New Bedford",
+    "MA"
+   ],
+   [
+    "Quincy",
+    "MA"
+   ],
+   [
+    "Taunton",
+    "MA"
+   ],
+   [
+    "Weymouth",
+    "MA"
+   ],
+   [
+    "Cranston",
+    "RI"
+   ],
+   [
+    "East Providence",
+    "RI"
+   ],
+   [
+    "Pawtucket",
+    "RI"
+   ],
+   [
+    "Providence",
+    "RI"
+   ],
+   [
+    "Warwick",
+    "RI"
+   ],
+   [
+    "Woonsocket",
+    "RI"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2eee3296a2de9f72ffd2eaaac9e9dcdd54c2cd28.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-23-winter-storm-warning-spokane-wa",
+  "event": "Winter Storm Warning",
+  "office": "Spokane, WA",
+  "start": "2026-12-23T22:00:00-08:00",
+  "end": "2026-12-25T04:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 PM WEDNESDAY TO 4 AM PST FRIDAY",
+  "counties": [
+   "Northern Panhandle",
+   "Northeast Mountains"
+  ],
+  "cities": [
+   [
+    "Coeur d'Alene",
+    "ID"
+   ],
+   [
+    "Spokane",
+    "WA"
+   ],
+   [
+    "Spokane Valley",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.002.2"
+  ]
+ },
+ {
+  "slug": "2026-12-23-winter-storm-warning-seattle-wa",
+  "event": "Winter Storm Warning",
+  "office": "Seattle, WA",
+  "start": "2026-12-23T16:00:00-08:00",
+  "end": "2026-12-25T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 PM WEDNESDAY TO 4 PM PST FRIDAY",
+  "counties": [
+   "Cascades of Whatcom and Skagit Counties",
+   "Cascades of Snohomish and Northern King Counties",
+   "Cascades of Southern King County",
+   "Cascades of Pierce and Lewis Counties"
+  ],
+  "cities": [
+   [
+    "Auburn",
+    "WA"
+   ],
+   [
+    "Bellevue",
+    "WA"
+   ],
+   [
+    "Bellingham",
+    "WA"
+   ],
+   [
+    "Bothell",
+    "WA"
+   ],
+   [
+    "Burien",
+    "WA"
+   ],
+   [
+    "Edmonds",
+    "WA"
+   ],
+   [
+    "Everett",
+    "WA"
+   ],
+   [
+    "Federal Way",
+    "WA"
+   ],
+   [
+    "Kent",
+    "WA"
+   ],
+   [
+    "Kirkland",
+    "WA"
+   ],
+   [
+    "Lakewood",
+    "WA"
+   ],
+   [
+    "Marysville",
+    "WA"
+   ],
+   [
+    "Redmond",
+    "WA"
+   ],
+   [
+    "Renton",
+    "WA"
+   ],
+   [
+    "Sammamish",
+    "WA"
+   ],
+   [
+    "Seattle",
+    "WA"
+   ],
+   [
+    "Shoreline",
+    "WA"
+   ],
+   [
+    "South Hill",
+    "WA"
+   ],
+   [
+    "Tacoma",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e825c3498feebe45fc9a810409d570cc0409004.002.2"
+  ]
+ },
+ {
+  "slug": "2026-12-23-blizzard-warning-des-moines-ia",
+  "event": "Blizzard Warning",
+  "office": "Des Moines, IA",
+  "start": "2026-12-23T04:32:00-06:00",
+  "end": "2026-12-24T06:00:00-06:00",
+  "headline": "BLIZZARD WARNING REMAINS IN EFFECT UNTIL 6 AM CST THURSDAY",
+  "counties": [
+   "Emmet",
+   "Kossuth",
+   "Winnebago",
+   "Worth",
+   "Palo Alto",
+   "Hancock",
+   "Cerro Gordo",
+   "Pocahontas",
+   "Humboldt",
+   "Wright",
+   "Franklin",
+   "Sac",
+   "Calhoun",
+   "Webster",
+   "Hamilton",
+   "Hardin",
+   "Crawford",
+   "Carroll",
+   "Greene",
+   "Boone",
+   "Story",
+   "Audubon",
+   "Guthrie",
+   "Dallas",
+   "Polk",
+   "Cass",
+   "Adair",
+   "Madison",
+   "Adams",
+   "Union",
+   "Taylor",
+   "Ringgold"
+  ],
+  "cities": [
+   [
+    "Ames",
+    "IA"
+   ],
+   [
+    "Ankeny",
+    "IA"
+   ],
+   [
+    "Des Moines",
+    "IA"
+   ],
+   [
+    "Urbandale",
+    "IA"
+   ],
+   [
+    "West Des Moines",
+    "IA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d63f99325d6746904753d9997d1bc4758ac156f4.001.1"
+  ]
+ },
+ {
   "slug": "2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn",
   "event": "Winter Storm Warning",
   "office": "Twin Cities/Chanhassen, MN",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T12:00:00-06:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 6 AM WEDNESDAY TO 6 AM CST THURSDAY",
+  "headline": "BLIZZARD WARNING IN EFFECT FROM 8 AM THIS MORNING TO 6 AM CST THURSDAY",
   "counties": [
    "Chisago",
    "Hennepin",
@@ -122,7 +406,10 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a906de35993cb369d96c826a1250566433acf07a.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425fe48fab915dfbec6c11598e65f58cc59b5727.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6f2fa831888c88dd0b96629354784e550dc00d3.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6f2fa831888c88dd0b96629354784e550dc00d3.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6f2fa831888c88dd0b96629354784e550dc00d3.004.1"
   ]
  },
  {
@@ -131,7 +418,7 @@
   "office": "Des Moines, IA",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T06:00:00-06:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM CST THURSDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 6 AM CST THURSDAY",
   "counties": [
    "Worth",
    "Cerro Gordo",
@@ -194,7 +481,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6871cb44fb97e4a580e887bb40b4137c974bc7dd.003.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.004.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.005.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d63f99325d6746904753d9997d1bc4758ac156f4.003.1"
   ]
  },
  {
