@@ -1,0 +1,28 @@
+{
+ "key": "Aventura|FL",
+ "office": "City of Aventura Building Division",
+ "src": "https://cityofaventura.com/m/faq?cat=16",
+ "src_name": "City of Aventura, Building Permitting FAQs",
+ "facts": [
+  "The city says a licensed contractor must pull a permit for repairs that modify an existing structure and cost more than $500 in labor and materials.",
+  "Condo residents should include a letter from the association approving the work.",
+  "A complete application has notarized signatures from both the owner and the contractor's qualifier, plus two sets of scaled plans.",
+  "Two sets of product approvals go in with the plans, and roofs are among the products they can cover.",
+  "Some plans also need sign-off from another agency, such as Miami-Dade Fire Rescue, before the city issues a permit."
+ ],
+ "faq": "Plan on it: Aventura requires a permit, pulled by a licensed contractor, for repairs over $500 that modify an existing structure, and condo work also needs an approval letter from the association.",
+ "notes": [
+  {
+   "h": "Every December, associations certify the roof structure",
+   "p": "Aventura asks condo associations for a yearly maintenance certification, separate from the 40-year and 50-year building certifications governed by Miami-Dade County. It comes from city Ordinance 2023-06. The form is a checklist of building elements that have been maintained, and roof structure has its own line. So do drainage systems, and painting and waterproofing. If something needs more than routine upkeep, the association writes it in a separate section and attaches an engineering report. The deadline printed on the form is December 15. It can be emailed to the city or delivered by hand to the Government Center on West Country Club Drive, in which case both a paper copy and a digital copy are needed. For a tower with a large flat roof, that date is a useful anchor. Book the roof and drain inspection well before it, while there is still time to fix what turns up. Unit owners can ask the board for the latest signed checklist and any report attached to it. Buyers can make the same request before closing.",
+   "src": "https://cityofaventura.com/DocumentCenter/View/4257/Annual-Structural-Maintenance-Checklist",
+   "src_name": "City of Aventura, Annual Structural Maintenance Checklist"
+  },
+  {
+   "h": "Irma on the northeast coast: 65 to 70 mph sustained",
+   "p": "Aventura is one of the places the National Weather Service names in its wind analysis of Hurricane Irma, which struck in September 2017. Forecasters concluded that sustained winds probably peaked at 65 to 70 mph along the coast from Downtown Miami north, Aventura included. That is an estimate for a stretch of coastline, not a reading from an instrument in the city, and no Aventura station appears in the agency's table. One coastal station that does appear is Bal Harbour, where a gust of 79 mph came through at 6:26 in the morning. Storm surge along the bay north of Downtown was generally 2 to 3 feet. For a condo board, the practical step is to look back. Pull the roof file for the months after Irma and see what was inspected, what was patched and what was only photographed. Check that rooftop equipment, edge metal and drains are covered as well as the membrane itself. If there is no file for that period, tell the next roof inspector so they know they are starting without a history.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  }
+ ]
+}

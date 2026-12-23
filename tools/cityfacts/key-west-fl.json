@@ -1,0 +1,34 @@
+{
+ "key": "Key West|FL",
+ "office": "City of Key West Building Department",
+ "src": "https://cityofkeywest-fl.gov/DocumentCenter/View/13200",
+ "src_name": "City of Key West, Checklist for Roofing/Reroofing Permit Application",
+ "facts": [
+  "Key West has its own checklist for roofing and reroofing permit applications.",
+  "The application needs a detailed scope of work with square footage and materials, plus a site plan and design pressures for the roof and structure.",
+  "A Notice of Acceptance is required for every component, including the water barrier and the roofing itself.",
+  "For jobs valued at $5,000 or more, a recorded Notice of Commencement is needed before the first inspection is scheduled.",
+  "Where an association applies, such as Key West Golf Course or Truman Annex, its approval goes in with the application."
+ ],
+ "faq": "Yes, Key West has a reroofing permit application with its own checklist, and buildings in the historic district should also be checked against the city's historic architectural guidelines.",
+ "notes": [
+  {
+   "h": "Metal shingles stay metal shingles in the historic district",
+   "p": "Two metal roofs can look similar on a price sheet and be treated very differently in old Key West. The city's Historic Architectural Guidelines note that many historic buildings here carry metal shingles, with V-crimp panels and asphalt shingles also common. The general rule is to replace like with like, unless the Historic Architectural Review Commission, known as HARC, finds another material more suitable. Historic metal shingles should be kept when possible. If they must go, the new roof has to be a similar metal shingle and not V-crimp. The swap is allowed in the other direction: V-crimp may be replaced with metal shingles. Noncontributing buildings have more room, and asphalt, V-crimp or composition roofing can be used if it does not detract from historic neighbors. Standing seam is a narrower case, listed for nonhistoric commercial or government buildings, with low seams of about 1 inch or less in mill silver or white. Find out whether your building is contributing before you ask for bids.",
+   "src": "https://cityofkeywest-fl.gov/DocumentCenter/View/1551/HARC-Guidelines-PDF?bidId=",
+   "src_name": "City of Key West, Historic Architectural Guidelines"
+  },
+  {
+   "h": "Skylights, solar panels and roof decks",
+   "p": "A new roof is often the moment to add something on top of it, and Key West's historic guidelines have a view on most of those extras. New skylights, vents, dormers and scuttles should not change the roofline seen from the public right-of-way, though they may be allowed on a slope that cannot be seen from there. Plastic dome skylights are called inappropriate, while original scuttles and wood roof windows should be repaired and kept. For solar, a roof surface hidden from the street is the first choice. Panels that show from the street need calculations proving that less visible spots will not work, and arrays on a pitched roof should lie parallel to it and stay below the peak. Roof decks were not typical on main buildings of one or one and a half stories, and a widow's walk on a contributing building needs historical evidence. Raise any of these with city preservation staff before the roof is ordered, so openings and mounts are settled first.",
+   "src": "https://cityofkeywest-fl.gov/DocumentCenter/View/1551/HARC-Guidelines-PDF?bidId=",
+   "src_name": "City of Key West, Historic Architectural Guidelines"
+  },
+  {
+   "h": "Irma's eastern eyewall, September 10, 2017",
+   "p": "The National Weather Service office in Key West wrote up Hurricane Irma from its own doorstep. Its preliminary report says the eastern eyewall crossed the Lower Keys for nearly two hours. At Key West International Airport the peak gust was 82 knots, about 94 mph, at 1113 UTC on September 10, 2017. The Key West tide gauge, with its wind sensor 15 meters up, recorded a 78-knot gust, about 90 mph. Between Boca Chica Key and Key West, the survey found roof coverings lost and soffits damaged on houses and condominiums. Two lodging properties had wood trusses fail at the gable ends. The office estimated peak gusts of 90 to 100 mph across that stretch, and possibly 100 to 110 mph at the rooftops of mid-rise buildings. Those details point to parts of a roof that a quick quote can skip. Ask for soffits and gable-end bracing to be looked at along with the metal or shingles, above all if your building has not been checked since 2017.",
+   "src": "https://www.weather.gov/media/key/Tropical/PSH_Irma2017.pdf",
+   "src_name": "National Weather Service Key West, Post-Tropical Cyclone Report, Hurricane Irma"
+  }
+ ]
+}
