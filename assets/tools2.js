@@ -11,7 +11,7 @@ function num(id){var v=($(id).value||'').replace(/[^0-9.]/g,'');return parseFloa
 function money(x){return '$'+(Math.round(x/100)*100).toLocaleString('en-US')}
 function toQuote(need,note,full,e){var f=document.getElementById('quote');try{sessionStorage.setItem('tool_ans',full.slice(0,600))}catch(x){}
 if(!f){return}if(e)e.preventDefault();var fm=f.querySelector('form');
-if(fm){var r=fm.querySelector('input[name=need][value="'+need+'"]');if(r)r.checked=true;var mm=fm.querySelector('input[name=m]');if(mm&&!mm.value)mm.value=note.slice(0,45);
+if(fm){var r=fm.querySelector('input[name=need][value="'+need+'"]');if(r)r.checked=true;var mm=fm.querySelector('input[name=m]');if(mm&&(!mm.value||mm.value===fm._an))mm.value=fm._an=note.slice(0,45);
 var z=fm.querySelector('input[name=a]'),qz=$('qz');if(z&&qz&&!z.value&&/^\d{5}$/.test(qz.value))z.value=qz.value}
 f.scrollIntoView({behavior:'smooth',block:'start'});var a=f.querySelector('input[name=a]');if(a)setTimeout(function(){a.focus({preventScroll:true})},500)}
 
@@ -20,22 +20,25 @@ var C={};try{C=JSON.parse(root.querySelector('.t2-data').textContent)}catch(e){}
 var ZR=(C.zr||'').split(','),P=null,out=root.querySelector('.q-out'),started=false;
 function zst(z){var n=+z.slice(0,3),r=null;for(var i=0;i<ZR.length;i++){if(+ZR[i].slice(0,3)<=n)r=ZR[i].slice(3);else break}return r&&r!=='-'?r:null}
 function prices(cb){if(P)return cb(P);try{fetch('/assets/prices.json').then(function(r){return r.json()}).then(function(j){P=j;cb(P)}).catch(function(){cb(null)})}catch(e){cb(null)}}
+/* typical range for a job and where a price falls in it */
+function band(price,area,add,over,steep,f){var lo=area*(4+add[0])*f+(steep?1000:0),hi=area*(11+add[1])*f+(steep?3000:0);if(over){lo*=0.8;hi*=0.85}
+return {lo:lo,hi:hi,k:price<lo*0.8?'Low':price<=lo+(hi-lo)*0.4?'Fair':price<=hi?'Upper':price<=hi*1.25?'High':'Very high'}}
+function sizeErr(sz,area){return !(sz>0)?T('Enter the roof size from your quote, or your home\'s living space.','Escriba el tamaño del techo que dice la cotización, o los pies cuadrados de su casa.'):area<200||area>60000?T('That roof size looks off. Check the number and the unit.','Ese tamaño de techo no parece correcto. Revise el número y la unidad.'):''}
+function areaOf(sz){var u=qu.value;return u==='sq'?sz*100:(u==='house'?sz/(num('qt')||1)*1.1*1.118:sz)}
+function fail(m,id){out.innerHTML='<p class="err">'+m+'</p>';if(id)$(id).focus()}
 var qu=$('qu');qu.onchange=function(){root.querySelector('.qst').hidden=qu.value!=='house'};
 root.addEventListener('focusin',function(){if(!started){started=true;ev('qcheck:start')}});
-function go(){var price=num('qp'),sz=num('qs'),u=qu.value,st=num('qt')||1,mt=$('qm'),add=mt.value.split(',').map(parseFloat),
-mat=mt.options[mt.selectedIndex].getAttribute('data-k'),over=$('qj').value==='over',steep=$('qx').checked,z=($('qz').value||'').replace(/\D/g,'');
-if(!(price>=300)){out.innerHTML='<p class="err">'+T('Enter the total price on your quote.','Escriba el precio total de su cotización.')+'</p>';$('qp').focus();return}
-if(!(sz>0)){out.innerHTML='<p class="err">'+T('Enter the roof size from your quote, or your home\'s living space.','Escriba el tamaño del techo que dice la cotización, o los pies cuadrados de su casa.')+'</p>';$('qs').focus();return}
-var area=u==='sq'?sz*100:(u==='house'?sz/st*1.1*1.118:sz);
-if(area<200||area>60000){out.innerHTML='<p class="err">'+T('That roof size looks off. Check the number and the unit.','Ese tamaño de techo no parece correcto. Revise el número y la unidad.')+'</p>';return}
+function go(){var price=num('qp'),sz=num('qs'),mt=$('qm'),add=mt.value.split(',').map(parseFloat),
+mat=mt.options[mt.selectedIndex].getAttribute('data-k'),over=$('qj').value==='over',steep=$('qx').checked,z=($('qz').value||'').replace(/\D/g,''),area=areaOf(sz),bad;
+if(!(price>=300))return fail(T('Enter the total price on your quote.','Escriba el precio total de su cotización.'),'qp');
+if((bad=sizeErr(sz,area)))return fail(bad,'qs');
 prices(function(p){var s=z.length===5?zst(z):null,f=1,sn=T('the U.S.','EE. UU.');if(p&&s&&p[s]){f=p[s][1]/9500;sn=p[s][0]}
-var lo=area*(4+add[0])*f+(steep?1000:0),hi=area*(11+add[1])*f+(steep?3000:0);if(over){lo*=0.8;hi*=0.85}
-var mid=lo+(hi-lo)*0.4,res;
+var bd=band(price,area,add,over,steep,f),lo=bd.lo,hi=bd.hi,res;
 var en=T('for ','en ');
-if(price<lo*0.8)res={k:'Low',cls:'mid',h:T('Lower than typical','Más baja de lo normal')+' '+en+sn,p:T('That can be a good deal, but quotes this low often leave out tear-off, new underlayment, flashing, permits or decking repairs, or come from an uninsured crew. Make sure the full scope is in writing, and compare it with a second quote.','Puede ser una buena oferta, pero las cotizaciones así de bajas muchas veces no incluyen quitar el techo viejo, la membrana nueva, los tapajuntas, el permiso o el cambio de madera podrida, o vienen de una cuadrilla sin seguro. Pida que todo el trabajo quede por escrito y compárela con una segunda cotización.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
-else if(price<=mid)res={k:'Fair',cls:'good',h:T('Looks fair','Parece justa')+' '+en+sn,p:T('Your quote sits in the low to middle part of the typical range for this roof. Before you sign, check that it itemizes tear-off, underlayment, flashing, ventilation, decking and warranty, so there are no surprise charges later.','Su cotización está en la parte baja o media del rango normal para este techo. Antes de firmar, revise que detalle por separado quitar el techo viejo, la membrana, los tapajuntas, la ventilación, la madera y la garantía, para que no haya cobros sorpresa después.'),cta:T('Get a second quote to be sure','Pida una segunda cotización para estar seguro')};
-else if(price<=hi)res={k:'Upper',cls:'mid',h:T('On the high side of normal','En la parte alta de lo normal')+' '+en+sn,p:T('Your quote is within the typical range but toward the top. That can be justified by premium shingles, a long workmanship warranty, a complicated roof or decking work. If it isn\'t itemized, ask why, and get a second quote for the same scope.','Su cotización está dentro del rango normal, pero cerca del tope. Eso se puede justificar por tejas de mejor calidad, una garantía de mano de obra larga, un techo complicado o cambio de madera. Si no viene detallada, pregunte por qué y pida una segunda cotización por el mismo trabajo.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
-else if(price<=hi*1.25)res={k:'High',cls:'low',h:T('Higher than typical','Más alta de lo normal')+' '+en+sn,p:T('Your quote is above the usual range for a roof this size and material. Ask the roofer to itemize it, and get at least one more written quote for the same scope before you sign. Prices also run high right after big storms.','Su cotización está por encima del rango normal para un techo de este tamaño y material. Pídale al techero que la detalle y consiga al menos otra cotización por escrito por el mismo trabajo antes de firmar. Los precios también suben justo después de las tormentas grandes.'),cta:T('Get a second quote before you sign','Pida otra cotización antes de firmar')};
+if(bd.k==='Low')res={k:'Low',cls:'mid',h:T('Lower than typical','Más baja de lo normal')+' '+en+sn,p:T('That can be a good deal, but quotes this low often leave out tear-off, new underlayment, flashing, permits or decking repairs, or come from an uninsured crew. Make sure the full scope is in writing, and compare it with a second quote.','Puede ser una buena oferta, pero las cotizaciones así de bajas muchas veces no incluyen quitar el techo viejo, la membrana nueva, los tapajuntas, el permiso o el cambio de madera podrida, o vienen de una cuadrilla sin seguro. Pida que todo el trabajo quede por escrito y compárela con una segunda cotización.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
+else if(bd.k==='Fair')res={k:'Fair',cls:'good',h:T('Looks fair','Parece justa')+' '+en+sn,p:T('Your quote sits in the low to middle part of the typical range for this roof. Before you sign, check that it itemizes tear-off, underlayment, flashing, ventilation, decking and warranty, so there are no surprise charges later.','Su cotización está en la parte baja o media del rango normal para este techo. Antes de firmar, revise que detalle por separado quitar el techo viejo, la membrana, los tapajuntas, la ventilación, la madera y la garantía, para que no haya cobros sorpresa después.'),cta:T('Get a second quote to be sure','Pida una segunda cotización para estar seguro')};
+else if(bd.k==='Upper')res={k:'Upper',cls:'mid',h:T('On the high side of normal','En la parte alta de lo normal')+' '+en+sn,p:T('Your quote is within the typical range but toward the top. That can be justified by premium shingles, a long workmanship warranty, a complicated roof or decking work. If it isn\'t itemized, ask why, and get a second quote for the same scope.','Su cotización está dentro del rango normal, pero cerca del tope. Eso se puede justificar por tejas de mejor calidad, una garantía de mano de obra larga, un techo complicado o cambio de madera. Si no viene detallada, pregunte por qué y pida una segunda cotización por el mismo trabajo.'),cta:T('Get a second quote to compare','Pida una segunda cotización para comparar')};
+else if(bd.k==='High')res={k:'High',cls:'low',h:T('Higher than typical','Más alta de lo normal')+' '+en+sn,p:T('Your quote is above the usual range for a roof this size and material. Ask the roofer to itemize it, and get at least one more written quote for the same scope before you sign. Prices also run high right after big storms.','Su cotización está por encima del rango normal para un techo de este tamaño y material. Pídale al techero que la detalle y consiga al menos otra cotización por escrito por el mismo trabajo antes de firmar. Los precios también suben justo después de las tormentas grandes.'),cta:T('Get a second quote before you sign','Pida otra cotización antes de firmar')};
 else res={k:'Very high',cls:'low',h:T('Much higher than typical','Mucho más alta de lo normal')+' '+en+sn,p:T('This is well above what roofs like yours usually cost. It may include work that isn\'t on other quotes, but don\'t sign until you\'ve seen a second written quote for the same scope.','Está muy por encima de lo que suele costar un techo como el suyo. Puede incluir trabajo que otras cotizaciones no tienen, pero no firme hasta ver una segunda cotización por escrito por el mismo trabajo.'),cta:T('Get a second quote before you sign','Pida otra cotización antes de firmar')};
 var sq=area/100,pos=Math.max(2,Math.min(98,Math.round((price-lo*0.8)/(hi*1.25-lo*0.8)*100)));
 var h='<div class="qz-res '+res.cls+'"><p class="qz-tag">'+T('Your result','Su resultado')+'</p><h3>'+esc(res.h)+'</h3>'+
@@ -50,7 +53,68 @@ var note='Quote check: $'+Math.round(price/1000)+'k '+Math.round(sq)+'sq '+mat+'
 var full=(ES?'[Spanish speaker] ':'')+'Roof quote checker -> '+res.h+' | quote $'+Math.round(price)+' | '+Math.round(area)+' sq ft roof | '+mat+(over?' overlay':' tear-off')+(steep?' steep':'')+' | typical '+money(lo)+'-'+money(hi)+(z?' | ZIP '+z:'');
 out.querySelector('.qz-cta').addEventListener('click',function(e){ev('qcheck:cta '+res.k);toQuote('replacement',note,full,e)})})}
 root.querySelector('[data-q-go]').addEventListener('click',go);
-root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'){e.preventDefault();go()}});
+root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'){e.preventDefault();if(cmp)compare();else go()}});
+
+/* Compare my bids: bid 1 is the main form, bids 2 and 3 are extra cards. English page only (needs the .bc markup). */
+var cmp=false,bc=root.querySelector('.bc'),addB=root.querySelector('[data-b-add]'),goB=root.querySelector('[data-b-go]');
+var ITEMS={permit:['the permit','Is the permit included in this price, and who pulls it?'],under:['new underlayment','What underlayment will you use, and is it new across the whole roof?'],
+flash:['new flashing','Will you replace the flashing around chimneys, walls and vents, or reuse the old pieces?'],deck:['a price for bad decking','What do you charge per sheet if you find rotten decking?'],
+warr:['a written workmanship warranty','How many years is your workmanship warranty, and can I have it in writing?']},IK=Object.keys(ITEMS);
+var VL={Low:['Below typical','mid'],Fair:['Fair','good'],Upper:['High side','mid'],High:['Above typical','low'],'Very high':['Far above typical','low']};
+var ROWL={permit:'Permit',under:'New underlayment',flash:'New flashing',deck:'Decking price per sheet',warr:'Written workmanship warranty'};
+function cards(){return [].slice.call(root.querySelectorAll('.bc-bid'))}
+function mode(){var open=cards().filter(function(c){return !c.hidden}).length;cmp=open>0;bc.hidden=!cmp;goB.hidden=!cmp;root.querySelector('[data-q-go]').hidden=cmp;
+addB.hidden=open===2;addB.textContent=cmp?'+ Add a third bid':'Have another bid? Compare up to 3 side by side';out.innerHTML=''}
+function addBid(focus){var c=cards().filter(function(x){return x.hidden})[0];if(!c)return;if(!cmp)ev('bidcompare:start');c.hidden=false;
+var n=c.getAttribute('data-bid');$('b'+n+'m').value=$('qm').value;$('b'+n+'j').value=$('qj').value;mode();if(focus)(num('qp')?$('b'+n+'p'):$('qp')).focus()}
+function join(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+function readBid(n){var m=$(n===1?'qm':'b'+n+'m'),o=m.options[m.selectedIndex],has={};
+[].forEach.call(root.querySelectorAll('input[name=b'+n+'c]:checked'),function(x){has[x.value]=1});
+return {n:n,price:num(n===1?'qp':'b'+n+'p'),add:m.value.split(',').map(parseFloat),mat:o.getAttribute('data-k'),matT:o.text,over:$(n===1?'qj':'b'+n+'j').value==='over',has:has,miss:IK.filter(function(k){return !has[k]})}}
+function headline(B){var s=B.slice().sort(function(a,b){return a.price-b.price}),c=s[0],top=s[s.length-1],gap=top.price-c.price,mats=B.some(function(b){return b.mat!==c.mat}),jobs=B.some(function(b){return b.over!==c.over});
+var only=c.miss.filter(function(k){return B.some(function(b){return b.has[k]})}),ref=s.slice(1).sort(function(a,b){var n=function(x){return only.filter(function(k){return x.has[k]}).length};return n(b)-n(a)})[0],names=function(a){return join(a.map(function(k){return ITEMS[k][0]}))},r;
+if(mats||jobs)r={c:'mid',h:'These bids aren\'t for the same roof',p:'They differ on '+(mats&&jobs?'the material and the type of job':mats?'the material':'tear-off versus a new layer on top')+', so don\'t compare the totals directly. Each price below is judged against its own material and job. Ask the roofers to price the same work.'};
+else if(gap<c.price*0.01){var full=B.slice().sort(function(a,b){return a.miss.length-b.miss.length}),tie=full[0].miss.length===full[1].miss.length;
+r={c:'mid',h:'Almost the same price, so look at what\'s included',p:tie?'The bids spell out the same number of items. Use the questions below to separate them.':'Bid '+full[0].n+' spells out the most. Ask the others about what theirs leave out.'}}
+else if(only.length)r={c:'mid',h:'The lowest bid leaves things out',p:'Bid '+c.n+' is '+money(ref.price-c.price)+' less than bid '+ref.n+', but it doesn\'t mention '+names(only)+'. Get that in writing before you count the savings.'};
+else if(c.k==='Low')r={c:'mid',h:'Bid '+c.n+' is lowest, and unusually low',p:'It\'s '+money(gap)+' less than bid '+top.n+' and well below the typical range for this roof. Ask what isn\'t included before you sign.'};
+else if(!c.miss.length)r={c:'good',h:'Bid '+c.n+' looks strongest on paper',p:'It has the lowest price and spells out all five items. Before you sign, check the roofer\'s license, insurance and references.'};
+else r={c:'mid',h:'Bid '+c.n+' is lowest, but there are gaps to fill',p:'It\'s '+money(gap)+' less than bid '+top.n+'. None of your bids mention '+names(c.miss)+', so ask about '+(c.miss.length>1?'those':'that')+' first.'};
+if(B.every(function(b){return b.k==='High'||b.k==='Very high'}))r.p+=' All of these prices are above the typical range, so one more written quote is worth getting.';
+return r}
+function questions(b){var q=b.miss.map(function(k){return ITEMS[k][1]});if(b.over)q.unshift('How many layers are on the roof now, and how will you check the decking before covering it?');
+if(b.k==='Low')q.unshift('This price is well below typical. What isn\'t included?');if(b.k==='High'||b.k==='Very high')q.unshift('Can you itemize the price so I can see what\'s driving it?');
+q.push('Can you send me your license number, if one is required here, and proof of insurance?');return q}
+function compare(){var B=[1].concat(cards().filter(function(c){return !c.hidden}).map(function(c){return +c.getAttribute('data-bid')})).map(readBid),sz=num('qs'),area=areaOf(sz),steep=$('qx').checked,z=($('qz').value||'').replace(/\D/g,''),bad;
+for(var i=0;i<B.length;i++)if(!(B[i].price>=300))return fail('Enter the total price on bid '+B[i].n+'.',B[i].n===1?'qp':'b'+B[i].n+'p');
+if((bad=sizeErr(sz,area)))return fail(bad,'qs');
+prices(function(p){var s=z.length===5?zst(z):null,f=1,sn='the U.S.';if(p&&s&&p[s]){f=p[s][1]/9500;sn=p[s][0]}
+B.forEach(function(b){var d=band(b.price,area,b.add,b.over,steep,f);b.k=d.k;b.lo=d.lo;b.hi=d.hi});
+var r=headline(B),sol=$('bsol').checked,sq=area/100;
+function row(t,fn){return '<tr><th scope="row">'+t+'</th>'+B.map(function(b){return '<td>'+fn(b)+'</td>'}).join('')+'</tr>'}
+var h='<div class="qz-res '+r.c+'"><p class="qz-tag">Your bids compared</p><h3>'+esc(r.h)+'</h3><p>'+esc(r.p)+'</p>'+
+'<div class="bc-wrap"><table class="bc-t"><thead><tr><td></td>'+B.map(function(b){return '<th scope="col">Bid '+b.n+'</th>'}).join('')+'</tr></thead><tbody>'+
+row('Price',function(b){return '<b>$'+Math.round(b.price).toLocaleString('en-US')+'</b>'})+row('Per square',function(b){return '$'+Math.round(b.price/sq).toLocaleString('en-US')})+
+row('Against typical prices in '+esc(sn),function(b){return '<span class="hf-b '+VL[b.k][1]+'">'+VL[b.k][0]+'</span>'})+row('Typical range',function(b){return money(b.lo)+' to '+money(b.hi)})+
+row('Material',function(b){return esc(b.matT)})+row('Old roof',function(b){return b.over?'Stays on':'Torn off'})+
+IK.map(function(k){return row(ROWL[k],function(b){return b.has[k]?'<span class="bc-y">Yes</span>':'<span class="bc-n">Not listed</span>'})}).join('')+'</tbody></table></div>'+
+'<h4>What to ask each roofer</h4>'+B.map(function(b){return '<div class="bc-q"><p><b>Bid '+b.n+'</b> <button type="button" class="lnk" data-copy="'+b.n+'">Copy questions</button></p><ul>'+questions(b).map(function(q){return '<li>'+esc(q)+'</li>'}).join('')+'</ul></div>'}).join('')+
+(sol?'<p><b>Planning solar?</b> Have the roof done first if it\'s near the end of its life, and tell each roofer panels are coming. See <a href="/replace-roof-before-solar/">replacing a roof before solar</a>.</p>':'')+
+'<a class="btn full qz-cta" href="#quote">Get one more free quote &rarr;</a>'+
+'<p class="qz-fine">A rule of thumb from national price data adjusted for your state, not an appraisal. &ldquo;Not listed&rdquo; means you didn\'t tick it, not that the roofer won\'t do it.</p></div>';
+out.innerHTML=h;out.scrollIntoView({behavior:'smooth',block:'start'});ev('bidcompare:result '+B.length+' '+B.map(function(b){return b.k}).join('/'));
+[].forEach.call(document.querySelectorAll('form[data-form]'),function(fm){fm._bc=1}); /* read by the submit handler in site.js */
+[].forEach.call(out.querySelectorAll('[data-copy]'),function(btn){btn.addEventListener('click',function(){var b=B.filter(function(x){return x.n===+btn.getAttribute('data-copy')})[0],t='A few questions about your roofing bid:\n'+questions(b).map(function(q){return '- '+q}).join('\n');
+var ok=function(){btn.textContent='Copied';ev('bidcompare:copy')},old=function(){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity=0;document.body.appendChild(ta);ta.select();var done=document.execCommand('copy');ta.remove();if(done)ok();else btn.textContent='Press and hold to copy'};
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old()})});
+var note='Has '+B.length+' bids: '+B.map(function(b){return b.price>=1e5?'$'+Math.round(b.price/1000)+'k':'$'+Math.round(b.price).toLocaleString('en-US')}).join(', ');
+var full='Compared '+B.length+' bids | '+Math.round(area)+' sq ft roof'+(steep?' steep':'')+(z?' | ZIP '+z:'')+(sol?' | planning solar':'')+B.map(function(b){return ' | Bid '+b.n+': $'+Math.round(b.price)+' '+b.mat+(b.over?' overlay':' tear-off')+', '+b.k+(b.miss.length?', not listed: '+b.miss.join('/'):', lists everything')}).join('');
+out.querySelector('.qz-cta').addEventListener('click',function(e){ev('bidcompare:to_quote '+B.length);
+var fm=document.querySelector('#quote form[data-form]'),c=fm&&fm.elements.sol;if(c){if(sol){if(!c.checked)c._auto=1;c.checked=true}else if(c._auto){c.checked=false;c._auto=0}}
+toQuote('replacement',note,full,e)})})}
+if(bc){addB.addEventListener('click',function(){addBid(true)});goB.addEventListener('click',compare);
+cards().forEach(function(c){c.querySelector('[data-b-rm]').addEventListener('click',function(){[].forEach.call(c.querySelectorAll('input'),function(x){if(x.type==='checkbox')x.checked=false;else x.value=''});c.hidden=true;mode();addB.focus()})});
+var hash=function(){if(location.hash==='#compare'){if(!cmp)addBid(false);root.scrollIntoView({block:'start'})}};document.addEventListener('DOMContentLoaded',hash);window.addEventListener('hashchange',hash)}
 }
 
 if(kind==='letter'){

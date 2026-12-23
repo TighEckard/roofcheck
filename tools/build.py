@@ -2472,6 +2472,8 @@ def page_dates(pages):
         body = re.sub(r'(name="need" value="[a-z]+") checked', r"\1", body).replace('name="need" value="replacement"', 'name="need" value="replacement" checked')  # pre-selected need isn't content
         body = body.replace(SOLAR_CHIP, "").replace(SOLAR_CHK, "").replace(SOLAR_FINE, "")  # solar flag (12-19) isn't content
         body = solarcheck.WIDGET_RE.sub("", body)
+        body = re.sub(r'(/assets/[\w.-]+\?v=)[0-9a-f]{8}', r"\1", body)  # a new asset version isn't a content update
+        body = re.sub(r'<p class="toolpromo">.*?</p>', "", body, flags=re.S)
         h = hashlib.sha1(((m.group(0) if m else "") + body).encode()).hexdigest()[:16]
         prev = (old or {}).get(path)
         if prev and prev["h"] == h: out[path] = prev
