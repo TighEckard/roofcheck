@@ -2765,8 +2765,17 @@ def main():
     open(os.path.join(ROOT, "404.html"), "w").write(rebase(page("/404.html", "Page not found | Bedrock Roof", "Page not found.", notfound)))
     sm = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{DATES[p]['mod']}</lastmod><priority>{pr}</priority></url>" for p, _, pr in PAGES if p not in google_noindex)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
+    # Temporary recrawl list (2026-12-22): Google crawls only ~25 pages a day here, so it hasn't yet seen the googlebot
+    # noindex on the hidden city pages. A separate sitemap of just those pages prompts the recrawl (they stay out of
+    # sitemap.xml). Honest lastmod: the noindex went live 2026-12-17. Remove once GSC shows them excluded, or by the date below.
+    recrawl = sorted(p for p, _, _ in PAGES if p in google_noindex) if TODAY < "2027-03-01" else []
+    rf = os.path.join(ROOT, "sitemap-recrawl.xml")
+    if recrawl:
+        rx = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{max(DATES[p]['mod'], '2026-12-17')}</lastmod></url>" for p in recrawl)
+        open(rf, "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rx}</urlset>\n')
+    elif os.path.exists(rf): os.remove(rf)
     bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot"]
-    rb = "User-agent: *\nDisallow: /\n" if PREVIEW else "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n"
+    rb = "User-agent: *\nDisallow: /\n" if PREVIEW else "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n" + (f"Sitemap: {SITE}/sitemap-recrawl.xml\n" if recrawl else "")
     open(os.path.join(ROOT, "llms.txt"), "w").write(llms())
     open(os.path.join(ROOT, "llms-full.txt"), "w").write(llms_full())
     open(os.path.join(ROOT, INDEXNOW_KEY + ".txt"), "w").write(INDEXNOW_KEY)

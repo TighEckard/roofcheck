@@ -1,21 +1,26 @@
 # Bedrock SEO direction
 
-Written by the weekly SEO pace review (Sundays). The daily page builder and city research tasks read this first.
-Last updated: 2026-12-21 (weekly review #2).
+Written by the weekly SEO pace review (Sundays) and corrected by the daily macro manager. Page builder and city research read this first.
+Last updated: 2026-12-22 (manager, with live Search Console data).
 
-## Numbers this week
-- Google Search Console NOT checked: the user's PC/Chrome was offline (same since ~12-19). Last real GSC data:
-  daily impressions ~2.5K-6K through Dec 8, then 26-45/day Dec 9-14, 0 clicks since Dec 9 (Dec 2026 spam update).
-  Index report (12-10): 1.54K indexed, 192 discovered-not-indexed, 12 crawled-not-indexed. No manual action (12-17).
-- No evidence of recovery yet. Leads: 0. True human visitors ~0-2/day (dashboard count is mostly FB/YT link scanners).
-- Work shipped 12-14..12-21: 0 new URLs since PR #95 (12-15). PR #100 hid 1,177 small towns from Google
-  (noindex.json now 1,097 as researched towns return). PR #102 lean city pages. 655 city research files
-  (tools/cityfacts/), ~23/run x 6 runs/day. Shared-text share 38.2% -> 36.0% (PR #130). Permit table for 431 cities
-  on /roof-replacement-permit/ (PR #134). Commercial roof + solar sections (PR #130).
+## Numbers (Search Console, read 2026-12-22)
+- Impressions 18-45/day every day Dec 9-21 (was 2.5K-6K/day to Dec 8). 1 click since Dec 9. No recovery. No manual action.
+- Index report: 2.55K indexed, 42 not indexed (14 crawled, 24 discovered, only 3 "excluded by noindex").
+- KEY FINDING: Google has not read most of the rewrite yet. Crawl stats: spikes of ~800 on Dec 1-2 and ~Dec 14, about 25 requests/day since.
+  Last crawl of 6 sampled pages: fort-lauderdale Nov 18, church-roofing Dec 3, school-roofing Dec 3, miami Dec 5,
+  cherry-hill Dec 16, philadelphia Dec 21. Small sample, but Dec 9-22 numbers probably say little about the researched pages.
+- External links: 2, both from one junk site. This is the likely reason crawling is slow, and why Bing ignores us too.
+- Leads: 0.
+
+## What this changes
+- sitemap-recrawl.xml (new, temporary) lists the hidden city pages so Google sees their noindex. Built by build.py from
+  tools/noindex.json; these URLs stay OUT of sitemap.xml. Remove it once GSC shows ~900+ "Excluded by noindex", or by March 2027.
+- Judge recovery only on pages with a last-crawl date after their rewrite.
+- Getting recrawled and earning links now matter more than another rewrite of a page Google hasn't re-read.
 
 ## Pace decision: HOLD at 0 new URLs (recovery mode, unchanged)
-- Why: the resume rule is "daily Google impressions above ~1K for 5+ days", and the last data shows ~40/day.
-  With no GSC access this week there is nothing showing recovery, so the playbook's doubling rule cannot apply.
+- Why: the resume rule is "daily Google impressions above ~1K for 5+ days", and
+  it is still ~35/day (read 12-22), so the playbook's doubling rule cannot apply.
 - Batch size for new pages: 0. Batch size for improving existing pages: keep ~190 cities/day
   (page builder 25-40/run + research task ~23/run x 6/day).
 - When GSC shows 5+ days above ~1K impressions: resume at 10 new pages/day (not 50), researched and unique only,
