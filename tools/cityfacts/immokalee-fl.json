@@ -1,0 +1,27 @@
+{
+ "key": "Immokalee|FL",
+ "office": "Collier County building permits",
+ "src": "https://www.collier.gov/Business-Resources/Building-Permits-Construction/Application-Requirements/PRRF",
+ "src_name": "Collier County, Roof permit application requirements",
+ "facts": [
+  "Immokalee is unincorporated, so Collier County issues the permit.",
+  "The county's roof page covers replacement, repair and recovery for one and two family homes, multi-family buildings and commercial buildings.",
+  "The application needs an index sheet listing the Florida Product Approval or Miami-Dade NOA number for each roofing material.",
+  "Owners acting as their own contractor must sign the application in person before county staff."
+ ],
+ "faq": "Yes. Immokalee is unincorporated, so you apply to Collier County, which has a Reroof application in its online portal.",
+ "notes": [
+  {
+   "h": "Irma's real peak in Immokalee was never recorded",
+   "p": "Hurricane Irma came ashore at Marco Island at 3:35 PM on September 10, 2017, and then moved inland. Immokalee had two weather stations listed in the National Weather Service report, and both quit before the worst of the storm. One had reached a gust of 83 mph at 6:45 PM. The other had logged 80 mph at 2:23 PM. So neither number is the town's peak. The agency's own wind analysis says Immokalee likely had sustained winds of Category 1 strength. Rain was the other half of the storm. Inland Collier County took about 9 to 15 inches. This matters if your roof was already in place in 2017. An older inspection report that quotes 83 mph as the top gust is describing a broken instrument, not the full storm. Ask a roofer to look for lifted edges, loose fasteners and old water stains on the underside of the deck, then compare what they find with any repair records from 2017 and 2018. If you are buying a house here, ask the seller for those records too.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "Still fixing storm damage a year later",
+   "p": "Public radio station WGCU went back to Immokalee on September 10, 2018, one year after Hurricane Irma. The people it met were still dealing with repairs. One household had gone 17 days without electricity. Its pool cage was torn off in the storm, and work to replace it was only starting on the day the story was written. Another family, living along Lake Trafford, had their home flood and lost most of the shingles from the roof. They told the station that federal aid was taking too long, so they did the work themselves. These are a few families' accounts, not a count of damage across town. Still, they show how long a repair can drag on after a big storm. Take clear, dated photos of your roof before each hurricane season and keep them somewhere other than the house. If you once patched a roof yourself after Irma, have the patch checked now. Ask for the deck and underlayment to be looked at, not only the shingles you can see from the yard.",
+   "src": "https://www.wgcu.org/news/2018-09-10/immokalee-a-year-after-irma?nopop=1",
+   "src_name": "WGCU, Immokalee: A Year After Irma"
+  }
+ ]
+}
