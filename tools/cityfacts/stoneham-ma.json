@@ -1,0 +1,27 @@
+{
+ "key": "Stoneham|MA",
+ "office": "Town of Stoneham Building Department",
+ "src": "https://stoneham-ma.gov/542/Building-Permits",
+ "src_name": "Town of Stoneham, Building Permits",
+ "facts": [
+  "Stoneham accepts building permit applications online through a portal linked from its permits page.",
+  "The page has a separate building permit form for one and two family homes.",
+  "Inspections are arranged by calling the office at 781-279-2670.",
+  "The page does not mention roofing or show fee amounts, so ask the office about both."
+ ],
+ "faq": "Stoneham's permit page does not mention roofing, so call the Building Department at 781-279-2670 before work starts; applications for one and two family homes can be filed online.",
+ "notes": [
+  {
+   "h": "Shoe workers' cottages, mansards and 1920s houses",
+   "p": "Shoemaking shaped a lot of Stoneham's older housing. A state survey from 1981 describes plain Greek Revival and Italianate cottages built for people in that trade between 1830 and 1870. Many of the Italianate ones, with the entrance hall at one side, stand east of Main Street between Spring and Summer streets. Larger Italianate villas went up west of Main Street, along Maple, Warren and Chestnut, and the later ones had mansard roofs. From 1870 to 1915 the town gained many detailed Second Empire, Stick and Queen Anne houses. Modest Craftsman-influenced houses and a few bungalows followed in the 1920s. The survey also notes gambrel roofs on some early houses. Shape affects the price. A mansard has steep lower slopes that take more labor than a simple cottage roof, and its flatter top may need a different covering. Ask for each section to be measured and priced separately.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/stn.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Stoneham (1981)"
+  },
+  {
+   "h": "What the state code lists for Stoneham: 40 pounds of snow",
+   "p": "Stoneham has its own line in the structural chapter of the Massachusetts building code, 10th edition. The ground snow load is 40 pounds per square foot. The minimum flat roof snow load is 30. A designer works out the flat roof load from the ground figure, then uses whichever is larger, that result or the 30 pound minimum. The basic wind speed depends on the building's risk category: 109, 119, 127 or 132 mph. The chapter also has rules for drifting and sliding snow, which matter where a high roof sits above a low one. Think of a porch, a garage or a rear addition below the main eaves. If yours sags or leaks after heavy snow, ask for the framing to be checked before new shingles go on. The posted chapter is an unofficial copy, so have the Building Department confirm the figures for any structural work.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  }
+ ]
+}

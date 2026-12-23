@@ -1,0 +1,25 @@
+{
+ "key": "Derry|NH",
+ "office": "Town of Derry Code Enforcement / Building Department",
+ "src": "https://www.derrynh.gov/code-enforcement-building",
+ "src_name": "Town of Derry, Code Enforcement / Building",
+ "facts": [
+  "Derry's Code Enforcement / Building Department takes permit applications online.",
+  "The department asks for at least 24 hours' notice for an inspection. Most are set for the next business day, but busy periods can push that to a week.",
+  "The page does not mention roofing or fees. Call (603) 432-6148 to ask whether your roof job needs a permit."
+ ],
+ "notes": [
+  {
+   "h": "Derry's snow number is 65 pounds, and height changes it",
+   "p": "Army cold-regions engineers studied snow in New Hampshire town by town and published the results in February 2002. Derry's figure is a ground snow load of 65 pounds per square foot at an elevation of 600 feet. Londonderry and Chester have the same 65, but at 500 feet, and Windham has 60 at 400 feet. The elevation is part of the answer. The report says to add or subtract 2.1 pounds for every 100 feet a site sits above or below the listed height. By that rule, a house at 300 feet in Derry would come out near 59. This is a load on the ground, used as the starting point for a roof design, and it is not a limit for the roof you have now. Ask the building department which figure it uses today, because the study is more than 20 years old. The number matters if you are replacing rafters, building an addition, or adding solar panels or heavier roofing. For a plain shingle job, use it as a reason to ask about sagging or cracked framing first.",
+   "src": "https://apps.dtic.mil/sti/pdfs/ADA399953.pdf",
+   "src_name": "U.S. Army Corps of Engineers ERDC/CRREL TR-02-6, Ground Snow Loads for New Hampshire"
+  },
+  {
+   "h": "A tree through the roofline on Franklin Street Extension",
+   "p": "High wind on March 2, 2021 dropped a large tree onto a three-unit condo building on Franklin Street Extension in Derry. Patch reported that the roof was heavily damaged. Some of the people inside got out by themselves, and firefighters searched the units and rescued several others. One resident went to the hospital with injuries that were not life-threatening. Gas and power to the building were shut off, and officials were looking for other housing for the residents until it could be made safe. Gusts brought down trees and wires across New Hampshire that day, though the article gives no wind speed for Derry. In a condo, a hit like this raises a question a single-family owner never faces: who pays for the roof? Find out now whether the association's policy covers the roof structure and what your own policy covers inside your unit. After a tree strike, stay out until the fire department clears the building. The framing should be checked before anyone lays new decking or shingles over it.",
+   "src": "https://patch.com/new-hampshire/salem-nh/tree-crushes-roof-derry-condo-occupants-rescued-firefighte",
+   "src_name": "Patch, Tree crushes roof of Derry condo, March 2, 2021"
+  }
+ ]
+}

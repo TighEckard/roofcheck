@@ -1,0 +1,28 @@
+{
+ "key": "Canton|MA",
+ "office": "Town of Canton Building Department",
+ "src": "https://www.mass.gov/doc/permittingguidetownofcantonguidepdf/download",
+ "src_name": "Town of Canton permitting guide, hosted by Mass.gov",
+ "facts": [
+  "Canton's permitting guide lists roofing among the jobs covered by its building permit application, along with windows, doors, siding, pools and signs.",
+  "The guide says a building permit must be obtained from the Building Commissioner before construction.",
+  "Contractors need a Massachusetts Construction Supervisor's License and workers' compensation insurance, according to the guide.",
+  "The town can deny a permit to someone who owes local taxes or charges.",
+  "The guide gives no dollar amounts for building permits. It lists the Building Department at 801 Washington Street, (781) 821-5003."
+ ],
+ "faq": "Yes. Canton's permitting guide lists roofing under its building permit application, and the permit has to be obtained before work begins.",
+ "notes": [
+  {
+   "h": "Canton's snow and wind figures in the state code",
+   "p": "Massachusetts gives each town a row of design numbers in its residential building code. In the 10th edition, Canton's row shows a ground snow load of 40 pounds per square foot, a minimum flat roof snow load of 35 and an ultimate wind speed of 122 mph. Small differences show up at the town line. Stoughton's ground snow figure is 35, and Norwood's wind speed is 121. The same chapter says an ice barrier underlayment is required. That is the sheet that goes under the shingles at the eaves to stop water backing up behind ice. None of these figures records an actual storm. They tell a designer what new framing has to handle, so they matter most for a dormer, an addition, a low-slope porch roof or a switch to heavier material. On a regular shingle job, use them to ask better questions. Does the quote list the ice barrier as its own item? How far up from the edge will it go? What nailing does the shingle maker call for in high wind?",
+   "src": "https://www.mass.gov/doc/10th-edition-residential-chapter-3-building-planning/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th edition, Residential Chapter 3 Building Planning"
+  },
+  {
+   "h": "Canton copper once covered the State House dome",
+   "p": "Canton has an unusual place in American roofing history. Paul Revere bought an old ironworks on the Neponset River here in 1800, when he was 65, and turned it into a copper rolling mill. The Paul Revere House says he was the first American to roll copper into sheets on a commercial scale. Copper from Canton covered the new Massachusetts State House dome in 1802. It came off during work on the dome in the 1830s, and the gold leaf was added in 1874. The mill also supplied copper for the USS Constitution in 1803. Copper still turns up on ordinary houses, in valleys, chimney flashing, bay window roofs and gutters. If your house has any, ask the roofer to say in writing whether each piece will be kept, repaired or replaced, and with what metal. Copper touching bare steel or aluminum can cause the other metal to corrode, so nails and gutters should match. Old copper also has scrap value, so settle who keeps it before the tear-off starts.",
+   "src": "https://www.paulreverehouse.org/reveres-foundry-copper-mill/",
+   "src_name": "Paul Revere House, Revere's Foundry and Copper Mill"
+  }
+ ]
+}

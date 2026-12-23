@@ -1,0 +1,27 @@
+{
+ "key": "Auburn|ME",
+ "office": "City of Auburn Planning, Permitting & Code Department",
+ "src": "https://auburnmaine.gov/Pages/Government/Planning-Permitting-Code-FAQs",
+ "src_name": "City of Auburn, Planning, Permitting & Code FAQs",
+ "facts": [
+  "Auburn's FAQ treats reroofing as a repair, and repairs do not need a building permit.",
+  "Changes to structural features generally do need a permit, so ask first if framing will be altered.",
+  "When a renovation needs a permit but adds no floor area, the fee is based on the estimated cost of construction.",
+  "The city recommends contacting the department to confirm whether your project needs a permit."
+ ],
+ "faq": "Auburn's code office counts reroofing as a repair that does not need a building permit, but structural changes generally do, so confirm with the city if framing is involved.",
+ "notes": [
+  {
+   "h": "Auburn's snow load on the state's town list",
+   "p": "A town-by-town snow table posted on the State of Maine's website gives Auburn a ground snow load of 80, for sites up to an elevation of 600. Lewiston, across the river, has the same two figures. The table prints no units, but ground snow load is normally given in pounds per square foot and elevation in feet. It is a 2015 advisory list, not the code itself, so ask Auburn's code office which figure it uses today and what applies if your lot is higher. Ground load is also not the same as the load on your roof. A designer works out the roof figure from the ground figure, the slope and other details of the building. This matters most when a job goes beyond new shingles. Adding a second layer, switching to a heavier material or changing the rafters all affect how much capacity is left for snow. If you see a sagging ridge or cracked rafters in the attic, have the framing checked before the new roof goes on.",
+   "src": "https://www.maine.gov/decd/sites/maine.gov.decd/files/inline-files/Maine_GSL_Listing_by_Town_2015.pdf",
+   "src_name": "State of Maine DECD, Ground Snow Load by Town (2015 advisory list)"
+  },
+  {
+   "h": "City repair loans for houses and apartment buildings",
+   "p": "Auburn's Community Development Office describes a loan program for property owners who need to make repairs. The loans are low interest, and the rate depends on income and family size. The program covers apartment buildings as well as homes, which is useful to know if you own a rental or live in one unit of a larger building. The city's page is short. When checked in December 2026 it did not give a loan limit, an income ceiling or a deadline, and it did not say whether money was available at the time. It does not mention roofs by name either, so do not assume a replacement qualifies. Call (207) 333-6601 or write to CDBG@AuburnMaine.gov and ask three things: whether a roof counts as a needed repair, whether applications are open, and whether work started before approval can still be funded. Have dated photos of leaks, stained ceilings or missing shingles ready, plus a written estimate, so the office can see what the repair involves.",
+   "src": "https://www.auburnmaine.gov/Pages/Residents/Home-Improvement-Programs",
+   "src_name": "City of Auburn, Home Improvement Programs"
+  }
+ ]
+}

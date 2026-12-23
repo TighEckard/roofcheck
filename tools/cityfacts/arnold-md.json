@@ -1,0 +1,27 @@
+{
+ "key": "Arnold|MD",
+ "office": "Anne Arundel County Inspections and Permits (Permit Center)",
+ "src": "https://www.aacounty.org/node/6751",
+ "src_name": "Anne Arundel County, Do I need a Permit?",
+ "facts": [
+  "Arnold is unincorporated, so roofing permits come from Anne Arundel County.",
+  "Replacing shingles only does not require a county permit.",
+  "Replacing both the sheathing and the shingles, or replacing trusses, requires a building permit, filed as a Residential Single Family Dwelling Permit.",
+  "The Permit Center can be reached at (410) 222-7730 or permitcenterhelp@aacounty.org."
+ ],
+ "faq": "Not for a shingles-only job: Arnold falls under Anne Arundel County, which requires a building permit when the sheathing is replaced along with the shingles or when trusses are replaced.",
+ "notes": [
+  {
+   "h": "More than half of Arnold dates from the 1970s and 1980s",
+   "p": "Census estimates for 2020 to 2024 put Arnold at 9,102 housing units. About 2,547 of them, or 28 percent, were built in the 1970s, and another 2,388, or 26.2 percent, in the 1980s. Only 214 units date from 1939 or earlier. Homes finished since 2010 are also a small group, at roughly 5 percent. Detached houses make up 69.9 percent of the total and attached single-family homes, such as townhouses, 23.5 percent. Owners live in 86.5 percent of the occupied homes. A house from those two busy decades is now about 37 to 56 years old, so its first roof has probably been replaced already. Ask the seller, or check your own records, for the year of the last replacement and whether old shingles were left underneath. In an attached home, also find out who is responsible for the roof and how the new shingles will meet the neighbor's side. Those answers shape the price more than the age of the house does.",
+   "src": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2020-2024/PLACE_2402275_ACS_2020-2024.PDF",
+   "src_name": "Maryland State Data Center, American Community Survey 2020-2024, Arnold CDP"
+  },
+  {
+   "h": "County design values that apply in Arnold",
+   "p": "Arnold has no building code of its own, so the design values are Anne Arundel County's. The county's residential code page, with changes effective June 23, 2024, sets a ground snow load of 25 pounds per square foot and a wind design speed of 115 mph. It answers no for a wind-borne debris zone, and no for topographic effects, the extra wind that hills can add. It answers yes for ice barrier underlayment, the sticky membrane that guards the eaves against water backing up behind ice. Damage from weathering is rated severe. The page does not list rules written only for roofs. When you compare estimates, look for the ice barrier as its own line, with a note on how far up from the eave it will run. Ask for the wind rating of the exact shingle, too, and set it beside the 115 mph figure. If sheathing or trusses need replacing, the work moves into permit territory and the county can review it.",
+   "src": "https://aacounty.org/departments/inspections-and-permits/ip-archive/permit-center/building-codes/residential-code-requirements",
+   "src_name": "Anne Arundel County, Residential Code Requirements"
+  }
+ ]
+}

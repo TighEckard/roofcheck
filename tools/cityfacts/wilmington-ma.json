@@ -1,0 +1,17 @@
+{
+ "key": "Wilmington|MA",
+ "notes": [
+  {
+   "h": "Snow and wind numbers the state sets for Wilmington",
+   "p": "Massachusetts gives each town its own structural design numbers. In Table 1604.11 of the state building code's 10th edition, Wilmington has a ground snow load of 50 pounds per square foot and a minimum flat roof snow load of 30. A footnote says the designer uses whichever is larger, the roof load worked out from the ground figure or that minimum. The ground figure also goes up when a site sits higher than the town's mean elevation. The basic wind speed runs from 108 to 131 mph, depending on the risk category of the building. These are design values and not records of past storms. This table is in the structural chapter, and small houses have a separate residential volume, so let the building inspector confirm what applies to yours. For most shingle jobs the snow number matters when something heavier is planned. Slate, tile, a second layer or solar panels all add weight that the rafters must carry along with the snow. Ask who will check the framing before you sign for any of them.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  },
+  {
+   "h": "Plain gable roofs, old chimneys and a few gambrels",
+   "p": "Most of Wilmington's older houses were built plainly, and that shapes the roof work they need today. A 1981 state historical survey found that the earliest surviving houses date from about 1715 to 1735. Center-chimney and paired-chimney houses are common from the colonial years, and some have a chimney set off the ridge, a hint that a small cottage was enlarged later. Gambrel roofs are rare: the survey records one house from 1725 and one cottage. From the 1830s on, simple gable-roofed houses with a side hall lined Chestnut, Lowell and Woburn Streets and Middlesex Avenue. Modest Queen Anne houses were the most common type between 1870 and 1915. An off-ridge chimney is worth a close look before reroofing. When a chimney comes through the slope instead of the peak, water runs down against its uphill side, so the flashing there does more work. On a house that grew in stages, ask the roofer to check whether the decking changes from one section to the next, and to price new boards by the sheet or foot.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/wmg.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Wilmington (1981)"
+  }
+ ]
+}

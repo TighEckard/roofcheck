@@ -1,0 +1,27 @@
+{
+ "key": "Landover|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",
+ "src": "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/when-permit-required",
+ "src_name": "Prince George's County DPIE, When Is a Permit Required?",
+ "facts": [
+  "Landover permits are handled by Prince George's County, not by a city hall.",
+  "The county's list says replacing roof shingles needs no permit and no plans when no structural repair is involved.",
+  "Replacing roof sheathing is listed separately and needs a building permit with plans.",
+  "The county lists its offices at 1301 McCormick Drive, Largo, MD 20774."
+ ],
+ "faq": "Prince George's County, which handles permits for Landover, says no permit is needed to replace roof shingles without structural repair, but replacing roof sheathing needs a building permit and plans.",
+ "notes": [
+  {
+   "h": "County repair loans that can cover a Landover roof",
+   "p": "Two repair programs on the Prince George's County housing page mention roof work, and both are for people who live in the home they own. The Housing Rehabilitation Assistance Program lends up to $60,000 at 0% interest with no monthly payment, and it counts roof repairs as safety and code work. You must be current on the mortgage, property taxes and insurance, and household income has to fall within the program limits. A recent bankruptcy, a current lien or a mortgage larger than the home's value rules you out. The Home Ownership Preservation Program includes roofing and gutters in its services. It offers up to $30,000, or up to $50,000 for households below 50% of area median income. That one starts with an inquiry, and applications go only to people on the inquiry list. When checked in December 2026, the page did not say whether either program was taking new applicants. Ask that first, and wait for written approval before you sign a roofing contract you expect a program to pay for.",
+   "src": "https://www.princegeorgescountymd.gov/departments-offices/housing-community-development/community-grants-and-programs/housing-rehabilitation-assistance-programs",
+   "src_name": "Prince George's County, Housing Rehabilitation Assistance Programs"
+  },
+  {
+   "h": "Snow, wind and ice figures on the county's code table",
+   "p": "Landover homes fall under Prince George's County's residential design table, a one-page sheet kept on a Maryland state website. It gives a ground snow load of 35 pounds per square foot and a wind entry that reads 90/115, so ask the county which of the two figures to use. It rates weathering as severe. It also answers yes to ice barrier underlayment, the extra membrane at the eaves that helps stop water backing up behind an ice dam from reaching the wood deck. A footnote explains that a yes is meant for places with a history of local damage from ice damming. The copy online is a scan with no visible date or code edition, so treat the numbers as a starting point and ask the county which values apply today. For a shingle job, turn the table into two questions for your estimate. Is ice barrier at the eaves included, and how far up the slope does it run? What wind rating does the shingle carry, and does the nailing pattern in the quote match what the manufacturer needs for that rating?",
+   "src": "https://www.dllr.state.md.us/labor/build/doc/irc-table-princegeorges.pdf",
+   "src_name": "Maryland Department of Labor, Prince George's County residential code design table"
+  }
+ ]
+}
