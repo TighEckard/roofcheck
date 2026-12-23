@@ -1,0 +1,27 @@
+{
+ "key": "Riviera Beach|FL",
+ "office": "City of Riviera Beach Building Division",
+ "src": "https://rivierabch.com/government/development/building",
+ "src_name": "City of Riviera Beach, Building Division",
+ "facts": [
+  "Roofing is one of the inspection types the city lists, and inspection requests are sent by email.",
+  "Roof permits from 2021 onward can be looked up in the city's Citizen Self Service portal; older ones need an emailed records request.",
+  "Some single-family work valued under $7,500 may be exempt from a permit, but not structural work or work in a flood hazard area, and the exemption must be requested in writing.",
+  "Single-family building permits expire one year after issue or when the next Florida Building Code edition takes effect, whichever is later, unless extended."
+ ],
+ "faq": "Plan on a permit: the city issues roof permits and inspects roofing, and its small-job exemption has to be requested in writing.",
+ "notes": [
+  {
+   "h": "The August 2003 tornado that ended in Riviera Beach",
+   "p": "Late in the afternoon of August 7, 2003, a tornado rated F1 formed in Palm Beach Gardens and moved south into Riviera Beach. The National Weather Service lists it from 4:30 to 4:40 p.m. Eastern Standard Time, with a path 4 miles long and 300 yards wide. Roofs on many Riviera Beach houses and businesses were damaged, and a semi-trailer was overturned on Interstate 95. Along the full path, which includes the Palm Beach Gardens section, 58 homes were destroyed, 21 had major damage and 150 had minor damage. There were 28 minor injuries and no deaths. The weather service put the cost at $70 million to $80 million. A weaker F0 tornado had touched down in Jupiter about 20 minutes earlier. If you are buying a house or commercial building that stood here in 2003, ask when the roof was last replaced and whether the repair had a permit. The city can search its older records if you email the property address.",
+   "src": "https://www.weather.gov/mfl/2003aug07",
+   "src_name": "National Weather Service Miami, Palm Beach County tornadoes of August 7, 2003"
+  },
+  {
+   "h": "Older blocks, delayed maintenance and storm damage",
+   "p": "A federal housing grant draft that Riviera Beach posted for public comment in September 2024 gives a frank picture of the city's homes. In the three block groups of census tract 13.02, more than 81% of the housing was built before 1980. In tract 14.04 the share was between 23% and 45%, so the age of a roof structure depends a lot on where you are. In the oldest areas, 53% to 67% of households had at least one common housing problem. The draft says hurricanes and tornadoes had left compromised roofs, mold and rotting window frames, and it points to maintenance put off for years. It also reports $3.6 million in damage to Riviera Beach rental properties from Hurricane Irma in 2017. The city's community development corporation is credited with $1.65 million in repairs, mainly for elderly or disabled owners with low incomes. The document was a draft application, so call to ask what help is open now. For a pre-1980 home, have the decking and attic framing inspected, not only the surface.",
+   "src": "https://rivierabch.com/filestorage/24577/100445/Draft_For_Public_Comment_HUD_FY24_PRO_Housing_Program_Grant_Application_Pathways_Home_9-27-2024.pdf",
+   "src_name": "City of Riviera Beach, Pathways Home draft HUD grant application (September 2024)"
+  }
+ ]
+}

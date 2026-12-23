@@ -1,0 +1,28 @@
+{
+ "key": "Westchester|FL",
+ "office": "Miami-Dade County Building (unincorporated area)",
+ "src": "https://www.miamidade.gov/permits/exemptions.asp",
+ "src_name": "Miami-Dade County, Permit Exemptions",
+ "facts": [
+  "Westchester has no city hall of its own, so Miami-Dade County's permit rules apply.",
+  "The county exempts small roof covering repairs only when a licensed roofing contractor does them, the job covers no more than two roofing squares, and labor and materials total $2,000 or less.",
+  "Painting a roof is exempt, but a waterproofing roof coating needs a permit.",
+  "Re-applying a maintenance coating to an existing roof is exempt for homes, within a $5,000 limit on all such exempt work in any 12 months.",
+  "An exemption does not excuse work that breaks the Florida Building Code."
+ ],
+ "faq": "Yes for a full replacement: Miami-Dade County only exempts small roof covering jobs by a licensed roofing contractor, up to two roofing squares and $2,000.",
+ "notes": [
+  {
+   "h": "From a 1955 subdivision to a full suburb",
+   "p": "A Miami-Dade County planning memo traces how Westchester filled in. Olympic Heights, dating from 1924, is the only residential subdivision it ties to the 1920s. The real start came in 1955, when a subdivision named Westchester opened the postwar boom. Miracle Manor, Mirador, Westchester Park and Town Park followed in the 1960s. Tropical Park was a horse racing track before it reopened as a county park in 1979. The memo also notes that people draw the community's western edge in different places, at SW 87th Avenue or as far out as SW 117th. For a roof project, the subdivision name is a good first clue to age. A house from the first wave is around 70 years old and has probably been through several roofs, additions and enclosed carports. Look up the year it was built and the permits on file with the county, then ask each bidder to check the deck from inside the attic. Where an addition meets the original house, have the joint between the two roofs inspected closely.",
+   "src": "https://www.miamidade.gov/planning/library/reports/nb3-history-of-westchester.pdf",
+   "src_name": "Miami-Dade County Planning, History of Westchester"
+  },
+  {
+   "h": "Irma just across the Palmetto: 93 mph at West Miami",
+   "p": "No wind station in Westchester itself appears in the National Weather Service's table for Hurricane Irma, but two on the east side of the Palmetto Expressway help fill in the picture. In West Miami, a WeatherBug station recorded sustained wind of 68 mph at 11:40 in the morning and a top gust of 93 mph. In South Miami, another one caught a gust of 80 mph at 1:37 in the afternoon, then failed before the storm reached its peak there. Because of that failure the two gusts cannot be compared directly, and neither one is a figure for your street. If you are looking at an older roof, start with the parts that wind works on first: edges, ridge caps, vents and any flat section over a porch or addition. Ask the seller or your own files what was fixed after September 2017, and compare that with the permits the county has on record.",
+   "src": "https://www.weather.gov/mfl/hurricaneirma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  }
+ ]
+}

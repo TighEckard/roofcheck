@@ -1,0 +1,23 @@
+{
+ "key": "Fleming Island|FL",
+ "notes": [
+  {
+   "h": "Clay County's design wind numbers",
+   "p": "Fleming Island has no city hall, so the building rules come from Clay County. The county publishes a short wind table that sorts buildings by how much harm a failure would cause. Most buildings, which would include an ordinary house, fall in Category II, with a design wind speed of 130. Low-risk structures such as minor storage buildings and screen enclosures are in Category I at 120. Large assembly venues and some utilities are Category III at 140. Essential facilities, such as fire stations and emergency shelters, are Category IV at 140, and a footnote raises that to 150 east of State Road 21. The page does not print a unit, and it does not discuss roofing directly. Still, the table is useful when you compare bids. Ask each roofer to write the design wind speed on the quote, along with the approval number for the shingle, tile or metal system and the nailing pattern that goes with it. A building owner with a church hall, clinic or similar property should ask the county which category applies first.",
+   "src": "https://www.claycountygov.com/government/building/affidavits-forms-and-miscellaneous-information/wind-zones",
+   "src_name": "Clay County, Wind Zones"
+  },
+  {
+   "h": "What Irma's gauges showed around Orange Park",
+   "p": "Hurricane Irma reached Clay County in September 2017 with both heavy rain and strong gusts. The National Weather Service report does not list a Fleming Island station, so the closest numbers come from neighbors. A rain gauge 1.8 miles west-southwest of Orange Park collected 11.03 inches, and Green Cove Springs had 10.48 inches. The naval air station weather station, listed under Orange Park, recorded a peak gust of 69 mph. Across the county, the report describes widespread wind damage, with trees and power lines down and some structures damaged. It also calls the flooding along the St. Johns River and Black Creek historic, with several helicopter rescues on Black Creek. The figures were marked preliminary. Close to a foot of rain is a long test for valleys, pipe boots and wall flashing, even where every shingle stays in place. After a storm like that, look in the attic with a flashlight while the wood is still damp. Dark rings around nails or vents can point to a leak before a ceiling stain appears.",
+   "src": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+   "src_name": "National Weather Service Jacksonville, Hurricane Irma storm report"
+  },
+  {
+   "h": "Clay County's 2024 home repair grant",
+   "p": "Roof repair or replacement was on the list when Clay County opened a home rehabilitation grant in 2024. The money came through the federal Community Development Block Grant program. Applicants had to own their home and have a low to moderate income. Besides roofs, the grant could go toward heating and cooling, electrical work, plumbing and changes that make a home accessible. News4Jax reported on September 16, 2024 that applications were being taken online until October 31 of that year. The county also held evening help sessions at its libraries, including one at the Fleming Island Library on October 3. That deadline has passed, and the article gave no dollar limit per home. We did not find proof of a round open now, so treat this as a sign of what the county has offered and not as a current promise. The housing staff number in the article is 904-529-4256. Ask whether a new round is planned, and whether work started before approval would be left out.",
+   "src": "https://www.news4jax.com/news/local/2024/09/16/clay-county-now-accepting-applications-for-home-rehabilitation-grant",
+   "src_name": "News4Jax, Clay County now accepting applications for home rehabilitation grant (September 16, 2024)"
+  }
+ ]
+}

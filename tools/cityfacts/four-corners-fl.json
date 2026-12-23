@@ -1,0 +1,34 @@
+{
+ "key": "Four Corners|FL",
+ "office": "Depends on your county: Lake, Orange, Osceola or Polk. Polk County permit office in Bartow, (863) 534-6080",
+ "src": "https://www.polkfl.gov/?p=428",
+ "src_name": "Polk County, What work does and does not require a permit?",
+ "facts": [
+  "Four Corners has no city permit office, so check which of the four counties your parcel is in; the facts below are for the Polk County side only.",
+  "Polk County requires a permit for all re-roofing, including on mobile homes and park trailers.",
+  "Minor repairs under 25 percent of the roof do not need a Polk permit, but the county's officials make that call.",
+  "Polk's in-progress inspection must be scheduled at least one business day ahead and cannot be skipped or combined with the final.",
+  "A re-roof affidavit must be on site for the Polk final inspection, or it fails."
+ ],
+ "faq": "It depends on your county: Polk requires a permit for all re-roofing, Osceola's policy covers repairs over 100 square feet, and owners on the Lake or Orange side should call their own county.",
+ "notes": [
+  {
+   "h": "On the Osceola side: what the county inspects",
+   "p": "If your tax bill comes from Osceola County, its roofing policy, dated August 2020, is the one to start with. It says roof repairs larger than 100 square feet need a permit. It also says a repair covering more than 25% of the roof means the whole roof must be replaced under a permit. Ask whether that second rule has been updated, since the document is several years old. A re-roof goes through three checks: sheathing, then dry-in and flashing, then the final. The first two can be done while work is under way, in person or by live video or drone. Before that visit, the crew may strip the old roof, renail the deck, dry it in and lay up to half of the shingles, at the contractor's own risk. The final cannot be booked until the earlier checks are approved and the dumpster is gone. Owners who live elsewhere should ask for the permit number and check each result online or by phone before making the last payment.",
+   "src": "https://www.osceola.org:443/core/fileparse.php/2731/urlt/082020_Roofing-Requirements.pdf",
+   "src_name": "Osceola County, Roofing Requirements (August 2020)"
+  },
+  {
+   "h": "Nearly half the homes had no full-time household",
+   "p": "Four Corners is an unusual housing market, and the numbers show it. A University of Florida profile built on 2017 to 2021 census survey data counts 30,364 housing units but only 16,028 occupied ones. The other 14,336 were classed as vacant, which is about 47%. The profile does not say how many of those are vacation homes. The mix of buildings is wide too: 16,767 single-family homes, 11,339 multi-family units and 2,214 mobile homes. In 2010 the area had 20,807 units, so close to 10,000 were added in roughly a decade. For roofs, an empty house is the main worry, because a small leak can run for weeks before anyone sees it. If you own a place here and live somewhere else, arrange for someone to check ceilings and the attic after each big storm, and have them send dated photos. Owners in attached buildings should find out in writing whether the association or the unit owner is responsible for the roof before a problem comes up.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2021/CENPLACE2021/6951_Four_Corners_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Four Corners CDP profile (ACS 2017-2021)"
+  },
+  {
+   "h": "The May 2019 storm at Polo Park West",
+   "p": "A burst of heavy rain and wind hit part of Four Corners in May 2019, and FOX 35 reported on the damage on May 15. Two homes had roof damage, and one resident lost the roof over a porch. Many others lost awnings and trees. Some of the damage was at Polo Park West, a little over a mile from the other affected spot. Near the Lake Magic RV resort, a wall behind a store was damaged and an RV with six people inside tipped over. They came away with cuts and bruises, and nobody was reported seriously hurt. The article gives no wind speed or tornado rating, so we cannot say how strong the gusts were. What stands out is which parts failed: porch roofs and awnings, the light add-ons. Have those looked at separately from the main roof. Check how posts are anchored, how the cover is fastened to the house and whether the joint is flashed. If an attached cover tears away, it can leave an opening in the wall or roof edge behind it.",
+   "src": "https://www.fox35orlando.com/news/storm-causes-terrible-damage-to-four-corners-neighborhood",
+   "src_name": "FOX 35 Orlando, Storm causes terrible damage to Four Corners neighborhood (May 15, 2019)"
+  }
+ ]
+}
