@@ -1,0 +1,31 @@
+{
+ "key": "Cumberland|MD",
+ "office": "City of Cumberland Department of Community Development",
+ "src": "https://www.alleganygov.org/DocumentCenter/View/270/Frequently-Asked-Questions---Building-Codes-Etc-PDF",
+ "src_name": "Allegany County, Frequently Asked Questions, Building Codes",
+ "facts": [
+  "Allegany County's building code office covers unincorporated areas only. For a project inside Cumberland, the county tells applicants to contact the city's own development office.",
+  "The county page does not mention roofing, so ask the city whether your job needs a permit."
+ ],
+ "faq": "Ask the City of Cumberland's development office: Allegany County says it does not handle projects inside the city, and its page does not mention roofing.",
+ "notes": [
+  {
+   "h": "Slate and tile on the West Side",
+   "p": "A 1976 survey of Cumberland's West Side recorded a wide mix of roofs. It covers streets such as Washington, Fayette, Cumberland and Greene, with buildings from before 1858 up to about 1940 and a last building boom in the 1920s. The surveyors noted a slate mansard on Fayette Street, slate in the gables on Avirett Street, a tile-roofed cottage on Washington Street and a hipped roof in green tile. They also recorded a conical tower and houses with many roof angles. Those notes are about 50 years old, so some coverings may have been swapped since. They do tell you what may sit under or beside newer shingles. On a mansard, the steep face and the flatter top are really two roofs, and each needs its own line in a quote. On a house with many angles, count the valleys, because that is where labor adds up. If you still have slate or tile, get a repair price from someone who works with it before you accept a tear-off.",
+   "src": "https://apps.mht.maryland.gov/Medusa/PDF/Allegany/AL-IV-A-145.pdf",
+   "src_name": "Maryland Historical Trust, West Side Historic District survey, AL-IV-A-145 (1976)"
+  },
+  {
+   "h": "If the street can see it, the commission may review it",
+   "p": "Cumberland's historic area rules turn on what can be seen. Section 25-302 of the city code calls for a certificate of appropriateness before exterior changes to a designated landmark, or to a building in a designated district, when any part is visible from a public way. The chapter has no separate rule for replacing a roof. Routine maintenance that has no material effect on the property's significance is left alone. A completed application counts as approved if the commission has not acted in 45 days, unless more time was agreed. A refusal is costly, because the same request cannot come back for a year. Roofs do appear in one other place: letting a roof decay until it is hazardous can be treated as demolition by neglect. So ask the city two things before ordering materials. Is your address designated, and does it see your plan as maintenance or as a change? This text was read on a code website, so confirm the current wording with the city.",
+   "src": "https://www.zoneomics.com/code/cumberland-MD/chapter_11",
+   "src_name": "Zoneomics copy of the City of Cumberland code, Historic Area Regulations"
+  },
+  {
+   "h": "A city roof program opened in May 2025",
+   "p": "Cumberland has run a program that replaces roofs for some homeowners, paid for by the state housing department. WCBC Radio announced it as open on May 4, 2025. The house had to be an owner-occupied single-family home in the city's Sustainable Communities area, with an assessed value under $100,000. Household income could be no more than 50 percent of the area median, and proof was required. Elderly, disabled and veteran applicants had priority, and not everyone would be accepted. For those chosen, the city collected three quotes and paid the contractor by check when the work was done. The report gave no dollar limit and no closing date, so this round may be over. Ask the Community Development Department, on the lower level of City Hall, whether money is available now and whether the limits have changed. Look up your assessed value before you go, since that one number can rule you out. Hold off on signing with anyone, because the city gathered the quotes itself.",
+   "src": "https://www.wcbcradio.com/archives/archiv/cumberland-roof-replacement-program-is-now-open",
+   "src_name": "WCBC Radio, Cumberland Roof Replacement Program is now open (May 4, 2025)"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Arbutus|MD",
+ "office": "Baltimore County Department of Permits, Approvals and Inspections",
+ "src": "https://www.baltimorecountymd.gov/departments/pai/application/addition-alteration-modification",
+ "src_name": "Baltimore County, Addition, Alteration or Modification permits",
+ "facts": [
+  "Arbutus has no city government of its own; Baltimore County issues the building permits.",
+  "The county says siding and roof repair do not need a permit. Its page does not address a complete roof replacement.",
+  "Exterior work on a county landmark or inside a county historic district does need one.",
+  "Contractors altering a home must supply a Maryland Home Improvement License number."
+ ],
+ "faq": "Baltimore County, which issues permits for Arbutus, says roof repair needs no permit, but its page does not address full replacement, so call 410-887-3900 to confirm.",
+ "notes": [
+  {
+   "h": "The tornado that started in Arbutus",
+   "p": "At 8:45 p.m. on June 5, 2024, a tornado touched down in Arbutus and headed east. The National Weather Service rated it EF-1, with peak winds estimated at 105 mph. It covered 3.3 miles, was up to 175 yards wide, and ended in West Baltimore at 8:57. Nobody was hurt. The survey lists Selford Road, Francis Avenue, Ingate Terrace, Elm Road and Oregon Avenue among the places on the route. Near Selford Road, a large oak landed on a house and two cars. Elsewhere on the path, warehouse roofs lost big sheets of covering and pieces of flashing. If your home is near those streets and the roof is older than the storm, have the edges and flashing checked, since a small lift can go unnoticed for years. Ask the seller about June 2024 if you are buying there. The weather service page makes a useful attachment to any question about when damage began, though it does not prove that your own roof was hit.",
+   "src": "https://weather.gov/lwx/June052024Tornado",
+   "src_name": "National Weather Service Baltimore/Washington, June 5, 2024 tornadoes"
+  },
+  {
+   "h": "Kit houses and attached homes",
+   "p": "The Arbutus area still has several houses that were ordered from a Sears catalog. A state Sustainable Communities application, approved in September 2021, mentions these kit homes along with houses from before 1900 and the early 1900s. It covers Arbutus, Halethorpe and Relay together, so its numbers are not for Arbutus alone. Across that area, 50.08 percent of housing units were detached houses and 27.80 percent were attached. The application says nothing about roofs. The split still helps when you plan a job. In an attached house, your shingles may run straight into the neighbor's, so ask how the roofer will finish the joint and who pays if it leaks later. In a very old or kit house, ask for the price of replacing deck boards by the foot before the tear-off starts. The same document says Relay is a county historic district, so owners on that side should check whether their address is inside it before changing materials.",
+   "src": "https://dhcd.maryland.gov/Communities/Approved%20Sustainable%20Communities/Arbutus-Application.pdf",
+   "src_name": "Maryland DHCD, Arbutus Sustainable Communities application (approved September 2021)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Norton|MA",
+ "office": "Town of Norton Inspections Department",
+ "src": "https://www.nortonma.org/building-inspector/pages/building-permit-application-procedures",
+ "src_name": "Town of Norton, Is a building permit required?",
+ "facts": [
+  "Norton lists roofing among the jobs that need a building permit.",
+  "Replacing a few damaged shingles counts as an ordinary repair and needs no permit. Re-shingling the entire roof does need one.",
+  "If you are not sure whether a job is an ordinary repair, the town says to ask the Inspections Department."
+ ],
+ "faq": "Yes. Norton requires a building permit to re-shingle an entire roof, but not to repair a few damaged shingles.",
+ "notes": [
+  {
+   "h": "October 23, 2018: a tornado from Freeman Street to Reservoir Street",
+   "p": "Norton has had a confirmed tornado in recent memory. On the afternoon of October 23, 2018, an EF1 touched down on Freeman Street at about 4:13 p.m. and tracked northeast to Reservoir Street. The National Weather Service put its winds at 90 to 95 mph. Several trees and branches came down on homes. If you own or are buying a house near that track, ask what was repaired afterward and whether there is paperwork. A roof can be patched well on the outside and still have a cracked rafter or a stained patch of decking in the attic. Take a flashlight up and look for newer lumber, split framing, or daylight around a repair. The time of year is worth noting too, since this one came in late October, well past summer. Have large limbs over the house checked by an arborist, and keep dated photos of the roof from all sides. They give you a before picture if a tree ever lands on it and you need to file a claim.",
+   "src": "https://www.cbsnews.com/boston/news/tornado-lincoln-rhode-island-national-weather-service-norton-storm-damage/",
+   "src_name": "CBS Boston, Tornado Touched Down In Norton, National Weather Service Confirms"
+  },
+  {
+   "h": "From lean-to farmhouses to summer cottages at Norton Grove",
+   "p": "Norton's older houses are spread across several villages, and the roof you have often depends on which one you live in. A state survey found almost a dozen Colonial-period houses, the earliest dated 1697. Several, on North Washington, Smith and Burt Streets, were built with a lean-to as part of the frame. Barrowsville gained a good number of square Colonial Revival houses with pyramid-shaped hip roofs after 1900. Norton Grove began as very modest one-story summer cottages in the late 1910s and 1920s. These call for different questions. On a lean-to house, measure the pitch of the long rear slope, because a shallow section may need a different underlayment or covering than the front. On a former summer cottage, ask whether the rafters and insulation were ever upgraded for winter use before you add weight or a second layer. On a Barrowsville hip roof, count the hip lines, since cap shingles and cutting waste add to the material order. The survey describes building types, so confirm your own house's age separately.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/nrt.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Norton"
+  }
+ ]
+}

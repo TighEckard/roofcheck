@@ -1,0 +1,26 @@
+{
+ "key": "Acton|MA",
+ "office": "Town of Acton Building Department",
+ "src": "https://actonma.gov/m/faq?cat=13",
+ "src_name": "Town of Acton, Building Department FAQs",
+ "facts": [
+  "Acton's Building Department lists roofing among the work that needs a building permit. Ordinary repairs do not need one.",
+  "Applications go through the town's OpenGov system, and you need to create an account first.",
+  "Questions go to 978-929-6633 or building@actonma.gov."
+ ],
+ "faq": "Yes. Acton's Building Department lists roofing among the work that needs a building permit; ordinary repairs are exempt.",
+ "notes": [
+  {
+   "h": "Solar rules for Acton's historic districts, November 2025",
+   "p": "If your house is in one of Acton's historic districts, plan the roof and the solar panels together. The Historic District Commission's guidelines, dated November 20, 2025, do not allow panels on a roof surface that directly faces the street. A side slope that can be seen from the street may be accepted, more so when the view is partly blocked. Panels must lie parallel to the roof and sit no more than four inches above it unless you can show that more is needed. Wiring and conduit have to be hidden. Slate or wood shingles that can be seen from the street and help define the house may not be removed or covered. Approval also comes with a condition: the panels must come off once they are no longer in use. Before you pay for a new roof timed around solar, ask the commission which slopes it would accept. Then have the installer draw the array on those slopes only, with the height above the shingles marked.",
+   "src": "https://acton-ma.gov/DocumentCenter/View/6919/HDC-SOLAR-GUIDELINES",
+   "src_name": "Town of Acton, Historic District Commission Guidelines for Solar Installations"
+  },
+  {
+   "h": "Older houses in South and West Acton",
+   "p": "Acton's older houses are not spread evenly, and a state survey from 1980 explains why. Between 1830 and 1870 the main new growth was in the villages of South Acton and West Acton, and most houses built then were two stories with a side-hall plan. Smaller side-hall cottages came next. From 1870 to 1915 the same plan carried on with late Italianate and Queen Anne trim. The grandest houses of that time were in the Second Empire style, mostly at the edges of those two villages. Earlier homes were usually two stories around a central chimney, and the survey knew of only one gambrel roof from before 1775. A large chimney in the middle of the roof makes its flashing a main place to check for leaks, so ask for that work to be itemized. On any house from these periods, have the crew look at the decking from the attic before the price is final, and agree on a cost per sheet for boards that need replacing.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/archives/act.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Acton (1980)"
+  }
+ ]
+}
