@@ -1,0 +1,26 @@
+{
+ "key": "Winchester|MA",
+ "office": "Town of Winchester Building Department",
+ "src": "https://www.winchester.us/DocumentCenter/View/86/Fee-Schedule-PDF---Updated-March-2026",
+ "src_name": "Town of Winchester, Building Department Fee Schedule (updated March 2026)",
+ "facts": [
+  "For one and two family homes, Winchester charges $18 per $1,000 of estimated construction cost, rounded up to the next $1,000, with a $50 minimum. These fees took effect April 1, 2026.",
+  "The fee is doubled when work starts without a permit.",
+  "The schedule does not list roofing as its own item. Ask the Building Department at 781-721-7115 how a roof job is charged."
+ ],
+ "faq": "Winchester's fee schedule does not list roofing separately, so confirm with the Building Department at 781-721-7115 before work starts; the fee is doubled for work begun without a required permit.",
+ "notes": [
+  {
+   "h": "Rangeley's heritage district leaves most re-roofing alone",
+   "p": "Winchester has a heritage district bylaw, and Rangeley Park is one of the districts under it. Changes to a house there can need a project proposal, a public hearing and a certificate. Most roof work should not. The bylaw leaves roof color out of review in every heritage district. It also excludes ordinary repair or replacement that does not substantially change how the outside looks, along with gutters and downspouts. Parts that cannot be seen from a public way are exempt too. Rangeley adds its own exclusion for roofing materials that do not materially alter the style, design or appearance of the house. Solar panels there are excluded only when they are off the prominent front and out of a prominent yard. A new dormer or a very different covering is worth asking about first. Get the answer in writing before you order. If the commission does not act within 45 days, the certificate counts as issued.",
+   "src": "https://ecode360.com/42152372",
+   "src_name": "Town of Winchester Code, Chapter 19, Heritage Districts"
+  },
+  {
+   "h": "Design snow and wind numbers for Winchester roofs",
+   "p": "Before you add weight to a Winchester roof, look at two snow numbers. The 10th edition of the Massachusetts code lists a ground snow load of 40 pounds per square foot for the town and a minimum flat roof snow load of 30. The larger of the calculated load and that minimum is the one a designer must use. Wind is listed by risk category, from 109 mph in the lowest to 132 mph in the highest, with 119 and 127 between them. The table sets the design figures for the town. It does not say what an existing roof can carry, and an older frame may have been built without them. That is the point to raise if you plan to move from asphalt to slate or tile, or to add solar panels. Ask for a structural check of the rafters as a separate line in the quote, and bring the result to the Building Department.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  }
+ ]
+}

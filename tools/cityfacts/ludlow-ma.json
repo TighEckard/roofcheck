@@ -1,0 +1,28 @@
+{
+ "key": "Ludlow|MA",
+ "office": "Town of Ludlow Building Department",
+ "src": "https://ludlow.ma.us/wp-content/uploads/sites/2/2025/04/2023-2-23-Building-Permit.pdf",
+ "src_name": "Town of Ludlow, Building Permit fee sheet (file dated February 23, 2023)",
+ "facts": [
+  "Ludlow's building permit fee sheet, in a file dated February 23, 2023, lists residential roofing at a flat $75.",
+  "Commercial roofing and minor roof repairs are $11 per $1,000 of cost, with a $200 minimum.",
+  "A copy of the contract must come with every permit application.",
+  "Starting work without a permit doubles the fee, and a reinspection costs $50.",
+  "Fees may have changed since then. Call (413) 583-5600, ext. 1210, to check."
+ ],
+ "faq": "Yes, plan on one: Ludlow's building permit fee sheet lists residential roofing at a flat $75 (file dated February 23, 2023), and a copy of the contract must come with the application.",
+ "notes": [
+  {
+   "h": "Towers, gambrels and hip roofs in the mill village",
+   "p": "The streets around Ludlow's old mill complex have a wide mix of roof shapes. The Ludlow Village Historic District is described in a National Register nomination that lists 20 detached private homes, most of them built between 1905 and 1925. On Park Place there is a house with a cone-roofed corner tower and a hip roof, and another with a gambrel roof and three shed dormers at the back. A Winsor Street house pairs a hip roof with a turret and a wraparound porch. The Hubbard Memorial Library has a conical slate roof with a copper cap. The form lists slate, asphalt and wood shingle among the roofing materials. Shapes like these change the cost of a job. Cones, turrets and dormers mean more cutting, more flashing and more waste than a plain gable of the same size. Ask for the tower and each dormer to be priced as separate lines. The nomination records history and does not set local rules, so ask Town Hall if any review applies to your address.",
+   "src": "https://npgallery.nps.gov/GetAsset/d7f59744-113e-460f-bdf5-417543023867",
+   "src_name": "National Park Service, Ludlow Village Historic District nomination form"
+  },
+  {
+   "h": "Ludlow's 35-pound snow figure works both ways",
+   "p": "In the Massachusetts building code, Ludlow has the same snow number in two columns. The 10th edition's Table 1604.11 gives the town a ground snow load of 35 pounds per square foot and a minimum flat roof snow load of 35 as well. The code tells the designer to use the larger of that minimum or the roof load calculated from the ground figure, so a flat roof design under this table does not go below 35. Sites higher than the town's mean elevation get a larger ground figure. For wind, the basic speed ranges from 107 to 129 mph across the four building risk categories. The table belongs to the structural chapter. Small homes also have a separate residential volume, so check with the building inspector which one governs your project. The flat roof minimum is worth raising if you have a low-slope porch, garage or rear addition. When its old covering comes off, have someone look at the joists for sagging or rot, because that is the cheapest moment to fix the framing.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Westford|MA",
+ "office": "Town of Westford Building Department",
+ "src": "https://westfordma.gov/DocumentCenter/View/50/Fee-Schedule-PDF",
+ "src_name": "Town of Westford, Building Department Fee Schedule",
+ "facts": [
+  "Westford's building fee schedule has a residential permit category for siding, roofing and windows.",
+  "Work started without a permit is charged a triple fee, according to the schedule.",
+  "The schedule lists re-inspections at $80 each.",
+  "The posted schedule is dated March 1, 2004, so confirm current amounts with the Building Department at (978) 692-5527."
+ ],
+ "faq": "Yes, plan on one: Westford's fee schedule lists roofing in a residential permit category with siding and windows, and it charges a triple fee for work started without a permit.",
+ "notes": [
+  {
+   "h": "Snow and wind figures for Westford in the state code",
+   "p": "Westford carries a heavier snow number than some towns closer to Boston. The structural chapter of the Massachusetts code, 10th edition, lists a ground snow load of 50 pounds per square foot for the town and a minimum flat roof snow load of 35. For comparison, Stoneham and Winchester are listed at 40 and 30. Height matters as well. If a site is above the town's mean elevation, the ground figure goes up by 0.021 pounds per square foot for each extra foot, so a lot 100 feet higher adds about 2.1. Basic wind speeds for Westford run from 107 to 129 mph, depending on the building's risk category. These numbers are for design work on structure, not for choosing a shingle color. They matter most when you change to a heavier roof covering, add solar panels or alter rafters. Ask the building office which figures apply to your house.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  },
+  {
+   "h": "Mill cottages in Graniteville and Forge Village, older houses elsewhere",
+   "p": "Westford's older houses fall into distinct groups, according to a state survey from 1980. In the colonial period most were two-story houses built around a central chimney. After about 1810 to 1820, houses with twin chimneys or chimneys on the rear wall became common. Mill housing came later. Between 1830 and 1870, workers in Graniteville and Forge Village lived mostly in double cottages. Italianate cottages, row houses and double houses followed in the 1870s and 1880s, and Colonial Revival double houses and some four-family rows were built around 1915 to 1925. Bungalows and rustic cabins went up beside the lakes. The report says little about roof coverings, but the layout still helps with planning. A big central chimney means careful flashing where it passes through the roof. A double house may have two owners under one roof, so agree on materials and timing with your neighbor before you sign.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/wsr.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Westford (1980)"
+  }
+ ]
+}

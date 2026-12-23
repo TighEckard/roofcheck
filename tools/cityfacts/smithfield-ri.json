@@ -1,0 +1,32 @@
+{
+ "key": "Smithfield|RI",
+ "office": "Town of Smithfield Building and Zoning Office",
+ "src": "https://www.smithfieldri.gov/departments/building-zoning/frequently-asked-questions",
+ "src_name": "Town of Smithfield, Building and Zoning FAQs",
+ "facts": [
+  "The town's FAQ says a permit is needed before a building or structure is built or enlarged. It does not mention roof replacement, so call (401) 233-1039 to ask.",
+  "A 0.1% levy is added to every permit. For one- and two-family homes it is capped at $50.",
+  "Rhode Island registers general contractors instead of licensing them, and a general contractor cannot legally take work without that registration.",
+  "The FAQ says work over $1,000 must be in writing."
+ ],
+ "notes": [
+  {
+   "h": "Smithfield's line in the state snow and wind table",
+   "p": "Rhode Island's building code lists snow and wind design numbers for each city and town. Smithfield's ground snow load is 40 pounds per square foot, and its flat roof snow load is 30. The basic wind speed depends on the type of building: 113 mph for Risk Category I, 123 for II, 131 for III and 136 for IV. Frost depth is 4 feet. The table is in the state's version of the 2021 International Building Code, and the current revision took effect on December 1, 2025. One- and two-family houses have their own state code, so ask the building office which table applies to your project. These are design values. They do not say that a 123 mph wind has been recorded in town, or that a roof fails at 31 pounds of snow. They come into play when framing is changed, a low-slope addition is built, or slate or solar panels go on a roof that used to carry shingles. For a normal replacement, ask for the shingle's wind rating and the nailing pattern needed to earn it.",
+   "src": "https://rules.sos.ri.gov/Regulations/part/510-00-00-1",
+   "src_name": "Rhode Island Department of State, 510-RICR-00-00-1, Rhode Island Building Code"
+  },
+  {
+   "h": "Mill village houses in Esmond and Georgiaville",
+   "p": "Some of Smithfield's oldest housing was built for mill workers. A 2010 survey of the town's heritage landscapes dates Esmond village to 1813, when a cotton mill and homes for its workers went up. It describes narrow streets lined with modest dwellings, many of them duplexes, and calls the mill housing some of the earliest in the region. In Georgiaville, a large factory, stone boarding houses and other village buildings date from 1853. At the time of the report, Georgiaville was the town's only National Register district, listed in 1985, and Smithfield had no local historic district ordinance. That may have changed, so ask the town before you replace visible materials on an old house. Duplexes bring a practical problem of their own. If two owners share one roof, a new covering on half of it leaves a seam in the middle that can leak. Try to do both sides together, or get the joint drawn and described in the contract. On a very old house, also ask for a price per sheet for decking.",
+   "src": "https://npshistory.com/publications/nha/blackstone-river-valley/hli/smithfield.pdf",
+   "src_name": "Smithfield Reconnaissance Report (2010), Blackstone River Valley heritage landscape inventory, via npshistory.com"
+  },
+  {
+   "h": "The EF2 tornado that crossed towns nearby in 2023",
+   "p": "Providence County had a strong tornado on the morning of August 18, 2023. NOAA's record names Scituate, Johnston and North Providence as the places it hit. Smithfield is not on that list. The track was 9.1 miles long and 250 yards wide. The worst damage was in Scituate, where winds were estimated near 115 mph, enough for an EF2 rating. One home there lost part of its roof, the top of its chimney, windows and a door. In Johnston and North Providence the estimate was 90 to 100 mph, and two North Providence homes were left unfit to live in. The survey team called it the strongest tornado in Rhode Island since 1986. For a Smithfield owner, the lesson is that a tornado in this county can come in the morning, not only on a hot afternoon, so keep phone alerts on overnight. It also helps to have dated photos of all sides of your roof and the chimney. An adjuster can then compare them with whatever a storm leaves behind.",
+   "src": "https://www.ncdc.noaa.gov/stormevents/eventdetails.jsp?id=1120133",
+   "src_name": "NOAA Storm Events Database, EF2 tornado, Providence County, August 18, 2023"
+  }
+ ]
+}

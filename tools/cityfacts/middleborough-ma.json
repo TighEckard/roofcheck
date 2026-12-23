@@ -1,0 +1,23 @@
+{
+ "key": "Middleborough|MA",
+ "notes": [
+  {
+   "h": "The October 2021 nor'easter",
+   "p": "The nor'easter of October 27, 2021 closed nearly 30 Middleborough roads at one point. A day later, at 2 p.m. on October 28, between 23 and 25 percent of Middleborough Gas & Electric customers were still without power. The utility serves Middleborough and Lakeville. The town reported a significant number of downed trees, along with damage to power lines and equipment. Spring, Miller, Chestnut and Purchase Streets were still closed that afternoon. Police and fire took hundreds of calls, but no injuries were reported. The town's update gives no wind speeds and no count of damaged houses. It does show how long help can take when trees are down all over town: crews expected to work on neighborhood outages into the weekend. A roof opened by a limb could sit in the rain for days in that kind of storm. Keep a tarp on hand, know where the attic access is, and photograph any damage from the ground before temporary covering goes on.",
+   "src": "https://middleboroughpolice.com/2021/10/28/update-2-middleborough-officials-provide-update-on-noreaster-response/",
+   "src_name": "Middleborough Police Department, Update #2 on nor'easter response, October 28, 2021"
+  },
+  {
+   "h": "Gambrels, center chimneys and jerkin-head roofs",
+   "p": "Middleborough has roofs from nearly every period of New England building. The Massachusetts Historical Commission's town survey says the earliest surviving houses date from the 1750s and include a gambrel-roofed cottage with a central chimney. Thompson Road has a nearly intact group of center-chimney cottages. Around the town center, the Federal period added two-story houses with hip roofs. After 1900 came Craftsman cottages with hip, gambrel or jerkin-head roofs, which are gables with the peak clipped back, plus flared eaves and exposed rafters. Bungalows with similar roofs followed between 1915 and 1940. Each shape has its own trouble spot. On a center-chimney cottage, it is the flashing where a large chimney passes through the ridge. On a gambrel, it is the break between the steep lower slope and the flatter upper one. Exposed rafter tails can rot at the ends. Ask for a written line on each of these details when you compare estimates for an older house here.",
+   "src": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/mid.pdf",
+   "src_name": "Massachusetts Historical Commission, Reconnaissance Survey Town Report: Middleborough"
+  },
+  {
+   "h": "Design loads for Middleborough roofs",
+   "p": "The state building code gives Middleborough its own line in Table 1604.11. The 10th edition lists a ground snow load of 30 pounds per square foot and a minimum flat roof snow load that is also 30. The basic wind speed is 126 mph for Risk Category II, which is where ordinary houses fall. Category I structures use 117 mph, and the highest group, Category IV, uses 139 mph. Two adjustments are worth knowing. If a site sits above the town's mean elevation, the ground snow figure goes up. The design roof load is also the larger of the calculated value and the 30-pound minimum, so a low-slope porch or addition cannot be designed for less than that minimum. New shingles alone do not change the frame. Ask about these values if the crew finds cracked rafters, if you want solar panels, or if a flat section sags or holds water. Those are structural questions that an engineer or the building inspector can answer with these numbers.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 10th edition building code, Chapter 16 (Table 1604.11)"
+  }
+ ]
+}
