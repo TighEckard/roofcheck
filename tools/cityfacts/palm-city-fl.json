@@ -1,0 +1,27 @@
+{
+ "key": "Palm City|FL",
+ "office": "Martin County Building Department",
+ "src": "https://www.martin.fl.us/resources/checklist-new-roof-requirement",
+ "src_name": "Martin County, checklist of new roof requirements",
+ "facts": [
+  "Palm City is unincorporated, so Martin County issues the permit.",
+  "The county checklist asks for a permit application, a re-roof certification form, product approvals and a roofing material list.",
+  "A windstorm loss mitigation affidavit is needed only if the existing structure is worth more than $300,000.",
+  "For tile roofs, the county also wants product approval for the adhesives and details of how field, ridge and hip tiles are attached."
+ ],
+ "faq": "Yes. Palm City is unincorporated, so you apply to Martin County, which publishes a checklist for new roofs.",
+ "notes": [
+  {
+   "h": "The Milton tornado that started at Palm City",
+   "p": "On October 9, 2024, during Hurricane Milton, a tornado crossed the Palm City area. The National Weather Service rated it EF2, with a top wind estimated at 125 mph. Its survey puts the start at Palm City at 5:00 PM and the end at Fort Pierce at 5:50 PM, a path of 31.6 miles and up to 300 yards wide. No deaths or injuries were listed. The worst damage was south of SW Kanner Highway, where a large, newer home lost nearly all of its roof. Along Citrus Boulevard, damage to homes and plants pointed to winds of about 85 to 105 mph. A gas station canopy near SW Martin Highway and SW 42nd Avenue was also hit. After it crossed Florida's Turnpike, the tornado did only minor damage in subdivisions, which the survey linked to concrete block houses. The survey was marked preliminary. Block walls do not hold a roof down by themselves, though. Ask your roofer to photograph the metal connectors between trusses and walls, and to tell you if any are missing or loose.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202410171638-KMLB-NOUS42-PNSMLB",
+   "src_name": "National Weather Service Melbourne, damage survey statement of October 17, 2024 (Iowa State archive)"
+  },
+  {
+   "h": "Martin County's repair program, and what to check first",
+   "p": "Martin County's SHIP housing program names roof repair and roof replacement among the work its Housing Rehabilitation help can cover. Read the status line before you count on it. When we checked in December 2026, the county page said applications were being taken for water and sewer hookups and for renter move-in help. It did not say that rehabilitation was open. The page also warns that not every type of help is open all the time. If it does open, the home must be your homesteaded main residence, with taxes and mortgage payments up to date, and its market value cannot be more than $619,629. The listed moderate income limit is $86,040 for one person and $122,880 for four people. Mobile homes can get roof or air conditioning work only if they were built within the last 20 years. Applying does not guarantee money, and an inspection, an environmental review and contractor selection come before any work. So if your roof is leaking now, ask the county for the current status, and get a temporary repair priced in the meantime.",
+   "src": "https://www.martin.fl.us/ship",
+   "src_name": "Martin County, What is SHIP?"
+  }
+ ]
+}

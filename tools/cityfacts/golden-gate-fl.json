@@ -1,0 +1,27 @@
+{
+ "key": "Golden Gate|FL",
+ "office": "Collier County building permits",
+ "src": "https://www.collier.gov/Business-Resources/Building-Permits-Construction/Application-Requirements/PRRF",
+ "src_name": "Collier County, Roof permit application requirements",
+ "facts": [
+  "Golden Gate is unincorporated, so Collier County issues the permit.",
+  "In the county portal you choose the Reroof application and state the construction cost and whether the work is more than 25% of the structure's improved value.",
+  "For wood roof decks, a Re-Roof Affidavit must be on site for the dry-in and flashing inspection.",
+  "Re-roofs on homes with existing solar panels follow a separate county bulletin."
+ ],
+ "faq": "Yes. Golden Gate is unincorporated, so the permit comes from Collier County through its Reroof application.",
+ "notes": [
+  {
+   "h": "Trees and power poles took the hit in Irma",
+   "p": "Golden Gate is one of the places the National Weather Service names for heavy damage to trees and power poles when Hurricane Irma's eye wall crossed Collier County on September 10, 2017. The nearest readings in its report come from open country outside the community. A station 9 miles east-southeast of Golden Gate caught a gust of 89 mph, and another 8 miles east-southeast caught 88 mph. The report also says sustained Category 2 winds, meaning 96 to 110 mph, likely reached inland as far as the Golden Gate Estates and Orangetree areas. Those are the more rural areas, so do not read that range as a measurement on your street. More than 90% of power customers in Collier, Hendry and Glades counties lost service. The lesson for a homeowner is to look up at the trees as well as the roof. Trim limbs that hang over the house before hurricane season. After a storm, have any spot where a branch landed checked from inside the attic, because a cracked deck board can hide under shingles that look fine.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "A county loan that can help pay for home repairs",
+   "p": "Collier County runs an owner-occupied rehabilitation program with state SHIP housing money, and homes in unincorporated areas such as Golden Gate can be considered. The county's page lists 2026 income limits. The upper limit is $101,640 a year for one person and $145,200 for a household of four. The help is an interest-free deferred loan of up to $75,000, plus a project delivery fee, and it is secured by a second mortgage. You repay it when you sell, refinance or lose your homestead exemption. The home must be your main residence, property taxes must be current, and you need to have had a mortgage for at least 12 months with no late payments in the past 12. Single-family homes, townhouses and condo units can qualify. The page does not list roofs by name, and it does not say whether money is available today, only that loans are first come, first served when funds exist. Call the county before you sign a roofing contract, and ask whether roof work is covered and whether starting early would rule you out.",
+   "src": "https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Housing-Programs/Rehabilitation",
+   "src_name": "Collier County, Community and Human Services, Rehabilitation"
+  }
+ ]
+}

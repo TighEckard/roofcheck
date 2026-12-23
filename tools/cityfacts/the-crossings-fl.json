@@ -1,0 +1,26 @@
+{
+ "key": "The Crossings|FL",
+ "office": "Miami-Dade County Department of Regulatory and Economic Resources",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "The Crossings is unincorporated, so Miami-Dade County issues the permit.",
+  "The county uses one Uniform Roofing Permit Application for all roofing permits.",
+  "A roof replacement brings in hurricane mitigation rules on sheathing, a secondary water barrier and roof-to-wall connections."
+ ],
+ "faq": "Yes. The Crossings has no city hall of its own, so your roofing permit comes from Miami-Dade County.",
+ "notes": [
+  {
+   "h": "Most of the homes were already here in 2000",
+   "p": "The Crossings did most of its growing before the year 2000. A University of Florida GeoPlan Center report, built on Census data, counts 6,772 housing units in 1990 and 8,471 in 2000. After that the number stops climbing: 8,582 in 2010 and 8,266 in the 2017-2021 survey. The later figures are survey estimates, so a small drop does not mean homes were torn down. For roofs, the point is simple. Few houses here are new, so many have probably been reroofed at least once, and the year a house was built will not tell you how old its roof is. Look up the last roof permit with the county. The report also counts 6,387 single-family homes and 1,859 multi-family units. If you own one of the attached homes, find out from the association who pays for the roof and who picks the contractor. Owners hold 6,105 of the occupied homes and renters 1,918. If you rent, send leak reports to the owner in writing, with dated photos.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2021/CENPLACE2021/7267_The_Crossings_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: The Crossings CDP"
+  },
+  {
+   "h": "Why the West Kendall gust from Irma is too low",
+   "p": "The National Weather Service wind table for Hurricane Irma has no station in The Crossings. The Kendall-area reading in it comes from West Kendall, where an automated station logged sustained wind of 55 mph and a gust of 72 mph at 7:10 a.m. on September 10, 2017. That figure carries a footnote: the wind gauge failed before the storm peaked. So 72 mph is only the last strong gust the station caught, not the worst of the day. Farther north, at Tamiami Park by Florida International University, a gust of 81 mph was recorded at 1:08 p.m., about six hours later. Neither number was measured on your street, but the timing matters. If an inspection report or a seller uses the morning figure to say the area had a mild storm, it leaves out the hours that followed. For a roof that was in place in 2017, ask for any repair records from that fall. Then have a roofer check the edges, ridges and vents, and look at the deck from the attic for old stains.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  }
+ ]
+}

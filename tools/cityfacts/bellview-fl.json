@@ -1,0 +1,27 @@
+{
+ "key": "Bellview|FL",
+ "office": "Escambia County Building Services",
+ "src": "https://myescambia.com/docs/default-source/sharepoint-building-services/buildingservicesfaqs.pdf",
+ "src_name": "Escambia County Building Services, FAQs",
+ "facts": [
+  "Bellview is unincorporated, so Escambia County issues the permit.",
+  "The county says an owner, agent or contractor who wants to repair or alter a building must first get a permit from the building official.",
+  "A permit is good for six months from the day it is issued or from the last approved inspection.",
+  "In most cases the county does not allow a second layer of shingles over the first."
+ ],
+ "faq": "Yes. Bellview is unincorporated, so Escambia County issues the permit, and the county requires one before a building is repaired or altered.",
+ "notes": [
+  {
+   "h": "More houses, fewer mobile homes",
+   "p": "Bellview's housing has changed a lot in three decades, and that matters when you compare roof quotes with a neighbor. A University of Florida GeoPlan Center report built on Census figures counted 6,324 homes here in 1990 and 9,433 in the 2016 to 2020 survey. Single-family houses rose from 4,296 to 7,714 over that time. Mobile homes went the other way, from a high of 1,099 in 2000 down to 731. About 6,321 homes are lived in by their owners and 2,086 by renters. The report does not say when each house was built or what its roof is made of, so check your own property record for the age. If you own a mobile home, ask each bidder whether they work on that type of roof, since the framing and fastening can differ from a site-built house. If you rent out a house, get photos of the finished deck and underlayment, because you may not be there to see them before the shingles cover everything.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2020/CENPLACE2020/4538_Bellview_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Bellview CDP"
+  },
+  {
+   "h": "The six-month clock on a county permit",
+   "p": "A roof permit in Bellview comes from Escambia County, and it does not stay open forever. The county's Building Services FAQ says a permit lasts six months from the day it was issued or from the last inspection that passed. If a project sits idle for six months, the permit expires. Only the Building Official can extend it, and the request has to be in writing. Most roofs are finished long before that, but delays do happen when an insurance claim drags on or materials are late. Write the permit number and issue date down, and ask your roofer to tell you when each inspection passes. Before you make the last payment, ask the county whether the permit was closed. The same FAQ covers owners who act as their own contractor. They can do so on a one- or two-family home that is not for sale or lease, must supervise any work not done by licensed contractors, and need a Homeowner Affidavit when they apply.",
+   "src": "https://myescambia.com/docs/default-source/sharepoint-building-services/buildingservicesfaqs.pdf",
+   "src_name": "Escambia County Building Services, FAQs"
+  }
+ ]
+}

@@ -1340,7 +1340,7 @@
 "pub": "2026-12-14"
 },
 "/roof-replacement-permit/": {
-"h": "fbbdce2603d25bbf",
+"h": "0c227e8e431bb8b4",
 "mod": "2026-12-23",
 "pub": "2026-11-26"
 },
@@ -2100,8 +2100,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/bayonet-point-fl/": {
-"h": "11789ff9aa0f7a0b",
-"mod": "2026-12-21",
+"h": "b07e5b6070056bf0",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/bayonne-nj/": {
@@ -2210,8 +2210,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/bellview-fl/": {
-"h": "5be3162cf49e2628",
-"mod": "2026-12-21",
+"h": "c2e5a2a9a48ab532",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/bellwood-il/": {
@@ -2400,8 +2400,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/bloomingdale-fl/": {
-"h": "3178b34389541501",
-"mod": "2026-12-22",
+"h": "01b89fd3d9addcba",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/bloomingdale-il/": {
@@ -2450,8 +2450,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/boca-del-mar-fl/": {
-"h": "aad5a11c2087cbcf",
-"mod": "2026-12-21",
+"h": "b1004a8b3c09ed47",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/boca-raton-fl/": {
@@ -3315,8 +3315,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/citrus-park-fl/": {
-"h": "b6e617292118c704",
-"mod": "2026-12-22",
+"h": "a2e5ed2b07f41f41",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/claremont-ca/": {
@@ -3640,8 +3640,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/coral-terrace-fl/": {
-"h": "f41e15ddc990e00c",
-"mod": "2026-12-21",
+"h": "0b41b1bc51f9d501",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/coralville-ia/": {
@@ -3760,8 +3760,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/crestview-fl/": {
-"h": "79a81f1c3a067664",
-"mod": "2026-12-22",
+"h": "1b698925c188af0b",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/crofton-md/": {
@@ -4280,8 +4280,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/east-lake-orient-park-fl/": {
-"h": "d35ad0795d4140db",
-"mod": "2026-12-22",
+"h": "de74133720c2da3b",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/east-lansing-mi/": {
@@ -4315,8 +4315,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/east-naples-fl/": {
-"h": "34b68097e5ed980c",
-"mod": "2026-12-21",
+"h": "e74ae08801a26a2f",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/east-northport-ny/": {
@@ -5340,8 +5340,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/golden-gate-fl/": {
-"h": "c72f342a6fea4efd",
-"mod": "2026-12-22",
+"h": "21ae738f2870a34a",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/golden-valley-mn/": {
@@ -5580,8 +5580,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/haines-city-fl/": {
-"h": "6d55fb84134d7813",
-"mod": "2026-12-21",
+"h": "788adb63969fe294",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/hallandale-beach-fl/": {
@@ -5820,8 +5820,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/hialeah-gardens-fl/": {
-"h": "1fb78dad2f8328d6",
-"mod": "2026-12-22",
+"h": "00cfe9ac3b0383ee",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/hickory-nc/": {
@@ -5915,8 +5915,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/holiday-fl/": {
-"h": "f17ad7c760f3db36",
-"mod": "2026-12-21",
+"h": "bff55be05f196eb1",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/holland-mi/": {
@@ -6115,8 +6115,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/immokalee-fl/": {
-"h": "5e5c718ba23a1a8f",
-"mod": "2026-12-22",
+"h": "3945a8449f779e6e",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/imperial-beach-ca/": {
@@ -6240,8 +6240,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/jacksonville-beach-fl/": {
-"h": "9f0d09254dd87bfc",
-"mod": "2026-12-21",
+"h": "e922442bcb54bf3d",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/jacksonville-fl/": {
@@ -6515,8 +6515,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/keystone-fl/": {
-"h": "82737443729c2aad",
-"mod": "2026-12-21",
+"h": "57372ee5ad996525",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/kihei-hi/": {
@@ -7015,8 +7015,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/leisure-city-fl/": {
-"h": "265d8b5a2d8a4e1c",
-"mod": "2026-12-22",
+"h": "1d1945d42e50c0d2",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/lemon-grove-ca/": {
@@ -8580,8 +8580,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/new-smyrna-beach-fl/": {
-"h": "b10e3c6648b81be7",
-"mod": "2026-12-21",
+"h": "a1ae3e71ca8bcf66",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/new-york-city-ny/": {
@@ -8700,8 +8700,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/norland-fl/": {
-"h": "092bf22056083e98",
-"mod": "2026-12-21",
+"h": "60e4aa01444c388f",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/normal-il/": {
@@ -8990,8 +8990,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/oak-ridge-fl/": {
-"h": "3a776a3efdda244d",
-"mod": "2026-12-21",
+"h": "a8573954016a46d5",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/oak-ridge-tn/": {
@@ -9320,8 +9320,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/palm-city-fl/": {
-"h": "59fd0466a0d44922",
-"mod": "2026-12-21",
+"h": "555c74498be0f134",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/palm-coast-fl/": {
@@ -10995,8 +10995,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/sebastian-fl/": {
-"h": "932f88de5ae6367f",
-"mod": "2026-12-22",
+"h": "1afa28ea8222b61e",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/secaucus-nj/": {
@@ -11890,8 +11890,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/the-crossings-fl/": {
-"h": "cb60f9ebb185fbba",
-"mod": "2026-12-21",
+"h": "27b2c750b15472a0",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/the-hammocks-fl/": {
@@ -12255,8 +12255,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/vero-beach-south-fl/": {
-"h": "991b9c4f03d27789",
-"mod": "2026-12-21",
+"h": "a11162b6d09643b7",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/vestavia-hills-al/": {
@@ -13070,8 +13070,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/wright-fl/": {
-"h": "8bf9d473d37e2639",
-"mod": "2026-12-22",
+"h": "6e8feac3d26e24a4",
+"mod": "2026-12-23",
 "pub": "2026-12-13"
 },
 "/roofers/wyandotte-mi/": {
@@ -13180,7 +13180,7 @@
 "pub": "2026-12-02"
 },
 "/roofing-data/": {
-"h": "a6e76930458189dd",
+"h": "44ef5e4e92fa99a4",
 "mod": "2026-12-23",
 "pub": "2026-12-14"
 },

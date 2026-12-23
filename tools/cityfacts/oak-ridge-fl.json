@@ -1,0 +1,27 @@
+{
+ "key": "Oak Ridge|FL",
+ "office": "Orange County Division of Building Safety",
+ "src": "https://ocfl.net/PermitsLicenses/Permits/RoofPermit.aspx",
+ "src_name": "Orange County, Roof Permit",
+ "facts": [
+  "Oak Ridge is unincorporated, so Orange County issues the permit. Applications go through the county's Fast Track system.",
+  "The county asks for the type of work, project value, roof square footage, number of stories and roofing material.",
+  "A Notice of Commencement is required if the work costs more than $5,000.",
+  "Homeowners doing their own work must file an Owner Builder Disclosure Statement."
+ ],
+ "faq": "Yes, plan on one: Oak Ridge is unincorporated, so Orange County issues the roof permit, and its application covers new roofs, additions, repairs and re-roofs.",
+ "notes": [
+  {
+   "h": "More apartments than houses, and mostly renters",
+   "p": "Oak Ridge does not look like a typical suburb of detached houses. A University of Florida summary of Census survey data for 2017-2021 counts 8,269 housing units here. Of those, 4,489 are in multi-family buildings, 3,602 are single-family and 178 are mobile homes. Renters filled 4,313 units and owners 2,132. The shift goes back decades. In 1990 the count was 2,907 multi-family units and 2,221 single-family ones. For roofs, this means many people living under one have no say over it. If you rent, report a stain or drip to the landlord in writing and keep dated photos. If you own a unit in a shared building, find out if the association or each owner pays for the roof before you call anyone. Owners of rental houses should ask for photos of the finished work, since they may not be there to see it. And if you own a mobile home, ask for a roofer who works on them, as the roof structure is different.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_DECENNIAL_2020/CENPLACE2021/7123_Oak_Ridge_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Oak Ridge CDP housing trends"
+  },
+  {
+   "h": "Still living with Ian or Milton damage? The county program",
+   "p": "Orange County has federal recovery money for homes that were never fully fixed after Hurricane Ian or Hurricane Milton. The program is called Orange County Recovers, and it repairs or rebuilds single-family homes. The county's June 2026 newsletter said applications were open for both storms, with $219 million set aside for Ian and $33 million for Milton. It also shows how slow the process can be. By June 30, 2026, the county had 460 Ian applications, 64 projects in planning or construction and 10 finished. Milton had 46 applications under review, and work on that part was tentatively set for late fall 2026. Money is limited, and files are handled first come, first eligible. The newsletter does not list Oak Ridge or income limits, so confirm both, and that the program is still open, at orangecountyrecovers.com. While you wait, keep the roof covered, save every receipt, and put together dated photos that tie the leak to the storm.",
+   "src": "https://www.ocfl.net/Portals/0/Library/Neighbors-Housing/docs/June-2026-CDBG-DR-Newsletter.pdf",
+   "src_name": "Orange County, June 2026 CDBG-DR Newsletter"
+  }
+ ]
+}

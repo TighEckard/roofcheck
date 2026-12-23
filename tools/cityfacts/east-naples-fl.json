@@ -1,0 +1,26 @@
+{
+ "key": "East Naples|FL",
+ "office": "Collier County building permits",
+ "src": "https://www.collier.gov/Business-Resources/Building-Permits-Construction/Application-Requirements/PRRF",
+ "src_name": "Collier County, Roof permit application requirements",
+ "facts": [
+  "East Naples is unincorporated, so Collier County issues the permit, not the City of Naples.",
+  "The county asks for product approval numbers for roofing materials, underlayment and vents on one index sheet. Copies of the approvals are not required.",
+  "A Hurricane Mitigation Affidavit is needed to close out wood-deck re-roofs on structures permitted before September 14, 1993 with an appraised value of $300,000 or more."
+ ],
+ "faq": "Yes. East Naples is outside the city limits, so you need a Collier County roof permit rather than one from the City of Naples.",
+ "notes": [
+  {
+   "h": "A 122 mph gust during Irma",
+   "p": "A weather station in East Naples recorded a gust of 122 mph at 4:04 PM on September 10, 2017, about half an hour after Hurricane Irma made landfall at Marco Island. The same station had sustained wind of 82 mph. The National Weather Service lists both figures in its Irma report. Compare that with Naples Executive Airport, where the top listed gust is only 82 mph. The airport instrument failed before the storm peaked, so its figure is too low to use. If someone tells you the Naples area only saw gusts in the 80s, ask which station the number came from. For a roof that was on the house in 2017, a gust like the one in East Naples is a good reason to check the parts wind pulls on first: eaves, ridges, hips and the edges around vents. On a tile roof, ask whether any tiles rock when pressed. On shingles, ask whether the seal strips still hold. Get the answers in writing with photos, so you can tell old wind damage from new damage after the next storm.",
+   "src": "https://www.weather.gov/mfl/HurricaneIrma",
+   "src_name": "National Weather Service Miami, Hurricane Irma"
+  },
+  {
+   "h": "Ian's flood at an East Naples mobile home park",
+   "p": "Hurricane Ian brought flood water into homes at the Harmony Shores mobile home park in East Naples. In a story dated October 7, 2022, public radio station WGCU spoke with a resident whose home had taken in about three feet of polluted water. On October 2, four days after the storm, the park's owner gave residents a notice to leave. A company spokesperson later said that notice was sent in error. Collier County also posted a notice telling residents they could not do any construction. Residents there own their trailers but rent the land under them. The story is about water, not roofs, but it holds a lesson for anyone planning repairs in a park. Before you pay for roof work on a flooded home, ask the county whether repairs are allowed on that home at all. Then ask the park owner for written permission. Keep both answers with your contract. A new roof covering is money lost if the home below it cannot legally be repaired or has to be moved.",
+   "src": "https://www.wgcu.org/2022-10-07/families-in-an-east-naples-mobile-home-park-living-with-uncertainty-move-rebuild-or-eviction",
+   "src_name": "WGCU, Families in an East Naples mobile home park living with uncertainty"
+  }
+ ]
+}
