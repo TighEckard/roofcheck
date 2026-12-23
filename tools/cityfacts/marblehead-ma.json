@@ -1,0 +1,33 @@
+{
+ "key": "Marblehead|MA",
+ "office": "Town of Marblehead Building Department",
+ "src": "https://marbleheadma.gov/building-permits-fees/",
+ "src_name": "Town of Marblehead, Building Permits & Fees",
+ "facts": [
+  "Marblehead charges $15 per $1,000 of estimated project cost, with a $30 minimum per permit.",
+  "Starting work without a required permit triples the fee.",
+  "Permits go to contractors with a current construction supervisor license and home improvement registration, to licensed design professionals, and to owners who live in their one or two-family home.",
+  "The page does not mention roofing. Call 781-631-2220 to ask about your job."
+ ],
+ "faq": "Marblehead's permit page does not mention roofing, so call the Building Department at 781-631-2220 before work starts; the fee is tripled for work begun without a required permit.",
+ "notes": [
+  {
+   "h": "What the Old and Historic Districts Commission accepts on a roof",
+   "p": "Marblehead publishes a separate set of roofing guidelines for its old and historic districts, last revised in December 2021. Matching the original covering is preferred, and that usually means wood. The guidelines tie the type of wood to the age of the house: split shakes for homes from before 1850, sawn shingles for later ones. Slate is linked mainly to Gothic Revival and Victorian buildings. Asphalt is allowed where it replaces asphalt, in three-tab or architectural shingles rated for at least 30 years. Metal roofs are described as not appropriate. The small parts count too. Flashing should be dark and dull, like weathered copper or lead, and bright aluminum drip edge is not accepted. Old roof scuttles should be kept, and new skylights belong on slopes that cannot be seen from a public way. Hand this list to each bidder, and ask them to write the shingle rating, the flashing metal and the drip edge finish into the quote.",
+   "src": "https://marbleheadma.gov/wp-content/uploads/2025/05/Roofing-Guidelines.pdf",
+   "src_name": "Town of Marblehead, Old and Historic Districts Commission Roofing Guidelines"
+  },
+  {
+   "h": "The 20 percent line between a repair and a hearing",
+   "p": "Fixing a few shingles and replacing a slope are treated differently in Marblehead's historic districts. The commission's process guidelines, dated September 26, 2025, exempt a repair only when it matches the existing work and affects less than 20 percent of an uninterrupted part, such as one plane of a roof. Go past that on a slope visible from a public way and you need a Certificate of Appropriateness. Slopes that cannot be seen from a public way are outside the commission's control, though other town departments may still have rules. Leave room in the schedule. Hearings fall on the first and third Tuesdays of the month, and when a public hearing is needed it typically comes three to four weeks after the application hearing. A certificate lasts one year, so ask for an extension before it runs out if the work slips. It does not replace a building permit. Old wood gutters have their own rule: if they need replacing, the new ones must be wood.",
+   "src": "https://marbleheadma.gov/wp-content/uploads/2025/05/ohdc_process_guidelines-9.26.2025.pdf",
+   "src_name": "Town of Marblehead, Old and Historic Districts Commission Process Guidelines"
+  },
+  {
+   "h": "Marblehead's wind and snow line in the state code",
+   "p": "For structural work, the figures to ask about come from the state, not the town. In the 10th edition of the Massachusetts building code, the Marblehead row sets basic wind speed at 109, 119, 128 or 133 miles per hour, rising with the building's risk category. The ground snow load is 40 pounds per square foot. The flat roof snow load may not be taken as less than 30, and a designer uses the calculated value if that comes out higher. None of this tells you how an existing house was built. Use the numbers as a check on the people you hire. Ask which wind speed the shingle maker's nailing pattern was chosen for, and get the answer in writing. If you are replacing asphalt with slate or heavy wood shakes, or adding a roof deck, have an engineer look at the framing before you commit.",
+   "src": "https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download",
+   "src_name": "Commonwealth of Massachusetts, 780 CMR 10th Edition, Chapter 16, Table 1604.11"
+  }
+ ]
+}

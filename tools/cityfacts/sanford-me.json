@@ -1,0 +1,26 @@
+{
+ "key": "Sanford|ME",
+ "office": "City of Sanford Codes Enforcement Office",
+ "src": "https://cms5.revize.com/revize/sanford/Document%20Center/Department/Code%20Enforcement/Permit%20applications/BUILDING%20PERMIT%20FORM%20ver%2009-2025.pdf",
+ "src_name": "City of Sanford, Building Permit Form (version 09-2025)",
+ "facts": [
+  "Sanford doubles the fee if work starts before the permit is obtained.",
+  "The building permit form lists exterior remodeling as a project type but does not mention roofing or print the fee amounts.",
+  "Inspections need at least 24 hours' notice. The number on the form is 207-324-9145."
+ ],
+ "faq": "Sanford's building permit form does not mention roofing, so call Codes Enforcement at 207-324-9145 before work starts; the city doubles the fee for work begun without a required permit.",
+ "notes": [
+  {
+   "h": "Hail deep enough to plow, July 2020",
+   "p": "Sanford got a summer storm that looked like winter on Tuesday, July 14, 2020. Thunderstorms dropped two to four inches of hail on the city, according to an Associated Press report carried by Maine Public. That figure describes how much hail fell, not how big the stones were. The report says one community brought out a snow plow to clear its roads. Trees came down, and about 132 homes and businesses still had no power that evening. The report does not mention roof damage, so it cannot tell you whether your own shingles were hit. If your roof was already in place that summer, it is reasonable to ask an inspector to look for old bruising, bare spots where granules are gone, and dents in soft metal such as vents and gutters. Ask for dated photos. Before you think about a claim for something that old, read your policy for its reporting deadline, or call the insurer and ask.",
+   "src": "https://www.mainepublic.org/post/powerful-thunderstorms-dump-hail-maines-york-county",
+   "src_name": "Maine Public / Associated Press, Powerful Thunderstorms Dump Hail On Maine's York County"
+  },
+  {
+   "h": "Inland Sanford carries more snow than the shore",
+   "p": "Distance from the ocean shows up in Sanford's snow number. A 2015 town-by-town list on the State of Maine's website gives the city a ground snow load of 60. Biddeford, on the coast in the same county, is listed at 50. Both entries are marked as good up to an elevation of 500. The list is advisory, was put together by a truss supplier, and does not print its units, so treat it as a starting point and not as the legal design value. Codes Enforcement can tell you which figure applies today. It is worth asking if your plans add weight or change how snow sits: solar panels, a second layer of shingles, a new dormer, or a porch roof below a higher slope. Ground snow load is also not the same as what the roof itself must hold, since a designer adjusts for shape, exposure and heat. A quote for new framing should state both numbers.",
+   "src": "https://www.maine.gov/decd/sites/maine.gov.decd/files/inline-files/Maine_GSL_Listing_by_Town_2015.pdf",
+   "src_name": "State of Maine website, Maine Ground Snow Load Listing by Town (2015)"
+  }
+ ]
+}

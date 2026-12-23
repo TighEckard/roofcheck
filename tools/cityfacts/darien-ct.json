@@ -1,0 +1,26 @@
+{
+ "key": "Darien|CT",
+ "office": "Town of Darien Building Department",
+ "src": "https://www.darienct.gov/1501/Work-Requiring-a-Permit",
+ "src_name": "Town of Darien, Work Requiring a Permit",
+ "facts": [
+  "Darien requires a permit for new roofing that covers more than 25% of the total roof area in a calendar year.",
+  "The same 25% rule applies to new siding.",
+  "Town Hall is at 203-656-7300. It is open Monday through Thursday, 8:00 a.m. to 5:15 p.m., and closed on Fridays."
+ ],
+ "faq": "Yes. Darien requires a permit for new roofing that covers more than 25% of the total roof area in a calendar year, so a full replacement needs one.",
+ "notes": [
+  {
+   "h": "What the Darien permit adds to a roof bill",
+   "p": "Darien prices building permits by the cost of the job: $15 for every $1,000. A state education fee of $0.26 per $1,000 of construction value is added to every building permit. The town's fee page has no separate line for roofing, so the general rate is the one to plan around until the office tells you otherwise. On a $30,000 roof that works out to $450 plus $7.80, or $457.80. Use your own contract price in place of that example, and ask the office how it rounds. Two details are easy to miss. Fees are not refundable once the permit has been issued, so settle the material and scope before you apply. Town Hall is also closed on Fridays, so a question that comes up late on Thursday may wait until Monday. Ask each bidder whether the permit fee is inside the price or billed on top, and who will file the application. If one quote is a few hundred dollars lower than the rest, a missing permit line could be part of the reason.",
+   "src": "https://www.darienct.gov/1504/Building-Permit-Fees",
+   "src_name": "Town of Darien, Building Permit Fees"
+  },
+  {
+   "h": "Near the water, a roof can be part of a bigger flood question",
+   "p": "Darien's flood rules never mention roofs, but they can still matter when a new roof is one piece of a larger renovation. Section 820 of the zoning regulations says that when a house in a regulated flood area is substantially improved, the entire structure must be brought up to the flood standards. For a home, that includes a lowest floor, basement included, at least one foot above the base flood level. In the VE zones the measurement is taken at the lowest structural members, which must sit on anchored pilings or columns. The flood section points to Section 210 for what counts as a substantial improvement, so read that definition or ask Planning and Zoning to apply it to your project. The rules also send building permit applications to the Planning and Zoning Commission for approval before a permit is issued. If your house is in a mapped flood zone, make that call before you sign a contract that bundles a roof with an addition or a major remodel. Ask for the answer in writing, and allow time for the review.",
+   "src": "https://www.darienct.gov/DocumentCenter/View/1186/A-link-to-the-Flood-Regulations-Section-820-of-the-Darien-Zoning-Regulations-PDF",
+   "src_name": "Town of Darien, Zoning Regulations, Section 820 (flood regulations)"
+  }
+ ]
+}

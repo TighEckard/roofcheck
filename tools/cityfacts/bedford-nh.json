@@ -1,0 +1,26 @@
+{
+ "key": "Bedford|NH",
+ "office": "Town of Bedford Building Department",
+ "src": "https://ecode360.com/36202312",
+ "src_name": "Town of Bedford Code, Chapter 92, building code provisions",
+ "facts": [
+  "Bedford's code requires building permits for new construction and for other listed activities. The chapter does not mention roofing, so ask the Building Department about a re-roof.",
+  "Work done without a required permit is handled through an after-the-fact permit process.",
+  "The fee schedule is kept by the Building Department and is not printed in the code."
+ ],
+ "faq": "Bedford's building code chapter does not mention roofing, so confirm with the town Building Department whether your roof replacement needs a permit before work starts.",
+ "notes": [
+  {
+   "h": "Same material, no historic review",
+   "p": "Bedford's Historic District Commission gives roof owners an unusually clear answer. Its regulations list roofing or reroofing an existing structure among the activities that need no approval, as long as the material stays the same. Asphalt to asphalt is the simple case. The exemption stops there. A change to the plane of the roof or to a chimney does need approval, and so do exterior changes to walls, windows, doors, porches and siding. That can catch people out when a roof project grows: a new dormer, a raised porch roof or a chimney taken down below the roofline each moves the job into review. The section does not mention solar panels, so ask before you put them on a house in the district. If you are inside the boundary, have the contract name the existing material and the new one. That gives you something to show if anyone asks why no approval was sought. A building permit is a separate question for the Building Department.",
+   "src": "https://ecode360.com/14331477",
+   "src_name": "Town of Bedford Code, Historic District Commission Regulations, Article III"
+  },
+  {
+   "h": "The town code sets snow at 70 pounds",
+   "p": "You do not have to guess at the snow figure for a Bedford house. The town wrote it into its own amendments to the building code, in section 92-9, where the climate criteria give a ground snow load of 70 pounds per square foot. The same list sets wind speed at 90 miles per hour. Check both with the Building Department before relying on them, because newer editions of the model codes measure wind differently and a number from one edition should not be mixed with tables from another. For a plain shingle swap these figures may never come up. They matter once the structure is involved, such as replacing rafters, opening up a ceiling, adding a heavier covering or mounting solar panels. The numbers are what new work is designed for. They do not prove that an older roof was framed to carry that much, so ask an engineer to check the rafters first if you plan to add weight.",
+   "src": "https://ecode360.com/36202312",
+   "src_name": "Town of Bedford Code, Chapter 92, section 92-9, local amendments"
+  }
+ ]
+}

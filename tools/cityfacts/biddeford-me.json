@@ -1,0 +1,26 @@
+{
+ "key": "Biddeford|ME",
+ "office": "City of Biddeford Code Enforcement Office",
+ "src": "https://www.biddefordmaine.org/2179/Code-Enforcement",
+ "src_name": "City of Biddeford, Code Enforcement",
+ "facts": [
+  "Biddeford charges $15 per $1,000 for a building permit, plus a $60 application fee due when you apply. Permits valued under $5,000 pay only the $60.",
+  "Permits are not issued the same day. The city gives 10 to 14 days for residential applications.",
+  "The Code Enforcement page does not mention roofing. Call 207-284-9236 to ask whether your roof job needs a permit."
+ ],
+ "faq": "Biddeford's Code Enforcement page does not say whether a roof replacement needs a permit, so call 207-284-9236 before work starts and allow 10 to 14 days if one is required.",
+ "notes": [
+  {
+   "h": "Downtown roofs and the Certificate of Appropriateness",
+   "p": "Roofing is named directly in Biddeford's Historic Preservation Ordinance. In the downtown zones it covers, labeled MSRD-1, MSRD-2 and MSRD-3, a change in roofing material needs a Certificate of Appropriateness unless it counts as a minor repair. Ordinary maintenance is exempt, and the ordinance's definition takes in replacement with materials of the same scale, texture and color. Work that is not readily visible at pedestrian height is exempt as well. So a matching shingle job may pass without review, while a switch from slate to asphalt on a street-facing slope is the sort of change to raise with the city first. Smaller projects can go to a subcommittee, which has 10 working days to act once an application is complete. The full commission meets on the second Wednesday of the month and wants applications two weeks ahead. Code Enforcement will not release a building permit until a required certificate is in place, so settle this step before you book a crew.",
+   "src": "https://ecode360.com/28396804",
+   "src_name": "City of Biddeford Code, Article XV, Historic Preservation Ordinance (meeting and filing details from the city Historic Preservation Program page)"
+  },
+  {
+   "h": "What a 900-property survey found near the mills",
+   "p": "A 2022 architectural survey looked at 900 properties in and around downtown Biddeford. Most of the homes it recorded are plain multi-family buildings, and most date from the middle of the 1800s to the middle of the 1900s. The roofs are not all alike. The survey describes triple-deckers, double houses and a few surviving row houses. It notes a flat roof behind a bracketed cornice on an Elm Street apartment building, a hipped roof on a Crescent Street double house, and gable fronts on Summer and Foss streets. Mansards turn up too, some still finished in slate. That mix matters when you compare bids. A flat roof needs a membrane quote, not a shingle quote, and a mansard has steep visible faces as well as a low upper deck, so ask for each part to be priced on its own line. If you share a building with other owners, agree on the scope in writing before anyone signs.",
+   "src": "https://www.biddefordmaine.org/DocumentCenter/View/12301/Biddeford-Survey-Report-FINAL",
+   "src_name": "City of Biddeford, Architectural Survey Report"
+  }
+ ]
+}
