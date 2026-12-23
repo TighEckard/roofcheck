@@ -17,6 +17,23 @@ MATS = [("Asphalt shingles", "0,0", "asphalt"), ("Synthetic (composite) shingles
 def _mat_opts():
     return "".join(f'<option value="{v}" data-k="{k}"{" selected" if i == 0 else ""}>{t}</option>' for i, (t, v, k) in enumerate(MATS))
 
+# Compare my bids (growth experiment 2026-12-23): up to 3 bids side by side inside the quote checker, no new URL.
+# Clarity: bidcompare_start, bidcompare_result, bidcompare_to_quote, bidcompare_copy, bidcompare_lead_submitted.
+# Leads sent after a comparison end "|bidcompare". Link straight to it with /roof-quote-checker/#compare
+BID_ITEMS = [("permit", "Permit included"), ("under", "New underlayment"), ("flash", "New flashing (not reused)"),
+             ("deck", "Price per sheet for bad decking"), ("warr", "Workmanship warranty in writing")]
+
+def _bid_items(n):
+    c = "".join(f'<label class="chk"><input type="checkbox" name="b{n}c" value="{k}"> {t}</label>' for k, t in BID_ITEMS)
+    return f'<fieldset class="lseen"><legend>Which of these does bid {n} spell out?</legend>{c}</fieldset>'
+
+def _bid_card(n):
+    return f"""<div class="bc-bid" data-bid="{n}" hidden><p class="bc-h"><b>Bid {n}</b> <button type="button" class="lnk" data-b-rm aria-label="Remove bid {n}">Remove</button></p>
+<label for="b{n}p">Price on bid {n} ($)</label><input id="b{n}p" inputmode="decimal" maxlength="9" placeholder="e.g. {12800 if n == 2 else 17200}">
+<label for="b{n}m">Material</label><select id="b{n}m">{_mat_opts()}</select>
+<label for="b{n}j">Type of job</label><select id="b{n}j"><option value="tear" selected>Tear off old roof + new roof</option><option value="over">New layer over the old roof</option></select>
+{_bid_items(n)}</div>"""
+
 def qcheck_widget():
     cfg = json.dumps({"zr": _zr()}, separators=(",", ":"))
     return f"""<div class="card calc tool2" id="tool" data-tool="qcheck">
@@ -32,6 +49,11 @@ def qcheck_widget():
 <div><label for="qz">ZIP code <span class="opt">(for local prices)</span></label><input id="qz" inputmode="numeric" maxlength="5" placeholder="e.g. 75201"></div></div>
 <label class="chk"><input type="checkbox" id="qx"> Steep roof (too steep to walk on)</label>
 <button class="btn full" type="button" data-q-go>Check my quote</button>
+<div class="bc" id="compare" hidden><p class="bc-h"><b>Bid 1</b></p><p class="fine">The price, material and job type above are bid 1. The roof size and ZIP code are used for every bid.</p>
+{_bid_items(1)}{_bid_card(2)}{_bid_card(3)}
+<label class="chk"><input type="checkbox" id="bsol"> I'm planning to add solar panels</label></div>
+<button class="btn full ghost bc-add" type="button" data-b-add>Have another bid? Compare up to 3 side by side</button>
+<button class="btn full bc-go" type="button" data-b-go hidden>Compare my bids</button>
 <div class="q-out" aria-live="polite"></div>
 <script type="application/json" class="t2-data">{cfg}</script>
 <script src="/assets/tools2.js?v=TOOLS2_JS_V" defer></script></div>"""
@@ -72,6 +94,12 @@ WIDGET
 <li><b>Ventilation:</b> ridge vent or box vents, and whether attic ventilation is being fixed.</li>
 <li><b>Shingle line and warranty:</b> the exact product, the manufacturer warranty level and the roofer's own workmanship warranty in years.</li>
 <li><b>Permit, cleanup and payment schedule.</b> Be wary of large deposits; see <a href="/roofer-deposit/">how much a roofer deposit should be</a>.</li></ul>
+<h2>How to compare two or three roofing bids</h2>
+<p>Put every bid on the same footing before you look at the totals. Tap &ldquo;Compare up to 3 side by side&rdquo; in the checker above and it does this for you:</p>
+<ol><li><b>Same roof size.</b> If one roofer measured 24 squares and another 30, ask both how they measured.</li>
+<li><b>Same job.</b> A new layer over the old roof costs less than a <a href="/roof-overlay-vs-tear-off/">full tear-off</a>, but nobody gets to see the decking underneath.</li>
+<li><b>Same material.</b> Compare shingles with shingles and metal with metal.</li>
+<li><b>Same list of extras.</b> Look for the permit, underlayment, flashing, the price per sheet of decking and the workmanship warranty. If a bid doesn't mention one, ask before you assume it's included.</li></ol>
 <h2>Red flags in a roofing quote</h2>
 <ul><li>A single lump-sum number with no line items.</li><li>Pressure to sign today, or a &ldquo;discount&rdquo; that expires tonight.</li>
 <li>Asking for full payment up front.</li><li>No license number, no proof of insurance, or no local address.</li>
@@ -85,6 +113,7 @@ WIDGET
 QCHECK_FAQ = [
  ("How much should a new roof cost per square?", "For a typical asphalt shingle roof, about $400 to $1,100 per square (100 square feet) installed, including tear-off and labor. Metal often runs $600 to $1,600 per square and tile or slate more."),
  ("How many quotes should I get for a new roof?", "Two or three written quotes for the same scope is usually enough to see what a fair price looks like in your area."),
+ ("How do I compare roofing bids?", "Check that each bid covers the same roof size, material and type of job, then compare what each one spells out: permit, underlayment, flashing, the price per sheet of replacement decking and the workmanship warranty. The lowest total is only a better deal if it covers the same work."),
  ("Why is my roof quote so high?", "Common reasons are a steep or complicated roof, multiple old layers to tear off, decking replacement, premium shingles or extended warranties, and high demand after a storm. Ask the roofer to itemize the quote."),
  ("Is the cheapest roof quote the best one?", "Not always. A very low quote can leave out tear-off, underlayment, flashing, ventilation or permits, or come from an uninsured crew. Compare what each quote includes, not just the total."),
  ("Can I negotiate a roofing quote?", "Often, yes. You can ask about a different shingle line, scheduling in a slower season, or matching a competing written quote for the same scope."),
@@ -190,7 +219,7 @@ PROMOS = {
  "/old-roof-insurance/": "/is-my-roof-due/", "/selling-house-old-roof/": "/is-my-roof-due/", "/roof-inspection/": "/is-my-roof-due/",
 }
 PROMO_TEXT = {
- "/roof-quote-checker/": ("Already have a quote?", "Check if it's fair in 30 seconds"),
+ "/roof-quote-checker/": ("Already have a quote?", "Check if it's fair, or compare up to 3 bids"),
  "/roof-insurance-claim-letter/": ("Filing a claim?", "Write your roof damage claim letter free"),
  "/is-my-roof-due/": ("How old is your roof?", "Check if it's due, using your city's home-age data"),
 }

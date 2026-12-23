@@ -32,3 +32,10 @@
 .tool2 .row{grid-template-columns:1fr 1fr}
 .hf-list{margin:10px 0 0;padding-left:22px}.hf-list li{margin:0 0 14px}.hf-list p{margin:0 0 4px;font-size:15px}.hf-t{font-size:16px!important}.hf-l{font-size:14px!important}
 .hf-b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:10px;background:var(--line);color:var(--ink);vertical-align:2px}.hf-b.good{background:#e3f1e9;color:#1f5e3d}.hf-b.mid{background:#fff1d6;color:#7a5200}
+/* compare my bids */
+.bc{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.bc-h{display:flex;justify-content:space-between;align-items:center;font-size:17px;margin:0 0 6px}.bc-bid{border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.tool2 .bc-add,.tool2 .bc-go{margin-top:10px}
+.bc-wrap{overflow-x:auto;margin:10px 0}.bc-t{width:100%;border-collapse:collapse;font-size:14px;margin:0;background:#fff;display:table}.bc-t th,.bc-t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.35}
+.bc-t tbody th{font-weight:600;background:none;color:var(--ink)}.bc-y{color:#1f5e3d;font-weight:600}.bc-n{color:#8f3423}
+.bc-q p{display:flex;justify-content:space-between;margin:8px 0 4px}
+@media(max-width:560px){.bc-t thead,.bc-t tbody{display:block}.bc-t tr{display:grid;grid-auto-columns:1fr;grid-auto-flow:column;border-bottom:1px solid var(--line);padding:6px 0}.bc-t th,.bc-t td{border:0;padding:2px 8px;hyphens:none;-webkit-hyphens:none;font-size:13px;min-width:0}.bc-t tbody th{grid-column:1/-1;grid-row:1;font-size:12px;color:var(--mut)}.bc-t tbody td{grid-row:2}.bc-t thead td{display:none}}
