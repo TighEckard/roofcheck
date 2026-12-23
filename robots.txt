@@ -33,3 +33,4 @@ Allow: /
 Disallow: /tools/
 
 Sitemap: https://bedrockroof.com/sitemap.xml
+Sitemap: https://bedrockroof.com/sitemap-recrawl.xml
