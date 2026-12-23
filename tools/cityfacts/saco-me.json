@@ -1,0 +1,27 @@
+{
+ "key": "Saco|ME",
+ "office": "City of Saco Code Enforcement Office",
+ "src": "https://www.sacomaine.org/departments/code_enforcement/building_permits.php",
+ "src_name": "City of Saco, Applying for a Building Permit",
+ "facts": [
+  "Saco requires a permit for construction or alteration, additions, and demolishing or moving a structure.",
+  "The city's list also names vinyl siding and window changes. It does not mention roofing.",
+  "Fees vary with the size and type of project. No amounts are given on the page.",
+  "Applications can be made through the city's online portal or on a PDF form."
+ ],
+ "faq": "Saco's permit page names vinyl siding and window changes but not roofing, so ask the Code Enforcement Office before work starts.",
+ "notes": [
+  {
+   "h": "In the historic district, repair comes before replacement",
+   "p": "Saco's design guidelines for its historic district set an order for roof work. Fix the damaged part first, and replace the whole roof only when you must. If the entire covering has to go, the guidelines call for the original material, or a substitute that looks compatible when the original is not feasible. They ask owners to put sound slate back when only the layer beneath it has failed. Tin laid in place of intact slate is given as an example of what not to do. A Certificate of Appropriateness is generally needed for changes that can be seen from a public way, while ordinary maintenance that keeps the design, material and look the same is exempt. For a slate owner, that makes the inspection report valuable. Ask for a count of broken or slipped slates and a separate opinion on the boards below. If you believe matching is not feasible, collect the reasons and a sample of the substitute before you apply. The guidelines date from 2010, so ask the city whether a newer edition or ordinance change applies.",
+   "src": "https://cms1files.revize.com/sacome/Historical%20Commission/preservation-design_guidelines.pdf",
+   "src_name": "City of Saco, Historic District Design Guidelines (2010)"
+  },
+  {
+   "h": "Skylights, panels and chimneys on older Saco houses",
+   "p": "The Old Dyer Library on Main Street, an Italianate house from 1869, has slate on its dormers and a cupola topped by a weathervane. Saco's historic district guidelines use it as an example of roof details, and they want features like these kept. Taking off a chimney, cupola or dormer without putting one back is not acceptable under the guidelines. New items get a close look too. Skylights are acceptable at the rear of the house. Added dormers, vents, solar panels and skylights are discouraged where they take away from the building's character, and roof decks or other rooftop additions should be as hard to see from the street as possible. So sketch the back slope first when you plan a skylight or an array. If a chimney is no longer used, do not let a crew take it down to the roofline just to save on flashing. Price the repair, then ask the city about review. Check whether your address is in the local district as well, because we could not confirm its street list from the guidelines.",
+   "src": "https://cms1files.revize.com/sacome/Historical%20Commission/preservation-design_guidelines.pdf",
+   "src_name": "City of Saco, Historic District Design Guidelines (2010)"
+  }
+ ]
+}

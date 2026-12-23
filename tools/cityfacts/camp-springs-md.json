@@ -1,0 +1,28 @@
+{
+ "key": "Camp Springs|MD",
+ "office": "Prince George's County Department of Permitting, Inspections and Enforcement",
+ "src": "https://princegeorgescountymd.gov/sites/default/files/media-document/Homeowner%20Residential%20Permitting%20Guide%206-2025%20for%20website.pdf",
+ "src_name": "Prince George's County, Homeowner Residential Permitting Guide (June 2025)",
+ "facts": [
+  "Camp Springs is unincorporated, so permit questions go to Prince George's County.",
+  "The county's homeowner guide lists no permit for replacing shingles only.",
+  "Roofing is exempt only when no construction is involved, so ask first if the sheathing under the shingles has to be replaced.",
+  "A property classed as a historic site is left out of the exemption.",
+  "The county lists 301-636-2050 for permitting and 301-636-2080 for inspections."
+ ],
+ "faq": "Not for shingles only, according to Prince George's County, which covers Camp Springs; call 301-636-2050 first if roof sheathing will be replaced or the property is a historic site.",
+ "notes": [
+  {
+   "h": "One minute of tornado at Auth and Allentown roads",
+   "p": "A tornado crossed the edge of Camp Springs on April 27, 2011, and it was over in about a minute. The National Weather Service timed it from 7:16 to 7:17 p.m. and rated it EF-0, with top winds of 70 mph. It started in woods southwest of the crossing of Auth Road and Allentown Road, then moved onto Andrews Air Force Base. The track was 0.8 miles long and no more than 100 yards wide. Many trees were snapped or uprooted, and the survey also recorded some roofing and siding damage. Nobody was reported hurt. The Weather Service marks the report as preliminary. The lesson for a homeowner is that a weak, narrow storm can still open up a roof while the next street looks untouched. After any fast-moving storm, check your own house from the ground and do not judge by the neighbors. Look for lifted tabs, bent flashing, and shingle pieces in the yard. If you are buying near that intersection, ask the seller whether the roof was repaired or replaced after April 2011.",
+   "src": "https://www.weather.gov/lwx/events_2011042728_campsprings",
+   "src_name": "National Weather Service Baltimore/Washington, April 27, 2011 Camp Springs tornado"
+  },
+  {
+   "h": "Hail at the base next door in 2008",
+   "p": "A weather unit on Andrews gave Camp Springs a nearby hail record in 2008. A base news story dated June 6, 2008 describes a Saturday storm that dropped hail measured at 1 1/4 inches at 2:17 p.m. It damaged 14 buildings used by one wing on the base, where alert trailers had broken windows and punctured siding. Ten F-16s and two C-40s were hit, and so were 17 government vehicles. One service member guessed at more than 200 dents in a single car. All of that was measured on the base, not in the neighborhoods outside the fence, and the story does not mention house roofs. It does show which clues to look for. Dented car hoods, torn window screens and holes in siding are easier to spot than bruised shingles. If you find those after a storm, photograph them with a coin for scale and write down the time. Then have the roof looked at, including the soft metal on vents and flashing, where hail marks tend to show clearly.",
+   "src": "https://www.jba.af.mil/News/Article/337544/base-receives-hail-damages-vehicles-structures-aircraft/",
+   "src_name": "Joint Base Andrews, Base receives hail, damages vehicles, structures, aircraft"
+  }
+ ]
+}
