@@ -1,0 +1,28 @@
+{
+ "key": "Vallejo|CA",
+ "office": "City of Vallejo Building Division",
+ "src": "https://cityofvallejo.net/our_city/departments_divisions/planning_development_services/building_division/faq/permit_related_questions",
+ "src_name": "City of Vallejo Building Division, Permit Related Questions",
+ "facts": [
+  "The city lists re-roofing among the projects that need a permit.",
+  "A permit is good for six months from the day it is issued or from the last approved inspection. The city may grant one six-month extension.",
+  "Building permit fees are based on the value of the project, and they help pay for inspections.",
+  "Homeowners who pull their own permit must fill out an Owner-Builder form. A contractor signs a licensed contractor declaration instead.",
+  "The application also asks for a workers' compensation declaration."
+ ],
+ "faq": "Yes, the City of Vallejo lists re-roofing among the projects that need a building permit.",
+ "notes": [
+  {
+   "h": "Check for a historic district first",
+   "p": "Three parts of Vallejo are historic districts on the National Register: Saint Vincent's Hill, the Architectural Heritage District and the Mare Island Historic Core. The city's page counts 82 landmarks as well. Saint Vincent's Hill covers homes from 1868 to 1947, with styles from Italianate and Queen Anne to Craftsman and Tudor Revival. In the Architectural Heritage District, the city describes steep pitched roofs, hip roofs with a dormer window, California bungalows and Mission or Spanish Revival houses. For work on landmarks and district homes, the page points to the city code section on a Certificate of Appropriateness. It does not spell out what that means for a new roof. So ask the Planning Division before you choose a material or color, and get the answer in writing. The city's zoning map shows if your address is inside a district. As general advice, steep roofs and dormers take more labor than a plain gable. Ask each bidder to list the dormer flashing, the valleys and the safety setup as separate lines.",
+   "src": "https://www.cityofvallejo.net/our_city/departments_divisions/planning_development_services/planning_division/historic_districts",
+   "src_name": "City of Vallejo Planning Division, Historic Districts"
+  },
+  {
+   "h": "What the 2014 earthquake says about brick",
+   "p": "On Sunday, August 24, 2014, a magnitude 6.0 earthquake struck north of American Canyon, close to Vallejo. A news report from the next day said seven commercial buildings in the city were red-tagged, which means nobody could use them. Another 30 commercial buildings got yellow tags, so only limited use was allowed. The city also had 13 water main breaks. Residents worried about the safety of a brick fireplace or foundation were told to ask for a fire department inspection. The report does not count damaged homes or roofs, so do not read it as a tally of house repairs. Still, it is a good reason to look at the chimney when you plan a new roof. This part is our advice: ask the roofer to photograph the chimney from every side before work starts. Look for cracked mortar, a lean, or a gap where the metal flashing meets the brick. If something looks off, have a mason or engineer check it first. New flashing on a loose chimney will not stay tight for long.",
+   "src": "https://www.cbsnews.com/sanfrancisco/news/7-vallejo-buildings-red-tagged-30-yellow-tagged-following-earthquake-south-napa-quake-american-canyon",
+   "src_name": "CBS News Bay Area, 7 Vallejo Buildings Red-Tagged, 30 Yellow-Tagged Following Earthquake (August 25, 2014)"
+  }
+ ]
+}

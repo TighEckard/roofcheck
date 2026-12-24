@@ -1,0 +1,29 @@
+{
+ "key": "Allen|TX",
+ "office": "City of Allen Building & Permitting Division",
+ "src": "https://cms3.revize.com/revize/allentx/Documents/Departments/Community%20Development/Building%20and%20Permitting/Forms,%20Guides%20&%20Applications/Residential%20Construction%20Packet%202026.pdf",
+ "src_name": "City of Allen, Residential Construction Packet 2026",
+ "facts": [
+  "Allen lists roof work as a permit type, and applications go in online through the city's CSS portal.",
+  "Contractors must register with the city before they apply for any permit. Roofer is one of the classes on the form.",
+  "Roof work must follow the manufacturer's instructions and the 2024 International Residential Code.",
+  "The city's final roof inspection is a visual check of the outside from ground level.",
+  "The contractor must check the attic after the job to confirm that vents are intact, clear of materials that can burn, and still lead outdoors.",
+  "A signed Final Installation Affidavit must be on file before the city can approve the final roof inspection."
+ ],
+ "faq": "Yes, the City of Allen lists roof work as a permit type and requires a final inspection and a signed installation affidavit.",
+ "notes": [
+  {
+   "h": "Hail in March 2019 opened a church roof",
+   "p": "A church in Allen shows what a hailstorm can do here. A local TV report published on March 25, 2019 describes a storm the Sunday evening before. Cottonwood Creek Church appeared to have serious roof damage. Its second floor flooded, and water was seeping down to the first floor. No one inside was hurt. An insurer told the station that its agents had taken several hundred calls from the wider area, with reports of damaged rooftops, broken skylights and hurt vehicles. The report gives no hail size, so we leave that out. A house is built differently from a church, but the order of trouble is much the same. Hail breaks the outer layer, then rain finds the opening. After a storm, check upstairs ceilings and the attic first, since water shows there before it reaches the ground floor. If you have a skylight, look at the glass and the frame. Take photos before anyone cleans up. Then have the roof looked at even if it is dry inside, because bruised shingles may take time to leak.",
+   "src": "https://www.nbcdfw.com/weather/stories/Allen-Church-Damaged-in-Sunday-Hailstorm-507611901.html",
+   "src_name": "NBC 5 Dallas-Fort Worth, Allen Church Damaged in Sunday Hailstorm"
+  },
+  {
+   "h": "Repair money for the 2026-27 year",
+   "p": "Allen sets aside federal block grant money to help residents fix their homes. The city council approved the 2026-27 plan at its July 28, 2026 meeting, according to a local news report. The plan puts $335,647 of new money into the home repair program. About $275,000 carries over from before, which brings the total to $610,647. The program year was due to start on October 1. The report says the money covers urgent repairs, such as a home with no air conditioning in summer. Accessibility changes and exterior repairs are also on the list. Roofs are not named, and the article gives no income limit or cap per home. So treat a roof as a question to ask, not as a promise. Contact the city and ask if a leaking roof counts as an urgent or exterior repair, what income limit applies to your household, and how long the line is. If hail caused the damage, ask your insurer about a claim as well. A city program may want to know what insurance will pay before it steps in.",
+   "src": "https://communityimpact.com/allen/government/allen-to-allot-468k-grant-funding-to-home-repair-program-local-nonprofit/",
+   "src_name": "Community Impact, Allen home repair program funding (July 30, 2026)"
+  }
+ ]
+}

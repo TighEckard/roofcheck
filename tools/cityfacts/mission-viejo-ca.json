@@ -1,0 +1,26 @@
+{
+ "key": "Mission Viejo|CA",
+ "office": "City of Mission Viejo Building Services",
+ "src": "https://www.missionviejo.gov/departments/community-development/building-services",
+ "src_name": "City of Mission Viejo, Building Services",
+ "facts": [
+  "Mission Viejo takes all permit applications and inspection requests online. This page does not mention roofs by name, so ask Building Services what your job needs.",
+  "The permit applicant must list all contacts on the job, and each contact needs an online account.",
+  "Inspections happen the next business day if requested before 4:00 PM the day before.",
+  "Inspection results are emailed to the contractor, so ask for a copy."
+ ],
+ "notes": [
+  {
+   "h": "New roofs qualify for the city's no-interest financing",
+   "p": "New roofs are one of the repairs that Mission Viejo's Housing Rehabilitation Program names. It offers financing of up to $40,000 at zero percent for owners who live in their home and have a low to moderate income. The list also takes in windows, doors, plumbing, heating, driveways and termite work. A separate paint program gives eligible residents a grant of up to $12,500 to paint the outside of a home. These figures come from a city notice dated October 8, 2025, so check that they still stand. The notice does not give income limits, a deadline or the payback rules. Email the city for a preliminary application and ask when the money must be repaid, and if a lien goes on the house. If you may qualify for both programs, think about the order of the work. It usually makes sense to do the roof first and paint after, because a tear-off can scuff walls and fascia boards. Rotten fascia should be replaced while the roof edge is open, not painted over.",
+   "src": "https://www.missionviejo.gov/news/apply-citys-housing-rehabilitation-and-paint-programs",
+   "src_name": "City of Mission Viejo, Apply for City's Housing Rehabilitation and Paint Programs"
+  },
+  {
+   "h": "Check your parcel on the 2025 fire map",
+   "p": "Fire maps for Mission Viejo changed in 2025. CAL FIRE released new hazard zones for the city on March 24 of that year. Some of the Very High zones shifted, and a High zone was added to the local map. The City Council took up adopting the state's maps, with no changes, at a public hearing on May 27, 2025. State law does not let a city lower the hazard level for a property. The city's page links to a map viewer where you can look up your own address. The page does not spell out roof rules, so ask Building Services what your zone means before you choose a material. As general advice, a roof with a Class A fire rating is a wise pick near open hillsides. Small gaps matter as well. Embers can blow in under the open ends of curved tile, through wide vents, or into dry leaves in a gutter. Ask your roofer to price tile end closures and ember-resistant vents with the main job, and keep the paperwork for your insurer.",
+   "src": "https://www.missionviejo.gov/departments/community-development/fire-hazard-severity-zones-maps",
+   "src_name": "City of Mission Viejo, Fire Hazard Severity Zones Maps"
+  }
+ ]
+}
