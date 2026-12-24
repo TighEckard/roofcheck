@@ -1,0 +1,28 @@
+{
+ "key": "Lancaster|CA",
+ "office": "City of Lancaster Building and Safety",
+ "src": "https://www.cityoflancasterca.org/our-city/departments-services/development-services/city-engineering/building-and-safety/permits",
+ "src_name": "City of Lancaster, Building and Safety permits",
+ "facts": [
+  "Wood shake and wood shingle roofs are not allowed in Lancaster.",
+  "New roofing may go over only one existing layer. If there is more than one, all of them must come off first.",
+  "A reroof needs a permit application and fees, plus approved structural calculations if the roof structure is changed.",
+  "Since September 1, 2025, new residential reroof permits have to be submitted through the Symbium website.",
+  "Minor roof repairs are exempt from permits, up to an area limit within a 12-month period."
+ ],
+ "faq": "Yes, Lancaster requires a permit application for a reroof, and only minor repairs under the city's area limit are exempt.",
+ "notes": [
+  {
+   "h": "Built for open desert wind",
+   "p": "Lancaster treats the whole city as open ground when it comes to wind. Its design sheet, dated January 2026, puts every site in Exposure Category C. The basic wind speed is 95 mph for Risk Category II, the group that normally includes houses, though a designer may use a figure for the exact address instead. Snow plays a smaller part. The sheet gives a ground snow load of 5 pounds per square foot and uses it only for solar panels mounted on the ground. Roofs with a pitch of 4 in 12 or less are designed for a live load of 20 pounds per square foot in place of snow. For a homeowner, this means that wind should lead the talk with a roofer. Ask what wind rating the shingles have, and how many nails per shingle the maker wants for that rating. Ask how the starter row and the edges will be fastened, since that is where lifting begins. If you plan solar or a heavier material such as tile, have the framing checked first, because added weight is a separate question from wind.",
+   "src": "https://www.cityoflancasterca.org/home/showpublisheddocument/47276/639131656967700000",
+   "src_name": "City of Lancaster, Design & Submittal Requirements (form dated 01-26)"
+  },
+  {
+   "h": "A city loan for mobile homes",
+   "p": "Owners of mobile and manufactured homes in Lancaster have a city program of their own. The page is titled as a grant, but what it describes is a loan of up to $150,000 with 0 percent interest and deferred payments. For a home in a park without a permanent foundation, the debt shrinks by 10 percent a year from the 11th year. It is gone after 20 years of living there. You must own the home, use it as your main residence, and earn no more than 80 percent of the area median income. You also need homeowner's insurance and no bankruptcy in the last five years. RVs do not qualify, and three parks are left out: Leisure Lake, Quartz Hill and Village. The page does not list which repairs are covered or say if funds are open, so ask about roof work before you fill in the forms. A site visit and contractor estimates are part of the process. Until then, look at the seams, the roof edges and the vents, which are common leak points on a manufactured home.",
+   "src": "https://www.cityoflancasterca.org/our-city/departments-services/housing/mobile-home-rehab-program",
+   "src_name": "City of Lancaster, Mobile Home Rehab Grant Program"
+  }
+ ]
+}

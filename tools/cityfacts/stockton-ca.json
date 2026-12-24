@@ -1,0 +1,28 @@
+{
+ "key": "Stockton|CA",
+ "office": "City of Stockton Building and Life Safety",
+ "src": "https://cms3.revize.com/revize/stockton/Documents/Business/Building%20&%20Life%20Safety/Building%20Forms/BLDG-0019_RESIDENTIAL%20REROOF%20REQUIREMENTS.pdf",
+ "src_name": "City of Stockton, Residential Reroof Requirements (BLDG-0019)",
+ "facts": [
+  "A permit is required for every reroof, including adding a layer over an existing roof.",
+  "Permits go to the property owner, with an Owner/Builder form, or to a C-39 licensed contractor with a Stockton business license.",
+  "A contractor with only a B license cannot pull a reroof permit unless it is part of a larger project.",
+  "The application must list the old material, number of layers, tear-off or overlay, number of squares, roof slope and cool roof details.",
+  "Cool roof rules for climate zone 12 apply when more than 50% of a home's roof surface is replaced, and detached garages are exempt."
+ ],
+ "faq": "Yes, Stockton requires a permit for all reroof projects, even when you only add a layer over the old roof.",
+ "notes": [
+  {
+   "h": "Two inspections, and what the inspector looks for",
+   "p": "Stockton's reroof guide is unusually detailed, and it helps to read it before the crew arrives. The city wants two visits. The first is an in-progress inspection. By then, damaged wood must be replaced, and a sample of the underlayment, starter course, nailing and flashing has to be ready to see. The second is the final, when the roof is finished and the site is clean. Any gutters that were there before must be back up, with splash blocks in place. The guide allows no more than two layers, so a house that already has two needs a full tear-off. Rusted or damaged flashing and vent caps have to be replaced, not reused. Shingle roofs need a drip edge at the eaves and gables. The guide also asks for attic vent area of 1/150 of the attic floor, with half of it high on the roof. Ask your roofer who will book the in-progress visit and on which day. If the shingles are all on before the inspector comes, there is little left to check.",
+   "src": "https://cms3.revize.com/revize/stockton/BLDG-0120_INSPECTION%20GUIDELINES-REROOFS.pdf",
+   "src_name": "City of Stockton, Inspection Guidelines: Reroofs (BLDG-0120)"
+  },
+  {
+   "h": "Magnolia and Doctors' Row have an extra step",
+   "p": "Two parts of Stockton carry a city historic label that can affect roof work. The Magnolia district lies between Harding Way, California Street, Flora Street and El Dorado Street, and the City Council designated it on July 30, 1984. Doctors' Row followed on May 13, 1985. It is bounded by California, Acacia, Poplar and American Streets. For any property in these districts, and for single landmarks elsewhere in the city, a certificate of appropriateness is required if you plan to change the outside. That is separate from the reroof permit. The city's background report, which carries no date, does not say how it treats a roof replaced with the same material, so put that question to the planning staff first. A switch in material, color or roof shape is more clearly a change. Before you call, take photos of the roof from the street and note what is up there now. Keep a sample of the old shingle or tile as well. It makes the talk with the city, and the match, much easier.",
+   "src": "https://cms3.revize.com/revize/stockton/Documents/Business/Planning%20&%20Engineering/General%20Plan/GP_UpdateCulturalResources.pdf",
+   "src_name": "City of Stockton, General Plan Update, Cultural Resources background report"
+  }
+ ]
+}

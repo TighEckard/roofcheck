@@ -1,0 +1,28 @@
+{
+ "key": "Mesquite|TX",
+ "office": "City of Mesquite Building Inspection",
+ "src": "https://cityofmesquite.com/m/faq?cat=26",
+ "src_name": "City of Mesquite, permit FAQs",
+ "facts": [
+  "Mesquite lists new construction, repairs and remodels among the work that needs a permit. The FAQ page does not mention roofs by name.",
+  "Anyone who applies for a permit must first apply for a professional license with the city, and general contractors pay $110 for it.",
+  "Homeowners pay nothing for that step, but they must show a government ID and the city checks the homestead.",
+  "An inspection requested before 4:00 p.m. on a business day can be set for the next business day.",
+  "Inspectors leave a green tag when the work passes and a red tag when it fails."
+ ],
+ "faq": "Mesquite's permit FAQ lists repairs among the work that needs a permit but does not name roofs, so ask Building Inspection before a roof replacement starts.",
+ "notes": [
+  {
+   "h": "The March 2019 tornado off Interstate 635",
+   "p": "Early on Saturday, March 9, 2019, a small tornado touched down in Mesquite. It started around 7:30 a.m. on Allen Drive, just east of Interstate 635 and north of Bruton Road, and moved across the city in a mostly straight line. The National Weather Service rated it EF-0, with winds of 75 to 85 mph. That is the lowest rating on the scale, yet one home was destroyed and several other properties were damaged. It was the first tornado recorded in Dallas County since February 2018. The lesson for a Mesquite roof is that a weak tornado is still strong enough to matter. Wind at that level finds the loose parts first, such as a lifted shingle edge, a poorly nailed ridge cap or a carport cover. After a storm like this, walk around the whole house and not only the side that faced the wind. Look for shingles in the yard, bent flashing and fresh scrapes from branches. In the attic, check for daylight and damp wood, and do it again after the next rain.",
+   "src": "https://dallasnews.com/news/weather/2019/03/10/dallas-county-s-first-tornado-in-a-year-destroys-mesquite-home-damages-others",
+   "src_name": "The Dallas Morning News, March 2019 Mesquite tornado report"
+  },
+  {
+   "h": "City repair help comes with a long wait",
+   "p": "Mesquite runs a Housing Rehabilitation program for homeowners with low to moderate incomes. It can cover interior, exterior or emergency repairs when city staff find that part of the home is unsafe, unsanitary or needs to be renewed or replaced. The page does not name roofs, so ask if yours would count. It does rule out foundation repairs, and also any damage that an unstable foundation has caused. That matters if a roof line sags because the house has moved. The biggest catch is time. The city says the wait is about 3 to 4 years, and that help depends on funding. A separate Emergency Repair Program deals with single items that are an immediate threat to health or safety, and it depends on funding too. If your roof is worn but dry, joining the list early may make sense. If it leaks now, ask about the emergency program and do not wait for the main one. Meanwhile, get the leak covered, keep the receipts, and photograph the ceiling stains and the roof so you can show how the damage grew.",
+   "src": "https://www.cityofmesquite.com/1178/Housing-Rehabilitation",
+   "src_name": "City of Mesquite, Housing Rehabilitation Program"
+  }
+ ]
+}

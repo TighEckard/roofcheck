@@ -1,0 +1,29 @@
+{
+ "key": "East Los Angeles|CA",
+ "office": "Los Angeles County Public Works, Building and Safety",
+ "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+ "src_name": "Los Angeles County Public Works, Building Code Manual 1512 Article 1, Reroofing (April 1, 2025)",
+ "facts": [
+  "East Los Angeles is unincorporated, so Los Angeles County issues the building permit, not a city.",
+  "The county requires a building permit for reroofing, plus plan check where it applies.",
+  "One existing layer may stay if it is an accepted type such as wood shingles, asphalt shingles or metal. Other coverings come off down to the deck.",
+  "If solar panels come off for the reroof, putting them back needs a separate solar permit.",
+  "Changing to a metal roof needs approval from the county's Department of Regional Planning.",
+  "Reroofing calls for a C-39 roofing contractor. The county says A or B licensed contractors may handle both the roof and the solar work."
+ ],
+ "faq": "Yes, East Los Angeles is unincorporated and Los Angeles County requires a building permit for reroofing.",
+ "notes": [
+  {
+   "h": "House styles change from one side to the other",
+   "p": "A county inventory of historic buildings splits East Los Angeles into four parts, and the houses differ in each. Belvedere, in the northwest, was mostly built from the 1910s to the 1940s and has many Craftsman homes. Occidental Heights, in the southwest, is mainly Craftsman houses of one and a half to two stories, with some groups of Spanish stucco bungalows. Maravilla has very few historic homes. The southeast, with Belvedere Gardens, Eastmont and Bella Vista, has the widest mix, from Craftsman and revival styles in the west to postwar homes east of Atlantic Boulevard. The inventory does not describe the roofs, so you have to look at your own. A Craftsman house often has open eaves, where you can see rot from the ground. A stucco bungalow may have a flat roof behind a low wall, where trouble stays hidden until the ceiling stains. For a flat one, ask the roofer for photos of the drains and the inside of that wall. In a two-story house, ask how the crew will protect the lower roof.",
+   "src": "https://planning.lacounty.gov/wp-content/uploads/2023/04/ela_historic-resources-inventory.pdf",
+   "src_name": "Los Angeles County Planning, East Los Angeles Historic Resources Inventory"
+  },
+  {
+   "h": "A county grant for small repairs",
+   "p": "Homeowners here apply to the county for repair help, since there is no city hall to ask. The Los Angeles County Development Authority runs the Handyworker Program and lists East Los Angeles among the First District communities it serves. The grant goes up to $9,000 for minor repairs that protect health and safety. You must live in the home, have owned it for at least 12 months, have your name on the title and carry homeowner's insurance. Household income has to be at or below 80% of the area median. The limits dated June 1, 2026 put that at $133,250 for four people. One caution: the page gives examples such as minor plumbing, screens and smoke detectors, and it does not mention roofs. It also does not say if applications are open. Ask by phone if a small roof leak can qualify before you fill in the forms. If your insurance has lapsed, sort that out first, because an insurer may want to see the state of the roof.",
+   "src": "https://www.lacda.org/home-improvements/handyworker-program",
+   "src_name": "Los Angeles County Development Authority, Handyworker Program"
+  }
+ ]
+}

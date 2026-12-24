@@ -1,0 +1,28 @@
+{
+ "key": "Sacramento|CA",
+ "office": "City of Sacramento Community Development Department",
+ "src": "https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0304_Re-roof-Permits-Cert-of-Compliance-with-CA-Energy-Code.pdf",
+ "src_name": "City of Sacramento, Re-roof Permits: Certificate of Compliance with CA Energy Code (CDD-0304)",
+ "facts": [
+  "Sacramento is in California climate zone 12, and cool roof rules apply to low-rise homes when more than 50% of the roof surface is replaced.",
+  "Steep roofs (over 2:12) need an aged solar reflectance of 0.20 and a thermal emittance of 0.75, or an SRI of 16.",
+  "Low-slope roofs (under 2:12) need an aged solar reflectance of 0.63 and a thermal emittance of 0.75, or an SRI of 75.",
+  "Steep roofs on low-rise homes have exceptions, including R-38 ceiling insulation, a radiant barrier or no ducts in the attic.",
+  "A signed CF1R-ALT-05-E form goes in with the permit application, and the installer's CF2R-ALT-05-E form is reviewed at the final inspection."
+ ],
+ "faq": "Sacramento handles re-roofs through a permit application that must include a signed energy form, and an inspector reviews the installer's form at the final inspection.",
+ "notes": [
+  {
+   "h": "Two weekends of wind in January 2023",
+   "p": "Sacramento went into the second week of 2023 with trees on its houses. A storm over the weekend of January 7 and 8 brought gusts of 64 mph at Mather Airport and 60 mph at Sacramento International Airport. It was the second weekend in a row with storm damage. At one point nearly 350,000 SMUD customers had no power, and more than 200,000 were still waiting on Sunday afternoon, January 8. Local radio reported that the run of storms had brought down hundreds of trees. In Colonial Heights, a redwood fell on a home, damaged the roof and pushed a branch into the kitchen. That is the main lesson for a city with this many big trees: the limb can be a larger threat than the wind. Have heavy branches over the roof looked at before winter. After a hit, check the attic too, because a cracked rafter may not show from the street. Take photos before anyone puts up a tarp, and keep the receipts.",
+   "src": "https://www.capradio.org/articles/2023/01/08/widespread-power-outages-and-storm-damage-in-sacramento-for-second-consecutive-weekend/",
+   "src_name": "CapRadio, Widespread power outages and storm damage in Sacramento"
+  },
+  {
+   "h": "Bungalow Row keeps its low roofline",
+   "p": "Along Q Street, between 25th and 26th, sits a historic district only about one block in size. The city calls it Bungalow Row. Its houses were built between 1900 and 1915, and most are Craftsman bungalows. The roofs do a lot of the visual work here. They are low-pitched, with gables facing the front or side or crossing each other. Eaves hang well past the walls, rafter tails are often left exposed, and some houses have low shed dormers. The district plan asks owners not to box in those open eaves. It also advises against rooftop additions that would make a house taller than its neighbors, and against painting historic chimneys. If you own one of these homes, talk to the city's preservation staff before you settle the scope of a new roof. Ask the roofer how they will treat the exposed rafter tails and the underside of the deck, since both can be seen from the sidewalk. Rot in a rafter tail is best priced before work starts.",
+   "src": "https://www.cityofsacramento.gov/content/dam/portal/cdd/Planning/Urban-Design/Preservation/Adopted-Historic-District-Plans/HDP-Bungalow-Row.pdf",
+   "src_name": "City of Sacramento, Bungalow Row Historic District Plan"
+  }
+ ]
+}

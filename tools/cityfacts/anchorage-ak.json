@@ -1,0 +1,35 @@
+{
+ "key": "Anchorage|AK",
+ "office": "Municipality of Anchorage Building Safety",
+ "src": "https://www.muni.org/departments/ocpd/development-services/codes-handouts/policies/policya03.pdf",
+ "src_name": "Municipality of Anchorage, Policy A.03 Commercial and Residential Reroof (November 14, 2007)",
+ "facts": [
+  "The reroof policy, dated November 2007, requires permits for home and commercial reroofs but exempts non-structural jobs valued under $5,000.",
+  "Structural roof work needs a permit at any price.",
+  "A residential application includes a worksheet and the roof slope. Structural repairs that go beyond the sheathing also need plans and calculations.",
+  "All rotten sheathing and decking has to be replaced.",
+  "New or repaired structural parts must be inspected before they are covered, and a final inspection is required when the job is done.",
+  "If added insulation raises the R-value by more than 30 percent on a roof below R-30, an engineer must confirm that the framing can carry a 40 psf snow load."
+ ],
+ "faq": "Usually yes: Anchorage's 2007 reroof policy requires a permit for home reroofs, except non-structural jobs valued under $5,000, so confirm the current limit with Building Safety.",
+ "notes": [
+  {
+   "h": "The winter that came close to the snow record",
+   "p": "By Friday, April 5, 2024, the National Weather Service office on Sand Lake Road had measured 130.5 inches of snow for the season. The Anchorage record is 134.5 inches, from the winter of 2011-2012, so the city was only four inches short. The winter of 1955-1956 brought 132.6 inches. November did much of the work, when back-to-back storms set a new monthly record. The snow also stayed. Nearly two feet still lay on the ground in West Anchorage in early April. Amounts changed with height that week. Upper Potter Valley reported five inches from Thursday to Friday, while lower parts of town got one or two. For a homeowner, the lesson is that a roof here may carry old snow well into spring. Once it melts off, walk around the house and look for bent vent pipes, torn flashing and loose gutters. Inside, check the ceilings below the eaves for new stains.",
+   "src": "https://www.adn.com/alaska-news/weather/2024/04/05/anchorage-creeps-within-inches-of-snowfall-record/",
+   "src_name": "Anchorage Daily News, Anchorage creeps within inches of snowfall record"
+  },
+  {
+   "h": "When the city tells you to look at your roof",
+   "p": "On January 23, 2024, the municipality put out a snow removal notice. It said confirmed roof loads had passed 30 pounds per square foot, with more possible in some areas. On a 1,500 square foot roof that is about 45,000 pounds, which the notice compared to eight light pickups. No major structural failures had been seen in homes that season. The bigger worry was commercial buildings from before 1990 with certain wood trusses, some of which had failed the winter before. Homeowners were still given a list of warning signs: a sagging roof, creaking or popping sounds, doors or windows that suddenly stick, and ice dams at the edge. If you clear snow, the advice was to leave a few inches to protect the roofing, avoid piling it in one spot and stay clear of vents. Anyone you hire should be licensed, bonded and insured. After shoveling, check the shingles for scrapes once the roof is bare.",
+   "src": "https://www.muni.org/Departments/OCPD/development-services/Documents/MOA%20Snow%20Removal%20Notice%201-23-24.pdf",
+   "src_name": "Municipality of Anchorage, Snow Removal Notice, January 23, 2024"
+  },
+  {
+   "h": "Cottages, Quonset huts and ranch houses on Government Hill",
+   "p": "Government Hill holds some of the oldest houses in Anchorage. The city's Historic Preservation Plan dates its first railroad-era cottages to about 1916. The Brown's Point Cottages followed in 1941, and Quonset huts were among the railroad housing added after the war. Most homes are small, wood framed and one or two stories tall. The plan lists folk cottages, revival styles and ranch houses as the most common types, with hipped and gable roofs. Downtown has a different mix. Its early frame houses were Craftsman or a narrow type known as the Anchorage shotgun, and some homes were built of logs. Roof shape tells you where to look first. A hipped roof has long hip lines where cap shingles can lift. A gable roof has open ends, so check the edge trim there. On a house from 1916 or 1941, ask what the deck is made of and how many repairs it has had before you compare bids.",
+   "src": "https://www.muni.org/Departments/OCPD/Planning/Publications/Historic%20Preservation%20Plan/07-HPP-NeighborhoodCharacterGoalsPolicies.pdf",
+   "src_name": "Municipality of Anchorage, Historic Preservation Plan, neighborhood character chapter"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Dayton|OH",
+ "office": "City of Dayton Building Services",
+ "src": "https://daytonohio.gov/m/faq?cat=18",
+ "src_name": "City of Dayton, building permit FAQs",
+ "facts": [
+  "The city's permit FAQ does not mention roof replacement. It gives 937-333-3883 for questions about a specific job.",
+  "Routine maintenance and minor repairs generally do not need a permit, but the work may still call for a contractor licensed by the City of Dayton.",
+  "Inspections are booked by phone at least 24 hours ahead.",
+  "The permit and approved plans must stay at the job site until the final inspection.",
+  "For a fee estimate, call 937-333-6794 with the estimated cost of the project."
+ ],
+ "faq": "Ask before work starts: Dayton's permit FAQ says minor repairs generally need no permit but does not mention roof replacement, so call Building Services at 937-333-3883.",
+ "notes": [
+  {
+   "h": "The EF4 tornado of May 27, 2019",
+   "p": "At 10:41 p.m. on May 27, 2019, a tornado touched down west of Brookville. It stayed on the ground for 32 minutes and 20 miles, passing through Trotwood, Dayton and Riverside. The National Weather Service first rated it EF3, then raised it to EF4 four days later. Peak winds were put at 170 mph, and the path was up to 0.6 mile wide. In Dayton it crossed I-75 and did heavy damage to homes and businesses in Old North Dayton. The worst damage was found near Riverside Drive and the Stillwater River, where apartment buildings lost their roofs and outer walls. No shingle is made for that. But many roofs along the edges of the track took weaker winds, and those are the ones to ask about. If you are buying a house in this part of town, ask for the date of the last roof and for any insurance repair records from 2019. In the attic, look for new boards next to old ones, or stains that do not match the current roof.",
+   "src": "https://www.weather.gov/iln/20190527_trotwood",
+   "src_name": "National Weather Service Wilmington, May 27, 2019 Trotwood and Dayton tornado"
+  },
+  {
+   "h": "Forgivable repair loans in four neighborhoods",
+   "p": "Dayton voters approved a 0.25 percent earned income tax, called Issue 6, in 2024. Part of that money now goes to home repair. In December 2025, public radio station WYSO reported a $2.6 million plan to fix about 80 owner-occupied homes and small rental buildings. The loans cover structural and exterior needs. The report does not name roofs, so ask about that first. A property must have been rated poor in the Dayton Housing Survey, and households earning 80 to 120 percent of the area median income get priority. For 2026 the forgivable loans were limited to Madden Hills, Fairview, Dayton View Triangle and Wolf Creek. The plan was to go citywide in later years. The city and CountyCorp were to announce how to apply. Before you call, find out how your house was rated in the survey, because a worn roof on a home rated fair may not qualify. Check too whether this year's round is still taking applications.",
+   "src": "https://www.wyso.org/news/2025-12-11/dayton-plans-to-issue-2-6m-to-help-repair-around-80-homes-and-apartments",
+   "src_name": "WYSO, Dayton plans to issue $2.6M to help repair around 80 homes and apartments"
+  }
+ ]
+}
