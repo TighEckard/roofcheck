@@ -1340,8 +1340,8 @@
 "pub": "2026-12-14"
 },
 "/roof-replacement-permit/": {
-"h": "0c227e8e431bb8b4",
-"mod": "2026-12-23",
+"h": "cd441e71781d22d3",
+"mod": "2026-12-24",
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
@@ -5405,8 +5405,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/grand-rapids-mi/": {
-"h": "25074ea881b3a755",
-"mod": "2026-12-22",
+"h": "bd1c4a388711aba0",
+"mod": "2026-12-24",
 "pub": "2026-11-26"
 },
 "/roofers/grandview-mo/": {
@@ -6490,8 +6490,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/kentwood-mi/": {
-"h": "fe4968f8dd5b0021",
-"mod": "2026-12-22",
+"h": "28bc28b4c388dde1",
+"mod": "2026-12-24",
 "pub": "2026-12-01"
 },
 "/roofers/kernersville-nc/": {
@@ -13085,8 +13085,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/wyoming-mi/": {
-"h": "2463292227f4da7d",
-"mod": "2026-12-22",
+"h": "71d38e1ed63d3b91",
+"mod": "2026-12-24",
 "pub": "2026-11-26"
 },
 "/roofers/wyoming/": {
@@ -13315,8 +13315,8 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "5af14747ac9ec70f",
-"mod": "2026-12-23",
+"h": "26f9dbf72c9b0a06",
+"mod": "2026-12-24",
 "pub": "2026-12-02"
 },
 "/storms/2026-12-01-aliso-viejo-ca/": {
@@ -13485,23 +13485,28 @@
 "pub": "2026-12-23"
 },
 "/storms/2026-12-23-winter-storm-warning-spokane-wa/": {
-"h": "a1cb87d4b2378e85",
-"mod": "2026-12-23",
+"h": "93ea1a16e608193d",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/": {
-"h": "18b5216465b23e97",
-"mod": "2026-12-23",
+"h": "c60ecb257357ac80",
+"mod": "2026-12-24",
 "pub": "2026-12-22"
 },
 "/storms/2026-12-24-high-wind-warning-boston-norton-ma/": {
-"h": "264c28f97a2df9b5",
-"mod": "2026-12-23",
+"h": "c638dcc5adff3308",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
+"/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/": {
+"h": "5310189dce9f6ca3",
+"mod": "2026-12-24",
+"pub": "2026-12-24"
+},
 "/storms/2026-12-24-winter-storm-warning-sacramento-ca/": {
-"h": "3b7031a700cca498",
-"mod": "2026-12-23",
+"h": "377664f369aab9cf",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "/synthetic-roofing/": {

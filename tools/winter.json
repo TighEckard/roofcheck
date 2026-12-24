@@ -5,7 +5,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-24T10:00:00-08:00",
   "end": "2026-12-27T10:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 PM THURSDAY TO 10 AM PST SUNDAY",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 AM THURSDAY TO 10 PM PST SATURDAY",
   "counties": [
    "Lassen Volcanic National Park",
    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
@@ -60,7 +60,7 @@
   "office": "Boston/Norton, MA",
   "start": "2026-12-24T07:00:00-05:00",
   "end": "2026-12-25T01:00:00-05:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 7 AM THURSDAY TO 1 AM EST FRIDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 7 AM THURSDAY TO 1 AM EST FRIDAY",
   "counties": [
    "Western Norfolk",
    "Eastern Norfolk",
@@ -144,7 +144,45 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2eee3296a2de9f72ffd2eaaac9e9dcdd54c2cd28.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2eee3296a2de9f72ffd2eaaac9e9dcdd54c2cd28.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dff80a0853ffd4869889f55a0fd1a41f2e315303.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-24-winter-storm-warning-grand-rapids-mi",
+  "event": "Winter Storm Warning",
+  "office": "Grand Rapids, MI",
+  "start": "2026-12-24T04:00:00-05:00",
+  "end": "2026-12-25T10:00:00-05:00",
+  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM THURSDAY TO 10 AM EST FRIDAY",
+  "counties": [
+   "Mason",
+   "Lake",
+   "Oceana",
+   "Newaygo",
+   "Muskegon",
+   "Ottawa",
+   "Kent",
+   "Allegan",
+   "Barry",
+   "Van Buren"
+  ],
+  "cities": [
+   [
+    "Grand Rapids",
+    "MI"
+   ],
+   [
+    "Kentwood",
+    "MI"
+   ],
+   [
+    "Wyoming",
+    "MI"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af43567d78b28fcfd5c08be928231d33a6d8fe18.001.2"
   ]
  },
  {
@@ -153,7 +191,7 @@
   "office": "Spokane, WA",
   "start": "2026-12-23T22:00:00-08:00",
   "end": "2026-12-25T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 10 PM WEDNESDAY TO 4 AM PST FRIDAY",
+  "headline": "WINTER STORM WARNING NOW IN EFFECT FROM 10 PM THIS EVENING TO 10 PM PST THURSDAY",
   "counties": [
    "Northern Panhandle",
    "Northeast Mountains"
@@ -173,7 +211,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.002.1"
   ]
  },
  {
@@ -269,7 +308,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e825c3498feebe45fc9a810409d570cc0409004.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6653eeff66c2ebdb7fb2eb856cf5837a8cf3abc7.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6653eeff66c2ebdb7fb2eb856cf5837a8cf3abc7.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63fd707930bd271b67a795920b3e798623c93f49.002.1"
   ]
  },
  {
@@ -382,7 +422,7 @@
   "office": "Twin Cities/Chanhassen, MN",
   "start": "2026-12-23T00:00:00-06:00",
   "end": "2026-12-24T12:00:00-06:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 9 AM CST THURSDAY",
+  "headline": "WINTER STORM WARNING IN EFFECT UNTIL 6 AM CST THURSDAY",
   "counties": [
    "Chisago",
    "Hennepin",
@@ -588,7 +628,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.005.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d63f99325d6746904753d9997d1bc4758ac156f4.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f8b3b86093fbabe74d6d3b287be4d4b81680a52.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f8b3b86093fbabe74d6d3b287be4d4b81680a52.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83882aba7adf84dbf874af0b331287e1bc72d627.003.1"
   ]
  },
  {
