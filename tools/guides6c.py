@@ -45,15 +45,34 @@ G6C = [
 <p>The single most important number is how much of the insulation is wet, not how old the roof looks. Wet insulation loses much of its insulating value, adds weight, can rust a steel deck or rot wood, and will not hold a coating or new membrane well.</p>
 <ul>
 <li>Ask for a <b>moisture survey</b>: infrared scan, capacitance or nuclear meter, backed up by a few core cuts. These map wet areas so you are not guessing.</li>
-<li>The model International Building Code does not set a percentage limit, but some state and local codes do. A common local rule says that if more than about 25 percent of the roof area is wet, the whole roof must be replaced. <span class="src">Source: """ + _BE_RECOVER + """.</span> Ask your contractor or building department what applies where your building is.</li>
+<li>The model International Building Code does not set a percentage limit, but some state and local codes do. A common local rule says that if more than about 25 percent of the roof area is wet, the whole roof must be replaced. <span class="src">Source: """ + _BE_RECOVER + """.</span> Florida has its own version, explained <a href="#rule25">below</a>.</li>
 <li>Small, scattered wet areas can be cut out and replaced as part of a restoration. Large, connected wet areas usually point to replacement.</li>
 </ul>
 <h2>Question 2: what does the code allow?</h2>
 <p>Under the IBC reroofing rules, all existing layers must be removed (no recover allowed) when the existing roof is water soaked or deteriorated so it can't serve as a base, or when the roof already has two or more applications of any type of roof covering. <span class="src">Source: """ + _BE_RECOVER + """.</span> Your state or city may adopt a different edition or add amendments, and a permit is usually required for a recover or replacement.</p>
-<p>Replacement also triggers today's energy code in many jurisdictions, which can mean adding insulation. That raises cost, but it also cuts heating and cooling bills for the next few decades.</p>
+<p>Tearing off to the deck can also bring in today's energy code. In Philadelphia, for example, if insulation above the deck is removed or has to be replaced, the new insulation must meet the R-value for new construction. The city allows less only where parapets, curbs, window sills or door thresholds leave no room for the extra thickness. <span class="src">Source: <a href="https://www.phila.gov/media/20250519125910/PB_004_FAQ-Roof-Covering-Replacement_-Energy-Code-2021-code.pdf" rel="nofollow noopener">Philadelphia L&amp;I roof replacement energy code FAQ</a>.</span> Raised insulation can mean taller curbs and edge metal, so ask bidders to price that now rather than as a change order.</p>
+<h3 id="rule25">Florida's 25 percent rule, and the exception most owners miss</h3>
+<p>Florida's existing-building code says no more than 25 percent of a roof area or roof section can be repaired, replaced or recovered in any 12 months unless the whole roof or section conforms to the code. But state law makes an exception: if the roof was built, repaired or replaced to the <b>2007 Florida Building Code or later</b>, only the part you are working on has to meet the current code, even when it is more than 25 percent. The 2007 edition took effect March 1, 2009. <span class="src">Sources: <a href="https://m.flsenate.gov/statutes/553.844" rel="nofollow noopener">Fla. Stat. 553.844(5)</a>; <a href="https://jsheld.com/insights/articles/florida-building-code-25-rule-roofing" rel="nofollow noopener">J.S. Held on Florida Building Code 706.1.1</a>.</span></p>
+<p>So before you accept "the code says you need a whole new roof," find the last roof permit and its date. Also ask where the roof <b>sections</b> begin and end. Parapets, expansion joints and changes in height or roof type can divide one building into several sections, and the rule is applied to each.</p>
 <h2>Question 3: how old is the roof compared with its expected life?</h2>
 <p>Age alone doesn't decide it, but it changes the math. A 5-year-old membrane with one bad seam is a repair. The same seam on a roof near the end of its typical life is a warning that more failures are coming. See <a href="/commercial-roof-lifespan/">how long commercial roofs last</a> for typical ranges by system.</p>
-<p>A simple way to compare options is <b>cost per year of added life</b>: divide each option's price by the number of years the contractor expects it to add, then compare. A coating that adds 10 years for a fraction of replacement cost can be a better deal than a new roof, if the roof underneath qualifies.</p>
+<p>A simple way to compare options is <b>cost per year of added life</b>: divide each option's price by the number of years the contractor expects it to add, then compare. A cheaper option that qualifies can win, and it can also lose.</p>
+<table><thead><tr><th>10,000 sq ft single-ply roof</th><th>National price range</th><th>If it lasts</th><th>Cost per year</th></tr></thead><tbody>
+<tr><td>Recover over a dry, sound roof</td><td>$41,500 to $64,500</td><td>15 years</td><td>$2,767 to $4,300</td></tr>
+<tr><td>Recover that fails early because wet insulation was missed</td><td>$41,500 to $64,500</td><td>5 years</td><td>$8,300 to $12,900</td></tr>
+<tr><td>Tear-off with new insulation</td><td>$94,000 to $154,000</td><td>25 years</td><td>$3,760 to $6,160</td></tr>
+</tbody></table>
+<p class="small">Our arithmetic. Prices are 2026 national single-ply averages of $4.15 to $6.45 (recover) and $9.40 to $15.40 (tear-off) per square foot from <a href="https://roofobservations.com/single-ply-roof-cost-guide/" rel="nofollow noopener">Roof Observations</a>. The years are examples: swap in what your bidder will put in writing.</p>
+<p>The middle row is why a moisture survey is worth paying for before you choose the cheaper job.</p>
+<h2 id="solar">Question 4: will you want solar on this roof?</h2>
+<p>Solar changes the answer, because the roof has to outlast the panels sitting on it. Arrays have a useful life of up to 25 years or more, so a repair or coating that buys 8 or 10 years may leave you paying to lift the array off for a new roof. <span class="src">Source: <a href="https://www.gaf.com/en-us/blog/building-science/roof-design-considerations-when-incorporating-solar-49b20371-7654-49fd-9cf6-244ef3df979d" rel="nofollow noopener">GAF</a>.</span></p>
+<ul>
+<li><b>Roof is young and dry:</b> repair it, then have the array designed around it.</li>
+<li><b>Roof is dry but aging:</b> compare a recover or replacement now with the cost of removing the array later. Don't put panels on a roof you plan to replace within their life.</li>
+<li><b>Roof is under a manufacturer guarantee:</b> get written approval first. GAF, for one, reviews the solar documents and inspects before and after the panels go on, at $600 a visit, or the guarantee is at risk. <span class="src">Source: <a href="https://www.gaf.com/en-us/document-library/documents/technical-bulletins-&amp;-notes/c-01-solar-installations-and-gaf-guaranteed-roofing-systems-guidelines.pdf" rel="nofollow noopener">GAF bulletin C-01</a>.</span></li>
+<li><b>Structure:</b> ballasted arrays can add up to 5 pounds per square foot. New roof layers use up some of the same spare capacity, so have an engineer look at both together. <span class="src">Source: <a href="https://www.gaf.com/en-us/blog/building-science/roof-design-considerations-when-incorporating-solar-49b20371-7654-49fd-9cf6-244ef3df979d" rel="nofollow noopener">GAF</a>.</span></li>
+</ul>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Get the roof checked for solar first &rarr;</a></p>
 <h2>Decision table</h2>
 <table><thead><tr><th>What you find</th><th>Usually points to</th><th>Why</th></tr></thead><tbody>
 <tr><td>One or a few leaks at seams, flashings or penetrations; insulation dry</td><td>Repair</td><td>The rest of the roof still has useful life</td></tr>
@@ -70,8 +89,16 @@ G6C = [
 <li><b>Ask for unit prices</b> for wet insulation and deck replacement, so surprises during the job are priced in advance.</li>
 <li><b>Think about timing.</b> A restoration can buy several years to build reserves for a full replacement. See <a href="/commercial-roof-budget/">planning and budgeting for a commercial roof</a>.</li>
 <li><b>Check the warranty.</b> If the roof is still under a manufacturer warranty, call the warranty holder before anyone works on it. See <a href="/commercial-roof-warranty/">commercial roof warranties</a>.</li>
-<li><b>Ask your accountant</b> how repairs versus a replacement are treated for tax purposes on your property. The answer can affect which option makes sense for you.</li>
 </ul>
+<h2 id="taxes">How taxes treat a repair vs. a replacement</h2>
+<p>The IRS rules turn mostly on how much of the roof you replace, not on what the invoice calls it.</p>
+<table><thead><tr><th>Work</th><th>Usual federal treatment</th></tr></thead><tbody>
+<tr><td>New membrane over the existing insulation and deck, similar material, to stop leaks</td><td>Can be a deductible repair. In the regulation's own example, an owner who replaced a worn, leaking rubber membrane with a comparable one did not have to capitalize it</td></tr>
+<tr><td>Entire roof replaced, including rotted structure</td><td>Capitalized as an improvement, in the example right before that one</td></tr>
+<tr><td>In between: a lot of new insulation or decking</td><td>Often a judgment call. One tax journal treats replacing more than about 40 percent of the decking as likely an improvement, and the same share of insulation as possibly one</td></tr>
+</tbody></table>
+<p><span class="src">Sources: <a href="https://bradfordtaxinstitute.com/Endnotes/Reg_1_263a-3k.pdf" rel="nofollow noopener">Treas. Reg. 1.263(a)-3(k), Examples 14 and 15</a>; <a href="https://www.thetaxadviser.com/newsletters/2017/jun/expensing-roofing-costs.html" rel="nofollow noopener">The Tax Adviser</a>.</span></p>
+<p>A capitalized roof isn't always written off slowly. Roofs on existing <b>nonresidential</b> buildings are on the list of improvements that can qualify for Section 179 expensing. For tax years beginning in 2026 the limit is $2,560,000, shrinking once a business places more than $4,090,000 of qualifying property in service. <span class="src">Sources: <a href="https://www.law.cornell.edu/uscode/text/26/179" rel="nofollow noopener">26 U.S.C. 179(e)</a>; <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener">IRS Rev. Proc. 2025-32</a>.</span> Limits and exceptions apply, and claiming a loss on the old roof can change the result, so show your CPA the itemized scope before you sign.</p>
 <h2>Red flags in a recommendation</h2>
 <ul>
 <li>A coating or recover proposal with no moisture survey or core cuts.</li>
@@ -84,7 +111,8 @@ G6C = [
  "Repair or replace", "crew1",
  [("When should a commercial roof be replaced instead of repaired?", "Usually when wet insulation is widespread, the deck is damaged, leaks keep returning across the roof, or the roof already has two layers. Isolated leaks over dry insulation can normally be repaired."),
   ("Can you put a new roof over an old commercial roof?", "Often once, if the existing roof is dry and sound. Model building codes don't allow a recover over a water-soaked roof or over a roof that already has two or more coverings."),
-  ("What is the 25 percent rule for roofs?", "Some state and local codes require full replacement when more than about 25 percent of a roof area is wet or damaged. The model IBC doesn't set a percentage, so check your local code."),
+  ("What is the 25 percent rule for roofs?", "In Florida, no more than 25 percent of a roof or roof section can be repaired or replaced in 12 months unless the whole section meets code. Roofs built or replaced to the 2007 Florida Building Code or later are exempt: only the part being worked on must meet current code. Some other places have local limits; the model IBC sets no percentage."),
+  ("Is a commercial roof replacement tax deductible?", "It depends on the scope. Replacing only a worn membrane with a comparable one can be a deductible repair, while replacing the entire roof is normally capitalized. Roofs on existing nonresidential buildings can qualify for Section 179 expensing, with a limit of $2,560,000 for tax years beginning in 2026. Ask a CPA about your building."),
   ("Is a roof coating cheaper than replacing a commercial roof?", "Usually, if the membrane is mostly sound and the insulation is mostly dry. A coating won't fix wet insulation, deck damage or a failing roof."),
   ("How do I know if my roof insulation is wet?", "Ask for a moisture survey, such as an infrared scan or capacitance meter survey, confirmed with a few core cuts. Soft spots, blisters and lasting leaks are also clues.")],
  "Repair, restore or replace: a decision table for flat roofs.",
@@ -475,11 +503,19 @@ G6C = [
 <h2>Commercial work is different from residential</h2>
 <p>A contractor who does great work on houses isn't automatically right for a 50,000-square-foot warehouse or a 12-building condo complex. Commercial roofing involves different systems (TPO, EPDM, PVC, modified bitumen, built-up, metal, spray foam and coatings), crane logistics, rooftop equipment, occupied buildings, code-required drainage and manufacturer inspections. Ask how many roofs like yours, by system and size, the contractor completed in the last few years.</p>
 <h2>1. Licensing: check your state and city</h2>
-<p>Contractor licensing for roofing varies a lot across the U.S. Some states license roofing contractors specifically, some cover roofing under a general or commercial contractor license, some leave it to cities and counties, and some require only registration. Large jobs can trigger higher license classes or bonding.</p>
+<p>There is no national roofing license, and a number that sounds official may only cover houses. Here is how five states differ:</p>
+<table><thead><tr><th>State</th><th>What to check on a commercial job</th></tr></thead><tbody>
+<tr><td>Florida</td><td>Roofing contractor is its own license. A <b>certified</b> contractor can work anywhere in the state; a <b>registered</b> one only in the jurisdictions where it is registered. Solar contractor is a separate license category</td></tr>
+<tr><td>Pennsylvania</td><td>The state does not license most construction contractors. Its home improvement registration is a consumer program for houses, so cities matter more. Philadelphia requires a contractor license, with at least $500,000 per occurrence in general liability cover and an OSHA 30-trained supervisor</td></tr>
+<tr><td>New Jersey</td><td>Home improvement contractor registration covers residential property only. A registration number says nothing about commercial experience, so lean on insurance, references and manufacturer approval</td></tr>
+<tr><td>Massachusetts</td><td>On buildings under 35,000 cubic feet, a licensed construction supervisor or a registered design professional must oversee construction. Above that size, an engineer or architect must control it. Ask the building official how your reroof is treated</td></tr>
+<tr><td>New York</td><td>Labor Law 240 puts the duty to provide proper safety equipment on building <b>owners</b> as well as contractors. Only owners of one- and two-family homes who don't direct the work are exempt. Have your broker review the roofer's policy for exclusions on injuries to its own workers</td></tr>
+</tbody></table>
+<p><span class="src">Sources: <a href="https://flsenate.gov/Laws/Statutes/2024/489.105" rel="nofollow noopener">Fla. Stat. 489.105</a>; <a href="https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/uniform-construction-code-home/contractor-licensing" rel="nofollow noopener">Pennsylvania Department of Labor &amp; Industry</a>; <a href="https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-a-contractor-license" rel="nofollow noopener">City of Philadelphia</a>; <a href="https://njconsumeraffairs.gov/hic/Pages/FAQ.aspx" rel="nofollow noopener">NJ Division of Consumer Affairs</a>; <a href="https://www.mass.gov/info-details/when-is-a-construction-supervisor-license-required" rel="nofollow noopener">Mass.gov</a>; <a href="https://newyork.public.law/laws/n.y._labor_law_section_240" rel="nofollow noopener">N.Y. Labor Law 240</a>.</span> For other states, see our <a href="/roofers/">state pages</a>.</p>
 <ul>
 <li>Look the company up on your state licensing board's website and confirm the license is active, the name matches the bid, and there are no unresolved disciplinary actions.</li>
 <li>Ask your local building department what license it requires to pull a commercial reroof permit.</li>
-<li>For public, school or church projects, check any bonding and prevailing-wage rules that apply.</li>
+<li>On public work, check bonding and prevailing-wage rules. Federal construction contracts over $150,000 generally need performance and payment bonds, so ask for proof the roofer can be bonded for your job size. <span class="src">Source: <a href="https://www.acquisition.gov/far/28.102-1" rel="nofollow noopener">FAR 28.102-1</a>.</span> State and local thresholds differ.</li>
 </ul>
 <h2>2. Insurance: verify, don't just accept a PDF</h2>
 <ul>
@@ -502,6 +538,7 @@ G6C = [
 <ul>
 <li><b>EMR (experience modification rate):</b> compares a contractor's workers' comp losses with others in the same industry. A rating of 1.0 is the industry average; above 1.0 means higher-than-average losses. Many owners require below 1.0, and one safety expert says an EMR above 1.25 or 1.5 should raise a red flag. <span class="src">Source: """ + _SH_EMR + """.</span></li>
 <li><b>OSHA 300 logs:</b> ask to see recent logs. They can show whether there's a pattern of problems or a single incident. <span class="src">Source: """ + _SH_EMR + """.</span></li>
+<li><b>What you should see on the roof:</b> on low-slope roofs, OSHA requires fall protection where workers could fall 6 feet or more. That can be guardrails, nets, harnesses, or a flagged warning line used together with one of those or a safety monitor. The line sits at least 6 feet from the edge, or 10 feet where mechanical equipment is used. A monitor alone is allowed only on roofs 50 feet wide or less. If a crew is working at the edge of your 200-foot-wide building with none of this, stop and call the contractor's office. <span class="src">Source: <a href="https://osha.gov/Publications/OSHA3755.pdf" rel="nofollow noopener">OSHA 3755</a>.</span></li>
 <li><b>Written safety and fall protection plan</b> for your site, plus a hot work program if torches or hot asphalt will be used. IBHS lists written safety plans and a written hot work program among the documents to request. <span class="src">Source: """ + _IBHS_COMM + """.</span></li>
 </ul>
 <h2>5. Bid scope and specs</h2>
@@ -527,6 +564,15 @@ G6C = [
 <li>Ask each finalist to walk you through their schedule and how they will keep the building dry each night.</li>
 <li>Read the contract's payment schedule. See <a href="/roofing-contract/">what a roofing contract should include</a>.</li>
 </ol>
+<h2 id="solar">If solar is part of the plan, vet the pair</h2>
+<p>A roof and an array are usually two contractors with two warranties, and the gap between them is where leaks go unowned. Before you sign either contract, settle these points in writing:</p>
+<ul>
+<li><b>Who may touch the membrane.</b> On a GAF-guaranteed roof, for example, the work has to be done by a contractor certified at one of GAF's top commercial levels, and GAF inspects before and after the panels go on. Ask your roof's manufacturer for its version. <span class="src">Source: <a href="https://www.gaf.com/en-us/document-library/documents/technical-bulletins-&amp;-notes/c-01-solar-installations-and-gaf-guaranteed-roofing-systems-guidelines.pdf" rel="nofollow noopener">GAF bulletin C-01</a>.</span></li>
+<li><b>Who flashes the penetrations.</b> The roofer should, even if the solar crew sets the racking.</li>
+<li><b>Who pays to move panels</b> for a leak repair, and how fast.</li>
+<li><b>Who signs off on the structure.</b> Ask for an engineer's letter that covers the new roof and the array together.</li>
+</ul>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Commercial roof + solar project &rarr;</a></p>
 <h2>7. References and track record</h2>
 <ul>
 <li>Ask for three or more references on buildings like yours, finished in the last few years, and call them.</li>
@@ -548,6 +594,7 @@ G6C = [
  [("What should I look for in a commercial roofing contractor?", "A valid license where your building is, verified general liability and workers' compensation insurance, manufacturer certification for the system you want, a solid safety record and references on similar buildings."),
   ("What is a good EMR for a roofing contractor?", "1.0 is the industry average and lower is better. Many owners require an EMR below 1.0, and ratings above about 1.25 to 1.5 are often treated as a red flag."),
   ("Do commercial roofers need to be licensed?", "It depends on the state and sometimes the city. Some states license roofers specifically, others use general contractor licenses or local registration. Check your state licensing board and building department."),
+  ("Does Pennsylvania or New Jersey license commercial roofers?", "Pennsylvania has no state license for most construction contractors, though cities can require one, and Philadelphia does. New Jersey's home improvement contractor registration covers residential property only. In both states, check insurance, references and manufacturer approval for a commercial job."),
   ("Who can install a roof with an NDL warranty?", "Usually only contractors approved or certified by the membrane manufacturer, using the specified components and passing the manufacturer's final inspection."),
   ("How many bids should I get for a commercial roof?", "At least three from qualified commercial contractors, all pricing the same written scope so you can compare them line by line.")],
  "Licensing, insurance, certification, safety records and red flags.",
