@@ -1,0 +1,27 @@
+{
+ "key": "Yuma|AZ",
+ "office": "City of Yuma Building Safety Division",
+ "src": "https://www.yumaaz.gov/residents/building-permits",
+ "src_name": "City of Yuma, Building Permits",
+ "facts": [
+  "Yuma's page for residents says a permit and inspection are generally required for building work, but it does not mention roofs by name.",
+  "Minor repairs, painting and fencing are given as examples of work that does not need a permit.",
+  "Permit fees must be paid and the permit issued before construction starts.",
+  "The Building Safety Division, part of Community Development, answers permit questions."
+ ],
+ "faq": "Yuma's permit page does not mention roofs by name; it says permits are generally required but minor repairs are exempt, so ask the Building Safety Division which side your roof job falls on.",
+ "notes": [
+  {
+   "h": "City help with a failing roof",
+   "p": "Yuma homeowners with low or moderate incomes may be able to get a roof repaired through the city's Residential Rehabilitation Program. Roofs are on the list of major systems it covers, next to plumbing, electrical, heating and cooling, and structural parts. Extras such as pools, fences and landscaping are not. The money is set up as a loan that turns into a grant if you meet the terms. Until then the city holds a lien on the property, and the length depends on how much is spent. You must live in the home for the whole term and send in paperwork every year. That makes it a poor fit if you expect to sell soon. The home has to be inside city limits, and the income of everyone in the household is counted. Limits listed as effective June 1, 2025 were $40,700 for one person and $46,500 for two. Newer limits may apply now. Call Neighborhood Services at 928-373-5187 to confirm those and to ask if applications are being taken.",
+   "src": "https://www.yumaaz.gov/government/community-development/neighborhood-services/housing-rehabilitation",
+   "src_name": "City of Yuma, Housing Rehabilitation"
+  },
+  {
+   "h": "August 25, 2025: power poles down in Yuma County",
+   "p": "Summer storms are a real test for roofs in this corner of Arizona. On August 25, 2025, severe storms moved east through Yuma County. The National Weather Service office in Phoenix says reports of damaging wind came in, including several cases of power poles being knocked over. Rain was heavy too. Radar estimates put three-hour totals at 2 to 3 inches in some spots, and the agency's summary includes photos of wind and flood damage from Yuma and Imperial counties. It does not give a measured gust for the city of Yuma, and it does not count damaged roofs, so we can't say how hard any one neighborhood was hit. Still, that mix of wind and fast rain is worth planning around. On a flat or low-slope roof, clear the drains and scuppers before the summer storms arrive. On a tile roof, look from the ground for slipped or cracked pieces after a blow, since rain can then reach the underlayment below.",
+   "src": "https://www.weather.gov/psr/Aug252025",
+   "src_name": "National Weather Service Phoenix, August 25, 2025 storm summary"
+  }
+ ]
+}

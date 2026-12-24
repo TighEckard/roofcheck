@@ -1,0 +1,32 @@
+{
+ "key": "Ogden|UT",
+ "office": "Ogden City Building Services",
+ "src": "https://www.ogdencity.gov/192/Permit-Requirements",
+ "src_name": "Ogden City, Permit Requirements",
+ "facts": [
+  "Ogden says a permit is required to replace a roof.",
+  "A permit is also required to build, enlarge, alter or repair a structure.",
+  "The page does not list roof permit fees, so ask the city for the current amount."
+ ],
+ "faq": "Yes, Ogden City's permit page says a permit is required to replace a roof.",
+ "notes": [
+  {
+   "h": "Shingle rules for Ogden's historic properties",
+   "p": "Homes under Ogden's Landmarks Commission have an extra step before a reroof. The commission's policies, dated January 2016, let the city's preservation planner sign off on simple jobs. To qualify, the new shingles must be similar to the old ones in material, color pattern and shape, with no special design pattern in the roof. Old asphalt is to be replaced with architectural grade 3-D shingles, so a basic flat three-tab shingle is unlikely to fit. If you want a different material from what is there now, the job goes to the commission itself. Where the roofing is a key part of the building's design, the policy is to repair it with similar material, or to use a similar one if it has to come off. If the original is already gone, other materials may be approved when the color, size, pattern and way of laying them are acceptable. Staff approvals are confirmed at the commission's next regular meeting. Ask the planner whether your address is covered and whether these policies have changed since 2016, then choose the shingle.",
+   "src": "https://ogdencity.gov/DocumentCenter/View/23695/Commission-Policies-Jan-2016?bidId=",
+   "src_name": "Ogden City Landmarks Commission Policies (January 2016)"
+  },
+  {
+   "h": "A flat roof on 25th Street shows what gets checked",
+   "p": "Many older brick buildings have a flat roof behind a raised wall, called a parapet. A February 27, 2025 staff report on 234 25th Street shows how Ogden looks at that detail. The applicant asked to replace a membrane roof from 1992 with a new white one, after stripping it to the decking and fixing damaged wood. They also wanted metal coping along the west parapet. City staff backed the project with one change. The new flashing was not to run up and over the parapet, but to stop where the old flashing ended, so that the brick would not be harmed further. Staff called the parapet a feature that defines the building's character. The building has been on the National Register since 1978. This was a staff recommendation, and we have not seen the commission's final vote. If you own a landmark with brick parapets, ask the roofer to draw where the flashing will end and how it will be fastened. That small sketch can settle the main question before you apply.",
+   "src": "https://www.ogdencity.gov/DocumentCenter/View/32563/2--234-25th-Street-Roof-Staff-Report",
+   "src_name": "Ogden City Landmarks Commission, 234 25th Street roof staff report (February 27, 2025)"
+  },
+  {
+   "h": "September 2020: canyon winds along the Wasatch Front",
+   "p": "On September 8, 2020, a windstorm tore through northern Utah, and Ogden was one of the cities named in the weather advisory that day. The readings changed a lot from place to place. Weber County recorded a 70 mph gust, while the Snowbasin-Ogden Peak site reported 60 mph that night. Gusts as high as 98 mph were reported near Farmington, Centerville and the mouth of Weber Canyon, and Farmington had an official reading of 99 mph. Semitrucks blew over in Box Elder, Weber and Davis counties, and an Ogden school was among those that closed. The report does not describe roof damage in Ogden itself, so it cannot tell you how local houses held up. It does show that a gust figure from one town should not be used for another. If a roofer or an insurer quotes a wind speed for your address, ask which station it came from. For homes near a canyon mouth, also ask which shingle wind rating the bid includes and what nailing pattern that rating depends on.",
+   "src": "https://www.ksl.com/article/50014988/windstorm-updates-wind-closes-schools-in-northern-utah-as-davis-county-records-90-mph-gust",
+   "src_name": "KSL.com, Windstorm updates (September 8, 2020)"
+  }
+ ]
+}

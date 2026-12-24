@@ -1,0 +1,28 @@
+{
+ "key": "Arden-Arcade|CA",
+ "office": "Sacramento County Building Permits and Inspection",
+ "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+ "src_name": "Sacramento County, Building Permits and Inspection FAQ",
+ "facts": [
+  "Sacramento County lists re-roofing among the projects that need a permit.",
+  "A residential re-roof with no structural changes can be issued automatically online after payment.",
+  "Inspections can be booked online, by text, or by phone at 916-875-5296. For a next-day visit, book by 5 p.m. the day before.",
+  "If the inspector needs to get onto the roof or into the attic, an OSHA-approved ladder must be ready.",
+  "The county gives a morning or afternoon window, not an exact time."
+ ],
+ "faq": "Yes. Sacramento County lists re-roofing as work that needs a permit, and a home re-roof with no structural changes can be issued online after payment.",
+ "notes": [
+  {
+   "h": "Plan for rain and wind, not snow",
+   "p": "Sacramento County's design sheet settles one question: buildings here do not have to be designed for snow. Water and wind are the numbers to look at. The sheet, last updated October 31, 2023, lists a 100-year rainfall rate of 1.5 inches per hour. For wind it gives 95 mph for Risk Category II and for houses built under the prescriptive residential code. The figure is 90 mph for Category I and 105 mph for Categories III and IV. What does that mean for a home in Arden-Arcade? On a low-slope roof or a patio cover, ask how the drains or gutters were sized and whether they can handle that hourly rate. On a pitched roof, ask which wind rating the shingles carry and what nailing pattern the maker requires to reach it. The sheet is tied to the 2022 California building code and county amendments, so it may have been replaced since. The county building office can tell you which edition applies to your permit.",
+   "src": "https://development.saccounty.gov/content/dam/cd/building/docs/transition/ST-18%20Sacramento%20County%20Building%20Design%20Criteria.pdf",
+   "src_name": "Sacramento County, Building Design Criteria ST-18 (October 31, 2023)"
+  },
+  {
+   "h": "What the local repair program will not pay for",
+   "p": "The Sacramento Housing and Redevelopment Agency runs a Home Repair Program that reaches unincorporated parts of the county, which is where Arden-Arcade sits. It is meant for very low-income people who own and live in a single-family home or a mobile home, and the repair has to fix an immediate health or safety hazard. Roofs come with two catches. First, the agency says it does not have the funding for roof replacement, so do not count on it for a full new roof. Second, roofing requests are taken up starting on the first business day of November. Intake opens only as funds allow. The page does not list dollar amounts. Call 916-440-1317 and ask whether intake is open, and what kind of roof repair could qualify. The same page points to Safe at Home, a separate program from Rebuilding Together that does free minor repairs for eligible low-income homeowners, at (916) 455-1880. Program rules shift with funding, so confirm the details before you make plans around them.",
+   "src": "https://shra.org/homeowner-resources",
+   "src_name": "Sacramento Housing and Redevelopment Agency, Homeowner Resources"
+  }
+ ]
+}

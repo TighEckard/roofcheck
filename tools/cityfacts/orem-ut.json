@@ -1,0 +1,26 @@
+{
+ "key": "Orem|UT",
+ "office": "City of Orem building department",
+ "src": "https://orem.gov/wp-content/uploads/2026/01/What-Needs-A-Permit-2026.pdf",
+ "src_name": "City of Orem, What Needs a Permit 2026",
+ "facts": [
+  "Orem's 2026 handout lists reroofing among the work that requires a permit.",
+  "Minor roof repairs are on the city's list of work that does not require a permit.",
+  "The handout says minor permits typically take about one business day to turn around."
+ ],
+ "faq": "Yes. Orem's 2026 permit handout lists reroofing as work that needs a permit, while minor roof repairs do not.",
+ "notes": [
+  {
+   "h": "What Orem's building code sheet means for a roof",
+   "p": "Orem publishes the design numbers its building staff work from, and three of them matter for a reroof. The city's page, which lists codes adopted as of July 1, 2026, gives a wind speed figure of 105 and says an ice shield underlayment is required. It also rates weathering as severe. The home code in use is the 2021 International Residential Code with Utah's own amendments. Snow is handled differently. Instead of printing one number for every house, the city sends residential designers to a Utah State University tool to work out the load. So if a bid quotes a single \"Orem snow load,\" ask where it came from. The question matters most when you plan to switch from light shingles to something heavier, or when you are adding solar panels or a patio roof. For an ordinary shingle job, look for the ice shield on the written estimate, along with where it starts and how far up the roof it runs. City code pages change, so check that the list is still current when you apply.",
+   "src": "https://orem.gov/?p=3022",
+   "src_name": "City of Orem, Current Adopted Codes"
+  },
+  {
+   "h": "The June 2008 wind near 600 North and 1000 West",
+   "p": "Wind damage in Orem can be very local. In June 2008, KSL reported on a burst of wind that hit only a few blocks around 600 North and 1000 West. Shingles were scattered through the neighborhood, and a large tree was striking one house. The resident feared that trees would come through the roof. A home weather station on that roof showed a reading of 101. Treat that figure with care: it came from a resident's own equipment, the story does not give a unit, and it was not presented as an official measurement. The useful lesson is about the small footprint. A regional weather report may show nothing unusual on a day when your street was hit hard. If that happens to you, write down the date and time, photograph loose shingles where they landed, and save any reading from a nearby home station. Note which neighbors had damage too. Those details can help explain a claim when the nearest official gauge missed the wind.",
+   "src": "https://www.ksl.com/article/3563259/strong-winds-leave-a-big-mess-in-one-orem-neighborhood",
+   "src_name": "KSL, Strong winds leave a big mess in one Orem neighborhood (June 18, 2008)"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "Yakima|WA",
+ "office": "City of Yakima Codes division",
+ "src": "https://www.yakimawa.gov/services/codes/files/Permit-Process-Checklist_06-2026_ADACompliant.pdf",
+ "src_name": "City of Yakima, Permit Process Checklist (June 2026)",
+ "facts": [
+  "Yakima lists a residential reroof (tear off and reroof only) among the permits that do not require plan review.",
+  "Permits that skip plan review can be applied for directly in the city's online permit center."
+ ],
+ "faq": "Yes, Yakima has a residential reroof permit; a tear off and reroof with no other work does not need plan review and can be applied for online.",
+ "notes": [
+  {
+   "h": "Snow numbers change at 1,166 feet",
+   "p": "In Yakima, the height of your lot decides how much snow your roof must be designed to hold. The city's design sheet, dated April 2024, sets the roof snow load at 20 pounds per square foot for sites at or below 1,166 feet. Above that line it rises to 25. The ground snow load is listed as 19. The sheet also says ice barrier underlayment is required, gives a winter design temperature of 11 degrees, and rates weathering as severe. For wind, homes are designed to 110 mph. If your house sits up a hill, find out its elevation before you choose a heavier roof or add a covered patio, because being a little above the cutoff changes the math. A contractor who assumes the lower figure for the whole city could get it wrong. For a plain shingle replacement, the ice barrier is the line to check on your estimate. The sheet is based on the 2021 Washington codes, so ask the city if a newer version has replaced it.",
+   "src": "https://www.yakimawa.gov/services/codes/files/Design-Criteria_04-2024.pdf",
+   "src_name": "City of Yakima, Design Criteria (April 2024)"
+  },
+  {
+   "h": "A city repair program that includes roofs",
+   "p": "Can't pay for a new roof right now? Yakima's Office of Neighborhood Development Services runs a home repair program, and its page names roof repairs and replacements as covered work. The rules are fairly strict. You must own the home, have owned it for at least a year, live there all year, and be inside city limits. Household income has to be under 80% of the federal median guideline for your family size. Applicants must also be US citizens or legal residents. Savings count as well: holding more than $50,000 in stocks, bonds, CDs, retirement or savings accounts rules you out, and so does owning more than one property. A home that is for sale, or was listed in the last 90 days, does not qualify either. The page is no promise that money is available today, so ask about funding and any wait before you put off an urgent leak. The office is at 112 S 8th St, and the phone number is (509) 575-6101. It is open Monday to Thursday, 8 a.m. to 5 p.m., with Friday visits by appointment.",
+   "src": "https://www.yakimawa.gov/services/neighborhood-development-services/do-i-qualify/",
+   "src_name": "City of Yakima, Do I Qualify for the Emergency Repair Program?"
+  }
+ ]
+}

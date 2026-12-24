@@ -1,0 +1,22 @@
+{
+ "key": "Carson|CA",
+ "office": "City of Carson Building and Safety Division",
+ "src": "https://ci.carson.ca.us/communitydevelopment/buildingpermits.aspx",
+ "src_name": "City of Carson, Building and Safety (Permits and Inspection)",
+ "facts": [
+  "Carson's Building and Safety Division issues permits, reviews plans and collects fees. Its permit page does not mention roofs by name.",
+  "Applicants fill out the city's permit application worksheet and submit it online.",
+  "Since August 1, 2023, all plans must go through the city's online portal.",
+  "Permit service is listed as 7 a.m. to 6 p.m., Monday through Thursday.",
+  "Inspections are done Monday through Thursday, 8:30 a.m. to 4 p.m."
+ ],
+ "faq": "Carson's permit page does not say whether a roof replacement needs a permit, so ask the city's Building and Safety Division before work starts.",
+ "notes": [
+  {
+   "h": "The May 2023 tornado on Avalon Boulevard",
+   "p": "Carson is not a place where most people think about tornadoes, but one damaged a roof here on Thursday morning, May 4, 2023. The National Weather Service classed a pair of wind events in Carson and Compton as weak, at EF-0. County firefighters found substantial roof damage to a health facility on Avalon Boulevard in Carson. A tree fell and at least one car was damaged, but CBS Los Angeles reported no injuries. Gusts reached as high as 75 mph in Compton a few minutes after the Carson event. The area hit in Carson was small, so this is a story about one spot and not a sign that homes across the city were harmed. It does show that a roof can fail here without a big regional storm. If a sudden, narrow burst of wind crosses your block, look for lifted edges, missing pieces and bent metal around vents, even if the next street looks untouched. Save dated photos and a link to the news report with your insurance papers.",
+   "src": "https://www.cbsnews.com/losangeles/news/a-weak-tornado-causes-commercial-building-damage-in-carson",
+   "src_name": "CBS Los Angeles, 2 weak tornados touched down in Carson and Compton (May 4, 2023)"
+  }
+ ]
+}

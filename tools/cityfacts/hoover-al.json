@@ -1,0 +1,27 @@
+{
+ "key": "Hoover|AL",
+ "office": "City of Hoover Building Inspections Department",
+ "src": "https://www.hooveralabama.gov/m/faq?cat=59",
+ "src_name": "City of Hoover, Building Inspections FAQs",
+ "facts": [
+  "Hoover says a building permit is required to replace a roof.",
+  "More generally, a permit is needed for construction with a total contract cost of $1,000 or more, or that requires an inspection.",
+  "Inspections are booked by phone at (205) 444-7522, at least 24 to 48 hours ahead, with the permit number. Email requests are not accepted.",
+  "The city can charge a re-inspection fee."
+ ],
+ "faq": "Yes. The City of Hoover's building FAQ says a building permit is required to replace a roof.",
+ "notes": [
+  {
+   "h": "Two licenses to ask for before you sign",
+   "p": "Hoover's building FAQ gives homeowners a simple way to screen a roofer. It says a State of Alabama homebuilders license is needed for every residential job over $10,000. Many full roof replacements could pass that mark, so ask for the license number and look it up with the state yourself. The second item is local: contractors must also hold a City of Hoover business license, and the city applies that rule even to painters. A crew that has only worked in nearby towns may not have one. The same page lists the 2021 International Residential Code among the codes the city has adopted, so a bid that promises work \"to code\" should name that edition. The FAQ says permit fees are paid in person by check or card, not online or by phone. Decide in the contract who will make that trip and who will book the inspection. We did not see a date on the page, so call the office to confirm these points before relying on them.",
+   "src": "https://www.hooveralabama.gov/m/faq?cat=59",
+   "src_name": "City of Hoover, Building Inspections FAQs"
+  },
+  {
+   "h": "A 75 mph tornado that still broke a roof",
+   "p": "Even a tornado at the very bottom of the scale can do serious roof damage. On April 11, 2008, at about 4:25 in the afternoon, one touched down in Hoover. The National Weather Service rated it EF-0, with top winds estimated at 75 mph. It was tiny: 30 yards across at its widest and on the ground for only 0.2 miles. In that short run it crossed from one apartment complex to another, snapping and uprooting trees. At the second complex, a brick fire wall between units fell and caused major roof damage. Nobody was hurt. The lesson for owners of townhouses and older brick homes is that the weak point may not be the shingles. Masonry that rises above the roof, such as a chimney or a parapet, can do more harm than the wind if it comes down. When you get a roof inspection, ask for the mortar, the flashing and any lean in the brickwork to be checked as well.",
+   "src": "https://www.weather.gov/bmx/event_04112008_hoover",
+   "src_name": "National Weather Service Birmingham, Hoover Tornado, April 11, 2008"
+  }
+ ]
+}

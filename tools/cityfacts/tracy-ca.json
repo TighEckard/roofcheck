@@ -1,0 +1,27 @@
+{
+ "key": "Tracy|CA",
+ "office": "City of Tracy Building Safety",
+ "src": "https://www.cityoftracy.org/Departments/Community-and-Economic-Development/Building-Safety/eTRAKiT-Residential-Online-Permitting",
+ "src_name": "City of Tracy, eTRAKiT Residential Online Permitting",
+ "facts": [
+  "Tracy lists reroofs among the residential building permits that can be applied for online.",
+  "The city describes the online program as a way for contractors to apply for and obtain certain residential permits without leaving their office.",
+  "The eTRAKiT permit system is available 24 hours a day, 7 days a week.",
+  "The city warns of scam emails that pretend to be from its staff. Real ones come from @cityoftracy.org addresses, so check with the department before paying."
+ ],
+ "faq": "Tracy lists reroofs among the residential building permits issued through its online system, so ask your contractor for the permit number or check with the city's Building Safety office before work starts.",
+ "notes": [
+  {
+   "h": "Tracy plans for wind, not snow",
+   "p": "The city publishes a one-page list of the weather and earthquake figures that builders must design for, dated April 1, 2025. For houses, it sets an ultimate design wind speed of 93 mph, measured as a 3-second gust, or 72 mph on the older nominal scale. The wind exposure is listed as C. In building codes, that category generally means open ground with few things to slow the wind. Ground snow load is zero, and the sheet says ice barrier underlayment is not required. That last line is handy when you compare quotes. If a bid charges extra for an ice barrier along the eaves, ask what it is meant to do on a Tracy house. Extra waterproofing in a valley or around a skylight can still make sense, but it is a choice and not something this list asks for. When you look at shingles, ask for the wind rating in writing and how many nails per shingle the maker wants for that rating. The sheet does not name a code edition, so confirm the figures with the city.",
+   "src": "https://www.cityoftracy.org/files/assets/city/v/1/ced/documents/building-safety/climatic-and-geographic-design-criteria.pdf",
+   "src_name": "City of Tracy, Climatic and Geographic Design Criteria (April 1, 2025)"
+  },
+  {
+   "h": "Reflective shingles and Tracy's older reroof handout",
+   "p": "Reflective roofing is another thing to ask about in Tracy. A city handout on California's 2008 energy standards, in effect from January 1, 2010, covers homes with roof slopes over 2/12. It applied when more than half of the roof, or more than 1,000 square feet, was replaced, whichever was less. Lightweight roofs such as asphalt shingles needed an aged reflectance of at least 0.20 and an emittance of 0.75, or a solar reflectance index of 16. Heavier tile had a lower bar: 0.15 and 0.75, or an index of 10. Products had to be tested and labeled by the Cool Roof Rating Council. The handout also lists other ways to comply, such as having no ducts in the attic, at least R-30 ceiling insulation, or a radiant barrier. State energy rules have been updated since then, so do not order materials from these numbers. Use the handout to know what to ask. Which reflectance figure applies today, and does your attic already qualify for an exception? The permit form asked for the product's weight, maker, brand, model and color, so settle those early.",
+   "src": "https://cityoftracy.org/home/showpublisheddocument/1974/637505389000000000",
+   "src_name": "City of Tracy, Prescriptive Residential Reroof Requirements (effective January 1, 2010)"
+  }
+ ]
+}
