@@ -1,0 +1,32 @@
+{
+ "key": "Goodyear|AZ",
+ "office": "City of Goodyear Development Services",
+ "src": "https://goodyearaz.gov/government/departments/engineering-development-services/development-services/homeowner-permit-faqs",
+ "src_name": "City of Goodyear, Homeowner Permit FAQs",
+ "facts": [
+  "The city's homeowner permit FAQ has a separate entry for roofing repair or replacement. Open that entry, or ask the city, for the current answer on your job.",
+  "The city tells owners to review their HOA's CC&Rs before changing anything on the house.",
+  "Knowing those HOA rules is the owner's responsibility, not the city's."
+ ],
+ "faq": "Goodyear's homeowner permit FAQ has its own entry for roofing repair or replacement, so check it or call the city before work starts, and read your HOA rules too.",
+ "notes": [
+  {
+   "h": "August 9, 2026: a West Valley windstorm",
+   "p": "On the evening of Sunday, August 9, 2026, thunderstorms formed over north Phoenix, turned west along Interstate 10 and grew stronger. The National Weather Service names Goodyear among the communities affected, with Tolleson, Litchfield Park, Avondale and Buckeye. Radar estimated winds of 70 to 80 mph in the storms. More than 50,000 customers lost power across the area, and trees, power poles and structures were damaged. The report gives no wind reading or damage count for Goodyear alone, so do not assume your street saw the top figure. If you owned a home here that night and have not checked the roof, do it now. Look from the ground for slipped or cracked tiles, lifted ridge pieces and bent flashing. On a tile roof the underlayment is what keeps water out, and a shifted tile can leave it open to the sun. Take dated photos, and ask your insurer how long you have to report damage from that date. Buyers can ask the seller what was inspected afterward.",
+   "src": "https://www.weather.gov/psr/August92026",
+   "src_name": "National Weather Service Phoenix, August 9, 2026"
+  },
+  {
+   "h": "Built for 115 mph wind, not for snow",
+   "p": "Goodyear's amendments to the residential code set the basic weather figures for house design. The wind speed is 115 mph with Exposure B, unless the Building Official assigns something else. Ground snow load is marked as not applicable. In plain terms, wind is the force your roof has to answer to here. That should shape the questions you ask. Have each bidder name the wind rating of the shingle or tile system, how many fasteners go in each piece, and how the edges, hips and ridges are held down. Edges and corners deserve the most attention, since wind tends to start lifting there. If your house backs onto open desert or fields, ask the city whether Exposure B still fits your lot, because open ground gives less shelter. The amendment document we read shows no adoption date, so ask the building division whether these figures are still current before a designer relies on them. A rating on the wrapper only counts if the crew follows the maker's nailing pattern.",
+   "src": "https://goodyearaz.gov/home/showpublisheddocument/24708/637342179022670000",
+   "src_name": "City of Goodyear, amendments to the International Residential Code"
+  },
+  {
+   "h": "City repair help for owners with lower incomes",
+   "p": "The city runs a Home Repair/Rehabilitation Pilot Program that offers grants or forgivable loans to households that meet income limits. It pays for health and safety repairs, energy upgrades and accessibility work. Roofs are not named on the page, so ask first whether a leaking roof counts as a health and safety hazard. The home must have at least one such hazard. You must live inside city limits, use the house as your main residence, have owned it for at least one year and commit to staying three more. Proof of lawful presence in the United States is required. The listed gross income ceilings run from $57,600 for one person to $82,250 for a household of four and $95,450 for six, and the city says they may change. Money is limited, and requests are reviewed in the order they arrive. The page does not say whether applications are being taken today. Call GoodyearCares at (623) 882-7801 to find out, and ask before you hire anyone whether work already started can still be covered.",
+   "src": "https://goodyearaz.gov/our-city/residents/neighborhood-services/home-rehabilitation",
+   "src_name": "City of Goodyear, Home Rehabilitation"
+  }
+ ]
+}

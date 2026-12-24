@@ -1,0 +1,27 @@
+{
+ "key": "Johns Creek|GA",
+ "office": "City of Johns Creek Building & Permitting",
+ "src": "https://johnscreekga.gov/residents/community-development/building-permitting/do-i-need-a-permit",
+ "src_name": "City of Johns Creek, Do I Need A Permit?",
+ "facts": [
+  "The city's guide lists roof replacement with no structural work, and up to 32 square feet of decking, as not needing a permit.",
+  "A new roof that requires structural alterations does need a permit.",
+  "Work done without a required permit can bring a stop work order, fines and other penalties.",
+  "The city calls the list a general guide and gives 678-512-3250 for help deciding whether your project needs a permit."
+ ],
+ "faq": "Usually not for a plain replacement: Johns Creek's guide says no permit is needed if there is no structural work and no more than 32 square feet of decking, but structural changes do need one.",
+ "notes": [
+  {
+   "h": "A brief tornado before dawn in April 2019",
+   "p": "Johns Creek has had a confirmed tornado of its own. It touched down at about 5:07 a.m. on Friday, April 19, 2019. The National Weather Service rated it EF-0, with winds of 75 mph. It traveled a little over half a mile and lifted in less than a minute. Tree branches snapped, and several power lines came down on Old Alabama Road. The local report does not mention damage to houses or roofs. For a homeowner, the useful lesson is about trees. A limb can bruise shingles or crack a vent pipe without leaving an obvious hole. After any windy night, walk around the house in daylight and take photos from the ground. Look for fresh branches in the gutters and for lifted shingle edges. Check the attic ceiling for new stains after the next rain. Stay well away from downed wires, and do not climb onto a wet roof to look.",
+   "src": "https://new.patch.com/georgia/johnscreek/tornado-confirmed-johns-creek-national-weather-service",
+   "src_name": "Johns Creek Patch, Tornado confirmed in Johns Creek"
+  },
+  {
+   "h": "Three in four houses went up in twenty years",
+   "p": "A lot of Johns Creek was built in one burst. The city's profile says 75 percent of its houses were built between 1980 and 2000. Only 3.5 percent are older than that. It counts about 29,000 housing units and describes the market as mostly single-family detached homes. That timing matters for roofs. A house from those years may be on its second or third roof by now, so do not assume the age of the shingles from the age of the house. Ask the seller or past owner for the last invoice. If there is none, have a roofer check how many layers are up there and what shape the decking is in. The decking count also affects the permit question, so ask for it in the bid. Many owners also have neighborhood rules to follow. The profile does not cover those, so read your own covenants before you pick a color or material.",
+   "src": "https://johnscreekga.gov/app/uploads/2024/03/city-profile.pdf",
+   "src_name": "City of Johns Creek, City Profile"
+  }
+ ]
+}
