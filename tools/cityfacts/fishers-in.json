@@ -1,0 +1,27 @@
+{
+ "key": "Fishers|IN",
+ "office": "City of Fishers",
+ "src": "https://fishersin.gov/?p=2457",
+ "src_name": "City of Fishers, Contractor Registration",
+ "facts": [
+  "Contractors and permit holders must be registered with the city before they work in Fishers. A homeowner doing their own work is the exception.",
+  "Registration asks for insurance and contact information, and it can be done online.",
+  "The city says registration is not a promise that a contractor is competent, so check references and insurance yourself.",
+  "The registration page does not mention reroofing, so ask the city whether your roof job needs a permit."
+ ],
+ "faq": "The city page we found covers contractor registration and does not say whether a reroof needs a permit, so ask the City of Fishers before work starts.",
+ "notes": [
+  {
+   "h": "June 2009: baseball-sized hail in the area",
+   "p": "Fishers made business news for its weather in early June 2009. A report published June 3 described storms the afternoon before that damaged homes and cars in the city. Baseball-sized hail fell in some spots, and gusts reached as high as 60 mph. Trees and power lines came down, mostly in Hamilton County, which the report called hard hit. It does not name streets, count damaged houses or describe roofs, so it cannot tell you whether a certain address was struck. Still, the date is a handy marker. If a house was standing in June 2009, ask the seller when the shingles were last replaced and whether that storm was the reason. Paperwork beats memory here: look for an invoice, a claim letter or a shingle wrapper with a date. If the roof is older than the storm, have an inspector check for soft bruises, missing granules and dented vents. Do the same for gutters and window trim, since metal often shows old hail marks more clearly than shingles do.",
+   "src": "https://www.ibj.com/articles/5581-thunderstorms-damage-homes-cars-in-fishers-web-only",
+   "src_name": "Indianapolis Business Journal, Thunderstorms damage homes, cars in Fishers"
+  },
+  {
+   "h": "May 19, 2026: trees were the hazard",
+   "p": "The most recent storm report we checked for Fishers is about a tree, not hail. On May 19, 2026, emergency managers reported a tree across the road on Quarry Court. The National Weather Service logged it as thunderstorm wind damage at about 5:11 p.m., with the time estimated from radar. No wind speed is given for that report. Fifteen minutes earlier, just outside Noblesville, a tree fell on a house and went through the roof. That second report is from a neighboring city, not Fishers, but it shows what the same round of storms could do. For your own house, walk the yard once a year and note any limb that hangs over the roof, any trunk that has started to lean and any dead wood near the eaves. After a limb lands on a roof, look past the broken shingles. Ask for the decking and rafters below to be checked from the attic, and take photos before anything is moved or covered with a tarp.",
+   "src": "https://www.weather.gov/ind/may192026svr",
+   "src_name": "National Weather Service Indianapolis, May 19, 2026 Scattered Severe Storms"
+  }
+ ]
+}

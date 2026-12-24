@@ -1,0 +1,28 @@
+{
+ "key": "Wyoming|MI",
+ "office": "City of Wyoming Building Inspections",
+ "src": "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Inspections",
+ "src_name": "City of Wyoming, Building Inspections",
+ "facts": [
+  "Where a permit is required, it must be issued before work starts and posted at the site.",
+  "Homeowners can apply for themselves. Contractors must register their license with the city first.",
+  "The city says most residential permits take one to two weeks, and the invoice must be paid before the permit is issued.",
+  "The permit holder is the one who schedules inspections.",
+  "We did not find a reroofing rule on the page, so ask Building Inspections whether your job needs a permit."
+ ],
+ "faq": "We did not find a reroofing rule on the city's Inspections page, so ask Building Inspections before work starts. Any required permit must be issued first.",
+ "notes": [
+  {
+   "h": "The August 2016 tornado crossed the city",
+   "p": "On August 20, 2016, a tornado came into Wyoming from Grandville. It touched down near 44th Street and Ivanrest Avenue and lifted near Nagel Avenue and Chicago Drive in Wyoming. On the way it crossed Byron Center Avenue at 36th Street, 28th Street near Sharon Avenue, and Burlingame Avenue north of Burton Street. The National Weather Service rated it EF-0, the lowest step on the scale. Even so, hundreds of trees were damaged or knocked down, and falling trees damaged many homes. Battjes Park and Prairie Park lost trees, and at the middle school football field, soccer goals bent the goal posts. The summary does not describe roof damage house by house. If your home sits near that line, ask past owners what fell and what was fixed. A tree strike can crack rafters that nobody sees until the ceiling sags. Have someone look in the attic for split lumber, newer patches of decking and daylight around the edges, then match what they find to any repair receipts.",
+   "src": "https://www.weather.gov/grr/summary20160820",
+   "src_name": "National Weather Service Grand Rapids, August 20, 2016 tornado summary"
+  },
+  {
+   "h": "City rehab loans are moving to Kent County",
+   "p": "For more than 40 years, Wyoming has used federal block grant money for housing rehabilitation loans, some at 0% interest and some at 3%. That setup is changing hands. The city says its existing rehab loans will be reassigned to Kent County on January 1, 2027. The county then takes over running the block grant funds on July 1, 2027. The city page sends readers to the Kent County Community Action Department. It does not say whether new applications are being taken during the switch, and it does not say whether a roof qualifies. Call before you plan around this money. Ask three things: is the program open now, does it cover a full roof replacement, and what income limit applies to your household. If you already have one of these loans, watch your mail for the new payment address and check any letter against the city's own phone number before you send money. Do not let work begin before a loan is approved, unless the program tells you in writing that this is fine.",
+   "src": "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Planning-Community-Development/Community-Development",
+   "src_name": "City of Wyoming, Community Development"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Auburn|WA",
+ "office": "City of Auburn Community Development",
+ "src": "https://www.auburnwa.gov/city_hall/community_development/f_a_q",
+ "src_name": "City of Auburn, Community Development FAQ",
+ "facts": [
+  "Auburn lists reroofing among the project types that may need a permit. The FAQ gives no further roofing details, so call 253-931-3090 before you build.",
+  "Work generally cannot start until the permit has been issued and is in hand.",
+  "Owners can apply as owner-builders, but they take on responsibility for the work.",
+  "Inspections can be requested online through MyBuildingPermit.com up to two weeks ahead, until 6:00 a.m. on the day of the inspection."
+ ],
+ "faq": "Possibly: Auburn lists reroofing among projects that may need a permit, so call the city at 253-931-3090 before work starts.",
+ "notes": [
+  {
+   "h": "When a 2021 windstorm put a tree on a house",
+   "p": "Falling trees can be a bigger roof threat in Auburn than the wind itself. On Monday, November 15, 2021, heavy rain and high winds hit the city. Forecasters had called for winds of 20 to 30 mph with gusts reaching 50 mph, which is well short of hurricane strength. Around noon a tree still came down on a house in the 1100 block of 8th Street Southeast. Three people had to leave, and nobody was hurt. Nearly 2,000 residents around Auburn High School lost power, along with dozens on Lea Hill. The local fire authority said it was swamped with wind calls. The lesson for a homeowner is to look up before autumn. Have an arborist check tall trees within reach of the roof, especially any that lean or have dead tops. If a tree does hit, stay out of the rooms below until someone has checked the rafters, and take photos before anything is moved.",
+   "src": "https://www.auburn-reporter.com/2021/11/15/strong-winds-lead-to-power-outages-in-auburn/",
+   "src_name": "Auburn Reporter, Strong winds lead to power outages in Auburn (November 15, 2021)"
+  },
+  {
+   "h": "Leaky roofs are on the city's grant list",
+   "p": "Auburn's housing repair program names leaky roofs as an example of what its minor repair grants can pay for. Grants go up to $9,999 for emergency minor home repairs. You must own a single-family or manufactured home inside the city limits and live in it as your main residence. You also need to have been there for at least a year before you apply. Income limits apply. The city asks for proof of ownership, proof of household income and a copy of your homeowner's insurance policy. There is no application deadline, but funds are limited and there is usually a wait list. Applications are handled first come, first served within the city's priority system. The page does not say whether new applications are being accepted today, so check before you count on it. Since a wait is likely, apply when you see the first stain. A full replacement can cost more than the grant, so ask how the city handles a larger job.",
+   "src": "https://www.auburnwa.gov/housingrepair",
+   "src_name": "City of Auburn, Housing Repair"
+  }
+ ]
+}

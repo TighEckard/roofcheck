@@ -1,0 +1,26 @@
+{
+ "key": "Merced|CA",
+ "office": "City of Merced Building Division",
+ "src": "https://www.cityofmerced.gov/business-and-development/building-permits",
+ "src_name": "City of Merced, Building Permits",
+ "facts": [
+  "Merced takes building permit applications, plans and inspection requests through its online system. The old phone line for booking inspections is no longer active.",
+  "Permits submitted on or after January 1, 2026 fall under the 2025 California building codes, except for certain master plans already in place under the 2022 codes.",
+  "The page does not mention reroofing. Call (209) 385-4773 to ask what your roof job needs."
+ ],
+ "faq": "Merced's building permit page does not mention reroofing, so call the city at (209) 385-4773 before work starts.",
+ "notes": [
+  {
+   "h": "Zoning rules set a minimum roof pitch",
+   "p": "In Merced the zoning code has something to say about how a house roof looks, not just how it is built. Chapter 20.46 sets design standards for single-family homes. The roof pitch must be at least 4:12, which means four inches of rise for every twelve inches of run. Eaves must stick out at least 12 inches from the outside walls. The chapter also lists accepted roof materials, including matte metal, rock, concrete, adobe and composition tile. Most of the standards can be waived through a Minor Use Permit. A like-for-like replacement keeps the same slope, so the pitch rule is more likely to matter for an addition, a porch cover tied into the house or a change of roof shape. If you want metal, check the finish before you order, since the list says matte. Ask the planning staff how the chapter applies to an older house that never met these numbers, and keep the reply with your permit papers.",
+   "src": "https://www.cityofmerced.gov/home/showpublisheddocument/4278/638005766541070000",
+   "src_name": "City of Merced, Zoning Ordinance Chapter 20.46, Residential Design Standards"
+  },
+  {
+   "h": "The city's repair loan money had run out",
+   "p": "Merced has an Owner-Occupied Rehabilitation program, and a leaking roof is one of the examples the city gives of work it can cover. The catch is funding. A notice dated December 10, 2025 says the money has expired and is not currently available. Check for a newer notice before you count on it. When it is funded, the program is for low to moderate income owners who live in their home inside the city limits. It pays for repairs needed for health and safety, not remodeling. The page gives no maximum amount, but it does mention one past loan of $44,493.22. Self Help Enterprises runs the program for the city, and its number is 559-802-1647. Ask whether there is an interest list and what papers to have ready. If your roof is leaking now, do not wait for a new round. Get a written price for a small repair and a separate price for full replacement.",
+   "src": "https://www.cityofmerced.gov/business-and-development/housing/other-housing-programs",
+   "src_name": "City of Merced, Other Housing Programs"
+  }
+ ]
+}

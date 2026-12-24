@@ -1,0 +1,27 @@
+{
+ "key": "Gary|IN",
+ "office": "City of Gary Building Department",
+ "src": "https://departments.gary.gov/building-department/",
+ "src_name": "City of Gary, Building Department",
+ "facts": [
+  "Gary requires permits for all new construction, for alterations and for some repairs.",
+  "Permit fees are based on the value of the work.",
+  "The department checks contractor licenses, and it can issue stop work orders and citations and suspend or revoke licenses and permits.",
+  "The page does not mention reroofing, so ask the department whether your job is one of the repairs that needs a permit."
+ ],
+ "faq": "Gary requires permits for alterations and some repairs, but its Building Department page does not mention reroofing, so ask the department before work starts.",
+ "notes": [
+  {
+   "h": "99 mph at Gary Airport in August 2026",
+   "p": "At 11:09 a.m. on August 11, 2026, an instrument at the top of the Gary Airport control tower measured a 99 mph gust. It came from a derecho, a long-lived line of storms with straight-line winds. Airport hangars were damaged. Large trees across the area were uprooted or snapped near the base, and a report from the Pulaski neighborhood described big branches down and at least one tree uprooted. The reading was taken high on a tower, so the wind at roof level on your street may have been different. Even so, it is a strong reason to inspect a roof that has not been looked at since. Wind can break the seal under shingles and leave them lying flat, so they look fine from the ground. Ask an inspector to test shingles by hand and to check the decking wherever a limb landed.",
+   "src": "https://www.weather.gov/lot/2026_08_11_Derecho",
+   "src_name": "National Weather Service Chicago, August 11, 2026 derecho"
+  },
+  {
+   "h": "Grants that list roofs as eligible work",
+   "p": "Two of Gary's home repair programs name roofs directly. The Housing Repair Program offers grants of up to $25,000 for owner-occupied single-family homes in four target areas: Aetna, Emerson, Horace Mann and University Park. It is meant for low-to-moderate income households. The Senior Repair Program has the same $25,000 ceiling but works citywide, for homeowners aged 62 or older. A third program, for emergencies, stops at $10,000 and one item per household. Its listed examples are furnaces, water heaters and dangerous wiring or plumbing, not roofs. All three are paid for with federal block grant money, and owners must meet federal income guidelines. The page does not say whether applications are open, and the only dates on it are 2019-2020. Call the Community Development office and ask about current funding, any waiting list and today's limits. Hold off on signing a roofing contract until you know how the city picks and pays contractors.",
+   "src": "https://departments.gary.gov/community-development/home-improvement-assistance/",
+   "src_name": "City of Gary Community Development, Home Improvement Assistance"
+  }
+ ]
+}

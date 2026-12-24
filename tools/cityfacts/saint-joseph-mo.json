@@ -1,0 +1,27 @@
+{
+ "key": "Saint Joseph|MO",
+ "office": "City of St. Joseph Building Department",
+ "src": "https://stjosephmo.gov/255",
+ "src_name": "City of St. Joseph, Building Development",
+ "facts": [
+  "Roofing requires a permit in St. Joseph.",
+  "Roof permits are handled over the counter by the Building Department, which means they usually skip plan review and are typically issued when you apply.",
+  "The city uses the 2024 International Residential Code, and plans submitted as of March 2025 must follow the current set of codes.",
+  "The page does not list the roof permit fee, so ask for it when you apply."
+ ],
+ "faq": "Yes. The city says roofing requires a permit, and roof permits are usually issued over the counter by the Building Department.",
+ "notes": [
+  {
+   "h": "Museum Hill and Hall Street: the 25% line",
+   "p": "Two St. Joseph neighborhoods, Museum Hill and Hall Street, are local historic districts, and roofs there come with extra steps. The same goes for the city's individually listed landmarks. Under the 2026 design guidelines, a repair that covers less than 25% of the roof counts as regular maintenance and needs no Certificate of Appropriateness. Reroofing with the same or a better material is minor work that city preservation staff can approve. Major work goes to the Landmark Commission, and that application is due at least 12 days before the meeting. Some choices are likely to be turned down. Swapping slate or tile for seamed metal is generally not allowed unless there is proof the metal was original. New skylights that can be seen from the street are not allowed, and neither are PVC gutters. Taking out a chimney is generally refused too. Homes that are only in a National Register district do not need this review. Before you sign a contract, ask the city which kind of district your address is in, and get the answer in writing.",
+   "src": "https://www.stjosephmo.gov/DocumentCenter/View/13522/Design-Guidelines-PDF",
+   "src_name": "City of St. Joseph, Landmark Commission Design Guidelines (revised for 2026)"
+  },
+  {
+   "h": "A short tornado on the east side in March 2022",
+   "p": "A tornado does not need a long track to wreck a house. On the evening of March 29, 2022, one touched down briefly in eastern St. Joseph. Survey crews from the National Weather Service rated it EF-1, with winds topping 90 mph. The path was only 0.3 miles long. A tornado warning had gone out in the area at about 8:30 p.m. The survey found a small area of EF-1 damage to a home. The news report does not name the street or say what happened to the roof. With a track that short, one block can be hit while the next is untouched, so a neighbor's clean inspection tells you little about your own roof. If you own a home on the east side, check whether anyone looked at it after that night. Lifted shingles can settle back down and look fine from the driveway while the seal underneath is broken. Ask an inspector to test a few tabs by hand and to look for shifted framing in the attic.",
+   "src": "https://www.foxweather.com/weather-news/ef-1-tornado-confirmed-in-st-joseph-missouri",
+   "src_name": "Fox Weather, EF-1 tornado confirmed in St. Joseph, Missouri"
+  }
+ ]
+}
