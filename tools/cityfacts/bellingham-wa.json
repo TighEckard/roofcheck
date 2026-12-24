@@ -1,0 +1,28 @@
+{
+ "key": "Bellingham|WA",
+ "office": "City of Bellingham permit office",
+ "src": "https://cob.org/wp-content/uploads/147-reroof-req.pdf",
+ "src_name": "City of Bellingham, re-roof requirements handout (BSD #147, October 3, 2017)",
+ "facts": [
+  "The city's handout says a building permit is required for replacement, additional or new roof coverings, but it exempts single-family homes and duplexes in some cases.",
+  "The house or duplex exemption applies when there are no structural changes and the new roofing weighs about the same as the old.",
+  "Changing structural sheathing takes away the exemption. Laying plywood or OSB over existing spaced sheathing is not counted as structural sheathing.",
+  "If the roof sheathing is exposed on a permitted job, the applicant must identify the attic or roof insulation.",
+  "The handout is dated October 3, 2017, so check with the city that it still applies."
+ ],
+ "faq": "Often not for a single-family home or duplex: Bellingham's 2017 handout exempts them if nothing structural changes and the new roofing weighs about the same as the old, but confirm with the city first.",
+ "notes": [
+  {
+   "h": "The snow and wind numbers behind a Bellingham roof",
+   "p": "Bellingham publishes the design figures that builders must work to. For snow, the city sets 20 pounds per square foot, both on the ground and on the roof. For wind, buildings under the residential code are designed for 110 mph. The default setting is Exposure B, though a site that calls for more must use the higher figure. The city also puts homes in Seismic Design Category D1, which matters if you are thinking about a much heavier roof. The sheet lists the 2021 residential code as adopted, with an effective date of March 15, 2024, although its footer still carries a 2021 date. What can you do with this? Ask each bidder whether the shingle and nailing pattern they propose are rated for the city's 110 mph figure, and have the answer written into the quote. If your house stands in the open, ask whether Exposure B is really right for the lot. Changing from light shingles to tile or slate deserves a talk with an engineer before you order.",
+   "src": "https://cob.org/wp-content/uploads/114-adopted-codes.pdf",
+   "src_name": "City of Bellingham, Adopted Codes and Design Criteria (BSD #114)"
+  },
+  {
+   "h": "One windy day, very different gusts",
+   "p": "A November 2020 windstorm shows how much wind can change over a short distance around Bellingham. Local TV news listed the strongest gusts in Whatcom County. Bellingham Airport reached 56 mph, while a station listed simply as Bellingham had 48 mph and Chuckanut Village had 44 mph. Farther out, Sandy Point Shores hit 67 mph and Ferndale 60 mph. The storm drove large waves onto Bellingham Bay and cut power to 36 customers in the Bellingham area. A tree also pulled down a power line near an RV park. The report does not mention roof damage, so do not read it as proof that your shingles were hurt. It does show that one reading for the city may not match what your street felt. After a blow like this, look up from the ground for lifted tabs, missing ridge caps and branches on the roof. If a line is down, assume it is live, stay at least 35 feet away and call 911 or the utility.",
+   "src": "https://www.fox13seattle.com/weather/strong-winds-in-bellingham-produced-large-waves-and-caused-power-outages",
+   "src_name": "FOX 13 Seattle, Strong winds in Bellingham produced large waves and caused power outages (November 17, 2020)"
+  }
+ ]
+}

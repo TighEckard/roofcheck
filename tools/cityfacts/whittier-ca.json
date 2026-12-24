@@ -1,0 +1,30 @@
+{
+ "key": "Whittier|CA",
+ "office": "City of Whittier Building & Safety",
+ "src": "https://www.cityofwhittier.org/government/community-development/building-safety/frequently-asked-questions",
+ "src_name": "City of Whittier, Building & Safety Frequently Asked Questions",
+ "facts": [
+  "Whittier requires permits and inspections for roofing and reroofing work.",
+  "All roofs in the city must meet a Class A rating.",
+  "Reroofing a building put up before 1941 also needs planning approval of the architecture, finish materials and colors.",
+  "A roof permit application needs the manufacturer's specifications (shingle style, model and color) and an ICC-ES report.",
+  "It must also say whether the old roof is being removed, whether new sheathing is going on, and what underlayment is used.",
+  "Flat or low-sloped roofs need specifications for the whole roof system.",
+  "Work done under a city permit must pass a final inspection, which is the property owner's responsibility."
+ ],
+ "faq": "Yes. The City of Whittier says permits and inspections are required for roofing and reroofing, and every roof must meet a Class A rating.",
+ "notes": [
+  {
+   "h": "What is under your shingles changes the job",
+   "p": "Many roofing quotes assume the wood below is fine. In Whittier, that wood can decide the scope. The city's reroofing guidelines let you lay a new roof over the old one only if the deck is solid plywood or OSB, there is a single existing layer, and an inspector has looked at it first. Decks made of 1 x 6 boards do not qualify. On those, new plywood or OSB has to go over the boards so the finished roof can meet the city's Class A fire rating. When the old roof comes off, the city may inspect after the tear-off, again at the sheathing nailing, and once more at the end. The final visit also checks that smoke and carbon monoxide detectors are in place. Look in the attic before you collect bids. If you see boards instead of sheets, ask each bidder to price the new sheathing as its own line. The guidelines are undated, so confirm the details with Building and Safety.",
+   "src": "https://cityofwhittier.org/home/showdocument?id=1128",
+   "src_name": "City of Whittier, Roofing and Reroofing Guidelines (undated)"
+  },
+  {
+   "h": "Checking the 2025 fire hazard map",
+   "p": "CAL FIRE released a new map of local fire hazard zones for Southern California on March 24, 2025, and Whittier has a page about what it means for residents. The map shows how likely wildfire is in an area over the next 30 to 50 years. The city says it may affect insurance, building codes and the defensible space rules for a property. Whittier held an online workshop on the map on June 18, 2025. When we read the page, it still described the adoption process as open for public comment, and that may have changed since. The page links to a map for Whittier, so look up your own address there instead of guessing from how close the hills seem. If your home is in a mapped zone, ask Building and Safety whether anything extra applies to vents, eaves or gutters before you finalize a roofing contract. It is also a fair question for your insurer at renewal.",
+   "src": "https://www.cityofwhittier.org/government/whittier-transparent/fire-severity-zone-map-local-responsibility-area",
+   "src_name": "City of Whittier, Fire Severity Zone Map: Local Responsibility Area"
+  }
+ ]
+}

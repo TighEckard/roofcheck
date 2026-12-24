@@ -1,0 +1,27 @@
+{
+ "key": "Sandy|UT",
+ "office": "Sandy City Building Permits",
+ "src": "https://sandy.utah.gov/building-permits",
+ "src_name": "Sandy City, Building Permits",
+ "facts": [
+  "Sandy City says a building permit is required for all construction within the city, apart from a list of exempt projects.",
+  "The city has a residential permit form for exterior finish, windows, doors and reroof work.",
+  "Applications, status checks and inspection scheduling go through the city's online permit portal.",
+  "Staff review the application, then contact you about anything missing and the payment due. The page does not list fee amounts."
+ ],
+ "faq": "Sandy City says a building permit is required for all construction within the city and has a residential permit form that covers reroofing, so apply through the city's online portal or ask staff before work starts.",
+ "notes": [
+  {
+   "h": "March 2023: big trees down in a 50 mph wind",
+   "p": "It did not take a record wind to do damage in Sandy in March 2023. KSL reported gusts as high as 50 mph from Thursday night into Friday morning, March 9 to 10. Massive trees were pulled out of the ground and landed on driveways, cars and homes. One fell into a house and left a mess across a large part of it. Siding was torn off another home, and the power went out in several areas. Damage reached into Draper as well. The report does not describe shingle loss, so the lesson here is mostly about trees. Walk your lot and note which ones are tall enough to reach the roof, including those on the parking strip and next door. An arborist can judge the roots better than a roofer can. After a windy night, look up from the ground for lifted shingles, loose siding and bent flashing before you think about climbing anything.",
+   "src": "https://www.ksl.com/article/50597769/it-was-wild-dangerous-winds-rip-up-trees-in-sandy",
+   "src_name": "KSL.com, Dangerous winds rip up trees in Sandy (March 10, 2023)"
+  },
+  {
+   "h": "An hour of rain in August 2026",
+   "p": "On the evening of Thursday, August 13, 2026, parts of Sandy got between 1.75 and 3 inches of rain in roughly an hour, according to the mayor. KSL reported that it was described as a 50- to 100-year storm. Storm drains could not take it all. Water ran like a river on 1300 East between Alta View Hospital and Dimple Dell Park, and residents of Hawkwood Drive had flooded basements. In some homes the water came in through windows, and several owners said their insurance would not cover the loss. This was a street and basement flood, not a roof failure, and new shingles would not have stopped it. Still, your roof sends its own water to the ground right beside those windows. When you replace gutters, ask where each downspout will empty and have it carried well away from window wells. It is also worth asking your insurer now, in writing, how your policy treats surface water.",
+   "src": "https://www.ksl.com/article/51609919/sandy-cleans-up-after-100-year-rain-storm-leaves-flooding-damage",
+   "src_name": "KSL.com, Sandy cleans up after '100 year' rain storm (August 14, 2026)"
+  }
+ ]
+}

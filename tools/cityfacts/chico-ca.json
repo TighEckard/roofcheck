@@ -1,0 +1,30 @@
+{
+ "key": "Chico|CA",
+ "office": "City of Chico Building Division",
+ "src": "https://chicoca.gov/Departments/Community-Development/Building-Division/Building-FAQs/",
+ "src_name": "City of Chico, Building FAQs",
+ "facts": [
+  "Chico lists re-roofs among the projects that need a building permit.",
+  "Re-roofs are among the projects that can be fully permitted over the counter.",
+  "Wood damaged by dry rot or fungus has to be replaced as part of a re-roof.",
+  "New roofing must be at least Class A, Class B or 25-year roofing, according to the city's FAQ.",
+  "Roof sheathing and nailing must be inspected before they are covered.",
+  "The owner is responsible for scheduling inspections, at least one working day ahead.",
+  "Working without a permit can cost up to triple the original fee."
+ ],
+ "faq": "Yes, the City of Chico lists re-roofs among the projects that need a building permit, and says they can be permitted over the counter.",
+ "notes": [
+  {
+   "h": "Cool roof rules, and the ways around them",
+   "p": "Chico sits in California Climate Zone 11, and that affects which shingles you can pick. The city's data sheet says cool roof rules apply when you replace more than half of the roof surface or more than 1,000 square feet, whichever is less. On roofs steeper than 2:12, lighter products such as asphalt shingles need an aged solar reflectance of at least 0.20 and a thermal emittance of 0.75, or an SRI of 16. Heavier products such as tile and slate have a lower bar: 0.15 reflectance with the same emittance, or an SRI of 10. There are other routes for steep roofs. One is having at least R-30 ceiling insulation, and another is sealed, tested ducts insulated to R-6. So measure your attic insulation before you pay extra for a cool shingle. The sheet still refers to the 2008 state energy code, and state rules have been updated since, so ask the Building Division for the numbers in force today.",
+   "src": "https://chico.ca.us/documents/Departments/Community-Development/Building-Division/Forms--Handouts/cool_reroof_data_sheet_112717_rs.pdf",
+   "src_name": "City of Chico Building Division, Cool Reroof Data Sheet"
+  },
+  {
+   "h": "Gusts of 44 mph were enough in February 2024",
+   "p": "It does not take a record wind to put a tree on a Chico house. In early February 2024, a Sunday storm began gently, with light to moderate rain and winds of only 3 to 12 mph for most of the day. After sunset the wind climbed to the high 20s and low 30s, with gusts up to 44 mph, and the worst came between 6 and 10 p.m. Fallen trees closed roads and damaged several homes, including one near Fourth and Ivy streets. More than 11,000 PG&E customers lost power, and around 1,000 in the city were still out late on Monday night. The student newspaper that covered it does not describe roof damage in detail. The house damage it does describe came from falling trees. Before winter, look at the limbs that hang over your roof. If the forecast calls for an evening blow, clear the gutters and move the cars while it is still light.",
+   "src": "https://theorion.com/97933/news/storm-leaves-thousands-without-power-damages-homes",
+   "src_name": "The Orion, Storm leaves thousands without power, damages homes (February 7, 2024)"
+  }
+ ]
+}

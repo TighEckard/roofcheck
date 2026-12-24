@@ -1,0 +1,28 @@
+{
+ "key": "Duluth|MN",
+ "office": "City of Duluth Construction Services and Inspections",
+ "src": "https://duluthmn.gov/csi/residential-projects/residential-project-guide/",
+ "src_name": "City of Duluth, Interior Remodels & Small Projects",
+ "facts": [
+  "Duluth offers express permits through its ePlace system for removing and replacing roofing.",
+  "These express permits do not require structural plans.",
+  "The permit holder must be the owner or a licensed contractor under Minnesota rules.",
+  "The permit holder is responsible for scheduling all inspections.",
+  "A permit becomes invalid after 180 days of inactivity."
+ ],
+ "faq": "Duluth has an express permit for removing and replacing roofing that does not need structural plans, so confirm with the city's Construction Services office who will take it out before work starts.",
+ "notes": [
+  {
+   "h": "Snow and ice numbers for a Duluth roof",
+   "p": "Duluth's own summary of residential code requirements shows how much winter a roof here has to carry. It lists a ground snow load of 60 pounds per square foot, a roof snow load of 42, a wind speed of 115 mph and a winter design temperature of 20 below zero. It also describes the ice barrier used at the eaves where ice has a history of forming and backing water up. This is either two layers of underlayment cemented together or a self-sticking membrane. It runs from the lowest roof edge to at least 24 inches inside the exterior wall line. For slopes of 8/12 or steeper, the handout also gives a 36-inch measurement, so ask your roofer how that applies to your house. Deep eaves need a wider strip to reach the same point indoors, which can mean a second row of membrane. The same handout calls for baffles at the soffit vents so that attic insulation does not block the air, and lists R-49 for ceilings. The handout shows no clear date, so confirm the figures with the city.",
+   "src": "https://duluthmn.gov/media/pdepgers/handout-residential-code-requirements-summary-136.pdf",
+   "src_name": "City of Duluth, Residential Code Requirements Summary (Doc 136)"
+  },
+  {
+   "h": "The night downtown Duluth clocked 100 mph",
+   "p": "Before dawn on July 21, 2016, a line of storms hit Duluth with extreme winds. The National Weather Service office in Duluth reports 100 mph measured downtown and 103 mph in the ship canal, the second reading coming from a 700-foot freighter. Yet the airport's gust, logged at 3:27 a.m., was 69 mph. Another station in the city showed only 48. Power went out across a large part of the area, and the utility warned that some places could stay dark through the weekend. Duluth was named among the areas hit worst. That spread of readings matters if you ever file a wind claim. One number from the airport may say little about what reached a house by the lake or on the hillside. Save photos, the time, and any nearby reports for your own street. If your roof dates from before that summer, ask an inspector to look for shingles that were lifted and settled back down, since a broken seal is hard to see from the ground.",
+   "src": "https://www.weather.gov/dlh/july212016squall",
+   "src_name": "National Weather Service Duluth, July 21, 2016 storm summary"
+  }
+ ]
+}

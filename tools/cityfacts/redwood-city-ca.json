@@ -1,0 +1,27 @@
+{
+ "key": "Redwood City|CA",
+ "office": "City of Redwood City Building Division",
+ "src": "https://www.redwoodcity.org/departments/community-development-department/building-inspection-code-enforcement/building-faqs",
+ "src_name": "City of Redwood City, Building FAQs",
+ "facts": [
+  "Redwood City requires a building permit for all work that is not on the exempt list in section 105.2 of the California Building Code. The FAQ page does not mention roofs by name.",
+  "Work finished without a permit needs one to be made legal, and inspectors may have finishes removed to check it.",
+  "A permit is valid for 365 days from the date it is issued, and each passed field inspection adds another 365 days from the inspection date.",
+  "A one-time 365-day extension is available for the current minimum permit fee."
+ ],
+ "faq": "Redwood City's FAQ page does not mention roofs by name, but it says a building permit is required for all work not exempted by section 105.2 of the California Building Code, so check your project with the Building Division.",
+ "notes": [
+  {
+   "h": "New wildfire maps shrink the city's risk zones",
+   "p": "If your Redwood City home was once in a \"very high\" wildfire zone, check again. Local news reported on May 15, 2025 that the city was about to adopt new state maps with no parcels in that category, down from 1,266 in 2007. The new maps put 60 parcels in the \"high\" group and six in \"moderate.\" The fire marshal said the change came mostly from better data, and not from changes in plants or building. So a lower label does not mean that the hillside near you has become safer. The report came out before the final vote, and it does not say what the zones mean for roofing. Ask the city's building or fire staff which zone your parcel is in now, and whether that affects the roof covering, vents or gutters you can use. An older inspection report or listing may still show the 2007 label. If an insurer or a contractor relies on it, ask them to use the current map. Zones cover only part of the question, since insurers can use their own scoring.",
+   "src": "https://www.rwcpulse.com/?p=339194",
+   "src_name": "Redwood City Pulse, Redwood City set to finalize new fire maps (May 15, 2025)"
+  },
+  {
+   "h": "A eucalyptus, soaked ground and a March windstorm",
+   "p": "On March 14, 2023, a TV news crew was talking with a Redwood City resident about the wind when a eucalyptus came down on the house next door. It happened around 2 p.m., and the camera caught it. Nobody was in the house and no one was hurt. The report said gusts reached upwards of 70 mph at some peaks during the worst of the storm. It also said the ground was saturated after rainstorms that had been arriving since late December. That mix is worth remembering, because wet soil holds roots less firmly. The extent of the damage was not known when the story ran. If a big eucalyptus leans toward your roof, a wet winter is the time to watch the soil at its base for cracks or lifting. Ask an arborist before the next storm, and ask the city whether the tree needs a permit to be cut. When a tree does hit, stay out until someone has checked the framing. A tarp can wait, but a cracked ridge or rafter can give way.",
+   "src": "https://www.cbsnews.com/amp/sanfrancisco/news/video-tree-falls-on-redwood-city-home-during-interview-with-neighbor",
+   "src_name": "CBS San Francisco, Tree falls on Redwood City home during interview with neighbor (March 14, 2023)"
+  }
+ ]
+}

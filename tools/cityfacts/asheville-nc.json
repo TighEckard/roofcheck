@@ -1,0 +1,29 @@
+{
+ "key": "Asheville|NC",
+ "office": "City of Asheville Development Services",
+ "src": "https://www.ashevillenc.gov/department/development-services/residential-permits-and-development/",
+ "src_name": "City of Asheville, Residential Permits and Development",
+ "facts": [
+  "Asheville requires a permit for putting on a new type of roof, whatever the job costs.",
+  "Most projects that cost more than $40,000 also need a permit.",
+  "Jobs over $40,000 must be done by a licensed general contractor, unless a homeowner qualifies to act as their own contractor.",
+  "Plan review can be skipped when the work is only on the roof, but the city still wants a copy of your plans.",
+  "Homeowners acting as their own contractor must live in the home for at least 12 months after the work.",
+  "Permitted work has to pass an inspection at the end."
+ ],
+ "faq": "Asheville requires a permit for putting on a new type of roof at any cost and for most projects over $40,000, so ask Development Services whether a like-for-like replacement below that price needs one.",
+ "notes": [
+  {
+   "h": "Nearly 14 inches of rain in three days",
+   "p": "Helene is the storm every Asheville roof is now compared with. Rain had already set in before the main storm arrived in September 2024. By midnight on Thursday the Asheville airport had measured 4.09 inches, and its three-day total reached 13.98 inches. The state climate office described that as close to three months of normal rain, and said it went well past the 1-in-1,000-year amount for three days. The true figure may be higher, because the airport station lost its connection on Friday morning. The French Broad River in the city rose 1.5 feet above its old record. The report gives no wind gust for Asheville itself, so be wary of anyone who quotes you one without a source. If your house went through Helene and nobody has been in the attic since, go and look. Stained decking, matted insulation and rusty nail tips can all show where water got in, even if the ceilings below look clean.",
+   "src": "https://climate.ncsu.edu/blog/2024/09/rapid-reaction-historic-flooding-follows-helene-in-western-nc/",
+   "src_name": "North Carolina State Climate Office, Rapid Reaction: Historic Flooding Follows Helene in Western NC (September 2024)"
+  },
+  {
+   "h": "Historic homes: roof work goes to staff first",
+   "p": "A house in one of Asheville's local historic districts, or one named a local landmark, needs its exterior changes checked against design standards. The approval is called a Certificate of Appropriateness. The good news for roofs is that the city lists roof replacement as Minor Work, which staff can review. A minor certificate can be issued within 10 business days, depending on the type of project and whether your application is complete. Staff can pass a case up to the Historic Resources Commission if the change is substantial, does not fit the guidelines or would set a precedent. The commission meets once a month, on the second Wednesday, so a switch to a very different material could add weeks. Keep in mind that this certificate covers design only. It does not replace a building or zoning permit. Ask your roofer for the product name, color and a sample early on, and send them in with the application so staff can judge the real thing.",
+   "src": "https://www.ashevillenc.gov/department/planning-urban-design/historic-resources/certificate-of-appropriateness/",
+   "src_name": "City of Asheville, Certificate of Appropriateness"
+  }
+ ]
+}

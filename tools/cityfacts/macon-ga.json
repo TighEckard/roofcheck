@@ -1,0 +1,30 @@
+{
+ "key": "Macon|GA",
+ "office": "Macon-Bibb County building permits office",
+ "src": "https://www.maconbibb.us/buildingpermits/residential-roofing/",
+ "src_name": "Macon-Bibb County, Residential Roofing",
+ "facts": [
+  "Macon-Bibb treats a reroof of an existing house as a new roof installation, so it has to meet the same rules.",
+  "Drip edge is required at the eaves and gables of new shingle roofs.",
+  "Ice and water shield is not required at the roof edge, because the county does not get the freeze and thaw cycles of northern climates.",
+  "Flashing must be replaced as needed on a reroof so the new roof does not leak.",
+  "A cricket is required on the ridge side of a chimney or other penetration wider than 30 inches.",
+  "The county does not require one valley method. Open or closed valleys are left to the homeowner and contractor.",
+  "The page is based on the 2018 residential code with Georgia amendments, so ask which edition applies to your job."
+ ],
+ "faq": "The county's roofing page says a reroof must meet the rules for a new roof but does not say whether a permit is needed, so ask the Macon-Bibb building permits office before work starts.",
+ "notes": [
+  {
+   "h": "An EF-1 tornado south of town in August 2017",
+   "p": "Not every damaging tornado is a giant. One Friday evening in August 2017, a tornado touched down south of Macon, just east of Interstate 75. The National Weather Service rated it EF-1, with top winds estimated at 105 mph. Its path was 1.9 miles long and 200 yards wide. The worst house damage was on Joseph Chandler Drive, in a residential area northwest of Middle Georgia Regional Airport, where one roof was badly hurt. On Houston Road the survey found a few homes with shingle damage, plus snapped trees and a broken fence. Along Walden Road, a barn and another outbuilding had roof damage. Notice how much the results varied over a short distance. After a storm like this, a neighbor's wrecked roof does not prove yours is damaged, and a tidy view from the driveway does not prove it is fine. Take dated photos of all sides, and check sheds and garages as well as the house.",
+   "src": "https://www.41nbc.com/?p=89292",
+   "src_name": "41NBC, NWS Confirms EF-1 Tornado in Bibb County Friday (August 7, 2017)"
+  },
+  {
+   "h": "If your zoning starts with an H",
+   "p": "In Macon, a zoning code beginning with the letter H means the property is in a historic district where design guidelines are enforced. The downtown district zoned CBD is covered too. Owners there must apply for a Certificate of Appropriateness, and the guidelines control which materials can be used for repairs, additions and renovations. Roofs do get caught. In a 2021 case described by a local newsroom, a new owner on Arlington Place had a contractor who put on the wrong type of corrugated metal roofing, and the matter was still open a year and a half later. Owners who skip the step are asked to file after the fact. If they still don't comply, they can be cited into Municipal Court, and each day can count as a separate offense. This report is from March 2023, so confirm the current rules with Planning and Zoning. Look up your zoning first, then get the exact roof product approved in writing before anyone orders it.",
+   "src": "https://macon-newsroom.com/17011/news/historic-homes-hidden-costs-regulatory-headaches-catch-folks-off-guard/",
+   "src_name": "The Macon Newsroom, Historic homes' hidden costs, regulatory headaches catch folks off guard (March 3, 2023)"
+  }
+ ]
+}

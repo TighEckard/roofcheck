@@ -1,0 +1,27 @@
+{
+ "key": "Edinburg|TX",
+ "office": "City of Edinburg Building Safety Department",
+ "src": "https://www.cityofedinburg.com/departments/building_safety/permit_center.php",
+ "src_name": "City of Edinburg, Building Safety Permit Center",
+ "facts": [
+  "The Permit Center page does not say whether a roof replacement needs a permit, so ask the Building Safety Department at (956) 388-8203.",
+  "For permitted projects, the general contractor must request the inspections, by phone or through the city's online portal.",
+  "Inspectors are in the field Monday to Friday, 9:00 a.m. to 4:30 p.m.",
+  "Any re-inspection fee must be paid before a new inspection can be scheduled."
+ ],
+ "faq": "Edinburg's Permit Center page does not spell out a rule for roof replacement, so call the Building Safety Department at (956) 388-8203 before work starts.",
+ "notes": [
+  {
+   "h": "New building codes from January 1, 2027",
+   "p": "Planning a roof around the start of 2027? Edinburg is changing its rulebook. The city has adopted the 2024 family of international codes, including the residential code that covers houses, and they take effect on January 1, 2027. Up to December 31, 2026, projects could be submitted under either the older codes or the 2024 set. That overlap matters if you collected quotes in 2026 but the work slips into the new year. A price based on the old rules may leave something out. Ask each bidder which edition they used, and get the year written on the quote. If you already have a signed contract, ask who pays if the city wants something extra under the newer edition. The city's page lists the codes but does not explain what changes for roofs, so we cannot tell you that here. The Building Safety Department is the place to ask, and it is better to call before the shingles are ordered.",
+   "src": "https://www.cityofedinburg.com/departments/building_safety/external_resources.php",
+   "src_name": "City of Edinburg, Building Safety, Adopted Codes and Resources"
+  },
+  {
+   "h": "The March 2012 hailstorm was milder at Edinburg's edge",
+   "p": "On March 29, 2012, a major hailstorm hit the middle of the Valley. The National Weather Service in Brownsville wrote a preliminary report on it, saying the storms seemed to grow stronger as they neared Edinburg, McAllen and Mission. North McAllen took the worst of it, with hail from golf ball to baseball size and roof damage on many homes. Winds were estimated at 70 to 75 mph, and the McAllen airport recorded a 74 mph gust. The area from central McAllen to the edge of Edinburg got less hail and wind. Even so, the report says some roofs, windows and fences there were lost. So the storm's name alone tells you little about one house. If you are buying a home in Edinburg that was standing in 2012, ask when the roof was last replaced and whether a hail claim was ever paid. Ask for the paperwork too. A roof that was patched after the storm and never replaced deserves a careful inspection before you buy.",
+   "src": "https://www.weather.gov/bro/2012event_midvalleyhailprelim",
+   "src_name": "National Weather Service Brownsville, Preliminary report on McAllen/Edinburg/Mission Hailstorm, March 29, 2012"
+  }
+ ]
+}
