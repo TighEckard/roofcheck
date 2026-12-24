@@ -1,0 +1,28 @@
+{
+ "key": "Fresno|CA",
+ "office": "City of Fresno Building and Safety",
+ "src": "https://www.fresno.gov/wp-content/uploads/2023/10/Reroof-Permit-Procedure-2013.pdf",
+ "src_name": "City of Fresno, Reroof Permit Procedure",
+ "facts": [
+  "Fresno processes reroof permits only with a signed and completed permit affidavit along with the application forms.",
+  "Reroofs have had to meet California cool roof requirements under the energy standards that took effect July 1, 2014.",
+  "The procedure covers both low-slope roofs (2:12 or less) and steeper roofs.",
+  "The required attic ventilation must be provided on every reroof project, using the city's worksheet.",
+  "Incomplete forms delay both the permit and the inspections."
+ ],
+ "faq": "Yes, Fresno has a reroof permit process that asks for an application, a signed affidavit and proof of attic ventilation.",
+ "notes": [
+  {
+   "h": "The hottest July on Fresno's books",
+   "p": "July 2024 shows what a Fresno roof has to live with. The National Weather Service in Hanford put the average temperature for the month at 90.0 degrees, which is 6.5 degrees above normal and the highest of any July on its list. Fresno had 26 days in the triple digits, when 14 is usual for July. The top reading was 114 degrees on July 7, and that morning it never dropped below 81. Only 0.01 inch of rain fell all month. Shingles, sealant and rubber pipe boots dry out faster in that kind of heat, and warm nights give them little time to cool. The damage often shows up months later, when the first winter rain finds a cracked boot. A good time to check is early fall, after the worst heat and before the wet season. Look for curled edges, bare spots and split rubber around the pipes. If the attic feels like an oven, find out if insulation has blocked the soffit vents before you pay for a new fan.",
+   "src": "https://www.weather.gov/media/hnx/JULY%202024%20WEATHER%20SUMMARY.pdf",
+   "src_name": "National Weather Service Hanford, July 2024 weather summary"
+  },
+  {
+   "h": "Old roof shapes in the North Park area",
+   "p": "A city survey of the North Park area gives a close look at some of Fresno's older homes. It covers the blocks north of Divisadero Street and south of the 180 freeway, from Roosevelt Avenue to College Avenue. One house on North Echo Avenue dates from about 1884. Many on Van Ness were built between 1898 and 1906, and most on College Avenue between 1907 and 1918. The roof shapes change with the style. Neoclassical cottages have pyramid roofs with wide boxed eaves. Craftsman homes have medium-pitch gables that often cross each other, and Foursquares have low-pitched roofs. Each type has its own weak spot. On a pyramid roof, look at the four hip lines, where the cap shingles take the most sun. On a Craftsman, check the valleys between the gables for packed leaves. On a boxed eave, peeling paint or soft wood below the edge can mean that water is getting in behind the gutter. In homes this old, the deck may be spaced boards instead of plywood, so ask the roofer to check that and price it before the tear-off.",
+   "src": "https://www.fresno.gov/wp-content/uploads/2023/03/HistoricPresNorthParkAreaFeb122009.pdf",
+   "src_name": "City of Fresno, North Park Area Historic Survey"
+  }
+ ]
+}

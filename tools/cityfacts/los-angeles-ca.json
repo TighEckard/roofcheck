@@ -1,0 +1,34 @@
+{
+ "key": "Los Angeles|CA",
+ "office": "Los Angeles Department of Building and Safety (LADBS)",
+ "src": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/ib-p-gi-2020-003-express-permits.pdf",
+ "src_name": "LADBS, Express Permits bulletin P/GI 2020-003",
+ "facts": [
+  "LADBS lists re-roofing among its express permits, which need no plan check, when the new Class A or B roofing weighs less than 6 pounds per square foot and goes over solid sheathing.",
+  "Class A roofing is required in a Very High Fire Hazard Severity Zone.",
+  "When more than 50% of a home's roof is replaced, the bulletin calls for a cool roof product certified by the Cool Roof Rating Council.",
+  "Taking off existing tiles, adding new underlayment and putting the tiles back is also on the express list, and cool roof rules do not apply to it.",
+  "The bulletin was last revised on April 20, 2022."
+ ],
+ "faq": "Yes, LADBS issues permits for re-roofing, and many lighter roofs over solid sheathing qualify for an express permit with no plan check.",
+ "notes": [
+  {
+   "h": "No wood shake roofs in the city",
+   "p": "Los Angeles does not allow wood shake or wood shingle roofs. A city bulletin that took effect on January 1, 2026 says the ban covers reroofing and repairs as well. There is a narrow path for minor repairs of up to 5% of the roof area, using Class B shakes or shingles, but it needs a written request to the city and a fee. The same bulletin sets a halfway mark. If you replace more than 50% of a roof within one year, the whole roof has to meet the current code. At 50% or less, only the part you replace must comply. Homes in a Very High Fire Hazard Severity Zone need Class A roofing. This matters most when an older house still has shakes. A few split pieces can turn into a much larger job, so price a full replacement before you pay for patch after patch. Buyers should ask what is on the roof now, and what may be hidden under it. Shakes left below newer shingles add work when the roof is finally stripped.",
+   "src": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/IB-P-BC-2023-13-Roofing-Requirements-For-Wood-Shakes-and-Shingles.pdf",
+   "src_name": "LADBS, Roofing Requirements for Wood Shakes and Shingles"
+  },
+  {
+   "h": "Roof work in the Highland Park historic zone",
+   "p": "Some Los Angeles neighborhoods are Historic Preservation Overlay Zones, where changes to the outside of a house get a design review. Highland Park is one, and its preservation plan shows how roofs fit in. The plan covers a period from 1886 to 1961. Craftsman bungalows make up most of the historic homes, along with late 1800s Victorian cottages, Foursquares and Colonial Revival houses. Simple roof jobs can be handled by city planning staff. These include swapping asphalt shingles for the same kind and repairing tile or slate. Solar panels and skylights on a rear slope, or one that cannot be seen from the street, are also on the staff list. So the easiest route is to keep the same material and shape. If you want something different, talk to the planning office before you order it, and leave time for the answer. Give the roofer clear photos of the eaves and any exposed rafter tails, and write into the contract that they stay as they are. Other zones have their own plans, so read the one for your street.",
+   "src": "https://planning.lacity.gov/odocument/60fc715c-6fa5-48ee-9003-4143f66ef99f/Highland%2520Park%2520%28Small%2520File%29%2520PP.pdf",
+   "src_name": "Los Angeles City Planning, Highland Park-Garvanza Preservation Plan"
+  },
+  {
+   "h": "What the Palisades Fire left behind",
+   "p": "The Palisades Fire started on January 7, 2025 and grew to 37 square miles. Spectrum News reported a year later that 6,837 buildings, mostly homes, were lost in Pacific Palisades and nearby areas including Malibu, and that 12 people died. It took 31 days before the fire was out. By January 2026 only about 10 houses had been rebuilt across the Palisades and Eaton fire areas, two of them in Pacific Palisades. For a house still standing in the hills, the roof is one place where an owner can lower the risk. Wind can carry embers into dry leaves in a gutter, under loose tiles, or through a wide attic vent. Clear the valleys and gutters before the windy season, close the open ends of barrel tiles, and ask about ember-resistant vents when you reroof. If your home was close to the fire but did not burn, have someone look at the plastic skylights, pipe boots and any flat roof sections, since heat can harm them with little to see from the ground.",
+   "src": "https://spectrumnews1.com/ca/southern-california/wildfires/2026/01/06/la-fires-numbers-1-year-later",
+   "src_name": "Spectrum News 1, LA fires by the numbers, 1 year later"
+  }
+ ]
+}

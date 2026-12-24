@@ -1,0 +1,25 @@
+{
+ "key": "Kennesaw|GA",
+ "office": "City of Kennesaw Building Services",
+ "src": "https://www.kennesaw-ga.gov/hrf_faq/what-kinds-of-construction-require-a-permit/",
+ "src_name": "City of Kennesaw, What kinds of construction require a permit?",
+ "facts": [
+  "Kennesaw says an owner, agent or contractor who wants to construct, alter, repair, move or demolish a structure, or change its occupancy, needs a permit.",
+  "The answer does not mention roofs or list any exceptions, so ask Building Services how it treats a shingle replacement."
+ ],
+ "faq": "Kennesaw requires a permit to alter or repair a structure, but its answer does not name roofs, so confirm with Building Services before you start.",
+ "notes": [
+  {
+   "h": "Roof rules in the historic district",
+   "p": "Kennesaw's Historic Preservation Commission has design standards dated August 2006. They cover a local district made up of four National Register areas (Big Shanty, Cherokee Street, Summers Street and North Main Street) and the Camp McDonald site. For new homes there, the roof must be pitched, and a gable must fall between 6:12 and 12:12. Flat roofs are ruled out for houses. Listed materials are standing seam metal, wood shake, and shingles that look like slate, tile or metal. Other products are judged case by case. For an existing house, new covering that is similar to the old one can be approved as a routine item. That makes a like-for-like job the simpler path. House types in the document run from 1820s hallway plans to inline ranches built up to 1975, so an ordinary looking ranch can still fall under review. Before you pick a color or sign a contract, check whether your address is inside the district, and ask if the 2006 standards have been revised since.",
+   "src": "https://cobbcountycourier.com/wp-content/uploads/2024/08/design-standards-hpc.pdf",
+   "src_name": "Kennesaw Historic Preservation Commission, Design Standards (copy hosted by Cobb County Courier)"
+  },
+  {
+   "h": "A falling tree took off a chimney in July 2026",
+   "p": "Trees are a real roof risk in Kennesaw. Atlanta News First reported on storms that crossed metro Atlanta on a Tuesday night in late July 2026. A tree came down on a Kennesaw home, tore off the chimney and wrecked the back deck. The city later put unsafe structure notices on two houses. A resident thought wet soil and strong wind together brought down a tree that had looked healthy, and said another fell a few doors away. The story gives no measured wind speed. A tree that looks fine can still fail, so have the big ones near the house checked by a tree expert, above all if the ground has started to lift at the base. If a tree ever hits your roof, get everyone out and stay out until someone has checked the frame. A chimney that has been knocked can also open a gap in the metal around it, and that gap may leak long after the tree is gone. Ask for the rafters to be checked from inside the attic too.",
+   "src": "https://www.atlantanewsfirst.com/2026/07/29/overnight-storms-topple-trees-damage-homes-vehicles-across-metro-atlanta/",
+   "src_name": "Atlanta News First, Overnight storms topple trees across metro Atlanta"
+  }
+ ]
+}

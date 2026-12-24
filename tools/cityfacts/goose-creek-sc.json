@@ -1,0 +1,28 @@
+{
+ "key": "Goose Creek|SC",
+ "office": "City of Goose Creek Building Permits",
+ "src": "https://www.goosecreeksc.gov/sites/default/files/Building%20Docs/ASHALT%20SHINGLE%20ROOFING%20AFFIDAVIT.pdf",
+ "src_name": "City of Goose Creek, Asphalt Shingle Roofing Affidavit",
+ "facts": [
+  "A permit is required for any roofing work, whether a homeowner or a contractor does it, and it must be visible from the street.",
+  "The shingle rules on the form come from Section 905 of the 2021 Residential Code, and cover roof slope, underlayment, flashing, wind-rated shingles, fasteners and drip edge.",
+  "The owner and the contractor both sign the affidavit, which commits the job to the high wind zone rules.",
+  "Homeowners can do the work on their own home if they file an Owner/Builder Disclosure Statement with the application.",
+  "The form does not set out an inspection schedule, so ask the Building Inspection Bureau at 843-553-8350 ext. 1407."
+ ],
+ "faq": "Yes. Goose Creek requires a permit for any roofing work, whether you do it yourself or hire a contractor.",
+ "notes": [
+  {
+   "h": "Idalia's short tornado on Goose Creek Boulevard",
+   "p": "Goose Creek had a tornado of its own on August 30, 2023. It formed in an outer rain band of Hurricane Idalia and touched down near Camelot Drive and South Goose Creek Boulevard just after noon. The National Weather Service in Charleston rated it EF0, with a peak wind of 75 mph. It was on the ground for about a minute, along a path of only 0.03 miles and up to 50 yards wide. It flipped a car on the boulevard and two people were hurt. The report shows that a storm can hurt one block and leave the next alone. A small spin-up like this can also come from the outer part of a hurricane, so do your checks even when the center is forecast to stay away. Before a storm, bring in loose yard items that could hit a roof or window, and take a few dated photos of each side of the house. Afterward, compare them with what you see. Creased shingles along one edge can be the only sign, and they are easier to prove with a before picture.",
+   "src": "https://weather.gov/media/chs/TropicalEventSummary/PSHCHS_2023AL10_Idalia_Tornado.pdf",
+   "src_name": "National Weather Service Charleston, Idalia tornado summary"
+  },
+  {
+   "h": "Berkeley County is on the Safe Home list",
+   "p": "SC Safe Home is a state grant program for making coastal homes stronger against storms, and Berkeley County is one of the counties listed in its estimator for the 2026 budget year. That matters for Goose Creek owners in the county. The estimator says the home must be lived in by its owner, must not have bad damage left over from before, and must not have had a Safe Home grant already. Site-built homes and manufactured or modular homes can both be considered. Income is compared with federal limits that depend on the county and family size, so run your own numbers in the tool. The rule on old damage is a good reason to act early: a roof that already leaks badly may need fixing before you can apply. Look for signs of rot now, while there is time. Check that applications are open, and ask what must be approved before work begins. If you go ahead with a new roof, keep the permit, product labels and photos of each stage, since you may need to show how it was built.",
+   "src": "https://online.scsafehome.sc.gov/AwardEstimator/FY26/FY26.htm",
+   "src_name": "SC Safe Home, Does My Home Qualify? (FY26)"
+  }
+ ]
+}

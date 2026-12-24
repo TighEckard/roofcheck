@@ -1,0 +1,27 @@
+{
+ "key": "Fort Worth|TX",
+ "office": "City of Fort Worth Development Services",
+ "src": "https://www.fortworthtexas.gov/files/assets/public/development-services/documents/roofing-faq.pdf",
+ "src_name": "City of Fort Worth, Roofing FAQ",
+ "facts": [
+  "No permit is needed to re-roof a one or two family home if only shingles are replaced and the decking is not touched.",
+  "A permit is required if any decking is replaced.",
+  "Sheathing in good condition does not have to be replaced if the roof met code when it was built.",
+  "When all the sheathing is replaced, new decking may not be laid over the old decking."
+ ],
+ "faq": "Not for a shingle-only job on a one or two family home, but Fort Worth does require a permit if any roof decking is replaced.",
+ "notes": [
+  {
+   "h": "The March 2000 tornado",
+   "p": "On the evening of March 28, 2000, a tornado moved through Fort Worth. The National Weather Service review says the first damage was reported near Castleberry High School at 6:18 PM. The storm went on through the Monticello and Linwood areas, and homes beside the old Montgomery Ward building were damaged. Two people died as a direct result of the tornado. Hail from the same weather badly damaged roofs and cars in Lake Worth and Saginaw. Many houses on the west side of the city were standing that night, and any repairs from it are now more than 25 years old. If you own one, look in the attic for patched decking, mixed lumber or rafters with added braces. None of that is bad in itself, but a roofer should know about it before giving a price. In Fort Worth it also affects the paperwork, since replacing deck wood brings in a permit. Ask for a price per sheet of decking in the quote, so that a surprise under the shingles does not turn into an argument halfway through the job.",
+   "src": "https://www.weather.gov/media/fwd/ftwtor2000writeup/march28.pdf",
+   "src_name": "National Weather Service Fort Worth, March 28, 2000 tornado review"
+  },
+  {
+   "h": "Like for like in Mistletoe Heights",
+   "p": "Mistletoe Heights is one of the Fort Worth neighborhoods with its own historic guidelines, and roofs get clear attention in them. The existing roofline and the features that give it character are to be kept, including chimneys. Old roofing should be replaced with the same type of material. A change, such as going from tile to composition shingles, has to be reviewed by the Landmarks Commission. Attic fans and turbines belong on a side or rear slope, away from the front of the house. The guidelines also tell owners to contact the city's Historic Preservation Officer to find out if a certificate of appropriateness is needed, and a building permit will not be issued until that is settled. So make that call before you sign a contract with a start date. It is most urgent after hail, when crews are busy and a deposit may be asked for on the spot. If you have a tile roof, find out how many of the old tiles can be saved. Laying sound tiles again over new underlayment may keep the look with less new material.",
+   "src": "https://www.fortworthtexas.gov/files/assets/public/development-services/documents/all-preservation-and-design/historic/mistletoe-hieghts-guidlines.pdf",
+   "src_name": "City of Fort Worth, Mistletoe Heights Historic District guidelines"
+  }
+ ]
+}
