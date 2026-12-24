@@ -1,0 +1,33 @@
+{
+ "key": "Paradise|NV",
+ "office": "Clark County Building and Fire Prevention",
+ "src": "https://www.clarkcountynv.gov/government/departments/building___fire_prevention/plan_submittal/do-i-need-a-permit",
+ "src_name": "Clark County, Do I Need a Permit?",
+ "facts": [
+  "Paradise is unincorporated, so Clark County is the permit authority, not the City of Las Vegas.",
+  "Anyone who plans to construct, alter or repair a building must first apply to the county building department and get the required permit.",
+  "The county's list of permit exemptions is in section 22.02.190 of its Building Administrative Code.",
+  "The county's permit page does not mention roofs by name, so ask the department how it treats your job."
+ ],
+ "faq": "Clark County handles permits in Paradise and requires one to alter or repair a building unless the work is on its exemption list, so ask the county whether your roof job is exempt.",
+ "notes": [
+  {
+   "h": "Flat, gabled and half-and-half roofs from 1960",
+   "p": "The first two units of Paradise Palms were surveyed for the state's historic preservation office. The study area has 75 buildings, and 72 of them are still single-family homes. They went up in 1960 or 1961. The designs repeat a small set of roofs. Some have a low gable facing the street, and some have a low gable facing the side. Others have a large flat roof with wide overhangs. The oddest type has a low shed slope on one side and a flat roof on the other. That last one needs care where the two meet, because water from the slope runs onto the flat part. The survey also found carport roofs changed from flat to shed or gable, and flat roofs stretched to cover the gap between carport and house. Every such change leaves a seam. If your ceiling stain is near the old carport line, start the search there. Ask the roofer to price the flat and sloped parts separately, since they need different materials.",
+   "src": "https://shpo.nv.gov/uploads/documents/21428_-_Taylor,_Paradise_Palms,_Units_12_Survey_-_corrected.pdf",
+   "src_name": "Nevada State Historic Preservation Office, Paradise Palms Units 1 and 2 survey"
+  },
+  {
+   "h": "Check the overlay map before changing a roofline",
+   "p": "Paradise Palms became the first neighborhood in Clark County with a Historic Neighborhood Overlay, in 2017. It began with 216 homes. In April 2022 the county reported a unanimous vote to add 747 more, which brought the total close to 1,000 homes on more than 240 acres. That means a house left out of the first map may be inside the current one. The county describes the area as west of Eastern Avenue and south of Desert Inn Road, and calls it the county's first master planned community. Its news page does not spell out any roof rules. So ask county planning two things before you order materials. Is my address in the overlay, and does it limit changes to the roof shape, edge or color? Get the reply in writing. A plain replacement that keeps the same shape is a different question from raising a flat roof into a slope. Tell the planner which one you have in mind, and hold the deposit until you hear back.",
+   "src": "https://www.clarkcountynv.gov/news/news-detail-t28-r669",
+   "src_name": "Clark County, Paradise Palms overlay expansion news"
+  },
+  {
+   "h": "Many Paradise roofs are shared",
+   "p": "Clark County counted 89,550 housing units in Paradise in August 2026. Only 30,684 were single-family homes, or about a third. Apartments came to 33,804 and condominiums to 15,284. Another 5,432 were townhomes. For a lot of owners here, the first roof question is who is responsible for it. In a condo or townhome, look in the association's documents for the words roof, common element and exclusive use. Some associations own the whole roof. Others leave the owner to pay for the part above the unit. Report a leak to the manager in writing on the day you see it, with photos, even if you think the repair is yours. Do not send your own roofer up before you know the answer, because work on a shared roof could cause a dispute over any later leak. If the association is planning a full replacement, ask how it will be paid for and whether a special assessment is expected.",
+   "src": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:d87885dd-bf64-4667-9da4-3664a372a18e/original/as/2026_Housing-Units-by-Place.pdf",
+   "src_name": "Clark County, Housing Units by Place, August 2026"
+  }
+ ]
+}

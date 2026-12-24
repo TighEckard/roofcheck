@@ -1,0 +1,28 @@
+{
+ "key": "Roseville|CA",
+ "office": "City of Roseville Building Division",
+ "src": "https://www.roseville.ca.gov/Documents/Development%20Services/Applications%20Forms%20and%20Handouts/Building/Electronic%20Submittal%20Checklists/Residential%20Reroof.pdf",
+ "src_name": "City of Roseville, Residential Reroof submittal checklist",
+ "facts": [
+  "Reroof applications start in the city's Online Permitting Services portal, under home repair or maintenance.",
+  "The application asks for the number of squares, the existing and new roof material, and whether the job is a tear-off or an overlay.",
+  "The Residential Reroof CF1R-ALT-01-E energy form must be attached.",
+  "Structural calculations are required if the new roof is tile or steel.",
+  "If the roof framing is changed, stamped and signed plans are needed."
+ ],
+ "faq": "Roseville takes residential reroofs through its online permit portal, where you list the roof size and materials and attach an energy form.",
+ "notes": [
+  {
+   "h": "The March 2014 tornado in West Roseville",
+   "p": "West Roseville has had a tornado touch down among its houses. It struck on March 26, 2014, at around 6:15 in the evening. It hit the Market Street area, just off Pleasant Grove Boulevard, and damage was also reported on Monument Drive. The tornado was rated EF-0, the lowest step on the scale, with winds estimated at 75 to 85 mph. By the next day, more than a dozen reports of damage had come in. Even a weak tornado can lift shingle edges or shift tiles, and the harm is not always clear from the ground. If your home stood in that area at the time and still has the same roof, ask an inspector to look for old creased shingles and slipped or cracked tiles. When you buy a house there, ask the seller whether the roof was repaired in 2014 and if there is any paperwork. A patch from that year may now be older than it looks.",
+   "src": "https://www.rosevilletoday.com/news/roseville-tornado-strike-damages-homes/",
+   "src_name": "Roseville Today, Roseville tornado strike damages homes"
+  },
+  {
+   "h": "Using a radiant barrier instead of a cool roof",
+   "p": "Not every Roseville reroof has to use cool roof shingles or tiles. A city handout, revised in April 2023, explains the other route: a radiant barrier in the attic. This is a shiny foil layer that cuts the heat coming through the deck. The handout is strict on how it goes in. The foil must have an emittance of 0.05 or less, and the shiny side faces down. It has to cover the gable end walls and other upright surfaces in the attic as well. The attic needs one square foot of free vent area for every 300 square feet of floor, and at least 30 percent of the vents must be upper vents. Older houses with skipped sheathing, meaning boards with gaps between them, need extra care. The barrier may not lie straight on those boards. They must come off, or a 1x4 must go over each rafter to leave an air gap. Compare both options on paper, and check your vents before you pick one.",
+   "src": "https://www.roseville.ca.gov/Documents/Development%20Services/Applications%20Forms%20and%20Handouts/Building/Handouts/Cool%20Roof%20Requirements.pdf",
+   "src_name": "City of Roseville, Cool Roof Requirements handout"
+  }
+ ]
+}

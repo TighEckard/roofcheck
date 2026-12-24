@@ -1,0 +1,28 @@
+{
+ "key": "Salinas|CA",
+ "office": "City of Salinas Permit Center",
+ "src": "https://www.salinas.gov/files/sharedassets/city/v/1/community-development/documents/residential-re-roof-remove-and-replace-checklist.pdf",
+ "src_name": "City of Salinas, Residential Re-Roof (Remove and Replace) Checklist",
+ "facts": [
+  "Reroof permits start in the Salinas Paperless Permits portal as a SIMPLE permit, with REROOF selected.",
+  "The city asks for the existing roof material, underlayment type, new material and approximate square footage.",
+  "If sheathing is replaced, its type and thickness must be given.",
+  "A change of material calls for the specifications, the weight and a color sample.",
+  "A signed smoke and carbon monoxide alarm affidavit must be uploaded, and fees follow the city-wide fee schedule."
+ ],
+ "faq": "Salinas has a simple online reroof permit for remove-and-replace jobs, and bigger scopes may need more documents.",
+ "notes": [
+  {
+   "h": "A 60 mph morning at the airport",
+   "p": "Just after 6 a.m. on February 4, 2024, the wind at Salinas Airport reached 60 mph. That was one reading from an atmospheric river that the National Weather Service tracked from February 3 to 5. A station at Corral de Cielo Road had it worse, with 71 mph. The trouble in and around Salinas ran on for more than a day. On the evening of February 3, Highway 101 was closed by flooding near Hartnell Road. Around noon on February 4, power lines, trees and slides blocked a road near Blanco. Wind and heavy rain together are a hard test for a roof, because gusts lift the shingle edge and water is driven in under it. Look at the ridge and the edges first, as wind tends to start there. Then check the ceiling around vents and the chimney after the next long rain. A shingle that has lifted once may lie flat again but no longer be sealed. A roofer can test that by hand in a few minutes.",
+   "src": "https://weather.gov/mtr/AtmosphericRiver-February_3-5_2024",
+   "src_name": "National Weather Service Bay Area, Atmospheric River February 3-5, 2024"
+  },
+  {
+   "h": "Reading a Salinas roof by its style",
+   "p": "In 1989 the city and the county historical society looked closely at the older part of Salinas, inside the 1935 city limits. The survey sorts houses by style, and the roof is often the quickest clue. Craftsman bungalows, from about 1905 into the 1930s, have low gables and exposed rafters. Foursquares have hipped roofs with heavy eaves. Tudor houses from 1920 to 1940 are steep, with cross gables and massive chimneys. Spanish and Mediterranean homes have low roofs in red clay tile, and in Maple Park the survey notes tile roofs on entry towers. Each shape has a place to check first. On a Tudor, look at the flashing where the big chimney meets the slope, and at the valleys. On a tiled tower, ask about the felt below, which can wear out long before the tile does. On a bungalow, probe the rafter tails for soft wood. The survey is more than 35 years old, so ask the planning counter whether your address has any historic status today.",
+   "src": "https://www.salinas.gov/files/sharedassets/city/v/2/your-government/boards-commissions-amp-committees/documents/1989-hist-arch-resources-survey-preservation-plan-kent-seavey-01.pdf",
+   "src_name": "City of Salinas, 1989 Historical and Architectural Resources Survey and Preservation Plan"
+  }
+ ]
+}

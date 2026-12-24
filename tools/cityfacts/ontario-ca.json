@@ -1,0 +1,35 @@
+{
+ "key": "Ontario|CA",
+ "office": "City of Ontario Building Department",
+ "src": "https://ontarioca.gov/sites/default/files/Ontario-Files/Building/IB%20130%20%28Reroofing%20Requirements%29%20-%20eff%2011-7-2024.pdf",
+ "src_name": "City of Ontario, Information Bulletin 130, Reroofing Requirements (effective November 7, 2024)",
+ "facts": [
+  "Ontario requires a building permit for reroofing. Repairs of less than 100 square feet are the exception.",
+  "Permit applications are filed online through the city's Citizen Portal Access.",
+  "If you change the type of roofing material, the Planning Department has to approve it.",
+  "Asphalt shingles may go over one existing layer. A roof with two or more coverings, or one that is soaked or rotted, cannot be covered again.",
+  "Roofing over 6 and under 10 pounds per square foot needs a roof framing plan. Above 10 pounds, engineer or architect calculations are also needed.",
+  "New roof coverings must be at least Class C, and the inspector checks the material and nailing of any new sheathing."
+ ],
+ "faq": "Yes, Ontario requires a building permit for reroofing, except for repairs of less than 100 square feet.",
+ "notes": [
+  {
+   "h": "The bungalow is Ontario's signature old house",
+   "p": "Ask what an old Ontario house looks like and the city has a clear answer: a Craftsman bungalow. Its style sheet calls that the most common historic home type in town. The Mediterranean version comes second. The sheet dates bungalows from 1900 to 1940, with Craftsman ones leading from the early 1910s to the mid 1920s. Low-pitched roofs and large front porches are listed as common features. Both matter when you plan roof work. Water leaves a low slope slowly, so a small gap in the flashing gets more time to leak. Have the roofer measure the pitch before you choose a material, because some shingles need extra underlayment on gentle slopes. The porch deserves its own look. Check the line where its roof meets the house wall, and look at the porch ceiling for stains or peeling paint. Ask for the porch as a separate line on the quote, so you can see if it was counted. On a house this old, also ask for a price per sheet for replacing bad decking.",
+   "src": "https://content.ontarioca.gov/sites/default/files/migrated-files/Ontario-Files/Planning/Historic_Preservation/bungalow.pdf",
+   "src_name": "City of Ontario Planning, Bungalow architectural style sheet"
+  },
+  {
+   "h": "Seven historic districts and an extra review",
+   "p": "Before you sign for a new roof in an older part of Ontario, find out if the house is on the city's historic list. The city's preservation page names seven historic districts: College Park, Armsley Square, El Morado Court, Euclid Avenue, La Deney, Rosewood Court and Villa. It also links to a map, a list of landmarks and the Ontario Register of Historic Resources. Exterior changes to historic buildings go through a Certificate of Appropriateness or a waiver. City planning staff, a subcommittee and the Historic Preservation Commission handle those applications. The page does not spell out a rule for roofs, so call Planning and describe the job in plain terms: same material or new, same color or new, any change to the eaves. Get the answer in writing and give it to the roofer. The page also lists Mills Act contracts as an incentive for historic properties. If you have one, read it before you change the look of the roof.",
+   "src": "https://www.ontarioca.gov/government/community-development/planning/planning-programs/historic-preservation",
+   "src_name": "City of Ontario Planning, Historic Preservation"
+  },
+  {
+   "h": "Floods show up again and again in the record",
+   "p": "Dry months make it easy to forget how much rain Ontario can get at once. The National Weather Service history for the region lists the city several times. In January 1916 floods washed out roads, railroads and bridges, and Ontario was cut off. Homes in the city flooded in November 1952. On January 21 and 22, 1962, Ontario measured 2.93 inches of rain, and streets and neighborhoods had minor flooding. More flooding was reported here on February 19 of that same year. These are old entries, but the lesson for a roof still holds. After a long dry spell, leaves and grit sit in the valleys and gutters, and the first big storm has to push past them. Clear them in the fall. Run a hose into each downspout and see that the water comes out at the bottom. On a flat patio cover or addition, look for a ring of dirt, which marks a spot where water stands.",
+   "src": "https://www.weather.gov/media/sgx/documents/weatherhistory.pdf",
+   "src_name": "National Weather Service San Diego, weather history of Southern California"
+  }
+ ]
+}

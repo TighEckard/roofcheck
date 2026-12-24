@@ -1,0 +1,34 @@
+{
+ "key": "Long Beach|CA",
+ "office": "City of Long Beach Community Development, Building and Safety",
+ "src": "https://longbeach.gov/lbcd/building/permit-center/do-i-need-a-permit/",
+ "src_name": "City of Long Beach, Do I Need a Permit?",
+ "facts": [
+  "Most alterations, replacements and repairs to homes need a permit and inspections.",
+  "Small roofing jobs are exempt within any 12-month period, but the page gives two different limits (100 and 500 square feet), so ask the city which one applies.",
+  "Painting or coating an existing roof does not need a building permit.",
+  "A permit lasts two years, but it expires if work has not started within 180 days or stops for 180 days.",
+  "The city says to check with the Planning Bureau before starting work in a historic district."
+ ],
+ "faq": "Yes, a full roof replacement in Long Beach needs a permit, because the city only exempts small roofing jobs.",
+ "notes": [
+  {
+   "h": "Historic districts: no black shingles",
+   "p": "Own a house in one of Long Beach's historic districts? Then the roof color is not only your choice. The city's re-roofing packet says composition shingles in midnight or black are not allowed, and the shingles must be at least 30-year products. You need a Certificate of Appropriateness before work starts, and it does not replace the building permit. The packet also matches materials to house styles. Clay tile belongs on Spanish, Mission, Mediterranean and Italian homes. Slate is listed for Tudor and French Provincial. Victorian, Craftsman and Foursquare houses first had wood shingles, and composition shingles are the preferred substitute. Roll roofing is generally seen as a poor fit, except on Art Deco and Streamline Moderne buildings with parapets. If you have a flat roof with clay tile coping, that coping has to be reused, so tell the crew to set it aside with care. Gutters and drip edges should blend in with the roof or trim. Get the certificate before you order material, since a wrong color can be costly to send back.",
+   "src": "https://longbeach.gov/globalassets/lbcd/media-library/documents/formsapplications/planning---historic-preservation-forms/re-roofing-application-packet",
+   "src_name": "City of Long Beach, Re-Roofing Application Packet for historic districts"
+  },
+  {
+   "h": "What the city bulletin says about going over old shingles",
+   "p": "Can a new layer go on top of the old one? A Long Beach building bulletin, revised in April 2017, sets out when it cannot. The old covering must come off if it is soaked or worn out, if it is slate, clay, cement or asbestos-cement tile, or if the roof already has two or more layers of any kind. Slope matters too. Asphalt shingles are allowed only at 2:12 or steeper. Between 2:12 and 4:12, the bulletin calls for two layers of underlayment. From 4:12 up, one layer will do. Shingles have to be nailed to a solid deck, with at least four fasteners in each strip shingle. This is useful on a low-slope addition or porch, where shingles are easy to put on and hard to keep dry. Ask your roofer to measure the slope of each section and write it on the quote. The bulletin is some years old, so have the building counter confirm that the details still match the current code.",
+   "src": "https://longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/inspections/information-bulletins/ib-bu-014-asphalt-shingles-roof-coverings-and-reroofing--rev-04-04-17-",
+   "src_name": "City of Long Beach, Information Bulletin BU-014, Asphalt Shingles Roof Coverings and Reroofing"
+  },
+  {
+   "h": "The roof grant is closed for now",
+   "p": "Long Beach has a Home Improvement Roof Grant Program for very low-income homeowners, with a focus on people on fixed incomes such as older adults. It pays to repair or replace worn roofs so that they meet code. When we checked in December 2026, the city page said the program was closed to new applications. The money was committed to current applicants and the waitlist. Staff were looking for more funding and hoped to reopen in 2027. To qualify, you must own and live in a single-family home, meet the income rules, and be inside a federally designated Community Development Block Grant area. The page links to a map where you can look up your address. One rule catches people out: the grant does not pay back work that is already done, and you may not start until the city sends a Notice to Proceed. If your roof can wait, join the city's interest list so you hear about a reopening. If it is leaking now, get a small repair priced first.",
+   "src": "https://longbeach.gov/lbcd/hn/hirgp/",
+   "src_name": "City of Long Beach, Home Improvement Roof Grant Program"
+  }
+ ]
+}
