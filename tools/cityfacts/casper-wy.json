@@ -1,0 +1,27 @@
+{
+ "key": "Casper|WY",
+ "office": "City of Casper Building and Inspection",
+ "src": "https://casperwy.gov/residents/property_and_housing/building_and_inspections/permit_submittal_requirements",
+ "src_name": "City of Casper, Permit Submittal Requirements",
+ "facts": [
+  "Casper requires building permits for most projects, with a short list of exceptions.",
+  "Permits can be issued to a licensed contractor, a homeowner or a commercial lessee.",
+  "Building permit fees are generally based on the value of the work.",
+  "Inspections can be requested by phone or through the city's CSS Portal."
+ ],
+ "faq": "Casper says building permits are required for most projects, with a few exceptions, so confirm your roof job with the Building and Inspection office before work starts.",
+ "notes": [
+  {
+   "h": "Casper's wind and snow numbers",
+   "p": "Casper publishes the weather figures that builders must plan for. For one and two family homes, the city lists a design wind speed of 115 mph, measured as a three-second gust. The snow load for ground and roof is 30 pounds per square foot for all structures. The page rates weathering as severe and gives a winter design temperature of 10 degrees below zero. It also says no to an ice shield, the sticky membrane that is laid along the eaves in many cold places. These figures give you something solid to hold a quote against. Ask which wind rating the shingles carry and how many nails per shingle that rating depends on. You can still choose to pay for ice membrane at the eaves, for example if you have had icicles and stained ceilings by the outside walls, but treat it as an extra and get its price on a separate line. If you want to move from shingles to a heavier product, have someone check that the rafters can hold the added weight along with the snow.",
+   "src": "https://www.casperwy.gov/residents/property_and_housing/building_and_inspections/engineering_and_climatic_criteria",
+   "src_name": "City of Casper, Climatic and Geographic Design Criteria"
+  },
+  {
+   "h": "The November 2026 windstorm",
+   "p": "Strong wind hit Casper overnight into Wednesday, November 18, 2026. Cowboy State Daily reported that the National Weather Service in Riverton put gusts in the Casper area at 70 to 90 mph. Measured readings nearby included 76 mph south of Glenrock at 2:14 AM and 77 mph south of Deer Creek at 3:40 AM. The top gust inside the city had not been confirmed when the story ran. Around 8,300 power customers in the area were out at the peak. Trees came down, fences lost panels, and a broken utility pole was left hanging over a garage in Mills. The report did not list roof damage, but that is easy to miss after a night storm. Walk around the house in daylight and look for shingle pieces in the yard, bent metal at the roof edge, and vents that lean. Use binoculars instead of a ladder if it is icy. If a branch or a trampoline struck the house, look at that spot from inside the attic too. Take dated photos now, while the cause is still clear.",
+   "src": "https://cowboystatedaily.com/2026/11/18/90-mph-winds-in-casper-snap-trees-send-trampolines-flying-knock-out-power/",
+   "src_name": "Cowboy State Daily, 90 MPH Winds in Casper, November 18, 2026"
+  }
+ ]
+}

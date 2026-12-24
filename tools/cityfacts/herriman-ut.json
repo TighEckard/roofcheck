@@ -1,0 +1,34 @@
+{
+ "key": "Herriman|UT",
+ "office": "Herriman City Building Department",
+ "src": "https://www.herriman.gov/reroofs",
+ "src_name": "Herriman City, Reroofs",
+ "facts": [
+  "No permit is needed if you are only adding a layer of shingles, and a maximum of two layers is allowed.",
+  "Removing shingles down to the wood sheathing, or repairing or remodeling the roof, requires a building permit and inspections.",
+  "The page lists permit fees of $119.18, invoiced after the application is received (read December 2026).",
+  "Reroofs typically need two inspections: a mid-roof visit once the shingles are off and the ice and water shield is in place, with the contractor on site, and a final.",
+  "If solar panels will come off and go back exactly as they were, say so in the application. Changing or adding panels needs a separate solar permit."
+ ],
+ "faq": "Yes, if the old shingles come off down to the wood; Herriman does not require a permit only to add a layer of shingles, with two layers the maximum.",
+ "notes": [
+  {
+   "h": "Homes lost in the 2012 Rose Crest Fire",
+   "p": "Wildfire has reached houses in Herriman. The Rose Crest Fire began at about 3:30 p.m. on Friday, June 29, 2012. By the next morning the Deseret News reported that it had grown to about 670 acres and was 15 percent contained. Three homes were destroyed and three more were damaged. Around 950 homes were in the area told to evacuate. The story does not say how each house caught fire, so it cannot tell us what role the roofs played. Still, a roof is a wide surface where burning bits can land, and dry leaves in a valley or gutter give them fuel. If your home backs onto open hillside, clear the roof and gutters before the hot months start. Look for gaps under tile ends and at the eaves where debris or birds' nests collect. When you replace the roof, ask for a complete Class A fire rated system and get the rating in writing. Ask about vents with fine metal mesh as well, since hot embers can enter an attic through a plain opening.",
+   "src": "https://www.deseret.com/2012/6/30/20421962/six-homes-destroyed-or-damaged-by-rose-crest-fire",
+   "src_name": "Deseret News, Six homes destroyed or damaged by Rose Crest Fire"
+  },
+  {
+   "h": "The state wildfire fee that began in 2026",
+   "p": "A state law, House Bill 48, took effect on January 1, 2026 and sets up a fee for homes in areas of high wildfire risk. Herriman's page on the program says some city addresses are likely to be affected, but does not say which. The state sets the amount, Salt Lake County collects it, and the city has no say in the price. An early phase covers 2026 and 2027. From 2028, a higher risk could mean a higher fee. Owners may ask for a lot assessment, and the page says that opting out means being treated as the highest risk. Insurance rules in the law use the same risk map. The page does not mention roofs, only building features that help a home resist embers. Even so, keep good records if you reroof. Save the invoice, the product name and the fire rating, plus photos of finished vents and eaves, so you have them ready if an assessor or insurer asks. Check the state risk map for your address before you choose materials.",
+   "src": "https://www.herriman.gov/utah-wui-program",
+   "src_name": "Herriman City, State of Utah Wildland-Urban Interface Program"
+  },
+  {
+   "h": "Which codes a Herriman roof is held to",
+   "p": "Herriman's code page lists the 2021 International Residential Code for homes, while the building code it lists for other projects is the 2024 edition. That gap matters when you read a bid, since a roofer who quotes a 2024 rule for a house may be using the wrong book. For wind, snow and earthquake loads, the city sends people to the ASCE Hazard Tool, which gives values for a location. The page also has a table of local climate figures, posted as a picture. This is most useful when the weight on your roof is going to change. Going from shingles to concrete tile, adding solar, or building a covered patio all put new demands on the frame. For work like that, look up your own address in the tool, then ask the designer to show the snow and wind numbers used on the drawings. A plain swap of one shingle for another is simpler, but the bid should still name the code year. Page details were read in December 2026, so check for updates.",
+   "src": "https://www.herriman.gov/building-codes-design-criteria?",
+   "src_name": "Herriman City, Building Codes and Design Criteria"
+  }
+ ]
+}
