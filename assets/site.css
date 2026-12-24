@@ -36,7 +36,7 @@ h2{font-size:28px}@media(min-width:800px){h2{font-size:34px}}
 @media(min-width:560px){.card{padding:30px}}
 .card h2{font-size:22px;margin:0 0 4px}.card .lead{margin:0 0 6px;color:var(--mut);font-size:15px}
 .qform label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px;color:#2a3442}.opt{font-weight:400;color:#5f6a7a}
-.qform input[type=text],.qform input:not([type]),.qform input[type=tel]{width:100%;padding:13px 14px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+.qform input[type=text],.qform input:not([type]),.qform input[type=tel],.qform input[type=email]{width:100%;padding:13px 14px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
 .qform input:focus{outline:0;border-color:var(--navy2);box-shadow:0 0 0 3px rgba(28,58,102,.15)}
 .row{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}
 .need{border:0;padding:0;margin:14px 0 0}.need legend{font-weight:600;font-size:14px;margin-bottom:8px;color:#2a3442}
@@ -105,12 +105,12 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0}th,td{tex
 .trust{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;list-style:none;margin:10px 0 0;padding:0;font-size:13px;color:var(--mut)}.trust li:before{content:"\2713  ";color:#2e8b57;font-weight:700}
 .inform{margin-top:36px;margin-bottom:12px}.inform .card{box-shadow:0 4px 18px rgba(12,28,51,.10)}
 .mbar{display:none}
-@media (max-width:760px){.mbar{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:40;background:#e8a33d;color:#0c1c33;text-align:center;font-weight:800;padding:14px;border-radius:10px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .2s}.mbar.off{transform:translateY(140%)}body{padding-bottom:70px}.tnote{bottom:74px}}
+@media (max-width:760px){.mbar{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:40;background:#e8a33d;color:#0c1c33;text-align:center;font-weight:800;padding:14px;border-radius:10px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .2s}.mbar.off{transform:translateY(140%)}body{padding-bottom:70px}}
 #quote{scroll-margin-top:84px}
-@media (max-width:760px){.tnote{font-size:12.5px;padding:9px 11px}}
 
 .tnote{max-width:520px;padding:8px 12px;font-size:13px;line-height:1.4}
-@media (max-width:760px){.tnote{left:8px;right:8px;bottom:8px;padding:6px 10px;font-size:12px;white-space:nowrap}.tnote button{padding:3px 10px;margin:0 0 0 6px}}
+/* phones: a slim strip above the header that scrolls away with the page, so it never covers a form button or the quote bar */
+@media (max-width:760px){.tnote{position:static;max-width:none;border-radius:0;box-shadow:none;text-align:center;padding:5px 8px;font-size:12px;white-space:nowrap}.tnote button{padding:3px 10px;margin:0 0 0 6px}}
 .qcheck{border:2px dashed #e8a33d;margin-top:20px}.qcheck h2{font-size:22px}
 @media(min-width:960px){.city .hgrid{align-items:start}.city .hcopy{padding-top:24px}}
 .calc{margin:28px 0;border:2px solid var(--amber)}.calc select{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;font:inherit;background:#fff;margin-bottom:12px}
@@ -161,11 +161,11 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0}th,td{tex
 @media (max-width:420px){.zipgo .zrow{flex-direction:column}.zipgo .btn{width:100%}}
 .nextsteps{margin:14px 0 0;padding-left:20px;font-size:13.5px;color:var(--mut);line-height:1.5}
 .nextsteps li{margin:2px 0}
-/* keep the analytics notice above the sticky quote bar on phones */
-@media (max-width:760px){.mbon .tnote{bottom:76px}}
 @media (max-width:760px){.phero:not(.city):not(.short){padding:24px 0 24px}.phero:not(.city) h1{font-size:28px;line-height:1.15}.phero:not(.city) .sub{font-size:16px;line-height:1.45;margin-bottom:12px}.phero:not(.city) .kick{margin-bottom:6px}}
 
 /* AI-answer visitor nudge (assets/site.js) */
 .aip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 14px;padding:10px 12px;background:#fff7e8;border:1px solid #f0c77a;border-radius:10px;font-size:15px;line-height:1.4;color:#0c1c33}.aip span{flex:1 1 220px}.aip a{background:#e8a33d;color:#0c1c33;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:8px;white-space:nowrap}.aip button{background:none;border:0;font-size:22px;line-height:1;color:#5b6676;cursor:pointer;padding:0 4px}
 .need label.sol{grid-column:1/-1}
 .solchk,.qform .solchk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:9px;font-weight:600;font-size:14px;cursor:pointer;line-height:1.35}.solchk input{width:20px;height:20px;margin:0;padding:0;background:none;box-shadow:none;flex:none;accent-color:var(--navy2)}.solchk .opt{display:block;font-weight:400}
+/* 360px Android phones: the header button used to stick out 10px and let the page slide sideways */
+@media (max-width:380px){.top .bar{gap:8px;padding-left:14px;padding-right:14px}.top .btn.sm{padding-left:9px;padding-right:9px;font-size:12px}}
