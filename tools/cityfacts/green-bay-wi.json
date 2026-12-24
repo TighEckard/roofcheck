@@ -1,0 +1,27 @@
+{
+ "key": "Green Bay|WI",
+ "office": "City of Green Bay Inspections",
+ "src": "https://www.greenbaywi.gov/977/Do-I-Need-a-Permit",
+ "src_name": "City of Green Bay, Do I Need a Permit?",
+ "facts": [
+  "The city's permit table says no permit is needed for residential roofing with no structural changes.",
+  "Residential roofing with structural changes does need a permit. The table mentions replacing plywood sheathing, so ask Inspections before a job that may include new decking.",
+  "Commercial roofing needs a permit. That includes apartment buildings with three or more units.",
+  "The city's Inspections staff handle roofing permit questions."
+ ],
+ "faq": "Usually not: Green Bay requires no permit for residential roofing without structural changes, but it does require one when the structure changes and for commercial roofs.",
+ "notes": [
+  {
+   "h": "Two feet of snow in March 2026",
+   "p": "Green Bay's second-largest snowstorm on record came late in the season. The National Weather Service office here measured 26.6 inches from the storm of March 14 to 16, 2026. Totals changed a lot over short distances. One spot southeast of the city had 24.0 inches, while another a few miles to the south-southwest had 17.3. The airport also recorded a 59 mph gust on March 15. Wind like that can leave one side of a roof nearly bare and pile the rest into a valley or against a dormer. The weather service page tells of building collapses in Sturgeon Bay and Kewaunee County, but it lists no roof damage in Green Bay itself. Our advice is to look at the drifts and not only at the depth in the yard. Clear what you can with a roof rake while standing on the ground. Go inside and check for new ceiling cracks or doors that start to stick. If you see either, leave the room below and call for help. Once the snow melts, look in the attic for damp wood near the eaves.",
+   "src": "https://www.weather.gov/grb/HistoricMarch14-16WinterStorm",
+   "src_name": "National Weather Service Green Bay, Historic March 14-16, 2026 Winter Storm"
+  },
+  {
+   "h": "What the county hail and wind record shows",
+   "p": "Hail has hit this area hard, though not often. A National Weather Service fact sheet covers all of Brown County, not just the city, from 1950 through 2024. It counts 327 reports of large hail, damaging wind and tornadoes. Wind made up 62.4% of them and hail the other 37.6%. Only seven hail reports reached 2 inches or more. The biggest stone, 3.00 inches, fell about five miles east of Green Bay on July 1, 1956. In Green Bay itself, hail of 2.38 inches was reported on May 28, 1991. Smaller hail, from 0.75 to 1 inch, was far more common. On July 19, 2019, the county had winds of 50 to 60 mph in the evening, and stronger wind followed the next morning. For a homeowner, wind is the more regular thing to check for. After a windy night, walk around the house and look for lifted tabs, bare spots and shingle pieces in the yard. Take dated photos of each side of the roof now, so you have something to compare with later.",
+   "src": "https://www.weather.gov/media/grb/climate/severewx/1Brown%20County%20Severe%20Weather%20Facts.pdf",
+   "src_name": "National Weather Service Green Bay, Brown County Severe Weather Facts"
+  }
+ ]
+}

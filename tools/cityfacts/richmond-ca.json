@@ -1,0 +1,28 @@
+{
+ "key": "Richmond|CA",
+ "office": "City of Richmond Permit Service Center",
+ "src": "https://richmondca.gov/135/Obtaining-Permits",
+ "src_name": "City of Richmond, California, Obtaining Permits",
+ "facts": [
+  "For re-roofing, the city asks for a photo of the existing roof so the Planning Department can approve the job.",
+  "Re-roofing is on the list of permits issued once the application documents are received and verified.",
+  "Permits go only to property owners, their authorized agents and licensed contractors.",
+  "Contractors must show a state license card, a workers' compensation certificate and a current City of Richmond business license when they register.",
+  "Applications are filed online through the city's iMS portal, and you have to register first."
+ ],
+ "faq": "Yes, the City of Richmond, California issues re-roofing permits, and it asks for a photo of the existing roof for Planning Department approval.",
+ "notes": [
+  {
+   "h": "New wildfire maps since June 2025",
+   "p": "Wildfire maps for Richmond changed not long ago. The City Council adopted new fire hazard severity maps on June 3, 2025. The older maps for city-protected land showed only the very high zone. The new ones also show moderate and high zones, so a home that was never on a map may be on one now. State law does not let the city remove an area or lower its rating, although it can add land with good evidence. The city says the maps rate physical hazard, such as plants, slope and past fire weather. They do not set insurance rates, but insurers may use wildfire data in their own models. The page does not list roof rules for each zone. Look up your address, then ask the building counter what your zone means for a new roof. Whatever the answer, some habits make sense on any hillside street. Keep leaves out of the gutters and valleys, and ask your roofer about vents that help block embers. Save the paperwork that shows the fire rating of the new roof, since your insurer may ask for it.",
+   "src": "https://richmondca.gov/4780/Fire-Hazard-Severity-Zones-in-Local-Resp",
+   "src_name": "City of Richmond, California, Fire Hazard Severity Zones in Local Responsibility Areas"
+  },
+  {
+   "h": "Atchison Village and shared ownership",
+   "p": "Some of Richmond's best known homes were put up in a hurry. Atchison Village, off Macdonald Avenue, was built in 1941 as part of the national defense housing program. The National Park Service shows two-story buildings there and says people still live in them. The homes are privately owned, and the owners manage the village together as a cooperative. The page does not describe the roofs or say who pays to replace them. That is the first thing to find out if you live there or plan to buy. Read the cooperative's papers and ask the board in writing if the roof is your job or a shared one. Ask too if you need approval for the material or color. The same questions apply to any Richmond home with a shared wall or an owners' association. When one roof covers more than one household, a repair on one side can leave a weak seam on the other. A single job for the whole building is often cleaner. Get the owners to agree on scope and cost before anyone signs.",
+   "src": "https://home.nps.gov/rori/learn/historyculture/atchison-village.htm",
+   "src_name": "National Park Service, Rosie the Riveter WWII Home Front, Atchison Village"
+  }
+ ]
+}

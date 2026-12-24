@@ -1,0 +1,34 @@
+{
+ "key": "Lee's Summit|MO",
+ "office": "City of Lee's Summit Development Services",
+ "src": "https://cityofls.net/development-services/construction/permits/building-permits-miscellaneous",
+ "src_name": "City of Lee's Summit, Miscellaneous Permits",
+ "facts": [
+  "The city requires a permit for reroofing.",
+  "You apply with the Re-Roof Permit Application in the CityView online portal.",
+  "The permit fee is listed as $50.",
+  "A wood shake roof needs proof that it is at least Class C fire retardant.",
+  "A final inspection checks the finished roof against the building code."
+ ],
+ "faq": "Yes, Lee's Summit requires a permit for reroofing, with a listed fee of $50 and a final inspection.",
+ "notes": [
+  {
+   "h": "Low ranch roofs east of downtown",
+   "p": "East of the old downtown, around SE Third Street and SE Corder Avenue, sits a historic district made up of ranch houses. Its homes were built from 1954 to 1960, and nearly all have one story. The state's file on the district describes shallow gable or hip roofs, covered in asphalt shingles, with fairly wide eaves that are often boxed in. Each house was built with its garage under the same roof. If you own a ranch like these, here or elsewhere in town, the shape brings its own weak spots. Water runs off a low slope slowly, so ask the roofer to measure the pitch and name the underlayment that suits it. Boxed eaves can hide rot, so press on the soffit boards and look for peeling paint. Ask if air can still get from the eaves into the attic. The file is a history record, not a list of repair rules. If your home is in a historic district, ask the city whether a new roof needs any extra review.",
+   "src": "https://mostateparks.com/sites/mostateparks/files/SE%203rd%20St%20and%20SE%20Corder%20Ave%20Ranch%20House%20HD.pdf",
+   "src_name": "Missouri State Parks, SE Third Street and SE Corder Avenue Ranch House Historic District"
+  },
+  {
+   "h": "The short tornado of July 1, 2015",
+   "p": "A tornado touched down inside Lee's Summit on July 1, 2015, and was gone in about four minutes. The National Weather Service rated it EF-1, with top winds estimated at 100 mph. It formed near St. Luke's East Hospital at 6:51 in the evening and moved southeast toward Lee's Summit North High School. The path was 0.9 mile long and no more than 100 yards wide. A shopping center at Sycamore and Douglas had light damage, a fireworks tent was destroyed, and nobody was hurt. The report does not describe damage to house roofs. It does show how narrow these storms can be, with one block hit and the next one untouched. So judge your own roof, not the news. After a storm, walk around the house and look for lifted shingles, bent edge metal and branches on the roof. Stay off the roof itself. Take dated photos from the ground, and check the attic for wet spots after the next rain.",
+   "src": "https://weather.gov/eax/July12015LeesSummitTornado",
+   "src_name": "National Weather Service Kansas City/Pleasant Hill, July 1, 2015 Lee's Summit Tornado"
+  },
+  {
+   "h": "Repair money goes through nonprofits",
+   "p": "Lee's Summit gets a yearly federal block grant, but the city does not hand that money to individual homeowners. Its page says the funds go to nonprofits, public agencies and community development groups instead. Fixing up homes is one of the uses allowed. Truman Heritage Habitat for Humanity is among the groups the city lists as grant recipients, so it is a sensible first call if you cannot afford a roof repair. The city page does not promise roof work or give a dollar limit per house. For 2026, it lists the low-income line for the area at $90,700 for a family of four, but it does not say which income level a repair program would use. The page also shows an application window from January 7 to February 6, 2027. That window is for groups seeking grants, not for homeowners. When you call, ask if roofs are covered, how long the wait is and what papers you need. Have photos of the leak and proof of ownership ready.",
+   "src": "https://cityofls.net/development-services/community-development-block-grant",
+   "src_name": "City of Lee's Summit, Community Development Block Grant Program"
+  }
+ ]
+}

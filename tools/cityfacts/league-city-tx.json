@@ -1,0 +1,28 @@
+{
+ "key": "League City|TX",
+ "office": "City of League City Building Department",
+ "src": "https://www.leaguecitytx.gov/790/Permits",
+ "src_name": "City of League City, Permits Issued by the Building Department",
+ "facts": [
+  "A permit is needed for re-roofing if more than 100 square feet (one roofing square) of shingles or roofing will be replaced.",
+  "Permit applications go through the city's Online Permit Portal.",
+  "Solar panels are on the city's permit list too.",
+  "Deed restrictions are enforced by homeowners associations, not by the city, so check with yours separately.",
+  "The Building Department's phone number is 281-554-1429."
+ ],
+ "faq": "Yes, League City requires a permit for re-roofing if more than 100 square feet of roofing is to be replaced.",
+ "notes": [
+  {
+   "h": "The city wants a windstorm report",
+   "p": "League City's building rules ask for more than a permit when you replace a roof. Chapter 22 of the city code says the permit holder must also give the city a Texas Department of Insurance report. That report certifies that the roof meets the plan used by the Texas Windstorm Insurance Association, known as TWIA. Wood is limited as well. New homes may not have wood shingle or shake roofs. An existing wood roof can be patched with wood shingles only if the repair covers less than 25% of the whole roof. The copy we read is marked Ordinance 2022-06, so ask the Building Department if anything has changed. Before you sign, ask the roofer who will arrange the windstorm inspection, when it will happen and who pays for it. Some checks may need to be done while the work is still open to view. Hold the last payment until you have the report, and keep a copy with your insurance papers.",
+   "src": "https://leaguecitytx.gov/DocumentCenter/View/19653/Chapter-22-Buildings-and-Building-Regulations-PDF",
+   "src_name": "City of League City, Chapter 22, Buildings and Building Regulations (Ordinance 2022-06)"
+  },
+  {
+   "h": "Beryl passed through in July 2024",
+   "p": "Hurricane Beryl made landfall on the Texas coast early on July 8, 2024. The National Weather Service storm summary has no reading for League City itself, so nearby stations have to do. Clear Lake Park recorded a gust of 65 knots, which is about 75 mph. Scholes Field in Galveston had 62 knots, or about 71 mph. The highest gust in the report was 97 mph, in Brazoria County. The report warns that its stations probably missed the strongest winds. If your roof went through Beryl and nobody has looked at it since, have it checked now. Shingles can lose their seal in strong wind and then lie flat again, so the roof looks fine from the driveway. A roofer can test this by lifting the edges gently by hand. Should you find damage, call your insurer before any repair and ask what the deadline is. Claims for an older storm may already be too late, but the call costs nothing.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Hurricane Beryl post-storm report"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "key": "Vista|CA",
+ "office": "City of Vista Building Division",
+ "src": "https://vista.gov/home/showpublisheddocument/9758/637641835808430000",
+ "src_name": "City of Vista, Re-Roofing Requirements (August 2021)",
+ "facts": [
+  "The city's reroofing sheet dates from August 2021, so confirm the current rules before work starts.",
+  "Laying a new roof over an old one needs a pre-inspection first, to see if the old roof can take it.",
+  "On a full reroof, everything comes off down to the deck, rotted wood is replaced, and an inspection happens before the deck is covered.",
+  "Roofs need at least a Class C fire rating. High fire zones need Class A.",
+  "Tile over 6 pounds per square foot that replaces a lighter roof needs calculations from a licensed engineer or architect.",
+  "The owner or contractor must have a safe ladder tied off to the roof for each roofing inspection."
+ ],
+ "faq": "Vista's reroofing sheet requires city inspections but does not spell out the permit step, so confirm the permit with the Building Division before work starts.",
+ "notes": [
+  {
+   "h": "One in three homes is from the 1980s",
+   "p": "Vista grew fast in the 1980s, and its roofs reflect that. The city's housing plan, using census surveys from 2014 to 2018, says 33% of homes were built from 1980 to 1989. About 76% were built before 1990. Detached houses made up about half of all homes in 2018, and the city also has 20 mobile home parks. City code staff list roofs and exteriors among the common violations they see, along with wiring, plumbing and windows. Even so, they estimate that only about 1% of occupied homes are substandard. So age is a reason to check, not proof that something is wrong. For a house from that decade, find out if the roof has been replaced and whether the old one was left underneath. If you own a mobile home, tell bidders at the start, because the roof frame and the permit office may differ from those for a regular house. In a townhome, read the association rules to learn who pays for the roof.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/vista-6th-adopted-071222.pdf",
+   "src_name": "City of Vista, 2021-2029 Housing Element (California HCD copy)"
+  },
+  {
+   "h": "The wildfire map changed, so look again",
+   "p": "If you last checked your fire zone years ago, the answer may be out of date. Vista says Cal Fire has published its first major update to the hazard maps since 2007. Areas are now rated Moderate, High or Very High. Public comments on the map closed on June 1, 2025. The city said it would bring the maps into its local fire rules and apply updated standards for buildings and for the cleared space around them. Its page does not give a date for that step or mention roofs. It also warns that the maps do not rate single properties. Call the fire department or building staff to learn how your street is treated today. Have that answer in hand before you order materials. If your lot backs onto a brushy slope, look closely at the edges of the roof, the vents and any spot where leaves pile up. Ask the roofer to price better vents and edge metal as separate items, so you can see what each one costs.",
+   "src": "https://www.vista.gov/city-services/fire-department/fire-hazard-severity-zone-map",
+   "src_name": "City of Vista Fire Department, Fire Hazard Severity Zone Map"
+  }
+ ]
+}
