@@ -1,0 +1,27 @@
+{
+ "key": "West Melbourne|FL",
+ "office": "City of West Melbourne Building Department",
+ "src": "https://westmelbourne.org/388/Building-Department-Forms",
+ "src_name": "City of West Melbourne, Permit Applications and Requirements",
+ "facts": [
+  "West Melbourne requires a permit when more than 10 percent of a roof is replaced.",
+  "A re-roof application needs the roof permit form, a recorded Notice of Commencement, and the roof nail and product approval affidavits.",
+  "Re-roof applications go through the city's online portal and are no longer accepted by email.",
+  "No shingles may be installed before a dry-in inspection."
+ ],
+ "faq": "Yes, West Melbourne requires a permit if you replace more than 10 percent of the roof.",
+ "notes": [
+  {
+   "h": "Do not let shingles go on before the dry-in inspection",
+   "p": "West Melbourne is strict about one step in a re-roof. The city wants to see the roof at the dry-in stage, before any shingles cover it. Its permit page says dry-in inspections started again on February 1, 2024. Since February 20, 2024, a job that did not have a dry-in inspection scheduled and passed needs a letter from an engineer. That is an extra cost and delay that a homeowner can avoid with one question: who is booking the dry-in, and for what day? Put the answer in the contract. Try not to make the last payment until you have seen the inspection result, which the city posts on its online permit portal. Houses with solar panels need more planning. If panels have to come off for the new roof, the city asks for a separate solar or basic building permit, the installer's digital plans, and an engineered letter for final approval. Call the solar installer before you pick a roofing date, so the roof is not finished weeks before anyone can put the panels back.",
+   "src": "https://westmelbourne.org/388/Building-Department-Forms",
+   "src_name": "City of West Melbourne, Permit Applications and Requirements"
+  },
+  {
+   "h": "Tropical Storm Fay: 27.65 inches of rain just next door",
+   "p": "Wind gets most of the attention in Brevard County, but Tropical Storm Fay in August 2008 was mainly a rain storm. The National Weather Service in Melbourne looked back at it ten years later. Its report lists 27.65 inches of rain in north Melbourne, and it describes round after round of heavy rain and serious flash flooding across much of the county. It gives no separate total for West Melbourne, so take the Melbourne number as a nearby reading and not a local one. Fay affected the area from August 18 to 23. The storm also produced three tornadoes in east central Florida on August 19, including an EF-1 at Barefoot Bay that damaged 50 mobile homes and destroyed 9 of them. Days of rain test a roof in a different way than a few hours of wind. Water finds worn pipe boots, open flashing and low spots that hold puddles. Before each summer, clear the valleys and gutters and have someone check the seals around vents. After a long wet spell, look in the attic with a flashlight.",
+   "src": "https://www.weather.gov/media/mlb/surveys/TSFay_10Anniversary.pdf",
+   "src_name": "National Weather Service Melbourne, Tropical Storm Fay 10-year anniversary"
+  }
+ ]
+}
