@@ -325,11 +325,20 @@ G6B = [
 <tr><td>Steep-slope roofs (2:12 or more), climate zones 2 and 4&ndash;16</td><td>Aged SR &ge; 0.25 and TE &ge; 0.80, or SRI &ge; 23</td></tr>
 <tr><td>Reroofs and alterations</td><td>Apply when more than 50% of the roof or 2,000 sq ft (whichever is smaller) is replaced, recovered or recoated</td></tr>
 </tbody></table>
-<p>{src(CEC)} Low-slope alterations in California can use a lower reflectance if added insulation meets the code's U-factor table instead. Outside California, the International Energy Conservation Code (IECC) and ASHRAE 90.1, adopted state by state, include roof reflectance and emittance options for low-slope roofs in the hottest climate zones, and some cities add their own cool-roof ordinances. Requirements depend on the edition your jurisdiction adopted, so ask your roofer or the local building department which applies.</p>
+<p>{src(CEC)} Low-slope alterations in California can use a lower reflectance if added insulation meets the code's U-factor table instead. </p>
+<h3>Florida, New York City and Philadelphia</h3>
+<p>Cool-roof rules aren't only a western issue. Values below are for low-slope roofs.</p>
+<table><thead><tr><th>Place</th><th>Reflectance</th><th>Emittance</th><th>Or SRI of</th></tr></thead><tbody>
+<tr><td>Florida, over cooled space</td><td>0.55 aged</td><td>0.75</td><td>64</td></tr>
+<tr><td>Florida climate zone 1A (includes Miami-Dade)</td><td>0.63 aged</td><td>0.75</td><td>75</td></tr>
+<tr><td>New York City</td><td>0.70 initial</td><td>0.75</td><td>82</td></tr>
+<tr><td>Philadelphia, over conditioned space</td><td>0.62 aged</td><td>0.75</td><td>75</td></tr>
+</tbody></table>
+<p>{src("<a href='https://coolroofs.org/resources/codes-programs-standards-2' rel='nofollow noopener'>CRRC codes and programs list</a>")} Notice that New York City uses the <b>initial</b> number and the others use the <b>three-year aged</b> number, so one product can pass in one city and need a second look in another. Philadelphia's 2026 code changes swap references to the discontinued ENERGY STAR label for CRRC ratings, so check any older spec that says "ENERGY STAR roof." {src("<a href='https://www.phila.gov/media/20260528125425/2021-Local-Changes-5.2026.pdf' rel='nofollow noopener'>Philadelphia code changes, May 2026</a>")} Each code has exceptions, and some rules are written for new buildings and additions. Ask the building department whether your reroof is covered.</p>
+<p>Elsewhere, the 2024 International Energy Conservation Code sets cool-roof rules for low-slope roofs in climate zones 0 to 3, roughly the southern part of the country. Whether they apply depends on the edition your state adopted.</p>
 <h2>Savings depend on climate</h2>
 <p>The Department of Energy notes that cool roofs achieve the greatest cooling savings in hot climates but can increase energy costs in colder climates, because the roof absorbs less winter sun. {src(DOE)} In practice:</p>
 <ul><li><b>Hot and sunny (Sun Belt, Southwest, Gulf Coast):</b> a white or reflective roof usually makes clear sense for air-conditioned buildings.</li><li><b>Mixed climates:</b> savings are real but smaller. Insulation level often matters more.</li><li><b>Cold climates and snow country:</b> heating penalty can offset cooling savings, and snow cover reduces both. Insulation and air sealing are the bigger wins.</li><li><b>Building type:</b> single-story buildings with large roofs and big cooling loads (retail, warehouses with conditioning) gain most. Unconditioned buildings gain comfort, not energy savings.</li></ul>
-<p>For a building-specific estimate, ask your energy consultant or roofer to model it, or use a calculator such as the Department of Energy and national lab tools. Utility rebates may be available in some areas. {src(DOE)}</p>
 <h2>Ways to get a cool roof</h2>
 <table><thead><tr><th>Option</th><th>Notes</th></tr></thead><tbody>
 <tr><td>White TPO or PVC membrane</td><td>Most common on new low-slope roofs; see <a href="/commercial-single-ply-roof-cost/">single-ply costs</a></td></tr>
@@ -338,16 +347,39 @@ G6B = [
 <tr><td>Spray foam with white topcoat</td><td>Adds insulation too; see <a href="/commercial-spray-foam-roof/">spray foam roofing</a></td></tr>
 <tr><td>Cool-color painted metal</td><td>Light colors or special pigments raise reflectance</td></tr>
 </tbody></table>
+<h2 id="solar">A cool roof under solar panels</h2>
+<p>A white roof helps the panels as well as the building. It keeps the air and the panels cooler, and it bounces light onto the back of two-sided (bifacial) panels. A review of 70 case studies, summarized by the Cool Roof Rating Council, put numbers on it:</p>
+<table><thead><tr><th>Roof reflectance goes from</th><th>Standard panels</th><th>Bifacial panels</th></tr></thead><tbody>
+<tr><td>Each step of 0.10</td><td>about 0.7% more energy a year</td><td>about 4.5% more</td></tr>
+<tr><td>0.15 (dark) to 0.60 (white, weathered)</td><td>about 3% more</td><td>about 20% more</td></tr>
+<tr><td>0.15 (dark) to 0.80 (white, new)</td><td>about 5% more</td><td>about 29% more</td></tr>
+</tbody></table>
+<p>{src("<a href='https://coolroofs.org/documents/Cool_Roofs_and_Rooftop_PV_AUG_2025.pdf' rel='nofollow noopener'>CRRC, Cool Roofs and Rooftop PV, August 2025</a>")} The 3% figure is our arithmetic from the first row. Treat these as averages, not a promise: tilt, row spacing, latitude and dirt all change the result, so have the installer model your roof at its <b>aged</b> reflectance.</p>
+<h3>What "solar-ready" should mean in your roofing spec</h3>
+<p>Even if panels are a few years off, these choices are far easier to make during a reroof than after it:</p>
+<ul><li><b>Thicker white membrane.</b> Carlisle recommends 80- or 90-mil or fleece-backed sheets on new roofs that will carry solar, and white TPO or PVC under bifacial panels.</li>
+<li><b>A rigid cover board</b> over the insulation, so racking and foot traffic don't crush it.</li>
+<li><b>Denser insulation</b> under ballasted racks. GAF suggests Grade 3 polyiso in at least two staggered layers.</li>
+<li><b>Spare structural capacity.</b> Ballasted systems can add up to 5 pounds per square foot.</li>
+<li><b>Open space.</b> Group new vents and curbs, and keep about 4 feet clear at the edges for access.</li>
+<li><b>Manufacturer approval in writing,</b> including how racking will be separated from the membrane.</li></ul>
+<p>{src("<a href='https://www.carlislesyntec.com/en/Resources/Media/Blog-Landing-Page/TecTopics/2024/09/24/Recommendations-for-Roof-Mounted-Solar-Panel-Installations' rel='nofollow noopener'>Carlisle SynTec</a>", "<a href='https://www.gaf.com/en-us/blog/building-science/roof-design-considerations-when-incorporating-solar-49b20371-7654-49fd-9cf6-244ef3df979d' rel='nofollow noopener'>GAF</a>")}</p>
+<h3>Where a roof project can require solar</h3>
+<ul><li><b>New York City:</b> replacing an entire roof deck or roof assembly brings in the sustainable roof law. The usable part of the roof then has to carry solar, a green roof or both, with exceptions for equipment, fire access paths and some terraces. {src("<a href='https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page' rel='nofollow noopener'>NYC Department of Buildings</a>")}</li>
+<li><b>New Jersey:</b> new warehouses of 100,000 square feet or more must set aside at least 40% of the roof as a solar-ready zone if the permit application was completed on or after July 1, 2022. The law covers new construction, not a reroof. {src("<a href='https://pub.njleg.gov/bills/2020/PL21/290_.HTM' rel='nofollow noopener'>N.J. P.L. 2021, c. 290</a>")}</li></ul>
+<p>For incentives and net metering limits, see <a href="/commercial-roof-replacement-cost/#solar">roof + solar on commercial buildings</a>.</p>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Price a solar-ready white roof &rarr;</a></p>
 <h2>Keeping it cool</h2>
 <p>Reflectance drops as roofs collect dirt, biological growth and foot-traffic grime. Cleaning per the manufacturer's directions can restore some of it. Keep walkway pads on service routes, and don't let contractors leave debris. Note that aged ratings already assume some soiling.</p>
 <h2>Cool roof trade-offs to plan for</h2>
-<ul><li><b>Glare:</b> bright roofs can reflect glare into neighboring windows on taller buildings. Ask about it if your roof is visible from upper floors next door.</li><li><b>Condensation:</b> in cold, humid climates, a cooler roof surface plus a poorly designed assembly can raise condensation risk inside the roof. A roofer or consultant should check the vapor retarder and insulation design.</li><li><b>Solar panels:</b> a reflective roof doesn't conflict with rooftop solar. If you plan solar soon, replace or coat the roof first so it doesn't have to come off mid-life. See <a href="/replace-roof-before-solar/">replace your roof before solar</a>.</li></ul>
+<ul><li><b>Glare:</b> bright roofs can reflect glare into neighboring windows on taller buildings. Ask about it if your roof is visible from upper floors next door.</li><li><b>Condensation:</b> in cold, humid climates, a cooler roof surface plus a poorly designed assembly can raise condensation risk inside the roof. A roofer or consultant should check the vapor retarder and insulation design.</li></ul>
 <h2>Questions to ask before you choose</h2>
 <ol><li>What are the CRRC aged solar reflectance, thermal emittance and SRI for this product?</li><li>Which energy code applies to this reroof, and does this product and insulation level comply?</li><li>Does our climate justify a reflective surface, or should we put the money into insulation?</li><li>Are there utility rebates for cool roofs here?</li><li>How should we clean and maintain it to keep the warranty and the reflectance?</li></ol>
 <p>Want a reflective roof priced, or a coating vs replacement comparison? Request a <a href="#quote">free quote</a> and Bedrock Roof will connect you with independent local commercial roofers.</p>""",
  "Commercial cool roofs", "roofsky",
  [("Is ENERGY STAR still certifying roofing products?", "No. The ENERGY STAR roof products program ended on June 1, 2022, and no roofing products have been certified since then. The Cool Roof Rating Council directory is the usual place to look up ratings now."),
-  ("What is a good SRI for a commercial cool roof?", "It depends on the code. California's 2025 Title 24 requires low-slope nonresidential roofs to have an aged SRI of at least 75, or aged solar reflectance of 0.63 and thermal emittance of 0.75."),
+  ("What is a good SRI for a commercial cool roof?", "It depends on the code. California's 2025 Title 24 requires low-slope nonresidential roofs to have an aged SRI of at least 75, or aged solar reflectance of 0.63 and thermal emittance of 0.75. Florida asks for an SRI of 64, or 75 in its hottest zone, and Philadelphia asks for 75."),
+  ("Is a white roof better for solar panels?", "Usually. A review of 70 case studies found about 5% more yearly energy from standard panels and about 29% more from two-sided panels when roof reflectance rises from 0.15 to 0.80. Actual gains depend on tilt, spacing, location and how clean the roof stays."),
   ("Do cool roofs save money in cold climates?", "Often not much. The Department of Energy notes cool roofs save the most in hot climates and can raise heating costs in colder climates, where insulation usually matters more."),
   ("What is the Cool Roof Rating Council?", "The CRRC is an independent organization that rates and lists roofing products' solar reflectance, thermal emittance and SRI in a public directory used by codes and programs."),
   ("Does a roof replacement trigger cool roof requirements?", "In many places, yes. In California, Title 24 cool-roof rules apply when more than 50% of the roof or 2,000 square feet, whichever is smaller, is replaced, recovered or recoated.")],

@@ -320,8 +320,9 @@ def _cost_by_size_table():
     return ('<table class="snap"><thead><tr><th>Roof size</th><th>Asphalt shingles</th><th>Metal</th></tr></thead><tbody>' + "".join(out) + "</tbody></table>")
 
 cost_faq = [
- ("What's the average cost to replace a roof?", "Angi's figures, as reported by NerdWallet, put the national average around $9,500, with most jobs between about $5,800 and $46,000 depending on size, material and location."),
+ ("What's the average cost to replace a roof?", "About $9,600, according to Angi's October 2026 update, with most homeowners paying between about $5,900 and $13,400. Large roofs and materials such as tile or slate can cost several times that."),
  ("How much does a roof cost per square foot?", "About $4 to $11 per square foot for a typical replacement, according to Angi data cited by NerdWallet. Premium materials like slate and clay tile cost more."),
+ ("Is $20,000 too much for a new roof?", "Not necessarily. On a 28-square roof, $20,000 is about $714 per square, inside the usual $400 to $1,100 range for asphalt shingles. On a 14-square roof it is about $1,429 per square, which is high for asphalt. Divide the quote by the number of squares before you judge it."),
  ("Why are my quotes so different?", "Quotes vary with the materials, how many layers come off, whether decking needs replacing, ventilation and flashing work, the warranty offered, and the contractor's overhead. Ask each roofer to itemize so you compare the same scope."),
  ("How much does a new roof cost for a 2,000 sq ft house?", "A 2,000 sq ft single-story house usually has about 2,300 to 3,100 sq ft of roof once overhangs and pitch are added, so asphalt shingles typically run about $9,000 to $34,000 at $4 to $11 per square foot. A two-story house with the same living space has about half the roof area and costs much less. Our <a href=\"/roof-cost-calculator/\">roof cost calculator</a> does this math for your home."),
  ("How much does a roofing square cost?", "A roofing square is 100 square feet of roof. At the national $4 to $11 per square foot for a typical asphalt roof, that is about $400 to $1,100 per square installed, including labor."),
@@ -330,17 +331,24 @@ cost_faq = [
  ("How much does a commercial roof replacement cost?", "Commercial single-ply roofs (TPO, EPDM, PVC) run about $9 to $15 per square foot with tear-off, so a 10,000 sq ft building is roughly $94,000 to $154,000. See <a href=\"/commercial-roof-replacement-cost/\">commercial roof replacement cost</a>."),
 ]
 cost = article("/roof-replacement-cost/", "Roof Replacement Cost 2026: Prices by Size, Material & State", "How much does a roof replacement cost?",
- "Roof replacement cost in 2026: about $9,500 on average ($4 to $11 per sq ft). Prices by roof size, material and all 50 states, plus how to compare quotes.",
+ "Roof replacement cost in 2026: about $9,600 on average ($4 to $11 per sq ft). Prices by roof size, material and all 50 states, plus how to compare quotes.",
  "Here are typical national price ranges, the factors that move the number up or down, and how to compare quotes so you're not overpaying.",
- """<div class="callout"><b>Quick answer:</b> A full roof replacement in the U.S. averages about <b>$9,500</b>, and most jobs fall between about <b>$5,800 and $46,000</b>. That works out to roughly <b>$4 to $11 per square foot</b>. <span class="src">Source: Angi data, as reported by <a href="https://www.nerdwallet.com/article/mortgage/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>.</span></div>
+ """<div class="callout"><b>Quick answer:</b> A full roof replacement in the U.S. averages about <b>$9,600</b>, and most homeowners pay between about <b>$5,900 and $13,400</b>. Large, steep or premium-material roofs can reach $46,000 or more. The usual price is <b>$4 to $11 per square foot</b> of roof. <span class="src">Sources: <a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" rel="nofollow noopener">Angi, updated October 2026</a> (32,999 projects); <a href="https://www.nerdwallet.com/article/mortgage/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>.</span></div>
 <p><a class="btn" href="/roof-cost-calculator/">Estimate your roof with our free calculator &rarr;</a></p>
-<p>These are national ballpark figures. Your price depends on your roof and your market, and the only way to know for sure is a written quote after an inspection.</p>
+<h2 id="above-average">Why your quote may be well above the average</h2>
+<p>An "average" roof is smaller than many people expect. At $4 to $11 per square foot, $9,600 buys roughly 900 to 2,400 square feet of roof. A single-story house with 2,000 square feet of living space often has 2,300 to 3,100 square feet of roof, so a quote of $15,000 or $20,000 can be perfectly normal.</p>
+<p>Compare the price <b>per square</b> instead. Divide the quote by the number of roofing squares written on it:</p>
+<table class="snap"><thead><tr><th>Example quote</th><th>Roof size</th><th>Price per square</th><th>Where it falls</th></tr></thead><tbody>
+<tr><td>$9,800</td><td>14 squares</td><td>$700</td><td>Middle of the $400 to $1,100 range</td></tr>
+<tr><td>$16,800</td><td>28 squares</td><td>$600</td><td>Lower per square, though the total is higher</td></tr>
+<tr><td>$18,200</td><td>14 squares</td><td>$1,300</td><td>Above the usual asphalt range: ask why</td></tr></tbody></table>
+<p>If the quote doesn't list squares, ask. Our free <a href="/roof-quote-checker/">roof quote checker</a> does this comparison for you.</p>
 <h2>What drives the cost</h2>
 <ul><li><b>Roof size.</b> Roofers price by the "square" (100 sq ft of roof). Your roof area is usually larger than your home's floor area.</li>
 <li><b>Material.</b> Asphalt shingles are the most affordable. Metal, wood shakes, clay or concrete tile and slate cost more but can last longer.</li>
 <li><b>Pitch and complexity.</b> Steep roofs, multiple levels, chimneys, skylights and valleys take more labor. NerdWallet notes steep pitches can add roughly $1,000 to $3,000.</li>
 <li><b>Tear-off and repairs.</b> Removing old layers and replacing rotted decking adds cost. Ask how decking repairs are priced before you sign.</li>
-<li><b>Labor and location.</b> Labor is often more than half the bill and is higher in high-cost areas and after big storms.</li>
+<li><b>Labor and location.</b> Labor is often more than half the bill and is higher in high-cost areas and after big storms. Angi puts roofing workers at $40 to $90 an hour each, with at least two on site. <span class="src">Source: <a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" rel="nofollow noopener">Angi, updated October 2026</a>.</span></li>
 <li><b>Permits and warranty.</b> Many areas require a permit. Extended manufacturer warranties are optional extras.</li></ul>
 <h2 id="size">Roof replacement cost by roof size</h2>
 <p>Roofers price by the "square," 100 square feet of roof. Your roof is usually bigger than your floor plan because of overhangs and pitch: a 2,000 sq ft single-story home often has 23 to 31 squares of roof, while a two-story home with the same living space has about half that.</p>
@@ -361,7 +369,7 @@ cost = article("/roof-replacement-cost/", "Roof Replacement Cost 2026: Prices by
 <h2 id="extras">Extra costs to ask about</h2>
 <ul><li><b>Rotted decking:</b> usually priced per sheet of plywood or OSB; ask for the per-sheet price in writing. See <a href="/roof-decking-replacement/">roof decking replacement</a>.</li>
 <li><b>Extra layers:</b> tearing off two or more old layers costs more than one. See <a href="/roof-overlay-vs-tear-off/">overlay vs. tear-off</a>.</li>
-<li><b>Permit:</b> often $100 to $500. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</li>
+<li><b>Permit:</b> about $100 to $1,400 depending on the city (<a href="https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm" rel="nofollow noopener">Angi, updated October 2026</a>). See <a href="/roof-replacement-permit/">roof replacement permits</a>.</li>
 <li><b>Extended warranty:</b> about $500 to $5,000. See <a href="/roof-warranty/">roof warranties</a>.</li>
 <li><b>Gutters, skylights and solar:</b> priced separately. See <a href="/gutter-replacement/">gutter replacement</a> and <a href="/solar-panel-removal-reinstall/">solar panel removal and reinstall</a>.</li></ul>
 <p><a class="btn" href="#quote">Get a free written quote from a local roofer &rarr;</a></p>
@@ -371,7 +379,9 @@ cost = article("/roof-replacement-cost/", "Roof Replacement Cost 2026: Prices by
 <li>Ask how decking replacement is priced (per sheet is common).</li>
 <li>Compare warranties: the manufacturer's warranty on materials and the contractor's warranty on workmanship.</li>
 <li>Be wary of a quote far below the others. It may leave things out.</li></ol>
-<h2>Can insurance pay for it?</h2><p>Homeowners insurance may cover damage from a sudden event like hail or wind, but usually not wear and tear from age. Coverage depends on your policy and your insurer's decision. A roofer can document damage, but no one can promise approval. See <a href="/storm-damage/">what to do after storm damage</a>.</p>""",
+<h2 id="solar">Replacing the roof before solar panels?</h2>
+<p>If panels are in your plans, do the roof first when it is more than about halfway through its life. Taking an existing system off and putting it back runs about $200 to $300 per panel, so 20 panels adds roughly $4,000 to $6,000 to a later roof job. <span class="src">Source: EnergySage, via our guide to <a href="/solar-panel-removal-reinstall/">solar panel removal and reinstall</a>.</span> See <a href="/replace-roof-before-solar/">should you replace your roof before solar?</a></p>
+<h2>Can insurance pay for it?</h2><p>It may cover sudden damage such as hail, wind or a fallen tree, but not age or wear. Check two things in your policy: the deductible, and whether the roof is covered at <b>replacement cost</b> or <b>actual cash value</b>. Actual cash value subtracts depreciation, so an older roof can pay out far less than a new one costs. No roofer can promise approval. See <a href="/recoverable-depreciation/">recoverable depreciation</a> and <a href="/storm-damage/">what to do after storm damage</a>.</p>""",
  "Roof replacement cost", P["tearoff"], cost_faq)
 
 choose_faq = [
