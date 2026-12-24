@@ -85,15 +85,24 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 <label><input type="radio" name="prop" value="commercial"><span>Comercial</span></label>
 <label><input type="radio" name="prop" value="multifamily"><span>Apartamentos / HOA</span></label></fieldset>
 <label for="{p}n">Nombre completo</label><input id="{p}n" name="n" required maxlength="40" autocomplete="name" placeholder="María García">
-<label for="{p}p">Teléfono celular <span class="opt">(el techero le llama o le escribe para hacer una cita)</span></label><input id="{p}p" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">
+{contact}
 <label for="{p}m">¿Algo que deba saber el techero? <span class="opt">(opcional)</span></label><input id="{p}m" name="m" maxlength="45" autocomplete="off" placeholder="ej. gotera en la cocina, techo de 20 años">
 <p class="err" role="alert" hidden></p>
 <button class="btn full" type="submit">Quiero mi cotización gratis</button>
-<p class="fine">Al tocar &ldquo;Quiero mi cotización gratis&rdquo; usted acepta que Bedrock Roof comparta su solicitud con un contratista de techos independiente que atiende su código postal, y que Bedrock Roof y ese contratista le llamen o le envíen mensajes de texto al número que escribió sobre su techo, incluso por medios automatizados. El consentimiento no es condición para ninguna compra. Pueden aplicarse tarifas de mensajes y datos. Responda STOP para no recibir más mensajes. Vea nuestra <a href="/privacy/" hreflang="en">política de privacidad</a> (en inglés).</p>
+<p class="fine">Al tocar &ldquo;Quiero mi cotización gratis&rdquo; usted acepta que Bedrock Roof comparta su solicitud con un contratista de techos independiente que atiende su código postal, y que Bedrock Roof y ese contratista {consent} El consentimiento no es condición para ninguna compra. Pueden aplicarse tarifas de mensajes y datos. Responda STOP para no recibir más mensajes. Vea nuestra <a href="/privacy/" hreflang="en">política de privacidad</a> (en inglés).</p>
 </div>
 <ul class="trust"><li>100% gratis</li><li>Sin compromiso</li><li>Un solo techero local, no una lluvia de llamadas</li></ul>
 </form>
-<div class="okbox" hidden><h2>Gracias, recibimos su solicitud.</h2><p>Un techero local debería comunicarse pronto, normalmente por llamada o mensaje de texto. Le avisamos que usted prefiere hablar en español. Si no encontramos un techero en su zona, se lo diremos.</p><p><a href="/es/como-elegir-un-techero/">Mientras tanto: 7 preguntas para cualquier techero &rarr;</a></p></div>"""
+<div class="okbox" hidden><h2>Gracias, recibimos su solicitud.</h2><p>Un techero local debería comunicarse pronto por llamada, mensaje de texto o correo. Le avisamos que usted prefiere hablar en español. Si no encontramos un techero en su zona, se lo diremos.</p><p><a href="/es/como-elegir-un-techero/">Mientras tanto: 7 preguntas para cualquier techero &rarr;</a></p></div>"""
+
+# Phone or email (growth experiment 2026-12-24); see CONTACT_SWAPS in build.py.
+CONTACT = ('<label for="{p}p">Teléfono celular <span class="opt">(o solo escriba su correo abajo)</span></label><input id="{p}p" name="p" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">\n'
+           '<label for="{p}e">Correo electrónico <span class="opt">(opcional si dio su teléfono)</span></label><input id="{p}e" name="e" type="email" inputmode="email" maxlength="80" autocomplete="email" placeholder="usted@ejemplo.com">')
+CONSENT = 'se comuniquen con usted sobre su techo por correo electrónico o, si da un número de teléfono, por llamada o mensaje de texto a ese número, incluso por medios automatizados.'
+CONTACT_SWAPS = [(CONTACT, '<label for="{p}p">Teléfono celular <span class="opt">(el techero le llama o le escribe para hacer una cita)</span></label><input id="{p}p" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">'),
+    (CONSENT, 'le llamen o le envíen mensajes de texto al número que escribió sobre su techo, incluso por medios automatizados.'),
+    ('comunicarse pronto por llamada, mensaje de texto o correo.', 'comunicarse pronto, normalmente por llamada o mensaje de texto.')]
+FORM = FORM.replace("{contact}", CONTACT).replace("{consent}", CONSENT)
 
 def form(h="Pida su cotización gratis de techo", p="e", prop="home"):
     f = FORM.format(h=h, p=p)

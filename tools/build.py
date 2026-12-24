@@ -2,7 +2,7 @@
 """Builds the static Bedrock Roof site into the repo root.
 Run: python3 tools/build.py   (set PREVIEW=0 to drop the noindex tag at launch)
 """
-import json, os, html
+import json, os, html, re
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from places import CLIMATES, STATES, CITIES, slug
 from local import STATE_LICENSE, CITY_LOCAL
@@ -141,16 +141,16 @@ FORM = """<form class="qform qsteps" novalidate data-form data-clarity-mask="tru
 <label><input type="radio" name="prop" value="commercial"><span>Commercial</span></label>
 <label><input type="radio" name="prop" value="multifamily"><span>Apts / HOA</span></label></fieldset>
 {solchk}<label for="{p}n">Full name</label><input id="{p}n" name="n" required maxlength="40" autocomplete="name" placeholder="Jane Smith">
-<label for="{p}p">Mobile phone <span class="opt">(the roofer calls or texts to set a time)</span></label><input id="{p}p" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">
+{contact}
 <label for="{p}m">Anything the roofer should know? <span class="opt">(optional)</span></label><input id="{p}m" name="m" maxlength="45" autocomplete="off" placeholder="e.g. leak in the kitchen, roof is 20 years old">
 <p class="err" role="alert" hidden></p>
 <button class="btn full" type="submit">Get my free quote</button>
-<ol class="nextsteps"><li>We send your request to one independent roofer who serves your ZIP code.</li><li>They call or text to set up a free inspection.</li><li>You get a written quote. You never have to hire them.</li></ol>
-<p class="fine">By tapping &ldquo;Get my free quote&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code{solfine}, and that Bedrock Roof and that contractor may call or text you at the number you entered about your roof, including by automated means. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
+<ol class="nextsteps"><li>We send your request to one independent roofer who serves your ZIP code.</li><li>They call, text or email to set up a free inspection.</li><li>You get a written quote. You never have to hire them.</li></ol>
+<p class="fine">By tapping &ldquo;Get my free quote&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code{solfine}, and that Bedrock Roof and that contractor {consent} Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
 </div>
 <ul class="trust"><li>100% free</li><li>No obligation</li><li>One local roofer, not a flood of calls</li><li>Never sold to marketing lists</li></ul>
 </form>
-<div class="okbox" hidden><h2>Thanks, we got your request.</h2><p>A local roofer should reach out soon, usually by call or text. If we can't find a roofer serving your area, we'll let you know.</p><p><a href="/choosing-a-roofer/">While you wait: 7 questions to ask any roofer &rarr;</a></p></div>"""
+<div class="okbox" hidden><h2>Thanks, we got your request.</h2><p>A local roofer should reach out soon by call, text or email. If we can't find a roofer serving your area, we'll let you know.</p><p><a href="/choosing-a-roofer/">While you wait: 7 questions to ask any roofer &rarr;</a></p></div>"""
 
 # Solar flag (growth experiment 2026-12-19): a "roof check before solar" need chip and an optional
 # "also interested in solar" checkbox. site.js tags those leads SOLAR (email subject, Supabase name, source "|solar=1").
@@ -159,6 +159,27 @@ SOLAR_CHIP = '\n<label class="sol"><input type="radio" name="need" value="solar"
 SOLAR_CHK = '<label class="solchk"><input type="checkbox" name="sol" value="1"><span>Also interested in solar panels? <span class="opt">(we can pass your request to one solar installer too)</span></span></label>\n'
 SOLAR_FINE = ' (and, if you ask about solar, one solar installer)'
 FORM = FORM.replace("{solchip}", SOLAR_CHIP).replace("{solchk}", SOLAR_CHK).replace("{solfine}", SOLAR_FINE)
+
+# Phone or email (growth experiment 2026-12-24): the quote forms take a 10-digit phone OR an email (checked in site.js).
+# CONTACT_SWAPS lists (new text, text before) so page_dates() doesn't re-date every page for a form change.
+CONTACT = ('<label for="{p}p">Mobile phone <span class="opt">(or just give an email below)</span></label><input id="{p}p" name="p" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">\n'
+           '<label for="{p}e">Email <span class="opt">(optional if you gave a phone)</span></label><input id="{p}e" name="e" type="email" inputmode="email" maxlength="80" autocomplete="email" placeholder="you@example.com">')
+CONTACT_OLD = '<label for="{p}p">Mobile phone <span class="opt">(the roofer calls or texts to set a time)</span></label><input id="{p}p" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">'
+QCONTACT_OLD = '<label for="qcp">Mobile phone</label><input id="qcp" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">'
+CONSENT = 'may contact you about your roof by email or, if you give a phone number, by call or text at that number, including by automated means.'
+CONTACT_SWAPS = [(CONTACT.replace("{p}", "qc"), QCONTACT_OLD), (CONTACT, CONTACT_OLD),
+    (CONSENT, 'may call or text you at the number you entered about your roof, including by automated means.'),
+    ('reach out soon by call, text or email', 'reach out soon, usually by call or text'),
+    ('The roofer calls, texts or emails you to book', 'The roofer calls or texts you to book'),
+    ('a local roofer will get back to you with a free second opinion', 'a local roofer will call or text you with a free second opinion')]
+FORM = FORM.replace("{contact}", CONTACT).replace("{consent}", CONSENT)
+
+def undo_contact(body):
+    """The page with the pre-12-24 form wording, for page_dates() only."""
+    for new, old in CONTACT_SWAPS + es.CONTACT_SWAPS:
+        if "{p}" in new: body = re.sub(re.escape(new).replace(re.escape("{p}"), r"(\w+?)", 1).replace(re.escape("{p}"), r"\1"), lambda m: old.replace("{p}", m.group(1)), body)
+        else: body = body.replace(new, old)
+    return body
 
 def zipgo(label="Get a free quote from a local roofer"):
     """Small ZIP box for page heroes. With JS it fills the page's quote form and opens step 2;
@@ -187,16 +208,17 @@ def form(h="Get a free roof quote", p="q", prop="home", need="replacement"):
     return '<div class="card" id="quote">' + f + '</div>'
 
 QCHECK = """<div class="card qcheck" id="qcheck"><form class="qform" novalidate data-form data-clarity-mask="true">
-<h2>Already have a roofing quote?</h2><p class="lead">Not sure it's fair? Send us the price and what's included and a local roofer will call or text you with a free second opinion. No obligation.</p>
+<h2>Already have a roofing quote?</h2><p class="lead">Not sure it's fair? Send us the price and what's included and a local roofer will get back to you with a free second opinion. No obligation.</p>
 <input type="radio" name="need" value="second opinion on a quote" checked hidden>
 <div class="row"><div><label for="qcn">Full name</label><input id="qcn" name="n" required maxlength="40" autocomplete="name" placeholder="Jane Smith"></div>
 <div><label for="qca">ZIP code</label><input id="qca" name="a" required inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="12345"></div></div>
-<label for="qcp">Mobile phone</label><input id="qcp" name="p" required type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(555) 555-5555">
+{qcontact}
 <label for="qcm">Quoted price and what it covers <span class="opt">(optional)</span></label><input id="qcm" name="m" maxlength="45" autocomplete="off" placeholder="e.g. $14,500, full tear-off, architectural">
 <p class="err" role="alert" hidden></p>
 <button class="btn full" type="submit">Get a free second opinion</button>
-<p class="fine">By tapping &ldquo;Get a free second opinion&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code, and that Bedrock Roof and that contractor may call or text you at the number you entered about your roof, including by automated means. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
-</form><div class="okbox" hidden><h2>Thanks, we got it.</h2><p>A local roofer should reach out soon, usually by call or text, to go over your quote.</p></div></div>"""
+<p class="fine">By tapping &ldquo;Get a free second opinion&rdquo; you agree that Bedrock Roof may share your request with an independent roofing contractor serving your ZIP code, and that Bedrock Roof and that contractor {consent} Consent is not a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy/">privacy policy</a>.</p>
+</form><div class="okbox" hidden><h2>Thanks, we got it.</h2><p>A local roofer should reach out soon by call, text or email, to go over your quote.</p></div></div>"""
+QCHECK = QCHECK.replace("{qcontact}", CONTACT.replace("{p}", "qc")).replace("{consent}", CONSENT)
 
 def cta(t="Ready for a quote?", s="Tell us about your roof and a local roofer will reach out. Free, no obligation."):
     return f'<section class="cta"><div class="wrap"><h2>{t}</h2><p>{s}</p><a class="btn lg" href="/get-quotes/">Get a free quote</a></div></section>'
@@ -1208,15 +1230,15 @@ about = f"""<section class="phero"><div class="wrap narrow"><p class="kick">Abou
 
 quotes = f"""<section class="phero short"><div class="wrap narrow"><h1>Get a free roof quote</h1><p class="sub">Free for homeowners and no obligation. Takes about a minute.</p></div></section>
 <div class="wrap qwrap">{form('Tell us about your roof', 'g')}
-<aside class="side"><h3>What happens next</h3><ol><li>We match your request with an independent roofer serving your ZIP code.</li><li>The roofer calls or texts you to book a free inspection.</li><li>You get a written quote and decide on your own time.</li></ol>
+<aside class="side"><h3>What happens next</h3><ol><li>We match your request with an independent roofer serving your ZIP code.</li><li>The roofer calls, texts or emails you to book a free inspection.</li><li>You get a written quote and decide on your own time.</li></ol>
 <p class="small">Bedrock Roof is a referral service, not a roofing contractor. <a href="/how-it-works/">How it works</a>.</p>{pic(P['crew1'], 'Roofers installing shingles', 720, 0.66)}</aside></div>"""
 
-privacy = f"""<section class="phero short"><div class="wrap narrow"><h1>Privacy policy</h1><p class="sub">Last updated December 1, 2026</p></div></section>
+privacy = f"""<section class="phero short"><div class="wrap narrow"><h1>Privacy policy</h1><p class="sub">Last updated December 24, 2026</p></div></section>
 <div class="wrap narrow prose">
 <p>This policy explains what information Bedrock Roof ("we") collects on bedrockroof.com and how we use it.</p>
-<h2>Information you give us</h2><p>When you request a quote we collect your name, mobile phone number, ZIP code, the type of help you need and any note you add. With your request we also record how you first found the site (for example a search engine or a link), the first page you visited, how many times you have visited and the pages you viewed on this visit, so we know which pages help people. This is kept on your device and sent only when you submit a request.</p>
-<h2>Information collected automatically</h2><p>We use our own analytics to understand how the site is used: pages viewed, how you arrived (for example a search engine or a link), device and browser type, approximate city and region based on your IP address, scroll depth and clicks, and whether a form was started or sent. We don't store your IP address with these records. We honor Do Not Track and Global Privacy Control signals by turning this analytics off. The site uses a third-party service (ipwho.is) to estimate your city from your IP address. When you send the quote form, a copy of your request is emailed to us through FormSubmit (formsubmit.co), an email delivery service, so we don't miss it.' + (' We also use Google Analytics, which sets cookies, to measure visits and which pages and buttons are used. You can opt out with Google\'s <a href="https://tools.google.com/dlpage/gaoptout">browser add-on</a>.' if GA_ID else '')  + (' We use Microsoft Clarity to record how visitors use the site, including mouse movements, clicks, scrolling and the pages viewed, and to build heatmaps. Clarity masks what you type into forms, so recordings don\\'t capture your name, phone number or ZIP code. Clarity sets cookies; see <a href="https://privacy.microsoft.com/privacystatement">Microsoft\\'s privacy statement</a>.' if CLARITY_ID else '') + ' You can turn off all of our analytics and recordings on this device at any time: <a href="/privacy/?notrack" data-optout>opt out of tracking</a>.' + '</p>
-<h2>How we use and share it</h2><ul><li>To pass your request to an independent roofing contractor serving your area so they can contact you about your roof. Contractors may pay us for these introductions.</li><li>To contact you about your request by call or text, with your consent.</li><li>To run, secure and improve the site.</li><li>When required by law.</li></ul>
+<h2>Information you give us</h2><p>When you request a quote we collect your name, mobile phone number or email address (or both), ZIP code, the type of help you need and any note you add. With your request we also record how you first found the site (for example a search engine or a link), the first page you visited, how many times you have visited and the pages you viewed on this visit, so we know which pages help people. This is kept on your device and sent only when you submit a request.</p>
+<h2>Information collected automatically</h2><p>We use our own analytics to understand how the site is used: pages viewed, how you arrived (for example a search engine or a link), device and browser type, approximate city and region based on your IP address, scroll depth and clicks, and whether a form was started or sent. We don't store your IP address with these records. We honor Do Not Track and Global Privacy Control signals by turning this analytics off. The site uses a third-party service (ipwho.is) to estimate your city from your IP address. When you send the quote form, a copy of your request is emailed to us through FormSubmit (formsubmit.co), an email delivery service, so we don't miss it.' + (' We also use Google Analytics, which sets cookies, to measure visits and which pages and buttons are used. You can opt out with Google\'s <a href="https://tools.google.com/dlpage/gaoptout">browser add-on</a>.' if GA_ID else '')  + (' We use Microsoft Clarity to record how visitors use the site, including mouse movements, clicks, scrolling and the pages viewed, and to build heatmaps. Clarity masks what you type into forms, so recordings don\\'t capture your name, phone number, email or ZIP code. Clarity sets cookies; see <a href="https://privacy.microsoft.com/privacystatement">Microsoft\\'s privacy statement</a>.' if CLARITY_ID else '') + ' You can turn off all of our analytics and recordings on this device at any time: <a href="/privacy/?notrack" data-optout>opt out of tracking</a>.' + '</p>
+<h2>How we use and share it</h2><ul><li>To pass your request to an independent roofing contractor serving your area so they can contact you about your roof. Contractors may pay us for these introductions.</li><li>To contact you about your request by email, or by call or text if you give a phone number, with your consent.</li><li>To run, secure and improve the site.</li><li>When required by law.</li></ul>
 <p>We don't sell your information to data brokers or marketing lists. Once a contractor receives your request, their use of it is governed by their own privacy practices.</p>
 <h2>Calls and texts</h2><p>You can opt out of texts by replying STOP, and you can ask us or the contractor to stop calling at any time.</p>
 <h2>Your choices</h2><p>To ask what we hold about you, or to have it corrected or deleted, email <a href="mailto:{EMAIL}">{EMAIL}</a>. Depending on your state, you may have additional rights.</p>
@@ -2481,6 +2503,7 @@ def page_dates(pages):
         body = re.sub(r'<form class="zipgo".*?</form>|<ol class="nextsteps">.*?</ol>\n?|<li>Never sold to marketing lists</li>', "", body, flags=re.S)
         body = re.sub(r'(name="need" value="[a-z]+") checked', r"\1", body).replace('name="need" value="replacement"', 'name="need" value="replacement" checked')  # pre-selected need isn't content
         body = body.replace(SOLAR_CHIP, "").replace(SOLAR_CHK, "").replace(SOLAR_FINE, "")  # solar flag (12-19) isn't content
+        body = undo_contact(body)
         body = solarcheck.WIDGET_RE.sub("", body)
         body = re.sub(r'(/assets/[\w.-]+\?v=)[0-9a-f]{8}', r"\1", body)  # a new asset version isn't a content update
         body = re.sub(r'<p class="toolpromo">.*?</p>', "", body, flags=re.S)
