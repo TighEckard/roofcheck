@@ -60,7 +60,7 @@
   "office": "Boston/Norton, MA",
   "start": "2026-12-24T07:00:00-05:00",
   "end": "2026-12-25T01:00:00-05:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 7 AM THURSDAY TO 1 AM EST FRIDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 7 AM THIS MORNING TO 1 AM EST FRIDAY",
   "counties": [
    "Western Norfolk",
    "Eastern Norfolk",
@@ -145,7 +145,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2eee3296a2de9f72ffd2eaaac9e9dcdd54c2cd28.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dff80a0853ffd4869889f55a0fd1a41f2e315303.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dff80a0853ffd4869889f55a0fd1a41f2e315303.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8cd7888bae3ac7cc5821ca25412bb8fdc2d9fd7a.001.1"
   ]
  },
  {
@@ -154,7 +155,7 @@
   "office": "Grand Rapids, MI",
   "start": "2026-12-24T04:00:00-05:00",
   "end": "2026-12-25T10:00:00-05:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 4 AM THURSDAY TO 10 AM EST FRIDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 AM EST FRIDAY",
   "counties": [
    "Mason",
    "Lake",
@@ -182,7 +183,134 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af43567d78b28fcfd5c08be928231d33a6d8fe18.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af43567d78b28fcfd5c08be928231d33a6d8fe18.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.338fa31c4f696ba82950de2ec5423cd7397f4851.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-24-winter-storm-warning-twin-cities-chanhassen-mn",
+  "event": "Winter Storm Warning",
+  "office": "Twin Cities/Chanhassen, MN",
+  "start": "2026-12-24T01:22:00-06:00",
+  "end": "2026-12-24T12:00:00-06:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 6 AM CST EARLY THIS MORNING",
+  "counties": [
+   "Morrison",
+   "Mille Lacs",
+   "Kanabec",
+   "Stearns",
+   "Benton",
+   "Sherburne",
+   "Isanti",
+   "Kandiyohi",
+   "Meeker",
+   "Wright",
+   "McLeod",
+   "Carver",
+   "Rusk",
+   "Chippewa",
+   "Eau Claire",
+   "Chisago",
+   "Hennepin",
+   "Anoka",
+   "Ramsey",
+   "Washington",
+   "Scott",
+   "Dakota",
+   "Goodhue",
+   "Polk",
+   "Barron",
+   "St. Croix",
+   "Pierce",
+   "Dunn",
+   "Pepin"
+  ],
+  "cities": [
+   [
+    "Apple Valley",
+    "MN"
+   ],
+   [
+    "Blaine",
+    "MN"
+   ],
+   [
+    "Bloomington",
+    "MN"
+   ],
+   [
+    "Brooklyn Park",
+    "MN"
+   ],
+   [
+    "Burnsville",
+    "MN"
+   ],
+   [
+    "Coon Rapids",
+    "MN"
+   ],
+   [
+    "Eagan",
+    "MN"
+   ],
+   [
+    "Eden Prairie",
+    "MN"
+   ],
+   [
+    "Edina",
+    "MN"
+   ],
+   [
+    "Lakeville",
+    "MN"
+   ],
+   [
+    "Maple Grove",
+    "MN"
+   ],
+   [
+    "Maplewood",
+    "MN"
+   ],
+   [
+    "Minneapolis",
+    "MN"
+   ],
+   [
+    "Minnetonka",
+    "MN"
+   ],
+   [
+    "Plymouth",
+    "MN"
+   ],
+   [
+    "Saint Cloud",
+    "MN"
+   ],
+   [
+    "Saint Louis Park",
+    "MN"
+   ],
+   [
+    "St. Paul",
+    "MN"
+   ],
+   [
+    "Woodbury",
+    "MN"
+   ],
+   [
+    "Eau Claire",
+    "WI"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.005.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.004.1"
   ]
  },
  {
@@ -190,8 +318,8 @@
   "event": "Winter Storm Warning",
   "office": "Spokane, WA",
   "start": "2026-12-23T22:00:00-08:00",
-  "end": "2026-12-25T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING NOW IN EFFECT FROM 10 PM THIS EVENING TO 10 PM PST THURSDAY",
+  "end": "2026-12-25T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST THURSDAY",
   "counties": [
    "Northern Panhandle",
    "Northeast Mountains"
@@ -212,7 +340,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.002.1"
   ]
  },
  {
@@ -221,7 +350,7 @@
   "office": "Seattle, WA",
   "start": "2026-12-23T16:00:00-08:00",
   "end": "2026-12-25T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 4 PM PST FRIDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST FRIDAY",
   "counties": [
    "Cascades of Whatcom and Skagit Counties",
    "Cascades of Snohomish and Northern King Counties",
@@ -309,7 +438,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e825c3498feebe45fc9a810409d570cc0409004.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6653eeff66c2ebdb7fb2eb856cf5837a8cf3abc7.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63fd707930bd271b67a795920b3e798623c93f49.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63fd707930bd271b67a795920b3e798623c93f49.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c3b6cc9e79672889b7449a64e6b4cb910ece8c6a.001.1"
   ]
  },
  {
@@ -318,7 +448,7 @@
   "office": "Seattle, WA",
   "start": "2026-12-23T16:00:00-08:00",
   "end": "2026-12-24T07:00:00-08:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 4 PM THIS AFTERNOON TO 7 AM PST THURSDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 7 AM PST THURSDAY",
   "counties": [
    "San Juan County",
    "Lowlands of Western Whatcom County",
@@ -345,7 +475,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f22e05463647e96f0371e0f54571d113c9bc8d0.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f22e05463647e96f0371e0f54571d113c9bc8d0.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6552aa3d76441f8d95264a93ac1293f8f174353.001.1"
   ]
  },
  {
