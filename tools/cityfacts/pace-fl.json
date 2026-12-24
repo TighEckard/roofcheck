@@ -1,0 +1,27 @@
+{
+ "key": "Pace|FL",
+ "office": "Santa Rosa County Development Services",
+ "src": "https://www.santarosa.fl.gov/DocumentCenter/View/192/Roofing-Permit-Application-PDF",
+ "src_name": "Santa Rosa County, Roofing Permit Application",
+ "facts": [
+  "Pace is unincorporated, so roofing permits go through Santa Rosa County.",
+  "Extensive or complete replacement of the roof decking needs its own building permit.",
+  "The final inspection cannot pass until the county has a notarized affidavit on deck nailing and the secondary water barrier.",
+  "A permit becomes invalid if work does not start within six months or stops for six months."
+ ],
+ "faq": "Yes. Pace is unincorporated, so you apply to Santa Rosa County, which has its own roofing permit application and needs a notarized inspection affidavit before the final.",
+ "notes": [
+  {
+   "h": "Shingle damage from the April 2024 tornado",
+   "p": "The tornado the National Weather Service named for Pace came ashore from Escambia Bay on April 10, 2024. It lasted four minutes, from 1:46 to 1:50 p.m., and ran 2.24 miles before ending near Pea Ridge. The survey rated it EF1, with a top wind of 105 mph and a width of up to 75 yards. No one was reported hurt. Roofs were a clear part of the damage. On Peach Drive, where the wind was judged strongest, numerous homes had shingle damage and many lost fences. More shingles were damaged along Red Cedar Road, and one house had several 2x4s driven into its side. The findings are listed as preliminary. If your home was near that track and nobody has been on the roof since, get it checked. Shingles that were bent back can settle down again and look normal from the yard while the seal underneath is broken. Ask the roofer to test a few by hand, look for punctures from flying debris, and give you photos of each slope.",
+   "src": "https://www.weather.gov/mob/2024_April10_Tornadoes",
+   "src_name": "National Weather Service Mobile, April 10, 2024 tornadoes"
+  },
+  {
+   "h": "A building boom means roofs age together",
+   "p": "Pace grew quickly, and much of that growth came in one stretch. A University of Florida GeoPlan Center report based on Census data shows 3,965 housing units in 2000 and 7,332 in 2010. The count reached 8,787 in the 2017 to 2021 survey. Most of the homes are single-family, 7,496 in the latest figures, and 6,516 homes are lived in by their owners. There were also 859 mobile homes. When a street is built all at once, its first roofs tend to wear out around the same time. A house from the 2000s that still has its original shingles is due for a close look now. If the neighbors are replacing theirs, use that as a prompt to get yours inspected, not as proof that you need a new one. Ask for photos of worn spots, and compare at least three written quotes. Many newer subdivisions also have an owners' association, so read your rules on shingle color and material before you order. The report does not cover the age or condition of any single roof.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2021/CENPLACE2021/7141_Pace_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Pace CDP"
+  }
+ ]
+}

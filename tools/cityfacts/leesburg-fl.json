@@ -1,0 +1,27 @@
+{
+ "key": "Leesburg|FL",
+ "office": "City of Leesburg Building Department",
+ "src": "https://leesburgflorida.gov/document_center/Building/Permit%20Submittal%20Requirements.pdf",
+ "src_name": "City of Leesburg, Permit Submittal Requirements",
+ "facts": [
+  "Leesburg has separate permit types for a residential re-roof and a residential roof repair.",
+  "A residential re-roof needs the application, a property record card, a Re-Roof Scope of Work Form and a recorded Notice of Commencement.",
+  "A roof repair application also needs a Florida Product Approval Form, plus signed and sealed truss engineering if trusses are damaged or replaced.",
+  "For jobs over $5,000, the Notice of Commencement must be recorded and certified before the first inspection."
+ ],
+ "faq": "Yes, the City of Leesburg has a residential re-roof permit, and it lists a scope of work form among the required papers.",
+ "notes": [
+  {
+   "h": "The January 2020 tornado just outside Leesburg",
+   "p": "On the morning of Saturday, January 4, 2020, a small tornado touched down in Okahumpka, near Leesburg. News reports citing the National Weather Service rated it EF-0, the lowest step on the scale. Peak winds were put at 75 mph and the path was 2.31 miles long, from Florida's Turnpike near mile marker 295 to Debbie Road. Even so, about five mobile homes had significant roof damage, and a large oak came down. The lesson is that a storm does not need a hurricane's name to open up a roof. Mobile home owners should have the roof edges, seams and any carport or porch attachments looked at before summer. If you live under big oaks, look at the limbs above the roof as well as the roof itself. After a fast storm like this one, stay on the ground and look for lifted edges, missing pieces and new dents. Take photos before you put up a tarp, and keep the receipts for any emergency work.",
+   "src": "https://www.clickorlando.com/weather/2020/01/06/tornado-touched-down-in-lake-county-saturday-national-weather-service-says/",
+   "src_name": "WKMG ClickOrlando, Tornado touched down in Lake County Saturday"
+  },
+  {
+   "h": "Rentals and mobile homes around Leesburg",
+   "p": "Housing in the Leesburg area is far from one type. A University of Florida GeoPlan Center report covers a study area of about 41 square miles that takes in Leesburg and also touches Fruitland Park, so its numbers are not for the city alone. Its 2017 figures show 8,761 housing units. Just over half, 4,527, were single-family homes. Another 2,900 were in multi-family buildings, up from 1,697 in 1990, and 1,332 were mobile homes. Owner-occupied homes fell from 5,421 in 2000 to 3,718, while rented ones rose from 2,612 to 3,202. There were also 1,841 vacant units. The data is several years old now. It still points to some useful habits. If you own a rental, or a house that sits empty for part of the year, have someone look at the ceilings and the attic after heavy rain, because nobody else may notice a slow leak. If you are buying a home that has been vacant, get the roof checked before closing and ask the building office for its permit history.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2017/CITYLIMITS_2017/LEESBURG.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Leesburg"
+  }
+ ]
+}

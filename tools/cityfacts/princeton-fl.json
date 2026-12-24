@@ -1,0 +1,27 @@
+{
+ "key": "Princeton|FL",
+ "office": "Miami-Dade County, Herbert S. Saffir Permitting and Inspection Center",
+ "src": "https://www.miamidade.gov/global/economy/building/roofing-permits.page",
+ "src_name": "Miami-Dade County, Roofing Permits",
+ "facts": [
+  "Princeton is unincorporated, so Miami-Dade County handles roofing permits, and every one needs the Uniform Roofing Permit Application.",
+  "Replacing an existing roof may also call for hurricane retrofits or a second water barrier, and single-family homes have their own affidavits for this.",
+  "Plan review needs a ridge vent calculation, and the soffit vents must match or exceed the ridge vents.",
+  "Contractors must give the owner a notice about common job site conditions."
+ ],
+ "faq": "Yes. Princeton is unincorporated, so your roofing permit comes from Miami-Dade County.",
+ "notes": [
+  {
+   "h": "From about 2,100 homes to nearly 10,000 in 30 years",
+   "p": "Few places in South Dade have grown like Princeton. A University of Florida GeoPlan Center report, based on Census data, counts 2,082 housing units in 1990 and 3,097 in 2000. By 2010 there were 6,883, and the 2016-2020 survey put the figure at 9,954. Most of them, 8,474, were single-family homes. Multi-family units almost tripled between 2010 and 2020, from 478 to 1,423, while mobile homes fell to 56. In other words, more than two thirds of the homes counted in 2020 were added after 2000. That matters because houses built in one phase tend to need new roofs at about the same time. If neighbors on your street are replacing theirs, get yours checked, even if you see no leak. Ask for the original permit date, since that is a better guide than the year you moved in. In a planned community, read the association rules on tile color and profile before you sign a contract. These are survey estimates, and more homes may have been built since.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2020/CENPLACE2020/4886_Princeton_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Princeton CDP"
+  },
+  {
+   "h": "A sawmill town beside the railroad",
+   "p": "Princeton began as a stop on the Florida East Coast Railroad in the early 1900s. A Florida International University community profile says it was named after Princeton University by a graduate who ran a sawmill and lumber company there. The mill sold wood to Miami, the Florida Keys and Cuba until the local timber ran out in 1923. For a long time the area was counted together with its neighbor. The 1980 Census had one place called Naranja-Princeton, and the two were split in 1990. In 2003, a public planning session picked out a town center near the busway station at SW 248th Street and US 1. Residents also asked that the county's urban growth line stay where it was. So an old house near the tracks and a newer one in a subdivision can share the same place name. Do not guess at a roof from the zip code. With an older house, ask the roofer to check the deck and rafters from the attic before quoting, and to list a price per sheet for replacing bad wood.",
+   "src": "https://etap.fiu.edu/etap/reports/princeton/",
+   "src_name": "Florida International University, community profile: Princeton"
+  }
+ ]
+}

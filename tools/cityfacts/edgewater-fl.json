@@ -1,0 +1,27 @@
+{
+ "key": "Edgewater|FL",
+ "office": "City of Edgewater Building and Permitting",
+ "src": "https://cityofedgewater.org/ds/webform/re-roof-contractor-permit",
+ "src_name": "City of Edgewater, Re-Roof Contractor Permit",
+ "facts": [
+  "Edgewater has its own online re-roof permit form for contractors, and it says no work may begin before the permit is issued.",
+  "The form includes a nailing affidavit: a licensed roofing contractor must personally inspect the roof deck nailing and decide if it meets the Florida Building Code.",
+  "Manufacturer installation instructions and product approval numbers must be available at the job site for the inspector. Products may have to come off if approval cannot be shown.",
+  "The form says a Notice of Commencement must be recorded and posted on the job site before the first inspection."
+ ],
+ "faq": "Yes, Edgewater has a re-roof permit, and the city's form says no work may start until it is issued.",
+ "notes": [
+  {
+   "h": "November 2026 flooding near Pine Tree Drive",
+   "p": "Edgewater declared a local state of emergency after heavy rain flooded neighborhoods in November 2026. Local TV station Spectrum News 13 reported that water got into homes and that several families had to be rescued. Its video from near Pine Tree Drive showed the area surrounded by water. One homeowner told the station that the house had flooded three times in a little over nine years, with about 12 inches of water inside. The city had set out three pumps on November 12 and lowered Duck Lake before the rain. It had also begun dredging the outlet of the 18th Street Canal in May, and it said that work helped move water to the Indian River Lagoon. If your house took on water, do not forget the roof. A wet wall can hide a slow leak from above. Look in the attic for damp insulation and dark wood before new drywall goes up. Take dated photos of roof stains and flood lines separately, because the two kinds of damage may be handled under different insurance policies.",
+   "src": "https://mynews13.com/fl/orlando/news/2026/11/23/edgewater-residents-clean-up-after-flooding-from-historic-rain-event",
+   "src_name": "Spectrum News 13, Edgewater residents clean up after flooding from historic rain event"
+  },
+  {
+   "h": "A city of single-family houses, with fewer mobile homes",
+   "p": "Most homes in Edgewater are single-family houses. A University of Florida GeoPlan Center report, built on Census data, counts 7,834 single-family units out of 8,931 homes in the 2019-2023 survey period. In 1990 there were 4,570 single-family units and 6,753 homes in all. Much of that growth came before 2010, when the single-family count had already reached 7,145. Mobile homes went the other way. The report shows 1,363 in 2000 and 749 in 2019-2023. These are survey estimates, so treat small changes with care. The report does not give the age of any roof, and the age of a house does not tell you either. A house from the 1990s could be on its first, second or third roof by now. Ask the seller or the city for the last roof permit, and note the year. Owners of mobile homes should look for a roofer who works on them often, since the framing is lighter than on a site-built house and the repair methods differ.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2023/CENPLACE2023/9383_Edgewater_city.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Edgewater city"
+  }
+ ]
+}

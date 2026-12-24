@@ -1,0 +1,27 @@
+{
+ "key": "Brent|FL",
+ "office": "Escambia County Building Services",
+ "src": "https://myescambia.com/docs/default-source/sharepoint-building-services/buildingservicesfaqs.pdf",
+ "src_name": "Escambia County Building Services, FAQs",
+ "facts": [
+  "Brent is unincorporated, so building permits come from Escambia County.",
+  "County guidance is to apply for and receive the permit before covered work begins.",
+  "New shingles usually cannot go over the original ones, so expect the old layer to come off.",
+  "A county permit expires if the job sits dormant for six months."
+ ],
+ "faq": "Plan on one: Brent is unincorporated, so roof work falls under Escambia County, which requires the permit in hand before covered work begins.",
+ "notes": [
+  {
+   "h": "Rentals now outnumber owner-occupied homes",
+   "p": "Brent has gone from a place of mostly homeowners to one with slightly more renters. A University of Florida GeoPlan Center report built on Census data shows 4,491 owner-occupied homes in 1990 and 3,719 in the 2017 to 2021 survey. Rented homes rose from 2,883 to 3,917 over the same years. Another 1,105 units were vacant, up from 699. The total count hardly moved, from 8,074 to 8,742, so most of the change is in how existing homes are used. Single-family houses are still the largest group, at 5,952. This affects roofs in simple ways. An empty house can leak for months with nobody there to notice, so owners of vacant property should have someone look inside after heavy rain. Renters should report a stain in writing and add a dated photo. Landlords should keep one folder per address with the roof's age, permit number and repair bills. If you are buying a former rental, don't rely on the listing for the roof's age. Ask the county for the permit record.",
+   "src": "https://www.geoplan.ufl.edu/agol/archived_content/ACS_2021/CENPLACE2021/6853_Brent_CDP.pdf",
+   "src_name": "University of Florida GeoPlan Center, Sociocultural Data Report: Brent CDP"
+  },
+  {
+   "h": "A county roof program that depends on your address",
+   "p": "Escambia County's redevelopment agency has an Income Based Roof Program, and a Brent homeowner should start by checking the map. It only covers homes inside the county's designated redevelopment area, so two houses with the same zip code may get different answers. For those that qualify, it is a one-time roof replacement that can cover up to the full cost, depending on income. You don't hire the roofer. The agency supplies a licensed and insured contractor. The applicant must own the home, have a homestead exemption and use the property as a residence. Late property taxes, open code violations and judgment liens all rule you out. Money comes from local tax increment funds and is given out first come, first served while it lasts. The page we read does not say if funds are available now. Call 850-595-3217, give your street address, and ask about both the boundary and the budget before you fill anything in. If your roof is leaking today, pay for a temporary repair and keep the receipt while you wait for an answer.",
+   "src": "https://myescambia.com/our-services/neighborhood-human-services/community-redevelopment-agencies/programs-and-services/residential-programs/income-based-roof-program",
+   "src_name": "Escambia County Community Redevelopment Agency, Income Based Roof Program"
+  }
+ ]
+}
