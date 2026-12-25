@@ -1,0 +1,34 @@
+{
+ "key": "Hacienda Heights|CA",
+ "office": "Los Angeles County Public Works, Building and Safety",
+ "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+ "src_name": "Los Angeles County Public Works, Building Code Manual 1512 Article 1, Reroofing (April 1, 2025)",
+ "facts": [
+  "Hacienda Heights is unincorporated, so Los Angeles County's building rules apply, not a city's.",
+  "The county's reroofing manual calls for permit fees, and for plan check where it applies.",
+  "An old roof can stay under a new one only if there is no more than one layer of certain coverings, such as asphalt shingles, and the framing can carry the added weight.",
+  "Clay or concrete tile has to be removed before reroofing.",
+  "Wood shakes and wood shingles are prohibited for reroofing in Very High Fire Hazard Severity Zones."
+ ],
+ "faq": "Yes. Hacienda Heights is unincorporated, and Los Angeles County's reroofing manual requires a building permit, with plan check where it applies.",
+ "notes": [
+  {
+   "h": "Fire zones reach into many parts of the community",
+   "p": "Hacienda Heights covers 11.86 square miles, with the Puente Hills along its southern side. Los Angeles County's draft area plan for the East San Gabriel Valley says many portions of the community fall in Very High Fire Hazard Severity Zones. The plan describes mostly single-family homes in a suburban pattern that grew out of the building boom after World War II. So this is not just a concern for a few houses on ridges. The draft gives no count of homes inside the zone, and it was a public review version, so look up your own address on the current state or county fire map before you choose a roof. The answer changes what you can install. The county's reroofing manual, listed on this page, bars wood shakes and shingles in those zones. Ask roofers for the fire class of the whole roof assembly, not only the top layer. Also ask how they will close gaps at the eaves, where windblown embers can get in.",
+   "src": "https://planning.lacounty.gov/wp-content/uploads/2023/06/ESGVAP_8-6_HH.pdf",
+   "src_name": "Los Angeles County Planning, East San Gabriel Valley Area Plan public review draft, Section 8.6 Hacienda Heights"
+  },
+  {
+   "h": "If you have solar, plan for a second permit",
+   "p": "Taking panels off to reroof is treated as its own job in unincorporated Los Angeles County, which includes Hacienda Heights. The county's April 2025 reroofing manual says that putting a removed rooftop solar system back needs a separate permit, on top of the building permit for the roof. Solar water heaters and panels built into the roofing itself are handled differently. Paperwork matters here. If you don't have the earlier solar plans, the contractor has to supply photos or video of the system taken before it comes down. Once the panels are on the ground, that chance is gone. The solar permit also includes a fee for a one-hour inspection. Before you sign, settle who removes the panels, who stores them, who puts them back and who pulls each permit. Dig out your original solar plans now, and ask the solar company whether moving the panels affects your warranty. If the roof is near the end of its life, reroof before you add solar.",
+   "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+   "src_name": "Los Angeles County Public Works, Building Code Manual 1512 Article 1, Reroofing (April 1, 2025)"
+  },
+  {
+   "h": "Homes from the 1970s, and steep lots to the south",
+   "p": "The county adopted the Hacienda Heights Community Plan on May 24, 2011. Its history section says development picked up in the 1970s, after an earlier period of individually designed homes that ran from modest farmhouses to elaborate buildings. A house from the 1970s is now around 50 years old, so it has likely had at least one new roof. The plan also points to slopes steeper than 25 percent in the southern part of the community. Extra hillside rules cover new development on that kind of land. The plan's rules are about building and land use, not about swapping shingles, but a steep lot still affects a roofing job. Ask where the crew will put the dumpster and how materials will reach the roof. Check where the downspouts empty, too. On a slope, roof water should go to a proper drain and not pour onto the bank below the house. Have the roofer note any blocked or loose gutters in the bid.",
+   "src": "https://planning.lacounty.gov/wp-content/uploads/2022/10/Hacienda-Heights-Community-Plan.pdf",
+   "src_name": "Los Angeles County Planning, Hacienda Heights Community Plan (2011)"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "key": "Novato|CA",
+ "office": "City of Novato Building Division",
+ "src": "https://novato.org/government/community-development/building-division/how-to-get-a-building-permit/minor-permits-plans-not-required",
+ "src_name": "City of Novato, Minor Permits - Plans Not Required",
+ "facts": [
+  "Novato lists reroofs among the minor permits that do not need plans.",
+  "The reroof section requires Class A roofing materials and says a radiant barrier is required.",
+  "The Residential California Energy Form is no longer required for reroofs.",
+  "A contractor pulling a minor permit needs a City of Novato business license and proof of workers' compensation.",
+  "Smoke detectors and carbon monoxide alarms are required on all permits valued above $1,000."
+ ],
+ "faq": "Yes. Novato handles reroofs as a minor permit that does not need plans, and it requires Class A roofing materials.",
+ "notes": [
+  {
+   "h": "When a Novato roof can use the express permit",
+   "p": "Novato has a faster lane for simple roof jobs, but not every house fits it. The city's Residential Express Permit covers a like-for-like reroof with no change to the roof pitch. Approval is instant once the application and payment go through online. Two limits matter. First, a roof that already has solar panels does not qualify. Second, homeowners cannot use this route themselves. Only licensed contractors and qualified permit agents with a valid state contractor license can get an express permit, and the contractor also needs a current Novato business license. Work outside those limits goes through the standard building permit process instead. So if you have panels, or you want to change the slope while the old roof is off, tell bidders at the start and ask how much time they have allowed for the permit. Ask each one which of the two routes they plan to use, and get a copy of the issued permit before anyone starts tearing off the old roof.",
+   "src": "https://www.novato.gov/government/community-development/building-division/residential-express-permits",
+   "src_name": "City of Novato, Residential Express Permits"
+  },
+  {
+   "h": "Wildfire grants start with a home assessment",
+   "p": "Help with wildfire work in Novato comes through the Novato Fire Protection District, not through Fire Safe Marin, which only lists the programs. Fire Safe Marin says the district offers financial assistance for approved mitigation projects, and warns that funding, eligible projects and application rules can change. Its page gives no dollar amounts and does not say that roof work is covered, so ask the district before you count on it. The usual order across the county's programs is worth knowing. Most require a recent wildfire risk assessment first. Projects are generally limited to what your own Wildfire Risk Report recommends. Money is usually paid back after approved work is finished and the paperwork is in. That means a new roof you have already paid for may be hard to fit in later. Novato residents can book an assessment through StopWildfire.net/residential. If you are planning a reroof, book it before you sign a contract, and ask the assessor to look at the roof edges, gutters and vents.",
+   "src": "https://firesafemarin.org/programs/grant-opportunities/",
+   "src_name": "Fire Safe Marin, Grant Opportunities"
+  }
+ ]
+}
