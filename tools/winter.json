@@ -5,7 +5,7 @@
   "office": "Reno, NV",
   "start": "2026-12-26T04:00:00-08:00",
   "end": "2026-12-26T22:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM TO 10 PM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THIS MORNING",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM TO 10 PM PST SATURDAY",
   "counties": [
    "Greater Lake Tahoe Area"
   ],
@@ -41,7 +41,155 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3370001d4cb62708d17f4510c2519735b1a00156.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7bfac22c96715b48ee099d2f8bdf27d3992e0987.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7bfac22c96715b48ee099d2f8bdf27d3992e0987.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2"
+  ]
+ },
+ {
+  "slug": "2026-12-26-high-wind-warning-seattle-wa",
+  "event": "High Wind Warning",
+  "office": "Seattle, WA",
+  "start": "2026-12-26T00:00:00-08:00",
+  "end": "2026-12-26T11:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM MIDNIGHT TONIGHT TO 11 AM PST SATURDAY",
+  "counties": [
+   "Foothills and Valleys of Pierce and Southern King Counties",
+   "Foothills and Valleys of Snohomish and Northern King Counties",
+   "Foothills and Valleys of Central King County"
+  ],
+  "cities": [
+   [
+    "Auburn",
+    "WA"
+   ],
+   [
+    "Bellevue",
+    "WA"
+   ],
+   [
+    "Bothell",
+    "WA"
+   ],
+   [
+    "Burien",
+    "WA"
+   ],
+   [
+    "Edmonds",
+    "WA"
+   ],
+   [
+    "Everett",
+    "WA"
+   ],
+   [
+    "Federal Way",
+    "WA"
+   ],
+   [
+    "Kent",
+    "WA"
+   ],
+   [
+    "Kirkland",
+    "WA"
+   ],
+   [
+    "Lakewood",
+    "WA"
+   ],
+   [
+    "Marysville",
+    "WA"
+   ],
+   [
+    "Redmond",
+    "WA"
+   ],
+   [
+    "Renton",
+    "WA"
+   ],
+   [
+    "Sammamish",
+    "WA"
+   ],
+   [
+    "Seattle",
+    "WA"
+   ],
+   [
+    "Shoreline",
+    "WA"
+   ],
+   [
+    "South Hill",
+    "WA"
+   ],
+   [
+    "Tacoma",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.353ffa98d1090a1bdf6c31b12361ffe20c721009.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.353ffa98d1090a1bdf6c31b12361ffe20c721009.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.353ffa98d1090a1bdf6c31b12361ffe20c721009.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-25-winter-storm-warning-sacramento-ca",
+  "event": "Winter Storm Warning",
+  "office": "Sacramento, CA",
+  "start": "2026-12-25T12:08:00-08:00",
+  "end": "2026-12-26T22:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST SATURDAY",
+  "counties": [
+   "Western Shasta County Mountains Above 3000 ft",
+   "Western Shasta County Foothills Between 1000-3000 ft",
+   "Shasta Lake Area and Interstate 5 Between 1000-3000 ft",
+   "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+   "Burney Basin",
+   "Tehama County Coast Range Above 3000 ft",
+   "Glenn and Colusa County Coast Range Above 3000 ft",
+   "Lassen Volcanic National Park",
+   "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+   "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
+   "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
+   "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
+   "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
+   "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
+   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+  ],
+  "cities": [
+   [
+    "Chico",
+    "CA"
+   ],
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Redding",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.001.1"
   ]
  },
  {
