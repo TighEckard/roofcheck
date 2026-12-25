@@ -1,0 +1,28 @@
+{
+ "key": "Rogers|AR",
+ "office": "City of Rogers Building Inspections",
+ "src": "https://www.rogersar.gov/FAQ.aspx?QID=373",
+ "src_name": "City of Rogers, FAQs: When is a permit required?",
+ "facts": [
+  "The city's list of work needing a permit includes structural remodels and repairs. It does not name re-roofing either way, so call (479) 621-1100 to confirm.",
+  "Owners may do building work on their main residence themselves, but they still need permits and inspections.",
+  "Starting work without a required permit brings a penalty fee.",
+  "Emergency work after hours or on a weekend can start without a permit, but one is required by the next business day.",
+  "A permit is void if work does not start within 6 months."
+ ],
+ "faq": "Call (479) 621-1100 before you start: Rogers requires permits for structural repairs, but its published list does not say whether a plain re-roof needs one.",
+ "notes": [
+  {
+   "h": "The May 2024 tornado was over a mile wide",
+   "p": "In the dark early hours of Sunday, May 26, 2024, an EF2 tornado crossed Rogers. The National Weather Service survey, as reported by a Little Rock TV station, starts it at 1:46 a.m. in Bentonville, along SE Walton Boulevard. It widened after crossing I-49 and was more than 1.5 miles wide near South Dixieland Road and Highway 94. The path ran 7.4 miles, with peak winds put at 115 to 125 mph. Hundreds of homes and businesses were damaged or destroyed. South of the track, straight-line winds of up to 80 to 100 mph did their own damage in places. So a house outside the worst blocks may still have taken strong wind. If nobody has been up to look at yours since, ask for photos of the ridge, the edges and each slope, and check for shingles that lift easily because the seal has broken. If you are buying here, ask the seller what was repaired after the storm, who did it, and whether the work covered the whole roof or one side.",
+   "src": "https://thv11.com/article/weather/severe-weather/nws-confirms-4-tornadoes-benton-county/527-5837500b-7047-4892-b081-eba302fb43a3",
+   "src_name": "THV11, NWS survey of the Benton County tornadoes"
+  },
+  {
+   "h": "What Rogers asks of a contractor pulling a permit",
+   "p": "Rogers publishes what a contractor must show to get a permit, and you can use it as a checklist. For residential building projects over $2,000, the city requires an Arkansas state contractor's license. It wants a certificate of general liability insurance. It also wants a current business license from an Arkansas city, and a company based in Rogers needs the Rogers one. The page does not mention roofing by name, so ask Building Inspections how it applies to your job. Even so, few full roof replacements cost less than $2,000, which makes the state license a fair thing to ask for on day one. Get the license number and look it up yourself with the state board rather than trusting a copy. Have the insurance certificate sent to you by the agent, and check that the dates cover your job. This matters most after a big storm, when crews arrive from other states. Someone who balks at any of these three papers has told you what you need to know.",
+   "src": "https://www.rogersar.gov/1501/Contractor-Licensing-Requirements",
+   "src_name": "City of Rogers, Contractor Licensing Requirements"
+  }
+ ]
+}
