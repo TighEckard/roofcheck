@@ -5,7 +5,7 @@
   "office": "Reno, NV",
   "start": "2026-12-26T04:00:00-08:00",
   "end": "2026-12-26T22:00:00-08:00",
-  "headline": "WINTER WEATHER ADVISORY REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 10 AM PST FRIDAY... ...WINTER STORM WARNING IN EFFECT FROM 4 AM TO 10 PM PST SATURDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 AM TO 10 PM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THIS MORNING",
   "counties": [
    "Greater Lake Tahoe Area"
   ],
@@ -40,7 +40,103 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3370001d4cb62708d17f4510c2519735b1a00156.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3370001d4cb62708d17f4510c2519735b1a00156.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7bfac22c96715b48ee099d2f8bdf27d3992e0987.002.1"
+  ]
+ },
+ {
+  "slug": "2026-12-25-winter-storm-warning-seattle-wa",
+  "event": "Winter Storm Warning",
+  "office": "Seattle, WA",
+  "start": "2026-12-25T03:43:00-08:00",
+  "end": "2026-12-25T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST THIS AFTERNOON",
+  "counties": [
+   "Cascades of Whatcom and Skagit Counties",
+   "Cascades of Snohomish and Northern King Counties",
+   "Cascades of Southern King County",
+   "Cascades of Pierce and Lewis Counties"
+  ],
+  "cities": [
+   [
+    "Auburn",
+    "WA"
+   ],
+   [
+    "Bellevue",
+    "WA"
+   ],
+   [
+    "Bellingham",
+    "WA"
+   ],
+   [
+    "Bothell",
+    "WA"
+   ],
+   [
+    "Burien",
+    "WA"
+   ],
+   [
+    "Edmonds",
+    "WA"
+   ],
+   [
+    "Everett",
+    "WA"
+   ],
+   [
+    "Federal Way",
+    "WA"
+   ],
+   [
+    "Kent",
+    "WA"
+   ],
+   [
+    "Kirkland",
+    "WA"
+   ],
+   [
+    "Lakewood",
+    "WA"
+   ],
+   [
+    "Marysville",
+    "WA"
+   ],
+   [
+    "Redmond",
+    "WA"
+   ],
+   [
+    "Renton",
+    "WA"
+   ],
+   [
+    "Sammamish",
+    "WA"
+   ],
+   [
+    "Seattle",
+    "WA"
+   ],
+   [
+    "Shoreline",
+    "WA"
+   ],
+   [
+    "South Hill",
+    "WA"
+   ],
+   [
+    "Tacoma",
+    "WA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1db169b93d33242ad49c12966b05a45161bca70.001.1"
   ]
  },
  {
