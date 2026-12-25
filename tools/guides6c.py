@@ -328,7 +328,7 @@ G6C = [
  "Safety-first guidance for building owners, property managers and homeowners in snow country.",
  """<div class="callout quick"><b>Quick answer:</b> Snow weight varies enormously: one foot of fresh snow weighs about 3 pounds per square foot when light and dry, up to about 21 pounds per square foot when wet and heavy, and one foot of ice about 57. Warning signs of overload include sagging ceilings or sprinkler lines, popping or creaking sounds, and doors or windows that suddenly stick. If you see them, get everyone out of the building and call a structural engineer. Don't go up on a loaded roof yourself; FEMA recommends removing snow from the ground where possible and hiring a professional roofing contractor otherwise. <span class="src">Source: """ + _FEMA_SNOW + """.</span></div>
 <h2>How much does snow on a roof weigh?</h2>
-<p>Depth alone doesn't tell you the load. Water content does. FEMA gives these figures per foot of depth:</p>
+<p>Depth alone doesn't tell you the load. Water content does. FEMA gives these figures:</p>
 <table><thead><tr><th>Type</th><th>Approximate weight</th></tr></thead><tbody>
 <tr><td>Light, dry fresh snow (1 ft deep)</td><td>About 3 lb per square foot</td></tr>
 <tr><td>Wet, heavy fresh snow (1 ft deep)</td><td>Up to about 21 lb per square foot</td></tr>
@@ -336,7 +336,15 @@ G6C = [
 <tr><td>Ice (1 ft thick)</td><td>About 57 lb per square foot</td></tr>
 </tbody></table>
 <p class="src">Source: """ + _FEMA_SNOW + """.</p>
-<p>Rain on top of existing snow is a classic danger: the snowpack soaks it up like a sponge and the weight jumps without the depth changing much. Snow that melts and refreezes into ice layers adds weight too.</p>
+<h3>A quick way to turn inches into pounds</h3>
+<p>One inch of water weighs about 5 pounds per square foot, so count how much water is up there:</p>
+<ul>
+<li><b>10 to 12 inches of average fresh snow</b> is about 5 pounds per square foot. Wet, heavy snow can weigh four times that.</li>
+<li><b>3 to 5 inches of old, packed snow</b> is about 5 pounds per square foot.</li>
+<li><b>1 inch of ice</b> is about 5 pounds per square foot.</li>
+</ul>
+<p>Two feet of old snow under two feet of new snow can reach about 60 pounds per square foot. <span class="src">Source: <a href="https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal" rel="nofollow noopener">Maine Emergency Management Agency, citing IBHS</a>.</span></p>
+<p><b>Rain on snow</b> is the classic trap. The snowpack soaks the rain up like a sponge, so the weight jumps while the depth hardly changes. If heavy rain is forecast on a deep snowpack, clear the drains and call your snow contractor before it starts.</p>
 <h2>Where snow loads get dangerous: drifts</h2>
 <p>Snow rarely sits evenly. Wind strips it off open areas and piles it up in the "shadow" of anything that sticks up. FEMA lists these common drift spots:</p>
 <ul>
@@ -367,6 +375,7 @@ G6C = [
 <li><b>Hire a licensed, insured professional roofing contractor</b> for anything that requires going on the roof. FEMA calls this highly recommended. Crews should follow OSHA rooftop rules and use fall protection.</li>
 <li><b>Never send untrained staff or tenants onto a loaded roof,</b> and never go up yourself during or after a big storm.</li>
 </ol>
+<p>Sending your own employees up makes you responsible for their safety. Massachusetts, for one, requires fall protection even on flat roofs unless a railing protects the whole edge, guarded skylights, and at least 10 feet between workers or ladders and power lines. The employer also has to judge whether the roof can hold the crew. <span class="src">Source: <a href="https://www.mass.gov/doc/safety-requirements-for-removing-snow-from-rooftops/download" rel="nofollow noopener">Massachusetts Department of Labor Standards</a>.</span></p>
 <p>Practices professionals should follow, per FEMA:</p>
 <ul>
 <li>Remove drifted snow first, at parapets, roof steps and around equipment, then clear the rest working along the direction of the main structural members.</li>
@@ -378,13 +387,31 @@ G6C = [
 </ul>
 <p class="src">Source: """ + _FEMA_SNOW + """.</p>
 <h2>Design snow loads and ASCE 7, in general terms</h2>
-<p>Building codes in the U.S. base roof snow design on the ASCE 7 standard, <i>Minimum Design Loads for Buildings and Other Structures</i>, as adopted by the local building code. In general terms:</p>
-<ul>
-<li>The engineer starts with a <b>ground snow load</b> for the site, which varies widely by location and elevation.</li>
-<li>That is converted to a <b>roof snow load</b> using factors for wind exposure, how warm the roof stays, the building's use and roof slope.</li>
-<li>Extra loads are added for <b>drifts</b> at parapets, roof steps and rooftop equipment, for <b>sliding snow</b>, and for <b>rain on snow</b> where it applies.</li>
-</ul>
+<p>Building codes base roof snow design on the ASCE 7 standard. The engineer starts with the <b>ground snow load</b> for the site and converts it to a <b>roof snow load</b> using wind exposure, roof slope, how warm the roof stays and how the building is used. Then come extra loads for drifts, sliding snow and rain on snow.</p>
+<h3>Snow load numbers in Massachusetts and New Jersey</h3>
+<p>Massachusetts publishes a table by town. These are in pounds per square foot:</p>
+<table><thead><tr><th>Town</th><th>Ground snow load</th><th>Lowest flat roof design load</th></tr></thead><tbody>
+<tr><td>Worcester</td><td>50</td><td>35</td></tr>
+<tr><td>Lowell</td><td>50</td><td>30</td></tr>
+<tr><td>Boston</td><td>40</td><td>30</td></tr>
+<tr><td>Springfield</td><td>35</td><td>35</td></tr>
+<tr><td>Plymouth</td><td>30</td><td>30</td></tr>
+<tr><td>Nantucket</td><td>25</td><td>25</td></tr>
+</tbody></table>
+<p>The design load is the larger of the calculated figure and the number in the last column. Sites well above a town's average elevation use a higher ground load. <span class="src">Source: <a href="https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download" rel="nofollow noopener">Massachusetts building code, 10th edition, Table 1604.11</a>.</span></p>
+<p>New Jersey dropped its old statewide list. Most counties now look up the exact address in the ASCE Hazard Tool. Where the tool says a site needs a case study, the state gives these ground loads: Sussex 50, Passaic 40, Morris, Warren and Hunterdon 35, and Somerset 30. <span class="src">Source: <a href="https://www.nj.gov/dca/codes/publications/pdf_bulletins/b_19_1.pdf" rel="nofollow noopener">NJ DCA Bulletin 19-1, revised November 2026</a>.</span></p>
+<p>By the rule of thumb above, 30 pounds per square foot is 5 to 6 feet of average fresh snow, 18 to 30 inches of old packed snow, or only about 17 inches of the wettest fresh snow. That is our arithmetic for a sound roof with an even load, not a safe limit. Drifts, rot, rust or added equipment can make the real limit much lower.</p>
 <p>Older buildings were designed to the standards of their day, and later additions, new rooftop units or solar panels can change how snow drifts and how much load the roof carries. For existing buildings, IBHS recommends having a structural engineer determine the roof's snow load threshold, then comparing estimated snow loads against it during winter. <span class="src">Source: """ + _IBHS_COMM + """.</span> FEMA also recommends consulting a licensed professional engineer if the design snow load is unknown or drawings aren't available. <span class="src">Source: """ + _FEMA_SNOW + """.</span></p>
+<h2 id="solar">Solar panels and snow on a flat roof</h2>
+<p>Panels are a permanent weight, and they change where snow settles. Both need checking before the array goes up:</p>
+<ul>
+<li><b>Two checks, not one.</b> Portland, Oregon, for example, wants the existing roof checked with and without the array, including the point loads where the racking stands, and says drifts created by the panels must be considered. <span class="src">Source: <a href="https://www.portland.gov/ppd/solar-development/structural-engineering/structural-design-requirements-solar-installations" rel="nofollow noopener">City of Portland, Oregon</a>.</span></li>
+<li><b>Low racking causes less drifting.</b> Chicago's guidelines let designers skip panel drift when the highest edge is 18 inches or less above the roof. Taller racks need a licensed professional to work out the drift. <span class="src">Source: <a href="https://www.chicago.gov/content/dam/city/depts/bldgs/general/Solar/Photovoltaic_Guidelines.pdf" rel="nofollow noopener">City of Chicago solar guidelines</a>.</span></li>
+<li><b>Ballast uses up spare capacity.</b> Racks held down with concrete blocks weigh more than racks fastened to the structure, which matters most on roofs designed close to their snow load.</li>
+<li><b>Plan the snow crew's path.</b> Leave clear lanes to the drains, hatches and roof steps, where drifts have to come off first.</li>
+</ul>
+<p>If the roof needs replacing as well, one engineer's visit can cover the snow load, new insulation and the array. See <a href="/commercial-roof-replacement-cost/#solar">roof and solar on commercial buildings</a>.</p>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Get a roof checked for snow and solar &rarr;</a></p>
 <h2>When to call an engineer</h2>
 <ul>
 <li>You see any of the warning signs above.</li>
@@ -402,6 +429,8 @@ G6C = [
 <li>Write a simple plan: who monitors snow depth, who watches for warning signs, and who decides to evacuate.</li>
 </ol>
 <p><b>Homeowners in snow country:</b> the same warning signs apply. Use a roof rake from the ground, never climb onto a snowy roof, and see our guide to <a href="/ice-dams/">ice dams</a> and <a href="/sagging-roof/">sagging roofs</a>.</p>
+<h2>Does insurance cover snow damage to a commercial roof?</h2>
+<p>The common "special form" commercial policy lists the weight of snow, ice or sleet among its specified causes of loss. It leaves out wear and tear, rust, decay and poor maintenance, so an old sagging roof can turn into an argument. Photos from a fall inspection help you show the roof was sound. <span class="src">Source: <a href="https://ogs.ny.gov/system/files/documents/2021/09/cp10300917-sample.pdf" rel="nofollow noopener">ISO form CP 10 30 09 17 (sample)</a>.</span> Your own policy decides, so read it or ask your agent. See <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
 <h2>After the snow melts</h2>
 <p>Heavy snow seasons can leave punctures from shovels, crushed insulation, split seams and stressed framing. Once it is safe, have the roof inspected. Request a <a href="#quote">free roof inspection</a> below and Bedrock Roof will connect you with an independent local roofer.</p>""",
  "Snow load", "roofsky",
@@ -409,6 +438,8 @@ G6C = [
   ("What are the signs a roof may collapse from snow?", "Sagging ceilings or sprinkler lines, popping or creaking sounds, sagging deck or trusses, doors that stick and new cracks in walls. If you see them, evacuate and call a structural engineer."),
   ("Should I shovel snow off my flat roof?", "Not yourself. FEMA recommends removing snow from the ground where possible and hiring a licensed, insured roofing contractor for rooftop removal, leaving about 2 inches of snow to protect the roof."),
   ("Where does snow drift on a commercial roof?", "Next to parapets, where a low roof meets a taller wall, around rooftop equipment and on the downwind side of ridges. Drifts should be removed first."),
+  ("How many inches of snow is 30 pounds per square foot?", "It depends on the snow: about 17 inches of very wet fresh snow, 18 to 30 inches of old packed snow, 5 to 6 feet of average fresh snow, or 6 inches of ice. These are rules of thumb. Drifts and rain on snow can reach the same weight at a much lower depth."),
+  ("Can a flat roof hold solar panels and snow?", "Often, but an engineer has to check. The roof must carry the panels, the racking and the design snow load together, plus any drift the panels cause. Low racking causes less drifting than tall tilted racks."),
   ("What is ASCE 7 snow load?", "ASCE 7 is the national standard that building codes use for design loads. It starts with a site's ground snow load and adjusts for exposure, temperature, building use, slope, drifts and sliding snow.")],
  "Snow weight, drifts, warning signs and safe removal.",
  ["/commercial-roof-drainage/", "/ice-dams/", "/sagging-roof/", "/commercial-roof-maintenance/"]),
