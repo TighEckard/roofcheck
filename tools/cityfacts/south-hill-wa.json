@@ -1,0 +1,27 @@
+{
+ "key": "South Hill|WA",
+ "office": "Pierce County Development Center (South Hill is unincorporated)",
+ "src": "https://www.piercecountywa.gov/2943/Frequently-Asked-Questions",
+ "src_name": "Pierce County, Frequently Asked Questions (building permits)",
+ "facts": [
+  "Pierce County does not require a building permit to re-roof a home or private garage if the slope is greater than 2 in 12 and all roof coverings together weigh no more than 7.5 pounds per square foot.",
+  "The exemption does not cover replacing roof sheathing.",
+  "The county points homeowners to its Work Exempt from Building Permit Guide for other exempt work.",
+  "The Development Center information line is (253) 798-3739."
+ ],
+ "faq": "Usually not: Pierce County exempts re-roofing a home when the slope is greater than 2 in 12 and all roof coverings total 7.5 pounds per square foot or less, but the exemption does not apply to replacing roof sheathing.",
+ "notes": [
+  {
+   "h": "Snow load: 700 feet is the line that matters",
+   "p": "South Hill has no city hall of its own, so Pierce County's code sets the snow numbers. For sites at elevations up to 700 feet, the county code gives a ground snow load of 25 pounds per square foot. Sites above 700 feet are treated separately, so look up the elevation of your own lot and don't rely on a neighbor's figure. The roof's design snow load is worked out from that ground number. The section amends the International Building Code, so ask the county how it applies to your house. For a plain shingle swap this may never come up. It starts to matter when the weight on the frame changes, for example if you want to go from light shingles to concrete tile, or add solar panels. It also matters if you plan to turn a covered patio into a room. In those cases, ask for a framing check first, and have the designer write down the snow load used. Older patio covers and carports deserve the same question, since heavy, wet snow can test them first.",
+   "src": "https://pierce.county.codes/PCC/17C.20.170",
+   "src_name": "Pierce County Code 17C.20.170, Ground Snow Loads"
+  },
+  {
+   "h": "County repair help lists roofs, but expect a long wait",
+   "p": "Because South Hill sits outside any city, owners here look to the county for repair help. Pierce County's Home Repair Program describes its work as no-cost home repairs, paid for with a federal Community Development Block Grant. Roof repairs are on the list, along with plumbing, siding, decks and changes for disability access. Tree removal is not covered, which is worth knowing if a leaning fir is the real threat to your roof. The program serves the county outside Tacoma and Lakewood. You must have owned and lived in the home for at least a year. The county page also sets a limit of $531,050 on the home's assessed value and $25,000 on liquid assets, and an online tool checks income. The program year opens July 1 and runs until the money is gone. From application to finished repair takes about 12 to 18 months, so an active leak needs a temporary fix in the meantime. Call 253-798-6949 to ask whether funds remain, and confirm the limits, since they can change.",
+   "src": "https://www.piercecountywa.gov/1283/Home-Repairs",
+   "src_name": "Pierce County, Home Repairs"
+  }
+ ]
+}

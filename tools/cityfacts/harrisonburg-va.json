@@ -1,0 +1,27 @@
+{
+ "key": "Harrisonburg|VA",
+ "office": "City of Harrisonburg Building Inspections Division",
+ "src": "https://harrisonburgva.gov/building-permit",
+ "src_name": "City of Harrisonburg, Building Permit Types",
+ "facts": [
+  "Harrisonburg's general rule is that all roofing work needs a roofing permit.",
+  "There is one exception: replacing shingles on a single-family home, duplex or town home does not need a permit.",
+  "The city has a separate Roofing Permit Application for work that does need one.",
+  "Questions go to the Building Inspections Division at 540-432-7700."
+ ],
+ "faq": "Not for a plain shingle replacement on a single-family home, duplex or town home. Harrisonburg requires a roofing permit for all other roofing work.",
+ "notes": [
+  {
+   "h": "Old Town: metal, slate and shingle on the same streets",
+   "p": "The state's 2007 paperwork for the Old Town Historic District describes houses one by one, and the roofs vary from door to door. On Campbell Street alone it records standing-seam metal at numbers 96, 111 and 215, pressed metal shingles at 135 and 223, and asphalt shingles at 95 and 205. A house at 106 Franklin Street has slate, and the form calls the slate roofs on that street impressive. The district runs from Water Street south to Cantrell Avenue, between the South Main Street frontage and roughly Ott Street. It holds 450 resources, 388 of them contributing, and the contributing ones date from 1850 to 1957. Some roofs may have changed since the survey. If yours is metal or slate, get a repair price from someone who works with that material before agreeing to a tear-off. The city's permit exception mentions only replacing shingles, so ask Building Inspections before you repair metal or slate or switch materials. Also ask whether any local design review applies to your address.",
+   "src": "https://www.dhr.virginia.gov/wp-content/uploads/2018/04/115-5001_Old_Town_HD_2007_NRfinal.pdf",
+   "src_name": "Virginia Department of Historic Resources, Old Town Historic District nomination (2007)"
+  },
+  {
+   "h": "Block grant money for critical home repairs",
+   "p": "Harrisonburg does not do the repairs itself. Its draft 2026 action plan puts $140,000 of federal block grant money into a critical home repair program run by Habitat for Humanity. The work is for low- and moderate-income households with urgent needs, so they can stay in a safe home. The plan is not consistent on scale: one table projects 30 homeowner units, while another section expects 20 households in a year. Either way, places are few. The parts we reviewed do not name roofs as covered work or list income cutoffs, so ask about both when you apply. A second program sets aside $195,500 for sewer fixes on private property, which is not roof money. The document says the city council approved the plan on May 12, 2026, and its projects have a target date of June 30, 2027. The copy online is still labeled a draft, so check the final amounts with the City Manager's Office at 409 South Main Street.",
+   "src": "https://www.harrisonburgva.gov/sites/default/files/city-manager/DRAFT%202026%20Annual%20Action%20Plan.pdf",
+   "src_name": "City of Harrisonburg, Draft 2026 Annual Action Plan"
+  }
+ ]
+}
