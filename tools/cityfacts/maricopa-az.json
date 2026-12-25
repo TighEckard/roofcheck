@@ -1,0 +1,32 @@
+{
+ "key": "Maricopa|AZ",
+ "office": "City of Maricopa Development Services",
+ "src": "https://maricopa.municipal.codes/MCC/15.05.050",
+ "src_name": "Maricopa City Code, Section 15.05.050 (residential code amendments)",
+ "facts": [
+  "The city has adopted the 2024 International Residential Code with local amendments.",
+  "Replacing a roof covering is on the city's list of residential work exempt from a permit, provided the new covering's classification is equal to or greater than the old one and it does not add load to the structural frame.",
+  "The local design table sets a wind speed of 105 mph, no ground snow load, and no requirement for ice barrier underlayment."
+ ],
+ "faq": "Usually not for a house: Maricopa's city code exempts replacing a roof covering when the new one has an equal or better classification and adds no load to the frame.",
+ "notes": [
+  {
+   "h": "The two conditions behind Maricopa's permit exemption",
+   "p": "Maricopa wrote its own line about reroofing into the residential code. A homeowner can replace the roof covering without a permit if two things are true: the new covering has a classification equal to or better than the old one, and it puts no extra load on the frame. Swapping worn tile for similar tile is the easy case. Going from a light covering to a heavier one is where you should stop and ask the city before signing, because the weight test may no longer be met. The same section lists the figures local houses are designed around: 105 mph wind, no ground snow load, and no ice barrier requirement. So a bid that charges extra for ice barrier membrane deserves a question about why it is there. Ask each bidder to write down the product, its fire classification, and its installed weight per square foot next to those of the existing roof. With no permit there may be no city inspector looking at the work, so request photos of the underlayment and flashing before the tile goes back on.",
+   "src": "https://maricopa.municipal.codes/MCC/15.05.050",
+   "src_name": "Maricopa City Code, Section 15.05.050 (residential code amendments)"
+  },
+  {
+   "h": "Broken tiles in Glennwilde, July 2025",
+   "p": "A Glennwilde home ended up with a hole in its tile roof around July 1, 2025, according to the local news site InMaricopa. About 20 terra cotta tiles were shattered. The suspected cause was a microburst, although no wind reading was reported for the address and neighbors did not describe similar damage. The better news was underneath: the underlayment and attic structure were still intact. Insurance was no help, because the estimated repair came to less than the deductible. That is a useful story to think about before monsoon season. Look up your own wind deductible now, then compare it with the price of a small tile repair, so you know whether a claim is even worth opening. Keep a few spare tiles from the original batch if the builder left any, since color matches get harder with time. After a violent gust, walk around the house and look up from the ground. Leave the climbing to someone equipped for it, as tile cracks underfoot. Exposed underlayment should be covered soon, because sun and rain both wear it down.",
+   "src": "https://www.inmaricopa.com/freak-microburst-hits-glennwilde-home-blasts-a-hole-in-the-roof/",
+   "src_name": "InMaricopa, July 2025 report on a Glennwilde home's roof damage"
+  },
+  {
+   "h": "When a roof job turns into something the city does review",
+   "p": "Plenty of roof projects pick up extra work along the way, and Maricopa's Development Services FAQ helps show where the line sits. The city wants a building permit when structural walls are altered or when mechanical, plumbing, gas, or electrical work changes. Purely cosmetic work such as painting is exempt. A pergola of more than 200 square feet needs a permit, and so does a smaller one if it has any wiring or plumbing. The FAQ does not discuss roofs directly, so treat it as a guide to the add-ons: a new attic fan circuit, a relocated rooftop air conditioner, or a shade structure tied in while the crew is on site. Have those items priced on separate lines, with the name of whoever will apply for the permit. Applications and inspection requests go through the city's online VIP Portal. The FAQ also says construction must be done by an Arizona-licensed contractor, and it allows weekday work from 5am to 8pm. Let the neighbors know if a summer tear-off will begin at dawn.",
+   "src": "https://www.maricopa-az.gov/Departments/Development-Services/Frequently-Asked-Questions",
+   "src_name": "City of Maricopa Development Services, Frequently Asked Questions"
+  }
+ ]
+}

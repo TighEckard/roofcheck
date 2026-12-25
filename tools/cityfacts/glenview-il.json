@@ -1,0 +1,24 @@
+{
+ "key": "Glenview|IL",
+ "office": "Village of Glenview Development Center",
+ "src": "https://glenview.il.us/DocumentCenter/View/3008/Building-Permit-Document-Requirement-Chart-PDF?bidId=",
+ "src_name": "Village of Glenview, Building Permit Document Requirement Chart",
+ "facts": [
+  "The village's building permit document chart lists Roofing/Siding as one of its permit types."
+ ],
+ "faq": "Plan on one, but confirm with the village: its permit document chart lists Roofing/Siding as a permit type, though the chart does not spell out which roof jobs need it.",
+ "notes": [
+  {
+   "h": "What Glenview's code assumes about snow, wind and ice",
+   "p": "Glenview adopted the 2021 International Residential Code, with local changes, through an ordinance dated December 5, 2023. The village's design table tells you what a house roof is expected to handle: a ground snow load of 30 pounds per square foot and an ultimate design wind speed of 115 mph. Weathering is rated severe, and the entry for ice barrier underlayment is a plain yes. That last item is the one to look for in a quote. An ice barrier is the self-sealing layer near the eaves that helps when meltwater backs up behind ice. Some bids bury it under \"underlayment\" or leave it out, which makes them look cheaper. Ask each bidder to list the product and how far up from the eave it will run, and to confirm that distance with the village. If you already get thick ice at the gutters, have someone check attic insulation and air leaks too. A membrane limits the water damage but does nothing about the warm attic that melts the snow.",
+   "src": "https://www.glenview.il.us/DocumentCenter/View/3032/2021-International-Residential-Code-Amendments-PDF",
+   "src_name": "Village of Glenview, 2021 International Residential Code Amendments"
+  },
+  {
+   "h": "Reroofing a Glenview landmark",
+   "p": "Owners of a designated landmark have one more approval to think about. Glenview's Historic Preservation Handbook, last revised in September 2010, explains when a Certificate of Appropriateness is needed. In general, that is when work requires a building or demolition permit and changes an exterior that people can see from the public way. Replacing exterior materials in kind is exempt, and the handbook uses a roof as its example: patching with the same material as the existing roof does not need a certificate. Switching a visible roof from one material to another is a different matter, so raise it with the village early. Reviews can include a hearing within 60 days, which is a long time to wait with a leak. The handbook describes only three landmarks, among them a 1922 Dutch Colonial house, so most homeowners will never face this. Because it is an older document, ask whether the list or the steps have changed. If your house is designated, keep a spare piece of the current roofing to prove what was there.",
+   "src": "https://www.glenview.il.us/DocumentCenter/View/2792/Historic-Preservation-Handbook-PDF",
+   "src_name": "Village of Glenview, Historic Preservation Handbook (2010)"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Littleton|CO",
+ "office": "City of Littleton Building Division",
+ "src": "https://www.littletonco.gov/files/sharedassets/public/v/3/building-amp-development/documents-building/roofing/policy-24-001-roof-covering-and-installation-requirements-5th-revision-final.pdf",
+ "src_name": "City of Littleton, Policy 24-001, Roof Covering and Installation Requirements",
+ "facts": [
+  "A permit is required before roof work starts and must be posted where it can be seen from the street.",
+  "Roofers need a valid City of Littleton contractor license.",
+  "Removing or replacing more than 100 square feet of roof covering counts as a replacement, not a repair.",
+  "Asphalt shingle, metal and tile roofs need a full tear-off to the deck. Overlays are not accepted.",
+  "Asphalt shingles need at least six nails each and a drip edge at eaves and rakes.",
+  "City staff must inspect sheathing fasteners before they are covered whenever sheathing is replaced or overlaid, and a final roof inspection is required to close the permit."
+ ],
+ "faq": "Yes. Littleton requires a permit before roof work starts, and the roofer must hold a City of Littleton contractor license.",
+ "notes": [
+  {
+   "h": "Past 100 square feet, it is no longer a repair",
+   "p": "Littleton's roofing policy, last revised May 21, 2026, draws a firm line. Up to 100 square feet of covering is a repair. Anything beyond that is a replacement, and on asphalt, metal or tile roofs a partial job is allowed only when it creates a new roof plane or extends an existing one. New shingles cannot go over old ones, because those same roofs must be stripped to the deck. The deck can add cost too. If boards have gaps wider than half an inch, shingles and tile need panel sheathing over them or in their place, and city staff must see the fasteners before they are covered. Ask every bidder for a price per sheet of decking before signing, so that a surprise under the shingles has a known cost. Owners with solar face an extra step. The roof permit is held until a city-licensed solar contractor has a permit to take the panels off and put them back. Call the solar company before you choose a start date.",
+   "src": "https://www.littletonco.gov/files/sharedassets/public/v/3/building-amp-development/documents-building/roofing/policy-24-001-roof-covering-and-installation-requirements-5th-revision-final.pdf",
+   "src_name": "City of Littleton, Policy 24-001, Roof Covering and Installation Requirements"
+  },
+  {
+   "h": "Designed for 136 mph wind and 40 pounds of snow",
+   "p": "Two numbers from the city's design table are worth having beside you when you read a quote. For houses, Littleton sets an ultimate design wind speed of 136 mph and marks itself as a special wind region. Ground snow load is 40 pounds per square foot, and the city does not allow it to be reduced. The table also calls for ice barrier underlayment, rates weathering as severe, and sits beside a list of adopted codes that includes the 2024 residential and wildland-urban interface codes. The 136 mph figure is an engineering value, not a forecast or a record of a storm. Use it as a product question: what wind rating does this shingle carry, and what nailing pattern does the maker require to reach it? A cheaper bid that leaves out the product name cannot answer that. Snow load matters more if you are changing materials. Going from shingles to heavy tile adds permanent weight, so have an engineer look at the framing before you fall for a sample.",
+   "src": "https://www.littletonco.gov/Building-Development/Permits-Review-Guides-and-Requirements/Building-Codes-Amendments-Division-Policies",
+   "src_name": "City of Littleton, Building Codes, Amendments and Division Policies"
+  },
+  {
+   "h": "What the 2017 hailstorm record does and does not say",
+   "p": "Metro Denver's hailstorm of May 8, 2017 caused $2.3 billion in damage, according to the National Weather Service. Its list of reports runs from 2:30 to 3:27 PM, with stones from 0.88 to 2.75 inches across. Lakewood reports reached 1.25 inches, and Denver reports reached 2.5 inches. The swath of golf ball size hail was about nine miles wide from north to south. Littleton is not among the places listed. That does not prove the city stayed dry, only that this page holds no report from it, so be wary of anyone who tells you your roof must have been hit that day. Hail claims rest on dates and evidence. Look up reports close to your own address for the storm in question, then compare them with what is on the roof. Dents in soft metal such as vents and gutters are a useful clue. Take photos with a coin for scale, and note the date you took them. If the roof is newer than 2017, that storm has nothing to do with it.",
+   "src": "https://www.weather.gov/bou/May8_2017_Hailstorm",
+   "src_name": "National Weather Service Denver/Boulder, May 8, 2017 hailstorm"
+  }
+ ]
+}
