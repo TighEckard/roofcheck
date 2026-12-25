@@ -1,0 +1,33 @@
+{
+ "key": "McLean|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
+ "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "facts": [
+  "Fairfax County, which covers unincorporated McLean, names re-roof and roof repair among the home projects handled under its Residential Miscellaneous (MISCR) permit.",
+  "An owner may take out the permit personally, but the county strongly recommends having a properly licensed contractor do it.",
+  "If no licensed contractor is listed on the application, a License Exemption Affidavit is required.",
+  "The county must be told when work reaches each stage that needs an inspection."
+ ],
+ "faq": "It depends on the scope: Fairfax County, which covers McLean, lists re-roofing under its Residential Miscellaneous permit, but a separate county page says replacing roof shingles alone needs no permit, so confirm at 703-222-0801.",
+ "notes": [
+  {
+   "h": "Shingles only, or plywood too?",
+   "p": "For a McLean house, the permit question may turn on what lies under the shingles. Fairfax County's list of work that does and does not need a permit puts replacement of roof shingles on the no-permit side for homes. Roof plywood is also exempt if less than 256 square feet is replaced, but not where the plywood has to be fire rated, as on townhomes. Roof repairs appear on the permit side, and the county's application page names re-roofing as well, so the two pages do not line up neatly. Describe your exact job to Land Development Services and save the reply. The plywood limit is the part that can catch people out, because nobody knows how much is rotten until the old roof is off. Agree in advance on what happens if the crew finds more than that: who stops work, who calls the county, and what each extra sheet costs. Owners of small commercial buildings have a different threshold, since the county exempts replacement of less than 100 square feet of roof covering there.",
+   "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+   "src_name": "Fairfax County Land Development Services, When a Permit Is Required"
+  },
+  {
+   "h": "Langley Fork's gables, hips, and brick chimneys",
+   "p": "Around the meeting of Georgetown Pike and Chain Bridge Road, about 71 acres of McLean sit inside the Langley Fork Historic Overlay District. Its older buildings include the Langley Ordinary from about 1850, the Mackall House of 1858, and the Langley Friends Meeting House of 1893. The county's 2024 design guidelines say gable and hipped roofs are typical and treat brick interior chimneys as part of the area's character. They favor repairing worn features first. Where something is past saving, they call for a replacement in kind or one that matches the historic material and appearance. Complicated roof shapes on additions and raised, prominent skylights are discouraged. Architectural Review Board review is tied to projects that need a permit, and the text does not single out reroofing, so ask county planning staff which side your job falls on. Many houses inside the boundary are newer and noncontributing, but they are still in the district. When comparing bids for an old house here, look for a clear line about rebuilding or reflashing the chimney, not removing it below the roof.",
+   "src": "https://ffxocr.virginiainteractive.org/sites/default/files/Assets/documents/PDF/2024-HOD-DG-Langley-Fork.pdf",
+   "src_name": "Fairfax County, Langley Fork Historic Overlay District Design Guidelines (2024)"
+  },
+  {
+   "h": "Heavy snow on flat sections",
+   "p": "Fairfax County publishes a countywide page on snow and roof damage, and it is worth a read if part of your McLean home has a flat roof, such as a rear addition or a porch. Flat roofs, flat sections, and pre-manufactured homes are the ones the county singles out. The signs it lists include a sagging ceiling, fresh cracks in drywall, water dripping through, popping or creaking noises, and doors or windows that suddenly stick. Anyone who notices them should leave right away and contact 9-1-1. For commercial buildings, the page says most are designed to carry 24 inches of dense, compacted snow. It gives no matching number for houses, so do not borrow that one. Before winter, clear leaves from the drains and gutters that serve any flat area, and learn where they empty. During a storm, stay off the roof and keep exterior wall vents open. If you are replacing a flat section anyway, ask whether the framing has been checked, especially when an addition was built long after the main house and no drawings survive.",
+   "src": "https://www.fairfaxcounty.gov/snow/snow-and-roof-damage",
+   "src_name": "Fairfax County, Snow and Roof Damage"
+  }
+ ]
+}

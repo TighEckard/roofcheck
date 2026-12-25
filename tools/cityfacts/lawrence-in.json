@@ -1,0 +1,34 @@
+{
+ "key": "Lawrence|IN",
+ "office": "City of Lawrence Building Department",
+ "src": "https://www.cityoflawrence.org/sites/default/files/document-group/ROOFING.pdf",
+ "src_name": "City of Lawrence, Roofing guide (PDF)",
+ "facts": [
+  "A permit is required if 25% or more of the roof decking is replaced, the roof configuration changes, or the roof is rebuilt after a natural disaster.",
+  "A permit is also required if the new covering adds to the structure's dead load or if heat-applied roofing is installed.",
+  "All roofing contractors must be registered with the city.",
+  "New roofing can go over an existing roof, up to two layers in total, and rotted decking must be repaired first.",
+  "Drip edge is required at the eaves and rakes of shingle roofs."
+ ],
+ "faq": "It depends on the job: the City of Lawrence roofing guide requires a permit in listed cases, such as replacing 25% or more of the decking, changing the roof's shape, or rebuilding after a natural disaster.",
+ "notes": [
+  {
+   "h": "Rotten decking can turn a simple reroof into a permit job",
+   "p": "Lawrence ties the roofing permit to what happens under the shingles. Its guide, based on the 2020 Indiana Residential Code, asks for one when 25% or more of the decking is replaced. Changing the roof's shape, rebuilding after a natural disaster, choosing a heavier covering, or using heat-applied roofing also triggers it. The trouble is that nobody can be sure about the decking until the old roof is off. Settle that before work starts. Your contract should give a price per sheet for new decking and say who calls the city at 317-545-8787 if the count climbs toward a quarter of the roof. Contractors must be registered with the city either way, so ask for proof of that with the bid. The guide also spells out small items that are easy to skip, including drip edge at eaves and rakes, and a cricket or saddle behind any chimney wider than 30 inches. Read those against your quotes. If a wide chimney is on your roof and no cricket is mentioned, ask why.",
+   "src": "https://www.cityoflawrence.org/sites/default/files/document-group/ROOFING.pdf",
+   "src_name": "City of Lawrence, Roofing guide (PDF)"
+  },
+  {
+   "h": "An EF2 tornado is on record for Lawrence in May 2008",
+   "p": "The National Weather Service keeps a list of Marion County tornadoes that runs from January 1, 1950 through December 31, 2025. It holds 47 of them, and one is entered under Lawrence. That tornado is dated May 30, 2008, at 21:27, and rated EF2. The entry shows 18 injuries and $29.0 million in property damage. It does not map the path or say which streets were hit, so it cannot tell you whether a certain house was touched. The seller, a neighbor, or old insurance papers might. This is worth asking if you are buying, because a roof replaced in the summer of 2008 would be reaching the later part of its life by now. Repairs done in a rush after a disaster also deserve a second look. In the attic, check that new framing is properly joined to old, and look for daylight around vents. If you are replacing the roof anyway, ask each bidder how the decking will be fastened to the rafters, and whether loose sheets will be renailed.",
+   "src": "https://www.weather.gov/ind/marion_torn",
+   "src_name": "National Weather Service Indianapolis, Marion County Tornadoes"
+  },
+  {
+   "h": "Free repair help for some older or disabled owners",
+   "p": "Not every Lawrence owner with a leak has to start with a loan. The city's Housing Ready report, dated February 2026, points to Home Repairs for Good, a nonprofit that makes free repairs for low-income older adults and people with disabilities who own their home in Marion County. It is a county-level service, not a city program, and the report simply suggests that Lawrence do more to tell residents about it. The report does not say whether a full roof replacement is covered or how long the wait is, so ask both questions on the first call. While you wait, a tarp and a small flashing repair may keep water out, and photos of the damage will help explain the problem. The same report counts 3,974 housing units built in the city from 2001 to 2010 and 1,876 from 2011 to 2020. If yours is from the first group and still wears its original shingles, get it inspected now, while you can choose the season and compare bids without a bucket on the floor.",
+   "src": "https://www.cityoflawrence.org/sites/default/files/news-documents/housingready-report-2.4.26.pdf",
+   "src_name": "City of Lawrence, Housing Ready Task Force report (February 2026)"
+  }
+ ]
+}

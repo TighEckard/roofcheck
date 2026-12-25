@@ -1,0 +1,34 @@
+{
+ "key": "Columbus|IN",
+ "office": "Bartholomew County Technical Code Enforcement",
+ "src": "https://www.bartholomew.in.gov/code-enforcement.html",
+ "src_name": "Bartholomew County, Code Enforcement",
+ "facts": [
+  "Roofing replacement is on the county's list of work that needs a permit, along with siding and window replacement.",
+  "The county office handles building permits and code requirements inside the City of Columbus as well as in the rest of Bartholomew County.",
+  "The page says a permit is required for work costing more than $300.",
+  "Roof is a separate inspection type on the county's list, with code 160.",
+  "Inspections need 24 hours' notice and are booked by phone at 812-379-1535, with the call made by 4:30 PM the day before."
+ ],
+ "faq": "Yes. Bartholomew County, which issues building permits for Columbus, lists roofing replacement among the work that needs a permit.",
+ "notes": [
+  {
+   "h": "The county, not City Hall, inspects your roof",
+   "p": "A Columbus address does not mean a city roof permit. Bartholomew County's code enforcement office covers building permits inside the city as well as outside it, and its list of work needing one names roofing, siding and window replacement together. The page puts the cost threshold at $300, so a full reroof is well past it. Roof has its own inspection code, 160. Visits are arranged by calling 812-379-1535 no later than 4:30 PM the day before. For houses, the page cites the 2020 Indiana Residential Code, which is based on the 2018 national model code with state changes. Settle two things before the old shingles come off. First, who is applying for the permit, you or the roofer? Second, who will phone in the inspection, and at what stage should the inspector see the job? Put both answers in the contract. If you are replacing siding or windows in the same season, ask the office whether one application can cover everything, and do not assume that it can.",
+   "src": "https://www.bartholomew.in.gov/code-enforcement.html",
+   "src_name": "Bartholomew County, Code Enforcement"
+  },
+  {
+   "h": "March 19, 2025: an EF-2 crossed Bartholomew County",
+   "p": "The National Weather Service confirmed one tornado from the storms of March 19, 2025, and it was in Bartholomew County. It was rated EF-2, with peak winds of 112 mph. The track began four miles northwest of Jonesville at 8:44 PM and ended at 8:57 PM, covering 13.55 miles with a width of 350 yards. The survey describes damage to well-built farm buildings and many power poles. A separate report from the Waymansville and Rosstown area had a barn roof blown off. The page does not mention damage in Columbus itself, so treat this as a county event and not proof that a city roof was hit. It matters most if you own a house, barn or shop out in the county. Metal panels can stay in place while their fasteners loosen, so have someone check the screws and edge trim as well as looking for missing pieces. Buying a rural property? Ask what was repaired after that night and request the invoices.",
+   "src": "https://www.weather.gov/ind/march192025severe",
+   "src_name": "National Weather Service Indianapolis, March 19, 2025 severe weather"
+  },
+  {
+   "h": "City repair money has covered whole roofs",
+   "p": "Roof repair and roof replacement are both on the list of work covered by the Columbus Housing Improvement Program, known as CHIP. In May 2025 the city announced a second version, CHIP 2.0, with $500,000 for households earning 80% to 120% of the area median income. The original program is for low- to moderate-income families. Either one can pay up to $20,000. Owners must live inside city limits, carry home insurance and be outside the mapped floodplain. A lien secures a promise to stay in the home, for 24 months under CHIP 2.0 or 36 months under the original, and selling early means paying back a share. The announcement set December 15, 2026 as the last day for applications, and money was first come, first served. Contact Community Development to learn whether a new round is planned before you count on it. Meanwhile, keep a dated written estimate and photos of the roof on file, and check that your insurance has not lapsed.",
+   "src": "https://www.columbus.in.gov/city-of-columbus-launches-chip-2-0-program-to-support-local-homeowners/",
+   "src_name": "City of Columbus, CHIP 2.0 announcement"
+  }
+ ]
+}
