@@ -1340,8 +1340,8 @@
 "pub": "2026-12-14"
 },
 "/roof-replacement-permit/": {
-"h": "0d57cf30b8718cfe",
-"mod": "2026-12-24",
+"h": "c7620285bf7e6f03",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roof-replacement-process/": {
@@ -2980,8 +2980,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/carson-city-nv/": {
-"h": "bf89ea59d5287532",
-"mod": "2026-12-22",
+"h": "9c10e4a97218c43f",
+"mod": "2026-12-25",
 "pub": "2026-12-01"
 },
 "/roofers/carteret-nj/": {
@@ -3445,8 +3445,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/coeur-d-alene-id/": {
-"h": "e4d5a94e90508bbb",
-"mod": "2026-12-24",
+"h": "795f391d45bc1c63",
+"mod": "2026-12-25",
 "pub": "2026-12-01"
 },
 "/roofers/college-park-md/": {
@@ -4455,8 +4455,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/el-dorado-hills-ca/": {
-"h": "75166081086b1e94",
-"mod": "2026-12-23",
+"h": "cd4ea3ad986c9c76",
+"mod": "2026-12-25",
 "pub": "2026-12-02"
 },
 "/roofers/el-mirage-az/": {
@@ -7110,8 +7110,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/lincoln-ca/": {
-"h": "4926761fe69b28df",
-"mod": "2026-12-23",
+"h": "c7c50d8eec29144b",
+"mod": "2026-12-25",
 "pub": "2026-12-01"
 },
 "/roofers/lincoln-ne/": {
@@ -10165,8 +10165,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/reno-nv/": {
-"h": "b6e55460bdf3f091",
-"mod": "2026-12-22",
+"h": "8b16b789a2bf6f7f",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/renton-wa/": {
@@ -10340,8 +10340,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/rocklin-ca/": {
-"h": "ed9f7a143aec7d54",
-"mod": "2026-12-23",
+"h": "2f130fe772fec9f8",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/rockville-centre-ny/": {
@@ -10460,8 +10460,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/roseville-ca/": {
-"h": "cebd8611640a2288",
-"mod": "2026-12-24",
+"h": "34ee1ab2347c3ced",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/roseville-mi/": {
@@ -11420,8 +11420,8 @@
 "pub": "2026-12-14"
 },
 "/roofers/sparks-nv/": {
-"h": "9138b17a4a2de489",
-"mod": "2026-12-21",
+"h": "a42d63eedc0e4757",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/sparta-nj/": {
@@ -11435,13 +11435,13 @@
 "pub": "2026-12-02"
 },
 "/roofers/spokane-valley-wa/": {
-"h": "a7c0a103d06c6798",
-"mod": "2026-12-24",
+"h": "2f5c573701720c9f",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/spokane-wa/": {
-"h": "9efba37f6c176e8e",
-"mod": "2026-12-24",
+"h": "2a347b81f919b338",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/spring-hill-fl/": {
@@ -13315,8 +13315,8 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "15a7d913b2cda92a",
-"mod": "2026-12-24",
+"h": "adda8e16938d5182",
+"mod": "2026-12-25",
 "pub": "2026-12-02"
 },
 "/storms/2026-12-01-aliso-viejo-ca/": {
@@ -13495,8 +13495,8 @@
 "pub": "2026-12-22"
 },
 "/storms/2026-12-24-high-wind-warning-boston-norton-ma/": {
-"h": "d614ba6a69bd1b31",
-"mod": "2026-12-24",
+"h": "da2c1f1601fc370f",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/": {
@@ -13505,8 +13505,8 @@
 "pub": "2026-12-24"
 },
 "/storms/2026-12-24-winter-storm-warning-sacramento-ca/": {
-"h": "377664f369aab9cf",
-"mod": "2026-12-24",
+"h": "55de2e350fc04ab3",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "/storms/2026-12-24-winter-storm-warning-seattle-wa/": {
@@ -13514,10 +13514,20 @@
 "mod": "2026-12-24",
 "pub": "2026-12-24"
 },
+"/storms/2026-12-24-winter-storm-warning-spokane-wa/": {
+"h": "ccf56eb2e47421b7",
+"mod": "2026-12-25",
+"pub": "2026-12-25"
+},
 "/storms/2026-12-24-winter-storm-warning-twin-cities-chanhassen-mn/": {
 "h": "8392493a9f0ddd2d",
 "mod": "2026-12-24",
 "pub": "2026-12-24"
+},
+"/storms/2026-12-26-winter-storm-warning-reno-nv/": {
+"h": "0ddd7e0e84992d0b",
+"mod": "2026-12-25",
+"pub": "2026-12-25"
 },
 "/synthetic-roofing/": {
 "h": "aef93c8cfe46be0e",
