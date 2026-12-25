@@ -1,0 +1,27 @@
+{
+ "key": "Missouri City|TX",
+ "office": "City of Missouri City Development Services, Permits & Inspections",
+ "src": "https://www.missouricitytx.gov/m/faq?cat=41",
+ "src_name": "City of Missouri City, Development Services permitting FAQs",
+ "facts": [
+  "The city's permitting FAQ does not mention roofing or reroofing, so ask Development Services about your job before work starts.",
+  "Cosmetic changes and nonstructural repairs may not need a permit. The city says to email Development Services if you are unsure.",
+  "Starting work without a required permit brings double permit fees, and penalties may also apply.",
+  "Making a building larger needs a building permit first, plus trade permits where they apply."
+ ],
+ "faq": "The city's permitting FAQ does not give a reroofing rule, so ask Development Services before work starts, because work begun without a required permit is charged double fees.",
+ "notes": [
+  {
+   "h": "When a roof design needs an engineer",
+   "p": "Missouri City has used the 2021 International Residential Code since May 1, 2024, along with the 2021 energy code. Its checklist for residential plans has a line that matters for anyone changing the shape of a roof: windstorm and roof designs must be certified by an engineer to meet the newer wind speed criteria in section R301.2. The checklist also asks for a rafter and joist layout and a framing and fastening schedule. If trusses are used, their details and layout need an engineer's seal. The sheet does not print a design wind speed, so do not rely on a number from a sales pitch. Ask the city which figure applies. The checklist is for plan submittals, and it does not say that a plain shingle swap needs an engineer. Our advice is to raise the question early if you are adding a patio cover, a dormer or a room, since those jobs change the framing. For new shingles alone, ask your roofer to write the nailing pattern and the shingle's wind rating into the contract.",
+   "src": "https://missouricitytx.gov/DocumentCenter/View/17266/Residential-Checklist-for-Plan-Submittal-PDF?bidId=",
+   "src_name": "City of Missouri City, Residential Checklist for Plan Submittal"
+  },
+  {
+   "h": "City home repair help was closed when we checked",
+   "p": "Do not count on a city grant for a roof right now. Missouri City runs an Owner-Occupied Housing Rehabilitation Program, paid for with federal block grant money, that helps eligible homeowners with minor home repairs. When we checked in December 2026, the city's page said it was no longer taking applications. The page does not say when the program might reopen. It also does not mention roofs, list a dollar limit or give income figures. To hear about the next round, contact the city's block grant staff at cdbg@missouricitytx.gov or 281-403-8600. Ask whether there is a waiting list, whether roof work counts as a minor repair, and which papers you should gather now. While you wait, a small fix may buy time. Get a written price for repairing the leak itself as well as a price for a whole new roof, and keep dated photos of the damage. Those records can help with a later application or with a talk with your insurer, though neither one is sure to pay.",
+   "src": "https://www.missouricitytx.gov/940/CDBG-Programs-Applications-Resources",
+   "src_name": "City of Missouri City, CDBG Programs, Applications & Resources"
+  }
+ ]
+}

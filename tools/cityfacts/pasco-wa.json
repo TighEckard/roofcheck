@@ -1,0 +1,27 @@
+{
+ "key": "Pasco|WA",
+ "office": "City of Pasco Building Division",
+ "src": "https://www.pasco-wa.gov/1683/Reduced-Permit-Requirements",
+ "src_name": "City of Pasco, Reduced Permit Requirements",
+ "facts": [
+  "Replacing residential roofing no longer needs a permit when the job is only shingles, underlayment and flashing.",
+  "You still need a permit if you replace structural parts, such as framing or sheathing.",
+  "Work that is exempt from a permit must still follow all city rules.",
+  "The change came with Ordinance No. 4770, which the City Council adopted on June 2, 2025."
+ ],
+ "faq": "Usually not for a home if only shingles, underlayment and flashing are replaced, but Pasco still requires a permit when sheathing or framing is replaced.",
+ "notes": [
+  {
+   "h": "What Pasco's design sheet means for a roof",
+   "p": "Pasco publishes a one-stop list of the loads a building must handle. The sheet dated March 2024 gives 20 pounds per square foot for both roof and ground snow. The design wind speed is 110 mph, written as Vult, with Exposure Category C. It also says ice shield underlayment is not required. These are design figures for builders, not a forecast or a record of past storms. They still help when you compare bids. Ask each bidder to show that the shingle, the nail pattern and the starter strip suit a 110 mph design speed, and ask to see the maker's instructions. If a bid includes ice shield, treat it as an optional extra and ask why it is there. It can still make sense in valleys or around a chimney. The sheet may be updated when the state changes its codes, so check with the Building Division that it is current. This matters even on a job that needs no permit, because no city inspector may be looking at the finished work.",
+   "src": "https://www.pasco-wa.gov/DocumentCenter/View/3/Building-Design-Criteria-PDF",
+   "src_name": "City of Pasco, Local Design Criteria (3/2024)"
+  },
+  {
+   "h": "Trees came down across town in March 2021",
+   "p": "On Sunday, March 28, 2021, strong wind and blowing dust hit the Tri-Cities. Pasco police said several trees were down across the city and asked drivers to take care. Power was out near downtown Pasco and Pasco High School shortly before 8 p.m. Dust was blowing on Interstate 182 when seven vehicles crashed. The biggest number from that day, 99.8 mph, was recorded on Rattlesnake Mountain, not in Pasco. Forecasters had expected gusts of up to 55 mph in the Tri-Cities late that night. The news report gives no measured gust for Pasco and does not describe damaged roofs. Be wary of anyone who quotes the mountain figure as if it hit your street. After a blow like this, check the edges and ridge from the ground with binoculars. Look for lifted tabs and for grit piled in the gutters. A shingle can lose its seal and lie flat again, so a roof that looks fine from the driveway may still deserve a closer look by someone qualified.",
+   "src": "https://columbian.com/news/2021/mar/29/tri-cities-windstorm-causes-7-car-pileup-downs-power-lines-topples-trees-i-90-closes",
+   "src_name": "The Columbian, Tri-Cities windstorm report, March 29, 2021"
+  }
+ ]
+}

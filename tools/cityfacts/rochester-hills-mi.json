@@ -1,0 +1,27 @@
+{
+ "key": "Rochester Hills|MI",
+ "office": "City of Rochester Hills Building Department",
+ "src": "https://cms9files.revize.com/rochesterhillsmi/Building/ResidentialForms/RoofRepair.pdf",
+ "src_name": "City of Rochester Hills, residential roof repair handout",
+ "facts": [
+  "A roof repair that replaces more than 10 percent of the roof sheathing needs a building permit and a review of construction drawings.",
+  "Replacing or repairing any structural member also needs a building permit application.",
+  "The application fee and the base plan review part of the permit fee are due before the review starts.",
+  "Reshingling alone is covered by a separate city guide. We did not read that guide, so ask the Building Department for its current rules."
+ ],
+ "faq": "A permit is needed if the work replaces more than 10 percent of the roof sheathing or touches structural members; for new shingles only, ask the Building Department for its reshingling guide.",
+ "notes": [
+  {
+   "h": "A limb on a roof, May 18, 2026",
+   "p": "One line in a National Weather Service storm list shows how wind often reaches a roof here: by way of a tree. At 3:24 PM on May 18, 2026, a trained spotter about a mile northwest of the center of Rochester Hills reported a large limb down on a house, with damage to the roofing. The list does not give a wind speed for that spot. The nearest measured figure we can offer from the same page is a 58 mph gust at Oakland County International Airport, logged at 4:45 PM, so it describes another place and a later time. If a limb lands on your house, stay off the roof and take photos from the ground before anything is moved. Check the ceiling below the impact and look in the attic for cracked boards. The amount of broken decking matters in this city, because replacing more than 10 percent of the sheathing brings a permit into play. Ask the roofer to count and photograph damaged sheets before covering them.",
+   "src": "https://www.weather.gov/dtx/severeweather051826",
+   "src_name": "National Weather Service Detroit/Pontiac, May 18, 2026 severe weather event"
+  },
+  {
+   "h": "Thirty single historic districts",
+   "p": "Rochester Hills does not have just one old quarter with a line around it. The city says it has 30 single historic districts, and it has appointed a Historic Districts Commission to guide how they are preserved. A house could therefore fall under historic review even when the homes beside it do not. The city's overview page has a heading for a district map, but it does not spell out rules for roofs, so we cannot tell you whether a certain shingle, color or metal panel would pass. If your home is older, contact the planning department before you order materials. Give the street address and ask two things: is this property in a district, and does replacing the roof need approval from the commission? Get the answer by email. If it is yes, ask what drawings or samples to bring and when the next meeting is, then set the contract date after that. Buyers can ask the same questions before closing.",
+   "src": "https://www.rochesterhills.org/departments/planning___economic_development/historic_districts.php",
+   "src_name": "City of Rochester Hills, Historic Districts"
+  }
+ ]
+}

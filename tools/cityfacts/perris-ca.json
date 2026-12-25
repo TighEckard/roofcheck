@@ -1,0 +1,27 @@
+{
+ "key": "Perris|CA",
+ "office": "City of Perris Building & Safety Division",
+ "src": "https://www.cityofperris.org/our-city/homeowners/permits",
+ "src_name": "City of Perris, Permits",
+ "facts": [
+  "The city says most home construction projects will require a permit.",
+  "Applications start at the city's online building and planning portal.",
+  "The city warns that work that needs no construction permit may still need another kind of city review.",
+  "This page does not mention reroofing by name, so ask the Building & Safety Division about your job."
+ ],
+ "faq": "The city says most home construction projects need a permit, but its permits page does not name reroofing, so confirm with Building & Safety before work starts.",
+ "notes": [
+  {
+   "h": "Going to tile? Weigh it first",
+   "p": "Perris has its own re-roof worksheet, revised in January 2020, and it asks what sits under the roof as well as what goes on top. One line has you mark whether the existing base is spaced boards or solid sheathing. For tile, the form looks at the weight of the new tile and the solid plywood deck added together. Go over the limit printed on the form, and structural engineering comes into play. The packet also says that a roof with two or more layers must be stripped of all of them before new covering goes on. So a switch from shingles to tile is a framing question before it is a color question. Ask each bidder for the tile's weight per square foot, the deck they plan to install, and who pays for an engineer if one is needed. Look in the attic too. If you see gaps between the boards, you likely have a spaced deck, and a quote with no line for plywood may be missing a real cost.",
+   "src": "https://aca.accela.com/PERRIS/customization/common/files/Roofing.pdf",
+   "src_name": "City of Perris Development Services, re-roof worksheet packet"
+  },
+  {
+   "h": "Half the roof can bring in the energy rules",
+   "p": "Patching a few squares and replacing a whole slope are not treated alike in the Perris roofing packet. It says California's energy rules come into play once a job replaces more than 50% of the roof or more than 1,000 square feet, whichever is less. Past that point, the new surface has to meet minimum levels for reflecting sunlight and giving off heat. The levels depend on the slope of the roof and the weight of the product. The packet also lists other ways to comply, such as adding attic insulation. One caution: the sheet cites the 2008 state energy standards, which makes it old. Treat it as a guide to what the city will ask about, and get today's numbers from Building & Safety. Before you pick a color, ask the roofer for the product's rated solar reflectance and thermal emittance, and have both written on the contract. If you plan to do the roof in stages, ask the city how it counts the area.",
+   "src": "https://aca.accela.com/PERRIS/customization/common/files/Roofing.pdf",
+   "src_name": "City of Perris Development Services, re-roof worksheet packet"
+  }
+ ]
+}

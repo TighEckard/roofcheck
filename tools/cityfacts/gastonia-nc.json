@@ -1,0 +1,27 @@
+{
+ "key": "Gastonia|NC",
+ "office": "City of Gastonia Permits and Inspections",
+ "src": "https://gastonianc.gov/faq-for-building-permits-inspections.html",
+ "src_name": "City of Gastonia, CityView FAQs for Permits and Inspections",
+ "facts": [
+  "Applications go through the CityView portal, and homeowners and contractors each have to register for access.",
+  "The city's FAQ includes \"Roof\" in its list of zoning permit project types, which start as a Zoning-Construction/Development application.",
+  "The FAQ does not say when a reroof needs a building permit, so ask before work starts.",
+  "The Permits and Inspections offices are on the first floor of the Garland Municipal Business Center, 150 S. York Street."
+ ],
+ "faq": "The city's FAQ lists roofs among its zoning permit project types but gives no clear reroofing rule, so ask Permits and Inspections before work starts.",
+ "notes": [
+  {
+   "h": "York-Chester and Brookwood: match it or ask",
+   "p": "A new roof in Gastonia's two local historic districts, York-Chester and Brookwood, can be simple or can need approval first. It turns on whether the look changes. Under the city's 2021 design standards, new roofing that matches the existing material and color counts as ordinary maintenance and needs no certificate of appropriateness. A change in material or color goes to review. The standards note slate, clay tile, metal and asphalt shingles across the district, and they generally steer owners away from light-colored shingles. Vents, skylights and solar collectors belong on rear slopes or other spots that cannot be seen from the street. Adding gutters needs no certificate, though vinyl ones are discouraged. Before you sign, photograph the roof you have and write down the shingle color name. If the exact color is no longer made, ask the city whether the closest one still counts as a match. Being on the National Register is a separate matter, so check which kind of district your address is in.",
+   "src": "https://gastonianc.gov/images/files/planning/HDC/HD_DesignStandards2021Final.pdf",
+   "src_name": "City of Gastonia, Historic District Design Standards 2021"
+  },
+  {
+   "h": "City repair money comes with a lien",
+   "p": "Gastonia's Housing Rehabilitation Program uses federal housing money for repairs that affect health or safety. The city's quick reference sheet, with income limits effective June 1, 2026, shows two tracks. Grants are for lower incomes, up to $41,100 for one person. Loans reach higher, up to $65,750 for one person. Both can go as high as $25,000. A grant above $7,500 puts a 10-year lien on the home that shrinks by one tenth each year. Sell or move out early and the rest is owed to the city. Loans above $7,500 carry 1% interest for up to 15 years, and smaller ones carry 3% for up to 60 months. The house must be your main home, inside the city limits and outside an active Special Flood Hazard Area. The sheet does not mention roofs by name. Call (704) 866-6752 and ask whether a leaking roof counts, whether applications are open and how long the wait is. Do not hire anyone until you have that answer.",
+   "src": "https://gastonianc.gov/images/Housing__Community_Engagement/Housing_Rehab_Quick_Reference_effective_6-1-26.pdf",
+   "src_name": "City of Gastonia, Housing Rehab Quick Reference"
+  }
+ ]
+}

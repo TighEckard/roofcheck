@@ -1,0 +1,27 @@
+{
+ "key": "Layton|UT",
+ "office": "Layton City Building Division",
+ "src": "https://www.laytoncityutah.gov/LC/CD/BuildingDivision",
+ "src_name": "Layton City, Building Division",
+ "facts": [
+  "Building permit applications have been fully digital since September 5, 2019.",
+  "The online portal lets you track an application and request inspections.",
+  "The city posts its engineering design criteria and adopted building codes as a separate document on this page.",
+  "The page says nothing about reroofing, so call the Building Division at (801) 336-3760 before work starts."
+ ],
+ "faq": "Layton's Building Division page does not say whether a reroof needs a permit, so call (801) 336-3760 before work starts.",
+ "notes": [
+  {
+   "h": "Wind that comes down the mountain",
+   "p": "Some of the worst wind near Layton comes from above. Cool, dense air can spill over the mountains and speed up as it drops down their western face. KSL, looking back through state weather history after the September 8, 2020 windstorm, listed an April 1983 storm with a top gust of 104 mph near Layton. Other places in that storm saw about 60 to 80 mph. The same article gives 102 mph in Centerville in December 2011 and 91 mph in Farmington in 2016. Those two are Davis County neighbors, not Layton readings, and the article does not describe roof damage. Still, the pattern is worth planning for. After a strong east wind, check the slopes facing the mountains first, from the ground and with binoculars. Look for lifted tabs, missing ridge caps and loose metal at the edges. When you price a new roof, ask for the shingle's wind rating, the number of nails per shingle and how the starter row will be sealed.",
+   "src": "https://www.ksl.com/article/50015604/utah-windstorm-how-it-happened-and-how-it-fits-in-with-other-extreme-weather-events-in-state-history",
+   "src_name": "KSL.com, Utah windstorm history"
+  },
+  {
+   "h": "Critical repair grants have covered roofs",
+   "p": "Roof replacement is named outright in Layton's Critical Home Repair and Rehabilitation Program. The city announced it on March 25, 2025, using federal block grant money and working with Salt Lake Valley Habitat for Humanity. Grants stop at $10,000 and do not have to be paid back. They are for homeowners with low to moderate incomes. The emergency side is for problems that put health, safety or property at immediate risk. The rehabilitation side can include roofing too, along with siding, stucco and energy-efficient windows. That notice is from 2025, so do not assume money is left or that the terms are the same. Call the city's block grant office at 801-336-3770 and ask if applications are open, what the income limit is for your household and who picks the contractor. A full roof can cost more than the grant, so ask how the gap would be handled. While you wait, take dated photos of the leak and keep receipts for any tarp or patch.",
+   "src": "https://lcecon.laytoncityutah.gov/?p=8775",
+   "src_name": "Layton City Economic Development, Home Repair and Rehab Funding"
+  }
+ ]
+}
