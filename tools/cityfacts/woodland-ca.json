@@ -1,0 +1,26 @@
+{
+ "key": "Woodland|CA",
+ "office": "City of Woodland Community Development Department",
+ "src": "https://www.cityofwoodland.gov/DocumentCenter/View/520/Re-Roofing-Information-PDF",
+ "src_name": "City of Woodland, Re-Roofing Information (form 6-12, revised 09/15)",
+ "facts": [
+  "The city's re-roofing handout says cool roof rules apply when more than 50% of a roof is replaced.",
+  "The handout treats roofs with a pitch of 2:12 or steeper differently from flatter ones.",
+  "It was last revised in September 2015 and is based on the 2013 California Energy Code, so ask the city which rules apply now."
+ ],
+ "faq": "The city's re-roofing handout covers cool roof rules but doesn't spell out when a permit is needed, so check with the city's building staff before work starts.",
+ "notes": [
+  {
+   "h": "Replacing over half the roof brings in cool roof rules",
+   "p": "Woodland's re-roofing handout has one number to remember: 50%. Replace more than that share of the roof and the state's cool roof requirements apply. On a roof with a pitch of 2:12 or steeper, the direct route is a roofing product listed by the Cool Roof Rating Council, known as the CRRC. The handout also gives other ways to comply. These include a 1-inch air space under the roofing, having no ducts in the attic, or adding insulation of R-4 or better above the deck. Flatter roofs have their own list. The city last revised this sheet in September 2015, and it rests on the 2013 energy code, so treat it as a guide to the questions and not the final answer. Before you pick a color, ask the city what the current rule is for your pitch. Then ask your roofer to write the product's CRRC listing, or the alternative being used, into the contract. It also helps to know beforehand whether your attic has ducts.",
+   "src": "https://www.cityofwoodland.gov/DocumentCenter/View/520/Re-Roofing-Information-PDF",
+   "src_name": "City of Woodland, Re-Roofing Information (form 6-12, revised 09/15)"
+  },
+  {
+   "h": "The March 2023 microburst",
+   "p": "On Tuesday, March 21, 2023, a sudden burst of wind tore through Woodland and left what local TV news called battered roofs. The National Weather Service and the station's chief meteorologist said it was a microburst, not a tornado. That is a column of air that drops from a storm and spreads out when it hits the ground. Eight utility poles were snapped or cracked. A tree nearly 50 feet tall came down at Pecan Plaza, where a tree also crushed two cars. Damage was reported near East Street and Gum Avenue as well. About 2,000 customers got their power back within an hour, while roughly 300 waited longer. The report gives no wind speed. If you've owned your home since then and never had the roof looked at, check for creased or missing shingles, slipped tiles and loose ridge pieces. Do it from the ground with binoculars. Stay well away from any line that is down, even if the power seems to be off.",
+   "src": "https://www.cbsnews.com/amp/sacramento/news/powerful-woodland-storm-being-called-a-microburst-not-a-tornado",
+   "src_name": "CBS Sacramento, Woodland storm called a microburst, March 22, 2023"
+  }
+ ]
+}
