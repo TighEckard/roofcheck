@@ -12,6 +12,14 @@ f.addEventListener('focusin',st);f.addEventListener('change',st);
 f.addEventListener('change',function(e){var t=e.target;if((t.name==='k'&&t.value==='solar')||(t.name==='sol'&&t.checked))ev('ask:solar '+asrc)});
 var er=f.querySelector('.err'),b=f.querySelector('button[type=submit]'),bl=b.textContent,box=f.parentNode.querySelector('.okbox');
 try{var z0=localStorage.getItem('q_zip');if(z0&&/^\d{5}$/.test(z0))f.elements.z.value=z0}catch(x){}
+/* Prefilled links for chats: /ask/?src=fb-dm&zip=08002&k=leak. Only a 5-digit zip and a known problem key are used, and the
+   link beats the ZIP saved on this device. With both set, those fields fold into one line so the phone box is on screen. */
+var pz=q.get('zip')||'',pk=q.get('k')||'',pr=null;pz=/^\d{5}$/.test(pz)?pz:'';
+f.querySelectorAll('input[name=k]').forEach(function(r){if(r.value===pk)pr=r});
+if(pz)f.elements.z.value=pz;if(pr)pr.checked=true;
+if(pz||pr)ev('ask:prefill '+asrc+(pz?' zip':'')+(pr?' '+pk:''));
+if(pz&&pr){var pf=f.querySelector('.pf');pf.querySelector('span').textContent=pr.parentNode.textContent+' \u00b7 ZIP '+pz;pf.hidden=false;f.classList.add('short');
+pf.querySelector('button').addEventListener('click',function(){pf.hidden=true;f.classList.remove('short');pr.focus()})}
 f.addEventListener('submit',function(e){e.preventDefault();var RT=w.RT||{src:'bedrock-direct',vid:''},ft=RT.ft;
 var v=function(n){return (f.elements[n].value||'').trim()};
 var k=f.querySelector('input[name=k]:checked'),kind=k?k.value:'',need=k?k.getAttribute('data-need'):'inspection',kt=k?k.parentNode.textContent:'';var SOL=kind==='solar'||!!(f.elements.sol&&f.elements.sol.checked);if(need==='solar')need='roof check before solar';else if(SOL)need+=' + solar interest';
@@ -29,6 +37,6 @@ body:JSON.stringify({name:((SOL?'SOLAR | ':'')+(nm||'Ask page')+' | ZIP '+zip+' 
 Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;
 ev('ask:submitted '+asrc+' '+(kind||'none'));if(SOL){ev('ask:solar_submitted '+asrc);cl('set','solar','yes')}if(ft)ev(('lead:first '+ft.s+' '+ft.l).slice(0,80));try{localStorage.setItem('lead_sent','1')}catch(x){}
 cl('event','quote_submitted');cl('set','lead','yes');cl('upgrade','lead');if(w.RTga)RTga('generate_lead',{page:location.pathname,need:need,src:asrc});
-f.hidden=true;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
+f.hidden=true;if(w.RTshare)RTshare(box);box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
 .catch(function(){ev('ask:failed '+asrc);b.disabled=false;b.textContent=bl;er.innerHTML='Something went wrong. Please try again, or email your ZIP, number and the problem to <a href="mailto:hello@bedrockroof.com?subject=Roof%20help">hello@bedrockroof.com</a>.';er.hidden=false})});
 })();

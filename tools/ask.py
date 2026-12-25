@@ -9,6 +9,8 @@ Landing page only: noindex, not in the sitemap, no nav links above the form. Cla
 ask_invalid, ask_submit_attempt, ask_submitted, ask_failed (plus quote_submitted on success), tag ask_src.
 Solar flag (2026-12-19): "solar" chip + "also interested in solar" checkbox -> email subject/Supabase name SOLAR,
 source ends "|solar=1", Clarity ask_solar_selected / ask_solar_lead_submitted.
+Prefilled links (2026-12-25): /ask/?src=fb-dm&zip=08002&k=leak (k = a NEEDS key below; never put a name, phone or notes in a
+link). Clarity ask_prefill. The thank-you box offers a neighbor link, /ask/?src=neighbor (RTshare in site.js, share_neighbor).
 """
 import hashlib, os
 
@@ -32,6 +34,8 @@ CSS = """body{background:#f3f5f8}.ask{max-width:520px;margin:0 auto;padding:18px
 .ask .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ask .or{font-size:13px;color:#5f6a7a;margin:6px 0 0}
 .ask .btn{width:100%;margin-top:18px;padding:16px;font-size:17px}.ask .okbox{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:26px 18px;text-align:center}
 .ask .trust{list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:#4a5566}.ask .trust li{margin:6px 0}.ask .trust li:before{content:"\\2713  ";color:#1f7a4d;font-weight:800}
+.ask .pf{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#eef3fa;border-radius:9px;padding:6px 6px 6px 12px;font-weight:700;font-size:15px;color:#12294a}.ask .pf[hidden],.ask .short .pfh{display:none}
+.ask .pf button{border:0;background:none;font:inherit;font-weight:600;color:#1c3a66;text-decoration:underline;padding:8px;cursor:pointer}
 .ask .solchk{display:flex;margin-top:14px}.ask .foot2{margin-top:22px;font-size:12.5px;color:#5f6a7a;text-align:center}.ask .foot2 a{color:#5f6a7a}"""
 
 
@@ -41,11 +45,12 @@ def body(b):
 <h1>Tell us what's wrong with your roof</h1>
 <p class="sub">One short form. We'll pass it to one independent local roofer who can look at it, free. No account, no flood of calls.</p>
 <form id="askf" novalidate data-tool="ask" data-clarity-mask="true">
-<label>What's going on? <span class="opt">(tap one)</span></label><div class="chips" role="radiogroup">{chips}</div>
+<div class="pf" hidden><span></span><button type="button">Change</button></div>
+<div class="pfh"><label>What's going on? <span class="opt">(tap one)</span></label><div class="chips" role="radiogroup">{chips}</div></div>
 <label class="solchk"><input type="checkbox" name="sol" value="1"><span>Also interested in solar panels? <span class="opt">(we can pass it to one solar installer too)</span></span></label>
-<label for="ak_m">Tell us a little more <span class="opt">(optional)</span></label>
+<div class="pfh"><label for="ak_m">Tell us a little more <span class="opt">(optional)</span></label>
 <textarea id="ak_m" name="m" maxlength="600" placeholder="e.g. Water stain on the bedroom ceiling after last week's storm"></textarea>
-<label for="ak_z">ZIP code</label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201">
+<label for="ak_z">ZIP code</label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201"></div>
 <label for="ak_p">Mobile number <span class="opt">or email below</span></label><input type="tel" id="ak_p" name="p" autocomplete="tel" placeholder="(555) 555-0123">
 <label for="ak_e">Email <span class="opt">(if you'd rather not give a number)</span></label><input type="email" id="ak_e" name="e" autocomplete="email" placeholder="you@example.com">
 <label for="ak_n">First name <span class="opt">(optional)</span></label><input type="text" id="ak_n" name="n" autocomplete="given-name" maxlength="40">
