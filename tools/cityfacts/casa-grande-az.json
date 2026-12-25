@@ -1,0 +1,27 @@
+{
+ "key": "Casa Grande|AZ",
+ "office": "City of Casa Grande Building Department",
+ "src": "https://casagrandeaz.gov/DocumentCenter/View/4192/Quick-Codes",
+ "src_name": "City of Casa Grande, Quick Codes Design Criteria Handout (November 8, 2024)",
+ "facts": [
+  "Re-roofing is limited to a maximum of two layers of roof covering.",
+  "An ice barrier is not required.",
+  "The design wind speed is 115 mph (Vult), Exposure Category C.",
+  "The ground snow load is 0 psf."
+ ],
+ "faq": "The city's design handout does not say whether a reroof needs a permit. It does set a reroofing limit of two layers of roof covering, so ask the Building Department before work starts.",
+ "notes": [
+  {
+   "h": "No snow, no ice barrier, but plan for 115 mph",
+   "p": "Casa Grande's building handout reads like a desert roof in numbers. Ground snow load is zero. Frost depth is zero. No ice barrier is required under the roofing. Wind is the figure that counts: the design speed is 115 mph, with Exposure Category C. The handout is dated November 8, 2024, and it has one line on reroofing, which allows no more than two layers of roof covering. So a roof that already carries two has to be stripped first. If a bid charges for ice barrier, ask what it is for, because the city doesn't call for it. Put that money into fastening and good underlayment instead. Ask each bidder for the wind rating of the product and the nailing or foam pattern needed to reach it. The handout names mostly 2017 and 2018 code editions. Check with the Building Department that those are still the ones in use, and ask whether your job needs a permit.",
+   "src": "https://casagrandeaz.gov/DocumentCenter/View/4192/Quick-Codes",
+   "src_name": "City of Casa Grande, Quick Codes Design Criteria Handout"
+  },
+  {
+   "h": "Roof repairs are on the city's rehab list",
+   "p": "Casa Grande runs an Owner Occupied Housing Rehabilitation program, and the city's FAQ page gives roof repairs as an example of work it can cover. For an application, contact the Housing Office at 510 E Florence Blvd or call 520-421-8670. We didn't find a dollar limit or a waiting time in the FAQ, so ask about both. Also ask whether the help is a grant or a loan, and what happens if you sell the house. The same page covers a different route. Owners may act as their own contractor, but they must sign a statement under Arizona law when they apply for a permit. Think hard before doing that for a roof, since you take on the job of running the work. If the city is inspecting, plan a day ahead. It doesn't offer same-day inspections, and a request sent by 11:59 pm is set for the next business day.",
+   "src": "https://casagrandeaz.gov/m/faq?cat=48",
+   "src_name": "City of Casa Grande, Frequently Asked Questions"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "East Honolulu|HI",
+ "office": "City and County of Honolulu Department of Planning and Permitting",
+ "src": "https://www.honolulu.gov/dpp/dpp-storm-response-faqs/",
+ "src_name": "City and County of Honolulu DPP, Storm Response FAQs",
+ "facts": [
+  "Reroofing that will not adversely affect the structural components is exempt from a building permit for R-3 or U occupancies.",
+  "Like-for-like replacement of component parts is exempt up to $10,000 in total valuation in any 12-month period, and this does not cover electrical, plumbing or mechanical installations.",
+  "Emergency repairs may start without a permit if an application is filed the next working day.",
+  "The department asks owners to use licensed contractors for repair work."
+ ],
+ "faq": "Usually not for a plain reroof: the city's Department of Planning and Permitting exempts home reroofing that will not adversely affect structural components.",
+ "notes": [
+  {
+   "h": "Lala damaged roofs in ʻĀina Haina",
+   "p": "When Lala hit in 2026, ʻĀina Haina was one of the places the National Weather Service named for roof damage. Its impact report lists that East Honolulu neighborhood alongside Punchbowl, ʻAiea and Kapahulu. It also counts 66 calls to first responders about damaged roofs, but that figure is for the wider Honolulu area, not East Honolulu alone. At one stage more than 110,000 were without electricity, on both the windward and leeward sides of Oʻahu. The report gives no wind speed for ʻĀina Haina, and it doesn't mention Hawaiʻi Kai or Kuliʻouʻou. A missing name isn't proof that a street came through untouched. If your roof was exposed and nobody has looked at it since, have the ridge, eaves and any solar mounts checked. From the ground, use binoculars and look for lifted edges or a line that no longer runs straight. Inside, shine a light on the underside of the roof deck. Note what you find with the date, so storm damage can be told apart from ordinary wear later.",
+   "src": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_ImpactNarratives.pdf",
+   "src_name": "National Weather Service Honolulu, Lala Impact Narratives (2026)"
+  },
+  {
+   "h": "A zero-interest city loan that covers roofs",
+   "p": "Owner-occupants in East Honolulu fall under the City and County of Honolulu, which runs a rehabilitation loan with no interest. Roof repair is on its list of eligible work, next to termite damage, wood rot, rewiring and solar systems. That mix suits a roof job that uncovers bad wood. The usual limit is $300,000, repaid over 15 or 20 years, and the loan is secured by a mortgage on your home. Fees are limited to the title search, credit report and recording. Income limits apply and rise with household size. The city also sends an inspector at no charge, who lists the problems, estimates the cost and checks the work before payment is approved. That is a useful second opinion even if you already have quotes. The brochure was revised in May 2024, so ask for the current income table and fees at 768-7076. Before signing, talk through what a new mortgage lien would mean if you expect to sell, refinance or pass the house to family.",
+   "src": "https://www8.honolulu.gov/dcs/wp-content/uploads/sites/24/2024/05/CC-Rehab-Loan-Prog-Broch-Rev-5.24.pdf",
+   "src_name": "City and County of Honolulu, Rehabilitation Loan Program brochure (rev. 5/2024)"
+  }
+ ]
+}
