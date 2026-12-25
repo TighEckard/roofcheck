@@ -1,0 +1,27 @@
+{
+ "key": "Dothan|AL",
+ "office": "City of Dothan Building Inspection Services",
+ "src": "https://dothan.org/434/Building-Permit",
+ "src_name": "City of Dothan, Building Permit",
+ "facts": [
+  "The city requires a permit for new construction, alterations and additions, and for all electrical and plumbing work.",
+  "Painting and replacing floor covering are the listed exceptions, whatever the job costs.",
+  "Owners can take out a permit if they do the work themselves. Otherwise a contractor licensed to work in Dothan must get it.",
+  "The page does not mention reroofing. It tells people to call Permits and Inspections at (334) 615-4450 to find out if a project needs a permit."
+ ],
+ "faq": "The city's permit page does not mention reroofing, so call Permits and Inspections at (334) 615-4450 before work starts.",
+ "notes": [
+  {
+   "h": "Two EF1 tornadoes since 2017",
+   "p": "The National Weather Service office in Tallahassee keeps a tornado list for Houston County. Two recent entries are close to home. On April 3, 2023, at 10:13 in the morning, an EF1 tornado moved southeast across several streets in northwest Dothan. Its path was 1.60 miles long and 105 yards wide. On the evening of January 2, 2017, another EF1 touched down along East Cottonwood Road, southeast of the city. That one ran 2.52 miles and was 200 yards wide. Neither entry lists a death or an injury. The older rows are harsher. A tornado rated F3 on January 11, 1918 began three miles south of Dothan, headed toward Webb, and killed 10 people. If you are buying in northwest Dothan, ask the seller what happened to the roof in April 2023. Request photos, invoices and any permit record. A slope patched after wind can hide creased shingles next to the new ones, so have an inspector check the edges of each repair and look at the decking from the attic.",
+   "src": "https://www.weather.gov/tae/tor_cli_houston",
+   "src_name": "National Weather Service Tallahassee, Houston County, AL tornado database"
+  },
+  {
+   "h": "Who has been fixing homes with city money",
+   "p": "Dothan spends part of its federal block grant on emergency repairs to single-family homes. The city's draft report for October 2024 through September 2025 says Habitat for Humanity did that work and served 16 households. The report puts $132,801 toward it. Over the five-year plan period, the city counts 150 repair and weatherization projects in all. The money went to people with little to spare: the report lists 11 homeowners earning under 30% of the area median income and 3 earning between 30% and 50%. We did not see roofs mentioned, so do not assume a roof replacement is covered. The report also looks back, and it does not tell you whether applications are open today. Call the city or the local Habitat office and ask what is funded this year, whether a leaking roof counts as an emergency repair, and how long the wait is. While you wait, photograph the leak, keep a dated list of where water shows up, and save receipts for any tarp or patch.",
+   "src": "https://dothan.org/DocumentCenter/View/12329/Dothan-Draft-2024-CAPER-Ver-1?bidId=",
+   "src_name": "City of Dothan, draft 2024 Consolidated Annual Performance Evaluation Report"
+  }
+ ]
+}

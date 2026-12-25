@@ -1,0 +1,28 @@
+{
+ "key": "Pittsburg|CA",
+ "office": "City of Pittsburg Building Division",
+ "src": "https://www.pittsburgca.gov/services/community-development/building/building-faqs",
+ "src_name": "City of Pittsburg, Building FAQs",
+ "facts": [
+  "The city carries out reroof inspections, both inside the home and on the roof.",
+  "A permit expires if work has not started and been inspected within 180 days of issue. One 180-day extension may be requested.",
+  "A permit may be treated as expired if the job is not finished within one year of issue.",
+  "A reinspection fee applies if the work is not ready, nobody is on site, or the work differs from the approved plans.",
+  "The FAQ page does not spell out when a permit is required, so confirm with the Building Division before work starts."
+ ],
+ "faq": "The city's FAQ page describes reroof inspections but does not spell out when a permit is required, so confirm with the Building Division before work starts.",
+ "notes": [
+  {
+   "h": "The city's rehab loan can pay for a new roof",
+   "p": "New roofs and gutters are on the list of work that Pittsburg's housing rehabilitation loan can cover. The city describes it as a low-interest loan with a maximum of $30,000. You must own the home, live in it, and be inside the city limits. Income has to fall in the low to moderate range. That limit changes every year and depends on household size and total family income. Health and safety hazards get first priority, so an active leak may be a stronger case than a roof that is only old. The page does not give the interest rate, and it does not say whether applications are open right now. Call the city at 925-252-4155 to ask both. Page 4 of the application lists the papers you need to send. Gather those early. Get a full written price as well, because a roof with bad decking could cost more than the loan allows, and you would need another way to cover the rest. Wait for approval before you let work begin.",
+   "src": "https://www.pittsburgca.gov/services/community-services/community-development-block-grant-cdbg/housing-rehabilitation",
+   "src_name": "City of Pittsburg, Housing Rehabilitation"
+  },
+  {
+   "h": "Plan for the inspector to come indoors",
+   "p": "A reroof inspection in Pittsburg is not only a look from the ladder. The inspector needs to go through the house below the roof as well as up on it. If nobody will be home, the visit can still happen, but there are two conditions. Dogs must be indoors or in a secure kennel, because an inspector will not go ahead with a loose or tethered dog on site. A completed Permission to Inspect notice must also be posted where it can be seen from the side gate or front door. Inspections run on weekdays except holidays, with a morning slot from 8 a.m. to noon and an afternoon slot from 12:30 to 3:30 p.m. The city does not call to confirm. You or your roofer must phone between 8 and 9 a.m. that day. Decide before the job starts who makes that call and who will let the inspector in. Write it into the contract. It is also sensible to hold the final payment until you have seen proof that the inspection passed.",
+   "src": "https://www.pittsburgca.gov/services/community-development/building/building-faqs",
+   "src_name": "City of Pittsburg, Building FAQs"
+  }
+ ]
+}

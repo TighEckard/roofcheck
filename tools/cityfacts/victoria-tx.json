@@ -1,0 +1,28 @@
+{
+ "key": "Victoria|TX",
+ "office": "City of Victoria Development Services",
+ "src": "https://victoriatx.org/DocumentCenter/View/653/Building-Guide-PDF",
+ "src_name": "City of Victoria, Building Guide",
+ "facts": [
+  "The city's guide says no permit is needed to repair less than 50% of the total roofing.",
+  "It does not spell out a rule for full replacement, but a whole new roof is more than that exception allows. Confirm with the Development Center.",
+  "Owners can pull their own permit if they live in the home and it is registered as their homestead with the County Appraisal District.",
+  "Owners of a home that is not their homestead need a city contractor's license, listed at $200 per year.",
+  "A $70 fee applies if an inspector has to come back because the work was not ready."
+ ],
+ "faq": "The city's guide exempts only repairs to less than 50% of the roofing, so plan on a permit for a full replacement and confirm with the Development Center.",
+ "notes": [
+  {
+   "h": "Harvey's wind and rain in Victoria",
+   "p": "The National Weather Service in Corpus Christi collected Hurricane Harvey readings from August 2017. A weather station in Victoria recorded a peak gust of 83 mph. Rain totals were high too: 14.29 inches at a gauge in the city, and 17.08 inches at one 3.8 miles to the northwest. On August 26, the power company reported 40 to 50 snapped poles along Highway 77 in Victoria County. The same day, a report from Nursery, a separate community in the county, described roof damage and garage walls blown out. That Nursery report is not a count of damage inside the city. For a homeowner here, the useful question is how old the roof is. If the shingles were already up in August 2017, they have been through that wind and rain. Ask the seller or a past owner whether a claim was filed and which slopes were redone. Then have someone lift a few tabs gently to see whether they still seal. Garage doors deserve a look as well, since wind that gets inside pushes up on the roof.",
+   "src": "https://www.weather.gov/crp/hurricane_harvey",
+   "src_name": "National Weather Service Corpus Christi, Hurricane Harvey"
+  },
+  {
+   "h": "Cross gables on Victoria's older homes",
+   "p": "A group of old houses in Victoria was written up in the 1980s for a National Register nomination covering the city. One form, recorded in 1983, describes a wood-frame Victorian on East Forrest Street, built on a version of the T-plan. It has cross gables, meaning roof ridges that run in two directions. There are small porches tucked into the inside corners, and molding along the eaves that turns the corner at the gable ends. By 1983 the roof was already covered in composition shingles, not whatever came first. One form cannot speak for every old house in town, but the shape is worth knowing if yours looks like it. Where two gables meet, there is a valley, and valleys carry the most water. The spot where a porch roof meets a wall is another common leak point. When you collect bids on a house like this, ask what metal will go in the valleys, how the porch joints will be flashed, and whether the crew will save or copy the eave molding. Ask the city whether any historic review applies to your address before you change the look.",
+   "src": "https://atlas.thc.texas.gov/NR/pdfs/86002557/86002557.pdf",
+   "src_name": "Texas Historical Commission, National Register form, House at 306 East Forrest"
+  }
+ ]
+}

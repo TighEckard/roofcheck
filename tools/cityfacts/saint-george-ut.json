@@ -1,0 +1,27 @@
+{
+ "key": "Saint George|UT",
+ "office": "City of St. George Building Department",
+ "src": "https://sgcityutah.gov/departments/community_development/building_department.php",
+ "src_name": "City of St. George, Building Department",
+ "facts": [
+  "Building permits are requested online through the CityInspect Portal, which is linked from the department's page.",
+  "The city says designs must follow the building codes currently adopted.",
+  "The page offers a final inspection checklist for residential work.",
+  "We did not find a reroofing rule on the page, so call the Building Department at 435-627-4100 and ask whether your job needs a permit."
+ ],
+ "faq": "We did not find a reroofing rule on the city's Building Department page, so call 435-627-4100 before work starts.",
+ "notes": [
+  {
+   "h": "Adobe, bungalows and low roofs around Main Street",
+   "p": "The historic district form for central St. George covers a long stretch of building, from 1862 to 1975. It counts 1,252 buildings and other features, and 643 of them are listed as contributing to the area's history. The form says the district holds the state's richest surviving collection of adobe buildings. Bungalows and small wartime cottages are the most common house styles, and ranch houses lead after the war. Roof shape follows style. The bungalows usually have low gabled roofs with wide open overhangs, and a few are hipped. The ranch houses have low hipped or gabled roofs, mostly without dormers. Queen Anne houses have busier rooflines with several shapes and heights. If you own one of these homes, some practical advice: on a low slope, ask the roofer to measure the pitch and name the underlayment they plan to use. On an adobe house, treat a leak or a failed gutter as urgent, because water is hard on earthen walls. Ask the city whether any design review applies to your address before you change the roof material or shape.",
+   "src": "https://ushpo.utah.gov/wp-content/uploads/2026/04/UT_Washington-County_St.-George-Historic-District_form.pdf",
+   "src_name": "Utah State Historic Preservation Office, St. George Central City Historic District form"
+  },
+  {
+   "h": "Five houses burned on a windy Friday in May 2021",
+   "p": "On Friday, May 21, 2021, a fire burned five houses and a field near 300 West and Diagonal Street. KSL reported that it began inside a home or a shed, then moved quickly to other houses and outbuildings because of the wind. The National Weather Service said gusts in St. George had peaked at 52 mph by 4 p.m. that day. The cause had not been released when the story ran, and the story does not say what the roofs were made of. So this is not proof that one roof type did better than another. It does show how fast fire can cross from one lot to the next here when the wind is up. When you replace a roof, it is sensible to ask for the fire rating of the whole assembly in writing, not just the shingle or tile. Look at the small gaps too. Open tile ends, loose vent screens and dry leaves in valleys and gutters are places where embers can settle. Clearing them costs little and can be done well before the roof is due.",
+   "src": "https://www.ksl.com/article/50171462/wind-fueled-fire-that-burned-5-st-george-homes-friday-contained",
+   "src_name": "KSL, St. George fire report, May 21, 2021"
+  }
+ ]
+}

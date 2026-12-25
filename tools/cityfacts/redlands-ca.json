@@ -1,0 +1,29 @@
+{
+ "key": "Redlands|CA",
+ "office": "City of Redlands Building & Safety Division",
+ "src": "https://www.CityOfRedlands.org/sites/main/files/file-attachments/reroofpermit.pdf?1614736215",
+ "src_name": "City of Redlands, Reroof Permit application and 2019 requirements",
+ "facts": [
+  "The city has a reroof permit application. It asks for the roof slope, the old and new roof types, the new roof's weight per square and whether the sheathing is solid or spaced.",
+  "A Class A roof is required if the property is in a Fire Hazard Area.",
+  "Product labels must be on hand for the final inspection.",
+  "Taking down a solar system for the job calls for a separate solar permit.",
+  "Homes in a historic district, or designated as historic, must go through Planning for a certificate of appropriateness.",
+  "The sheet is based on 2019 requirements, so ask the city for the current version."
+ ],
+ "faq": "Yes, the city has a reroof permit application for this work; ask Building & Safety for the current form, because the one we read lists 2019 requirements.",
+ "notes": [
+  {
+   "h": "When a new roof has to be a cool roof",
+   "p": "Replace more than half of your roof in Redlands and the city's reroof sheet asks for a cool roof, meaning one that reflects sun and sheds heat. The sheet gives two ways to pass. The product can have a three-year aged solar reflectance of at least 0.20 and a thermal emittance of at least 0.75. Or it can have a solar reflectance index of at least 16. There are also ways out. The sheet lists exceptions such as a 1-inch air space under the roofing, R-38 insulation at the ceiling, no ducts in the attic, or a heavy roof with thermal mass of at least 25 pounds per square foot. These figures come from a 2019 sheet, and state energy rules get updated, so check the current numbers with Building & Safety before you pick a color. The application also asks for the product's CRRC number, which is its cool roof rating listing. Ask each bidder to write that number on the quote. If a bidder is counting on an exception, have them name it, since you may need to show that the insulation or ducts really match.",
+   "src": "https://www.CityOfRedlands.org/sites/main/files/file-attachments/reroofpermit.pdf?1614736215",
+   "src_name": "City of Redlands, Reroof Permit application and 2019 requirements"
+  },
+  {
+   "h": "Check the 2025 fire hazard map for your address",
+   "p": "New state fire hazard maps reached Redlands in 2025. They sort land inside the city's own fire protection area into moderate, high and very high zones. The city opened public review on April 1, 2025, and its timeline called for the council to adopt the maps by ordinance that July. The city also explains that state law does not let it shrink or ignore the updated zones when it handles building permits. The page does not list streets or spell out roof rules for each zone. That is why your own address matters more than your neighborhood's reputation. Use the map viewer linked from the city page, or ask at the Civic Center, 35 Cajon Street, Suite 12. A separate city reroof sheet calls for a Class A roof in a Fire Hazard Area, so settle the zone before you collect bids. Our advice is to save a dated copy of the map result with your roof papers. An insurer or a later buyer may ask about it. While the roof is being done, ask about ember-resistant vents and metal flashing at the edges too.",
+   "src": "https://www.redlands.gov/?p=5489",
+   "src_name": "City of Redlands, Community Wildfire Safety and Fire Hazard Zone Map Updates"
+  }
+ ]
+}
