@@ -44,12 +44,73 @@
   ]
  },
  {
+  "slug": "2026-12-25-high-wind-warning-boston-norton-ma",
+  "event": "High Wind Warning",
+  "office": "Boston/Norton, MA",
+  "start": "2026-12-25T00:43:00-05:00",
+  "end": "2026-12-25T01:00:00-05:00",
+  "headline": "HIGH WIND WARNING WILL EXPIRE AT 1 AM EST EARLY THIS MORNING",
+  "counties": [
+   "Western Norfolk",
+   "Eastern Norfolk",
+   "Northern Bristol",
+   "Western Plymouth",
+   "Eastern Plymouth",
+   "Southern Bristol",
+   "Southern Plymouth",
+   "Barnstable",
+   "Dukes",
+   "Nantucket"
+  ],
+  "cities": [
+   [
+    "Attleboro",
+    "MA"
+   ],
+   [
+    "Barnstable",
+    "MA"
+   ],
+   [
+    "Brockton",
+    "MA"
+   ],
+   [
+    "Brookline",
+    "MA"
+   ],
+   [
+    "Fall River",
+    "MA"
+   ],
+   [
+    "New Bedford",
+    "MA"
+   ],
+   [
+    "Quincy",
+    "MA"
+   ],
+   [
+    "Taunton",
+    "MA"
+   ],
+   [
+    "Weymouth",
+    "MA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032f67949856130d7738a7abf2e60cc70fdf3c88.001.1"
+  ]
+ },
+ {
   "slug": "2026-12-24-winter-storm-warning-spokane-wa",
   "event": "Winter Storm Warning",
   "office": "Spokane, WA",
   "start": "2026-12-24T15:34:00-08:00",
   "end": "2026-12-25T16:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST THIS EVENING",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST FRIDAY",
   "counties": [
    "Northern Panhandle",
    "Northeast Mountains",
@@ -166,7 +227,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e08e5c786ccf87455c120c704e6a04f63149154.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e08e5c786ccf87455c120c704e6a04f63149154.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.84024fff71ace91dae4d642ecfb4c0ac32e24bfe.001.1"
   ]
  },
  {
@@ -175,7 +237,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-24T10:00:00-08:00",
   "end": "2026-12-27T10:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 10 AM PST SUNDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST SATURDAY",
   "counties": [
    "Lassen Volcanic National Park",
    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
@@ -358,7 +420,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af43567d78b28fcfd5c08be928231d33a6d8fe18.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.338fa31c4f696ba82950de2ec5423cd7397f4851.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3cf5807d7c509200fd048e392558222050b11154.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3cf5807d7c509200fd048e392558222050b11154.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.440fca8250325afea3f806458290fd99b962454a.002.1"
   ]
  },
  {

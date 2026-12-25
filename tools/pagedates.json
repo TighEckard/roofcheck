@@ -1895,8 +1895,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/attleboro-ma/": {
-"h": "c1827cc8a91211f6",
-"mod": "2026-12-23",
+"h": "9a78a8b7c6ec6f1b",
+"mod": "2026-12-25",
 "pub": "2026-12-02"
 },
 "/roofers/atwater-ca/": {
@@ -2040,8 +2040,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/barnstable-ma/": {
-"h": "dbbe38f8f9b34a00",
-"mod": "2026-12-23",
+"h": "aef19b86128f501b",
+"mod": "2026-12-25",
 "pub": "2026-12-01"
 },
 "/roofers/barstow-ca/": {
@@ -2630,8 +2630,8 @@
 "pub": "2026-12-15"
 },
 "/roofers/brockton-ma/": {
-"h": "7a97754e85fe1c1b",
-"mod": "2026-12-23",
+"h": "b1881e9cd467e438",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/broken-arrow-ok/": {
@@ -2655,8 +2655,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/brookline-ma/": {
-"h": "417baf528d2479ea",
-"mod": "2026-12-23",
+"h": "8269473519935b9f",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/brooklyn-center-mn/": {
@@ -4730,8 +4730,8 @@
 "pub": "2026-12-15"
 },
 "/roofers/fall-river-ma/": {
-"h": "67288e71748b38fc",
-"mod": "2026-12-23",
+"h": "38d8152b5410dbee",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/fallbrook-ca/": {
@@ -8480,8 +8480,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/new-bedford-ma/": {
-"h": "8439fc1633ed7d30",
-"mod": "2026-12-23",
+"h": "a4122b869846389d",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/new-berlin-wi/": {
@@ -10025,8 +10025,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/quincy-ma/": {
-"h": "17139cd0db559ed2",
-"mod": "2026-12-23",
+"h": "30355fd6ca868782",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/racine-wi/": {
@@ -11790,8 +11790,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/taunton-ma/": {
-"h": "8b627162fc28b53a",
-"mod": "2026-12-23",
+"h": "300a591dc7d16473",
+"mod": "2026-12-25",
 "pub": "2026-11-26"
 },
 "/roofers/taylor-mi/": {
@@ -12810,8 +12810,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/weymouth-ma/": {
-"h": "060533f40526b8a5",
-"mod": "2026-12-23",
+"h": "e462f1e7ce6698f1",
+"mod": "2026-12-25",
 "pub": "2026-12-01"
 },
 "/roofers/wheaton-il/": {
@@ -13315,7 +13315,7 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "adda8e16938d5182",
+"h": "ddd85cef79cbdf16",
 "mod": "2026-12-25",
 "pub": "2026-12-02"
 },
@@ -13505,7 +13505,7 @@
 "pub": "2026-12-24"
 },
 "/storms/2026-12-24-winter-storm-warning-sacramento-ca/": {
-"h": "55de2e350fc04ab3",
+"h": "7cdc281bc5b7c7e5",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -13515,7 +13515,7 @@
 "pub": "2026-12-24"
 },
 "/storms/2026-12-24-winter-storm-warning-spokane-wa/": {
-"h": "ccf56eb2e47421b7",
+"h": "245d34a2fb87e9ba",
 "mod": "2026-12-25",
 "pub": "2026-12-25"
 },
@@ -13523,6 +13523,11 @@
 "h": "8392493a9f0ddd2d",
 "mod": "2026-12-24",
 "pub": "2026-12-24"
+},
+"/storms/2026-12-25-high-wind-warning-boston-norton-ma/": {
+"h": "38cc9d0cf7e450bd",
+"mod": "2026-12-25",
+"pub": "2026-12-25"
 },
 "/storms/2026-12-26-winter-storm-warning-reno-nv/": {
 "h": "0ddd7e0e84992d0b",
