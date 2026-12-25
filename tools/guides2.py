@@ -188,13 +188,46 @@ G2 = [
  "If you see a thick ridge of ice and icicles at the edge of your roof, here's what's happening and what to do.",
  """<div class="callout quick"><b>Quick answer:</b> Ice dams form when heat escaping from the house melts snow on the upper roof, and the meltwater refreezes at the colder roof edge. Water then backs up under the shingles and can leak into ceilings and walls. The long-term fix is to keep the roof deck cold with better attic air sealing, insulation and ventilation, plus ice and water shield along the eaves when the roof is replaced.</div>
 <h2>Signs of an ice dam</h2><ul><li>A thick ridge of ice along the eaves and heavy icicles.</li><li>Water stains or dripping on ceilings or exterior walls during a thaw.</li><li>Ice forming inside the soffits or gutters.</li></ul>
-<h2>What to do now (safely)</h2><ul><li>Don't climb on an icy roof or chip at ice with tools. It's dangerous and damages shingles.</li><li>A roof rake used from the ground can pull snow off the lower few feet of the roof.</li><li>Professional ice dam removal with low-pressure steam is safer for the roof than hammers or chisels.</li><li>Catch drips inside and photograph any damage for insurance.</li></ul>
-<h2>Long-term fixes</h2><ol><li><b>Air-seal the attic floor</b>: gaps around light fixtures, pipes and the attic hatch let warm air in.</li><li><b>Add insulation</b> to recommended levels for your climate.</li><li><b>Balance ventilation</b> with intake at the soffits and exhaust at the ridge.</li><li><b>Ice and water shield</b> at the eaves when you replace the roof; many cold-climate building codes require it.</li></ol>
-<p>Heat cables can help in trouble spots but don't fix the cause. More: <a href="/roof-leak/">roof leaking now?</a></p>""",
+<h2>What to do now (safely)</h2>
+<ol><li><b>Stay off the roof and off ladders.</b> Don't chip at the ice. It is dangerous and it breaks shingles.</li>
+<li><b>Rake the snow off the lower roof from the ground.</b> No snow means no new meltwater. Leave 2 or 3 inches so the rake doesn't scrape the shingles, and keep a metal rake away from the power line. <span class="src">Source: <a href="https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal" rel="nofollow noopener">Maine Emergency Management Agency, citing IBHS</a>.</span></li>
+<li><b>Catch the water inside.</b> Move furniture, put down buckets and photograph everything with the date.</li>
+<li><b>Water coming in?</b> A steam crew can cut channels through the ice so the trapped water drains. This is a short-term fix, and the channels can freeze shut within days.</li>
+<li><b>Dry wet areas right away</b> to prevent mold. Wait until the ceiling and walls are dry before you patch or paint. <span class="src">Source: <a href="https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams" rel="nofollow noopener">University of Minnesota Extension</a>.</span></li></ol>
+<h2>What does ice dam removal cost?</h2>
+<p>Angi puts the national average at <b>$1,200</b> in 2026, with most jobs between $650 and $2,400. Crews usually charge by the hour with a two-hour minimum, so ask about the minimum before they drive out.</p>
+<table><thead><tr><th>Method</th><th>Typical total</th><th>What to know</th></tr></thead><tbody>
+<tr><td>Steam</td><td>$800 to $2,400</td><td>Gentlest on shingles; about $400 to $600 an hour</td></tr>
+<tr><td>Chipping by hand</td><td>$800 to $1,800</td><td>Easy to break cold, brittle shingles</td></tr>
+<tr><td>Pressure washer</td><td>$400 to $2,000</td><td>Can strip granules and push water under shingles</td></tr>
+<tr><td>Salt or melt tablets</td><td>$200 to $400</td><td>Small dams only; runoff can harm plants and metal</td></tr></tbody></table>
+<p><span class="src">Source: <a href="https://angi.com/articles/ice-dam-removal-cost.htm" rel="nofollow noopener">Angi, October 2026</a>; <a href="https://homeguide.com/costs/ice-dam-removal-cost" rel="nofollow noopener">HomeGuide</a> (hourly rate).</span></p>
+<p>If you pay for steam every winter, get a price for sealing the attic too. That works on the cause.</p>
+<h2>How to stop ice dams for good</h2>
+<p>An ice dam needs a roof that is above 32&deg;F up high and below 32&deg;F at the edge. The heat nearly always comes from inside the house. Work in this order:</p>
+<ol><li><b>Seal the air leaks first.</b> Warm air leaking into the attic is the main heat source in many homes. Check around light fixtures, pipes, the chimney and the attic hatch. An energy contractor can find leaks with a blower door test and an infrared camera. <span class="src">Source: <a href="https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams" rel="nofollow noopener">University of Minnesota Extension</a>.</span></li>
+<li><b>Then add insulation.</b> See the levels below.</li>
+<li><b>Keep the vents open.</b> Air should move from the soffits to the ridge, and insulation shouldn't block the soffits. See <a href="/roof-ventilation/">roof ventilation</a>.</li>
+<li><b>Add ice and water shield</b> at the eaves when you replace the roof. It doesn't stop the ice, but it helps stop the leak.</li></ol>
+<h3>How much attic insulation do you need?</h3>
+<table><thead><tr><th>Where you live</th><th>Bare attic</th><th>Attic that already has 3 to 4 inches</th></tr></thead><tbody>
+<tr><td>Zone 4 and colder (Delaware and Maryland north through New England, and the upper Midwest)</td><td>R-60</td><td>Add R-49</td></tr>
+<tr><td>Zones 2 and 3 (most of the South)</td><td>R-49</td><td>Add R-38</td></tr></tbody></table>
+<p><span class="src">Source: <a href="https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values" rel="nofollow noopener">ENERGY STAR</a>.</span> Older guides mention a federal tax credit for insulation and air sealing. It ended with work done by December 31, 2025, so don't count on it now. <span class="src">Source: <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit" rel="nofollow noopener">IRS</a>.</span> Ask your electric or gas company about rebates.</p>
+<h2>Is ice and water shield required by code?</h2>
+<p>In places with a history of ice at the eaves, the model home code calls for an ice barrier from the roof edge to at least <b>24 inches inside the exterior wall line</b>. On roofs of 8:12 or steeper it must also run at least 36 inches up the slope. The measurement starts at the wall, not the gutter, so a house with deep overhangs often needs two rows. Detached garages and sheds without heated space are exempt.</p>
+<ul><li><b>Massachusetts:</b> uses that rule for one- and two-family homes and townhouses. <span class="src">Source: <a href="https://www.mass.gov/doc/frequently-asked-question-faq-on-ice-barrier-requirements/download" rel="nofollow noopener">Massachusetts ice barrier FAQ</a>.</span></li>
+<li><b>New Jersey:</b> a state bulletin (last revised in 2015) names only <b>Sussex County</b> as cold enough for the requirement. In other counties, don't assume it is included. If you want it, make sure the quote lists it. <span class="src">Source: <a href="https://www.nj.gov/dca/codes/publications/pdf_bulletins/b_07_3.pdf" rel="nofollow noopener">NJ DCA Bulletin 07-3</a>.</span></li>
+<li><b>Everywhere else:</b> your town's building office sets it. Ask when you pull the <a href="/roof-replacement-permit/">roof permit</a>.</li></ul>
+<h2>Do heat cables work?</h2>
+<p>They melt channels so water can drain, but they don't fix the heat loss. Expect about $5 to $15 a foot installed, or $500 to $2,000 for most homes. Running them costs money too: 100 feet at 9 watts a foot uses about 648 kWh in a month of round-the-clock use, or about $130 at 20 cents per kWh. <span class="src">Source: <a href="https://homeguide.com/costs/roof-heating-cable-cost" rel="nofollow noopener">HomeGuide, heating cable</a>; <a href="https://holycross.com/heat-tape-basics" rel="nofollow noopener">Holy Cross Energy</a>.</span></p>
+<h2>Will insurance pay?</h2>
+<p>Often for the damage, less often for the ice. Connecticut's Insurance Department says damage caused by an ice dam is generally covered, but many policies don't pay to remove the dam. <span class="src">Source: <a href="https://portal.ct.gov/cid/searchable-archive/natural-catastrophe-information/winter-damage-tips-for-making-insurance-claims" rel="nofollow noopener">Connecticut Insurance Department</a>.</span> Call your agent before you hire a steam crew, keep the receipts, and see <a href="/roof-leak-insurance/">does insurance cover a roof leak</a>. Leaking now? Start with <a href="/roof-leak/">what to do about a roof leak</a>.</p>""",
  "Ice dams", "roofsky",
- [("Does homeowners insurance cover ice dam damage?", "Many policies cover sudden water damage inside the home from an ice dam, but often not the ice removal itself or long-term maintenance problems. Check your policy and call your agent."),
-  ("Do gutters cause ice dams?", "Not by themselves. Clogged gutters can make ice buildup worse, but the main cause is heat loss melting snow higher on the roof."),
-  ("Do heated roof cables work?", "They can keep channels open in problem areas, but they use electricity and don't fix the heat loss behind the problem."),
+ [("Does homeowners insurance cover ice dam damage?", "Generally the damage, yes. Connecticut's Insurance Department says interior or exterior damage from an ice dam is generally covered, but many policies won't pay to remove the ice. Check your policy and call your agent."),
+  ("How much does it cost to remove an ice dam?", "About $1,200 on average in 2026, with most jobs from $650 to $2,400. Steam is the gentlest method and usually costs $800 to $2,400."),
+  ("Do gutters cause ice dams?", "Not by themselves. Clogged gutters can make the ice buildup worse, but the main cause is heat from the house melting snow higher on the roof."),
+  ("Is ice and water shield required in New Jersey?", "A state bulletin limits the requirement to Sussex County, the only county it names as cold enough. Elsewhere, check with your town and ask for it in writing if you want it."),
   ("Will a new roof stop ice dams?", "A new roof with ice and water shield at the eaves limits leaks, but ice dams can still form unless attic insulation and ventilation are fixed.")],
  "Causes, safe removal and long-term fixes.",
  ["/roof-leak/", "/roof-ventilation/", "/signs-you-need-a-new-roof/", "/roof-insurance-claim/"]),
@@ -631,12 +664,43 @@ G2 = [
  "Steps for property managers when a commercial or flat roof leaks: protect people and equipment, document, find the source, temporary repairs and warranty claims.",
  "Leaks on flat roofs are hard to trace because water travels. Here's how to respond quickly and in the right order.",
  """<div class="callout quick"><b>Quick answer:</b> Protect people and equipment first, then document the leak with photos, times and weather. Check for clogged drains and ponding water, which cause many flat-roof leaks. If the roof is under a manufacturer or contractor warranty, call the warranty holder before anyone else works on it, so the warranty isn't voided. Water travels under membranes, so the leak inside is often not directly under the hole.</div>
-<h2>First hour</h2><ol><li>Move people and equipment, and cut power to anything wet if it's safe to do so.</li><li>Contain water with buckets, tarps and plastic sheeting.</li><li>Photograph the ceiling, floor, and any staining; note the time and the weather.</li><li>If it's safe, have maintenance staff check that roof drains and scuppers aren't clogged.</li></ol>
-<h2>Finding the source</h2><ul><li>Common culprits: clogged drains, seams, flashing at walls and curbs, HVAC units, pitch pans and roof edges.</li><li>Ponding water that sits more than a couple of days after rain stresses membranes and seams.</li><li>Infrared or electronic leak detection can locate wet insulation and breaches without tearing up the roof.</li></ul>
-<h2>Warranty and insurance</h2><ul><li>Check whether the roof has a manufacturer warranty and a separate contractor workmanship warranty. Many require that only authorized contractors make repairs.</li><li>Storm-related leaks may be covered by property insurance. Document everything and notify your carrier promptly. See <a href="/roof-insurance-claim/">roof insurance claims</a>.</li></ul>
+<h2>First hour</h2><ol><li>Move people away, and shut off power to anything wet if you can do it safely.</li><li>Contain the water with bins, tarps and plastic sheeting.</li><li>A bulging ceiling is holding water. Keep people out from under it.</li><li>Photograph the ceiling, the floor and any stains. Write down the time and the weather.</li><li>If the roof is safe to walk, have maintenance check the drains and scuppers for clogs. Never do this in a storm or on snow and ice.</li></ol>
+<h2>The first two days: dry it or throw it out</h2>
+<p>The EPA's guide for commercial buildings is built around drying wet materials within <b>24 to 48 hours</b> to prevent mold:</p>
+<table><thead><tr><th>Wet with clean water</th><th>What the EPA says</th></tr></thead><tbody>
+<tr><td>Ceiling tiles</td><td>Throw out and replace</td></tr>
+<tr><td>Fiberglass or cellulose insulation</td><td>Throw out and replace</td></tr>
+<tr><td>Drywall</td><td>Can dry in place if it isn't swollen and the seams are intact; otherwise replace</td></tr>
+<tr><td>Carpet</td><td>Extract the water, then dry with fans and dehumidifiers within 24 to 48 hours</td></tr>
+<tr><td>Concrete or block</td><td>Extract the water, then dry with fans, heaters or dehumidifiers</td></tr></tbody></table>
+<p><span class="src">Source: <a href="https://epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-4" rel="nofollow noopener">EPA, Mold Remediation in Schools and Commercial Buildings</a>.</span> Take photos before anything goes in the dumpster.</p>
+<h2>What the timing of the leak tells you</h2>
+<table><thead><tr><th>It leaks when...</th><th>Check first</th></tr></thead><tbody>
+<tr><td>Rain comes with wind</td><td>Wall flashing, parapet caps, edge metal, rooftop unit curbs</td></tr>
+<tr><td>Any steady rain falls</td><td>Seams, punctures, drains</td></tr>
+<tr><td>A day or more after rain</td><td>Ponding water, or wet insulation slowly draining</td></tr>
+<tr><td>Snow melts</td><td>Frozen drains, flashing at drifts and walls</td></tr>
+<tr><td>The weather is dry</td><td>Air conditioner drain lines, plumbing or condensation, not the roof</td></tr></tbody></table>
+<p>Water can travel a long way across the deck, so the drip is a clue, not the address.</p>
+<h2>Finding wet insulation without tearing up the roof</h2>
+<ul><li><b>Infrared scan:</b> wet areas hold heat after sunset and show up warm at night.</li><li><b>Nuclear gauge:</b> readings on a grid, usually every 5 to 10 feet.</li><li><b>Electrical impedance scanner:</b> compares moisture across the roof without cutting it.</li></ul>
+<p>All three only point to likely wet spots. Core cuts have to confirm them, so be wary of a report with no cores. <span class="src">Source: <a href="https://professionalroofing.net/articles/article/5681" rel="nofollow noopener">Professional Roofing, Surveying roof moisture</a>.</span> An infrared or moisture scan runs about $1,000 to $3,000 or more. <span class="src">Source: <a href="https://www.officefinder.com/officeblog/commercial-roof-inspection-cost-in-2026-what-to-expect/" rel="nofollow noopener">OfficeFinder, 2026</a>.</span> That is cheap next to replacing a roof that only has one wet corner.</p>
+<h2>What does the repair cost?</h2>
+<p>For a small flat roof, national averages put a minor seal-up at $150 to $500, most leak repairs at $500 to $1,200, and larger leaks with structural damage at $1,200 to $3,000. Many contractors charge $200 to $300 for an emergency visit. <span class="src">Source: <a href="https://homeguide.com/costs/flat-roof-repair-cost" rel="nofollow noopener">HomeGuide, flat roof repair</a>.</span> These lean on homes and small buildings, so expect more on a large or tall building. If wet insulation is widespread, patching stops making sense: see <a href="/commercial-roof-repair-or-replace/">repair or replace a commercial roof</a>.</p>
+<h2>Warranty and lease: who to call</h2><ul><li><b>Under warranty?</b> Call the warranty holder before anyone else touches the roof. Many warranties only allow approved contractors to make repairs. See <a href="/commercial-roof-warranty/">commercial roof warranties</a>.</li>
+<li><b>Tenant?</b> Tell the landlord in writing the same day, with photos, and check who the lease makes responsible for the roof.</li>
+<li><b>Solar panels over the leak?</b> Call the solar company too. Panels may have to be moved to reach the membrane, and that is electrical work.</li></ul>
+<h2>Will insurance cover a commercial roof leak?</h2>
+<p>It depends on how the water got in. The common "special form" commercial policy has three rules that decide many leak claims:</p>
+<ul><li><b>Rain damage inside</b> is covered only if a covered cause, such as wind or hail, first damaged the roof or walls and let the rain in. Damage from thawing snow or ice on the building is an exception.</li>
+<li><b>Slow leaks</b> that go on for 14 days or more are excluded. Dated photos and quick action protect you.</li>
+<li><b>Wear and tear, rust, decay and poor maintenance</b> are excluded.</li></ul>
+<p><span class="src">Source: <a href="https://ogs.ny.gov/system/files/documents/2021/09/cp10300917-sample.pdf" rel="nofollow noopener">ISO form CP 10 30 09 17 (sample)</a>.</span> So ask the roofer to write down what opened the roof, with photos, before the repair covers it up. Your own policy may differ. More: <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
 <h2>Preventing the next one</h2><p>Twice-yearly inspections and after-storm checks catch most problems early. Use our <a href="/commercial-roof-maintenance/">commercial roof maintenance checklist</a>.</p>""",
  "Commercial roof leak", "crew3",
  [("Why does my flat roof leak only sometimes?", "Leaks that appear with wind-driven rain or heavy storms often come from flashing, edges or HVAC curbs. Leaks after any rain often point to drains, seams or punctures."),
+  ("How much does it cost to find a leak in a commercial roof?", "An infrared or moisture scan runs about $1,000 to $3,000 or more. Core cuts should confirm what the scan shows before you pay for repairs."),
+  ("Does insurance cover a commercial roof leak?", "Often only if a covered event such as wind or hail opened the roof first. Common policy forms exclude wear and tear, poor maintenance and leaks that continue for 14 days or more. Check your own policy."),
   ("Is the leak above where the water drips?", "Not always. Water can travel across the deck or through insulation before it shows up inside."),
   ("Should I call the original installer?", "If the roof is under warranty, yes. Repairs by others can void some warranties."),
   ("How fast should a commercial leak be fixed?", "As soon as possible. Wet insulation loses value and can lead to deck rust or rot and mold.")],

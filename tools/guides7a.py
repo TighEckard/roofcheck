@@ -289,7 +289,7 @@ G7A = [
 <h2>Rooftop equipment drives the job</h2>
 <p>Office roofs carry large air handlers, cooling towers, exhaust fans and antennas. During replacement, units may need to be raised on new curbs to clear thicker insulation, which brings in mechanical and electrical contractors and crane lifts. Ask the roofer to coordinate those trades and to price curb work clearly. Replacing an HVAC unit near the end of its life at the same time as the roof avoids cutting into a new roof later.</p>
 <h2>Energy code and cool roofs</h2>
-<p>When a roof is replaced down to the deck, energy codes usually require current insulation levels, and some jurisdictions require reflective roofing. California applies cool roof rules to many nonresidential reroofs. {_src(CEC)} Better insulation and a reflective surface can lower energy costs for buildings with high cooling loads. {_src(DOE)}</p>
+<p>When a roof is replaced down to the deck, energy codes usually require current insulation levels, and some jurisdictions require reflective roofing. California applies cool roof rules to many nonresidential reroofs. {_src(CEC)} Better insulation and a reflective surface can lower energy costs for buildings with high cooling loads. {_src(DOE)} Insulation levels by state are in our <a href="/commercial-roof-replacement-cost/">commercial roof cost guide</a>, and reflectance rules for Florida, New York City and Philadelphia are in the <a href="/commercial-cool-roof/">cool roof guide</a>.</p>
 <h2>Keeping tenants happy</h2>
 <ul><li>Schedule noisy tear-off early in the morning or on weekends where possible.</li>
 <li>Communicate dates, elevator and loading dock use, and parking changes in advance.</li>
@@ -297,12 +297,36 @@ G7A = [
 <li>Have a plan for leaks into suites, including after-hours contact numbers.</li></ul>
 <h2>Budgeting and capital planning</h2>
 <p>Asset managers usually plan roofs in a 10-year capital plan. A condition survey with remaining-life estimates by roof area helps you time replacement before leaks hurt leasing, and shows buyers and lenders the roof is managed. {SP_COST} See <a href="/commercial-roof-budget/">commercial roof budgeting</a>.</p>
+<h2>Landlord or tenant: who pays for the roof?</h2>
+<p>The lease decides, and repairing a roof is not the same as replacing it. A tenant who agreed to make roof repairs hasn't automatically agreed to buy a new roof, but a lease that also says the building must be returned in good condition can lead there. Attorneys suggest naming who pays for repair <i>and</i> who pays for replacement. <span class="src">Source: <a href="https://faegredrinker.com/en/insights/publications/2016/8/how-to-avoid-unexpected-maintenance-expenses-when-structuring-a-commercial-lease" rel="nofollow noopener">Faegre Drinker</a>.</span> Settle this before you collect bids, because it also decides who signs the contract and who talks to the insurer.</p>
+<h2 id="solar">Does solar make sense on an office roof?</h2>
+<p>Low, wide offices do best. A three-story building has three floors of lights and computers under one roof, so panels cover a smaller share of the bill. Here is the arithmetic for a 15,000 square foot roof:</p>
+<table><thead><tr><th></th><th>One story (15,000 sq ft)</th><th>Three stories (45,000 sq ft)</th></tr></thead><tbody>
+<tr><td>Electricity used in a year</td><td>About 198,000 kWh</td><td>About 594,000 kWh</td></tr>
+<tr><td>Solar that fits</td><td>About 76 kW</td><td>About 76 kW</td></tr>
+<tr><td>Solar made in a year</td><td>About 84,000 kWh</td><td>About 84,000 kWh</td></tr>
+<tr><td>Share of use covered</td><td><b>About 42%</b></td><td><b>About 14%</b></td></tr></tbody></table>
+<p>How we got there: offices of 10,001 to 100,000 square feet use about 13.2 kWh per square foot a year. A national lab study found about 49% of the roof on medium-size buildings suits solar, which works out to roughly 10 watts per usable square foot on a flat roof. We assumed 1,100 kWh a year per kW, below the 1,300 Pennsylvania's utility commission gives for ideal conditions in the southeast of the state. <span class="src">Source: <a href="https://www.eia.gov/consumption/commercial/data/2018/ce/pdf/c21.pdf" rel="nofollow noopener">EIA commercial building survey, Table C21</a>; <a href="https://nrel.gov/docs/fy16osti/65298.pdf" rel="nofollow noopener">NREL rooftop solar study, 2016</a>; <a href="https://www.PUC.pa.gov/media/2794/24_solar_electricity_faqs.pdf" rel="nofollow noopener">Pennsylvania PUC solar FAQ</a>.</span> Newer panels fit more power into the same space, and a roof crowded with air handlers fits less.</p>
+<h3>Make the new roof solar-ready</h3>
+<ul><li><b>Group the equipment.</b> When units go up on new curbs, move vents and small units together to leave one open, unshaded area.</li>
+<li><b>Ask the engineer about both at once.</b> The same visit can check the new insulation, heavier rooftop units and a future array.</li>
+<li><b>Run a conduit now.</b> A sealed path from the roof to the electrical room is simple while the roof is open.</li>
+<li><b>Get the roof warranty holder's approval in writing</b> before panels go on.</li></ul>
+<h3>Who gets the savings when tenants pay the electric bill?</h3>
+<p>The owner pays for the panels, but the tenant sees the lower bill. One way around it is for the owner to keep the system and sell the power to the tenant below the utility's price. A Massachusetts shopping center owner did this with a 253 kW rooftop system that covers about 65% of one store's use. <span class="src">Source: <a href="https://betterbuildingssolutioncenter.energy.gov/implementation-models/regency-centers-landlord-retailer-ppa-enables-rooftop-solar" rel="nofollow noopener">U.S. DOE Better Buildings</a>.</span> Another is to use the power for shared loads such as lobbies, elevators and central air. States regulate power sales to tenants, so ask your utility and attorney first.</p>
+<h3>Dates and rules to know</h3>
+<ul><li><b>Federal credit:</b> 30% for systems under 1 megawatt (AC), but a project that starts construction now must be running by December 31, 2027. <span class="src">Source: <a href="https://www.law.cornell.edu/uscode/text/26/48E" rel="nofollow noopener">26 U.S.C. &sect; 48E</a>; <a href="https://www.irs.gov/pub/irs-drop/n-25-42.pdf" rel="nofollow noopener">IRS Notice 2025-42</a>.</span></li>
+<li><b>New York City:</b> most buildings over 25,000 square feet face emissions limits under Local Law 97, with a penalty of $268 per ton over the limit. A roof project is a good time to look at insulation and solar together. <span class="src">Source: <a href="https://www.nyc.gov/site/buildings/dob/pr-ll97-improve-sustainability.page" rel="nofollow noopener">NYC Department of Buildings, April 2026</a>.</span></li>
+<li><b>Other states:</b> net metering limits from Florida to Massachusetts are in our <a href="/commercial-roof-replacement-cost/#solar">commercial roof and solar guide</a>.</li></ul>
+<p class="chips"><a class="chip" href="#quote" data-pre="comsolar">Price an office roof with solar &rarr;</a></p>
 <h2>Get a free office roof inspection</h2>
 <p>Bedrock Roof connects office owners and managers with independent commercial roofers for a <a href="#quote">free inspection and written quote</a>.</p>""",
  "Office building roofing", "roofsky",
  [("How often should an office roof be inspected?", "Twice a year, usually spring and fall, and after major storms. Regular inspections catch damaged flashing, clogged drains and equipment-related damage early."),
   ("Why do HVAC units add cost to an office reroof?", "Thicker code-required insulation often means raising units on new curbs, which needs mechanical and electrical contractors and sometimes a crane."),
   ("Do office roofs have to meet energy code when replaced?", "Usually, yes. A roof removed down to the deck generally must meet current insulation requirements, and some areas also require reflective roofing."),
+  ("How much of an office's power can rooftop solar cover?", "It depends on the number of floors. By our estimate, a 15,000 square foot roof could cover about 42% of the yearly electricity for a one-story office in the Philadelphia area, but only about 14% for a three-story office under the same roof."),
+  ("Does the landlord or the tenant pay for a new office roof?", "The lease decides. Agreeing to repair a roof doesn't automatically mean agreeing to replace it, so the lease should name who pays for each."),
   ("Can tenants stay during an office roof replacement?", "Yes. Most office roofs are replaced over occupied buildings, with work zones sealed nightly and noisy tasks scheduled to minimize disruption.")],
  "Rooftop equipment, energy code, tenants and capital plans.",
  ["/commercial-roof-budget/", "/commercial-cool-roof/", "/commercial-roof-inspection/", "/modified-bitumen-vs-tpo/"]),
