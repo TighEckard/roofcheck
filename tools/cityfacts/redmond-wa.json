@@ -1,0 +1,26 @@
+{
+ "key": "Redmond|WA",
+ "office": "City of Redmond",
+ "src": "https://redmond.municipal.codes/RMC/15.08.060",
+ "src_name": "Redmond Municipal Code, Section 15.08.060",
+ "facts": [
+  "Redmond's residential code amendments list light weight roof covering among the work that does not need a building permit.",
+  "The code counts composition, metal and similar roofing as light weight when it weighs less than 4 pounds per square foot installed.",
+  "The city's design table says ice shield underlayment is not required."
+ ],
+ "faq": "Often not. Redmond's code exempts light weight roof covering, such as composition or metal under 4 pounds per square foot, but check with the city if you plan heavier material or structural work.",
+ "notes": [
+  {
+   "h": "Snow, wind and weight in the city's code",
+   "p": "Redmond publishes the weather figures that houses in the city are designed around. The ground snow load is 15 pounds per square foot, the wind speed is 110 mph, and the seismic design category is D2. Ice shield underlayment is marked as not required. Those figures matter most when you change what the roof is made of. The same code section draws a line at 4 pounds per square foot: composition, metal and similar coverings below that weight are on the permit exemption list. Heavier products, which can include tile and slate, may fall outside it. Extra weight up high also matters in an earthquake, so ask whether the framing was designed for it before you switch materials. A quote should state the installed weight per square foot, not just the product name. No permit also means no city inspector looking at the finished work. Ask for photos of the decking, underlayment and flashing before they are covered, and keep them with your warranty papers.",
+   "src": "https://redmond.municipal.codes/RMC/15.08.060",
+   "src_name": "Redmond Municipal Code, Section 15.08.060"
+  },
+  {
+   "h": "If your house is a designated landmark",
+   "p": "Most homes won't be affected, but a designated historic landmark in Redmond follows an extra set of rules. Any alteration that would affect a significant feature needs a Certificate of Appropriateness from the city. The section doesn't mention roofs by name, so ask early whether yours counts as a significant feature. What you put back makes a big difference. Repairs with identical materials go through the lightest review, called Level I. Swapping a historic material for a different one moves the job up to Level II. Ordinary maintenance is exempt if it doesn't change how a significant feature looks and uses no substitute materials. Emergency repairs to stop further damage after a fire, flood, earthquake or other disaster are exempt as well. In practice, get the city's answer in writing before you order shingles, and photograph the existing roof, trim and gutters first. This review is separate from the building permit question, so a job that needs no permit could still need this certificate.",
+   "src": "https://redmond.municipal.codes/RZC/21.30.050",
+   "src_name": "Redmond Zoning Code, Section 21.30.050, Certificate of Appropriateness"
+  }
+ ]
+}

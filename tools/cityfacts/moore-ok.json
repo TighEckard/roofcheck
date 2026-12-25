@@ -1,0 +1,32 @@
+{
+ "key": "Moore|OK",
+ "office": "City of Moore Building Permits & Inspections",
+ "src": "https://www.cityofmooreok.gov/departments/planning-development/building-permits-inspections",
+ "src_name": "City of Moore, Building Permits & Inspections",
+ "facts": [
+  "The city says building permits are required for most residential remodels, additions or improvements. The page does not mention roofing by name.",
+  "Moore lists the 2018 International Residential Code, with city and state amendments, as its code for homes.",
+  "Same-day inspections are available if you call 405-793-5051 or send a message through the portal before 9 a.m."
+ ],
+ "faq": "Moore requires permits for most residential improvements, but its permit page does not say whether a reroof counts, so ask the city at 405-793-5051 before work starts.",
+ "notes": [
+  {
+   "h": "The EF-5 tornado of May 20, 2013",
+   "p": "At 2:56 p.m. on May 20, 2013, a tornado touched down near Newcastle. It crossed south Oklahoma City and Moore and lifted at around 3:35 p.m., after about 40 minutes on the ground. The National Weather Service rated it EF-5, the top of the scale. Its path ran about 14 miles, with a preliminary maximum width of 1.1 miles. It killed 24 people, and the agency's table lists 212 injured. More than 300 homes along the whole path had EF-4 or EF-5 damage. No shingle or metal panel is made to survive that, so a storm shelter matters more than any roofing choice. Where a better roof can help is in weaker winds, including those at the outer edge of a storm. If your house stood through 2013, ask for its repair records or look in the attic. Patched decking, mixed lumber and newer straps can show what was replaced and what is still original.",
+   "src": "https://www.weather.gov/oun/events-20130520",
+   "src_name": "National Weather Service Norman, The Tornado Outbreak of May 20, 2013"
+  },
+  {
+   "h": "New homes got a tougher code in 2014",
+   "p": "In March 2014, less than a year after the big tornado, the Moore City Council approved stronger rules for new houses. Local public radio reported that homes built under them would be rated for winds up to 135 mph. The changes included hurricane straps tying the roof to the wall studs, anchors holding the frame to the foundation, continuous plywood bracing, and garage doors made for high winds. The added cost was expected to be about $1 per square foot. For a homeowner, the build date is the first thing to check. The report describes rules for new homes, so don't assume an older house has any of these parts. Roof straps can often be seen from inside the attic, where the rafters or trusses meet the top of the wall. If there are none, ask about adding them when you plan other work. The report dates from 2014, so ask the city what its current code requires.",
+   "src": "https://www.kgou.org/weather-and-climate/2014-03-18/moore-approves-tornado-resistant-building-codes",
+   "src_name": "KGOU, Moore Approves Tornado-Resistant Building Codes (March 18, 2014)"
+  },
+  {
+   "h": "City help of up to $8,000 for exterior repairs",
+   "p": "Moore runs a Home Repair Program, and roofing is on its list of eligible work, along with soffits, windows, exterior doors, painting and HVAC. The most it pays is $8,000. The money is a forgivable loan. If you sell or transfer the home within four years of signing the contract, you repay a prorated share. You must own and live in the house, have been there at least one year, and be inside the city limits. Household income can't be above 80 percent of the area median. The 2026 guide puts that at $54,500 for one person and $77,850 for four. The city picks the contractor unless you ask for one that is licensed and bonded with Moore and meets the program's rules. Applications are reviewed in the order they arrive, and the guide gives no closing date. Call (405) 793-4571 to check that funds remain. A full roof may cost more than the cap, so ask how the difference is handled.",
+   "src": "https://www.cityofmoore.com/sites/default/files/docs/2026/2026-07/app-guide-hrp-2026-1785167565.pdf",
+   "src_name": "City of Moore, Home Repair Program Application Guide (2026)"
+  }
+ ]
+}

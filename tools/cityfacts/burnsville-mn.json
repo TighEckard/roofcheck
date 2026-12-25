@@ -1,0 +1,27 @@
+{
+ "key": "Burnsville|MN",
+ "office": "City of Burnsville Building Inspections",
+ "src": "https://www.burnsvillemn.gov/1534/Roofing-Siding-Windows-Door-Permit",
+ "src_name": "City of Burnsville, Roofing, Siding, Window & Door Permit",
+ "facts": [
+  "Burnsville has a combined permit page for roofing, siding, fascia and soffits, and windows.",
+  "Both licensed contractors and homeowners can apply for the permit online.",
+  "Photos of the ice and water barrier must be emailed or dropped off at City Hall before the roof can be inspected.",
+  "Building Inspections can be reached at 952-895-4444 or permits@burnsvillemn.gov."
+ ],
+ "faq": "Yes. Burnsville's re-roofing handout says the work requires a building permit, and homeowners or licensed contractors can apply online.",
+ "notes": [
+  {
+   "h": "Ice barrier: what the city's handout asks for",
+   "p": "Burnsville's re-roofing handout spends much of its space on what goes under the shingles. An approved ice barrier has to start at the roof edge and run at least 24 inches past the line of the exterior wall. That applies to every part of the roof, including attached garages, covered porches and bays. Where the slope is 4/12 or less, the handout calls for two layers of #15 felt. Steeper roofs need one. Felt runs parallel to the eaves, with the upper piece lapping the lower by at least 2 inches. All of this disappears once shingles go on, so the city wants pictures of the ice barrier or a scheduled inspection, and the pictures must be on hand at the final inspection. Ask your roofer for copies of those photos before you make the last payment. One more item to check in the attic: a roof vent may never serve as the end point for a bathroom or other exhaust fan. The handout carries no date, so confirm the details with the city.",
+   "src": "https://www.burnsvillemn.gov/DocumentCenter/View/2795",
+   "src_name": "City of Burnsville, Re-roofing Requirements handout"
+  },
+  {
+   "h": "July 10, 2008: strong gusts and a peeled metal roof",
+   "p": "Storms crossed the Burnsville area shortly after noon on July 10, 2008. Spotters reported hail of 0.75 inch at 12:48 p.m. and 0.88 inch at 12:58 p.m. Around 1:00 p.m., part of a metal roof came off a building near Lady Bird Lane and Dupont Avenue, about a mile northwest of the Burnsville reference point. Two minutes later a gust of 64 mph was measured at a junior high school three miles to the northeast. Next door in Savage, a tree fell on a house. South of Burnsville, near Lakeville, more than 20 trees came down in one neighborhood. The state's list is made of preliminary reports, and some times were estimated from radar. An EF0 tornado was also reported that day, but it was farther away in Dakota County, near Vermillion and Hampton. For homeowners, the tree reports matter as much as the wind speed. Look for limbs hanging over the roof each spring, and after a windy storm check metal edges and panels from the ground for anything lifted or loose.",
+   "src": "https://www.dnr.state.mn.us/climate/journal/080710_storms_rain.html",
+   "src_name": "Minnesota DNR Climate Journal, Severe Storms and Some Needed Rains: July 10, 2008"
+  }
+ ]
+}
