@@ -1,0 +1,34 @@
+{
+ "key": "Lodi|CA",
+ "office": "City of Lodi Building Division",
+ "src": "https://www.lodi.gov/DocumentCenter/View/9998/Reroof-Handout-PDF",
+ "src_name": "City of Lodi Building Division, Reroof Handout (January 2026)",
+ "facts": [
+  "Lodi requires a re-roof permit. Small repairs can be exempt, so call the Building Division to check the size limit for your job.",
+  "New roofing cannot go over a roof that already has two or more coverings, or over one that is water-soaked or deteriorated.",
+  "A tear-off gets an inspection once the old roofing is off, a sheathing inspection, and a final. An overlay gets a pre-inspection and a final.",
+  "New sheathing must be inspected before felt or anything else covers it.",
+  "The re-roof permit fee is a flat rate. Ask a permit technician for the current amount."
+ ],
+ "faq": "Yes, Lodi requires a re-roof permit, though small repairs can be exempt; ask the Building Division about the size limit.",
+ "notes": [
+  {
+   "h": "Energy paperwork when over half the roof changes",
+   "p": "Lodi's January 2026 re-roof handout ties bigger jobs to the state energy code. If the work alters more than 50% of the roof area, the city wants form CF-1R-ALT-05-E, with two copies at submittal. The handout also gives cool roof numbers for steep roofs in California Climate Zone 4 and Zones 8 through 15. New roofing there needs an aged solar reflectance of 0.20 and a thermal emittance of 0.75, or a solar reflectance index of 16. Several exceptions are listed, so your house may not have to meet them. Ask the permit desk which zone and which exception apply to your address. Settle this before you pick a color. Dark shingles can miss the reflectance number, and a swap after the order is placed can cost time and a restocking charge. Have the bidder write the exact product and color on the quote, along with its aged reflectance and emittance ratings, and say who fills in the form.",
+   "src": "https://www.lodi.gov/DocumentCenter/View/9998/Reroof-Handout-PDF",
+   "src_name": "City of Lodi Building Division, Reroof Handout (January 2026)"
+  },
+  {
+   "h": "Your new roof plan has to show the vents",
+   "p": "Lodi has a separate sheet on attic ventilation, dated January 2026. For a re-roof or tear-off, the plans must give the type, place and size of each vent, in square inches. The basic rule is vent area equal to 1/150 of the attic area served. It can drop to 1/300 if 40% to 50% of the venting is up high, no more than 3 feet below the ridge. The rest goes in the bottom third of the attic, at the eaves. The city's sample is a 2,000 square foot attic. At 1/300 it needs 960 square inches in total, with up to 480 in the upper vents and at least 480 at the eaves. At 1/150 it needs 1,920. Garages and patio covers without ceilings are exempt. Before bids come in, look in the attic and see if insulation is blocking the eave vents. A new ridge vent does little if no air can get in low.",
+   "src": "https://www.lodi.gov/DocumentCenter/View/139/Roof---Attic-Ventilation-PDF",
+   "src_name": "City of Lodi Building Division, Attic Ventilation"
+  },
+  {
+   "h": "January 2017: trees were the threat",
+   "p": "On Wednesday, January 18, 2017, a windstorm brought trees down in and around Lodi. The Lodi News-Sentinel listed one on Crescent Avenue at 3:31 p.m. Another fell from a yard on Lodi Avenue onto a parked truck. More came down near Interstate 5, Highway 99 and the roads outside town. About 7:30 p.m., PG&E counted 3,660 customers without power in the Lodi area. Around 1,700 of them were in Woodbridge, just outside the city, mostly because a tree had taken out power lines. The report gave no wind speeds and listed no damaged roofs. It still shows what to look at before winter: the trees within reach of your house. Have an arborist check any that lean or have dead limbs over the roof. If a tree does land on the house, stay out of the rooms below it and keep clear of any wires. Take photos before the trunk is moved, because they show how the roof was hit.",
+   "src": "https://www.pressreader.com/usa/lodi-news-sentinel/20170119/281479276119113",
+   "src_name": "Lodi News-Sentinel, Lodi tempest topples trees (January 19, 2017)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Cedar Park|TX",
+ "office": "City of Cedar Park Building Inspections",
+ "src": "https://www.cedarparktexas.gov/1473/Do-I-Need-a-Permit",
+ "src_name": "City of Cedar Park, Do I Need a Permit?",
+ "facts": [
+  "The city lists non-structural roof covering among projects that do not require a permit.",
+  "Solar panels are on the list of projects that do require a permit.",
+  "The city says its lists are not complete and asks people to call 512-401-5100 to confirm before starting work."
+ ],
+ "faq": "Not for the covering alone: Cedar Park lists non-structural roof covering as work that needs no permit, but call 512-401-5100 to confirm before you start, above all if framing is involved.",
+ "notes": [
+  {
+   "h": "The September 2023 windstorm",
+   "p": "On the morning of Thursday, September 14, 2023, a violent storm hit Cedar Park neighborhoods. Local TV news that evening reported many missing shingles, a flattened fence and damaged trees. A shipping container from a construction site was blown across Bagdad Road. In one home, a tree punctured the kitchen wall. The report gave no official wind measurement and no count of damaged houses, so be careful with anyone who quotes you an exact figure for your street. It did show roofers going door to door the same day. That is normal after a storm, but you do not have to decide on the porch. Take photos from the ground on all four sides, collect any shingles from the lawn, and cover an open spot if rain can get in. Then get written quotes from companies you called yourself. If your roof dates from before this storm, ask an inspector to check for creased or unsealed tabs, which can look fine from the driveway.",
+   "src": "https://www.fox7austin.com/news/cedar-park-residents-clean-up-damage-after-thursday-morning-storms",
+   "src_name": "FOX 7 Austin, Cedar Park residents clean up damage after Thursday morning storms"
+  },
+  {
+   "h": "115 mph is the number in the city code",
+   "p": "Cedar Park's building code sets a design wind speed of 115 mph in its residential table. The city has adopted the 2021 editions of the International Residential Code and the International Building Code. For a homeowner, that number is a tool for reading quotes. Ask each roofer which shingle they plan to use, what wind rating the maker gives it, and how many nails per shingle that rating depends on. A strong shingle put on with too few nails, or nails driven too high, may not hold as rated. Starter strips at the eaves and rakes matter too, because edges are often where wind gets a grip. The code also has a small local rule on plumbing vents: open vent pipes must end at least six inches above the roof. If a second layer or thicker material is going on, have someone check that the vents still clear it. Write the nail count, starter strip and new pipe boots into the contract, not just the shingle brand.",
+   "src": "https://ecode360.com/38594313",
+   "src_name": "City of Cedar Park, TX, building code (eCode360)"
+  }
+ ]
+}

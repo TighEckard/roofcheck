@@ -1,0 +1,27 @@
+{
+ "key": "Tulare|CA",
+ "office": "City of Tulare Building Division",
+ "src": "https://www.tulare.ca.gov/government/departments/community-development/building/building-permits",
+ "src_name": "City of Tulare, Building Permits",
+ "facts": [
+  "Re-roofs are on the city's list of building permits that can be issued over the counter.",
+  "Same-visit issue depends on a complete, accurate application and no other open issues at the property.",
+  "Projects that need historic, flood plain, design or site plan review cannot use the over-the-counter route.",
+  "An application rejected twice, or one that takes an hour or more of documented review, may be charged hourly plan review fees."
+ ],
+ "faq": "Yes. Tulare lists re-roofs among its building permits, and a complete application can be approved over the counter.",
+ "notes": [
+  {
+   "h": "The March 2017 storm at the golf course",
+   "p": "On Tuesday, March 21, 2017, a thunderstorm with wind and hail hit the Tulare Golf Course. It uprooted many large trees, some of them planted in the 1950s, and the course took 1.5 inches of rain that day. Crews expected the full cleanup to take weeks. The report gives no wind speed and does not list damaged homes, so treat it as a warning about trees rather than proof of roof damage on your street. If an old shade tree hangs over your house, have it checked before the winter rains. Look for a new lean, lifted soil around the base, or dead limbs above the roof. After a storm, walk around the house and take photos from the ground. Check the gutters and patio for broken shingle or tile pieces, then look in the attic with a flashlight for damp wood. Stay off a wet roof. If a limb has gone through, get it covered first and sort out the full repair afterward.",
+   "src": "https://abc30.com/tulare-golf-course-rain-thunderstom/1814196",
+   "src_name": "ABC30 Fresno, Tulare golf course storm report"
+  },
+  {
+   "h": "What the city's commercial re-roof form asks",
+   "p": "If you own a shop, a rental office or another commercial building in Tulare, the city's commercial permit application shows what to have ready. Its re-roof section asks whether the job is a tear-off or an overlay, whether there is only one existing layer, the roof slope, the material, the square footage and the job value. It also has spaces for an ICC ESR number and a CRRC number, plus a cool roof exception. The CRRC number is the product's listing with the Cool Roof Rating Council. Your roofer should be able to give you both product numbers before you sign, because they belong to the exact material and color being installed. An application expires if the permit is not obtained within 180 days, so don't file long before you are ready to start. This form is for commercial work. Homeowners should call the building office at (559) 684-4218 and ask which form and energy paperwork a house needs.",
+   "src": "https://tulare.ca.gov/home/showpublisheddocument/19008/637877019818000000",
+   "src_name": "City of Tulare, Commercial Building Permit Application"
+  }
+ ]
+}

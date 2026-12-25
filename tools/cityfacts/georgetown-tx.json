@@ -1,0 +1,28 @@
+{
+ "key": "Georgetown|TX",
+ "office": "City of Georgetown Building Permits",
+ "src": "https://permits.georgetown.org/?p=462",
+ "src_name": "City of Georgetown, Roof/ReRoofing Permits",
+ "facts": [
+  "A permit is needed for a new roof inside the Georgetown city limits.",
+  "The page lists the re-roof permit at $60, paid online after the application is accepted, with an estimated 10 to 15 business days for processing.",
+  "Old roofing must come off first if there are already two or more layers, if it is water-soaked or deteriorated, or if it is wood shake, slate, clay or cement tile.",
+  "Contractors must register with the city, and applications go in online.",
+  "A final roof inspection has to be requested online once the roof is installed."
+ ],
+ "faq": "Yes. Georgetown requires a permit for a new roof inside the city limits, and a final inspection after it is installed.",
+ "notes": [
+  {
+   "h": "The late-night hail of May 2020",
+   "p": "Just before midnight on Wednesday, May 27, 2020, a hailstorm hit the northwest side of Georgetown and carried on into Thursday morning. Local news reported stones from ping-pong ball size up to baseball size. Along Williams Drive, hail fell for almost three miles, from Sun City to I-35. Residents described pieces of shingle coming down, and the ice was still on the ground after 8 a.m. City officials said about 40 police cars were hit, along with other city vehicles. If you own a house in that area, find out whether the roof was replaced after that night or only patched. A seller's paperwork, an old insurance claim or the city's permit record may settle it. A roof that went through the storm and was never changed deserves a close look at the soft metal parts, such as vents and flashing, where dents show first. Then have someone check the shingles for bruises and missing granules. Write down what you learn with dates, because an insurer may ask when the damage happened.",
+   "src": "https://www.fox7austin.com/news/hail-storm-in-georgetown-damages-homes-vehicles",
+   "src_name": "FOX 7 Austin, Hail storm in Georgetown damages homes, vehicles"
+  },
+  {
+   "h": "The city's Home Repair Program lists roofs",
+   "p": "Georgetown has a Home Repair Program, run for the city by Habitat for Humanity of Williamson County, and roof replacement is on the list of work it covers. You must own the home, live in it, and be inside the city limits. Mortgage and property tax payments have to be current. You also need to be a U.S. citizen or permanent resident. An inspection has to show that the repair is needed, and you must be there while the work is done. Household income can be no more than 80% of the area median. The page puts that at $65,450 for one person and $93,450 for a family of four, though those limits change over time. It gives no dollar cap for repairs and no deadline, so call to confirm the program is open, what the current income limits are, and how long the wait is. Being near Georgetown is not enough: many homes with a Georgetown mailing address sit outside the city, so check that point first.",
+   "src": "https://housing.georgetown.org/?p=14",
+   "src_name": "City of Georgetown Housing, Home Repair Program"
+  }
+ ]
+}

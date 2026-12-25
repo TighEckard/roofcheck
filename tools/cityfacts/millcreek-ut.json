@@ -1,0 +1,28 @@
+{
+ "key": "Millcreek|UT",
+ "office": "City of Millcreek Building Department",
+ "src": "https://www.millcreekut.gov/m/faq?cat=20#question-93",
+ "src_name": "City of Millcreek, Building Department FAQs",
+ "facts": [
+  "All contractors must hold a Utah state contractor's license.",
+  "Owners working on a home they live in do not need a general contractor. Rentals and homes owned by an LLC do.",
+  "Working without a required permit can bring a stop work order and doubled permit fees.",
+  "The city does not process over-the-counter permits, though smaller projects get priority.",
+  "An online inspection request is not a booking until you get a confirmation email."
+ ],
+ "faq": "Call first: Millcreek's building FAQs do not address a plain re-roof, so confirm with the Building Department at 801-214-2700 before work starts.",
+ "notes": [
+  {
+   "h": "Snow, wind and ice numbers for the valley floor",
+   "p": "Millcreek publishes its own design sheet for buildings. It lists a ground snow load of 28 pounds per square foot, a wind speed of 115 mph with Exposure B, and severe weathering. Ice barrier underlayment is marked as required. The snow figure has a limit that matters here. It applies at and below 4,239 feet, with a 100-foot tolerance. For homes at other elevations, the sheet points to a state snow load study instead. So a house up on the east bench may need a different number from one near the valley floor. Look up your elevation before you compare bids, and ask which snow load the roofer or engineer is using. This matters most if you plan to switch from light shingles to heavy tile, since the framing has to carry the roof and the snow together. Have the bid name the ice barrier product and say how far up from the eaves it will go.",
+   "src": "https://millcreekut.gov/DocumentCenter/View/3758/Millcreek-Climate-and-Geographic-Design-Criteria",
+   "src_name": "City of Millcreek, Climate and Geographic Design Criteria"
+  },
+  {
+   "h": "When a roof job turns into demolition",
+   "p": "Most re-roofs swap the covering and leave the structure alone. Some go further, such as raising a low roof or replacing damaged framing. Millcreek's building FAQs say that removing a roof, a floor system, a bearing wall or an exterior wall calls for a separate demolition permit. Smaller projects may get an exception, so describe your job to the building department and ask. The FAQs also say the state requires asbestos and lead paint testing for construction projects. Older roofing and siding can contain asbestos, so raise this before tear-off, not after the dumpster is full. Ask who orders the test, who pays for it, and what happens to the schedule if it comes back positive. One permit covers the whole project, so subcontractors do not need their own. If work starts without a needed permit, the city can stop the job and may require finished work to be opened up. The office is at 1330 East Chambers Avenue, open weekdays from 8 to 5.",
+   "src": "https://www.millcreekut.gov/m/faq?cat=20#question-93",
+   "src_name": "City of Millcreek, Building Department FAQs"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Dale City|VA",
+ "office": "Prince William County Building Development Division",
+ "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+ "src_name": "Prince William County, Roof Replacements handout",
+ "facts": [
+  "Dale City is unincorporated, so Prince William County's building rules apply.",
+  "The county handout says roof covering on homes in groups R-3, R-4 and R-5 can be replaced without a permit where the nominal design wind speed is not over 100 mph.",
+  "Replacing up to 256 square feet of roof decking on those homes is also exempt, unless the decking had to be fire-retardant-treated or otherwise protected when the home was built.",
+  "If a permit is obtained, a final inspection is needed, and a signed Energy Envelope and Roof Covering Certification must be provided at that inspection."
+ ],
+ "faq": "Usually not for new shingles alone: Prince William County exempts roof covering on homes where the design wind speed is not over 100 mph, but larger decking replacement can need a permit, so check with the county first.",
+ "notes": [
+  {
+   "h": "Bad decking can change the permit answer",
+   "p": "A shingle swap and a decking job are treated differently in Prince William County. The county's roof handout lets most homes replace up to 256 square feet of roof decking without a permit. That is eight full sheets of plywood at 4 by 8 feet. The allowance does not apply if the original decking had to be fire-retardant-treated or otherwise protected. If you own a townhouse, ask about this before any wood is cut, since a crew can swap in plain plywood without knowing. The handout also covers ice at the eaves. Where ice has a history of backing up water, a barrier must run from the roof edge to at least 24 inches inside the exterior wall. On slopes of 8:12 or steeper it must also reach at least 36 inches up the slope from the eave. Have your quote state a price per sheet of decking and the sheet count that would stop work for a call to you. The handout sits in a 2021 folder, so check that the numbers still stand.",
+   "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+   "src_name": "Prince William County, Roof Replacements handout"
+  },
+  {
+   "h": "County repair help: part grant, part deferred loan",
+   "p": "Prince William County's Neighborhood Housing Rehabilitation Program lists roof repair or replacement among the work it can fund, and Dale City is inside the county. The flyer effective October 1, 2026 describes a mix of grant and loan. Items the county marks as required and critical are treated as a grant. The rest is secured by a 30-year deferred deed of trust and note. You do not repay that part until the home stops being your primary residence, is sold, or you break the terms, such as by not paying property taxes or insurance. Household income must be at or below 80% of the area median, and households at or below 50% get priority. You must own the home and live in it. The county writes the scope of work, helps you pick the contractor, inspects the job and pays the contractor with your written consent. That means this is not a quick fix for an active leak. Tarp first, then ask the housing office about current wait times and what counts as critical.",
+   "src": "https://www.pwcva.gov/assets/2026-10/2026%20NHRP%20%20flyer%20English%20%20effective%2010.1.26.pdf",
+   "src_name": "Prince William County, Neighborhood Housing Rehabilitation Program flyer (October 2026)"
+  }
+ ]
+}

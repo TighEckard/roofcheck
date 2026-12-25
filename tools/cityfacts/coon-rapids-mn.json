@@ -1,0 +1,34 @@
+{
+ "key": "Coon Rapids|MN",
+ "office": "City of Coon Rapids Building Inspections",
+ "src": "https://www.coonrapidsmn.gov/DocumentCenter/View/547/Roofing-PDF",
+ "src_name": "City of Coon Rapids, Residential Roofing General Requirements",
+ "facts": [
+  "A building permit is required for residential roofing.",
+  "New roofing cannot go over a roof that already has two or more coverings, or over one that is water-soaked or deteriorated.",
+  "Ice barrier must reach at least 24 inches inside the exterior wall line. On slopes of 8:12 or steeper it must also run at least 36 inches up from the eave edge.",
+  "The city requires ice barrier, underlayment and final inspections.",
+  "Asphalt shingles need a slope of at least 2:12, and slopes from 2:12 to 4:12 need two layers of underlayment."
+ ],
+ "faq": "Yes. Coon Rapids requires a building permit for residential roofing, with ice barrier, underlayment and final inspections.",
+ "notes": [
+  {
+   "h": "Flashing and venting to check on your bid",
+   "p": "The city's roofing handout goes well past shingles. Where a lower roof edge runs into a wall, it calls for kick-out flashing, the small bent piece that throws water away from the siding. Side walls get step flashing. A chimney wider than 30 inches needs a cricket, which is a small peaked ridge behind it that splits the water. Open valleys need a corrosion-resistant metal liner at least 24 inches wide. Attic venting is in there too. The handout wants vent area split evenly between the roof and the soffits. In its worked formula, a house without soffit vents needs four times as much vent area as one that has both. That matters in houses where insulation has been pushed over the soffits. Ask each bidder to list the flashing being replaced and show the vent math for your attic. A bid that only says \"new shingles\" leaves you guessing about the parts most likely to leak.",
+   "src": "https://www.coonrapidsmn.gov/DocumentCenter/View/547/Roofing-PDF",
+   "src_name": "City of Coon Rapids, Residential Roofing General Requirements"
+  },
+  {
+   "h": "The June 2011 tornado",
+   "p": "The National Weather Service confirmed that an EF-0 tornado crossed Blaine and Coon Rapids in June 2011, between about 3:10 and 3:30 on a Tuesday afternoon. Winds were put at 70 to 80 mph. The path ran more than five miles and was about 75 yards across at its widest. It started near Highway 10 and Central Avenue in Blaine and headed northwest toward County Highway 14 and Hanson Boulevard in Coon Rapids. The worst damage was near Highway 10 and Pole Street, where about a dozen large trees were uprooted close to townhomes. The news report describes trees, not roofs. Still, winds like that can lift shingles that never sealed well, and the tabs may settle flat again so the damage is hard to see. After a blow, look for creased or crooked tabs with binoculars. If you live in a townhome, find out whether the association or the owner carries the roof before anyone calls an insurer.",
+   "src": "https://www.cbsnews.com/minnesota/news/nws-confirms-ef-0-tornado-hit-blaine-coon-rapids",
+   "src_name": "CBS Minnesota, NWS confirms EF-0 tornado hit Blaine, Coon Rapids"
+  },
+  {
+   "h": "A home improvement loan just for the city",
+   "p": "The Center for Energy and Environment runs a Coon Rapids Home Improvement Loan for owners who live in their home. It covers buildings with one to four units, including townhomes and condos, valued at $400,000 or less on the latest tax statement. Loans run from $2,000 to $50,000 for up to 20 years. Rates start at 4% for households at or below 80% of the area median income and at 5% above that. The page says most interior or exterior maintenance qualifies but does not mention roofs by name, so get a clear yes for your job first. You need one bid from a licensed or state-registered contractor, and the work must be done within 120 days of closing. The loan is secured by a mortgage on the house, and closing costs apply. Money goes out first come, first served, and terms can change. Call the loan team at 612-335-5884 to confirm it is open and ask for today's rate.",
+   "src": "https://www.mncee.org/coon-rapids-home-improvement-loan",
+   "src_name": "Center for Energy and Environment, Coon Rapids Home Improvement Loan"
+  }
+ ]
+}
