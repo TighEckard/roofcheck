@@ -1,0 +1,33 @@
+{
+ "key": "Menlo Park|CA",
+ "office": "City of Menlo Park Community Development, Building",
+ "src": "https://www.menlopark.gov/Government/Departments/Community-Development/Building/Repairs-to-Existing-Structures-Permit-Information/Single-Family-Home-Reroof-Submittal-Requirements",
+ "src_name": "City of Menlo Park, Single-Family Home Reroof Submittal Requirements",
+ "facts": [
+  "A single-family reroof submittal needs a Building Permit Application Form, a Reroof Worksheet and product specifications.",
+  "Applications go in online through the city's Accela Citizen Access portal. Paper applications are not accepted.",
+  "The work must meet the California Building Standards Code, local amendments and the Menlo Park Municipal Code in effect when you apply.",
+  "Permit questions go to 650-330-6704. Inspections can be scheduled online or at 650-330-6767."
+ ],
+ "faq": "Yes. Menlo Park's reroof page for single-family homes calls for a building permit application, a Reroof Worksheet and product specifications, all submitted online.",
+ "notes": [
+  {
+   "h": "What the reroof form wants to know",
+   "p": "Menlo Park's reroof form, in a version dated July 2026, reads like a checklist for a good estimate. It asks about the old roof first: the material, its weight, the pitch, whether there is a second layer, and whether the roof and its sheathing will come off. Then it asks the same kind of questions about the new one, including its roof classification and whether a cool roof is required. If the new material is heavier than the old, the applicant has to supply more information. The section for city staff lists four inspection stages: tear off, roof nailing, in progress and final. You can put this to work before you hire anyone. Ask each bidder to give you the answers in writing, line by line. Two bids that disagree about layers or weight are not pricing the same job. It also helps to ask who will book each inspection, so that nobody covers the nailing before the city has seen it. Check for a newer form when you apply.",
+   "src": "https://www.menlopark.gov/files/sharedassets/public/v/2/community-development/documents/revised-reroof-requirements_20260724.pdf",
+   "src_name": "City of Menlo Park, reroof form (July 2026)"
+  },
+  {
+   "h": "Left off the high fire hazard map, with 12 exceptions",
+   "p": "When Cal Fire released its new local maps in late February 2025, Menlo Park was mostly left out of the high fire hazard zones. The Almanac reported one exception, a group of 12 parcels in the Stanford Weekend Acres neighborhood. Parts of Woodside and Portola Valley, by contrast, fell into mapped high or moderate zones. It helps to know what the map measures. Cal Fire uses the word hazard for physical conditions that make fire likely over 30 to 50 years. It does not count what owners have done to protect a building. Risk is the separate question of how much damage could happen, and that is where fire-resistant construction and cleared space come in. A roof belongs to that second group. So being off the map is good news, but it is no reason to choose a weaker roof covering. If your address is near Stanford Weekend Acres, look up the parcel itself and ask the fire district what applies.",
+   "src": "https://www.almanacnews.com/news/2025/03/14/menlo-park-atherton-spared-from-high-fire-hazard-designation/",
+   "src_name": "The Almanac, Menlo Park and Atherton spared from high fire hazard designation (March 14, 2025)"
+  },
+  {
+   "h": "About 50 Eichlers, often down a flag lot",
+   "p": "Menlo Park has a small, scattered set of Eichler homes. Eichler Network counts about 50 still standing, many of them hidden from the street at the end of long flag-lot driveways. Stanford Gardens is the largest group, with fewer than 20 houses, and it includes some of the builder's earliest work. Oakdell Park came next, with 16 homes at the start. Another group sits on Peninsula Way. The style is not uniform either: a set on Stanford Avenue has steep gables, not the low profile many people expect. That matters when you ask for prices, because a steep gable and a nearly flat roof need different materials and different crews. We would ask any bidder on a low-slope house how water leaves the roof, where insulation will go, and what the edge will look like afterward. For the flag lots, bring up access early. A long, narrow driveway can limit where a dumpster or a material delivery fits.",
+   "src": "https://www.eichlernetwork.com/article/menlomorphosis?page=0%2C1",
+   "src_name": "Eichler Network, Menlomorphosis"
+  }
+ ]
+}
