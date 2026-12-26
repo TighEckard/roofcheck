@@ -1,0 +1,27 @@
+{
+ "key": "Kaneohe|HI",
+ "office": "Honolulu Department of Planning and Permitting",
+ "src": "https://www.honolulu.gov/dpp/dpp-storm-response-faqs/",
+ "src_name": "Honolulu Department of Planning and Permitting, Storm Response FAQs",
+ "facts": [
+  "Reroofing that will not adversely affect structural components does not need a building permit for residential and accessory (R-3 or U) uses.",
+  "Like-for-like maintenance repairs are exempt if they total no more than $10,000 in any 12-month period and involve no electrical, plumbing or mechanical work.",
+  "Emergency repairs may start without a permit if an application is filed the next working day.",
+  "The department advises using licensed contractors."
+ ],
+ "faq": "Often no: Honolulu exempts residential reroofing that will not adversely affect the structural components, but structural work is outside that exemption.",
+ "notes": [
+  {
+   "h": "March 13, 2026: a 70 mph gust on Kaneohe Bay Drive",
+   "p": "The kona storm of March 10 to 16, 2026 brought days of heavy rain and strong south to southwest winds across Hawaii. In Kaneohe the listed gusts came on the afternoon of March 13. The National Weather Service lists a 64 mph gust at the Marine Corps air station at 1:01 p.m. and a 70 mph gust at a utility company station on Kaneohe Bay Drive at 1:50 p.m. The second station sits at 450 feet, while the base gauge is at just 16 feet, so the two readings come from quite different spots. Rain added to the strain. The gauge listed as Heeia NERR took in 18.21 inches over seven days. The report gives no damage count for Kaneohe itself. These winds came from the south and southwest, not the usual trade wind side, so when you check a roof that went through this storm, look closely at the slopes facing that way.",
+   "src": "https://www.weather.gov/hfo/marchSevere2026",
+   "src_name": "National Weather Service Honolulu, March 2026 kona storm summary"
+  },
+  {
+   "h": "After a storm, when does a Kaneohe repair need paperwork?",
+   "p": "Permits here come from the Honolulu Department of Planning and Permitting, so these rules are county rules, not special to Kaneohe. Urgent repairs can begin without a permit as long as an application goes in the next working day. The work cannot make the building bigger, cannot leave it less safe than before the damage, and must use materials similar to the original. The department also says it is waiving permit fees for storm cleanup and repair, so ask whether that still applies when you file. Homes in a mapped flood hazard area face one more test. If the cost of repairs reaches 50 percent of the building's market value, the whole structure must meet current flood rules, which can mean raising it. Updated FEMA maps took effect on June 10, 2026, so an older flood zone letter may be out of date. Look up your address before pricing a large repair.",
+   "src": "https://www.honolulu.gov/dpp/dpp-storm-response-faqs/",
+   "src_name": "Honolulu Department of Planning and Permitting, Storm Response FAQs"
+  }
+ ]
+}
