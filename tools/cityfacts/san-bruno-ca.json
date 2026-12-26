@@ -1,0 +1,33 @@
+{
+ "key": "San Bruno|CA",
+ "office": "City of San Bruno Building Division",
+ "src": "https://sanbruno.ca.gov/m/faq?cat=41",
+ "src_name": "City of San Bruno, Building Division FAQs",
+ "facts": [
+  "The city says almost every construction project requires a permit.",
+  "Its answer on whether you need a building permit names roofs among smaller projects, next to sewer lines and water heaters.",
+  "The Building Division answers permit questions at 650-616-7074.",
+  "Building inspections are scheduled through a voicemail line at 650-616-7076."
+ ],
+ "faq": "Expect to need one. San Bruno says almost every construction project requires a permit and names roofs among its smaller projects; the Building Division can confirm at 650-616-7074.",
+ "notes": [
+  {
+   "h": "Class A roofing, and no wood shake",
+   "p": "San Bruno writes roof fire ratings into its own code. The residential chapter, as amended by a November 2025 ordinance, calls for at least a Class A covering even on homes outside the mapped fire hazard and wildland areas. The rule applies to every new structure, to an existing roof when more than half of it is replaced within one year, and to whatever covering goes on during an alteration, repair or replacement. Treated wood shakes and shingles are banned outright. Homes inside a mapped fire zone fall under a separate wildland chapter, so find out which side of the line your address is on. If you still have a shake roof, do not count on patching it with more of the same. Price a full change, and ask the bidder whether the framing can take a heavier material such as tile. The proposal should state that the whole assembly is Class A, since some products reach that rating only over a particular underlayment.",
+   "src": "https://gocodebook.com/library/us/ca/san-bruno/chapter-11.10-residential-code",
+   "src_name": "San Bruno Municipal Code, Chapter 11.10 Residential Code (GoCodebook)"
+  },
+  {
+   "h": "A mostly 1940 to 1979 city",
+   "p": "The Housing Element that San Bruno adopted for 2023 to 2031 describes an aging housing stock, with most units built between 1940 and 1979. It has no survey of roofs, and it does not say how many homes still have an original deck. The dates are still a helpful starting point. A house from the early part of that range may have plank boards under the roofing, while later ones are more likely to have plywood, and the two take nails differently. Ask the estimator to look from inside the attic and tell you which you have, then agree on a price per sheet or per foot for replacing bad wood before the old roof comes off. On low-slope houses, find out how water leaves the roof and whether insulation could be added above the deck while it is open. Homes this old have often been altered too, so check that additions were tied in with proper flashing instead of layers of sealant.",
+   "src": "https://sanbruno.ca.gov/DocumentCenter/View/5944/2023-2031-Housing-Element",
+   "src_name": "City of San Bruno, 2023-2031 Housing Element"
+  },
+  {
+   "h": "The home repair program the city planned",
+   "p": "Among the commitments in San Bruno's Housing Element is a home repair program, to be set up with regional partners by the end of December 2025. It was meant to focus on households in low resource areas, with special attention to older units that have lead paint. The scale is modest: the target is two households helped each year once the program exists. We did not find confirmation that it has opened, and the plan does not say whether roofs are covered. Contact the city and ask whether applications are being taken, what the income limits are, and whether there is a waiting list. If your roof is actively leaking, do not hold off while you wait for an answer. A modest temporary repair, with photos and a receipt, protects the house and leaves you with a record of the problem should help become available later.",
+   "src": "https://sanbruno.ca.gov/DocumentCenter/View/5944/2023-2031-Housing-Element",
+   "src_name": "City of San Bruno, 2023-2031 Housing Element"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "North Highlands|CA",
+ "office": "Sacramento County Building Permits and Inspection",
+ "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+ "src_name": "Sacramento County, Building Permits and Inspection FAQ",
+ "facts": [
+  "The county FAQ lists re-roofing among typical projects that need a permit.",
+  "Residential re-roofs with no structural changes qualify for automatic online issuance.",
+  "The permit is issued once payment is made."
+ ],
+ "faq": "Yes. North Highlands is unincorporated, so Sacramento County handles it, and the county lists re-roofing among projects that need a permit. A residential re-roof with no structural changes can be issued automatically online once you pay.",
+ "notes": [
+  {
+   "h": "The county, not a city hall, issues your roof permit",
+   "p": "North Highlands is unincorporated, so roof permits come from Sacramento County rather than the City of Sacramento. The county's FAQ puts re-roofing on its list of typical projects that need a permit. The good news is speed: a residential re-roof with no structural changes qualifies for automatic online issuance, and the permit is released once the fee is paid. That makes \"the permit would hold us up\" a weak excuse for skipping it. The structural condition matters, though. If the plan includes altering rafters or changing the shape of the roof, do not assume the quick online route still applies, and ask the county before signing anything. Mailing addresses around here can say Sacramento, so check that the application went to the county and not the city. Ask for the permit number before the old roof comes off, and hold back the final payment until you have seen proof that the permit was closed out.",
+   "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+   "src_name": "Sacramento County, Building Permits and Inspection FAQ"
+  },
+  {
+   "h": "66 mph at McClellan in the February 2024 storm",
+   "p": "A winter storm on Sunday, February 4, 2024 gave this side of the county a measured wind reading. The Sacramento Bee, citing the National Weather Service, listed a peak gust of 66 mph at McClellan, the former air base next door to North Highlands. Mather recorded 68 mph, Sacramento International 64 and Sacramento Executive 61. More than 200,000 SMUD and PG&E customers lost power that Sunday, and about 33,500 SMUD customers were still out on Monday morning. An airfield gauge is not your ridge line, and trees or neighboring houses can make gusts on a given lot stronger or weaker. The figure still helps if you are trying to date damage. Look through your photos from before and after that weekend for missing tabs, lifted ridge caps or a bent vent. Limbs that scraped the roof can leave bare streaks with no hole, so a dry ceiling does not settle the matter. Have those spots checked before another wet season.",
+   "src": "https://www.yahoo.com/news/fast-were-wind-gusts-sacramento-181738177.html",
+   "src_name": "Sacramento Bee via Yahoo News, Sacramento wind gust speeds, February 5, 2024"
+  },
+  {
+   "h": "A repair grant that covers leaks, not most new roofs",
+   "p": "The Sacramento Housing and Redevelopment Agency runs a Home Repair Program, and its 2025 definitions sheet, headed Sacramento City/County, is precise about roofs. All work at one property is capped at $10,000. Repairing the roof covering to stop leaks into living space is eligible, and so is fixing hazardous structural framing. A full replacement is not, with one exception: single-wide mobile homes. Double-wides are left out of full replacement because the cost runs past the grant. The work has to deal with an immediate health or safety hazard, a dangerous building condition, or a fire or health code violation, and the agency makes the final call. The sheet does not give income limits or say whether applications are open today, so ask both questions first. If you think you may qualify, photograph the leak and the stained ceiling below it, and get a written repair price separate from any quote for a whole roof. A bid that only offers replacement will not match what the program pays for.",
+   "src": "https://www.shra.org/wp-content/uploads/2025/10/HRP-Program-Definitions-2025-10-23-25.pdf",
+   "src_name": "Sacramento Housing and Redevelopment Agency, Home Repair Program Definitions 2025"
+  }
+ ]
+}
