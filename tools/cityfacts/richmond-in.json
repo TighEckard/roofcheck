@@ -1,0 +1,28 @@
+{
+ "key": "Richmond|IN",
+ "office": "City of Richmond Permits and Inspections",
+ "src": "https://codelibrary.amlegal.com/codes/richmondin/latest/richmond_in/0-0-0-7321",
+ "src_name": "City of Richmond, Indiana, Code of Ordinances, building permit section (American Legal Publishing)",
+ "facts": [
+  "A building permit is required for all roofing and siding installations that cost more than $500.",
+  "Building repairs, remodeling and alterations that cost more than $500 also need a permit.",
+  "If work starts before the permit is issued and the city inspects the site, a $100 reinspection fee is added.",
+  "Working without a required permit costs $100 for a first offense, $250 for a second, and $500 for a third or later one.",
+  "A permit expires if active work has not started within 60 days of the date it was issued."
+ ],
+ "faq": "Yes, in most cases: Richmond's city code requires a building permit for any roofing installation that costs more than $500.",
+ "notes": [
+  {
+   "h": "The June 2019 tornado on the east side",
+   "p": "An EF0 tornado touched down in Richmond on the night of June 15, 2019. The National Weather Service put its top winds at 85 mph. It was on the ground from 9:51 to 9:54 PM, for 1.6 miles, and was up to 100 yards wide. It began near South 37th Street, just south of Backmeyer Road, and ended along Gravel Pit Road. A nursing home on South A Street lost roughly 5 to 10% of its roof. Richmond Mall lost less than 5% of its roof, but loose roofing from the mall struck three to five businesses across US 40. On Woodside Drive, a large hardwood and a metal TV antenna fell on the same house from opposite directions. Two people had minor injuries. The survey was marked preliminary. For homes on that side of town, the lesson is to look at big trees and old antennas as well as the shingles. Ask your roofer to price removing an unused antenna during the next roof job.",
+   "src": "https://www.weather.gov/iln/20190615_Richmond",
+   "src_name": "NWS Wilmington, Ohio, June 15, 2019 Richmond, Indiana Tornado Survey"
+  },
+  {
+   "h": "What it costs to skip the permit, and the 60-day clock",
+   "p": "Richmond's permit trigger for roofs is a dollar amount, and it is low. Any roofing installation that costs more than $500 needs a building permit, so a full roof will nearly always need one and a larger patch may too. The code also sets out what happens when people skip it. A first offense is $100, a second is $250, and a third or later one is $500. Each day of violation counts as its own offense, and the city can go to court to collect the fines and its attorney's fees. Starting early has a price as well: a $100 reinspection fee is added when work begins before the permit is issued and the city inspects the site. Permits do not last forever here. One expires if active work has not begun within 60 days. If your crew is booked far out, time the application to the start date, and write into the contract who will apply for it.",
+   "src": "https://codelibrary.amlegal.com/codes/richmondin/latest/richmond_in/0-0-0-7321",
+   "src_name": "City of Richmond, Indiana, Code of Ordinances, building permit section (American Legal Publishing)"
+  }
+ ]
+}
