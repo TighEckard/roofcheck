@@ -1,0 +1,27 @@
+{
+ "key": "Quincy|IL",
+ "office": "City of Quincy Inspections Department",
+ "src": "https://www.quincyil.gov/Government/City-Departments/Inspections/Building-Codes/FAQs",
+ "src_name": "City of Quincy, Building Codes FAQs",
+ "facts": [
+  "A building permit is required if new sheathing, the plywood under the shingles, is installed.",
+  "No more than two layers of shingles are allowed.",
+  "Only the homeowner or a roofer licensed by the State of Illinois may work on a roof.",
+  "The property owner is responsible for getting the permit, and it must be issued before work starts."
+ ],
+ "faq": "You do if the job includes new sheathing: the City of Quincy requires a building permit when the plywood under the shingles is replaced, and it must be issued before work starts.",
+ "notes": [
+  {
+   "h": "New plywood is what triggers a permit",
+   "p": "In Quincy the permit question turns on what is under the shingles. The city's building code FAQ says a permit is required if new sheathing goes on, meaning the plywood deck. It does not say how many sheets it takes, so ask whether one soft spot counts. The problem is timing: rotten wood often shows up only after tear-off, yet the city wants the permit issued before work begins. The FAQ also puts the duty to get it on the property owner, not the roofer. A practical fix is to look from inside the attic first for stains, sagging or dark wood, then talk to Inspections before the start date if new decking looks likely. Two more rules shape the bids. Quincy allows only two layers of shingles, so a house that already has two needs a tear-off. And only the homeowner or a contractor licensed by the state may work on the roof, which rules out paying an unlicensed handyman. Check the license with the state before you pay a deposit.",
+   "src": "https://www.quincyil.gov/Government/City-Departments/Inspections/Building-Codes/FAQs",
+   "src_name": "City of Quincy, Building Codes FAQs"
+  },
+  {
+   "h": "A roof-only option worth up to $21,500",
+   "p": "Quincy was awarded $300,000 in the first round of a state home repair program, Muddy River News reported in 2023. What sets this program apart is a roof-only option of up to $21,500, set up as a loan forgiven over three years. It is meant for homes with no other serious health and safety problems on record. Broader repairs could reach $45,000 with a five-year forgivable loan. The rules reported then called for household income at or below 80 percent of the area median, a single-family house used as your main home, and mortgage payments that are up to date. Forgivable is not the same as free, so ask what you would owe if you sell or move out before the term ends. Those figures are from the first round, and we could not confirm that money is available today. City planning staff handle it at 217-228-4515. Ask whether a round is open, whether the amounts have changed, and whether you must wait for approval before a roofer starts.",
+   "src": "https://muddyrivernews.com/noteworthy/quincy-receives-300000-state-grant-to-help-low-income-homeowners-with-repairs-to-homes/20230425125631/",
+   "src_name": "Muddy River News, Quincy home repair grant report (April 2023)"
+  }
+ ]
+}
