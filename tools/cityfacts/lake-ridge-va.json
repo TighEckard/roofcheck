@@ -1,0 +1,27 @@
+{
+ "key": "Lake Ridge|VA",
+ "office": "Prince William County Building Development Division",
+ "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+ "src_name": "Prince William County, Roof Replacements handout",
+ "facts": [
+  "Lake Ridge is unincorporated, so Prince William County handles building permits.",
+  "The county handout exempts roof covering replacement on homes in groups R-3, R-4 and R-5 from permits where the design wind speed is not over 100 mph.",
+  "Up to 256 square feet of roof decking on those homes can also be replaced without a permit, unless the decking was required to be fire-retardant-treated.",
+  "When a permit is taken out, the job needs a final inspection, and the inspector must have attic access if sheathing was replaced."
+ ],
+ "faq": "Usually not for shingles alone: Prince William County's handout exempts roof covering on most homes where the design wind speed is not over 100 mph, but confirm your address and any decking work with Building Development at 703-792-6930.",
+ "notes": [
+  {
+   "h": "Drip edge is not automatic under the county's reading",
+   "p": "Many Lake Ridge owners assume metal drip edge comes with every new roof. Prince William County's roof handout says otherwise. The state building code does not flatly require it, but it becomes required when the shingle maker's instructions call for it, and then it has to go on the way those instructions say. So the brand and product line on your quote decide the question. Ask for the installation sheet for that exact shingle, find the section on eaves and rakes, and have drip edge written in as its own line if the sheet asks for it. The handout also explains what happens on jobs that do need a permit. The county does a final inspection, wants a signed Energy Envelope and Roof Covering Certification, and needs a way into the attic if any sheathing was replaced. Clear the attic hatch before that visit. The version we read is dated June 2021. It covers county rules only, so homeowners association approval of color or material is a separate question for your association.",
+   "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+   "src_name": "Prince William County, Roof Replacements handout"
+  },
+  {
+   "h": "What the county's climate table asks of a roof",
+   "p": "Prince William County publishes one table of weather figures for home design, and Lake Ridge falls under it. It lists a ground snow load of 30 pounds per square foot, a design wind speed of 115 mph, severe weathering, and a yes for ice barrier underlayment. These are design numbers for builders, not a forecast or a record of past storms. They are most useful when you are adding weight or changing the structure, for example with solar panels, heavier roofing or a new dormer. Whoever does that design should show the same snow and wind figures on the drawings. There is one wrinkle. The county's separate roof handout ties its permit exemption to a nominal wind speed of 100 mph, while this table shows 115 mph without explaining how the two compare. Wind speeds can be stated on different scales, so do not decide for yourself that you are over the line. Call Building Development at 703-792-6930 and ask. The table was last revised in December 2020.",
+   "src": "https://www.pwcva.gov/assets/2024-01/PP-ClimaticandGeographicDesignCriteria.pdf",
+   "src_name": "Prince William County, Climatic and Geographic Design Criteria"
+  }
+ ]
+}
