@@ -1,0 +1,28 @@
+{
+ "key": "Beverly Hills|CA",
+ "office": "City of Beverly Hills",
+ "src": "https://beverlyhills.org/route/navigation/405.jsp",
+ "src_name": "City of Beverly Hills, Roofing Permit page",
+ "facts": [
+  "A roofing permit is needed for any roof change in Beverly Hills.",
+  "Roofs must be Class A fire-rated and not made of wood. The city says historical properties are exempt from the wood roof ordinance.",
+  "The application needs photos of the existing roof and building, an ICC-ES report for the roofing material, and a Cool Roof Rating label.",
+  "File one application for each structure.",
+  "Work that can be seen from the street may also need Design Review or Architectural Review."
+ ],
+ "faq": "Yes. Beverly Hills says a roofing permit is necessary for any roof changes, and the new roof must be Class A fire-rated and not wood.",
+ "notes": [
+  {
+   "h": "How wood roofs were phased out",
+   "p": "Beverly Hills did not end wood roofs all at once. It did so in stages. A city press release from April 2012 tells the story. About two decades before that, the city began requiring new roofs to be fire-retardant or to use a Class A assembly. Then, in 2007, a brush fire in Franklin Canyon sent embers onto the wood roofs of three homes. The city responded with rules that banned wood roof coverings. It also set a date for older roofs: every roof covering in Beverly Hills had to meet the Class A standard by July 1, 2013. The release added that the city had not certified or approved any roofing companies, so owners should choose with care. If you are buying an older house here and the roof still looks like wood, ask for the permit record and the product's fire rating. A photo alone will not tell you which class the roof meets.",
+   "src": "https://patch.com/california/beverlyhills/city-sets-deadline-for-replacing-wood-roofs",
+   "src_name": "Beverly Hills Patch, City Sets Deadline for Replacing Wood Roofs (city press release, April 2012)"
+  },
+  {
+   "h": "The 2025 fire maps reach more of the city",
+   "p": "New state fire maps released in early 2025 brought more of Beverly Hills into a mapped hazard zone. The Beverly Press covered the change on April 23, 2025. Cal Fire now sorts land into three levels: moderate, high and very high. The city has to adopt the maps, and it is not allowed to lower a level that the state has set. Homes in the very high zone may face extra building code steps recommended by the state fire marshal. At the time of the report, community meetings were planned for the following months, and the Beverly Hills Fire Department was to manage the rollout over the coming year. The article does not list streets or spell out roof rules, so check your own address. The city set up firemaps@beverlyhills.org for questions. Find out your zone before you settle on a roof design, since it could affect the details your plans need to show.",
+   "src": "https://beverlypress.com/2025/04/parts-of-beverly-hills-added-to-new-cal-fire-hazard-maps/",
+   "src_name": "Beverly Press, Parts of Beverly Hills added to new Cal Fire hazard maps (April 2025)"
+  }
+ ]
+}

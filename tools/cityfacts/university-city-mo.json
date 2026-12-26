@@ -1,0 +1,27 @@
+{
+ "key": "University City|MO",
+ "office": "City of University City",
+ "src": "https://ucitymo.org/m/faq?cat=24",
+ "src_name": "City of University City, Permit FAQs",
+ "facts": [
+  "The city's FAQ lists replacing shingles or roof surface materials among the work that generally does not need a permit.",
+  "Structural changes and major alterations generally do need a permit.",
+  "Building permits need seven to ten working days of lead time for plan review.",
+  "Skipping a permit that is required can bring a fine of up to $500 plus court costs."
+ ],
+ "faq": "Generally no: University City's FAQ lists replacing shingles or roof surface materials as work that usually needs no permit, but structural changes generally do, and historic districts can have their own approval rules.",
+ "notes": [
+  {
+   "h": "Parkview: a new roof color can need approval",
+   "p": "Owners in the Parkview Historic District have a roof rule that many of their neighbors elsewhere in University City may not expect. Under the city code, replacing a roof there needs approval from the Historic Preservation Commission when the new material differs from the old one in type or color. That approval is separate from a building permit, which this step does not call for. Where a roof can be seen from the street, the code says it should be slate, tile, copper or asphalt shingle. Skylights and solar panels do need a building permit, and any that show from the street must fit in visually. Ordinary repairs with similar or compatible materials need no permit. The commission may ask for plans, specifications and samples of the material. So if you want to move from slate to shingle, or just pick a new shade, settle that with the city before you order anything. A like-for-like repair is the simpler path.",
+   "src": "https://ecode360.com/28294268",
+   "src_name": "City of University City Municipal Code, Parkview Historic District"
+  },
+  {
+   "h": "A two-minute tornado on April 3, 2014",
+   "p": "The National Weather Service traced a short EF1 tornado from Olivette into University City on April 3, 2014. It touched down at 5:19 a.m. and was gone by 5:21 a.m. In that time it covered about 0.6 miles, with a path 100 yards wide and peak winds estimated at 100 mph. After crossing Interstate 170, it moved east along Rowland Drive toward North McKnight Road, where many houses lost siding and roofing and flying debris blew out windows. It carried on along Charters Avenue and ended after uprooting trees at the Ruth Park golf course. The survey counted 100 damaged buildings, 20 of them with significant damage. That total covers both the tornado and the straight-line winds that came with it. No one was killed or hurt. If your house is near that route, find out whether its roof was replaced or only patched after 2014, because an old patch is a sensible first place to look for a leak.",
+   "src": "https://www.weather.gov/lsx/04_03_2014",
+   "src_name": "National Weather Service St. Louis, April 3, 2014 severe weather event"
+  }
+ ]
+}

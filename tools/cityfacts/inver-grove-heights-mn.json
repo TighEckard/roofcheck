@@ -1,0 +1,28 @@
+{
+ "key": "Inver Grove Heights|MN",
+ "office": "City of Inver Grove Heights Inspections Department",
+ "src": "https://www.ighmn.gov/DocumentCenter/View/14504/Roof-Handout-PDF",
+ "src_name": "City of Inver Grove Heights, Roof Handout",
+ "facts": [
+  "Roof work needs a city permit. The application is submitted online, and residential fees are due when the permit is approved.",
+  "An ice and water barrier is required on asphalt shingle roofs and several other roof types. It must run from the roof edge to 24 inches past the exterior wall line. Unheated detached accessory structures are exempt.",
+  "Shingles must be labeled for 115 mph wind and installed to the manufacturer's instructions.",
+  "Rotted or damaged sheathing must be repaired or replaced, and new sheathing must be grade stamped and rated for exterior use.",
+  "The residential final inspection uses photos uploaded to the city's online portal, including valleys, venting and wide views of all sides with the house number. Printed photos are not accepted."
+ ],
+ "faq": "Yes. Inver Grove Heights requires a permit for roof work, and you apply for it online through the city.",
+ "notes": [
+  {
+   "h": "What if tear-off exposes old boards with gaps?",
+   "p": "Some roofs in Inver Grove Heights hide plank decking under the shingles, and the city has taken up the question directly in its roof handout. It asks what is required when a crew tears off the old roof and finds 1x4 or larger planks with gaps from half an inch to 2 inches or more. The answer rests on the 2020 Minnesota residential code, Section R905.2.1, which calls for asphalt shingles to be fastened to solidly sheathed decks or to nominal 1-inch wood boards. The handout says the ruling was requested because of heavy storm repair work in the city. It also says any rotted or damaged sheathing has to be repaired or replaced, with new sheets that carry a grade stamp and an exterior rating. If your house has board decking, ask each bidder for a written per-sheet price before work starts. That way a surprise under the shingles does not turn into an argument halfway through the job.",
+   "src": "https://www.ighmn.gov/DocumentCenter/View/14504/Roof-Handout-PDF",
+   "src_name": "City of Inver Grove Heights, Roof Handout"
+  },
+  {
+   "h": "The July 2009 morning when wind put a tree on a house",
+   "p": "Thunderstorms crossed the eastern Twin Cities on the morning of July 24, 2009, and the Minnesota DNR keeps a log of the reports. Most of the entries are for hail. Maplewood had stones of 1.75 inches, and Woodbury and Cottage Grove each had 1-inch hail. The one entry for Inver Grove Heights is different. At 9:02 a.m., law enforcement reported thunderstorm wind damage there: a large tree was down and leaning on a house. Two minutes earlier, several 18-inch trees and some power lines were reported down across the way in Cottage Grove. The largest hail in the whole summary, 2 inches, fell well to the south in Dodge County. These are spot reports, so they show what someone saw and called in, not everything that fell. After a storm like this, look at the roof under and around any tree that touched it, and take dated photos before the tree is moved.",
+   "src": "https://www.dnr.state.mn.us/climate/journal/090724_hail.html",
+   "src_name": "Minnesota DNR, Large Hail in Eastern Twin Cities: July 24, 2009"
+  }
+ ]
+}
