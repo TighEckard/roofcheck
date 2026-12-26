@@ -1,0 +1,26 @@
+{
+ "key": "Pullman|WA",
+ "office": "City of Pullman Protective Inspections",
+ "src": "https://pullman-wa.gov/services/community_development/protective_inspections/how_to_apply_for_a_permit.php",
+ "src_name": "City of Pullman, How to Apply for a Permit",
+ "facts": [
+  "The city lists reroofing among the projects that usually need no plans or plan review.",
+  "For that kind of job, the building permit can be issued online, over the counter or on a next-day basis.",
+  "The city's design criteria say ice barrier underlayment is required."
+ ],
+ "faq": "Generally yes: Pullman's application page treats reroofing as a building permit job, usually with no plan review, and says the permit can be issued online, over the counter or the next day. Confirm small repairs with the city.",
+ "notes": [
+  {
+   "h": "Pullman's design sheet: ice barrier yes, 30 pounds of snow",
+   "p": "Some cities leave a homeowner guessing about ice protection. Pullman answers it with one word. In the climate table on its permit page, the line for ice barrier underlayment reads yes. The same table sets the ground snow load at 30 pounds per square foot and the wind speed at 110 mph. It places the city in climate zone 5B, and says no to both a special wind region and a wind-borne debris zone. The local codes are the 2021 editions with Washington State amendments, in effect since March 15, 2024. Ground snow load is a starting point for engineers and is not the same as the weight a given roof can hold. What follows is our advice. Have the ice barrier written into the quote as its own line, with the product and how far up from the eave it will run. On a house with a low slope or a cold attic, ask the roofer to explain that distance. Check with the city that the figures are still current before work starts.",
+   "src": "https://pullman-wa.gov/services/community_development/protective_inspections/how_to_apply_for_a_permit.php",
+   "src_name": "City of Pullman, How to Apply for a Permit"
+  },
+  {
+   "h": "On the local historic register? Ask before changing the roof",
+   "p": "Pullman has its own Historic Preservation Commission, and two of its jobs matter to owners of older houses. It keeps the city's register of historic places, and it reviews proposed changes to properties on that register. The commission has seven members, named by the mayor and confirmed by the city council, who serve three-year terms. It meets on the third Monday of each month at 6:00 p.m. in the council chambers at City Hall. A monthly calendar can matter when a roof is already leaking. The city's page links to the register list and to a map of historic resources, so an owner can look up an address first. The page itself does not set out roof rules, so do not assume a same-color shingle swap is either exempt or covered. As a practical step, we would send planning staff a short note with a photo of the roof and the material you want to use, and ask for a written answer. Do that before ordering anything, above all if the shape, color or material will change.",
+   "src": "https://Pullman-wa.gov/government/boards_commissions___committees/historic_preservation_commission.php",
+   "src_name": "City of Pullman, Historic Preservation Commission"
+  }
+ ]
+}

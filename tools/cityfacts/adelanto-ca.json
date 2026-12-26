@@ -1,0 +1,26 @@
+{
+ "key": "Adelanto|CA",
+ "office": "City of Adelanto Division of Building & Safety",
+ "src": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/General%20Information/SITUATIONS%20REQUIRING%20A%20PERMIT.pdf",
+ "src_name": "City of Adelanto, Situations Requiring a Permit",
+ "facts": [
+  "Re-roofing over 25% is on the city list of home projects that need a permit.",
+  "Patio covers are on the same list.",
+  "Decks with roof covers need a permit at any size."
+ ],
+ "faq": "Yes for a full replacement: Adelanto lists re-roofing over 25% among the projects that require a permit.",
+ "notes": [
+  {
+   "h": "Adelanto roofs are designed for 110 mph wind",
+   "p": "Open desert gives wind a long run, and the design sheet Adelanto issues for new work reflects that. For homes and solar, the 2025 sheet lists 110 mph with Exposure C, the category used for open ground with few obstructions. It also names a 120 mph figure for special wind regions, in the section for nonresidential buildings. Snow is on the sheet too, which may surprise newcomers to the High Desert: the ground snow load is 16 pounds per square foot. Rain is given as 2.31 inches per hour over 15 minutes. These are numbers for designing buildings, not a record of past storms. How to use them, in our view: when you compare bids, have each roofer write down the wind rating of the exact shingle or tile and the fastening pattern needed to reach it. If solar panels are part of the plan, raise the 110 mph figure with the installer as well, since the city applies it to both.",
+   "src": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/General%20Information/Design%20Loads%20and%20Special%20Considerations_2025.pdf",
+   "src_name": "City of Adelanto, Design Loads and Special Considerations (2025)"
+  },
+  {
+   "h": "Seven in ten Adelanto homes date from 1990 to 2009",
+   "p": "Adelanto grew up in two decades. A 2020 housing profile from the regional planning agency puts 34.5% of the city's homes in the 1990s and another 35.5% in the years 2000 to 2009. Across the wider Southern California region, those same decades account for only 9.5% and 10.1%. The city is also mostly detached houses, at 80.2% of units against 54.4% for the region. Mobile homes make up 4.8%. That pattern has a side effect the profile does not discuss, so treat this part as our own reading. Homes built in the same few years tend to have roofs that age together. If neighbors on your street are replacing theirs and your roof is original, yours is probably near the same point. On a tile roof, look past the tiles, because the underlayment beneath them can wear out first. A mobile home needs its own approach, so look for someone who works on them regularly.",
+   "src": "https://scag.ca.gov/sites/main/files/file-attachments/adelanto_he_0920.pdf",
+   "src_name": "SCAG, Pre-Certified Local Housing Data for Adelanto (2020)"
+  }
+ ]
+}
