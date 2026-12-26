@@ -3260,8 +3260,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/chico-ca/": {
-"h": "cef29ccd5857501c",
-"mod": "2026-12-25",
+"h": "26d1f69aa0d5c955",
+"mod": "2026-12-26",
 "pub": "2026-11-26"
 },
 "/roofers/chicopee-ma/": {
@@ -4455,8 +4455,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/el-dorado-hills-ca/": {
-"h": "cd4ea3ad986c9c76",
-"mod": "2026-12-25",
+"h": "614f2b5868f88f22",
+"mod": "2026-12-26",
 "pub": "2026-12-02"
 },
 "/roofers/el-mirage-az/": {
@@ -7110,8 +7110,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/lincoln-ca/": {
-"h": "9f1e86f965ed1db9",
-"mod": "2026-12-25",
+"h": "21231f0099dda2e6",
+"mod": "2026-12-26",
 "pub": "2026-12-01"
 },
 "/roofers/lincoln-ne/": {
@@ -10120,8 +10120,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/redding-ca/": {
-"h": "0fe631f040103c47",
-"mod": "2026-12-25",
+"h": "61c17f9310231fd1",
+"mod": "2026-12-26",
 "pub": "2026-11-26"
 },
 "/roofers/redford-mi/": {
@@ -10340,8 +10340,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/rocklin-ca/": {
-"h": "2f130fe772fec9f8",
-"mod": "2026-12-25",
+"h": "d76f4f080fb416fb",
+"mod": "2026-12-26",
 "pub": "2026-11-26"
 },
 "/roofers/rockville-centre-ny/": {
@@ -10460,8 +10460,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/roseville-ca/": {
-"h": "34ee1ab2347c3ced",
-"mod": "2026-12-25",
+"h": "9753de12e8541da8",
+"mod": "2026-12-26",
 "pub": "2026-11-26"
 },
 "/roofers/roseville-mi/": {
@@ -13315,7 +13315,7 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "ba19195c936cb61b",
+"h": "11dba11a13db8b30",
 "mod": "2026-12-26",
 "pub": "2026-12-02"
 },
@@ -13548,6 +13548,11 @@
 "h": "7ba4bcded8b82910",
 "mod": "2026-12-26",
 "pub": "2026-12-25"
+},
+"/storms/2026-12-26-winter-storm-warning-sacramento-ca/": {
+"h": "8df7157ccf9fbb11",
+"mod": "2026-12-26",
+"pub": "2026-12-26"
 },
 "/synthetic-roofing/": {
 "h": "aef93c8cfe46be0e",

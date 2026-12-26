@@ -1,5 +1,60 @@
 [
  {
+  "slug": "2026-12-26-winter-storm-warning-sacramento-ca",
+  "event": "Winter Storm Warning",
+  "office": "Sacramento, CA",
+  "start": "2026-12-26T13:41:00-08:00",
+  "end": "2026-12-26T22:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST THIS EVENING",
+  "counties": [
+   "Western Shasta County Mountains Above 3000 ft",
+   "Western Shasta County Foothills Between 1000-3000 ft",
+   "Shasta Lake Area and Interstate 5 Between 1000-3000 ft",
+   "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+   "Burney Basin",
+   "Tehama County Coast Range Above 3000 ft",
+   "Glenn and Colusa County Coast Range Above 3000 ft",
+   "Lassen Volcanic National Park",
+   "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+   "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
+   "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
+   "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
+   "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
+   "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
+   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+  ],
+  "cities": [
+   [
+    "Chico",
+    "CA"
+   ],
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Redding",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb80c4a7a66bd482775dcd1565a3b44aecbfed32.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb80c4a7a66bd482775dcd1565a3b44aecbfed32.002.1"
+  ]
+ },
+ {
   "slug": "2026-12-26-winter-storm-warning-reno-nv",
   "event": "Winter Storm Warning",
   "office": "Reno, NV",
