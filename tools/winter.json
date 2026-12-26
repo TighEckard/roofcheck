@@ -51,7 +51,7 @@
   "office": "Seattle, WA",
   "start": "2026-12-26T00:00:00-08:00",
   "end": "2026-12-26T11:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 11 AM PST SATURDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 11 AM PST THIS MORNING",
   "counties": [
    "Foothills and Valleys of Pierce and Southern King Counties",
    "Foothills and Valleys of Snohomish and Northern King Counties",
@@ -137,7 +137,10 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.353ffa98d1090a1bdf6c31b12361ffe20c721009.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a85efdd4c4ac666f369a94729e79590c96e74a.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a85efdd4c4ac666f369a94729e79590c96e74a.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a85efdd4c4ac666f369a94729e79590c96e74a.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a85efdd4c4ac666f369a94729e79590c96e74a.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c879b2a4533e85cd1657e4b05808a475b101e384.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c879b2a4533e85cd1657e4b05808a475b101e384.003.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c879b2a4533e85cd1657e4b05808a475b101e384.002.1"
   ]
  },
  {
@@ -146,7 +149,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-25T12:08:00-08:00",
   "end": "2026-12-26T22:00:00-08:00",
-  "headline": "WINTER STORM WARNING NOW IN EFFECT UNTIL 10 PM PST SATURDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 10 PM PST SATURDAY",
   "counties": [
    "Western Shasta County Mountains Above 3000 ft",
    "Western Shasta County Foothills Between 1000-3000 ft",
