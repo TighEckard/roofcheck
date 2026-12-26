@@ -289,7 +289,7 @@ STATE_HELP = [
 <p>{_src(_a('https://www.oid.ok.gov/okready', 'Oklahoma Insurance Department, OKReady'))}</p>""",
   rel=["/fortified-roof/", "/impact-resistant-shingles/", "/hail-damage-roof/", "/roof-repair-assistance/"]),
  dict(st="MS", n="Mississippi", photo="home5",
-  quick=f"<b>Strengthen Mississippi Homes</b> pays up to <b>$10,000</b> toward a roof built to the FORTIFIED Home Roof standard for owner-occupied, single-family primary residences. Homes in the six coastal counties must be in a jurisdiction that enforces a qualifying building code. Grant rounds open periodically and applications are online only. {_src(_a('https://www.mid.ms.gov/mississippi-insurance-department/preparedness/mitigation/smh/', 'Mississippi Insurance Department, Strengthen Mississippi Homes'))}",
+  quick=f"<b>Strengthen Mississippi Homes</b> pays up to <b>$10,000</b> toward a roof built to the FORTIFIED Home Roof standard for owner-occupied, single-family primary residences. <b>For 2026, only homes insured by the Mississippi Windstorm Underwriting Association for three straight policy years qualify</b>, chosen from interest forms already on file. The state expects to open it statewide in early 2027. {_src(_a('https://www.mid.ms.gov/wp-content/uploads/2026/06/Presrel060526.pdf', 'Mississippi Insurance Department, June 2026'), _a('https://www.mid.ms.gov/mississippi-insurance-department/preparedness/mitigation/smh/', 'Mississippi Insurance Department, Strengthen Mississippi Homes'))}",
   prog=f"""<h2>Strengthen Mississippi Homes: how it works</h2>
 <ul><li><b>Grant:</b> up to $10,000 for the roof upgrade, paid to the contractor after the work and FORTIFIED certificate are submitted. The evaluator's fee isn't covered.</li>
 <li><b>Who qualifies:</b> owner-occupied, single-family primary residences in good repair, with homeowners insurance (and flood insurance in a special flood hazard area). Townhomes, rentals, condos and mobile homes don't qualify. One grant per household.</li>
@@ -369,37 +369,59 @@ HELP_STATES = {d["st"] for d in STATE_HELP}
 
 # ------------------------------------------------------------------ FORTIFIED roof explainer (linked from every state help page)
 _FR = _a("https://fortifiedhome.org/roof/", "IBHS, FORTIFIED Roof")
+_FS = _a("https://fortifiedhome.org/wp-content/uploads/2025-FORTIFIED-Home-Standard.pdf", "IBHS, 2025 FORTIFIED Home Standard")
+_FQ = _a("https://fortifiedhome.org/frequently-asked-questions/", "IBHS, FORTIFIED FAQ")
+_FN = _a("https://fortifiedhome.org/?p=6940", "IBHS, 2025 standard and technical resources")
+_AL = _a("https://aldoi.gov/currentnewsitem.aspx?ID=1321", "Alabama Department of Insurance, Hurricane Sally study (May 2025)")
 _FA = _a("https://fortifiedhome.org/incentives-alabama/", "IBHS, FORTIFIED incentives in Alabama")
 G11F = [("/fortified-roof/", "What Is a FORTIFIED Roof? Requirements, Grants & Discounts | Bedrock Roof",
  "What is a FORTIFIED roof? Requirements, grants and insurance discounts",
  "A FORTIFIED roof is built to an IBHS standard with ring-shank nails, a sealed deck and stronger edges. What it requires, the hail supplement, state grants and insurance discounts.",
  "A FORTIFIED roof costs a little more to install than a code-minimum roof. In storm states it can unlock grants and cut the wind part of your insurance premium.",
- f"""<div class="callout quick"><b>Quick answer:</b> FORTIFIED Roof is a voluntary standard from the Insurance Institute for Business &amp; Home Safety (IBHS). It requires <b>ring-shank nails</b> in a tighter pattern, a <b>sealed roof deck</b>, a wider drip edge with a fully adhered starter strip, and shingles with the <b>highest wind ratings</b>. A certified evaluator checks the work, and the certificate can earn insurance discounts and qualify for state grants of up to $10,000 in several states. {_src(_FR)}</div>
-<h2>What FORTIFIED Roof requires</h2>
-<table><thead><tr><th>Part of the roof</th><th>FORTIFIED requirement</th><th>Why it matters</th></tr></thead><tbody>
-<tr><td>Deck attachment</td><td>8d ring-shank nails in an enhanced, closer pattern instead of smooth nails</td><td>IBHS says ring-shank nails nearly double the roof's resistance to wind</td></tr>
-<tr><td>Sealed roof deck</td><td>Seams sealed so water can't get in if shingles blow off</td><td>IBHS says sealing can cut water intrusion by up to 95%</td></tr>
-<tr><td>Roof edges</td><td>Wider drip edge and a fully adhered starter strip</td><td>Wind failures usually start at edges</td></tr>
-<tr><td>Shingles</td><td>ASTM D3161 Class F or ASTM D7158 Class H wind ratings</td><td>The highest wind ratings for asphalt shingles</td></tr>
-<tr><td>Attached structures</td><td>Strong anchors and connections for porches and carports</td><td>Keeps them from tearing off the roof</td></tr></tbody></table>
-<p>{_src(_FR)}</p>
+ f"""<div class="callout quick"><b>Quick answer:</b> A FORTIFIED roof is built to a voluntary standard from the Insurance Institute for Business &amp; Home Safety (IBHS). It requires <b>ring-shank nails every 4 inches</b>, a <b>sealed roof deck</b>, stronger edges and shingles with the <b>highest wind ratings</b>. On a reroof it typically adds <b>$1,000 to $3,000</b>. The certificate lasts five years, can cut the wind part of your premium, and is what several states' grants of up to $10,000 pay for. {_src(_FS, _FQ)}</div>
+<h2 id="requirements">FORTIFIED roof requirements</h2>
+<p>These come from the 2025 FORTIFIED Home Standard, which applies to projects permitted on or after November 1, 2025. {_src(_FN)}</p>
+<table><thead><tr><th>Part of the roof</th><th>What the standard requires</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Old roof</td><td>Removed down to the deck. New shingles over old ones are not allowed</td><td>The deck has to be renailed and sealed</td></tr>
+<tr><td>Deck</td><td>Wood panels at least 7/16 inch thick</td><td>Gives the nails something to hold</td></tr>
+<tr><td>Deck nails</td><td>8d ring-shank nails with full round heads, no more than 4 inches apart everywhere</td><td>IBHS says ring-shank nails in a tighter pattern can double the uplift a roof can take</td></tr>
+<tr><td>Sealed deck</td><td>Seams taped under the underlayment, two layers of underlayment, or a full peel-and-stick membrane</td><td>Can cut water getting in by up to 95% if shingles blow off</td></tr>
+<tr><td>Drip edge</td><td>New metal at every eave and rake, lapped 3 inches and nailed every 4 inches</td><td>Wind failures usually start at the edges</td></tr>
+<tr><td>Starter strip</td><td>Fully stuck down along the edges</td><td>Keeps the first row of shingles from peeling</td></tr>
+<tr><td>Shingles</td><td>ASTM D3161 Class F or ASTM D7158 Class H</td><td>The highest wind ratings for asphalt shingles</td></tr>
+<tr><td>Metal, tile and low-slope</td><td>Tested for the wind pressures at your address. Tile set in mortar is not allowed</td><td>The standard is not only for shingles</td></tr>
+<tr><td>Ridge vents</td><td>Rated for wind-driven rain (TAS 100(A))</td><td>Keeps rain out of the attic</td></tr>
+<tr><td>Flashing</td><td>New. Old flashing can't be reused</td><td>A common leak point</td></tr></tbody></table>
+<p>{_src(_FS, _FR)}</p>
+<h3>Which homes can qualify</h3><p>Detached houses, duplexes and townhouses up to three stories can qualify, and so can HUD-code manufactured homes at the Roof level. A home on a dry-stacked masonry foundation has to be retrofitted first. Solar panels are allowed if an engineer signs off on the mounting; panels held down only by weight are not. {_src(_FS)}</p>
+<h3>Can you qualify without a new roof?</h3><p>Sometimes. The standard has a path for an existing roof with more than five useful years left, one layer of roofing, no visible damage and a drip edge already in place. The deck is strengthened from inside the attic with foam adhesive. Ask a FORTIFIED evaluator whether your roof fits before you pay for a new one. {_src(_FS)}</p>
+<h2 id="cost">How much more does a FORTIFIED roof cost?</h2><p>IBHS says the upgrade typically adds <b>$1,000 to $3,000</b> when you're already reroofing. You also pay for the evaluator's inspection, so ask for that fee up front. {_src(_FQ)} The upgrade is cheapest when the old roof is coming off anyway. For the base price, see <a href="/roof-replacement-cost/">roof replacement cost</a>.</p>
+<h2 id="results">Do FORTIFIED roofs work?</h2><p>Hurricane Sally hit coastal Alabama in September 2020 and gave a real test. The state insurance department and the University of Alabama studied more than 40,000 insured homes, including 7,417 FORTIFIED ones. FORTIFIED homes had <b>55% to 74% fewer claims</b>, and the claims they did have were 15% to 40% smaller. {_src(_AL)}</p>
 <h2>The hail supplement</h2><p>In hail country, FORTIFIED adds an optional hail supplement. Shingles must be rated Good or Excellent on IBHS's hail impact-resistant shingle ratings; metal and low-slope roofs need UL 2218 Class 4, and tile needs FM 4473 Class 4. Oklahoma's grant requires it. {_src(_FR, _a('https://www.oid.ok.gov/okready', 'Oklahoma Insurance Department, OKReady'))} See <a href="/impact-resistant-shingles/">impact-resistant shingles</a>.</p>
 <h2>Roof, Silver and Gold</h2><p>FORTIFIED Roof is the first level. Silver adds protection for windows, doors and other openings, and Gold adds a continuous load path from roof to foundation. In Alabama, IBHS says insurers offer wind-premium discounts of roughly 25% to 35% for Roof, 35% to 45% for Silver and 45% to 55% for Gold. {_src(_FA)}</p>
-<h2>State grants for FORTIFIED roofs</h2><ul>
-<li><a href="/roof-replacement-help-alabama/">Alabama</a>: Strengthen Alabama Homes, up to $10,000</li>
-<li><a href="/roof-replacement-help-louisiana/">Louisiana</a>: Fortify Homes Program, up to $10,000</li>
-<li><a href="/roof-replacement-help-oklahoma/">Oklahoma</a>: Strengthen Oklahoma Homes, up to $10,000</li>
-<li><a href="/roof-replacement-help-mississippi/">Mississippi</a>: Strengthen Mississippi Homes, up to $10,000</li>
-<li><a href="/roof-replacement-help-south-carolina/">South Carolina</a>: SC Safe Home, up to $7,500</li>
-<li><a href="/roof-replacement-help-north-carolina/">North Carolina</a>: Strengthen Your Coastal Roof, up to $6,000 (up to $10,000 on the Outer Banks)</li></ul>
-<h2>How to get one</h2><ol><li>Find a roofer trained to install FORTIFIED. Not every roofer is.</li><li>A FORTIFIED evaluator documents the roof during the job, including the deck nailing and sealing before they're covered.</li>
-<li>IBHS issues the certificate. In Louisiana and Mississippi it lasts five years and is renewed by reinspection. {_src(_a('https://ldi.la.gov/fortifyhomesfaq', 'Louisiana Department of Insurance'), _a('https://www.mid.ms.gov/mississippi-insurance-department/preparedness/mitigation/smh/', 'Mississippi Insurance Department'))}</li>
+<h2 id="grants">Grants for FORTIFIED roofs, by state</h2><p>Checked December 2026. Rounds open and close quickly, so confirm on the official site.</p>
+<table><thead><tr><th style="width:27%">State</th><th>Pays up to</th><th>Program, and what to know</th></tr></thead><tbody>
+<tr><td><a href="/roof-replacement-help-alabama/">Alabama</a></td><td>$10,000</td><td>Strengthen Alabama Homes. Opens county by county</td></tr>
+<tr><td>Kentucky</td><td>$10,000</td><td>Strengthen Kentucky Homes. Round 1 closed October 1, 2026; the waitlist goes first next time</td></tr>
+<tr><td><a href="/roof-replacement-help-louisiana/">Louisiana</a></td><td>$10,000</td><td>Fortify Homes Program. Winners are drawn by lottery</td></tr>
+<tr><td>Maine</td><td>$10,000</td><td>Fortify Maine. Up to $15,000 for homeowners on SNAP or MaineCare. Closed; the state plans to reopen in 2027</td></tr>
+<tr><td><a href="/roof-replacement-help-mississippi/">Mississippi</a></td><td>$10,000</td><td>Strengthen Mississippi Homes. In 2026, only for homes insured by the state wind pool for three straight policy years; statewide rollout expected in early 2027</td></tr>
+<tr><td><a href="/roof-replacement-help-north-carolina/">North Carolina</a></td><td>$6,000</td><td>Strengthen Your Coastal Roof. Coastal counties only, with up to $10,000 on the Outer Banks</td></tr>
+<tr><td><a href="/roof-replacement-help-oklahoma/">Oklahoma</a></td><td>$10,000</td><td>Strengthen Oklahoma Homes. Statewide since January 2026</td></tr>
+<tr><td><a href="/roof-replacement-help-south-carolina/">South Carolina</a></td><td>$7,500</td><td>SC Safe Home. Coastal counties; based on income</td></tr></tbody></table>
+<p>{_src(_a('https://www.smarthomeamerica.org/funding-opportunities', 'Smart Home America, funding opportunities'), _a('https://skh.ky.gov/', 'Strengthen Kentucky Homes'), _a('https://www1.maine.gov/pfr/insurance/node/1053', 'Maine Bureau of Insurance'), _a('https://www.mid.ms.gov/wp-content/uploads/2026/06/Presrel060526.pdf', 'Mississippi Insurance Department, June 2026'))}</p>
+<p><b>Arkansas, Louisiana, Mississippi, New Mexico and Texas</b> have one more option. The Federal Home Loan Bank of Dallas FORTIFIED Fund pays up to <b>$17,000</b> per household to replace a roof, for households at or below the area's median income. You can't apply yourself: a member bank applies for a group of homeowners. The 2027 windows are January 19 to 21 and June 1 to 3, so call local banks now and ask if they take part. {_src(_a('https://www.fhlb.com/community-programs/fortifiedfund', 'FHLB Dallas, FORTIFIED Fund'))}</p>
+<h2>How to get one</h2><ol><li>If you want a grant, <b>apply before you hire anyone</b>. Kentucky, for example, turns down homes where work has already started.</li><li>Hire a certified FORTIFIED roofing contractor. IBHS requires one for the roof. {_src(_FQ)}</li><li>Hire a FORTIFIED evaluator before the job starts. The nails and the sealed deck have to be documented before they're covered.</li>
+<li>IBHS issues the certificate. It expires after <b>five years</b>, and most homes can renew with a simple inspection. {_src(_FQ)}</li>
 <li>Send the certificate to your insurer and ask for the discount.</li></ol>
 <p>Want a quote for a FORTIFIED roof? Bedrock Roof can connect you with an independent local roofer: <a href="#quote">request a free inspection and quote</a> and write "FORTIFIED" in the note.</p>""",
  "FORTIFIED roof", "home1",
  [("What is a FORTIFIED roof?", "A roof built to the IBHS FORTIFIED Roof standard: ring-shank nails in a tighter pattern, a sealed roof deck, a wider drip edge with adhered starter strip and top wind-rated shingles, checked by a certified evaluator."),
   ("How much insurance can a FORTIFIED roof save?", "It depends on the state and insurer. In Alabama, IBHS says wind-premium discounts run roughly 25% to 35% for FORTIFIED Roof."),
-  ("Are there grants for FORTIFIED roofs?", "Yes, in several states: Alabama, Louisiana, Oklahoma and Mississippi offer up to $10,000; South Carolina up to $7,500; coastal North Carolina up to $6,000 or $10,000."),
+  ("Are there grants for FORTIFIED roofs?", "Yes. Alabama, Kentucky, Louisiana, Maine, Mississippi and Oklahoma have programs that pay up to $10,000 or more, South Carolina pays up to $7,500, and coastal North Carolina up to $6,000 or $10,000. Several were closed or limited in December 2026, so check the official site first."),
+  ("What are the FORTIFIED roof requirements?", "The old roof comes off to the deck. The deck is nailed with 8d ring-shank nails no more than 4 inches apart and sealed against water. New metal drip edge goes on every eave and rake, with a fully stuck-down starter strip, and asphalt shingles must be rated ASTM D3161 Class F or D7158 Class H. An independent evaluator checks the work."),
+  ("How much extra does a FORTIFIED roof cost?", "IBHS says it typically adds $1,000 to $3,000 when you are already replacing the roof. The evaluator's fee is separate."),
+  ("How long does a FORTIFIED certificate last?", "Five years. Most homes can renew it with a simple inspection, and many insurers require the renewal to keep the discount."),
   ("Does FORTIFIED cover hail?", "The base standard targets wind and rain. An optional hail supplement adds impact-rated roof covering requirements.")],
  "What the IBHS standard requires, and the grants and discounts it unlocks.",
  ["/roof-replacement-help-alabama/", "/impact-resistant-shingles/", "/hurricane-roof-preparation/", "/wind-mitigation-inspection/"])]
