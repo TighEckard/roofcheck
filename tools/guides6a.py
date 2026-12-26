@@ -7,6 +7,10 @@ def _a(url, name):
 IRS_OBBB = _a("https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25C-25D-25E-30C-30D-45L-45W-and-179D-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb", "IRS, FAQs on the 2025 changes to section 25C")
 NACHI_LIFE = _a("https://www.nachi.org/life-expectancy.html", "InterNACHI, estimated life expectancy chart")
 HA_METAL = _a("https://www.homeadvisor.com/cost/roofing/metal-roof-installation", "HomeAdvisor, 2025 metal roof cost guide")
+ANGI_STEEL = _a("https://www.angi.com/articles/steel-roof-cost.htm", "Angi, steel roof cost (2026 data, updated October 2026)")
+HG_CORR = _a("https://homeguide.com/costs/corrugated-metal-roof-cost", "HomeGuide, corrugated metal roof cost")
+RO_STEEL = _a("https://roofobservations.com/steel-roof-cost-guide/", "Roof Observations, steel roofing cost guide (January 2026)")
+MCA_LIFE = _a("https://www.roofingcontractor.com/articles/90677-mca-and-zac-association-research-concludes-metal-roofs-can-last-60-years-or-more", "Roofing Contractor, on the Metal Construction Association and ZAC Association study")
 NW_METAL = _a("https://www.nerdwallet.com/article/mortgages/metal-roof-cost", "NerdWallet, 2026 metal roof cost")
 TOH_SS = _a("https://www.thisoldhouse.com/roofing/standing-seam-metal-roof-cost", "This Old House, standing seam cost (2026)")
 ANGI_TILE = _a("https://www.angi.com/articles/how-much-does-tile-roof-cost.htm", "Angi, tile roof cost")
@@ -62,7 +66,7 @@ G6A = [
 ("/metal-roof-cost/", "Metal Roof Cost 2026: Price per Sq Ft, by Type, Size & State", "How much does a metal roof cost?",
  "Metal roof cost in 2026: about $5,700 to $17,700 for most U.S. homes, or $4 to $30 per sq ft. Prices by panel style, metal, roof size and all 50 states.",
  "Real 2025&ndash;2026 price ranges for every common type of metal roof, and what pushes your quote up or down.",
- f"""<div class="callout quick"><b>Quick answer:</b> Most metal roofs on U.S. homes cost about <b>$5,700 to $17,700</b>, with a national average around <b>$11,700</b>, or roughly <b>$4 to $30 per square foot</b> installed. Exposed-fastener (corrugated) panels sit at the low end, metal shingles in the middle, and standing seam at the top. Copper costs the most, at about $15 to $30 per square foot. Prices vary a lot by region, roof size and roof shape. {_src(HA_METAL)}</div>
+ f"""<div class="callout quick"><b>Quick answer:</b> A metal roof costs about <b>$4 to $30 per square foot</b> installed. HomeAdvisor's 2025 data puts most jobs at <b>$5,700 to $17,700</b>, averaging about <b>$11,700</b>. Angi's newer figures for <b>steel</b> roofs run higher: about <b>$11 per square foot</b>, or <b>$22,000 for a 2,000 sq ft roof</b>. Corrugated panels cost the least, standing seam costs more, and copper costs the most. {_src(HA_METAL, ANGI_STEEL)}</div>
 <h2>Metal roof cost by style</h2>
 <p>The style of panel matters more than anything else in your quote. Here are national installed ranges per square foot of roof (materials and labor):</p>
 <table><thead><tr><th>Style</th><th>HomeAdvisor (2025)</th><th>NerdWallet (2026)</th><th>What it is</th></tr></thead><tbody>
@@ -72,28 +76,45 @@ G6A = [
 <p>{_src(HA_METAL, NW_METAL)} One 2026 guide puts standing seam as wide as $8 to $39 per square foot once premium metals and complex roofs are included. {_src(TOH_SS)} For the differences between the two panel systems, see <a href="/standing-seam-metal-roof/">standing seam vs. exposed-fastener metal roofing</a>.</p>
 <h2>Cost by metal: steel vs. aluminum vs. copper</h2>
 <table><thead><tr><th>Metal</th><th>Installed cost per sq ft</th><th>Typical life</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Steel (galvanized or Galvalume)</td><td>$6&ndash;$16</td><td>40&ndash;70 years (metal roofs in general)</td><td>The most common residential metal; painted finishes</td></tr>
+<tr><td><a href="#steel">Steel</a> (galvanized or Galvalume)</td><td>$6&ndash;$16</td><td>40&ndash;70 years (metal roofs in general)</td><td>The most common residential metal; painted finishes</td></tr>
 <tr><td>Aluminum</td><td>$4&ndash;$11</td><td>Nearly 50 years without major repairs</td><td>Lightweight and doesn't rust, so it's popular near salt water</td></tr>
 <tr><td>Zinc</td><td>$6&ndash;$12</td><td>Over 100 years with proper care</td><td>Develops a natural patina; less common in the U.S.</td></tr>
 <tr><td>Copper</td><td>$15&ndash;$30</td><td>Over 100 years</td><td>Premium look, often used on accents, bays and historic homes</td></tr></tbody></table>
 <p>{_src(HA_METAL)} "Tin roof" is usually an old name for painted steel today.</p>
-<h2>What a metal roof costs for typical home sizes</h2>
-<p>Roofers price by the roof's surface area, which is larger than your home's floor area because of pitch and overhangs. Roofers also count in "squares" (1 square = 100 sq ft). HomeAdvisor's national estimates by roof size span every style and metal, which is why the ranges are so wide:</p>
-<table><thead><tr><th>Roof size</th><th>Estimated cost range</th></tr></thead><tbody>
-<tr><td>1,000 sq ft</td><td>$6,000&ndash;$45,000</td></tr>
-<tr><td>1,500 sq ft</td><td>$9,000&ndash;$67,500</td></tr>
-<tr><td>2,000 sq ft</td><td>$12,000&ndash;$90,000</td></tr>
-<tr><td>2,500 sq ft</td><td>$15,000&ndash;$112,500</td></tr>
-<tr><td>3,000 sq ft</td><td>$18,000&ndash;$135,000</td></tr></tbody></table>
-<p>{_src(HA_METAL)} To narrow it, multiply your roof area by the range for the style you want. For example, a 2,000 sq ft roof at standing seam's $7 to $30 per square foot works out to about $14,000 to $60,000. Our <a href="/roof-cost-calculator/">roof cost calculator</a> can help you estimate roof area.</p>
-<h2 id="2000">Metal roof replacement cost for a 2,000 sq ft roof, by style</h2>
-<p>Multiplying a 2,000 sq ft roof (20 squares) by HomeAdvisor's per-square-foot ranges gives these installed totals. Add tear-off of the old roof and any decking repair.</p>
+<h2 id="steel">How much is a steel roof?</h2>
+<p>Steel is the metal on most homes. Angi's 2026 data puts a steel roof at about <b>$11 per square foot</b> installed, with most between $6 and $16. By size of roof:</p>
+<table><thead><tr><th>Roof area</th><th>Average steel roof</th><th>Range</th></tr></thead><tbody>
+<tr><td>1,200 sq ft</td><td>$13,200</td><td>$7,200&ndash;$19,200</td></tr>
+<tr><td>1,500 sq ft</td><td>$16,500</td><td>$9,000&ndash;$24,000</td></tr>
+<tr><td>2,000 sq ft</td><td>$22,000</td><td>$12,000&ndash;$32,000</td></tr>
+<tr><td>2,500 sq ft</td><td>$27,500</td><td>$15,000&ndash;$40,000</td></tr>
+<tr><td>3,000 sq ft</td><td>$33,000</td><td>$18,000&ndash;$48,000</td></tr></tbody></table>
+<p>{_src(ANGI_STEEL)} Use the area of the roof, not the floor area of the house. Slope and overhangs make the roof bigger. Our <a href="/roof-cost-calculator/">roof cost calculator</a> estimates it for you.</p>
+<h3>Steel price by gauge</h3>
+<p>Gauge is the thickness of the steel, and a <b>lower number is thicker</b>. These are prices for corrugated galvanized steel sheets alone, before labor:</p>
+<table><thead><tr><th>Gauge</th><th>Material only, per sq ft</th></tr></thead><tbody>
+<tr><td>29 (thinnest here)</td><td>$1.00&ndash;$1.50</td></tr>
+<tr><td>26</td><td>$1.00&ndash;$2.50</td></tr>
+<tr><td>24</td><td>$2.00&ndash;$3.50</td></tr>
+<tr><td>22 (thickest here)</td><td>$3.50&ndash;$5.00</td></tr></tbody></table>
+<p>{_src(HG_CORR)} Labor is a large share of the bill, so thicker steel raises the total by less than these prices suggest.</p>
+<h3>Paint finish: standard vs. Kynar (PVDF)</h3>
+<p>One roofing consultant's 2026 averages, including labor and removal of the old roof, show what the better paint adds:</p>
+<table><thead><tr><th>Steel style</th><th>Standard finish, per sq ft</th><th>PVDF (Kynar), per sq ft</th></tr></thead><tbody>
+<tr><td>Exposed-fastener panels</td><td>$8.25</td><td>$10.30</td></tr>
+<tr><td>Steel shingles</td><td>$10.50</td><td>$13.10</td></tr>
+<tr><td>Standing seam</td><td>$12.75</td><td>$15.90</td></tr></tbody></table>
+<p>{_src(RO_STEEL)}</p>
+<h2 id="2000">Metal roof cost for a 2,000 sq ft roof, by style</h2>
+<p>These totals multiply 2,000 square feet of roof (20 squares) by HomeAdvisor's ranges. Add tear-off of the old roof and any decking repair.</p>
 <table><thead><tr><th>Style</th><th>Per sq ft</th><th>2,000 sq ft roof</th></tr></thead><tbody>
 <tr><td>Corrugated / exposed-fastener</td><td>$3.50&ndash;$15</td><td>$7,000&ndash;$30,000</td></tr>
 <tr><td>Metal shingles</td><td>$7&ndash;$22</td><td>$14,000&ndash;$44,000</td></tr>
 <tr><td>Standing seam</td><td>$7&ndash;$30</td><td>$14,000&ndash;$60,000</td></tr>
 <tr><td>Copper</td><td>$15&ndash;$30</td><td>$30,000&ndash;$60,000</td></tr></tbody></table>
 <p>{_src(HA_METAL)}</p>
+<h3>Why cost guides disagree</h3>
+<p>For a 2,000 sq ft job, published averages for metal run from about $22,000 (Angi, steel) to more than $57,000 (This Old House, all metals). They use different metals, labor rates and definitions of size (roof area or house size). Treat any national average as a starting point, and compare at least two written quotes for the same panel. {_src(ANGI_STEEL, _a("https://www.thisoldhouse.com/roofing/metal-roofing-cost", "This Old House, metal roofing cost (2026)"))}</p>
 <h2 id="state">Metal roof cost by state</h2>
 <p>{_RPP_NOTE}</p>
 """ + _state_cost_table("Metal roof cost", 11700, 5700, 17700) + f"""
@@ -108,8 +129,8 @@ G6A = [
 <li><b>Roof shape:</b> steep pitches, valleys, dormers, chimneys and skylights mean more cutting, trim and flashing.</li>
 <li><b>Panel gauge and finish:</b> thicker metal and premium paint systems cost more. Kynar 500 finishes commonly carry a 30-year paint warranty. {_src(TOH_SS)}</li>
 <li><b>Extras:</b> snow guards in snow country, new underlayment, decking repair, gutters and ridge vents.</li></ul>
-<h2>Lifespan and payback</h2>
-<p>A metal roof usually lasts much longer than asphalt shingles. Metal roofs in general are expected to last 40 to 70 years, while copper and zinc can pass 100. {_src(HA_METAL)} A typical asphalt shingle replacement runs about $4 to $11 per square foot, so metal costs more up front but may outlast two shingle roofs. <span class="src">Source: Angi data, as reported by <a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>.</span> See <a href="/how-long-does-a-roof-last/">how long a roof lasts</a>.</p>
+<h2>Is a metal roof worth it?</h2>
+<p>For bare Galvalume standing seam there is field evidence: a study of 14 low-slope buildings in five U.S. climate regions found no significant red rust after up to 35 years, and projected a life of more than 60 years with yearly cleaning and inspection. The study was sponsored by metal roofing trade groups and peer reviewed by an outside engineering firm. {_src(MCA_LIFE)} A typical asphalt shingle replacement runs about $4 to $11 per square foot, so metal costs more up front but may outlast two shingle roofs. <span class="src">Source: Angi data, as reported by <a href="https://www.nerdwallet.com/home-ownership/home-improvement/learn/roof-replacement-cost" rel="nofollow noopener">NerdWallet</a>.</span> See <a href="/how-long-does-a-roof-last/">how long a roof lasts</a>.</p>
 <ul><li><b>Resale:</b> homeowners recoup close to 60% of a new metal roof's cost at sale, on average. {_src(HA_METAL)}</li>
 <li><b>Energy:</b> a reflective roof can stay more than 50&deg;F cooler than a conventional roof on a sunny afternoon, with the biggest savings in hot climates. Factory-painted "cool" metal performs better than bare metal, which reflects sunlight but sheds heat poorly. {_src(DOE)}</li>
 <li><b>Insurance:</b> some insurers discount metal roofs, but a discount may come with a cosmetic damage exclusion, so hail dents that don't cause leaks may not be paid. {_src(TDI)} This matters most in the hail belt.</li></ul>
@@ -127,8 +148,9 @@ G6A = [
  [("Can I get a tax credit for a metal roof in 2026?", "Not a federal one. The IRS says the energy efficient home improvement credit (section 25C) is not allowed for property placed in service after December 31, 2025. Check state, utility and insurer programs instead."),
   ("How long does a metal roof last?", "About 40 to 80 years with normal maintenance, according to InterNACHI's life-expectancy chart, compared with about 30 years for architectural asphalt shingles and 20 for 3-tab shingles."),
   ("How much does a metal roof cost?", "Most U.S. homes pay about $5,700 to $17,700 for a metal roof, with an average around $11,700, or roughly $4 to $30 per square foot installed, according to HomeAdvisor's 2025 data. Standing seam and copper cost the most."),
-  ("How much is a metal roof on a 2,000 sq ft house?", "It depends on the roof area and style. At HomeAdvisor's range of $4 to $30 per square foot, a 2,000 sq ft roof runs about $12,000 to $90,000, with corrugated panels at the low end and standing seam or copper at the high end."),
+  ("How much is a metal roof on a 2,000 sq ft house?", "Measure the roof, not the floor: a 2,000 sq ft one-story house usually has more than 2,000 sq ft of roof. For 2,000 sq ft of roof, Angi's 2026 data puts a steel roof at about $22,000, with a range of $12,000 to $32,000. Corrugated panels can cost less and copper can reach $60,000."),
   ("Is a metal roof worth the extra cost?", "Often, if you stay long enough. Metal roofs are expected to last 40 to 70 years, much longer than typical asphalt shingles, so one metal roof can outlast two shingle roofs."),
+  ("How much is a steel roof?", "About $11 per square foot installed, with a typical range of $6 to $16, according to Angi's 2026 data. That is about $16,500 for 1,500 sq ft of roof, $22,000 for 2,000 sq ft and $33,000 for 3,000 sq ft."),
   ("What is the cheapest type of metal roof?", "Exposed-fastener corrugated or ribbed steel panels are usually the cheapest, at about $3.50 to $15 per square foot installed. They need periodic screw maintenance."),
   ("Does a metal roof lower insurance?", "Some insurers offer a discount, but not all, and the discount may come with a cosmetic damage exclusion for hail dents. Ask your agent before you choose."),
   ("How much does it cost to replace a shingle roof with metal?", "Expect the metal price for your style plus tear-off of the old shingles, which typically adds $1,000 to $5,000. On a 2,000 sq ft roof that is roughly $8,000 to $35,000 for exposed-fastener panels and $15,000 to $65,000 for standing seam."),
