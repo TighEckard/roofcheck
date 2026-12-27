@@ -31,6 +31,8 @@ Findings from 1,120 places: 303 pages plainly say a home reroof needs a permit, 
 
 From official building department pages; full table at https://bedrockroof.com/roof-replacement-permit/#permits-by-city, CSV at https://bedrockroof.com/roofing-data/roof-permits-by-city.csv (CC BY 4.0).
 
+**New Jersey, statewide:** New Jersey's statewide code (N.J.A.C. 5:23-2.7) treats repairing or replacing the existing roof covering on a detached one- or two-family home as ordinary maintenance, so no construction permit is needed. Replacing roof sheathing, and work on other building types, is not covered. Some town pages below still show an older or broader rule. (Source: https://law.cornell.edu/regulations/new-jersey/N-J-A-C-5-23-2-7)
+
 - **Philadelphia, PA:** L&I's EZ re-roofing permit covers installing new roof coverings on existing roofs without submitted plans, as long as every condition of the standard is met; any deviation can lead to the permit being revoked. (Source: City of Philadelphia L&I, EZ Permit Standard: Re-Roofing.) https://bedrockroof.com/roofers/philadelphia-pa/
 - **Pittsburgh, PA:** The city's permitting page says permits are required to construct, enlarge, alter, repair, move, demolish or change the occupancy of a building, structure or facility. Fee: Permit inspections are listed as a step in the city's permit process; fees and licensing are covered on separate PLI Fees and Licensing pages. (Source: City of Pittsburgh, Permitting.) https://bedrockroof.com/roofers/pittsburgh-pa/
 - **Allentown, PA:** Installing a new roof or replacing a roof is on the city's list of residential work that requires a permit, an inspection and a certification, which the city notes is required by state law. (Source: City of Allentown, When Residential Permits ARE Required.) https://bedrockroof.com/roofers/allentown-pa/
@@ -3572,7 +3574,7 @@ If you have an HOA, you may also need its approval for material and color, separ
 
 Job | Permit usually needed? | Notes | 
 
-Full tear-off and replacement | Yes, almost everywhere | Inspection of underlayment, flashing and nailing is common. | 
+Full tear-off and replacement | Yes, in most places | Inspection of underlayment, flashing and nailing is common. Some places exempt covering-only jobs, including detached one- and two-family homes across New Jersey. | 
 
 Roof-over (second layer) | Yes | Many codes allow at most two layers; some areas ban overlays. | 
 
@@ -3587,7 +3589,7 @@ Skylights, solar panels, new vents | Often | Solar usually needs its own electri
 Commercial membrane replacement or recover | Yes | Energy-code insulation and fire ratings are checked. | 
 
 ## Typical permit costs
-Residential roof permits commonly run about $100 to $500, and some cities charge a percentage of the job value instead, which can push larger or high-end jobs to $1,000 or more. Commercial roof permits are almost always valuation based and can run into the thousands. The fee is usually a small share of the total roof replacement cost, so a quote that is much cheaper because it "doesn't need a permit" is a red flag.
+Residential roof permits commonly run about $100 to $500, and some cities charge a percentage of the job value instead, which can push larger or high-end jobs to $1,000 or more. Commercial roof permits are almost always valuation based and can run into the thousands. The fee is usually a small share of the total roof replacement cost, so a quote that is much cheaper because it "doesn't need a permit" is a red flag unless your building department confirms the job is exempt.
 
 ## Commercial and multifamily roof permits
 For businesses, warehouses, churches and apartment buildings, the permit set often includes the membrane system, insulation R-value to meet the energy code, fire classification, wind uplift design and, for tear-offs, a plan for rooftop units and drains. Many cities require a licensed commercial roofing contractor. Owners should keep the permit and final inspection record with the warranty; manufacturers and insurers may ask for both. See commercial roof replacement cost.
@@ -4454,6 +4456,7 @@ Get a free quote from a roofer who pulls the permit
 - Salem (Town of Salem Building Division): Salem's residential building permit fee for additions and alterations is $6.50 per $1,000 of construction value, with a $100 minimum. Official source
 
 ### New Jersey (45 cities)
+New Jersey rule: replacing the existing roof covering on a detached one- or two-family home is ordinary maintenance under the statewide code, so it needs no construction permit (N.J.A.C. 5:23-2.7). New roof sheathing is not included (NJ DCA, 2018), and neither are townhouses, larger residential buildings or commercial roofs. Some town pages still show an older or broader rule, so confirm with the town before work starts.
 
 - Bayonne (Building Department, City of Bayonne (630 Avenue C)): Because it is ordinary maintenance, that roof covering work on a detached one- or two-family home needs no construction permit and no inspections. Official source
 - Bayville (Berkeley Township Construction Department): Bayville is part of Berkeley Township, and permits are handled by the township's Construction Department. Fee: Building subcode fees are set in Chapter 11-1.3 of the township's municipal code. Official source
@@ -17394,7 +17397,7 @@ Homeowner guide
 
 # Removing and reinstalling solar panels for a new roof
 Re-roofing under existing solar takes coordination between a roofer and a solar installer. Here's how it works and what it costs.
- Updated December 21, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
  Quick answer: To replace a roof under existing solar panels, the panels and racking are removed, the roof is replaced, and the system is reinstalled and re-tested. HomeAdvisor's 2025 data puts removal at about $200 to $500 per panel, and EnergySage estimates removal and reinstall at about $200 to $300 per panel, or about $1,500 to $6,000 total. Check your solar warranty first: many require an approved installer to do the work. Source: HomeAdvisor, 2025 solar panel removal cost; EnergySage, roof replacement with solar (2026).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -17444,9 +17447,13 @@ While the panels are off, the system earns nothing. In Pennsylvania, net meterin
 
 ## Permits in Pennsylvania, New Jersey and Delaware
 
-- Roof permit: most towns want a building permit for a full reroof. Some New Jersey towns, such as West Milford, exempt one- and two-family homes, and many treat repairs under 25% of the roof in 12 months as ordinary repairs. Check your town's city page for its rules.
+- Roof permit in New Jersey: replacing the existing roof covering on a detached one- or two-family home needs no construction permit anywhere in the state, because the statewide code counts it as ordinary maintenance (N.J.A.C. 5:23-2.7). Replacing roof sheathing is not included (NJ DCA, 2018), and neither are townhouses or commercial buildings. Some town websites still say a permit is needed, so confirm with your town first.
 
-- Electrical: disconnecting and reconnecting the system usually needs an electrical permit and inspection, and your utility may need to be told before the system goes back online. In Pennsylvania, interconnection is handled through your utility's website.
+- Putting the panels back in New Jersey: on those same homes, the state says reinstalling existing panels after a typical reroof needs no building permit. An electrical permit is needed if the rails come off and the grounding or bonding is disturbed (NJ DCA, Construction Code Communicator, Spring 2025).
+
+- Roof permit in Pennsylvania and Delaware: rules vary by town, and many want a building permit for a full reroof. Check your town's city page.
+
+- Electrical elsewhere: disconnecting and reconnecting the system usually needs an electrical permit and inspection, and your utility may need to be told before the system goes back online. In Pennsylvania, interconnection is handled through your utility's website.
 
 - Incentive paperwork: New Jersey SREC-II registrations and Delaware Green Energy Program grants are tied to the system; ask your installer whether a removal and reinstall needs to be reported.
 

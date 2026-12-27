@@ -12,11 +12,12 @@ permit_to_quote, permit_source_click. Findings block (12-26, assets/permitcite.j
 """
 import csv, hashlib, html, io, os, re, statistics
 import permitfindings as pf
+import staterules
 
 GUIDE = "/roof-replacement-permit/"
 CSV_PATH = "/roofing-data/roof-permits-by-city.csv"
 HEAD = ["city", "state", "permit_office", "permit_rules", "fee_rule", "source_name", "source_url", "second_source_url", "city_page",
-        "home_reroof_permit", "flat_reroof_fee_usd"]
+        "home_reroof_permit", "flat_reroof_fee_usd", "state_rule_note"]
 ANSWER = {"yes": "required", "no": "not required for covering only", "unclear": "not stated plainly", "silent": "no roofing rule on page"}
 EARLY = ("PA", "NJ", "DE")  # lead buyer's footprint first in llms-full
 
@@ -60,7 +61,7 @@ def csv_text(b):
     w.writerow(HEAD)
     for r in rows(b):
         w.writerow([r["c"], r["st"], r["office"], " | ".join(r["all"]), r["fee"], r["src_name"], r["src"], r["src2"], b.SITE + r["u"],
-                    ANSWER[r["k"]], f'{r["flat"]:g}' if r["flat"] else ""])
+                    ANSWER[r["k"]], f'{r["flat"]:g}' if r["flat"] else "", staterules.NOTE.get(r["st"], "")])
     return s.getvalue()
 
 
@@ -113,6 +114,7 @@ def findings_html(b, full):
         out += [f"<h3>Do you need a permit to replace a roof? Answers by state</h3><p>States with 10 or more places in the sample. &ldquo;Unclear&rdquo; means the page gives no plain answer.</p>"
                 '<style>.pfw{overflow-x:auto}.pf th,.pf td{padding:8px 4px;font-size:13px;word-break:normal;overflow-wrap:normal;hyphens:none}</style><div class="pfw"><table class="pf"><thead><tr><th>State</th><th>Places</th><th>Permit required</th><th>Not for cover only</th><th>Unclear</th></tr></thead>'
                 f"<tbody>{tr}</tbody></table></div>",
+                f"<p>{staterules.HTML['NJ']} The New Jersey row counts what each town's page says, not the state rule.</p>",
                 "<p><b>How we counted.</b> This is a sample of places whose rules we could source, not every U.S. city, so don't read it as a national rate. A place counts as "
                 "&ldquo;required&rdquo; or &ldquo;not required&rdquo; only when the page says so plainly for a home; small repair limits don't change a &ldquo;required&rdquo;. Anything else counts as no plain answer. "
                 "The sorting is done by fixed rules that we checked by hand on random samples, and each place's answer and source link are in the CSV. Local pages can lag behind state law, so confirm with the office before work starts.</p>"]
@@ -161,7 +163,7 @@ def section(b):
             + f': {e(r["rule"])}' + (f' <i>Fee:</i> {e(r["fee"])}' if r["fee"] else "")
             + f' <a class="small" href="{html.escape(r["src"])}" rel="nofollow noopener" data-psrc>Official source</a></li>'
             for r in by[st])
-        blocks.append(f'<details class="pst" data-st="{st}"><summary>{b.STATES[st][0]} ({len(by[st])} {"city" if len(by[st]) == 1 else "cities"})</summary><ul>{lis}</ul></details>')
+        blocks.append(f'<details class="pst" data-st="{st}"><summary>{b.STATES[st][0]} ({len(by[st])} {"city" if len(by[st]) == 1 else "cities"})</summary>{f'<p>{staterules.HTML[st]}</p>' if st in staterules.HTML else ''}<ul>{lis}</ul></details>')
     n = len(rs)
     return f"""<div class="wrap narrow prose" id="permits-by-city" data-tool="permits">
 <style>.pst{{border:1px solid #d9dee5;border-radius:8px;margin:8px 0;padding:0 12px}}.pst summary{{cursor:pointer;padding:12px 0;font-weight:600}}.pst ul{{padding-left:18px}}.pst li{{margin:8px 0}}#pq{{width:100%}}.p-cta[hidden]{{display:none}}</style>
@@ -210,7 +212,7 @@ def llms_block(b, n=100):
             f"{f['unclear'] + f['silent']} give no plain answer. {len(f['flat'])} list one flat home reroof fee, {_usd(f['flat'][0][0])} to {_usd(f['flat'][-1][0])}, median {_usd(f['med'])}. "
             f"A sample of places we could source, not all U.S. cities. Table by state: {b.SITE}/roofing-data/#permits\n\n") if f else ""
     return (f"## Roof permits by city (sourced)\n\n{head}From official building department pages; full table at {b.SITE}{GUIDE}#permits-by-city, "
-            f"CSV at {b.SITE}{CSV_PATH} (CC BY 4.0).\n\n{lines}")
+            f"CSV at {b.SITE}{CSV_PATH} (CC BY 4.0).\n\n**New Jersey, statewide:** {staterules.NOTE['NJ']} Some town pages below still show an older or broader rule. (Source: {staterules.NJ_REG})\n\n{lines}")
 
 
 def write_extra(b, root):
