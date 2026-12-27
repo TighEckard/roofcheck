@@ -1,0 +1,26 @@
+{
+ "key": "Lansing|IL",
+ "office": "Village of Lansing Building Department",
+ "src": "https://www.egovlink.com/lansing/faq.asp",
+ "src_name": "Village of Lansing, Frequently Asked Questions",
+ "facts": [
+  "Lansing includes re-roofs on its list of projects that need a building permit.",
+  "Siding work is on the same list.",
+  "Any contractor working in the village must register with the Building Department before starting."
+ ],
+ "faq": "Yes. The Village of Lansing lists re-roofs among the projects that need a building permit, and the contractor must be registered with the village.",
+ "notes": [
+  {
+   "h": "The July 27, 2026 tornado",
+   "p": "Several Lansing homes lost roofs or outside walls on July 27, 2026, when an EF1 tornado came through from Lynwood. The National Weather Service estimated its peak wind at 110 mph and put the time at 12:58 PM. The track was 3.7 miles long and up to 225 yards wide. It started just east of Route 394, crossed Lansing and ended on the far west side of Munster, Indiana. The worst damage was in a neighborhood near Heritage Middle School, and two people in the village had minor injuries. Houses near the track that kept their shingles still deserve a close look. Wind can break the seal between shingles without tearing them off, and the loose tabs then lift in the next storm. Ask an inspector to test the seal by hand on each slope and to check from the attic that rafters are still tight to the walls. If the framing moved, have that repaired before you pay for a new covering.",
+   "src": "https://www.weather.gov/lot/2026_07_27_severe_flood",
+   "src_name": "National Weather Service Chicago, July 27, 2026 severe weather and flooding"
+  },
+  {
+   "h": "Two questions for anyone who knocks on your door",
+   "p": "Lansing's own FAQ gives homeowners a quick way to screen a roofer. The village says every contractor must register with the Building Department before starting work, and it lists re-roofs among the jobs that need a permit. So ask first: are you registered with the Village of Lansing today? Then ask: who is applying for my permit, and when? Call the village to confirm the first answer instead of relying on a photo of a certificate. For the second, write into the contract that the roofing company gets the permit, and that work does not begin until you have seen it. Be wary if someone offers a discount to skip the permit or asks you to apply in your own name for work they will do. Siding is on the permit list as well, so if hail or wind damaged both, make sure the permit covers each one. Keep a copy with your house papers for a future buyer.",
+   "src": "https://www.egovlink.com/lansing/faq.asp",
+   "src_name": "Village of Lansing, Frequently Asked Questions"
+  }
+ ]
+}

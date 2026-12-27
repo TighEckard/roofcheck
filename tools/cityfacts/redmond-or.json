@@ -1,0 +1,28 @@
+{
+ "key": "Redmond|OR",
+ "office": "City of Redmond",
+ "src": "https://redmond.municipal.codes/RMC/15.08.060",
+ "src_name": "Redmond Municipal Code, Section 15.08.060",
+ "facts": [
+  "Redmond's residential code amendments list lightweight roof covering among the building work that does not need a permit.",
+  "To count as lightweight, the installed roofing must weigh less than 4 pounds per square foot. The code names composition and metal roofing as examples.",
+  "Being exempt from a permit does not authorize work that breaks other rules in the code.",
+  "The city's design table says ice shield underlayment is not required.",
+  "The same table lists a ground snow load of 15 psf and a wind speed of 110 mph."
+ ],
+ "faq": "Usually not for a house getting composition, metal or similar roofing that weighs less than 4 pounds per square foot installed, because Redmond's code exempts it, but ask the city first about heavier materials or any structural work.",
+ "notes": [
+  {
+   "h": "Two hail reports in one May",
+   "p": "May 2023 brought hail to Redmond twice in the National Weather Service's monthly summary. The first report, on May 3, was half-inch hail. The second came on May 19, when someone two miles northeast of town reported stones of 1.25 inches and a trained spotter 15 miles to the southeast reported 0.88 inch. That same day the city reached 90 degrees, a new record for the date. The spread between those two May 19 readings shows how patchy a high desert thunderstorm can be, so a neighbor's claim across town proves little about your own roof. Look for evidence at your address: dents in vent caps and gutters, or fresh dark spots where the granules have been knocked off. If you are choosing metal, ask whether the policy covers cosmetic dents or only leaks, since many owners learn the difference after a storm. If you are choosing asphalt, compare the price of an impact-rated shingle with a standard one and check whether your insurer gives any credit for it.",
+   "src": "https://www.weather.gov/media/pdt/May%202023_Month%20In%20Review(1).pdf",
+   "src_name": "National Weather Service Pendleton, May 2023 Month in Review"
+  },
+  {
+   "h": "No permit means you do the checking",
+   "p": "Redmond's code sets the design table for houses at a 15 psf ground snow load, 110 mph wind and a winter design temperature of 27 degrees. It also exempts composition, metal and similar roofing under 4 pounds per square foot from a building permit. The practical effect is that a normal shingle or metal replacement may have no city inspector looking at it. Build your own checkpoints into the contract instead. Ask for photos of the bare deck, the underlayment, the valley and wall flashing, and the fastener pattern before each is covered, and tie the last payment to receiving them. Have the bidder write down how the chosen product meets the 110 mph figure. The code does not require ice shield underlayment, but you can still price a strip at the eaves on a shaded north slope, where snow tends to linger. Thinking about concrete tile or another heavy product? Get its installed weight in writing, because crossing the 4 pound line takes you out of the exemption and raises the question of whether the rafters are strong enough.",
+   "src": "https://redmond.municipal.codes/RMC/15.08.060",
+   "src_name": "Redmond Municipal Code, Section 15.08.060"
+  }
+ ]
+}

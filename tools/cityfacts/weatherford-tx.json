@@ -1,0 +1,34 @@
+{
+ "key": "Weatherford|TX",
+ "office": "City of Weatherford Development Services",
+ "src": "https://weatherfordtx.gov/3657/Residential",
+ "src_name": "City of Weatherford, Residential permits",
+ "facts": [
+  "Weatherford lists roof replacement and major roof repairs among the jobs that need a permit.",
+  "Small repairs and cosmetic work usually do not need one.",
+  "The city has its own online application for repairing or replacing a roof.",
+  "The permit fee is paid after approval and depends on the scope of the project.",
+  "Inspections take place at key stages of the work, and projects are checked against 2021 building code requirements."
+ ],
+ "faq": "Yes: Weatherford requires a permit for roof replacement or major roof repairs, and it has a dedicated online application for them, while small repairs usually do not need one.",
+ "notes": [
+  {
+   "h": "Metal roofs and the March 2023 wind",
+   "p": "City Hall itself lost roofing on March 2, 2023, when wind tore copper panels off the building. The storm crossed Weatherford from southwest to northeast of downtown, uprooting trees and knocking over billboards. Twelve people from two apartment complexes were displaced, and about 10,000 customers lost power. A weather service meteorologist put the damage down to straight-line wind, not a tornado, and five or six places in Parker County reported 80 to 90 mph. Hail was only quarter size. The county fire marshal's observation is the one to keep: buildings with metal roofs fared worst. That does not make metal a bad choice, but it does mean the attachment matters more than the panel. When comparing metal bids, ask about the gauge, the spacing of clips or screws, how the eave and ridge trim are fastened, and the tested uplift rating of the whole assembly. If you already have an exposed-fastener roof, have loose or backed-out screws and dried washers dealt with before spring.",
+   "src": "https://www.aol.com/did-tornado-tear-weatherford-national-175208319.html",
+   "src_name": "Fort Worth Star-Telegram via AOL, Did a tornado tear through Weatherford?"
+  },
+  {
+   "h": "Late April 2026 in Parker County",
+   "p": "Parker County took two rounds of damaging storms within days in April 2026. On April 25, the National Weather Service recorded an EF1 tornado in the county plus severe straight-line wind damage around Agnes and Springtown. On April 28, an EF3 with winds estimated up to 145 mph struck northeast Mineral Wells, on a track that covered parts of Palo Pinto and Parker counties. Five people were hurt. Forecasters called it the strongest tornado in Parker County since April 1990, although their write-up is marked preliminary. It does not list damage inside Weatherford, so do not let anyone tell you that your roof must have been hit. Ask for proof instead: close photos of your own slopes, marked with the direction each one faces, and a note of what was found on vents and gutters. If the evidence is there, file promptly. If it is not, thank them and move on. Either way, let your insurer's adjuster decide what is covered, and let the roofer price the work.",
+   "src": "https://www.weather.gov/fwd/april2026svrwx",
+   "src_name": "National Weather Service Fort Worth, April 2026 severe weather"
+  },
+  {
+   "h": "Older homes and the preservation commission",
+   "p": "Before ordering materials for an older house in Weatherford, find out whether it is a designated landmark or sits in a designated district. The city has a Historic Preservation Commission that reviews Certificates of Appropriateness where they apply, recommends new landmarks and districts to the City Council, and can write design guidelines for historic areas. It meets once a month, on the fourth Wednesday at 5:30 pm, at City Hall on Palo Pinto Street. The commission's web page does not say how it treats roofing, so ask Development Services at 817-598-4284 whether a like-for-like shingle swap needs review, and whether a change to metal or a new color would. Get that answer by email. A monthly calendar also affects timing: miss one meeting and you could wait weeks, which is a long time under a tarp. If the roof is leaking, ask what temporary work is allowed in the meantime. Your contract should let you change the material or cancel without penalty if approval is refused.",
+   "src": "https://weatherfordtx.gov/2958/Historic-Preservation-Commission",
+   "src_name": "City of Weatherford, Historic Preservation Commission"
+  }
+ ]
+}
