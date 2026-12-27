@@ -1,0 +1,29 @@
+{
+ "key": "Kaysville|UT",
+ "office": "Kaysville City",
+ "src": "https://kaysville.gov/753/Roofing-Requirements",
+ "src_name": "Kaysville City, Roofing Requirements",
+ "facts": [
+  "Since January 1, 2020, Kaysville has required a building permit for any roof job that involves tearing off the old roofing.",
+  "Two inspections are required: a dry-in inspection and a final inspection.",
+  "There is no plan review fee for a roof. Permit fees are listed on a separate city page.",
+  "An ice barrier is required from the lowest roof edges to at least 24 inches inside the exterior wall line. On roofs of 8 in 12 or steeper it must also run at least 36 inches up the slope from the eave.",
+  "Drip edge is required at the eaves and rakes of shingle roofs, and asphalt shingles must be fastened to solid sheathing.",
+  "The city phone number on the page is 801-546-1235."
+ ],
+ "faq": "Yes, if the old roofing is being torn off: Kaysville has required a building permit for that work since January 1, 2020, with a dry-in inspection and a final inspection.",
+ "notes": [
+  {
+   "h": "After the September 2026 hail",
+   "p": "Ping-pong-ball-sized hail hit Kaysville on a Friday in September 2026, and the phone calls started about an hour after it stopped. KSL reported that one homeowner was left with damaged shingles, cracked solar panels, a battered vinyl fence and damaged vehicles. Many neighbors had similar damage. About a dozen companies called, knocked or waited near houses, and the companies said they were not storm chasers. The homeowner planned to use a company a friend had recommended instead. That is a sensible order of events for anyone on the same streets. Photograph the roof from the ground, the gutters and any soft metal first, then call your insurer, then pick who climbs up. If you have solar, ask who will remove and reset the panels, because shingles under them cannot be replaced while the racking is in place. You do not have to sign anything on the porch. A roofer who wants the job can leave a written, itemized bid.",
+   "src": "https://www.ksl.com/article/51627963/neighborhood-bombarded-by-roofing-and-repair-companies-after-hail-storm",
+   "src_name": "KSL.com, Neighborhood bombarded by roofing and repair companies after hail storm"
+  },
+  {
+   "h": "The wind number to put on your bid",
+   "p": "For houses and town homes, Kaysville publishes a design wind figure of 140 V with Exposure B under ASCE 7-22. The V is the engineering way of writing design wind speed, and Exposure B is the category generally used for built-up or wooded surroundings. The same city page sends you to Utah State University's snow load site for ground snow, so that value depends on your address and is not one citywide number. It also lists the 2021 International Residential Code as the housing code. What can you do with this? Ask each bidder which shingle they are pricing, what wind rating the maker gives it, and how many nails per shingle that rating depends on. Then ask for the same answers about the starter strip and ridge caps, since edges are where wind usually gets its first grip. If you are thinking about tile or another heavy covering, look up the snow figure for your lot before anyone judges whether the framing can carry it.",
+   "src": "https://kaysville.gov/750/Design-Criteria",
+   "src_name": "Kaysville City, Design Criteria"
+  }
+ ]
+}

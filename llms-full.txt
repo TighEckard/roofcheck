@@ -27,7 +27,7 @@ Source: https://bedrockroof.com. Free for homeowners; Bedrock Roof is a referral
 ---
 ## Roof permits by city (sourced)
 
-Findings from 1,094 places: 288 pages plainly say a home reroof needs a permit, 151 say it does not when only the covering is replaced, 655 give no plain answer. 28 list one flat home reroof fee, $35 to $330, median $75. A sample of places we could source, not all U.S. cities. Table by state: https://bedrockroof.com/roofing-data/#permits
+Findings from 1,110 places: 298 pages plainly say a home reroof needs a permit, 151 say it does not when only the covering is replaced, 661 give no plain answer. 29 list one flat home reroof fee, $35 to $330, median $75. A sample of places we could source, not all U.S. cities. Table by state: https://bedrockroof.com/roofing-data/#permits
 
 From official building department pages; full table at https://bedrockroof.com/roof-replacement-permit/#permits-by-city, CSV at https://bedrockroof.com/roofing-data/roof-permits-by-city.csv (CC BY 4.0).
 
@@ -2876,14 +2876,41 @@ Homeowner guide
 
 # Are impact-resistant (Class 4) shingles worth it?
 If you live where hail is common, Class 4 shingles are worth a close look. Here's what they are and how to decide.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
- Quick answer: Impact-resistant shingles carry a Class 4 rating under the UL 2218 test, the highest impact rating for roofing. They usually cost more than standard architectural shingles, but in hail-prone states many insurers offer premium discounts that can offset part of the extra cost over time. They make the most sense in hail country, such as Texas, Oklahoma, Kansas, Nebraska, Colorado and the Dakotas.
+ Quick answer: Impact-resistant shingles carry a Class 4 rating under the UL 2218 test, the highest impact rating for roofing. They cost more than standard architectural shingles, but some insurers discount the premium, and one 2026 guide found discounts as high as 33%. They are usually worth it if you live in hail country (Texas, Oklahoma, Kansas, Nebraska, Colorado, the Dakotas), you need a new roof anyway, and your insurer confirms a discount in writing. Source: This Old House, impact-resistant roofs (2026).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
 Get a free quote
 
-## What "Class 4" means
-Under UL 2218, steel balls of increasing size are dropped onto the roofing. Class 4 is the top rating: the product showed no cracks after impacts from a ball about 2 inches in diameter. Many Class 4 asphalt shingles use a rubberized (SBS-modified) asphalt that's more flexible than standard shingles. Metal roofing can also earn a Class 4 rating, although it may still dent.
+## Impact-resistant shingle ratings: Class 1 to Class 4
+The UL 2218 test drops a steel ball on the same spot twice. The bigger the ball the shingle survives, the higher the class.
+
+Rating | Steel ball | Drop height | 
+Class 1 | 1.25 inches | 12 feet | 
+Class 2 | 1.5 inches | 15 feet | 
+Class 3 | 1.75 inches | 17 feet | 
+Class 4 | 2 inches | 20 feet | 
+
+Source: This Old House, impact-resistant roofs (2026).
+
+Many Class 4 asphalt shingles use a rubberized (SBS-modified) asphalt that's more flexible than standard shingles. Metal roofing can also earn a Class 4 rating, although it may still dent.
+
+## Class 4 is a pass, not a ranking
+Two shingles can both be Class 4 and still behave differently in real hail. The Insurance Institute for Business & Home Safety (IBHS) buys impact-resistant shingles at retail and hits them with lab-made hailstones instead of steel balls, then scores dents, tears and granule loss. Its November 2025 round covered 24 products, about 95% of the impact-resistant asphalt shingles sold. Most scored "Good" and none scored "Excellent". Before you sign, look up the exact product name in the free IBHS shingle ratings. Source: IBHS, impact-resistant shingle ratings (Nov. 2025).
+
+## What Class 4 shingles cost
+Architectural shingles run about $2 to $4 per square foot for materials alone, and Class 3 and Class 4 versions usually sit at the higher end of that range. Source: This Old House, impact-resistant roofs (2026). Tear-off, underlayment, flashing and labor are much the same either way, so ask for one bid with two shingle options. The difference between the two totals is your real upgrade price.
+
+## Will the discount pay it back?
+Divide the extra cost by the yearly saving your insurer quotes. As a made-up example, a $2,000 upgrade that saves $250 a year takes 8 years to break even. If you plan to move in 3 years, that math is weak. If you'd stay 15 years, it's strong, before counting any claim you avoid. Two things can change the answer:
+
+- Which part of the premium is discounted. Some discounts apply only to the wind and hail portion, not the whole bill.
+- Cosmetic damage wording. Ask whether taking the discount adds an exclusion for dents and marks that don't leak.
+
+## What two hail states actually require
+
+- Texas: each insurer sets its own discount by class, and Class 4 earns the most. For coastal policies through the Texas Windstorm Insurance Association, the shingle needs a lab label showing its UL 2218 class, maker, brand and year, and the installer fills out state form PC068. Other insurers may use their own form. Source: Texas Department of Insurance, roofing discounts.
+- Oklahoma: the law ties required discounts to homes retrofitted and certified to the FORTIFIED high wind and hail standard, when the savings are actuarially justified. A Class 4 shingle alone isn't named, so ask your insurer about its own hail discount. Source: Oklahoma Statutes 36-962. See what a FORTIFIED roof involves.
 
 ## Pros
 
@@ -2930,7 +2957,13 @@ All states and cities →
 Class 4 is the highest rating in the UL 2218 impact test, in which steel balls are dropped on the shingle. A Class 4 shingle showed no cracking when hit by the largest ball, about 2 inches across.
 
 ### Do impact-resistant shingles lower insurance premiums?
-Often, in hail-prone states. Many insurers offer a discount for Class 4 roofs, and the size varies widely. Ask your agent before you choose a shingle, and keep the product paperwork.
+Often, in hail-prone states. Each insurer sets its own discount, so ask your agent for the figure in writing before you choose a shingle, and keep the product label and invoice.
+
+### How much more do Class 4 shingles cost?
+Architectural shingles cost about $2 to $4 per square foot for materials, and Class 3 and 4 versions usually fall at the higher end, according to This Old House (2026). Ask for one bid with both options to see the real difference on your roof.
+
+### What is the best impact-resistant shingle?
+Check the exact product in the free IBHS shingle ratings. In the November 2025 round of 24 products, most were rated Good and none Excellent.
 
 ### Are impact-resistant shingles hail-proof?
 No. They resist damage much better than standard shingles, but very large hail can still damage them.
@@ -3568,17 +3601,17 @@ For businesses, warehouses, churches and apartment buildings, the permit set oft
 
 Want a roofer who handles the permit for you? Get free quotes from local roofers, and ask each one to list the permit on the estimate.
 
-## Roof permit rules in 1094 U.S. cities
+## Roof permit rules in 1110 U.S. cities
 
-We read the building department pages of 1094 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. Rules change, so confirm with the office before work starts.
+We read the building department pages of 1110 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. Rules change, so confirm with the office before work starts.
 
-### What 1,094 local permit pages say about new roofs
+### What 1,110 local permit pages say about new roofs
 
-We read the official building department pages behind 1,094 U.S. cities and communities (985 different pages, since a county often covers several places) and sorted what each one says.
+We read the official building department pages behind 1,110 U.S. cities and communities (1001 different pages, since a county often covers several places) and sorted what each one says.
 
-- 66% of the places with a plain answer require a permit to replace a home's roof. 288 say yes. 151 (34%) say no permit is needed when only the covering is replaced and nothing structural changes, often with limits on weight, layers or materials.
-- Most pages never give homeowners a straight answer. 447 of 1,094 (41%) talk about roofs or roof permits but don't plainly say when a home reroof needs one. Another 208 (19%) give no roofing rule at all.
-- Where we found one flat fee for a home reroof, it was often under $100. 16 of 28 places were below that. Fees ran from $35 to $330 (Bend, OR), with a median of $75. Many others charge by job cost or roof size.
+- 66% of the places with a plain answer require a permit to replace a home's roof. 298 say yes. 151 (34%) say no permit is needed when only the covering is replaced and nothing structural changes, often with limits on weight, layers or materials.
+- Most pages never give homeowners a straight answer. 453 of 1,110 (41%) talk about roofs or roof permits but don't plainly say when a home reroof needs one. Another 208 (19%) give no roofing rule at all.
+- Where we found one flat fee for a home reroof, it was often under $100. 17 of 29 places were below that. Fees ran from $35 to $330 (Bend, OR), with a median of $75. Many others charge by job cost or roof size.
 
 See the answers by state and how we counted.
 Copy citation
@@ -3633,7 +3666,7 @@ Get a free quote from a roofer who pulls the permit
 - North Little Rock (City of North Little Rock Permit Desk): Roofs are listed among the city's permit types. Fee: The minimum permit fee is $30. Remodel permits are figured at project value times $.006. Official source
 - Rogers (City of Rogers Building Inspections): The city's list of work needing a permit includes structural remodels and repairs. It does not name re-roofing either way, so call (479) 621-1100 to confirm. Fee: Starting work without a required permit brings a penalty fee. Official source
 
-### California (165 cities)
+### California (168 cities)
 
 - Adelanto (City of Adelanto Division of Building & Safety): Re-roofing over 25% is on the city list of home projects that need a permit. Official source
 - Alameda (City of Alameda Planning, Building and Transportation): The same guide warns that a building permit may still be required, so ask the Permit Center before work starts. Official source
@@ -3641,6 +3674,7 @@ Get a free quote from a roofer who pulls the permit
 - Antelope (Sacramento County Building Permits and Inspection): Re-roofing is on the county's list of projects that require a permit. Fee: A residential re-roof with no structural changes can be issued online automatically once the fee is paid. Official source
 - Arcadia (City of Arcadia Building Services): Arcadia requires building permits for the construction or renovation of most buildings and structures; the exemptions the city lists, such as painting, replacing light fixtures and repairing plumbing leaks, do not include roofing. Fee: Fees can include a plan check fee and a building permit fee and depend on the scope of work. Official source
 - Arden-Arcade (Sacramento County Building Permits and Inspection): Sacramento County lists re-roofing among the projects that need a permit. Official source
+- Atascadero (City of Atascadero Building Division): The city lists reroofs among its over-the-counter permits and says a permit is required for each structure. Official source
 - Bell (City of Bell Building and Safety (Community Development)): The City of Bell says building permits are required for many kinds of projects, from new construction to fences, fireplaces, and signs. Fee: A permit is issued after the Planning Division approves a complete set of plans and the sewer fee has been paid. Official source
 - Bell Gardens (City of Bell Gardens Building and Safety Division): A building permit is required to build, enlarge, alter, repair or demolish a structure. Official source
 - Bellflower (City of Bellflower Building and Safety): Replacing or repairing more than 300 square feet of roofing needs a building permit. These are usually issued over the counter. Official source
@@ -3673,6 +3707,7 @@ Get a free quote from a roofer who pulls the permit
 - Downey (City of Downey Building and Safety Division): Downey lists re-roofs among the jobs that need a permit. Official source
 - Dublin (City of Dublin Building & Safety Division): The inspection record card, the permit, and all required energy forms must be on hand for the inspector. Official source
 - East Los Angeles (Los Angeles County Public Works, Building and Safety): East Los Angeles is unincorporated, so Los Angeles County issues the building permit, not a city. Official source
+- East Palo Alto (City of East Palo Alto Building Services Division): The city's handout says a permit is required to re-roof or repair more than 100 square feet of roof. Official source
 - El Cajon (City of El Cajon Building and Fire Safety Division): Tile roofs heavier than 5.9 pounds per square foot need a building permit with engineering calculations and cannot use the simple application. Official source
 - El Centro (City of El Centro Community Development): The city has its own re-roof permit application, which asks how many layers of existing roofing will stay in place. Official source
 - El Monte (City of El Monte Building Division): The city lists Residential Reroof as one of its permit types for the online permit portal, marked as coming soon, so re-roof permits were not yet available online when the page was checked. Fee: The Building Division posts a fee schedule for fiscal year 2024/2025 on the same page. Official source
@@ -3763,6 +3798,7 @@ Get a free quote from a roofer who pulls the permit
 - Sacramento (City of Sacramento Community Development Department): A signed CF1R-ALT-05-E form goes in with the permit application, and the installer's CF2R-ALT-05-E form is reviewed at the final inspection. Official source
 - Salinas (City of Salinas Permit Center): Reroof permits start in the Salinas Paperless Permits portal as a SIMPLE permit, with REROOF selected. Fee: A signed smoke and carbon monoxide alarm affidavit must be uploaded, and fees follow the city-wide fee schedule. Official source
 - San Bruno (City of San Bruno Building Division): The city says almost every construction project requires a permit. Official source
+- San Carlos (City of San Carlos Building Division): The city's building permit page answers yes to the question of whether you need a permit to replace a roof. Official source
 - San Clemente (City of San Clemente Building Division, 910 Calle Negocio, Suite 100, San Clemente, CA 92673, (949) 361-6100): The Building Division's residential submittal checklist lists re-roofing among the kinds of projects that require a permit. Fee: Permit fees are based on construction valuation, and a signed-off final inspection is required when work is complete. Official source
 - San Diego (City of San Diego Development Services Department): A building permit is not needed for roof renewal when the existing roof structure, including the diaphragm, is not altered (SDMC 129.0203). Official source
 - San Dimas (City of San Dimas Building and Safety Division): An existing asphalt shingle roof may be covered once. The Building Division must verify the roof before it issues a permit for a second layer. Official source
@@ -4057,14 +4093,15 @@ Get a free quote from a roofer who pulls the permit
 - Pearl City (City and County of Honolulu Department of Planning and Permitting): Reroofing work that will not adversely affect the structural components does not need a building permit. Official source
 - Waipahu (City and County of Honolulu Department of Planning and Permitting): Reroofing work that will not adversely affect the structural components is exempt from a permit for certain residential buildings. Official source
 
-### Idaho (4 cities)
+### Idaho (5 cities)
 
 - Boise (City of Boise Planning and Development Services, Building Division): Boise's homeowner guide lists re-roofing an existing structure among the projects that require a permit. Fee: Homeowners can apply for roof, fence, window and siding permits and pay permit fees through the city's online permitting system. Official source
 - Caldwell (City of Caldwell Building Safety Division): Under section 12-01-15 of the city code, no permit is required for a residential reroof when the new roof covering is not being applied over existing roof covering layers. Official source
 - Coeur d'Alene (City of Coeur d'Alene Customer Service Center, City Hall, 710 E. Mullan Avenue, Coeur d'Alene, ID): On most re-roof applications, a permit can be obtained over the counter. Official source
 - Meridian (City of Meridian Community Development, Building Services): The city's residential permit guide lists roof replacement and repair under projects that need a permit. Official source
+- Post Falls (City of Post Falls Building Division): The city's handout lists reroofs among the residential projects that require a permit. Official source
 
-### Illinois (46 cities)
+### Illinois (49 cities)
 
 - Algonquin (Village of Algonquin Community Development): Permits in a historic district normally need Historic Commission approval before plan review, but the village's process sheet makes an exception for roof permits. Fee: A permit is issued only after the fee is paid, and work should not begin until it is issued. Applying is not enough. Official source
 - Arlington Heights (Village of Arlington Heights Building & Life Safety Department): A single-family re-roof needs a Re-Roof Residential Single Family permit, applied for through the village's Civic Access Portal; choosing the wrong permit type gets the application declined. Official source
@@ -4073,6 +4110,7 @@ Get a free quote from a roofer who pulls the permit
 - Belleville (City of Belleville Health, Housing & Building Department): Any improvements to private property within Belleville city limits require the appropriate permits. Fee: Permit fees vary with the size and scope of the project; staff contact applicants with the cost after an application is submitted, and applications can be emailed to the department. Official source
 - Bloomington (City of Bloomington Economic & Community Development Department, Building Safety Division, 115 E. Washington St. Ste 201, Bloomington, IL 61701): Roof work uses the city's Roof/Window/Siding Permit Application, submitted through the city's digital form system, and the permit must be obtained before work begins. Fee: The fee is based on the total cost of work, materials and labor combined: $32 minimum up to $1,000; $32 plus $0.86 per hundred over $1,000 (max $75) for $1,001 to $5,000; $75 plus $0.58 per hundred over $5,000 (max $104) for $5,001 to $10,000; and $104 plus $0.47 per hundred over $10,000 (max $292) for $10,001 to $50,000. Official source
 - Bolingbrook (Village of Bolingbrook Building Division): Permits are required for new construction, renovations, additions, alterations and repairs, and must be obtained before work begins. Official source
+- Burbank (City of Burbank Building Department): The Building Department's list of work that needs a permit includes "Roof replacement (recoat or recover)". Official source
 - Calumet City (Calumet City Building Department): Roofing is one of the trades listed in the subcontractor table on the city's building permit application. Official source
 - Carol Stream (Village of Carol Stream Community Development): A permit is not required to install a new roof on a single-family home, an individual duplex unit or an individual townhome unit. Official source
 - Carpentersville (Village of Carpentersville): The roof replacement permit fee is $50, payable when the permit is issued. Fee: A final inspection is required once all work is complete, and there is a $60 fee for re-inspections. Official source
@@ -4086,8 +4124,10 @@ Get a free quote from a roofer who pulls the permit
 - Evanston (City of Evanston Office of Building & Development Services): Evanston residential permit applications are filed online only, through the city's Citizen Portal, with electronic plans; exterior work also requires a current Plat of Survey. Fee: Permit fees are calculated after all required information is submitted, and a $70 re-inspection fee applies to same-day cancellations, missed inspections and failed inspections. Official source
 - Glendale Heights (Village of Glendale Heights Community Development): A roofing permit packet needs a completed application, a signed roofing and siding addendum, and a contractor quote that lists the materials. Official source
 - Glenview (Village of Glenview Development Center): The village's building permit document chart lists Roofing/Siding as one of its permit types. Official source
+- Granite City (Granite City Office of Building, Zoning & Inspection): The city's building permit application has its own line for the roofing contractor and notes that a state license is required. Official source
 - Gurnee (Village of Gurnee Building Department): New asphalt or fiberglass shingles may not be laid over wood shingles or shakes, and a second layer of wood shingles or shakes is not permitted. Official source
 - Hanover Park (Village of Hanover Park Inspection Services Division): The handout calls for a permit application, online or in person, with a signed contract or estimate listing the work and materials. Official source
+- Highland Park (City of Highland Park Building Division): The city's permit submittal requirements list includes an entry for roofing. Fee: The page does not list a roofing fee or roofing-specific rules, so ask the Building Division for both before work is scheduled. Official source
 - Hoffman Estates (Village of Hoffman Estates Code Enforcement): The permit application must say whether the job is a tear-off or a recover. Official source
 - Joliet (City of Joliet Building & Inspectional Services Division): All roof work requires a City of Joliet permit, and applications whose scope of work violates the ordinance will not be issued a permit. Official source
 - Lombard (Village of Lombard, Department of Community Development, Building Division, 255 East Wilson Avenue, Lombard, IL 60148, (630) 620-5750): A permit is required if repairs are needed for more than 25 percent of the roof. Official source
@@ -4113,7 +4153,7 @@ Get a free quote from a roofer who pulls the permit
 - Wheeling (Village of Wheeling): A reroofing permit needs an application, a residential reroofing affidavit, the contract and the roofer's Illinois State Roofing License. Official source
 - Woodridge (Village of Woodridge Community Development): A building permit is required for all roofing work. Official source
 
-### Indiana (18 cities)
+### Indiana (19 cities)
 
 - Bloomington (Monroe County Building Department): Building permits for houses in Bloomington are applied for with the Monroe County Building Department, not with the city. Official source
 - Columbus (Bartholomew County Technical Code Enforcement): Roofing replacement is on the county's list of work that needs a permit, along with siding and window replacement. Official source
@@ -4125,6 +4165,7 @@ Get a free quote from a roofer who pulls the permit
 - Hammond (City of Hammond Building Division): The Building Division issues building permits and inspects construction and remodeling work inside the city limits. Official source
 - Lafayette (City of Lafayette Engineering Department): The Engineering Department takes building permit applications on the 2nd floor of City Hall. Official source
 - Lawrence (City of Lawrence Building Department): A permit is required if 25% or more of the roof decking is replaced, the roof configuration changes, or the roof is rebuilt after a natural disaster. Official source
+- Marion (City of Marion Building Department): A residential permit is required when interior or exterior cosmetic remodeling exceeds $1,500, and the city names roof work as an example. Official source
 - Merrillville (Town of Merrillville Building Department, 7820 Broadway, Merrillville, IN 46410): Permits must be applied for all new construction and for additions to existing structures, and electrical, plumbing and mechanical work each needs a supplemental permit. Official source
 - Mishawaka (City of Mishawaka Building Department, 100 Lincolnway West, Mishawaka, IN 46544, (574) 258-1607): A contractor license calls for an application, a $125 licensing fee, a $5,000 surety or permit bond payable to the City of Mishawaka, a current certificate of liability insurance (and workers' compensation where it applies), and a copy of a picture ID. Official source
 - Muncie (City of Muncie Office of the Building Commissioner): The residential permit packet asks for the roofing type, the felt paper number, and the type, size and number of attic vents. Fee: A $25 plan review fee is added to the cost of a permit. Official source
@@ -4164,13 +4205,14 @@ Get a free quote from a roofer who pulls the permit
 - Louisville (Louisville Metro Government, Construction Review): Reroofing generally does not require a building permit, so a standard reroof has no building department inspections. Official source
 - Owensboro (Owensboro Metropolitan Planning Commission (OMPC)): Replacing roof covering, siding and windows is exempt from a building permit when no structural work is involved. Official source
 
-### Louisiana (9 cities)
+### Louisiana (10 cities)
 
 - Alexandria (City of Alexandria Planning Division, Superintendent of Construction Development, 625 Murray Street, Alexandria, LA 71301, 318-473-1184): The city's guide for work on existing homes says that if any construction activity is proposed, a building permit or a trade permit may be required, and asks applicants to confirm what is needed with the Superintendent of Construction Development. Fee: There is no fee for plan review; building permit fees are paid to the permit technician on the third floor or online through the city's permitting software. Official source
 - Baton Rouge (City of Baton Rouge / Parish of East Baton Rouge Permits & Inspections): Under Louisiana Act 239, permits and inspections are required for reroofs as well as new construction, on both residential and commercial buildings. Official source
 - Bossier City (City of Bossier City Permits & Inspections Division): The city says building permits are required for any residential or commercial work except flooring and painting. Official source
 - Houma (Terrebonne Parish Consolidated Government Planning & Zoning Permits Division): Houma has no separate city building office: Terrebonne Parish handles permits and inspections. Main line: 985-868-5050; inspections: 985-873-6568. Fee: Permit fees are paid in full at application, and applications are accepted in person (8 a.m. to 4 p.m. weekdays) or online. Official source
 - Kenner (City of Kenner Permits and Licensing): The City of Kenner says a building permit is necessary on all construction. Fee: For Hurricane Francine repairs, the city waived permit fees, but residents were still required to obtain a permit for any repair work on their homes. Official source
+- LaPlace (St. John the Baptist Parish Planning and Zoning): The parish's disaster permitting brochure, written for property in a declared damage area, lists structural work to a roof among jobs that need a permit. Official source
 - Marrero (Jefferson Parish Department of Building Permits): Since August 5, 2023, a re-roofing permit is needed before replacing 50% or more of the roof covering. Official source
 - Metairie (Jefferson Parish Department of Building Permits): Since August 5, 2023, owners of one- and two-family homes in unincorporated Jefferson Parish, which includes Metairie, need a re-roofing permit when replacing 50 percent or more of the roof covering. Fee: The permit is a $50 flat fee, applied for and paid online through mygovernmentonline.org. Official source
 - Monroe (City of Monroe Inspections & Permitting (Department of Engineering)): Under state Act 239, roof construction and reroofing on homes and commercial buildings need permits and inspections for projects starting on or after August 1, 2025. Official source
@@ -4297,7 +4339,7 @@ Get a free quote from a roofer who pulls the permit
 - Woburn (City of Woburn Inspectional Services): Woburn takes Inspectional Services applications digitally through its CitizenServe online permitting portal. Fee: The city posts its building permit fee schedule as a separate document on the same page. Official source
 - Yarmouth (Town of Yarmouth Building Department): Roofing is one of the job types listed on Yarmouth's express building permit application, along with siding, replacement windows and doors, insulation and solar systems. Fee: The form does not list fees or say how many layers may stay. Ask the Building Department at (508) 398-2231, ext. 1261. Official source
 
-### Michigan (20 cities)
+### Michigan (22 cities)
 
 - Ann Arbor (City of Ann Arbor Building Department, 301 E. Huron St., Ann Arbor, MI 48104): Sloped asphalt-shingle and metal roofs do not require a permit. Fee: Fees include a $15 expedited plan review fee, a $15 base application fee, a permit fee based on the job valuation, and a plan review fee equal to 20% of the permit fee. Official source
 - Dearborn (City of Dearborn Department of Economic Development): Formal inspections are required for all permitted work to make sure it is completed to code. Official source
@@ -4309,10 +4351,12 @@ Get a free quote from a roofer who pulls the permit
 - Kentwood (City of Kentwood Inspections Department): The City of Kentwood takes permit applications for commercial and residential re-roof projects online through its BS&A system, alongside electrical, mechanical and plumbing permits. Official source
 - Midland (City of Midland Building Department): The city has a dedicated roofing and siding permit application, marked 1/1/23. Official source
 - Muskegon (City of Muskegon Inspections Department): Permit fees are based on the value of the project and are calculated by staff once plan review is complete. Official source
+- Oak Park (City of Oak Park Building Department): Minor repairs up to a 10 by 10 foot area can be done without a permit once in a 12-month period. Larger work needs one. Official source
 - Portage (City of Portage Community Development Department, 7900 South Westnedge Avenue, Portage, MI 49002, 269-329-4400): No permit is required to remove and replace shingles only. Official source
 - Rochester Hills (City of Rochester Hills Building Department): A roof repair that replaces more than 10 percent of the roof sheathing needs a building permit and a review of construction drawings. Fee: The application fee and the base plan review part of the permit fee are due before the review starts. Official source
 - Shelby (Shelby Township Building Department): The Building Department page does not give a reroofing rule, so ask the department whether your job needs a permit. Fee: Changes to the township's permit fee and performance bond schedules also took effect on September 1, 2025, so check that any fee you are quoted is current. Official source
 - Southfield (City of Southfield Building Department): A building permit is required to put new shingles over one existing layer. Official source
+- Southgate (City of Southgate Building Department): The Building Department names re-roofs in its list of residential work that usually needs a permit. Fee: Permit fees are the same for a contractor or a homeowner. Official source
 - Sterling Heights (City of Sterling Heights Building Department): A permit is required to re-roof a house, whether the job is a complete tear-off or a second layer added over the existing roof. Fee: Inspection fees are included as part of the permit fee. Official source
 - Taylor (City of Taylor Building Department): Roofing is on the city's list of projects that need a permit. Official source
 - Troy (City of Troy Building Department): The Building Department's Permit Requirements page says permit applications for roofing, windows and siding only may be applied for online through BSAonline.com. Official source
@@ -4320,7 +4364,7 @@ Get a free quote from a roofer who pulls the permit
 - Westland (City of Westland Building Division): Westland lists re-roofing among the residential renovations that need a permit. Fee: The permit fee covers the application, the review and the inspections. Amounts are in a separate fee document. Official source
 - Wyoming (City of Wyoming Building Inspections): Where a permit is required, it must be issued before work starts and posted at the site. Official source
 
-### Minnesota (24 cities)
+### Minnesota (25 cities)
 
 - Andover (City of Andover): The state handout that Andover posts says building permits are required for re-roofing existing dwellings. Fee: Fees are set by the municipality, and the handout sends owners to the local building department for costs and required inspections. Official source
 - Blaine (City of Blaine Building Inspections): A building permit is required for roofing projects in Blaine, as it is for siding, stucco and adhered veneer work. Official source
@@ -4346,6 +4390,7 @@ Get a free quote from a roofer who pulls the permit
 - Roseville (City of Roseville Building Division): The City of Roseville lists roofing, along with siding and windows, among the repairs and home improvements that require a permit. Official source
 - Saint Cloud (City of St. Cloud Building Safety Department): Inspections must be scheduled at least one business day ahead, and a permit expires if work is suspended or abandoned for more than 6 months. Official source
 - Saint Louis Park (City of St. Louis Park Building and Energy Department): A permit is required for all roofing and siding work. Official source
+- Savage (City of Savage Building Inspections): New roof coverings cannot be installed without first removing the existing roof covering, so a second layer over old shingles is not allowed. Official source
 
 ### Mississippi (4 cities)
 
@@ -4655,18 +4700,19 @@ Get a free quote from a roofer who pulls the permit
 
 - Sioux Falls (City of Sioux Falls Building Services): Re-shingling and re-siding are on the city's list of projects that require a building permit. Fee: Permit fees start at $40, and the total rises with the value of the construction project. Official source
 
-### Tennessee (8 cities)
+### Tennessee (9 cities)
 
 - Chattanooga (City of Chattanooga Land Development Office (Building Plans Review)): Re-roofing is listed as work covered by the city's Residential Modification Permit, which is used for changes that do not alter the home's footprint. Official source
 - Clarksville (Montgomery County Building and Codes): The county requires a building permit for anyone who wants to construct, alter, repair, enlarge, move, renovate, demolish or permanently place a building or structure. Official source
 - Collierville (Town of Collierville Building and Codes): The Town does not issue permits for the installation of roofing materials. Official source
 - Knoxville (City of Knoxville Plans Review and Inspections): Under State of Tennessee requirements listed by the city, a qualified registrant (licensed architect or engineer) is required for roof replacements or reroofs on buildings of 5,000 square feet or more, or more than two stories. Official source
+- Morristown (City of Morristown Building Inspections): The city lists roofing among the types of work that require permits and inspections. Official source
 - Mount Juliet (City of Mt. Juliet Building Department): The city's residential building permit application includes a RE-ROOF checkbox for reroofing work. Official source
 - Murfreesboro (City of Murfreesboro Building and Codes): A permit is required to construct, alter, convert, repair, enlarge, move or demolish any building. Official source
 - Nashville (Metro Nashville Department of Codes and Building Safety): A building permit is required for roofing when adding a new layer or replacing more than one third of the roof, for one- and two-family dwellings and all other buildings. Official source
 - Spring Hill (City of Spring Hill Codes Department): A permit is needed to build, enlarge, alter, repair, move or demolish a structure. Official source
 
-### Texas (61 cities)
+### Texas (63 cities)
 
 - Abilene (City of Abilene Building Inspections (Planning & Development Services)): A building permit is required when replacing more than 5 squares of roofing (one square is 100 square feet, about three bundles of shingles). Fee: Work started without a permit gets a Stop Work Order and an investigation fee equal to the required permit fee; a second violation within 12 months carries a fee ten times the permit fee, plus a Stop Work Order Release Fee. Official source
 - Allen (City of Allen Building & Permitting Division): Allen lists roof work as a permit type, and applications go in online through the city's CSS portal. Official source
@@ -4692,6 +4738,7 @@ Get a free quote from a roofer who pulls the permit
 - Georgetown (City of Georgetown Building Permits): A permit is needed for a new roof inside the Georgetown city limits. Official source
 - Grand Prairie (City of Grand Prairie Building Inspections): A permit is required for any roof replacement, re-cover or repair, applied for through the city's online Customer Self-Service portal. Official source
 - Haltom City (City of Haltom City Planning & Inspections): Haltom City issues a residential roof-only permit. The application asks for the shingle type, the felt type and the depth of the existing decking, plus the value of the repair or replacement. Fee: The permit fee is a $175 flat rate, or $350 if work is done without a permit. Official source
+- Harker Heights (City of Harker Heights Building Official): The code requires an application and permit for work that alters or repairs a building. The permit wording does not name roofing, so confirm with the Building Official. Official source
 - Harlingen (City of Harlingen Building Permits and Inspections Division): Roof replacements are listed among the projects that usually need a city permit. Fee: Fees depend on project type, size, valuation and scope and are due after reviews are approved; reinspection fees and extra fees for work started without a permit may apply. Official source
 - Houston (City of Houston, Houston Public Works (Houston Permitting Center), 1002 Washington Ave., Houston, TX 77002): A Residential Roofing Permit covers a re-roof or a roofing overlay on a home. Fee: The base fee follows the City of Houston fee schedule, plus a $33.56 administrative fee. Official source
 - Hurst (City of Hurst Building Inspections Division, 1505 Precinct Line Rd., Hurst, TX 76054 (817-788-7088, permits@hursttx.gov)): The City of Hurst requires a permit on all re-roof projects, and the permit includes a final inspection. Official source
@@ -4719,6 +4766,7 @@ Get a free quote from a roofer who pulls the permit
 - Rowlett (City of Rowlett Building Safety): Rowlett requires a permit for all residential reroof installations and repairs. Fee: The permit fee is $60, and applications go through the online MyGov portal. Official source
 - San Antonio (City of San Antonio Development Services Department): A homeowner re-roofing with no change in roof pitch needs proof of ownership, and the permit is issued over the counter. Fee: Permits are handled at the One Stop at 1901 S. Alamo St., open weekdays from 7:45 a.m. to 4:30 p.m.; fees follow the department's fee schedule. Official source
 - San Marcos (City of San Marcos): Replacing a roof covering is exempt from a permit unless the new roof is heavier than the existing one. Official source
+- Southlake (City of Southlake Building Inspections Division): The city says a permit is needed for a roof replacement. Fee: The article, dated April 30, 2021, lists a $50 roof replacement permit fee, so confirm the current amount. Official source
 - Sugar Land (City of Sugar Land permits office, 2700 Town Center Blvd. North): The city's homeowner permit brochure lists repair and replacement of a roof among common home repairs that require a permit. Official source
 - Temple (City of Temple Building Inspections and Permits Department): The city states that building permits are required to erect, alter, or enlarge any structure on residential or commercial property, and it lists new roofs among the work that needs a permit. Fee: Permit fees are published in a separate Permit Fees PDF, and inspection questions go to the city's Inspection Hotline at 254-298-5640. Official source
 - Texarkana (City of Texarkana, Texas Inspections and Permits): The city answers yes when asked whether a permit is needed for a new roof, roof repairs, an overlay or shingles. Official source
@@ -4730,11 +4778,12 @@ Get a free quote from a roofer who pulls the permit
 - Waco (City of Waco Inspection Services, 300 Austin Avenue, Waco, TX 76702): A Roofing permit covers replacing shingles, felt, flashing, and up to 32 square feet of decking. Official source
 - Weslaco (City of Weslaco Planning and Code Enforcement Department): Re-roof is one of the work types on the city's building permit application. Fee: A $5.00 processing fee applies to all building permits; the form does not list the permit fee itself. Official source
 
-### Utah (14 cities)
+### Utah (15 cities)
 
 - Bountiful (Bountiful City Building Department): A residential reroof or recover needs an over-the-counter permit from City Hall, scheduled by phone; the cost is $151.50, a $150.00 permit fee plus a $1.50 state fee. Fee: Commercial reroofs need a permit with a valuation-based fee. Official source
 - Draper (Draper City Building Office): Roof repair, meaning localized replacement of only the damaged area, does not require a permit, though manufacturer listing and installation requirements still apply. Official source
 - Herriman (Herriman City Building Department): No permit is needed if you are only adding a layer of shingles, and a maximum of two layers is allowed. Fee: The page lists permit fees of $119.18, invoiced after the application is received (read December 2026). Official source
+- Kaysville (Kaysville City): Since January 1, 2020, Kaysville has required a building permit for any roof job that involves tearing off the old roofing. Fee: There is no plan review fee for a roof. Permit fees are listed on a separate city page. Official source
 - Kearns (Greater Salt Lake Municipal Services District (MSD)): The district lists "reroof or reshingle" among the projects that need a building permit. Official source
 - Layton (Layton City Building Division): Building permit applications have been fully digital since September 5, 2019. Official source
 - Logan (Logan City Building Safety Division): Logan uses a miscellaneous permit application for re-roofs, tear-offs and sheathing replacement or repair; re-cover jobs must list the number of existing layers, and any change in roof pitch must be discussed with an inspector. Fee: The residential re-roof permit fee is $50, with or without structural sheathing, plus a plan check fee of 65% of the permit fee; commercial fees are based on project value. Official source
@@ -4831,7 +4880,7 @@ Get a free quote from a roofer who pulls the permit
 - Cheyenne (City of Cheyenne Building Safety (Compliance Division)): Permits are generally required for renovations, including roofing and siding; homeowners can ask their contractor for proof of a permit. Official source
 - Laramie (City of Laramie Building Department (Code Administration Division)): Laramie's contractor licensing rules include a Class C general contractor license (GC-C) that allows permits for roof assemblies, covering new roofs, repairs, removal and replacement, and re-shingling an existing roof. Official source
 
-Download all 1094 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
+Download all 1110 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
 
 ## Thanks, we got your request.
 A local roofer should reach out soon by call, text or email. If we can't find a roofer serving your area, we'll let you know.
@@ -6467,9 +6516,9 @@ Homeowner guide
 
 # TPO vs. EPDM vs. PVC: which flat roof membrane is best?
 The three most common single-ply membranes on U.S. commercial roofs, side by side.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
- Quick answer: TPO is the most common choice on new low-slope commercial roofs. It's usually white and reflective, with heat-welded seams. EPDM is a rubber membrane with the longest track record, often used in colder climates and on buildings where cooling cost matters less. PVC costs more but resists grease and chemicals, so it's a common pick for restaurants and some industrial roofs. Installation quality, especially at seams, edges and penetrations, matters as much as which membrane you choose.
+ Quick answer: TPO is the most common choice on new low-slope commercial roofs. It's usually white and reflective, with heat-welded seams. EPDM is a rubber membrane with the longest track record, often used in colder climates and on buildings where cooling cost matters less. PVC costs more but resists grease and chemicals, so it's a common pick for restaurants and some industrial roofs. TPO and EPDM cost almost the same: about $10 to $14.50 per square foot for a full 60-mil replacement in 2026, against $13 to $15 for PVC. Installation quality, especially at seams, edges and penetrations, matters as much as which membrane you choose.
 Want a real number for your building? A local roofer can inspect it and give you a free written quote.
 Get a free quote
 
@@ -6487,15 +6536,41 @@ Grease and chemicals | Fair | Poor with oils and grease | Good |
 
 Typical fit | Warm and mixed climates; most new commercial roofs | Cold climates; budget-conscious owners | Restaurants, kitchens, some industrial uses | 
 
-Relative cost | Moderate | Often lowest | Highest of the three | 
+Common thickness | 45, 60 or 80 mil | 45 to 90 mil | 50, 60 or 80 mil | 
+
+TPO now covers more than half of new commercial roofs and EPDM about 15%, by one large manufacturer's count. Source: GAF, single-ply membrane comparison.
+
+## TPO vs EPDM vs PVC cost in 2026
+
+60-mil system | Recover over old roof | Tear-off + insulation | 10,000 sq ft tear-off | 
+
+TPO | $4.55 to $5.35 | $9.80 to $14.30 | $98,000 to $143,000 | 
+
+EPDM | $4.85 to $5.60 | $10.10 to $14.55 | $101,000 to $145,500 | 
+
+PVC | $5.85 to $6.10 | $13.20 to $15.00 | $132,000 to $150,000 | 
+
+Per square foot, national averages. Source: Roof Observations, 2026 single-ply national averages. TPO and EPDM are so close that attachment method, insulation and roof access will move your bid more than the membrane. See commercial roof cost by size and state.
+
+## How long each one lasts
+
+- EPDM: the longest record in the field. In a 2025 trade-group survey of 569 consultants, designers and contractors, the finding was at least 38 years for properly installed roofs. The group represents EPDM makers and asked about the oldest roofs people had seen, so treat that as a best case. Source: Roofing Contractor, on the EPDM Roofing Association survey (2026).
+
+- TPO: typically 15 to 30 years, averaging just under 25.
+
+- PVC: typically 20 to 30 years, averaging about 25. Source: Angi, TPO vs. PVC.
+
+Ponding water, foot traffic and bad seams end more roofs early than the membrane type does. Two inspections a year and quick seam repairs are the cheapest way to reach the top of these ranges.
 
 ## How to choose
 
-- Climate and energy: a white membrane reflects sunlight and can lower cooling loads in hot regions. Some local energy codes require a reflective ("cool") roof on low-slope commercial buildings.
+- Climate and energy: a white membrane reflects sunlight and can lower cooling loads in hot regions. The 2024 model energy code has cool-roof rules for low-slope roofs in climate zones 0 to 3, roughly the southern third of the country, and many cities have their own version, so black EPDM may not be allowed there without extra steps. Source: Cool Roof Rating Council, codes and standards.
 - Roof traffic: if HVAC techs are on the roof often, ask about thicker membranes and walkway pads.
 - Exhaust and grease: kitchen exhaust can damage EPDM and TPO; PVC or a protective pad near fans is common.
 - Attachment: membranes can be mechanically fastened, fully adhered or ballasted. Wind exposure, deck type and budget decide which.
 - Insulation: a replacement is often the time to add insulation under the membrane to meet current energy code.
+- Solar plans: panels can stay up 25 years or more, so put them on a new or nearly new membrane, and ask the roofer how racking and extra foot traffic affect the warranty. See replacing the roof before solar.
+- Contact with asphalt: PVC and EPDM shouldn't touch old asphalt roofing. A recover over a tar or modified bitumen roof needs a separation layer or a different membrane.
 
 ## Questions for bidders
 
@@ -6519,10 +6594,13 @@ All states and cities →
 ## Frequently asked questions
 
 ### Is TPO better than EPDM?
-Neither is best everywhere. TPO is reflective with welded seams and suits hot climates. EPDM has a long track record and suits colder climates and tighter budgets.
+Neither is best everywhere. TPO is reflective with welded seams and suits hot climates. EPDM has a longer track record, is simpler to patch and suits colder climates. In 2026 the two cost nearly the same.
+
+### Is TPO cheaper than EPDM?
+Only slightly. Roof Observations puts a 60-mil tear-off and replacement at $9.80 to $14.30 per square foot for TPO and $10.10 to $14.55 for EPDM.
 
 ### Which flat roof membrane lasts longest?
-Lifespans overlap and depend heavily on installation, thickness and maintenance. Ask each bidder what warranty term the manufacturer will issue for the exact system quoted.
+EPDM has the longest record, with an industry survey reporting 38 years or more for well-installed roofs. TPO and PVC typically run 15 to 30 and 20 to 30 years. Installation, thickness and maintenance matter as much, so ask each bidder what warranty term the manufacturer will issue for the exact system quoted.
 
 ### Why do restaurants use PVC roofs?
 PVC resists grease and many chemicals better than TPO or EPDM, which matters near kitchen exhaust fans.
@@ -16927,7 +17005,7 @@ Homeowner guide
 
 # Skylight replacement: cost and when to do it
 When an old skylight should be replaced instead of patched, what it costs, and why the best time is during a reroof.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
  Quick answer: HomeAdvisor's 2024 data puts skylight replacement at about $923 on average, with most jobs between $454 and $1,460 and a full range of $150 to $2,900. Fixed skylights cost least; venting skylights cost the most. Skylights typically last about 15 to 20 years, so if yours is that old and your roof is being replaced, replace the skylight too. Source: HomeAdvisor, skylight replacement cost (2024 data); Angi, replacing vs. reflashing skylights.
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -16945,6 +17023,28 @@ Ventilating | $400–$2,000 | Opens manually or with a motor for airflow |
 
 Source: HomeAdvisor, skylight replacement cost (2024 data). Extras: steep roofs can add up to 20%, hard access up to 30% of labor, motors $350 to $700, frame repair $150 to $600, and permits $100 to $500. Source: HomeAdvisor, skylight replacement cost (2024 data).
 
+## Skylight prices by size (unit only)
+
+2026 estimates for the skylight itself, before labor. The rough-opening size is usually on a label inside the frame.
+
+Size | Range | Average | 
+
+25 x 25 in | $150–$500 | $325 | 
+
+25 x 41 in | $300–$600 | $450 | 
+
+25 x 57 in | $300–$800 | $550 | 
+
+33 x 49 in | $300–$1,000 | $650 | 
+
+49 x 49 in | $500–$1,900 | $1,200 | 
+
+Source: This Old House, skylight cost (2026). Replacing with the same size is the cheap route. A bigger opening means cutting framing, a new shaft and drywall work.
+
+## Can you replace just the glass?
+
+Sometimes. If the frame and flashing are sound and the maker still sells the glass unit, a glass-only swap avoids touching the roof. Material prices run about $200 to $1,500 for tempered glass and $300 to $3,500 for double-paned glass, so on an older unit the whole skylight can cost less than its glass. Skylight glass has to be safety glazing, meaning tempered or laminated. Source: This Old House, skylight cost (2026); U.S. Department of Energy, skylights.
+
 ## Reflash or replace?
 
 - Reflash if the skylight is fairly new, the glass seal is intact and the leak is at the flashing.
@@ -16955,7 +17055,23 @@ See skylight leaks.
 
 ## During a roof replacement
 
-With the shingles already off, a roofer can install a new skylight with its own flashing kit cleanly. Reusing an old skylight under a new roof risks leaks and tearing into new shingles later. Ask for skylights as a separate line on the estimate.
+With the shingles already off, a roofer can install a new skylight with its own flashing kit cleanly. Reusing an old skylight under a new roof risks leaks and tearing into new shingles later. Ask for skylights as a separate line on the estimate, with the brand, size, glass type and flashing kit written down.
+
+## Picking the replacement
+
+- Size: the Department of Energy suggests keeping skylight area under 5% of the floor area in rooms with many windows, and under 15% in rooms with few. For a 200 sq ft room that's 10 to 30 sq ft.
+
+- Direction: north-facing gives steady, cool light. East brings morning sun, west brings hot afternoon sun, and south gives the most winter warmth but often too much summer heat.
+
+- Glass or plastic: plastic costs less and resists breaking, but it scratches and can yellow. Glass lasts longer and doesn't discolor. A low-e coating cuts heat gain.
+
+- Leak protection: it should sit above the roof surface on a curb with flashing, with waterproof membrane lapped under the roofing around it. The shaft through the attic needs insulation and air sealing, or you may see condensation that looks like a leak.
+
+Source: U.S. Department of Energy, skylights.
+
+## Is there a tax credit for a new skylight?
+
+Not a federal one for work done now. The energy efficient home improvement credit (25C), which used to cover qualifying skylights, isn't allowed for anything placed in service after December 31, 2025. Source: IRS, energy credit changes. Your utility may still offer a rebate for ENERGY STAR models.
 
 ## Removing a skylight
 
@@ -16983,6 +17099,9 @@ All states and cities →
 
 ### How much does it cost to replace a skylight?
 HomeAdvisor's 2024 data shows about $923 on average, usually $454 to $1,460, depending on type, size and roof access.
+
+### Can I replace just the skylight glass?
+Sometimes, if the frame and flashing are sound and the maker still sells the glass unit. Tempered glass runs about $200 to $1,500 and double-paned glass $300 to $3,500 for materials, so compare it with a whole new skylight.
 
 ### How long do skylights last?
 Typically about 15 to 20 years before seals and flashing fail.
@@ -17377,7 +17496,7 @@ Homeowner guide
 
 # Roof cleaning: cost and safe methods
 Black streaks and moss make a roof look old. How to clean it without damaging it, and what a pro charges.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
  Quick answer: Professional roof cleaning typically costs about $295 to $622, with a national average around $458, or about $0.20 to $0.60 per square foot, per HomeAdvisor. Angi lists a soft wash for a 1,600 sq ft asphalt roof at about $560 to $900. Asphalt shingles should be soft-washed with low pressure and a cleaning solution, not pressure-washed. Source: HomeAdvisor, roof cleaning cost; Angi, roof cleaning cost (2026 data).
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
@@ -17397,9 +17516,39 @@ High pressure | Metal | $350–$700 |
 
 Source: Angi, roof cleaning cost (2026 data).
 
+## Roof cleaning cost by roof size
+
+Roof area | Typical cost | 
+
+1,000 sq ft | $200–$600 | 
+
+1,500 sq ft | $300–$900 | 
+
+2,000 sq ft | $400–$1,200 | 
+
+2,500 sq ft | $500–$1,500 | 
+
+3,000 sq ft | $600–$1,800 | 
+
+Use roof area, not floor area: slopes and overhangs make the roof bigger than the house below it. Steep pitches, three-story homes, heavy buildup and landscaping that has to be covered push the price up. Labor can be up to 90% of the bill. Source: Angi, roof cleaning cost (2026 data).
+
+## How to clean a shingle roof: the shingle makers' method
+
+The Asphalt Roofing Manufacturers Association publishes the method most shingle makers point to. Use it to check what a cleaning company plans to do:
+
+- Mix laundry-strength liquid chlorine bleach and water, half and half.
+
+- Spray it on and leave it 15 to 20 minutes, without letting it dry completely.
+
+- Rinse well with low-pressure water.
+
+- Protect plants and nearby surfaces from the runoff the whole time.
+
+Moss lets go slowly. Once it's loose it can come off with a leaf blower, and thick growth may need more than one treatment. Source: Asphalt Roofing Manufacturers Association. Don't scrape it or yank it off, since granules tend to come with it. Wet, treated shingles are very slippery, so this is a job for someone with fall protection.
+
 ## Why not pressure wash shingles?
 
-High pressure blasts off the protective granules, can lift shingles and force water underneath, and may void the shingle warranty. Soft washing uses a solution to kill algae and moss, then rinses gently.
+The manufacturers' association says never to use a pressure washer on asphalt shingles: it strips granules and very likely causes the roof to fail early. Source: Asphalt Roofing Manufacturers Association. It can also lift shingles and push water underneath. Soft washing lets the solution do the work, then rinses gently.
 
 ## What you're cleaning
 
@@ -17411,7 +17560,11 @@ High pressure blasts off the protective granules, can lift shingles and force wa
 
 ## How often
 
-Angi suggests cleaning every 5 to 10 years, more often in humid, shady locations. Source: Angi, roof cleaning cost (2026 data). Zinc or copper strips and trimming trees reduce regrowth.
+Angi suggests cleaning every 5 to 10 years, more often in humid, shady locations. Source: Angi, roof cleaning cost (2026 data). In between, keep leaves and branches off the roof and trim back shade.
+
+## Do zinc or copper strips stop moss?
+
+They help, but timing matters. The manufacturers' association recommends metal strips only when the roof is being replaced. Adding them to an existing roof leaves exposed nails or breaks the seal between shingles, and either one can start a leak. Source: Asphalt Roofing Manufacturers Association. If you're due for a new roof soon, ask for strips or algae-resistant shingles in that bid.
 
 ## Clean or replace?
 
@@ -17442,6 +17595,12 @@ HomeAdvisor puts the national average around $458, typically $295 to $622, or ab
 
 ### Is it safe to pressure wash a roof?
 Not for asphalt shingles. High pressure strips granules and can force water under shingles. Soft washing is the safe method.
+
+### What do professionals use to clean roofs?
+For asphalt shingles, the manufacturers' method is a half-and-half mix of laundry-strength bleach and water, left 15 to 20 minutes and rinsed at low pressure.
+
+### How much does it cost to clean a 2,000 square foot roof?
+About $400 to $1,200, according to Angi, more for steep roofs or heavy moss.
 
 ### How often should a roof be cleaned?
 Every 5 to 10 years is common, more often in humid, shady areas.
@@ -19591,11 +19750,39 @@ Homeowner guide
 
 # Roof drip edge: what it is and why it matters
 A small strip of metal at the roof edge protects your fascia, decking and gutters. Here's why roofers insist on it.
- Updated December 17, 2026 · By the Bedrock Roof team
+ Updated December 27, 2026 · By the Bedrock Roof team
 
- Quick answer: Drip edge is bent metal flashing installed along the eaves and rakes. It directs water off the roof edge into the gutter instead of behind it, protects the deck edge and fascia from rot, and helps keep pests and wind-driven rain out. Current model residential codes generally require drip edge on shingle roofs, and shingle manufacturers expect it. Installing it properly is easiest during a reroof.
+ Quick answer: Drip edge is bent metal flashing installed along the eaves and rakes. It directs water off the roof edge into the gutter instead of behind it, protects the deck edge and fascia from rot, and helps keep pests and wind-driven rain out. The model residential code requires it at the eaves and rakes of asphalt shingle roofs. During a reroof it costs about $1.50 to $3 per linear foot installed. Adding it to an existing roof costs about $5 to $9 per foot. Source: HomeGuide, drip edge cost (2026); 2021 IRC R905.2.8.5 summary.
 Want a real price for your roof? A local roofer can inspect it and give you a free written quote.
 Get a free quote
+
+## What drip edge costs
+
+Job | Per linear foot | Typical total | 
+
+With a new roof | $1.50–$3 | $150–$600 | 
+
+Added to an existing roof | $5–$9 | $500–$1,800 | 
+
+Source: HomeGuide, drip edge cost (2026). Metal matters less than labor: Angi lists 10 feet of aluminum at $3 to $10, galvanized steel at $5 to $12 and copper at $35 to $75. Source: Angi, drip edge cost.
+
+How many feet do you need? Add up every eave and every sloped rake. A simple 40 by 30 foot gable house with a 6-in-12 roof and no overhangs has 80 feet of eaves and about 67 feet of rakes, so roughly 147 feet. At the rates above that's about $220 to $440 with a new roof, or $735 to $1,325 on its own.
+
+## What the code asks for
+
+These are the numbers in the 2021 International Residential Code (section R905.2.8.5). Your city may use another edition or its own changes, so check with the building department.
+
+Detail | Model code | High-wind advice (DOE) | 
+
+Overlap between pieces | 2 inches | 3 inches | 
+
+Reach below the sheathing | 1/4 inch | 1/2 inch | 
+
+Reach onto the deck | 2 inches | 2 inches | 
+
+Fastener spacing | 12 inches or closer | 4 inches or closer | 
+
+Source: 2021 IRC R905.2.8.5 summary; U.S. Department of Energy, drip edge at eaves and rakes. If you live near the coast or in tornado country, ask for the right-hand column. The extra nails cost little and the roof edge is where wind gets its first grip.
 
 ## Types
 
@@ -19627,7 +19814,7 @@ Gutter apron | Extends down into the gutter | Eaves with gutters |
 
 ## Adding drip edge
 
-It can be retrofitted by lifting the first courses of shingles, but it's best done during a roof replacement. Make sure your estimate lists it. See reading a roofing estimate. New gutters run about $3 to $40 per linear foot, and HomeAdvisor notes gutter flashing at about $20 per foot. Source: HomeAdvisor, 2025 gutter replacement cost.
+It can be retrofitted by lifting the first courses of shingles, but old shingles can crack when they're bent back, which is part of why the price per foot is higher. If your roof has only a few years left, it often makes sense to wait and have it done with the new roof. If fascia is already rotting, fix that now. On any roof replacement bid, look for a line that says drip edge at eaves and rakes; "eaves only" is a common gap. See reading a roofing estimate.
 
 ## Get a quote
 
@@ -19650,7 +19837,13 @@ All states and cities →
 ## Frequently asked questions
 
 ### Is drip edge required on a roof?
-Current model residential codes generally require drip edge at eaves and rakes on shingle roofs, and manufacturers expect it. Local adoption varies.
+Under the model residential code, yes, at the eaves and rakes of asphalt shingle roofs. Cities adopt different editions and amendments, so confirm with your building department.
+
+### How much does drip edge cost?
+About $1.50 to $3 per linear foot installed with a new roof, or $5 to $9 per foot added to an existing roof, according to HomeGuide.
+
+### How far should drip edge overlap?
+At least 2 inches between pieces under the 2021 model code. High-wind guidance from the Department of Energy calls for 3 inches.
 
 ### Does drip edge go over or under underlayment?
 Under the underlayment at the eaves and over it at the rakes.

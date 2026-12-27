@@ -1,0 +1,26 @@
+{
+ "key": "Marion|IN",
+ "office": "City of Marion Building Department",
+ "src": "https://cityofmarion.in.gov/government/departments/building-department/residential-permits",
+ "src_name": "City of Marion, Residential Permits",
+ "facts": [
+  "A residential permit is required when interior or exterior cosmetic remodeling exceeds $1,500, and the city names roof work as an example.",
+  "Inspections are required for all jobs that need a permit.",
+  "The city asks for 24 hours' notice for inspections."
+ ],
+ "faq": "Yes, if the job costs more than $1,500: Marion counts roof work as cosmetic remodeling and requires a residential permit above that amount.",
+ "notes": [
+  {
+   "h": "Up to $5,000 for exterior repairs",
+   "p": "Marion set aside $100,000 in 2026 for a Home Repair Assistance Program, and a household can apply for up to $5,000. The program covers exterior repairs only. The page does not mention roofs by name, so ask the Building Department whether your job counts before you plan around the money. Applicants need an adjusted gross household income of no more than $40,000, and the house must be their primary residence inside the city. The age requirement is 65, although a Social Security disability determination or an honorable discharge from the military can qualify someone younger. Paperwork comes first. You need a building permit application and a written estimate from a contractor registered with the city. Payment arrives as a reimbursement after the department signs off on the finished work. That means you should settle with your roofer, in writing, who covers the bill during the wait.",
+   "src": "https://cityofmarion.in.gov/government/departments/building-department/home-repair-assistance-program",
+   "src_name": "City of Marion, Home Repair Assistance Program"
+  },
+  {
+   "h": "Flat roofs around the courthouse square",
+   "p": "Stand on the sidewalk by Marion's courthouse and you won't see many roofs. Most buildings in the commercial historic district hide a flat one behind a parapet on the street side, according to its National Register form. The majority went up between about 1870 and 1942. There are exceptions, including the old jail, which is described with its original square-butt slate. If you own or live above a storefront in this area, a shingle quote will not tell you much. Ask for someone who handles low-slope membranes, and have them inspect the parapet caps, the drains and the seam where the roof meets the wall. Water that gets in at a parapet can show up far from the opening. Owners of slate should get a repair opinion before agreeing to a full replacement. The form records history and does not spell out local approval rules, so check with the city before changing anything visible from the street.",
+   "src": "https://npgallery.nps.gov/GetAsset/76d2145c-dd14-4934-ac14-2808ecbd719e",
+   "src_name": "National Park Service, Marion Downtown Commercial Historic District nomination"
+  }
+ ]
+}

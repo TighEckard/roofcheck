@@ -1,0 +1,27 @@
+{
+ "key": "Atascadero|CA",
+ "office": "City of Atascadero Building Division",
+ "src": "https://www.atascadero.org/building-division",
+ "src_name": "City of Atascadero, Building Division",
+ "facts": [
+  "The city lists reroofs among its over-the-counter permits and says a permit is required for each structure.",
+  "An OSHA-approved ladder must be on site for roofing inspections.",
+  "The approved plans and permit card must be available at the property for inspections.",
+  "The Building Division number is (805) 461-5035, and the inspection request line is (805) 466-8099."
+ ],
+ "faq": "Yes, Atascadero lists reroofs as an over-the-counter permit and requires one for each structure, so a house and a detached garage would each need their own.",
+ "notes": [
+  {
+   "h": "Fire zone rules that reach the roof",
+   "p": "Before picking a roof in Atascadero, find out where your lot falls on the city's Fire Hazard Map. A city handout spells out construction rules for new buildings in the High and Very High fire severity zones, and the roof gets close attention. Class A is the minimum rating. Wood roofing products are not allowed on the exterior of any building covered by the rules. If a roof profile leaves a gap between the covering and the deck, as some shapes do, the eave ends have to be blocked against flames and embers. Attic and soffit vents need corrosion-resistant, noncombustible mesh or an approved device, with openings between 1/16 and 1/8 inch. The handout is aimed at new construction and has an exception for work on certain older buildings, so ask the city which parts apply to your replacement. Even where they are optional, the list makes a handy set of questions for a bid: the fire rating of the full assembly, how open eave ends get closed, and whether the vents will be swapped while the crew is up there.",
+   "src": "https://atascadero.org/sites/default/files/FD%20-%20Fire%20Severity%20Zones%20Special%20Construction%20Requirements.pdf",
+   "src_name": "City of Atascadero, Fire Severity Zones Special Construction Requirements"
+  },
+  {
+   "h": "A pine through the roof on Amapoa Avenue",
+   "p": "On the stormy morning of February 13, 2019, a pine somewhere between 50 and 60 feet tall came down across four one-story rentals in the 8000 block of Amapoa Avenue. KSBY reported that eight people were displaced and nobody was hurt. The landlord expected the units to need rebuilding, with at least six months of work ahead. The fire department's warning that day described heavy, sustained winds straining trees in soil that was already saturated. For a homeowner here, that makes the trees part of the roofing decision. Walk the yard before you sign a contract and note which trunks lean toward the house or have limbs hanging over it. If a tree needs trimming or removal, getting that done first keeps falling branches off fresh shingles. Check whether the city has rules for the tree in question before cutting. After a wet, windy night, look at the roof from the ground and stay well away from any downed power lines, which the fire department says to report by calling 911.",
+   "src": "https://ksby.com/news/2019/02/13/trees-topple-into-homes-displace-families-in-atascadero",
+   "src_name": "KSBY News, Trees topple into homes, displace families in Atascadero"
+  }
+ ]
+}
