@@ -1,0 +1,33 @@
+{
+ "key": "Los Altos|CA",
+ "office": "City of Los Altos Building Division",
+ "src": "https://www.losaltosca.gov/communitydevelopment/page/roofing-permits",
+ "src_name": "City of Los Altos, Roofing Permits",
+ "facts": [
+  "A C39 contractor license and current workers' compensation insurance are needed to get a roofing permit.",
+  "If the roof already has solar panels, a licensed photovoltaic contractor must pull a permit to reinstall them.",
+  "That solar permit has to be pulled before the final inspection.",
+  "Los Altos does not require a tear-off inspection for residential pitched roofs."
+ ],
+ "faq": "Los Altos issues roofing permits, and its page says a C39 license and current workers' compensation insurance are needed to get one.",
+ "notes": [
+  {
+   "h": "A ranch-house town with low slopes",
+   "p": "Ranch is the main house style in Los Altos because most of the city's housing went up in the 1950s, according to its single-family design guidelines. They describe the typical ranch roof as low, usually 4:12, with the main ridge running parallel to the street. Wood shakes, wood shingles and composition shingles are the materials they connect with that style. Terra-cotta tile is linked to Mission and Spanish houses instead. The city discourages mixing roof materials on one house and prefers surfaces that do not reflect light. On lots that slope down from the street, where neighbors look onto the roof, it advises against visible tar and gravel or membrane. Eichler tract homes appear in the guidelines too, under a contemporary style with flat or low-pitched roofs. The document is undated and grew out of work begun in 1990, so check with Planning that it still applies. For a like-for-like shingle job, color and reflectivity are the likeliest points to settle.",
+   "src": "https://www.losaltosca.gov/sites/default/files/fileattachments/community_development/page/41321/single-family_residential_design_guidelines.pdf",
+   "src_name": "City of Los Altos, Single-Family Residential Design Guidelines"
+  },
+  {
+   "h": "Six pounds per square foot is the line to watch",
+   "p": "Changing to a heavier roof brings extra paperwork in Los Altos. On the city's roofing application, revised in September 2020, the new and existing roofing are added together. If the total is above 6 pounds per square foot, the applicant has to use rafter span tables or supply engineering calculations. That can matter when you go from shakes to tile, or lay new shingles over old ones. The form also asks how many roof coverings are there now, whether they will come off, and whether new sheathing is going on. The contractor must go over roof ventilation with you and initial that this was done. Smoke and carbon monoxide detectors have an initialed line as well. Have the bidder write the installed weight of the new material in the quote, so nobody finds the problem at the permit desk. The form cites the 2019 residential code, and a newer edition may apply now, so ask for the current version.",
+   "src": "https://www.losaltosca.gov/sites/default/files/fileattachments/community_development/page/35591/roofing_application_rev_9.16.2020.pdf",
+   "src_name": "City of Los Altos, Roofing Application (revised September 16, 2020)"
+  },
+  {
+   "h": "Extra review for listed historic houses",
+   "p": "Owners of a designated landmark or a house on the Los Altos historic inventory should talk to Planning before choosing shingles. Exterior changes to those properties go to the city's Historical Commission. Ordinary maintenance and exterior repairs may be exempt when they do not affect the building's historic significance, but the Community Development Director has to approve the exemption. The city's handout does not say that reroofing is automatically exempt. It does say what to bring for roofing work: a materials board with color photos of the proposed roof, the manufacturer and the product specifications, as a PDF. A full application also calls for a technical report by a qualified historic professional and stamped plans. The Commission's review itself has no application fee, though the report and the drawings may cost you money. Planning can tell you whether your project qualifies for the shorter route at (650) 947-2750. Allow time for this before you book an installation date or pay a deposit.",
+   "src": "https://www.losaltosca.gov/sites/default/files/fileattachments/development_services/page/41491/review_process_and_submittal_requirements_for_alterations_to_historic_properties.pdf",
+   "src_name": "City of Los Altos, Alterations to Historic Properties"
+  }
+ ]
+}

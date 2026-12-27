@@ -1,0 +1,29 @@
+{
+ "key": "Morgantown|WV",
+ "office": "City of Morgantown",
+ "src": "https://www.morgantownwv.gov/DocumentCenter/View/85/Roof-PDF",
+ "src_name": "City of Morgantown, Roof permit packet",
+ "facts": [
+  "Morgantown's building permit forms include a packet for roofs.",
+  "It lists the roofing material with flashing and ice guard, the underlayment, and the type and size of the sheathing.",
+  "Snow and wind loads are also on the list.",
+  "For rafters it asks for lumber size, spacing, span, pitch and attachment, including how a new roof ties into an existing one.",
+  "Trusses need the manufacturer's specifications.",
+  "The permit application asks for a description of the work and its estimated value."
+ ],
+ "faq": "Morgantown has a building permit packet for roofs, but the packet does not clearly say whether a simple shingle replacement needs a permit, so ask the city before work starts.",
+ "notes": [
+  {
+   "h": "South Park once required slate or tile",
+   "p": "If your house is in South Park, its first roof may have been chosen by the deed. Restrictions from the 1900s called for slate or tile roofs with at least three gables, according to the neighborhood's National Register nomination. Most of that slate and tile has since been replaced, although the nomination points out red shingle tiles still in place on a Tudor Revival house on Park. The district has 501 contributing buildings, and most of its buildings date from 1900 to 1930. Queen Anne houses, Foursquares, Craftsman bungalows and several revival styles share the same streets. Many have steep hipped, gambrel or cross-gabled roofs with dormers. Those shapes affect a bid, because each valley and dormer wall needs its own flashing. Ask for valleys, dormer sides and chimney flashing to be listed as separate lines. If some slate is left, get a price for repairing it before agreeing to remove it. The nomination describes the houses and is not a list of current city rules.",
+   "src": "https://npgallery.nps.gov/GetAsset/812d8b39-c12a-44e1-848c-02bbfe6e3d4b",
+   "src_name": "National Park Service, South Park Historic District nomination"
+  },
+  {
+   "h": "The straight-line winds of May 1, 2022",
+   "p": "It was not a tornado that tore the roof off a former hotel in Morgantown on the first night of May 2022. The National Weather Service put it down to straight-line winds, CBS Pittsburgh reported the next day. The estimates changed with height: about 60 to 70 mph near the ground, but roughly 90 to 100 mph at the level of the roof. A 25-pound air compressor was blown 120 feet across the parking lot. More than 20 people had to leave the building, which was condemned, and no one was hurt. Those figures belong to one large building, so they do not tell you what hit houses elsewhere in the city. The gap between ground and roof is the useful part. A yard that looks untouched is weak evidence that the roof above it is fine, especially on a tall house or an exposed hillside lot. When comparing bids, ask which wind rating the shingles carry and how many nails per shingle that rating depends on.",
+   "src": "https://www.cbsnews.com/pittsburgh/news/morgantown-straight-line-winds-severe-storm-damage",
+   "src_name": "CBS Pittsburgh, straight-line winds in Morgantown (May 2, 2022)"
+  }
+ ]
+}

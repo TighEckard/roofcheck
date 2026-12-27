@@ -99,6 +99,9 @@ READ = {
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),
     "Lakewood|WA": ("unclear", "2,100"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
+    "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
+    # two Fairfax County pages disagree (see the city's first note)
+    "Springfield|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt
     "Staten Island|NY": ("no", "is exempt if the energy code"), "Brooklyn|NY": ("no", "does not need a DOB permit"), "South Hill|WA": ("no", "2 in 12"),
     "Bellevue|WA": ("no", "a tear-off needs no permit"), "Salem|OR": ("no", "listed as work exempt"), "Kansas City|MO": ("no", "does not require a permit"),

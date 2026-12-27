@@ -1,0 +1,26 @@
+{
+ "key": "Springville|UT",
+ "office": "Springville City Building Department",
+ "src": "https://www.springvilleutah.gov/community-development/wp-content/uploads/sites/5/2023/02/Building-FAQ-2.pdf",
+ "src_name": "Springville City, Building FAQ",
+ "facts": [
+  "The city's building FAQ answers yes to the question of whether a roof needs a permit.",
+  "It lists the fee to re-roof a home as $101. The file was posted in 2023, so confirm the current fee.",
+  "The Building Department phone number on the sheet is 801-489-2704."
+ ],
+ "faq": "Yes, Springville's building FAQ lists a roof among the projects that need a permit and shows a $101 fee to re-roof a home; call 801-489-2704 to confirm the current amount.",
+ "notes": [
+  {
+   "h": "Matching the roof to the house in Plat A",
+   "p": "Springville has its own pattern book for the old center of town, and it gets specific about roofs. For Victorian houses it suggests wood shakes or asphalt shingles on a main roof between 8:12 and 12:12. Bungalows are shown at 6:12 to 8:12 with asphalt shingles, cedar shakes or slate. Ranch houses sit lower, at 4:12 to 8:12, and tile joins the list of materials. The pattern book describes these details as recommendations, and the general standards are written for new homes in the district. The document does not list metal as a roof covering for any of these styles, and it does not mention skylights. The mapped area runs roughly from 400 North to 800 South and from 400 West to 400 East, including both sides of the border streets. The city's copy has been online for years, so ask Community Development whether it is still current and whether a plain shingle replacement needs any design review. Bring your house style and existing pitch to that conversation.",
+   "src": "https://www.springvilleutah.gov/community-development/wp-content/uploads/sites/5/2012/03/Historic-District-Design-Standards.pdf",
+   "src_name": "Springville City, Historic District Design Standards"
+  },
+  {
+   "h": "From adobe cottages to brick ranches",
+   "p": "A 2023 survey of the Springville Historic District counted 1,262 resources, and 893 of them, or 71 percent, still contribute to its historic character. About 90 percent of the district is residential. The oldest surviving layer dates from 1853 to 1868, when settlers built in adobe, log and early frame. Victorian styles followed between 1892 and 1915, then bungalows and English cottages up to 1944. More than 100 brick ranch houses belong to the postwar group. For a roof estimate, that mix matters more than the zip code. The state form notes that adobe walls often sit behind later brick or veneer, so the outside of a house may not tell you how old its structure is. If yours could be from the settlement years, mention it before anyone prices heavier roofing, and have the framing looked at from the attic. A postwar ranch is a simpler conversation, but the number of old shingle layers is still worth checking before you compare bids.",
+   "src": "https://ushpo.utah.gov/wp-content/uploads/2026/01/PRES-UT_Utah-County_Springville-HD-AD-BC_form-compressed.pdf",
+   "src_name": "Utah State Historic Preservation Office, Springville Historic District form"
+  }
+ ]
+}
