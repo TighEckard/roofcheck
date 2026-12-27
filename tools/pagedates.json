@@ -1340,7 +1340,7 @@
 "pub": "2026-12-14"
 },
 "/roof-replacement-permit/": {
-"h": "dfeb09038e82e5d4",
+"h": "2a8ea653eae77bce",
 "mod": "2026-12-27",
 "pub": "2026-11-26"
 },
@@ -1600,8 +1600,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/alton-il/": {
-"h": "a56d4dec50ee8c6b",
-"mod": "2026-12-21",
+"h": "538e9eb5116235a9",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/altoona-pa/": {
@@ -2065,8 +2065,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/batavia-il/": {
-"h": "643424f881a0baf0",
-"mod": "2026-12-22",
+"h": "b65cec19f52b3870",
+"mod": "2026-12-27",
 "pub": "2026-12-13"
 },
 "/roofers/baton-rouge-la/": {
@@ -2290,8 +2290,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/bessemer-al/": {
-"h": "04d29b7e3d635b0d",
-"mod": "2026-12-22",
+"h": "ba459ce319211cd0",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/bethany-ok/": {
@@ -2620,8 +2620,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/bristol-tn/": {
-"h": "c80eb7b216ec85e3",
-"mod": "2026-12-22",
+"h": "3f80a78ed5be5fcf",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/broadview-heights-oh/": {
@@ -3295,8 +3295,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/cibolo-tx/": {
-"h": "5eb11572c3d714e6",
-"mod": "2026-12-22",
+"h": "8a0d8d11065b9f45",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/cicero-il/": {
@@ -4360,8 +4360,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/east-saint-louis-il/": {
-"h": "4fff4ff59d90feee",
-"mod": "2026-12-22",
+"h": "982724658e2cfccb",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/eastmont-wa/": {
@@ -4635,8 +4635,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/eureka-ca/": {
-"h": "92271ee30d9ae0d4",
-"mod": "2026-12-22",
+"h": "2019099b5e5b2d23",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/eustis-fl/": {
@@ -5160,13 +5160,13 @@
 "pub": "2026-12-01"
 },
 "/roofers/garden-city-ks/": {
-"h": "d436a03c0c6301b4",
-"mod": "2026-12-21",
+"h": "cdb79b0fbee4f18f",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/garden-city-mi/": {
-"h": "6f42a10329020869",
-"mod": "2026-12-22",
+"h": "f174c405015878d7",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/garden-city-ny/": {
@@ -5275,8 +5275,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/gladstone-mo/": {
-"h": "b7690586aff4878b",
-"mod": "2026-12-22",
+"h": "c312acd73028e487",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/glassboro-nj/": {
@@ -5515,8 +5515,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/greenville-tx/": {
-"h": "76b42cc6baf16077",
-"mod": "2026-12-21",
+"h": "884969b172f717cf",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/greenwood-in/": {
@@ -6000,8 +6000,8 @@
 "pub": "2026-12-15"
 },
 "/roofers/horn-lake-ms/": {
-"h": "d72765e46c37fef3",
-"mod": "2026-12-21",
+"h": "121ae6ddcccea0c5",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/hot-springs-ar/": {
@@ -6125,8 +6125,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/independence-ky/": {
-"h": "d1ed49e78316aa50",
-"mod": "2026-12-21",
+"h": "10c8d4ca9cfd1ab3",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/independence-mo/": {
@@ -6275,8 +6275,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/jeffersontown-ky/": {
-"h": "e66378dfe47f775c",
-"mod": "2026-12-22",
+"h": "83029c7da5058b63",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/jeffersonville-in/": {
@@ -6380,8 +6380,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/kankakee-il/": {
-"h": "8dcaa5c233ab9de3",
-"mod": "2026-12-22",
+"h": "73ef3f27d8f4b1f6",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/kannapolis-nc/": {
@@ -7020,8 +7020,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/lemon-grove-ca/": {
-"h": "4441f31a2257866f",
-"mod": "2026-12-22",
+"h": "ac629091beab3445",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/lemoore-ca/": {
@@ -7425,8 +7425,8 @@
 "pub": "2026-12-14"
 },
 "/roofers/magna-ut/": {
-"h": "b04c76056b9e4474",
-"mod": "2026-12-22",
+"h": "a974f2eb3543dd46",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/mahwah-nj/": {
@@ -7715,8 +7715,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/mchenry-il/": {
-"h": "632be2a8828c12d0",
-"mod": "2026-12-22",
+"h": "d5887e4b8ad952fd",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/mckeesport-pa/": {
@@ -9935,8 +9935,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/prairieville-la/": {
-"h": "9e38bbfa12a59361",
-"mod": "2026-12-21",
+"h": "3ef675839090ecb8",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/prattville-al/": {
@@ -11115,8 +11115,8 @@
 "pub": "2026-12-01"
 },
 "/roofers/shoreview-mn/": {
-"h": "08a55fa42b7dd2fa",
-"mod": "2026-12-22",
+"h": "945015b9d5320416",
+"mod": "2026-12-27",
 "pub": "2026-12-13"
 },
 "/roofers/short-pump-va/": {
@@ -11585,8 +11585,8 @@
 "pub": "2026-12-12"
 },
 "/roofers/stevens-point-wi/": {
-"h": "a83dabe07e8a2691",
-"mod": "2026-12-22",
+"h": "6721660a967823ca",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/stillwater-ok/": {
@@ -11735,8 +11735,8 @@
 "pub": "2026-11-26"
 },
 "/roofers/superior-wi/": {
-"h": "01a20aa384bd0c35",
-"mod": "2026-12-22",
+"h": "7946669cf80b63d5",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/surprise-az/": {
@@ -12640,8 +12640,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/west-linn-or/": {
-"h": "b786f465c67d37fd",
-"mod": "2026-12-22",
+"h": "6a5a9e076449f913",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/west-melbourne-fl/": {
@@ -12895,8 +12895,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/williston-nd/": {
-"h": "bd0d45dba72528ae",
-"mod": "2026-12-21",
+"h": "4bc0187f0e0031c4",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/willmar-mn/": {
@@ -13060,8 +13060,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/wooster-oh/": {
-"h": "c3c31099f646321a",
-"mod": "2026-12-21",
+"h": "3cc77bacf0f58d1b",
+"mod": "2026-12-27",
 "pub": "2026-12-12"
 },
 "/roofers/worcester-ma/": {
@@ -13180,7 +13180,7 @@
 "pub": "2026-12-02"
 },
 "/roofing-data/": {
-"h": "6a20e61aa8385b42",
+"h": "614a24ab39cd4e93",
 "mod": "2026-12-27",
 "pub": "2026-12-14"
 },

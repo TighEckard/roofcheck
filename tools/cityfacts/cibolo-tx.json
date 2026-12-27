@@ -1,0 +1,26 @@
+{
+ "key": "Cibolo|TX",
+ "office": "City of Cibolo (building permits and inspections)",
+ "src": "https://cibolotx.gov/faqs/",
+ "src_name": "City of Cibolo, FAQs",
+ "facts": [
+  "The city lists roof permits among the non-commercial permits it issues.",
+  "Roof is on the list of permits that can be issued when you submit the application, without a plan review.",
+  "Any contractor doing work that requires a permit must be registered with the city."
+ ],
+ "faq": "Plan on one. Cibolo lists roof among the non-commercial permits it can issue at the time you apply, without a plan review, and contractors doing permitted work must be registered with the city.",
+ "notes": [
+  {
+   "h": "The EF2 tornado in Guadalupe County",
+   "p": "March 21, 2022 brought an outbreak of six tornadoes to the area covered by the National Weather Service office for Austin and San Antonio. One of them was in Guadalupe County, though not in Cibolo. It touched down east of Kingsbury at 5:48 p.m. and lifted near Stairtown at 6:08 p.m. The worst of its damage was rated EF2. The weather service describes substantial tree damage and varying degrees of structural damage to homes and barns. The region had been placed under a Moderate Risk, level 4 of 5, which was the first there in nearly six years. A new roof covering cannot be counted on to survive a tornado, so be wary of anyone selling one on that promise. It is more useful to ask a bidder how the shingles will be nailed, how the edges will be fastened, and whether loose decking will be nailed down again before the new roof goes on. Those details help in ordinary thunderstorm winds too.",
+   "src": "https://www.weather.gov/ewx/wxevent-20220321",
+   "src_name": "National Weather Service Austin/San Antonio, March 21, 2022 event"
+  },
+  {
+   "h": "The city's own checklist for hiring a contractor",
+   "p": "Cibolo publishes a short guide for residents who are about to hire a contractor, and it fits a roofing job well. It suggests talking to several contractors, comparing several quotes, and asking for references from past projects. It tells you to confirm that the contractor has turned in the required paperwork to the city, including registration and permits. The contract should be in writing, with a detailed scope of work, the costs and a payment schedule. On money the city is direct: do not pay everything up front, and pay only for work that is complete and approved. The last payment comes when the job is finished. For a roof, a detailed scope should name the shingle, the underlayment, the flashing to be replaced, the price for each sheet of bad decking, and who hauls away the old material. If a crew turns up after a storm and wants the full price that day, this checklist gives you a simple reason to say no.",
+   "src": "https://cibolotx.gov/business/building_permits___inspections/before_hiring_a_contractor.php",
+   "src_name": "City of Cibolo, Before Hiring a Contractor"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "East Saint Louis|IL",
+ "office": "City of East St. Louis (building permits)",
+ "src": "https://cesl.us/200/Permits",
+ "src_name": "City of East St. Louis, Permits",
+ "facts": [
+  "The city's list of projects that need a building permit includes roofing, whether it is a re-roof or a tear-off.",
+  "Siding, structural changes, and doors or windows with a changed opening size are on the same list.",
+  "The city says the list is not complete, so ask about any related work that you do not see on it.",
+  "For questions, call the city at 618-482-6600, Monday to Friday, 8:30 a.m. to 4:30 p.m."
+ ],
+ "faq": "Yes. East St. Louis lists roofing, both re-roofs and tear-offs, among the projects that need a city building permit.",
+ "notes": [
+  {
+   "h": "A city repair grant for older homeowners that can cover roofs",
+   "p": "East St. Louis has a Senior Emergency Home Repair grant, and roofs are one of the repairs it names, along with furnaces, plumbing, electrical systems and structural work. The city lists a maximum grant of $5,000. It is meant for emergency repairs and serious code violations, and items such as windows and carpeting are left out. Applicants must be 65 or older, or at least 55 with a physical disability. They must also own the home, live in it and have a very low income. Anyone who has already had a repair or rehab grant from a city program is not eligible. The number of grants is limited, so confirm that the program is open before you count on it. The city's TIF Department runs it from 301 River Park Drive, and the city's main number is 618-482-6600. A full roof can cost more than the maximum, so ask how any balance would be handled. A written estimate that separates urgent leak repairs from full replacement will help you see what the grant could realistically pay for.",
+   "src": "https://cesl.us/209/Senior-Emergency-Home-Repair",
+   "src_name": "City of East St. Louis, Senior Emergency Home Repair"
+  },
+  {
+   "h": "Two deadly tornadoes crossed the river in the 1800s",
+   "p": "The National Weather Service's tornado history for St. Clair County has two early storms that came over from St. Louis into East St. Louis. On March 8, 1871, an F3 tornado moved through at an estimated 70 mph. It destroyed six railroad depots and about 30 homes, and another 30 homes were badly damaged. On May 27, 1896, a much larger F4 crossed at the Eads Bridge around 6:30 in the evening. Its path was 12 miles long and 800 yards wide. The storm killed 255 people in all, 35 of them in the Vandalia railroad freight yards, and caused about $2 million in damage in East St. Louis. No ordinary roof is built to survive a direct hit from a tornado that strong. What you can control is how the roof handles more common wind: solid decking, the full number of nails in the right place, and well-secured edges. Ask the roofer to photograph the bare decking and the nailing, since both are hidden once the job is done.",
+   "src": "https://www.weather.gov/lsx/stclair_tor",
+   "src_name": "National Weather Service St. Louis, St. Clair County Illinois tornadoes"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Wooster|OH",
+ "office": "City of Wooster Building Standards",
+ "src": "https://woosteroh.com/departments/building_standards/faqs.php",
+ "src_name": "City of Wooster, Building Standards FAQs",
+ "facts": [
+  "Residential reroofing is on the city's list of work that requires a building permit.",
+  "Residential siding is on the same list, so mention it if you plan to do both.",
+  "The city says permits for reroofing, minor repairs and home improvements are generally issued in one day.",
+  "The city registers state-licensed plumbing, electrical, HVAC and fire protection contractors only, so do not expect a roofer to show a city registration."
+ ],
+ "faq": "Yes, Wooster lists residential reroofing among the projects that require a building permit. The city says these permits are generally issued in one day.",
+ "notes": [
+  {
+   "h": "A one-minute tornado took half a roof in 2017",
+   "p": "On November 5, 2017, a tornado touched down on the south side of Wooster at 5:52 p.m. and was gone by 5:53. The National Weather Service rated it EF1, with top winds estimated at 100 mph. The path was only 0.20 miles long and 50 yards wide, and nobody was hurt. Even so, half of the roof was torn completely off a historic home at the arboretum there, and trees just east of the house were snapped or uprooted. The Weather Service labels these figures preliminary. The event shows how local wind damage can be: one building may lose its roof while homes a few streets away look untouched. Older houses deserve extra care when they are reroofed. Ask the crew to check how the roof deck is fastened to the framing once the old covering is off, and to add nails where boards are loose. New shingles hold only as well as the wood beneath them. Get the price for replacing bad decking in writing before work begins.",
+   "src": "https://www.weather.gov/cle/event_20171105_WoosterTornado",
+   "src_name": "National Weather Service Cleveland, November 5, 2017 Wooster Tornado"
+  },
+  {
+   "h": "Emergency repair grants that name roofs",
+   "p": "Wooster shares a housing repair program, known as CHIP, with Orrville and Wayne County. The city's page says it offers grants to low-income households for emergency home repairs, and it names roofs along with heating and septic systems. The income limits shown are for 2024: up to $48,900 for one person and $69,850 for a family of four. For bigger projects there is a rehabilitation option of up to $75,000 for single-family homes. That help is a no-interest loan with payments deferred for three years, and a share is forgiven each year until nothing is owed. The city says applications are taken while funds remain available, and that the first step is a set of pre-qualifying questions. Limits and funding change, so confirm the current figures and ask whether the program is open. If your roof is leaking, call before you sign a contract, and ask whether work started early can still be covered. Take photos of the leak and any stained ceilings so you can show how urgent the repair is.",
+   "src": "https://www.woosteroh.com/chip",
+   "src_name": "City of Wooster, CHIP housing program"
+  }
+ ]
+}
