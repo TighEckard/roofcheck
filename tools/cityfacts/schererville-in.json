@@ -1,0 +1,28 @@
+{
+ "key": "Schererville|IN",
+ "office": "Town of Schererville Building Department",
+ "src": "https://schererville.org/town-government/planning-and-building/faqs",
+ "src_name": "Town of Schererville, Planning and Building FAQs",
+ "facts": [
+  "The town's list of projects that usually need a permit includes re-roofing and re-siding.",
+  "Once a permit is issued, an inspector checks the work.",
+  "The town says to use a contractor who is currently registered and bonded, and who carries both liability insurance and workers' compensation insurance.",
+  "Contractors register with the town by filling out a Contractor Registration Form.",
+  "The FAQ page points homeowners to the Building Department to learn which building safety code rules apply to their project."
+ ],
+ "faq": "Usually yes: Schererville lists re-roofing among the projects that normally need a permit, and an inspector checks the work afterward.",
+ "notes": [
+  {
+   "h": "The tornado of June 11, 2026",
+   "p": "A weak tornado crossed the town line on June 11, 2026. National Weather Service surveyors rated it EF-0 and traced it for about 5.5 miles, from near 98th and Sheffield avenues, through St. John, to a spot just east of Rohrman Park in Schererville. Most of what it hurt was trees, but some roofs were damaged too, and one house along the track lost its garage door and a side wall. Elsewhere in Lake County the same outbreak was far worse: an EF-2 stripped roofing and walls from homes in Merrillville. If your street was near that track and nobody has looked at the roof since, it is worth a check now. Limb strikes can bruise or puncture shingles without leaving an obvious hole. Look for lifted tabs, bent flashing and fresh scrapes, and shine a flashlight around the attic decking for stains. Date your photos. An insurer will want to know which storm caused the damage, and claim deadlines vary from policy to policy, so read yours before you wait another season.",
+   "src": "https://weather.gov/lot/2026_06_11_SevereWeather",
+   "src_name": "National Weather Service Chicago, June 11, 2026 severe weather"
+  },
+  {
+   "h": "What the town's permit packet expects",
+   "p": "Schererville's building permit packet is written mostly with larger projects in mind, yet several of its rules tell you how a roofing job should be run. Work may not start until the permit is displayed at the site. Inspections have to be called in 24 hours ahead, by the trade that did the work. If an inspector has to come back, a $50 re-inspection fee is due first. The packet's subcontractor list has one line for the roofer and a separate one for gutters, soffit and fascia, and it makes the main contractor responsible for keeping every sub's town registration current. So ask a simple question before you sign: who will physically be on my roof, and is that crew registered here, or only the company that sold the job? Put the answer in the contract, along with who calls for the inspection and who pays if a second visit is needed. Confirm with the Building Department which parts of the packet apply to a plain shingle replacement.",
+   "src": "https://www.schererville.org/egov/documents/1761335553_738.pdf",
+   "src_name": "Town of Schererville, building permit packet"
+  }
+ ]
+}
