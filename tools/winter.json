@@ -1,5 +1,125 @@
 [
  {
+  "slug": "2026-12-28-high-wind-warning-boston-norton-ma",
+  "event": "High Wind Warning",
+  "office": "Boston/Norton, MA",
+  "start": "2026-12-28T10:00:00-05:00",
+  "end": "2026-12-28T22:00:00-05:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 10 AM TO 10 PM EST MONDAY",
+  "counties": [
+   "Eastern Essex",
+   "Southeast Middlesex",
+   "Suffolk",
+   "Eastern Norfolk",
+   "Eastern Plymouth",
+   "Barnstable",
+   "Dukes",
+   "Nantucket",
+   "Block Island"
+  ],
+  "cities": [
+   [
+    "Arlington",
+    "MA"
+   ],
+   [
+    "Barnstable",
+    "MA"
+   ],
+   [
+    "Beverly",
+    "MA"
+   ],
+   [
+    "Boston",
+    "MA"
+   ],
+   [
+    "Brockton",
+    "MA"
+   ],
+   [
+    "Brookline",
+    "MA"
+   ],
+   [
+    "Cambridge",
+    "MA"
+   ],
+   [
+    "Everett",
+    "MA"
+   ],
+   [
+    "Framingham",
+    "MA"
+   ],
+   [
+    "Haverhill",
+    "MA"
+   ],
+   [
+    "Lawrence",
+    "MA"
+   ],
+   [
+    "Lowell",
+    "MA"
+   ],
+   [
+    "Lynn",
+    "MA"
+   ],
+   [
+    "Malden",
+    "MA"
+   ],
+   [
+    "Medford",
+    "MA"
+   ],
+   [
+    "Methuen",
+    "MA"
+   ],
+   [
+    "Newton",
+    "MA"
+   ],
+   [
+    "Peabody",
+    "MA"
+   ],
+   [
+    "Quincy",
+    "MA"
+   ],
+   [
+    "Revere",
+    "MA"
+   ],
+   [
+    "Salem",
+    "MA"
+   ],
+   [
+    "Somerville",
+    "MA"
+   ],
+   [
+    "Waltham",
+    "MA"
+   ],
+   [
+    "Weymouth",
+    "MA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.001.2"
+  ]
+ },
+ {
   "slug": "2026-12-26-winter-storm-warning-sacramento-ca",
   "event": "Winter Storm Warning",
   "office": "Sacramento, CA",
@@ -51,7 +171,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb80c4a7a66bd482775dcd1565a3b44aecbfed32.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb80c4a7a66bd482775dcd1565a3b44aecbfed32.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb80c4a7a66bd482775dcd1565a3b44aecbfed32.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5745a9304c2bdd3c49151b5e52b6d99cf45b911.002.1"
   ]
  },
  {
