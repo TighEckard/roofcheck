@@ -1598,13 +1598,16 @@ for _f in sorted(_glob.glob(os.path.join(ROOT, "tools", "cityfacts", "*.json")))
     _d = json.load(open(_f, encoding="utf-8"))
     CITYFACTS.setdefault(_d["key"], {}).update({k: v for k, v in _d.items() if k != "key"})
 
+import staterules  # statewide permit rules shown next to what a town page says
+
 def permits_html(c, st):
     """Researched permit/code facts for a city (tools/cityfacts.json), each set tied to an official source."""
     f = CITYFACTS.get(f"{c}|{st}")
     if not f or not f.get("facts"): return ""
     lis = "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in f["facts"])
     return (f'<h2 id="permits">Roof permits and local rules in {c}</h2><p>{("Reroofs around " + c + " are handled by the " + html.escape(f["office"]) + ". What its published rules say:") if f.get("office") else ("What " + html.escape(f["src_name"]) + " says about reroofs in " + c + ":")}</p><ul>{lis}</ul>'
-            f'<p class="small">Source: <a href="{html.escape(f["src"])}" rel="nofollow noopener">{html.escape(f["src_name"])}</a>'
+            + (f"<p>{staterules.HTML[st]}</p>" if st in staterules.HTML else "")
+            + f'<p class="small">Source: <a href="{html.escape(f["src"])}" rel="nofollow noopener">{html.escape(f["src_name"])}</a>'
             + (f'; <a href="{html.escape(f["src2"])}" rel="nofollow noopener">{html.escape(f["src2_name"])}</a>' if f.get("src2") else "")
             + f'. Rules change; confirm with the office before work starts, and if your job needs a permit, make sure your roofer pulls it. See <a href="/roof-replacement-permit/">roof replacement permits</a>.</p>')
 
