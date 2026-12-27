@@ -1259,9 +1259,10 @@ QUOTE_FAQ = [
  ("Does it cost anything?", "No. The inspection and quote are free, and you never pay Bedrock Roof. Roofers may pay us for introductions."),
  ("Can I say no?", "Yes. You don't have to hire anyone. To stop hearing from us or the roofer, reply STOP to a text or tell the caller you're not interested."),
 ]
-# The page's own <style> keeps the "Next" button on a phone's first screen without changing site.css (its hash is on every page).
-quotes = f"""<style>.qfaq{{padding:24px 4px 0}}.qfaq h2{{font-size:20px;margin:0 0 4px}}.qfaq h3{{font-size:16px;margin:14px 0 2px}}.qfaq p{{margin:0;color:var(--mut);font-size:15px}}
-@media(max-width:760px){{.phero.short{{padding:14px 0}}.phero.short h1{{margin:0}}.phero.short .sub{{display:none}}.qwrap{{padding-top:14px}}}}</style>
+# The page's own <style> keeps the "Next" button on a phone's first screen without changing site.css (its hash is on every page). es.py uses it too.
+QUOTE_CSS = """<style>.qfaq{padding:24px 4px 0}.qfaq h2{font-size:20px;margin:0 0 4px}.qfaq h3{font-size:16px;margin:14px 0 2px}.qfaq p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:760px){.phero.short{padding:14px 0}.phero.short h1{margin:0}.phero.short .sub{display:none}.qwrap{padding-top:14px}}</style>"""
+quotes = f"""{QUOTE_CSS}
 <section class="phero short"><div class="wrap narrow"><h1>Get a free roof quote</h1><p class="sub">Tell us what you need and a local roofer will reach out.</p></div></section>
 <div class="wrap qwrap"><div>{form('Tell us about your roof', 'g').replace('Takes about 30 seconds.', 'Takes about a minute.')}
 <section class="qfaq"><h2>Before you send it</h2>{"".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in QUOTE_FAQ)}</section></div>

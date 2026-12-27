@@ -318,8 +318,19 @@ def build(b):
         "¿Techo nuevo, reparación o daños por tormenta? Pida gratis una inspección y cotización a un techero local en cualquier parte de EE. UU. Atención en español.",
         home, [SVC, b.faq_schema(HOME_FAQ)], en="/"), "0.9"))
 
-    quotes = f"""<section class="phero short"><div class="wrap narrow"><h1>Pida su cotización gratis de techo</h1><p class="sub">Gratis para dueños de casa y sin compromiso. Toma un minuto.</p></div></section>
-<div class="wrap qwrap">{form('Cuéntenos sobre su techo', 'g')}
+    # Same layout and answers as QUOTE_FAQ in build.py (no solar line: the Spanish form has no solar option).
+    quote_faq = [
+     ("¿Quién se comunicará conmigo?", "Un techero independiente que atiende su código postal, por llamada, mensaje de texto o correo. Bedrock Roof también puede comunicarse con usted sobre su solicitud. Si no encontramos un techero en su zona, se lo diremos."),
+     ("¿Cuántas compañías reciben mi número?", "Tratamos de enviarlo a un solo techero local, no a una lista larga. No vendemos su información a listas de mercadeo."),
+     ("¿Tiene algún costo?", "No. La inspección y la cotización son gratis, y usted nunca le paga a Bedrock Roof. Los techeros pueden pagarnos por las referencias."),
+     ("¿Puedo decir que no?", "Sí. No tiene que contratar a nadie. Para que no lo contactemos más, ni nosotros ni el techero, responda STOP a un mensaje de texto o dígale a quien le llame que ya no le interesa."),
+    ]
+    # Spanish runs longer: keep the heading and the "next" button on one line on phones.
+    es_css = "<style>@media(max-width:760px){.phero.short h1{font-size:clamp(18px,5.35vw,28px)}.qform [data-next]{font-size:clamp(14px,4vw,17px);padding-left:8px;padding-right:8px}}</style>"
+    quotes = f"""{b.QUOTE_CSS}{es_css}
+<section class="phero short"><div class="wrap narrow"><h1>Pida su cotización gratis de techo</h1><p class="sub">Díganos qué necesita y un techero local se comunicará con usted.</p></div></section>
+<div class="wrap qwrap"><div>{form('Cuéntenos sobre su techo', 'g').replace('Toma unos 30 segundos.', 'Toma alrededor de un minuto.')}
+<section class="qfaq"><h2>Antes de enviar</h2>{"".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in quote_faq)}</section></div>
 <aside class="side"><h3>Qué pasa después</h3><ol><li>Enviamos su solicitud a un techero independiente que atiende su código postal y le avisamos que prefiere español.</li><li>El techero le llama o le escribe para hacer una cita de inspección gratis.</li><li>Recibe una cotización por escrito y decide con calma.</li></ol>
 <p class="small">Bedrock Roof es un servicio de referencias, no un contratista de techos. <a href="/es/como-funciona/">Cómo funciona</a>.</p>{pic(P['crew1'], 'Techeros instalando tejas', 720, 0.66)}</aside></div>"""
     out.append(("/es/cotizacion/", page("/es/cotizacion/", "Pida su Cotización Gratis de Techo | Bedrock Roof",
