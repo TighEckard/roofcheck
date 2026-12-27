@@ -10,9 +10,17 @@ ask_invalid, ask_submit_attempt, ask_submitted, ask_failed (plus quote_submitted
 Solar flag (2026-12-19): "solar" chip + "also interested in solar" checkbox -> email subject/Supabase name SOLAR,
 source ends "|solar=1", Clarity ask_solar_selected / ask_solar_lead_submitted.
 Prefilled links (2026-12-25): /ask/?src=fb-dm&zip=08002&k=leak (k = a NEEDS key below; never put a name, phone or notes in a
-link). Clarity ask_prefill. The thank-you box offers a neighbor link, /ask/?src=neighbor (RTshare in site.js, share_neighbor).
+link). Clarity ask_prefill.
+Town links (2026-12-27): /ask/?src=fb-dm&c=cherry-hill-nj&k=leak (c = the /roofers/ slug). The page then says "Roof help in
+Cherry Hill, NJ", needs no ZIP, and lists that town's sourced permit answer and local notes under the form, so a stranger who
+got the link in a chat sees it is about their town. Data: /ask/towns/<state>.json, written by write_extra from tools/cityfacts.
+Clarity: ask_town_shown, ask_town_link, ask_town_submitted, tag ask_town.
+ The thank-you box offers a neighbor link, /ask/?src=neighbor (RTshare in site.js, share_neighbor).
 """
-import hashlib, os
+import hashlib, json, os
+
+import permitfindings as pf
+import staterules
 
 PATH = "/ask/"
 
@@ -36,6 +44,7 @@ CSS = """body{background:#f3f5f8}.ask{max-width:520px;margin:0 auto;padding:18px
 .ask .trust{list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:#4a5566}.ask .trust li{margin:6px 0}.ask .trust li:before{content:"\\2713  ";color:#1f7a4d;font-weight:800}
 .ask .pf{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#eef3fa;border-radius:9px;padding:6px 6px 6px 12px;font-weight:700;font-size:15px;color:#12294a}.ask .pf[hidden],.ask .short .pfh{display:none}
 .ask .pf button{border:0;background:none;font:inherit;font-weight:600;color:#1c3a66;text-decoration:underline;padding:8px;cursor:pointer}
+.ask .town{margin:18px 0 0;background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:16px}.ask .town h2{font-size:18px;margin:0 0 8px}.ask .town ul{margin:0;padding-left:18px;font-size:15px}.ask .town li{margin:8px 0}.ask .town[hidden]{display:none}
 .ask .solchk{display:flex;margin-top:14px}.ask .foot2{margin-top:22px;font-size:12.5px;color:#5f6a7a;text-align:center}.ask .foot2 a{color:#5f6a7a}"""
 
 
@@ -50,7 +59,7 @@ def body(b):
 <label class="solchk"><input type="checkbox" name="sol" value="1"><span>Also interested in solar panels? <span class="opt">(we can pass it to one solar installer too)</span></span></label>
 <div class="pfh"><label for="ak_m">Tell us a little more <span class="opt">(optional)</span></label>
 <textarea id="ak_m" name="m" maxlength="600" placeholder="e.g. Water stain on the bedroom ceiling after last week's storm"></textarea>
-<label for="ak_z">ZIP code</label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201"></div>
+<label for="ak_z">ZIP code <span class="opt" id="ak_zo"></span></label><input type="text" id="ak_z" name="z" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75201"></div>
 <label for="ak_p">Mobile number <span class="opt">or email below</span></label><input type="tel" id="ak_p" name="p" autocomplete="tel" placeholder="(555) 555-0123">
 <label for="ak_e">Email <span class="opt">(if you'd rather not give a number)</span></label><input type="email" id="ak_e" name="e" autocomplete="email" placeholder="you@example.com">
 <label for="ak_n">First name <span class="opt">(optional)</span></label><input type="text" id="ak_n" name="n" autocomplete="given-name" maxlength="40">
@@ -59,6 +68,7 @@ def body(b):
 <p class="fine">Free, no obligation. By sending, you agree that one local roofer (and, if you ask about solar, one solar installer) may call, text or email you about this request. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>
 <div class="okbox" hidden><h2>Got it, thank you!</h2><p>We're passing your request to a local roofer now. Expect a call or text from them soon (usually within one business day). If water is coming in, put a bucket under the drip and move valuables away from it.</p><p><a href="/emergency-roof-tarp/">How to tarp a roof until the roofer arrives</a></p></div>
+<section class="town" id="askt" hidden><h2></h2><ul></ul></section>
 <ul class="trust"><li>Free for homeowners and businesses</li><li>One local roofer, not a lead auction</li><li>Anywhere in the U.S.</li></ul>
 <p class="foot2"><a href="/">bedrockroof.com</a> &middot; <a href="/how-it-works/">How it works</a> &middot; <a href="/privacy/">Privacy</a></p></div>"""
 
@@ -78,7 +88,35 @@ def ask_page(b):
 """
 
 
+def towns(b):
+    """{state: {slug: [name, permit answer or 0, source name, source url, [local note headings]]}} for every live city page.
+    The permit answer is shown only where the official page plainly says yes or no (tools/permitfindings.py); a statewide rule wins."""
+    live = {p for p, _, _ in b.PAGES} | {p for p, _ in b.LOC}
+    out = {}
+    for u in live:
+        parts = u.strip("/").split("/")
+        if len(parts) != 2 or parts[0] != "roofers": continue
+        out[parts[1]] = None
+    res = {}
+    for (c, st) in b._POP:
+        slug = b.city_path(c, st).strip("/").split("/")[-1]
+        if slug not in out: continue
+        f = b.CITYFACTS.get(f"{c}|{st}") or {}
+        facts = [x.strip() for x in f.get("facts") or [] if x.strip()]
+        permit, name, src = 0, "", ""
+        if st in staterules.NOTE:
+            permit, name, src = staterules.NOTE[st], "N.J.A.C. 5:23-2.7", staterules.NJ_REG
+        elif facts and f.get("src") and f.get("faq") and pf.classify(facts, f"{c}|{st}") in ("yes", "no"):
+            permit, name, src = f["faq"].strip(), f.get("src_name") or f["src"], f["src"]
+        res.setdefault(st.lower(), {})[slug] = [f"{c}, {st}", permit, name, src, [n["h"] for n in f.get("notes") or [] if n.get("h")][:3]]
+    return res
+
+
 def write_extra(b, root):
     d = os.path.join(root, PATH.strip("/"))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(b.rebase(ask_page(b)))
+    td = os.path.join(d, "towns")
+    os.makedirs(td, exist_ok=True)
+    for st, t in towns(b).items():
+        json.dump(dict(sorted(t.items())), open(os.path.join(td, st + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
