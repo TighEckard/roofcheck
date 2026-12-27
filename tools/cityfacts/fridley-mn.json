@@ -1,0 +1,28 @@
+{
+ "key": "Fridley|MN",
+ "office": "City of Fridley (building permits)",
+ "src": "https://www.fridleymn.gov/permits",
+ "src_name": "City of Fridley, Permits",
+ "facts": [
+  "Roofing is on the city's list of residential and commercial projects that need a building permit.",
+  "Building permit applications are made online through the city's E-Permit portal.",
+  "All permits require inspections. Call 763-572-3604 at least 24 hours ahead and have the permit number ready.",
+  "Roofing contractors must hold a City of Fridley contractor license, which costs $35 and is valid for one year.",
+  "Homeowners may do their own work as long as they have the required permits."
+ ],
+ "faq": "Yes, Fridley lists roofing among the projects that need a building permit, and the job must be inspected.",
+ "notes": [
+  {
+   "h": "Two F-4 tornadoes in one evening in 1965",
+   "p": "On May 6, 1965, Fridley was hit twice in about an hour. The National Weather Service lists the first tornado from 7:06 to 7:21 p.m. It touched down in the southwestern corner of the city and ran 6.8 miles northeast into Blaine, killing 3 people and injuring 175. The second was on the ground from 8:14 to 9:02 p.m., crossing from Golden Valley through north Minneapolis into Fridley and on to Mounds View. That one killed 6. Both were rated F-4. No shingle is built to survive a direct hit of that strength, so there is little point paying extra for a roof sold as tornado proof. Money goes further on the parts that matter in ordinary thunderstorm wind: sound decking, the correct number of nails in the right place, and properly fastened starter strips along the eaves and gable ends. If your house dates from before 1965, ask the crew to look for patched or mismatched decking once the old shingles are off, and agree on a per-sheet price for replacing it beforehand.",
+   "src": "https://www.weather.gov/mpx/19650506_Twin_Cities_Tornadoes",
+   "src_name": "National Weather Service Twin Cities, May 6, 1965 Tornadoes"
+  },
+  {
+   "h": "A city-backed loan with no income ceiling",
+   "p": "Fridley's Housing and Redevelopment Authority has a home improvement loan that is run by the Center for Energy and Environment. The program page lists loans from $1,000 to $50,000, repaid over as long as 20 years, at fixed rates that start at 2 percent. Rates can change. There is no maximum income, which sets it apart from many repair programs. The home must be your primary residence and have one to four units, and approval depends on your credit. Most interior or exterior maintenance is eligible, but confirm that your roof project qualifies before you sign with anyone. Read the small print too: closing costs apply, the loan is secured by a mortgage on the house, and work has to be finished within 120 days of closing. Your money waits in escrow until the job is done, so a contractor who wants a large payment up front may be a poor fit. Funds are subject to availability, so ask about availability first, then collect licensed contractor bids for the application.",
+   "src": "https://www.mncee.org/fridley-home-improvement-loan",
+   "src_name": "Center for Energy and Environment, Fridley Home Improvement Loan"
+  }
+ ]
+}

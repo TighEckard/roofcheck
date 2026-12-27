@@ -1,0 +1,27 @@
+{
+ "key": "Eagle Mountain|UT",
+ "office": "Eagle Mountain City Building Department",
+ "src": "https://eaglemountain.gov/wp-content/uploads/2026/08/WHAT-REQUIRES-A-BUILDING-PERMIT.pdf",
+ "src_name": "Eagle Mountain City, What Requires a Building Permit",
+ "facts": [
+  "The city's list of structural work that needs a permit includes \"Roof structure modifications (Re-roof)\".",
+  "Work that is not on the exempt list generally requires a permit, subject to city ordinances and state amendments.",
+  "Painting, tiling and similar finish work are exempt.",
+  "The Building Department answers permit questions at 801-789-6614."
+ ],
+ "faq": "Most likely yes: Eagle Mountain lists \"Roof structure modifications (Re-roof)\" among the work that needs a building permit, so confirm your job with the Building Department at 801-789-6614 before it starts.",
+ "notes": [
+  {
+   "h": "Design wind of 100 to 105 mph, and ice shield is a yes",
+   "p": "Eagle Mountain publishes the numbers its builders must design to, and a few belong in your roofing quote. Houses are designed for wind of 100 to 105 mph, while accessory buildings are held to 115 mph. The city assumes exposure category C, the one used for open ground with few obstructions, unless someone justifies another for the site. Ice shield underlayment is marked simply \"yes\". Snow load for a house is not a single citywide figure, because the city sends you to Utah's snow load website for it. Put this to work when you compare bids. Ask each roofer to write down the wind rating of the exact shingle and the number of nails per shingle that rating depends on. Have the ice shield listed as its own line, with how far it runs up from the eave. If you are also covering a detached garage or shop, mention the higher figure for accessory buildings, since a crew may plan to use the same fastening on both. Anyone switching to a heavier material should ask whether the framing needs an engineer's review.",
+   "src": "https://eaglemountain.gov/building-design-criteria/",
+   "src_name": "Eagle Mountain City, Building Design Criteria"
+  },
+  {
+   "h": "A windy night in May 2024 when fire moved house to house",
+   "p": "Crews reached a burning home in Eagle Mountain at around 1:30 a.m. on Sunday, May 5, 2024. Strong wind pushed the flames to the neighbors, and by the end two houses were destroyed and two more were damaged. Nobody was hurt, and firefighters from several departments kept the rest of the block from burning. The cause was still being investigated when the story ran, and the report does not describe the roofs involved. Even so, it is a fair prompt to ask about fire when you replace yours. Roof coverings are tested as Class A, B or C, with A the most resistant, and many fiberglass asphalt shingles, concrete tiles and metal systems can meet Class A. Some reach it only with a particular underlayment, so ask for the rating of the whole assembly in writing. Then look at the small openings. Metal mesh over attic vents, clean gutters and no gaps under the edge of a tile roof all give windblown embers fewer places to settle.",
+   "src": "https://www.ksl.com/article/51002293",
+   "src_name": "KSL, Eagle Mountain fire destroys two homes, damages two others"
+  }
+ ]
+}

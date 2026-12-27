@@ -101,6 +101,7 @@ READ = {
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),
     "Lakewood|WA": ("unclear", "2,100"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
+    "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
     "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
     # two Fairfax County pages disagree (see the city's first note)
     "Springfield|VA": ("unclear", "as work that does not need a permit"),
@@ -113,6 +114,7 @@ READ = {
     "Renton|WA": ("no", "when roof sheathing is replaced"), "Sammamish|WA": ("no", "like for like is exempt"), "Janesville|WI": ("no", "does not need one"),
     "Fairland|MD": ("no", "No Permits Required"), "North Bethesda|MD": ("no", "No Permits Required"), "Olney|MD": ("no", "most likely does not need"),
     "Edgewood|MD": ("no", "ordinary repair"),
+    "Spanaway|WA": ("no", "2 in 12"),
     # yes: a plain rule in wording the patterns miss
     "Joliet|IL": ("yes", "All roof work requires"), "Lowell|MA": ("yes", "need a building permit in Lowell"), "Paramus|NJ": ("yes", "projects that require a permit"),
     "Duncanville|TX": ("yes", "Shingle replacement is listed"), "Harrisburg|PA": ("yes", "need a building permit"), "Eau Claire|WI": ("yes", "requires a permit"),
@@ -120,6 +122,7 @@ READ = {
     "Junction City|KS": ("yes", "replacement or alteration of roof coverings"), "Baton Rouge|LA": ("yes", "required for reroofs"),
     "San Francisco|CA": ("yes", "required before installing"), "Thornton|CO": ("yes", "larger replacements do"),
     "Seguin|TX": ("yes", "work may not start until"), "Dodge City|KS": ("yes", "covers roofing along with"),
+    "Wilmette|IL": ("yes", "required for new roofing"), "Shaker Heights|OH": ("yes", "roof permit application goes to"), "Winona|MN": ("yes", "work cannot start without a permit"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 
