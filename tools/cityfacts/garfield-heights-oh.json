@@ -1,0 +1,26 @@
+{
+ "key": "Garfield Heights|OH",
+ "office": "City of Garfield Heights Building & Housing",
+ "src": "https://codelibrary.amlegal.com/codes/garfieldhts/latest/garfieldhts_oh/0-0-0-34475",
+ "src_name": "Garfield Heights Codified Ordinances, 1311.21 Fee Schedule",
+ "facts": [
+  "The city's fee schedule has a separate line for a roofing permit.",
+  "The roofing permit fee is $35 plus $5 for each $1,000 of job value.",
+  "At that rate, a roof valued at $10,000 would carry an $85 permit fee."
+ ],
+ "faq": "Garfield Heights has a roofing permit in its fee schedule, priced at $35 plus $5 per $1,000 of job value, but that schedule does not spell out which jobs need one, so check with Building & Housing before work starts.",
+ "notes": [
+  {
+   "h": "Exterior repair grants of up to $2,500",
+   "p": "Roofs were on the eligible list for the city's 2026 Exterior Home Repair Grant, which paid up to $2,500 toward work visible from the street. That application window ran from May 11 to June 24, 2026, so it has closed. The guidelines are still useful if the city offers another round. They covered owner-occupied homes with one to three units, lived in as a primary residence for at least a year, with insurance in force and property taxes current or on a payment plan. Owners paid 5% of the project cost plus anything above the grant. Two comparable estimates were required. Applications were scored, and a roof counted among the big-ticket items that could earn top marks for transforming a property. Timing was strict: a job begun before the application arrived did not qualify, and work had to wait for a Notice to Proceed. Selling within one year of receiving the money meant paying it all back. Call the Economic Development Office to ask about future funding before you sign anything.",
+   "src": "https://www.garfieldhts.org/DocumentCenter/View/3567/2026-Home-Repair-Grant-Program-Guidelines-II_Web-Posting-05-06-26-002",
+   "src_name": "City of Garfield Heights, 2026 Home Repair Grant Program Guidelines"
+  },
+  {
+   "h": "What August 6, 2024 did to the southern suburbs",
+   "p": "An EF-1 tornado crossed the suburbs south of Cleveland on the afternoon of August 6, 2024. The National Weather Service tracked it for 17 miles, from Brook Park through Parma Heights, Parma, Seven Hills, Independence and Valley View to Bedford, between 3:59 and 4:24 p.m. Peak winds were put at 104 mph and the path was up to 350 yards wide. In Brook Park it tore metal roofing off the recreation center. Garfield Heights is not on the list of places along that track. The city shows up on the storm page only in a photo caption, without a wind figure of its own. Farther east in Cuyahoga County, a separate burst of straight-line wind peaked at an estimated 90 mph, and falling trees struck a few houses. More than 400,000 residents across Northeast Ohio lost power that day. If your roof has gone unchecked since then, look in the attic for daylight or stains around the chimney and vents, and compare older photos of the slopes with how they look now.",
+   "src": "https://www.weather.gov/cle/event_20240806_severeweather",
+   "src_name": "National Weather Service Cleveland, August 6, 2024 Severe Weather"
+  }
+ ]
+}

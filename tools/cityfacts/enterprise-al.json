@@ -1,0 +1,28 @@
+{
+ "key": "Enterprise|AL",
+ "office": "City of Enterprise Department of Engineering Services & Public Works",
+ "src": "https://cms2.revize.com/revize/enterpriseal/Permit%20Requirements%20Revised%202026-10.pdf",
+ "src_name": "City of Enterprise, Permit Requirements (revised 2026-10)",
+ "facts": [
+  "A complete permit application for a roof, fence, pool or accessory structure must include a drawing showing the work and its cost.",
+  "Projects costing $5,000 or less pay a $56.27 issuance fee; above $5,000 the city adds $3.38 per $1,000 of construction cost.",
+  "Fees double when work starts before the permit is obtained.",
+  "Inspections are required in addition to the permit, and the permit holder has to contact the office to schedule them.",
+  "A residential repair contractor needs a City of Enterprise business license."
+ ],
+ "faq": "Enterprise's permit sheet says what a roof permit application must include, but it is unclear whether every re-roof needs one, so ask the city's Engineering Services office before work starts.",
+ "notes": [
+  {
+   "h": "The EF4 tornado of March 1, 2007",
+   "p": "A violent tornado struck Enterprise in the early afternoon of March 1, 2007. The National Weather Service in Tallahassee rated the tornado EF4, and its event page describes it as the only one of that strength on record in the office's warning area. The path was about 200 yards wide. It was first seen at the municipal airport, lifted for a short time, and then struck Enterprise High School about five minutes later. Homes on several downtown streets were damaged and fallen power lines blocked many roads. Nine people died in the city, eight of them students at the school. No ordinary house roof should be expected to stand up to a tornado like that, so a safe place to shelter comes before any shingle upgrade. For an older home near downtown, it is still reasonable to ask whether the roof framing was rebuilt after 2007 and whether any paperwork survives. If the deck is ever exposed during a re-roof, have someone photograph how the rafters are fastened to the walls.",
+   "src": "https://www.weather.gov/tae/event-20070301",
+   "src_name": "National Weather Service Tallahassee, March 1, 2007 event page"
+  },
+  {
+   "h": "Reading the city's permit sheet before you sign",
+   "p": "Enterprise revised its permit requirements sheet in October 2026, and it answers several money questions. The city has used the 2021 building codes since March 7, 2023. For a project over $5,000, the charge is a $56.27 issuance fee plus $3.38 for each $1,000 of construction cost, so a $10,000 job works out to roughly $90. A first reinspection is $50, and each later one of the same type doubles, which is a good reason to settle in the contract who pays if work fails. Siding, gutters, painting, flooring and drywall patching are treated as cosmetic and need no permit. Roofing is not named in that group, and the sheet tells people to call the office if they are unsure. Do that with your address and a short description of the job, and note the date and the answer. A bid that bundles gutters with a new roof should list the two separately, because the city may treat them differently.",
+   "src": "https://cms2.revize.com/revize/enterpriseal/Permit%20Requirements%20Revised%202026-10.pdf",
+   "src_name": "City of Enterprise, Permit Requirements (revised 2026-10)"
+  }
+ ]
+}

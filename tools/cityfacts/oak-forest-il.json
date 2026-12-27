@@ -1,0 +1,28 @@
+{
+ "key": "Oak Forest|IL",
+ "office": "City of Oak Forest Building Department",
+ "src": "https://oak-forest.org/DocumentCenter/View/751/Roofing-Guide?bidId=",
+ "src_name": "City of Oak Forest, Roofing Guide",
+ "facts": [
+  "The residential roofing permit costs $235, which includes a $100 retainer that is refundable if the work passes inspection.",
+  "A completed application, a contractor registration and a signed contract or proposal are due before the permit is issued.",
+  "The old roof must be removed, not covered, if it already has two or more layers, is water-soaked or deteriorated, or has asphalt shingles with moderate to severe hail damage.",
+  "The city inspects the sheathing before underlayment goes on, then the flashing, then the finished roof. A re-inspection costs $60.",
+  "Ice barrier must run from the lowest roof edges to at least 24 inches inside the exterior wall line."
+ ],
+ "faq": "Oak Forest issues a residential roofing permit, listed at $235 including a $100 refundable retainer, and wants the application, contractor registration and signed contract before it is issued.",
+ "notes": [
+  {
+   "h": "Below 40 degrees, the city wants a signature",
+   "p": "Oak Forest has its own paperwork for winter roofing. Its cold-weather packet includes a notice in which the homeowner authorizes the job and acknowledges the drawbacks: shingles stiffen in the cold, most makers call for installation at 40°F or warmer, and a shingle that has not sealed is more likely to blow off. Sealing depends on sunlight, and industry advice in the packet says it typically takes a few weeks. Until then, dabs of asphalt roof cement can hold the shingles down. For laminated shingles the manufacturer's bulletin in the packet calls for four spots, set about an inch from the leading edge. Three-tab shingles get two spots on each tab. City rules in the same document require 24 hours' notice for inspections, a clean and dry deck, and proper flashing, with caulk ruled out as a substitute. If your old roof can safely wait, a spring date avoids most of this. If it cannot, get the hand-sealing written into the contract and ask how bundles will be kept warm.",
+   "src": "https://www.oak-forest.org/DocumentCenter/View/3995/Oak-Forest-Cold-Weather-Roofing-Requirements",
+   "src_name": "City of Oak Forest, Cold Weather Roofing Requirements"
+  },
+  {
+   "h": "The tornado near 159th Street",
+   "p": "One of the 32 tornadoes that the National Weather Service confirmed in its Chicago area during the July 15, 2024 derecho touched down in Oak Forest. It began just north of 159th Street near Rob Roy Drive and seems to have ended before reaching Central Avenue. The damage zone was narrow, taking in trees and some homes, mainly along Brookwood and Arroyo Drives. Surveyors noted shingle and fascia damage. At one house west of Arroyo Drive, fencing, siding and gutters were hurt and a rear window broke, which they judged consistent with high-end EF-0 winds. Scattered damage in a nearby supermarket parking lot was put down to straight-line wind instead. The 32 tornadoes set a record for a single event in that office's area. Owners on those blocks who only patched things at the time may want a closer look at the eaves, where loose fascia can let water in behind the gutter. Buyers can ask sellers what was repaired after July 2024 and whether receipts exist.",
+   "src": "https://www.weather.gov/lot/2024_07_15_Derecho",
+   "src_name": "National Weather Service Chicago, July 15, 2024 Derecho"
+  }
+ ]
+}

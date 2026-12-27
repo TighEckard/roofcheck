@@ -119,6 +119,7 @@ READ = {
     "Long Branch|NJ": ("yes", "needing a building"), "The Colony|TX": ("yes", "required for roof replacement"), "Petaluma|CA": ("yes", "requires a building permit"),
     "Junction City|KS": ("yes", "replacement or alteration of roof coverings"), "Baton Rouge|LA": ("yes", "required for reroofs"),
     "San Francisco|CA": ("yes", "required before installing"), "Thornton|CO": ("yes", "larger replacements do"),
+    "Seguin|TX": ("yes", "work may not start until"), "Dodge City|KS": ("yes", "covers roofing along with"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 
