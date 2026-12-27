@@ -1,0 +1,27 @@
+{
+ "key": "Fitchburg|WI",
+ "office": "City of Fitchburg Building Inspection Department",
+ "src": "https://www.fitchburgwi.gov/157/Permit-Applications-Requirements",
+ "src_name": "City of Fitchburg, Permit Requirements",
+ "facts": [
+  "Re-roofing is on the city's list of work that needs a permit and inspections, whether the old roof is torn off or overlaid.",
+  "Re-roofs are given as an example of minor work under the Alterations and Repairs to Existing Buildings permit application.",
+  "The exemption for maintenance repairs costing $2,000 or less does not cover work on the permit-required list, and re-roofing is on that list.",
+  "For questions about whether a project needs a permit, the page gives Building Inspection's number, 608-270-4260."
+ ],
+ "faq": "Yes. The City of Fitchburg lists re-roofing, including tear-off or overlay, among the work that requires a permit and inspections.",
+ "notes": [
+  {
+   "h": "Working out the permit cost from the 2026 schedule",
+   "p": "Fitchburg's 2026 fee schedule has no separate line for a new roof. The nearest heading is residential alterations and repairs, where the building fee is 1.0% of the construction cost with a minimum of $125. On that line, a $12,000 job would come to $120, so the $125 minimum would apply, and a $20,000 job would come to $200. The schedule also shows a zoning fee under the same heading, so ask Building Inspection which charges apply to a plain re-roof before you write the figure into your budget. Skipping the permit is the expensive route. Work that starts first draws a delinquent penalty equal to the permit fee, and inspecting work done without a permit is $100, compared with $75 for an ordinary additional inspection. When you compare bids, see whether the permit is included in the price or listed as an extra, and get the permit number before the first shingle comes off. Jobs planned for a later year should be checked against that year's schedule.",
+   "src": "https://www.fitchburgwi.gov/DocumentCenter/View/28831/FEESCHED_2025",
+   "src_name": "City of Fitchburg Building Inspection Department, 2026 Permit Fee Schedule"
+  },
+  {
+   "h": "Nearly half the homes date from 1970 to 1999",
+   "p": "Fitchburg is a fairly young city in housing terms. The final draft of its 2026 housing study says nearly half of all units were built between 1970 and 1999, and more than 40% in the last 25 years. Detached houses make up about 45% of the stock, while buildings with 20 or more units are the second most common type at around 30%. Renters occupy 54.1% of homes and owners 45.9%, based on the 2023 American Community Survey. What does that mean for a roof? In a 1970s or 1980s house, find out how many times it has been covered and whether an older layer is still underneath. In a newer subdivision the roof may be the original one, and houses finished in the same year may need replacing around the same time, so comparing notes with neighbors is sensible. Condo owners should read the association documents first to see who is responsible for the roof. The study also recommends a rehabilitation loan program for homeowners, but a recommendation is not an open program, so ask the city where it stands.",
+   "src": "https://www.fitchburgwi.gov/DocumentCenter/View/29744/Final-Draft-Fitchburg-Housing-Plan",
+   "src_name": "City of Fitchburg, 2026 Comprehensive Housing Study and Action Plan (final draft)"
+  }
+ ]
+}

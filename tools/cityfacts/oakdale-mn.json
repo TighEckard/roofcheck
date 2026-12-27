@@ -1,0 +1,34 @@
+{
+ "key": "Oakdale|MN",
+ "office": "City of Oakdale",
+ "src": "https://www.oakdalemn.gov/DocumentCenter/View/7555/Roofing-Handout-PDF",
+ "src_name": "City of Oakdale, Roofing Handout",
+ "facts": [
+  "A building permit is required for roofing work beyond a simple repair, which the city defines as one square or less of material.",
+  "Roofing contractors must hold a state contractor's license.",
+  "One existing layer of asphalt shingles may be covered with a second layer; otherwise the old roof covering has to come off first.",
+  "Roof replacements need an underlayment inspection and a final inspection.",
+  "An ice barrier is required on all roofs except unheated detached accessory buildings, and must reach at least 24 inches inside the exterior wall line."
+ ],
+ "faq": "Yes, Oakdale requires a building permit for roofing work beyond a simple repair, meaning anything over one square of material.",
+ "notes": [
+  {
+   "h": "Photos can stand in for one inspection",
+   "p": "Oakdale gives roofers two ways to clear the underlayment check. An inspector can look at it on site, or the pictures can be emailed to permits@oakdalemn.gov. The set has to show clean decking, the weather-resistive barrier and the front of the house. A final visit still takes place once the job is finished and the pictures are in. Ask for copies of whatever is sent, because they record the parts of the roof you will never see again. The handout is also specific about airflow. Enclosed attics and rafter spaces need at least 1 square foot of ventilation for every 300 square feet of roof area, and between 40% and 50% of it belongs in the upper part of the roof. Conditioned garages need venting as well. A bid that adds ridge or box vents without mentioning the soffits may miss that balance, so ask how the numbers were worked out. Ice barrier can be a self-adhering sheet or two layers of underlayment cemented together; find out which one you are paying for.",
+   "src": "https://www.oakdalemn.gov/DocumentCenter/View/7555/Roofing-Handout-PDF",
+   "src_name": "City of Oakdale, Roofing Handout"
+  },
+  {
+   "h": "Many houses share the same few decades",
+   "p": "A housing study prepared for Oakdale describes a city that mostly filled in over a short span. The bulk of its development came between the 1980s and the early 2000s, then building slowed sharply. Detached single-family houses, 53% of all units, were mostly built from 1960 to 2000. Townhomes make up another 21% and mostly date from 1980 to 2000. Few of those roofs are likely to be originals, so the useful question is when the last replacement happened and whether it went over old shingles. Look for a past permit, or check the edge of the roof for a double layer. Townhome owners should find out whether an association handles the exterior before calling anyone. The study's resident survey also found that cost and condition were the two biggest concerns people had about their homes. It points to rehab loans from the Washington County CDA, which are worth a call if a roof bill is more than you can manage. Confirm present terms with the agency, since the study does not set them out.",
+   "src": "https://www.oakdalemn.gov/DocumentCenter/View/8548/Oakdale-Housing-Study",
+   "src_name": "City of Oakdale, Oakdale Housing Study"
+  },
+  {
+   "h": "Breakfast-time hail in July 2009",
+   "p": "Hail usually gets blamed on hot afternoons, yet the eastern Twin Cities were pelted during the morning commute on July 24, 2009. Storms formed around 7 a.m. over Anoka and Chisago Counties and slid southeast, reaching Maplewood, North St. Paul and Oakdale by 8:30. The state climate office logged one Oakdale report, at 8:37 a.m., when law enforcement saw hail of about 0.88 inch near Highway 5 and Helmo and near the 694 interchange. Neighboring reports were bigger. Maplewood had a 1.75-inch stone, while North St. Paul and Woodbury reached 1.25 inches and 1 inch. Within half an hour, wind had knocked down trees and power lines at the edge of Cottage Grove. The Oakdale entry mentions no damage to buildings. Still, the spread of sizes shows why a report from the next town over cannot settle what happened on your street. After hail, check soft metal such as vent caps and flashing for fresh dents, and note which slopes faced the storm.",
+   "src": "https://www.dnr.state.mn.us/climate/journal/090724_hail.html",
+   "src_name": "Minnesota DNR State Climatology Office, Large Hail in Eastern Twin Cities: July 24, 2009"
+  }
+ ]
+}
