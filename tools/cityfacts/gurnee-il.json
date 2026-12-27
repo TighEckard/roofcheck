@@ -1,0 +1,29 @@
+{
+ "key": "Gurnee|IL",
+ "office": "Village of Gurnee Building Department",
+ "src": "https://gurnee.il.us/government/departments/community-development/building-safety/applications/roofs",
+ "src_name": "Village of Gurnee, Building Safety, Roofing Requirements",
+ "facts": [
+  "One new layer of asphalt or fiberglass shingles may go over an existing asphalt or fiberglass roof.",
+  "New asphalt or fiberglass shingles may not be laid over wood shingles or shakes, and a second layer of wood shingles or shakes is not permitted.",
+  "Shingles must weigh roughly 235 pounds per square, or be equivalent.",
+  "Asbestos-cement shingles are prohibited.",
+  "Homeowners association or architectural review approval is needed where it applies.",
+  "Inspections are booked with the Building Department at 847-599-7550, with at least 24 hours' notice and the building permit number at hand."
+ ],
+ "faq": "Gurnee lists its roofing requirements among its building permit pages and asks for a permit number when you book an inspection, so call the Building Department at 847-599-7550 before work starts.",
+ "notes": [
+  {
+   "h": "Papers a roofer must file with the village",
+   "p": "Gurnee checks the roofer before it lets go of the permit. Contractors have to be registered with the Building Department first, and for roofers that means two documents: a copy of a current State of Illinois roofing license, and a certificate showing at least $500,000 in general liability insurance with the village named as certificate holder. There is no registration form and no registration fee, so a bidder has little excuse for putting it off. The village page lists a $10,000 bond too, but under work in the public right-of-way, not under roofers. For a homeowner, this makes a handy test while comparing bids. Ask each company whether its license and certificate are already on file in Gurnee, then ring 847-599-7550 and see if the village agrees. A company that suggests you skip the permit is also asking you to skip this check. The certificate names the village, so request a separate copy for your own records.",
+   "src": "https://www.gurneeil.gov/departments/community_development/contractor_requirements.php",
+   "src_name": "Village of Gurnee, Contractor Requirements"
+  },
+  {
+   "h": "Ice barrier: the village wrote \"Yes\"",
+   "p": "When Gurnee adopted the 2012 residential code, it had to fill in a table of local climate values. Beside ice barrier underlayment the entry is a plain yes. The same table sets ground snow load at 30, wind speed at 90 mph and weathering at severe. The ordinance was approved on June 18, 2012, and we saw no village changes to the code's roofing chapter in it. Those values are now old. Gurnee may have moved to a later code, and later codes can state wind differently, so have the Building Department confirm what applies to your job. The ice entry is still a useful thing to carry into a bid meeting. The barrier is hidden once shingles are on, so ask for the product name, how far up from the eave it will run, and a photo before it is covered. A bid that says only \"felt\" at the eaves deserves a follow-up question.",
+   "src": "https://gurnee.il.us/docs/default-source/building-department-files/2012_irc.pdf?sfvrsn=0",
+   "src_name": "Village of Gurnee, ordinance adopting the 2012 residential code (June 2012)"
+  }
+ ]
+}
