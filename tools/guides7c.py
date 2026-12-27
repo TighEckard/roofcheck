@@ -20,6 +20,10 @@ UF_SOF = _a("https://floridabuilding.org/FBC/commission/FBC_0812/HRAC/Task_5_Fin
 JLC_SOF = _a("https://www.jlconline.com/how-to/exteriors/securing-soffits_o", "Journal of Light Construction, Securing Soffits")
 HG_DECK = _a("https://homeguide.com/costs/cost-to-replace-roof-decking", "HomeGuide, roof decking replacement cost")
 ANGI_DECK = _a("https://angi.com/articles/roof-sheathing-cost.htm", "Angi, roof sheathing cost (2026)")
+TOH_SKY = _a("https://www.thisoldhouse.com/windows/skylight-installation-cost", "This Old House, skylight cost (2026)")
+DOE_SKY = _a("https://www.energy.gov/energysaver/skylights", "U.S. Department of Energy, skylights")
+IRS_25C = _a("https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb", "IRS, energy credit changes")
+ARMA_CLEAN = _a("https://www.asphaltroofing.org/algae-moss-prevention-cleaning-asphalt-roofing-systems/", "Asphalt Roofing Manufacturers Association")
 ANGI_CLEAN = _a("https://www.angi.com/articles/what-does-roof-cleaning-cost.htm", "Angi, roof cleaning cost (2026 data)")
 HA_CLEAN = _a("https://homeadvisor.com/cost/cleaning-services/clean-a-roof", "HomeAdvisor, roof cleaning cost")
 
@@ -334,18 +338,38 @@ G7C = [
 <tr><td>Tubular</td><td>$450&ndash;$1,150</td><td>Small tube that brings daylight into halls and baths</td></tr>
 <tr><td>Ventilating</td><td>$400&ndash;$2,000</td><td>Opens manually or with a motor for airflow</td></tr></tbody></table>
 <p>{_src(HA_SKY)} Extras: steep roofs can add up to 20%, hard access up to 30% of labor, motors $350 to $700, frame repair $150 to $600, and permits $100 to $500. {_src(HA_SKY)}</p>
+<h2>Skylight prices by size (unit only)</h2>
+<p>2026 estimates for the skylight itself, before labor. The rough-opening size is usually on a label inside the frame.</p>
+<table><thead><tr><th>Size</th><th>Range</th><th>Average</th></tr></thead><tbody>
+<tr><td>25 x 25 in</td><td>$150&ndash;$500</td><td>$325</td></tr>
+<tr><td>25 x 41 in</td><td>$300&ndash;$600</td><td>$450</td></tr>
+<tr><td>25 x 57 in</td><td>$300&ndash;$800</td><td>$550</td></tr>
+<tr><td>33 x 49 in</td><td>$300&ndash;$1,000</td><td>$650</td></tr>
+<tr><td>49 x 49 in</td><td>$500&ndash;$1,900</td><td>$1,200</td></tr></tbody></table>
+<p>{_src(TOH_SKY)} Replacing with the same size is the cheap route. A bigger opening means cutting framing, a new shaft and drywall work.</p>
+<h2>Can you replace just the glass?</h2>
+<p>Sometimes. If the frame and flashing are sound and the maker still sells the glass unit, a glass-only swap avoids touching the roof. Material prices run about $200 to $1,500 for tempered glass and $300 to $3,500 for double-paned glass, so on an older unit the whole skylight can cost less than its glass. Skylight glass has to be safety glazing, meaning tempered or laminated. {_src(TOH_SKY, DOE_SKY)}</p>
 <h2>Reflash or replace?</h2>
 <ul><li><b>Reflash</b> if the skylight is fairly new, the glass seal is intact and the leak is at the flashing.</li>
 <li><b>Replace</b> if it's 15+ years old, the glass is fogged between panes, the frame is rotted, or it's cracked. Angi puts typical skylight repairs around $900 and replacement around $1,500. {_src(ANGI_SKY)}</li></ul>
 <p>See <a href="/skylight-leak/">skylight leaks</a>.</p>
 <h2>During a roof replacement</h2>
-<p>With the shingles already off, a roofer can install a new skylight with its own flashing kit cleanly. Reusing an old skylight under a new roof risks leaks and tearing into new shingles later. Ask for skylights as a separate line on the estimate.</p>
+<p>With the shingles already off, a roofer can install a new skylight with its own flashing kit cleanly. Reusing an old skylight under a new roof risks leaks and tearing into new shingles later. Ask for skylights as a separate line on the estimate, with the brand, size, glass type and flashing kit written down.</p>
+<h2>Picking the replacement</h2>
+<ul><li><b>Size:</b> the Department of Energy suggests keeping skylight area under 5% of the floor area in rooms with many windows, and under 15% in rooms with few. For a 200 sq ft room that's 10 to 30 sq ft.</li>
+<li><b>Direction:</b> north-facing gives steady, cool light. East brings morning sun, west brings hot afternoon sun, and south gives the most winter warmth but often too much summer heat.</li>
+<li><b>Glass or plastic:</b> plastic costs less and resists breaking, but it scratches and can yellow. Glass lasts longer and doesn't discolor. A low-e coating cuts heat gain.</li>
+<li><b>Leak protection:</b> it should sit above the roof surface on a curb with flashing, with waterproof membrane lapped under the roofing around it. The shaft through the attic needs insulation and air sealing, or you may see condensation that looks like a leak.</li></ul>
+<p>{_src(DOE_SKY)}</p>
+<h2>Is there a tax credit for a new skylight?</h2>
+<p>Not a federal one for work done now. The energy efficient home improvement credit (25C), which used to cover qualifying skylights, isn't allowed for anything placed in service after December 31, 2025. {_src(IRS_25C)} Your utility may still offer a rebate for ENERGY STAR models.</p>
 <h2>Removing a skylight</h2>
 <p>If a skylight leaks often and you don't need the light, a roofer can remove it and deck over the opening during a reroof. Angi puts removing an old skylight at about $50 to $200 before the deck and shingle work. {_src(ANGI_SKY)}</p>
 <h2>Get a quote</h2>
 <p><a href="#quote">Request a free inspection and quote</a> through Bedrock Roof.</p>""",
  "Skylight replacement", "home4",
  [("How much does it cost to replace a skylight?", "HomeAdvisor's 2024 data shows about $923 on average, usually $454 to $1,460, depending on type, size and roof access."),
+  ("Can I replace just the skylight glass?", "Sometimes, if the frame and flashing are sound and the maker still sells the glass unit. Tempered glass runs about $200 to $1,500 and double-paned glass $300 to $3,500 for materials, so compare it with a whole new skylight."),
   ("How long do skylights last?", "Typically about 15 to 20 years before seals and flashing fail."),
   ("Should I replace my skylight when I replace my roof?", "If it's more than about 15 years old, usually yes. It's easier and cheaper to install new flashing while the shingles are off."),
   ("Can a skylight be removed and roofed over?", "Yes. A roofer can remove it, frame and deck the opening, and shingle over it, often during a reroof.")],
@@ -515,14 +539,31 @@ G7C = [
 <tr><td>Low pressure</td><td>Wood, slate</td><td>$600&ndash;$1,100</td></tr>
 <tr><td>High pressure</td><td>Metal</td><td>$350&ndash;$700</td></tr></tbody></table>
 <p>{_src(ANGI_CLEAN)}</p>
+<h2>Roof cleaning cost by roof size</h2>
+<table><thead><tr><th>Roof area</th><th>Typical cost</th></tr></thead><tbody>
+<tr><td>1,000 sq ft</td><td>$200&ndash;$600</td></tr>
+<tr><td>1,500 sq ft</td><td>$300&ndash;$900</td></tr>
+<tr><td>2,000 sq ft</td><td>$400&ndash;$1,200</td></tr>
+<tr><td>2,500 sq ft</td><td>$500&ndash;$1,500</td></tr>
+<tr><td>3,000 sq ft</td><td>$600&ndash;$1,800</td></tr></tbody></table>
+<p>Use roof area, not floor area: slopes and overhangs make the roof bigger than the house below it. Steep pitches, three-story homes, heavy buildup and landscaping that has to be covered push the price up. Labor can be up to 90% of the bill. {_src(ANGI_CLEAN)}</p>
+<h2>How to clean a shingle roof: the shingle makers' method</h2>
+<p>The Asphalt Roofing Manufacturers Association publishes the method most shingle makers point to. Use it to check what a cleaning company plans to do:</p>
+<ol><li>Mix laundry-strength liquid chlorine bleach and water, half and half.</li>
+<li>Spray it on and leave it 15 to 20 minutes, without letting it dry completely.</li>
+<li>Rinse well with low-pressure water.</li>
+<li>Protect plants and nearby surfaces from the runoff the whole time.</li></ol>
+<p>Moss lets go slowly. Once it's loose it can come off with a leaf blower, and thick growth may need more than one treatment. {_src(ARMA_CLEAN)} Don't scrape it or yank it off, since granules tend to come with it. Wet, treated shingles are very slippery, so this is a job for someone with fall protection.</p>
 <h2>Why not pressure wash shingles?</h2>
-<p>High pressure blasts off the protective granules, can lift shingles and force water underneath, and may void the shingle warranty. Soft washing uses a solution to kill algae and moss, then rinses gently.</p>
+<p>The manufacturers' association says never to use a pressure washer on asphalt shingles: it strips granules and very likely causes the roof to fail early. {_src(ARMA_CLEAN)} It can also lift shingles and push water underneath. Soft washing lets the solution do the work, then rinses gently.</p>
 <h2>What you're cleaning</h2>
 <ul><li><b>Black streaks</b> are usually algae, mostly cosmetic. See <a href="/roof-algae-black-streaks/">black streaks on the roof</a>.</li>
 <li><b>Moss</b> holds water and lifts shingles. See <a href="/moss-on-roof/">moss on roof</a>.</li>
 <li><b>Lichen</b> clings tightly and may need repeated treatment.</li></ul>
 <h2>How often</h2>
-<p>Angi suggests cleaning every 5 to 10 years, more often in humid, shady locations. {_src(ANGI_CLEAN)} Zinc or copper strips and trimming trees reduce regrowth.</p>
+<p>Angi suggests cleaning every 5 to 10 years, more often in humid, shady locations. {_src(ANGI_CLEAN)} In between, keep leaves and branches off the roof and trim back shade.</p>
+<h2>Do zinc or copper strips stop moss?</h2>
+<p>They help, but timing matters. The manufacturers' association recommends metal strips only when the roof is being replaced. Adding them to an existing roof leaves exposed nails or breaks the seal between shingles, and either one can start a leak. {_src(ARMA_CLEAN)} If you're due for a new roof soon, ask for strips or algae-resistant shingles in that bid.</p>
 <h2>Clean or replace?</h2>
 <p>Cleaning won't fix curling, missing or bald shingles. If the roof is near the end of its life, put the money toward a replacement with algae-resistant shingles. See <a href="/signs-you-need-a-new-roof/">signs you need a new roof</a>.</p>
 <h2>Get a roof inspection</h2>
@@ -530,6 +571,8 @@ G7C = [
  "Roof cleaning", "home2",
  [("How much does roof cleaning cost?", "HomeAdvisor puts the national average around $458, typically $295 to $622, or about $0.20 to $0.60 per square foot."),
   ("Is it safe to pressure wash a roof?", "Not for asphalt shingles. High pressure strips granules and can force water under shingles. Soft washing is the safe method."),
+  ("What do professionals use to clean roofs?", "For asphalt shingles, the manufacturers' method is a half-and-half mix of laundry-strength bleach and water, left 15 to 20 minutes and rinsed at low pressure."),
+  ("How much does it cost to clean a 2,000 square foot roof?", "About $400 to $1,200, according to Angi, more for steep roofs or heavy moss."),
   ("How often should a roof be cleaned?", "Every 5 to 10 years is common, more often in humid, shady areas."),
   ("Does roof cleaning extend roof life?", "Removing moss and debris helps prevent moisture damage, but cleaning won't fix worn-out shingles.")],
  "Costs, soft wash vs pressure wash and how often.",

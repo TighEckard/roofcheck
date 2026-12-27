@@ -1,0 +1,27 @@
+{
+ "key": "San Carlos|CA",
+ "office": "City of San Carlos Building Division",
+ "src": "https://www.cityofsancarlos.org/government/departments/community-development/building/building-permits",
+ "src_name": "City of San Carlos, Building Permits",
+ "facts": [
+  "The city's building permit page answers yes to the question of whether you need a permit to replace a roof.",
+  "It says most roofs are replaced by roofing contractors, who obtain the permit themselves.",
+  "Residential re-roofs must be at least \"B\" rated, and the page says no unrated roofing is allowed in California.",
+  "The Building Division phone number is 650-802-4261."
+ ],
+ "faq": "Yes, San Carlos requires a permit to replace a roof, usually pulled by the roofing contractor, and the new residential roof must be at least \"B\" rated.",
+ "notes": [
+  {
+   "h": "Most San Carlos homes date from 1940 to 1979",
+   "p": "Age is the first thing to know about a San Carlos house. The city's housing needs assessment says 73 percent of its units were built between 1940 and 1979, and only 27 percent since 1980. Detached single-family homes make up 68 percent of the 12,385 units counted in 2020. The same report names a new roof among the major jobs that housing more than 30 years old commonly needs. It also says the city believes most owners have kept up their homes, so an old house does not automatically mean an old roof. Look for the permit history on yours. If there is no record of a reroof, plan for surprises under the surface, such as earlier layers or decking that no longer suits the new material, and ask bidders to price those separately. Money is tight for some owners, and the city does not pay for home repairs directly. It refers residents to Rebuilding Together Peninsula, where low-income senior homeowners can apply for minor repair help. Ask that group whether roof work is covered right now.",
+   "src": "https://cms3.revize.com/revize/sancarlos/Document%20Center/Housing%20Element/03-Needs%20Assessment_Final.pdf",
+   "src_name": "City of San Carlos, Housing Element Needs Assessment"
+  },
+  {
+   "h": "Trees over the roof, and when the city wants a say",
+   "p": "A limb scraping the shingles is a roof problem and, in San Carlos, sometimes a permit question too. The city's storm page says owners may remove immediately hazardous branches without contacting the city. Bigger work is different. Major pruning, meaning 25 percent or more of a tree, may need an emergency pruning permit, and protected trees require an emergency request by email to the planning staff. Trees that are not protected can be pruned or removed without a permit. So walk the yard in early fall, before the rain, and sort out which trees are protected while there is still time to ask. If you are about to reroof, do the trimming first so falling wood does not land on new material. For water at ground level, the city offers sand and sandbags around the clock at its Corporation Yard, 1000 Bransten Road, while supplies last, with a limit of 10 bags per resident. Flooding, mudslides and downed trees go to 650-802-4140. For a life-threatening emergency, call 911 and leave the roof alone until it is safe.",
+   "src": "https://www.cityofsancarlos.org/residents/flood-storm-preparation",
+   "src_name": "City of San Carlos, Storm and Flood Preparation"
+  }
+ ]
+}

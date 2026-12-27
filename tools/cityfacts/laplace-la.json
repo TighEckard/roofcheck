@@ -1,0 +1,26 @@
+{
+ "key": "LaPlace|LA",
+ "office": "St. John the Baptist Parish Planning and Zoning",
+ "src": "https://www.sjbparish.gov/files/sharedassets/public/planning-amp-zoning/pzdisasterpermittingbrochure.pdf",
+ "src_name": "St. John the Baptist Parish, disaster permitting brochure",
+ "facts": [
+  "The parish's disaster permitting brochure, written for property in a declared damage area, lists structural work to a roof among jobs that need a permit.",
+  "The same brochure puts replacing shingles on its no-permit list, with a note that a permit may still be needed depending on the scope of work.",
+  "Planning and Zoning can be reached at (985) 651-5565."
+ ],
+ "faq": "It depends on the scope: the parish's disaster permitting brochure lists shingle replacement as work that may not need a permit and structural roof work as work that does, so call Planning and Zoning at (985) 651-5565 before you start.",
+ "notes": [
+  {
+   "h": "What Ida did to LaPlace roofs",
+   "p": "Hurricane Ida came through LaPlace on a Sunday in late August 2021, and the Louisiana Illuminator was there as residents took stock. Its August 31 report cites winds of 150 mph with gusts up to 180 mph. Parts of roofs were torn from homes and businesses. One house lost every shingle, and water poured inside after dark. Much of the community flooded too, with several feet of water in homes on the far side of Airline Highway. That mix of wind and water still matters if you own a house that went through it. Look for the paperwork on any roof work done after the storm, including what was replaced and whether the decking was checked. Stains on an upstairs ceiling or soft spots in the attic deserve a closer look, since rain that entered from above is a separate problem from floodwater at the floor. When you ask for a new estimate, have the roofer explain how the deck will be fastened and sealed, not just which shingle goes on top.",
+   "src": "https://lailluminator.com/2021/08/31/in-laplace-residents-prepare-for-a-long-recovery-after-hurricane-ida/",
+   "src_name": "Louisiana Illuminator, In LaPlace, residents prepare for a long recovery after Hurricane Ida"
+  },
+  {
+   "h": "Read the state grant rules before work starts",
+   "p": "Louisiana's Fortify Homes Program can put up to $10,000 toward upgrading a roof to the FORTIFIED standard, but the order of steps is strict. Work that begins before you are accepted makes the home ineligible. The house must be a primary residence with an active policy that covers wind. If it sits in a FEMA Special Flood Hazard Area, you also need proof of flood insurance, so LaPlace owners should look up their flood zone early. Condominiums, mobile homes and new construction are left out. Registration opens only at certain times, though you can set up a profile whenever you like. Plan for some costs of your own: the evaluation, permits, inspections and anything above the grant are the homeowner's share. The state asks for at least three bids and suggests confirming that a FORTIFIED contractor can take the job before you pay an evaluator. A finished roof earns a certificate that lasts five years and can be shared with your insurer when you ask about a premium discount.",
+   "src": "https://ldi.la.gov/fortifyhomesfaq",
+   "src_name": "Louisiana Department of Insurance, Fortify Homes Program FAQ"
+  }
+ ]
+}

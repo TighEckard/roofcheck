@@ -14,6 +14,10 @@ JLC_TILE = _a("https://www.jlconline.com/how-to/roofing/roofing-with-concrete-ti
 ES_SOL = _a("https://www.energysage.com/solar/solar-panel-roof-replacement/", "EnergySage, roof replacement with solar (2026)")
 HA_SOL = _a("https://www.homeadvisor.com/cost/energy-efficiency/solar-panel-removal-cost", "HomeAdvisor, 2025 solar panel removal cost")
 HA_GUT = _a("https://www.homeadvisor.com/cost/gutters/install-gutters-and-downspouts", "HomeAdvisor, 2025 gutter replacement cost")
+HG_DRIP = _a("https://homeguide.com/costs/drip-edge-cost", "HomeGuide, drip edge cost (2026)")
+ANGI_DRIP = _a("https://www.angi.com/articles/whats-cost-drip-edge-install-roof.htm", "Angi, drip edge cost")
+IRC_DRIP = _a("https://www.jaspector.com/codes/irc-2021/ch09-roof-assemblies/roof-drip-edge-code/", "2021 IRC R905.2.8.5 summary")
+DOE_DRIP = _a("https://bsesc.energy.gov/energy-basics/drip-edge-roof-eaves-and-rakes", "U.S. Department of Energy, drip edge at eaves and rakes")
 DOE = _a("https://www.energy.gov/energysaver/cool-roofs", "U.S. Department of Energy")
 
 REPAIR = 'See <a href="/roof-repair-cost/">roof repair cost</a> for typical prices.'
@@ -461,7 +465,21 @@ G8B = [
 ("/drip-edge/", "Roof Drip Edge: What It Is and Do You Need It? | Bedrock Roof", "Roof drip edge: what it is and why it matters",
  "What roof drip edge does, whether code requires it, types (L, T, gutter apron), how it goes in with gutters and underlayment, and signs it's missing.",
  "A small strip of metal at the roof edge protects your fascia, decking and gutters. Here's why roofers insist on it.",
- f"""<div class="callout quick"><b>Quick answer:</b> Drip edge is bent metal flashing installed along the eaves and rakes. It directs water off the roof edge into the gutter instead of behind it, protects the deck edge and fascia from rot, and helps keep pests and wind-driven rain out. Current model residential codes generally require drip edge on shingle roofs, and shingle manufacturers expect it. Installing it properly is easiest during a reroof.</div>
+ f"""<div class="callout quick"><b>Quick answer:</b> Drip edge is bent metal flashing installed along the eaves and rakes. It directs water off the roof edge into the gutter instead of behind it, protects the deck edge and fascia from rot, and helps keep pests and wind-driven rain out. The model residential code requires it at the eaves and rakes of asphalt shingle roofs. During a reroof it costs about <b>$1.50 to $3 per linear foot</b> installed. Adding it to an existing roof costs about <b>$5 to $9 per foot</b>. {_src(HG_DRIP, IRC_DRIP)}</div>
+<h2>What drip edge costs</h2>
+<table><thead><tr><th>Job</th><th>Per linear foot</th><th>Typical total</th></tr></thead><tbody>
+<tr><td>With a new roof</td><td>$1.50&ndash;$3</td><td>$150&ndash;$600</td></tr>
+<tr><td>Added to an existing roof</td><td>$5&ndash;$9</td><td>$500&ndash;$1,800</td></tr></tbody></table>
+<p>{_src(HG_DRIP)} Metal matters less than labor: Angi lists 10 feet of aluminum at $3 to $10, galvanized steel at $5 to $12 and copper at $35 to $75. {_src(ANGI_DRIP)}</p>
+<p><b>How many feet do you need?</b> Add up every eave and every sloped rake. A simple 40 by 30 foot gable house with a 6-in-12 roof and no overhangs has 80 feet of eaves and about 67 feet of rakes, so roughly 147 feet. At the rates above that's about $220 to $440 with a new roof, or $735 to $1,325 on its own.</p>
+<h2>What the code asks for</h2>
+<p>These are the numbers in the 2021 International Residential Code (section R905.2.8.5). Your city may use another edition or its own changes, so check with the building department.</p>
+<table><thead><tr><th>Detail</th><th>Model code</th><th>High-wind advice (DOE)</th></tr></thead><tbody>
+<tr><td>Overlap between pieces</td><td>2 inches</td><td>3 inches</td></tr>
+<tr><td>Reach below the sheathing</td><td>1/4 inch</td><td>1/2 inch</td></tr>
+<tr><td>Reach onto the deck</td><td>2 inches</td><td>2 inches</td></tr>
+<tr><td>Fastener spacing</td><td>12 inches or closer</td><td>4 inches or closer</td></tr></tbody></table>
+<p>{_src(IRC_DRIP, DOE_DRIP)} If you live near the coast or in tornado country, ask for the right-hand column. The extra nails cost little and the roof edge is where wind gets its first grip.</p>
 <h2>Types</h2>
 <table><thead><tr><th>Type</th><th>Shape</th><th>Use</th></tr></thead><tbody>
 <tr><td>Type C / L-style</td><td>Simple L bend</td><td>Basic edge protection</td></tr>
@@ -477,11 +495,13 @@ G8B = [
 <li>Rotted deck edges found during repairs. See <a href="/soffit-and-fascia-repair/">soffit and fascia repair</a>.</li>
 <li>Wasps or animals getting in at the roof edge.</li></ul>
 <h2>Adding drip edge</h2>
-<p>It can be retrofitted by lifting the first courses of shingles, but it's best done during a roof replacement. Make sure your estimate lists it. See <a href="/roofing-estimate/">reading a roofing estimate</a>. New gutters run about $3 to $40 per linear foot, and HomeAdvisor notes gutter flashing at about $20 per foot. {_src(HA_GUT)}</p>
+<p>It can be retrofitted by lifting the first courses of shingles, but old shingles can crack when they're bent back, which is part of why the price per foot is higher. If your roof has only a few years left, it often makes sense to wait and have it done with the new roof. If fascia is already rotting, fix that now. On any roof replacement bid, look for a line that says drip edge at eaves <i>and</i> rakes; "eaves only" is a common gap. See <a href="/roofing-estimate/">reading a roofing estimate</a>.</p>
 <h2>Get a quote</h2>
 <p><a href="#quote">Request a free inspection</a> through Bedrock Roof.</p>""",
  "Drip edge", "shingles",
- [("Is drip edge required on a roof?", "Current model residential codes generally require drip edge at eaves and rakes on shingle roofs, and manufacturers expect it. Local adoption varies."),
+ [("Is drip edge required on a roof?", "Under the model residential code, yes, at the eaves and rakes of asphalt shingle roofs. Cities adopt different editions and amendments, so confirm with your building department."),
+  ("How much does drip edge cost?", "About $1.50 to $3 per linear foot installed with a new roof, or $5 to $9 per foot added to an existing roof, according to HomeGuide."),
+  ("How far should drip edge overlap?", "At least 2 inches between pieces under the 2021 model code. High-wind guidance from the Department of Energy calls for 3 inches."),
   ("Does drip edge go over or under underlayment?", "Under the underlayment at the eaves and over it at the rakes."),
   ("Can drip edge be added without a new roof?", "Yes, by lifting the first courses of shingles, but it's easiest during a replacement."),
   ("What happens without drip edge?", "Water can run behind gutters and rot fascia and deck edges, and pests can get in.")],

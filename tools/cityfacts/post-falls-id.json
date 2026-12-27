@@ -1,0 +1,28 @@
+{
+ "key": "Post Falls|ID",
+ "office": "City of Post Falls Building Division",
+ "src": "https://www.postfalls.gov/PZDept/pzforms/Building/3ResidentialBuildingPermit-Whenisitrequired.pdf",
+ "src_name": "City of Post Falls, Residential Building Permit: When is it required",
+ "facts": [
+  "The city's handout lists reroofs among the residential projects that require a permit.",
+  "Patio covers, roofs over decks or porches, covered breezeways and attached carports also need a permit.",
+  "Free-standing pergolas or arbors with open roofs and open sides under 200 square feet are listed as not needing one.",
+  "The handout refers to the 2018 International Residential Code. Confirm the current edition with the city.",
+  "The Building Division phone number is 208-773-8708."
+ ],
+ "faq": "Yes, Post Falls lists reroofs among the residential projects that require a permit; the Building Division can answer questions at 208-773-8708.",
+ "notes": [
+  {
+   "h": "Forty pounds of snow per square foot",
+   "p": "The city's design sheet sets a roof snow load of 40 pounds per square foot in Post Falls, against a ground snow load of 56. Residential wind speed is 115 mph, measured as a three-second gust, in Exposure B. Weathering is rated severe, and the sheet says ice shield underlayment is required on roofs. Those lines are useful when you compare estimates. A bid that skips the ice shield, or lists it as an upgrade, deserves a question. So does a plan to switch from shingles to something much heavier, because the framing has to hold the new covering as well as the snow. Ask the roofer to write down how far up from the eave the ice shield will go and which product they will use. The sheet is based on the 2018 codes, and cities update these from time to time, so check with the Building Division that the figures still apply before you sign. Homes with a low-slope porch or addition should have that section priced separately.",
+   "src": "https://www.postfalls.gov/PZDept/pzforms/Building/1CurrentCodesandDesignCriteria.pdf",
+   "src_name": "City of Post Falls, Current Codes and Design Criteria"
+  },
+  {
+   "h": "What the November 2022 wind did to big pines",
+   "p": "A ponderosa pine crushed the drive-thru of a bank on Seltice Way during the windstorm the Coeur d'Alene Press covered on November 6, 2022. Gusts across the region were estimated at more than 50 mph, and the worst of it ran from Friday night into Saturday morning. Avista counted 18,850 customers without power at the 3 a.m. peak across its area. Homes were damaged in neighboring Coeur d'Alene. For a Post Falls owner with tall pines, the lesson is that the tree can be a bigger threat to the roof than the wind itself. Have an arborist look at anything leaning toward the house before you spend money on new shingles. If a limb does come down, treat it as more than a surface patch. A heavy hit can crack decking or rafters that look fine from the yard, so ask for the attic side to be checked too. Take photos before the tree is moved, provided you can do it safely from the ground.",
+   "src": "https://cdapress.com/news/2022/nov/06/gusts-topple-damaged-homes",
+   "src_name": "Coeur d'Alene Press, 'I felt the house shake' (November 6, 2022)"
+  }
+ ]
+}
