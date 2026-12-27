@@ -1,0 +1,25 @@
+{
+ "key": "Tualatin|OR",
+ "office": "City of Tualatin Building Division",
+ "src": "https://tualatinoregon.gov/building/permit-or-not-permit-question",
+ "src_name": "City of Tualatin, To Permit or Not to Permit",
+ "facts": [
+  "Tualatin requires a permit for re-roofing when more than 15 percent of the existing sheathing is removed so that new sheathing can be installed.",
+  "The trigger is the amount of roof sheathing replaced, not the number of shingles."
+ ],
+ "faq": "In Tualatin you need a permit to re-roof when more than 15 percent of the existing sheathing is removed to install new sheathing, so check with the Building Division if the deck may need work.",
+ "notes": [
+  {
+   "h": "Two holes from one falling tree",
+   "p": "At around 9:40 on a Monday morning at the end of November 2026, a large tree came down on a Tualatin house in wind and rain. Several people were inside and nobody was hurt. The tree, planted in the early 1980s near the front of the home, left two small holes in the roof and pushed branches against a bedroom window. KPTV described the damage as minor, but two small holes in wet weather still need covering the same day. If it happens to you, stay out of the rooms below until someone has checked the ceiling and framing, and never cut a loaded trunk yourself. Take photos before anything is moved. Once the tree is off, ask for the decking and rafters to be inspected from the attic as well as from above, because a cracked rafter may not show through intact shingles. Many yards have trees that were small when the house was new. An arborist's visit every few years costs far less than a repair.",
+   "src": "https://www.kptv.com/2026/12/01/tree-falls-tualatin-familys-home-amid-windy-rainy-weather/",
+   "src_name": "KPTV, Tree falls on Tualatin family's home amid windy, rainy weather"
+  },
+  {
+   "h": "County loans and grants that can cover a roof",
+   "p": "Washington County runs two forms of home repair help, and roofing is on the list of eligible work. The area served leaves out Hillsboro and Beaverton, which have their own programs, but Tualatin is not among the exclusions. Confirm that your address falls inside Washington County before you apply. The first option is a deferred loan of up to $25,000 at 3 percent. Interest stops building after 10 years, there are no monthly payments, and the balance is due when the home is sold or passes to heirs. Household income must be 80 percent or less of the Portland area figure, listed as $71,900 for one person and $102,650 for four. The second is a grant of up to $15,000 for owners who are 62 or older or disabled, with income at or below 50 percent and assets under $100,000. Money goes out first come, first served, and the grant has had a waiting list. Call 503-846-8814 to ask where things stand, and do so before signing a roofing contract.",
+   "src": "https://washingtoncountyor.gov/commdev/housing-rehabilitation",
+   "src_name": "Washington County Office of Community Development, Housing Rehabilitation"
+  }
+ ]
+}

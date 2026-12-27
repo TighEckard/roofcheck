@@ -1,0 +1,26 @@
+{
+ "key": "Spanaway|WA",
+ "office": "Pierce County permit office",
+ "src": "https://www.piercecountywa.gov/FAQ.aspx?QID=663",
+ "src_name": "Pierce County, building permit FAQ",
+ "facts": [
+  "No building permit is needed to re-roof a home or private garage with a slope greater than 2 in 12, as long as the total roof covering weighs no more than 7.5 pounds per square foot.",
+  "The exemption does not apply to replacing roof sheathing.",
+  "A solid cover over an attached patio or deck does need a building permit and must meet setbacks."
+ ],
+ "faq": "Usually not: Pierce County does not require a building permit to re-roof a home with a slope greater than 2 in 12 if the total roof covering is no more than 7.5 pounds per square foot, but the exemption does not cover replacing roof sheathing.",
+ "notes": [
+  {
+   "h": "No-cost roof repairs for owners who qualify",
+   "p": "Roof repairs are on the list of common jobs handled by Pierce County's home repair program, which offers its work at no cost to the owner. It serves county residents outside the city limits of Tacoma and Lakewood, so a Spanaway address falls in the area covered. You must have owned and lived in the home for at least a year and hold no more than $25,000 in liquid assets. The home's assessed value has to be $531,050 or less, unless you already receive the senior or disabled property tax exemption. There is also an income test, which the county handles through an online eligibility tool. Timing counts: each program year starts on July 1 and runs only until the money is used up. Call 253-798-6949 to ask whether funds are left before you plan around it. While you wait, take photos of stains, soft spots and missing shingles, and note the dates of each leak. If water is getting in now, ask what temporary protection you can arrange without affecting your application.",
+   "src": "https://www.piercecountywa.gov/1283/Home-Repairs",
+   "src_name": "Pierce County, Home Repairs"
+  },
+  {
+   "h": "Snow load turns on whether your lot is above 700 feet",
+   "p": "Pierce County's building code sets a ground snow load of 25 pounds per square foot for sites up to 700 feet in elevation. Higher than that, the figure has to come from a statewide snow load analysis and be approved by the building official. The section amends the International Building Code, so ask the county which figure it applies to your house. This matters most when a roof is getting heavier or changing shape. Swapping old shingles for similar new ones adds little, but moving to concrete tile, laying a second layer or adding solar panels all use up part of what the framing can carry. Before signing for any of those, look up the elevation of your lot, then ask who will check the rafters or trusses and whether that review is in the price. An attic look is a good start: sagging rafters, cracked members or homemade braces are reasons to bring in an engineer first. For a patio cover or carport, ask to see the snow load it was designed for, since light kits vary widely.",
+   "src": "https://pierce.county.codes/PCC/17C.20.170",
+   "src_name": "Pierce County Code 17C.20.170, ground snow loads"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Mililani Town|HI",
+ "office": "City and County of Honolulu Department of Planning and Permitting",
+ "src": "https://www.honolulu.gov/dpp/dpp-storm-response-faqs/",
+ "src_name": "Honolulu Department of Planning and Permitting, Storm Response FAQs",
+ "facts": [
+  "The department's storm repair FAQ says reroofing that does not adversely affect the structural components needs no permit on residential and accessory buildings in occupancy groups R-3 and U.",
+  "Minor like-for-like repairs are also exempt if they total no more than $10,000 in any 12-month period and involve no electrical, plumbing or mechanical work.",
+  "The department asks owners to use licensed contractors for any repair work."
+ ],
+ "faq": "Usually not for a plain residential reroof, because Honolulu's storm repair FAQ exempts reroofing that does not adversely affect the structural components, but confirm with the department if framing will change or the new roof is heavier.",
+ "notes": [
+  {
+   "h": "Your association has its own approved roofing list",
+   "p": "Before you pick a roof in Mililani Town, look at the association's approved materials list, last revised in August 2024. Design Approval is required before any new roofing material goes on. A partial repair or replacement is exempt if it uses the same type of material and leaves the roofline and the outside look of the house unchanged. For pitched roofs the list includes asphalt shingles, concrete tile, treated cedar shake, stone-coated steel and aluminum shingles, mostly in browns, grays and wood tones. Flat roofs have a separate set that covers silicone coatings, single-ply membranes and modified bitumen. Metal has extra conditions: a manufacturer's letter stating that the color is muted with a no-gloss finish, proper underlayment over a solid substrate, and screw attachment. Have bidders name the exact product and color so you can compare them with the list, and hold off on a deposit until the approval is in hand. This is separate from any city permit, so a yes from one does not count as a yes from the other.",
+   "src": "https://mililanitown.org/wp-content/uploads/2023/04/2024-08-MTA-Approved-Roofing-Materials-List.pdf",
+   "src_name": "Mililani Town Association, Approved Roofing Materials List (August 2024)"
+  },
+  {
+   "h": "Kona winds in March 2026 came from the other side",
+   "p": "A kona storm turned the usual trade wind pattern around in March 2026. The National Weather Service describes very strong south to southwest winds, with repeated rounds of heavy rain from March 11 to 15 and most of the strong gusts on March 13 and 14. The readings here come from the Schofield Barracks area, not from Mililani Town itself. A station there recorded 62 mph on the afternoon of March 13, and another 3 miles to the northwest reached 78 mph that morning. Schofield Barracks also collected 19.66 inches of rain in the seven days ending March 16. Roof damage was reported in the state, though the summary does not tie it to a neighborhood. The lesson is about direction. Slopes and flashings that face south or southwest may get little testing in trade wind weather, so give them a close look before the next wet season. Check ridge caps, wall flashing and the edges of any patio cover joined to the house, where wind can get underneath.",
+   "src": "https://www.weather.gov/hfo/marchSevere2026",
+   "src_name": "National Weather Service Honolulu, March 2026 Kona Storm"
+  }
+ ]
+}

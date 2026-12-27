@@ -1,0 +1,27 @@
+{
+ "key": "Syracuse|UT",
+ "office": "Syracuse City Building Department",
+ "src": "https://www.syracuseut.gov/DocumentCenter/View/107/Do-I-Need-a-Building-Permit",
+ "src_name": "Syracuse City, When Do I Need a Building Permit?",
+ "facts": [
+  "Reroofing requires a building permit, whether the old roof is stripped or a new layer is added.",
+  "No more than 2 layers of roofing are allowed.",
+  "Minor roof repairs such as shingle replacement do not need a permit.",
+  "Solar panels and porch or patio covers attached to the house need a permit."
+ ],
+ "faq": "Yes, Syracuse City requires a building permit for reroofing and allows no more than two layers, while minor repairs such as replacing shingles do not need one.",
+ "notes": [
+  {
+   "h": "Falling trees did the damage in August 2011",
+   "p": "When storms ran along the Wasatch Front on the night of Sunday, August 14, 2011, the trouble in one Syracuse neighborhood came from the trees. KSL reported that a weeping willow said to be 100 years old snapped in half and dropped into a house, damaging the roof and punching a hole through a bedroom wall. A neighbor's pine came down on a garage, and a few blocks away another broken tree missed a home by inches. The owner of the first house did not expect an insurance inspection until that Friday, several days later. A gap like that is common enough to plan for. Cover the opening to stop further water getting in, keep the receipts, and take wide and close photos before the tree is removed. Permanent repairs can usually wait until the insurer has seen the damage. Big old trees near the house deserve a look from an arborist as well, particularly any with dead tops, cavities or a lean toward the roof.",
+   "src": "https://www.ksl.com/article/16816032",
+   "src_name": "KSL, Sunday storms wreak havoc on Syracuse neighborhood"
+  },
+  {
+   "h": "County repair help lists a leaking roof",
+   "p": "Davis County's Critical Home Repair Program, known as CHiRP, gives a leaking roof as one of its examples of eligible work. It can put up to $20,000 toward repairs that affect health and safety. Depending on income and ability to repay, the help comes as a grant, a 10-year loan at 0 to 3 percent, or a deferred lien on the title. Layton and Clearfield homeowners are the only ones in the county the page turns away, so a Syracuse address is not excluded. The house must sit on a foundation, the mortgage has to be current and homeowners insurance paid up. Mobile homes do not qualify. The 2025 income ceiling was $67,500 for one person and $96,400 for a household of four, so ask for the newest table. Salt Lake Valley Habitat for Humanity runs the program and makes the funding decisions, on a first come, first qualified basis, at 801-263-0136. Call before you hire anyone, and ask whether work that has already started can still be covered.",
+   "src": "https://www.daviscountyutah.gov/ced/grants-and-community-development/home-repair-program",
+   "src_name": "Davis County, Critical Home Repair Program (CHiRP)"
+  }
+ ]
+}

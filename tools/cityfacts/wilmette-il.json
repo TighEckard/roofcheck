@@ -1,0 +1,28 @@
+{
+ "key": "Wilmette|IL",
+ "office": "Village of Wilmette",
+ "src": "https://www.wilmette.gov/DocumentCenter/View/103/Permits-Required-List-PDF",
+ "src_name": "Village of Wilmette, Permits Required List",
+ "facts": [
+  "A permit is required for new roofing and for roof repairs larger than 100 square feet.",
+  "The roofing must have a fire rating of Class C or better.",
+  "Roofing on non-habitable structures such as detached garages does not need a permit.",
+  "New skylights need a permit.",
+  "Starting without a required permit stops the job until one is issued and adds a surcharge to the permit cost."
+ ],
+ "faq": "Yes, the Village of Wilmette requires a permit for new roofing and for repairs over 100 square feet, although roofing a detached garage or other non-habitable structure is exempt.",
+ "notes": [
+  {
+   "h": "A landmark on Iroquois Road with nothing but flat roofs",
+   "p": "Not every notable Wilmette house has a steep roof. The home at 2801 Iroquois Road, designed in 1952 and built about 1954, was nominated to the National Register as an International Style design. Every one of its roofs is flat, finished in tar and gravel with a thin aluminum edge. The nomination contrasts it with the historical revival houses of two to two and a half stories nearby, and it also mentions Birchwood Modern houses with slanted roofs, some of them with flat sections too. Owners of a midcentury house like these should not price the job as if it were a shingle roof. Shingles need slope to shed water, so a flat section calls for a membrane or built-up system, and the bid should cover drains, edge metal and any low spots where water stands. Keep that edge slim if you care about the look, because a thick new metal border can change the whole front of a modern house. Adding insulation above the deck raises the roof surface, so settle that detail early.",
+   "src": "https://npgallery.nps.gov/GetAsset/8eff4706-a386-4aea-b54a-8b08080bd8aa",
+   "src_name": "National Park Service, National Register nomination form for 2801 Iroquois Road, Wilmette"
+  },
+  {
+   "h": "Gutters skip the permit, but the water still has rules",
+   "p": "Replacing gutters and downspouts in Wilmette takes no permit, according to the village's list of permit requirements. Where the water ends up is another matter. Downspouts have to send it toward the street or alley, and the outlet can be no closer than 10 feet to the public right-of-way. Runoff must not drain onto a neighbor's property, and it should be kept away from the foundation so it does not seep into the basement. Tying a downspout straight into the storm or combined sewer is not permitted. Walk around the house during a steady rain before you sign a roofing contract and note where each spout empties. If one disappears into an old underground pipe, ask the village what is allowed before paying for new gutters to feed it. New gutters are easiest to fit along with the roof, since the drip edge and the gutter have to overlap correctly. Have the outlet locations written into the estimate too.",
+   "src": "https://www.wilmette.gov/DocumentCenter/View/103/Permits-Required-List-PDF",
+   "src_name": "Village of Wilmette, Permits Required List"
+  }
+ ]
+}
