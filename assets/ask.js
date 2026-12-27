@@ -18,25 +18,40 @@ var pz=q.get('zip')||'',pk=q.get('k')||'',pr=null;pz=/^\d{5}$/.test(pz)?pz:'';
 f.querySelectorAll('input[name=k]').forEach(function(r){if(r.value===pk)pr=r});
 if(pz)f.elements.z.value=pz;if(pr)pr.checked=true;
 if(pz||pr)ev('ask:prefill '+asrc+(pz?' zip':'')+(pr?' '+pk:''));
-if(pz&&pr){var pf=f.querySelector('.pf');pf.querySelector('span').textContent=pr.parentNode.textContent+' \u00b7 ZIP '+pz;pf.hidden=false;f.classList.add('short');
-pf.querySelector('button').addEventListener('click',function(){pf.hidden=true;f.classList.remove('short');pr.focus()})}
+var pf=f.querySelector('.pf'),town=null,ownz='';
+function fold(){pf.querySelector('span').textContent=pr.parentNode.textContent+' \u00b7 '+(town?town.name+(pz?' '+pz:''):'ZIP '+pz);pf.hidden=false;f.classList.add('short')}
+if(pr)pf.querySelector('button').addEventListener('click',function(){pf.hidden=true;f.classList.remove('short');if(!f.elements.z.value)f.elements.z.value=ownz;pr.focus()});
+if(pz&&pr)fold();
+/* Town links: /ask/?src=fb-dm&c=cherry-hill-nj&k=leak (c = the town's /roofers/ slug). Shows the town in the headline and its
+   sourced local facts under the form; the town then stands in for the ZIP. Data: /ask/towns/<state>.json (tools/ask.py). */
+var pc=(q.get('c')||'').toLowerCase(),pm=/^[a-z0-9-]+-([a-z]{2})$/.exec(pc);
+if(pm)fetch('/ask/towns/'+pm[1]+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var t=Object.prototype.hasOwnProperty.call(j,pc)&&j[pc];if(!t)return;town={name:t[0]};
+d.querySelector('.ask h1').textContent='Roof help in '+town.name;d.getElementById('ak_zo').textContent='(optional if the roof is in '+town.name+')';
+if(pr&&!started&&!f.hidden){if(!pz){ownz=f.elements.z.value;f.elements.z.value=''}fold()}else if(!pf.hidden)fold();
+var s=d.getElementById('askt'),ul=s.querySelector('ul'),u='/roofers/'+pc+'/';
+function li(a,x,h,n){var e=d.createElement('li');if(a)e.appendChild(d.createTextNode(a+' '));if(x){var l=d.createElement('a');l.href=h;l.textContent=x;if(n)l.rel='nofollow noopener';l.addEventListener('click',function(){cl('event','ask_town_link')});e.appendChild(l)}ul.appendChild(e)}
+if(t[1])li('Permits: '+t[1]+' Source:',t[2],t[3],1);
+(t[4]||[]).forEach(function(h){li('',h,u+'#local')});
+if(ul.children.length){s.querySelector('h2').textContent='Good to know in '+town.name;s.hidden=false}
+cl('set','ask_town',pc);cl('event','ask_town_shown')}).catch(function(){});
 f.addEventListener('submit',function(e){e.preventDefault();var RT=w.RT||{src:'bedrock-direct',vid:''},ft=RT.ft;
 var v=function(n){return (f.elements[n].value||'').trim()};
 var k=f.querySelector('input[name=k]:checked'),kind=k?k.value:'',need=k?k.getAttribute('data-need'):'inspection',kt=k?k.parentNode.textContent:'';var SOL=kind==='solar'||!!(f.elements.sol&&f.elements.sol.checked);if(need==='solar')need='roof check before solar';else if(SOL)need+=' + solar interest';
 var zip=v('z').replace(/\D/g,''),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),em=v('e'),nm=v('n'),msg=v('m');
-var bad=[];if(zip.length!==5)bad.push('a 5-digit ZIP code');if(ph.length!==10&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em))bad.push('a 10-digit mobile number or an email');
+var bad=[];if(zip.length!==5&&!(town&&!zip))bad.push('a 5-digit ZIP code');if(ph.length!==10&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em))bad.push('a 10-digit mobile number or an email');
 if(bad.length){er.textContent='Please enter '+bad.join(' and ')+'.';er.hidden=false;ev('ask:invalid '+bad.length);return}
 er.hidden=true;ev('ask:submit_attempt '+asrc);b.disabled=true;b.textContent='Sending...';
-try{localStorage.setItem('q_zip',zip)}catch(x){}
+var place=zip||town.name;try{if(zip)localStorage.setItem('q_zip',zip)}catch(x){}
 var note=('ASK PAGE'+(kt?': '+kt:'')+(msg?' | '+msg:'')+(ph&&em?' | email '+em:''));
 var ua=navigator.userAgent||'',dv=(/Mobi|iPhone|Android/.test(ua)?'phone':'computer')+(/FBAN|FBAV/.test(ua)?' (Facebook app)':/Instagram/.test(ua)?' (Instagram app)':'');
 var srcv='bedrock-'+asrc;
-var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead (ask page): '+(SOL?'SOLAR ':'')+(kt||need)+' '+zip,Solar:SOL?'YES':'no',_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv})}).then(function(r){if(!r.ok)throw 0;return r});
+var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead (ask page): '+(SOL?'SOLAR ':'')+(kt||need)+' '+place,Solar:SOL?'YES':'no',_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Town:town?town.name:'',Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv})}).then(function(r){if(!r.ok)throw 0;return r});
 var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
-body:JSON.stringify({name:((SOL?'SOLAR | ':'')+(nm||'Ask page')+' | ZIP '+zip+' | '+need+' | '+note).slice(0,100),email:ph.length===10?ph+'@roofing.lead':em.slice(0,80),slot:'roofing',source:SOL?(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,71)+'|solar=1':(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
+body:JSON.stringify({name:((SOL?'SOLAR | ':'')+(nm||'Ask page')+(zip?' | ZIP '+zip:'')+(town?' | '+town.name:'')+' | '+need+' | '+note).slice(0,100),email:ph.length===10?ph+'@roofing.lead':em.slice(0,80),slot:'roofing',source:SOL?(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,71)+'|solar=1':(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
 Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;
 ev('ask:submitted '+asrc+' '+(kind||'none'));if(SOL){ev('ask:solar_submitted '+asrc);cl('set','solar','yes')}if(ft)ev(('lead:first '+ft.s+' '+ft.l).slice(0,80));try{localStorage.setItem('lead_sent','1')}catch(x){}
-cl('event','quote_submitted');cl('set','lead','yes');cl('upgrade','lead');if(w.RTga)RTga('generate_lead',{page:location.pathname,need:need,src:asrc});
+cl('event','quote_submitted');if(town)cl('event','ask_town_submitted');cl('set','lead','yes');cl('upgrade','lead');if(w.RTga)RTga('generate_lead',{page:location.pathname,need:need,src:asrc});
 f.hidden=true;if(w.RTshare)RTshare(box);box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
 .catch(function(){ev('ask:failed '+asrc);b.disabled=false;b.textContent=bl;er.innerHTML='Something went wrong. Please try again, or email your ZIP, number and the problem to <a href="mailto:hello@bedrockroof.com?subject=Roof%20help">hello@bedrockroof.com</a>.';er.hidden=false})});
 })();
