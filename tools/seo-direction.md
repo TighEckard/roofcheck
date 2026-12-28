@@ -13,9 +13,9 @@ Last updated: 2026-12-27 (weekly review, live Search Console data through Dec 26
 ## Key finding: rewrites only count after an indexing request
 Inspected 10 pages, all indexed:
 - Indexing requested Dec 25-27 (hollywood-fl, miami-fl, replace-roof-before-solar, metal-roof-cost): 4 of 4 re-read, Dec 25-27.
-- Not requested (sacramento, fresno, loveland, burnsville, coral-terrace, corpus-christi): 0 of 6 re-read since their research
-  was merged. Last crawls run from Nov 27 to Dec 18.
-- So most of the researched text is still unseen by Google. Flat impressions do not yet show whether the research works.
+- Not requested: sacramento, fresno, loveland, burnsville and coral-terrace were last read Nov 27 to Dec 16, before their
+  research was merged. corpus-christi was read Dec 18, within hours of its merge, so unclear.
+- So probably most of the researched text is still unseen by Google. Flat impressions do not yet show whether the research works.
 - Early hints, too small to be proof: fort-lauderdale 0 -> 13 impressions/week, metal-roof-cost position 57 -> 46.
 
 ## Pace decision: HOLD at 0 new URLs
