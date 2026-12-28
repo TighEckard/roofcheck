@@ -2385,8 +2385,8 @@
 "pub": "2026-12-13"
 },
 "/roofers/blacksburg-va/": {
-"h": "85881226787cb2b1",
-"mod": "2026-12-26",
+"h": "cc77cc7cab90d0fb",
+"mod": "2026-12-28",
 "pub": "2026-12-02"
 },
 "/roofers/blaine-mn/": {
@@ -3880,8 +3880,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/danville-va/": {
-"h": "c6f097a8f5698a1d",
-"mod": "2026-12-22",
+"h": "01628111b3e0e449",
+"mod": "2026-12-28",
 "pub": "2026-12-02"
 },
 "/roofers/daphne-al/": {
@@ -7350,8 +7350,8 @@
 "pub": "2026-12-14"
 },
 "/roofers/lynchburg-va/": {
-"h": "f1abb90afee1e096",
-"mod": "2026-12-22",
+"h": "b9f553c39c74c9ad",
+"mod": "2026-12-28",
 "pub": "2026-11-26"
 },
 "/roofers/lyndhurst-nj/": {
@@ -10290,8 +10290,8 @@
 "pub": "2026-12-02"
 },
 "/roofers/roanoke-va/": {
-"h": "28ace64471867290",
-"mod": "2026-12-22",
+"h": "215c4ed5034c81ee",
+"mod": "2026-12-28",
 "pub": "2026-11-26"
 },
 "/roofers/rochester-hills-mi/": {
@@ -13315,8 +13315,8 @@
 "pub": "2026-11-26"
 },
 "/storms/": {
-"h": "818772ea7df90a3e",
-"mod": "2026-12-27",
+"h": "8c91eaece7c2c862",
+"mod": "2026-12-28",
 "pub": "2026-12-02"
 },
 "/storms/2026-12-01-aliso-viejo-ca/": {
@@ -13554,9 +13554,14 @@
 "mod": "2026-12-27",
 "pub": "2026-12-26"
 },
+"/storms/2026-12-27-winter-storm-warning-blacksburg-va/": {
+"h": "6cd0660b4368b486",
+"mod": "2026-12-28",
+"pub": "2026-12-28"
+},
 "/storms/2026-12-28-high-wind-warning-boston-norton-ma/": {
-"h": "cbb6ede4742eed4a",
-"mod": "2026-12-27",
+"h": "98a8872af8e72367",
+"mod": "2026-12-28",
 "pub": "2026-12-27"
 },
 "/storms/2026-12-28-high-wind-warning-mount-holly-nj/": {

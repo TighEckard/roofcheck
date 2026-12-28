@@ -5,7 +5,7 @@
   "office": "Boston/Norton, MA",
   "start": "2026-12-28T10:00:00-05:00",
   "end": "2026-12-28T22:00:00-05:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM TO 10 PM EST MONDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 10 AM THIS MORNING TO 10 PM EST THIS EVENING",
   "counties": [
    "Eastern Essex",
    "Southeast Middlesex",
@@ -117,7 +117,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.829b6c1d3a4fc7f1d336b4b3024e741c7a25c8f9.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.829b6c1d3a4fc7f1d336b4b3024e741c7a25c8f9.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b656f8431f6aba392fdcd39d04c5c10b955eafe.001.1"
   ]
  },
  {
@@ -377,6 +378,65 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.246e154fb5e358d4685b397615381f4dcb8e9baf.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-27-winter-storm-warning-blacksburg-va",
+  "event": "Winter Storm Warning",
+  "office": "Blacksburg, VA",
+  "start": "2026-12-27T23:24:00-05:00",
+  "end": "2026-12-28T12:00:00-05:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL NOON EST MONDAY",
+  "counties": [
+   "Ashe",
+   "Alleghany",
+   "Watauga",
+   "Tazewell",
+   "Smyth",
+   "Bland",
+   "Giles",
+   "Wythe",
+   "Pulaski",
+   "Montgomery",
+   "Grayson",
+   "Carroll",
+   "Floyd",
+   "Craig",
+   "Roanoke",
+   "Botetourt",
+   "Patrick",
+   "Franklin",
+   "Bedford",
+   "Henry",
+   "Pittsylvania",
+   "Campbell",
+   "Appomattox",
+   "Mercer",
+   "Summers",
+   "Monroe",
+   "Eastern Greenbrier",
+   "Western Greenbrier"
+  ],
+  "cities": [
+   [
+    "Blacksburg",
+    "VA"
+   ],
+   [
+    "Danville",
+    "VA"
+   ],
+   [
+    "Lynchburg",
+    "VA"
+   ],
+   [
+    "Roanoke",
+    "VA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.207e091fdc315d5d5fde7de4e4e3291c921b2d44.002.1"
   ]
  },
  {
