@@ -24,6 +24,13 @@ NSA = _a("https://www.slateassociation.org/common-myths-about-slate-roofing/", "
 ANGI_CEDAR = _a("https://www.angi.com/articles/how-much-does-cedar-shake-roof-cost.htm", "Angi, cedar shake roof cost (2026 data)")
 CSSB = _a("https://www.cedarbureau.org/cms-assets/documents/26244-377055.difference-between.pdf", "Cedar Shake &amp; Shingle Bureau")
 FSM = _a("https://firesafemarin.org/home-hardening/roof/", "FIRESafe MARIN")
+HA_SLREP = _a("https://www.homeadvisor.com/cost/roofing/slate-roofing-repair", "HomeAdvisor, slate roof repair cost (June 2026)")
+RO_SLATE = _a("https://roofobservations.com/slate-roof-cost-guide/", "Roof Observations, slate roof cost guide (January 2026)")
+RO_WEIGHT = _a("https://roofobservations.com/weight-of-roofing-materials/", "Roof Observations, weight of roofing materials")
+NPS_29 = _a("https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf", "National Park Service, Preservation Brief 29")
+NPS_SYN = _a("https://www.nps.gov/articles/should-i-replace-my-slate-roof-with-a-synthetic.htm", "National Park Service, replacing slate with a synthetic")
+HG_COMP = _a("https://homeguide.com/costs/composite-roof-cost", "HomeGuide, composite roof cost")
+IBHS_SYN = _a("https://ibhs.org/hail/impact-resistance-of-synthetic-composite-shingles/", "Insurance Institute for Business &amp; Home Safety")
 CDI = _a("https://www.insurance.ca.gov/01-consumers/200-wrr/safer-from-wildfires.cfm", "California Department of Insurance, Safer from Wildfires")
 ANGI_SYNSHAKE = _a("https://www.angi.com/articles/synthetic-cedar-shake-roofing-cost.htm", "Angi, synthetic cedar shake cost (2025 data)")
 HG_SYNSLATE = _a("https://homeguide.com/costs/synthetic-slate-roofing-cost", "HomeGuide, synthetic slate roofing cost")
@@ -207,7 +214,7 @@ G6A = [
 ("/slate-roof-cost/", "Slate Roof Cost 2026: Natural vs Synthetic Prices | Bedrock Roof", "How much does a slate roof cost?",
  "Natural slate costs about $20 to $30 per sq ft installed and synthetic $10 to $15. Totals by roof size, repair vs replace, weight and hiring a slater.",
  "What natural and synthetic slate cost, why slate repairs often beat replacement, and how to find a real slate specialist.",
- f"""<div class="callout quick"><b>Quick answer:</b> Natural slate typically costs about <b>$20 to $30 per square foot</b> installed, and synthetic slate about <b>$10 to $15</b>, according to HomeAdvisor's 2025 data. That's often around $30,000 for a 1,500 sq ft roof in natural slate. Natural slate can last 50 to 200 years, so on an existing slate roof, repairing flashing and replacing broken slates is often far cheaper than a new roof. {_src(HA_SLATE, TOH_SLATE)}</div>
+ f"""<div class="callout quick"><b>Quick answer:</b> Natural slate typically costs about <b>$20 to $30 per square foot</b> installed, and synthetic slate about <b>$10 to $15</b>, according to HomeAdvisor's 2025 data. That's often around $30,000 for a 1,500 sq ft roof in natural slate. Natural slate can last 50 to 200 years, so on an existing slate roof, repairing it is often far cheaper: the average slate repair is about <b>$2,078</b>. {_src(HA_SLATE, TOH_SLATE, HA_SLREP)}</div>
 <h2>Natural vs. synthetic slate cost</h2>
 <table><thead><tr><th></th><th>Natural slate</th><th>Synthetic slate</th></tr></thead><tbody>
 <tr><td>Installed cost per sq ft (HomeAdvisor)</td><td>$20&ndash;$30</td><td>$10&ndash;$15</td></tr>
@@ -215,6 +222,18 @@ G6A = [
 <tr><td>Lifespan</td><td>50&ndash;200 years (hard slate up to 200; soft slate 50&ndash;125)</td><td>50&ndash;100 years (newer products, shorter track record)</td></tr>
 <tr><td>Weight</td><td>Up to about 4 times asphalt</td><td>Light; usually no reinforcement</td></tr></tbody></table>
 <p>{_src(HA_SLATE, TOH_SLATE)} Published ranges differ because some include hybrid or bargain products and some don't. Treat them as starting points and get local bids. For more on look-alike options, see <a href="/synthetic-roofing/">synthetic slate and shake</a>.</p>
+<h2>Slate cost per square, by type and thickness</h2>
+<p>Roofers price by the "square", which is 100 square feet. These are one roofing consultant's 2026 national averages, installed:</p>
+<table class="snap"><thead><tr><th>Slate</th><th>Per sq ft</th><th>Per square</th></tr></thead><tbody>
+<tr><td>Synthetic slate (plastic or rubber composite)</td><td>$12.60</td><td>$1,260</td></tr>
+<tr><td>Hybrid (short slates over a membrane)</td><td>$16.00</td><td>$1,600</td></tr>
+<tr><td>Soft natural slate, 1/4 inch</td><td>$17.80</td><td>$1,780</td></tr>
+<tr><td>Hard natural slate, 1/4 inch</td><td>$24.05</td><td>$2,405</td></tr>
+<tr><td>Hard slate, 3/8 to 1/2 inch</td><td>$31.26</td><td>$3,126</td></tr>
+<tr><td>Hard slate, 3/4 inch and up</td><td>$38.48</td><td>$3,848</td></tr></tbody></table>
+<p>{_src(RO_SLATE)} The same guide says roofs steeper than 6 in 12 can cost up to 50% more, and many slate roofs are that steep. {_src(RO_SLATE)}</p>
+<h2>Slate roof vs asphalt shingles</h2>
+<p>Asphalt shingles run about $4 to $11 per square foot replaced, so natural slate at $20 to $30 costs roughly three to five times as much. In return, shingles commonly last 15 to 30 years and slate 50 to 200. Slate rarely pays back for someone selling in ten years. It makes most sense on a house that already has it, or one you mean to keep in the family. See <a href="/roof-replacement-cost/">roof replacement cost</a>.</p>
 <h2>Total cost by roof size</h2>
 <table><thead><tr><th>Roof size</th><th>Natural slate range</th><th>Average</th></tr></thead><tbody>
 <tr><td>1,200 sq ft</td><td>$12,000&ndash;$36,000</td><td>$24,000</td></tr>
@@ -229,11 +248,21 @@ G6A = [
 <li><b>Tear-off:</b> removing the existing roof typically costs $1,000 to $5,000. {_src(HA_SLATE)}</li>
 <li><b>Structure:</b> reinforcement, if needed, runs $1,000 to $10,000. {_src(HA_SLATE)}</li>
 <li><b>Flashing:</b> slate roofs are usually paired with long-lived copper flashing, valleys and snow guards, which add cost but match the slate's life.</li></ul>
+<h2>Slate roof repair cost</h2>
+<table class="snap"><thead><tr><th>Slate repair</th><th>Typical price</th></tr></thead><tbody>
+<tr><td>Average repair</td><td>$2,078; most $791 to $3,366</td></tr>
+<tr><td>One or two slates</td><td>About $400</td></tr>
+<tr><td>Each slate on a larger repair</td><td>$50 to $200</td></tr>
+<tr><td>Natural slate, by area</td><td>$5 to $15 per sq ft</td></tr>
+<tr><td>Inspection, about every five years</td><td>$130 to $360</td></tr></tbody></table>
+<p>{_src(HA_SLREP)} The first slate costs the most because you pay for the ladders and setup, so have every loose or cracked slate fixed in one visit.</p>
 <h2>Repair vs. replace: why slate is different</h2>
 <p>On most roofs, the covering wears out first. On a slate roof, the nails, flashing and underlayment often fail long before the stone does. That means an old slate roof that leaks may need targeted work, not a new roof.</p>
 <ul><li>A broken slate can be removed with a tool called a slate ripper and replaced with a matching slate. {_src(NSA)}</li>
 <li>Re-slating (reinstalling slate over sound structure, often reusing good slate) runs about $8 to $16 per square foot, below the cost of a new natural slate roof. {_src(TOH_SLATE)}</li>
-<li>Full replacement makes sense when many slates are soft, flaking or delaminating, or when most fasteners have rusted through.</li></ul>
+<li><b>The 20% guide:</b> if 20% or more of the slates on a roof or slope are broken, cracked, missing or sliding, replacing that slope is usually cheaper than fixing slates one by one. {_src(NPS_29)}</li>
+<li>Full replacement also makes sense when many slates are soft, flaking or splitting into layers, or when most fasteners have rusted through.</li></ul>
+<p><b>Know your slate.</b> Where the stone was quarried tells you how much life is left. The National Park Service gives about 125 years for Vermont and New York slate, 175 years or more for Buckingham, Virginia slate, and more than 60 years for Pennsylvania soft-vein slate. {_src(NPS_29)} A 90-year-old Vermont slate roof may have decades left, while a soft-vein roof of the same age may be near its end.</p>
 <p>Get a slate-experienced roofer to assess the slate itself before anyone quotes a tear-off. See <a href="/roof-repair-or-replace/">repair or replace</a>.</p>
 <h2>Weight: can your house carry slate?</h2>
 <p>Quarter-inch natural slate weighs about 935 pounds per square (about 9.35 lb per square foot), and half-inch slate about 18.7 lb per square foot. {_src(NSA)} For a house that has never had slate, a licensed structural engineer should confirm the framing can carry the load. {_src(NSA)} Replacing slate with slate on the same framing usually doesn't need new structure. Synthetic slate is much lighter, which is one reason people choose it when converting from shingles.</p>
@@ -246,7 +275,7 @@ G6A = [
 <li><b>Gutters and snow guards:</b> damaged hangers and guards can tear slates loose.</li></ul>
 <p>A good slater will tell you which of these you have and price repairs separately from any replacement option. See <a href="/roof-leak/">roof leak</a> for what to do in the meantime.</p>
 <h2>Finding a slate specialist</h2>
-<p>There are fewer slaters working today than 25 years ago. {_src(NSA)} General roofers sometimes recommend replacement because they don't repair slate. Questions to ask:</p>
+<p>There are fewer slaters working today than 25 years ago. {_src(NSA)} General roofers sometimes recommend replacement because they don't repair slate. The National Park Service suggests looking the roof over every year and after bad storms, with a slate professional inspecting it every five to seven years. {_src(NPS_29)} Questions to ask:</p>
 <ol><li>How many slate roofs have you repaired or installed in the last few years? Can I see some?</li>
 <li>How will you access the roof without walking on and cracking the slate (hook ladders, roof brackets)?</li>
 <li>Where will you source matching slate for repairs?</li>
@@ -255,7 +284,9 @@ G6A = [
 <h2>Get a slate roof assessment</h2>
 <p>Whether you're repairing a century-old slate roof or pricing a new one, start with an honest assessment from someone who works on slate. Bedrock Roof can connect you with independent local roofers for a <a href="#quote">free inspection and quote</a>.</p>""",
  "Slate roof cost", "home3",
- [("How much does a slate roof cost?", "Natural slate typically costs about $20 to $30 per square foot installed and synthetic slate about $10 to $15, according to HomeAdvisor. A 1,500 sq ft natural slate roof often runs around $30,000."),
+ [("How much does slate roof repair cost?", "The average is about $2,078, and most repairs fall between $791 and $3,366, according to HomeAdvisor's 2026 data. Replacing one or two slates runs about $400."),
+  ("How much does slate cost per square?", "A square is 100 square feet. Roof Observations' 2026 averages are about $2,405 per square installed for standard hard slate, $1,780 for soft slate and $1,260 for synthetic."),
+  ("How much does a slate roof cost?", "Natural slate typically costs about $20 to $30 per square foot installed and synthetic slate about $10 to $15, according to HomeAdvisor. A 1,500 sq ft natural slate roof often runs around $30,000."),
   ("Is synthetic slate cheaper than real slate?", "Yes. Synthetic slate usually costs roughly half as much installed, is much lighter, and rarely needs structural reinforcement, though its track record is far shorter than natural slate's."),
   ("How long does a slate roof last?", "Natural slate can last 50 to 200 years. Hard slate is at the top of that range and soft slate at the bottom, usually 50 to 125 years."),
   ("How much does a slate roof weigh?", "Quarter-inch slate weighs about 935 pounds per 100 square feet, or about 9.35 lb per square foot, according to the National Slate Association. Thicker slate weighs more."),
@@ -327,8 +358,8 @@ G6A = [
 # ---------------------------------------------------------------- 5. SYNTHETIC ROOFING
 ("/synthetic-roofing/", "Synthetic Slate and Shake Roofing: Cost, Pros, Cons | Bedrock Roof", "Synthetic slate and shake roofing: cost, pros and cons",
  "Synthetic slate costs about $9 to $12 per sq ft installed and synthetic shake averages $18,000. See how composite roofing compares with real slate and cedar.",
- "Composite roofing copies the look of slate and cedar for less weight and upkeep. Here's what it costs and where it falls short.",
- f"""<div class="callout quick"><b>Quick answer:</b> Synthetic (composite) slate typically costs about <b>$9 to $12 per square foot</b> installed, or about <b>$12,500 to $26,000</b> for a typical home, and synthetic cedar shake averages about <b>$18,000</b> (most $13,000 to $24,000). {_src(HG_SYNSLATE, ANGI_SYNSHAKE)} It's much lighter than real slate, most products carry Class 4 impact ratings, and it needs less upkeep than wood. The tradeoffs are a shorter track record, a look that isn't always convincing up close, and lifespans of roughly 30 to 50 years.</div>
+ "What fake slate and shake cost per square, what each brand charges, and where composite falls short of the real thing.",
+ f"""<div class="callout quick"><b>Quick answer:</b> Synthetic (composite) slate typically costs about <b>$9 to $12 per square foot</b> installed, which is <b>$900 to $1,200 per square</b>, or about <b>$12,500 to $26,000</b> for a typical home, and synthetic cedar shake averages about <b>$18,000</b> (most $13,000 to $24,000). {_src(HG_SYNSLATE, ANGI_SYNSHAKE)} It's much lighter than real slate, most products carry Class 4 impact ratings, and it needs less upkeep than wood. The tradeoffs are a shorter track record, a look that isn't always convincing up close, and lifespans of roughly 30 to 50 years.</div>
 <h2>What synthetic roofing is</h2>
 <p>Synthetic or composite roofing is a manufactured shingle, usually molded from polymers, rubber or recycled plastics, shaped and colored to look like natural slate or hand-split cedar shakes. It installs much like a premium shingle, with nails over solid decking and underlayment, using the maker's own starter, hip and ridge pieces. Each brand has its own installation instructions, and the warranty usually depends on following them.</p>
 <h2>Cost compared with the real thing</h2>
@@ -338,10 +369,27 @@ G6A = [
 <tr><td>Synthetic cedar shake</td><td>Average about $18,000 per roof</td><td>30&ndash;50+ years</td></tr>
 <tr><td>Real cedar shake</td><td>About $6&ndash;$15 per sq ft (average $21,000 per roof)</td><td>Up to about 60 years with care</td></tr></tbody></table>
 <p>{_src(HG_SYNSLATE, HA_SLATE, ANGI_SYNSHAKE, ANGI_CEDAR)} Labor is about half of the installed cost of synthetic slate. {_src(HG_SYNSLATE)} Synthetic shake is only slightly cheaper than natural cedar up front; the savings come from lower maintenance. {_src(ANGI_SYNSHAKE)} Both cost more than asphalt shingles. See <a href="/slate-roof-cost/">slate roof cost</a> and <a href="/cedar-shake-roof/">cedar shake roofs</a> for the natural versions.</p>
-<p>Example: a 2,000 sq ft roof in synthetic slate runs about $18,000 to $24,000 by HomeGuide's estimates. {_src(HG_SYNSLATE)}</p>
+<h2>Synthetic slate roof cost by size</h2>
+<table class="snap"><thead><tr><th>Roof area</th><th>Synthetic slate</th><th>Any composite (slate, shake or tile look)</th></tr></thead><tbody>
+<tr><td>1,500 sq ft</td><td>$13,500 to $18,000</td><td>$10,500 to $21,000</td></tr>
+<tr><td>2,000 sq ft</td><td>$18,000 to $24,000</td><td>$14,000 to $28,000</td></tr>
+<tr><td>2,500 sq ft</td><td>$22,500 to $30,000</td><td>$17,500 to $35,000</td></tr>
+<tr><td>3,000 sq ft</td><td>$27,000 to $36,000</td><td>$21,000 to $42,000</td></tr></tbody></table>
+<p>{_src(HG_SYNSLATE, HG_COMP)} A second 2026 guide averages a little higher, at $12.60 per square foot for composite slate. {_src(RO_SLATE)} Use the area of the roof, not the floor area.</p>
+<h2>Price per square by brand</h2>
+<p>These are prices for the <b>material alone</b>, per 100 square feet. Labor is about half of an installed job, so don't compare them with a roofer's total.</p>
+<table class="snap"><thead><tr><th>Brand</th><th>Looks like</th><th>Material per square</th></tr></thead><tbody>
+<tr><td>EcoStar</td><td>Slate, shake</td><td>$300 to $800</td></tr>
+<tr><td>Euroshield (rubber)</td><td>Slate, shake</td><td>$400 to $800</td></tr>
+<tr><td>DaVinci</td><td>Slate, shake</td><td>$400 to $1,200</td></tr>
+<tr><td>Enviroslate, Enviroshake</td><td>Slate, shake</td><td>$570 to $1,000</td></tr>
+<tr><td>Inspire</td><td>Slate</td><td>$600 to $1,050</td></tr>
+<tr><td>Brava</td><td>Slate, shake, barrel tile</td><td>$700 to $1,150</td></tr>
+<tr><td>CeDUR</td><td>Shake</td><td>$800 to $1,600</td></tr></tbody></table>
+<p>{_src(HG_SYNSLATE, HG_COMP)} We don't sell or recommend any brand. Rubber slate is one kind of composite; HomeGuide notes that plastic composites generally outlast rubber. {_src(HG_SYNSLATE)}</p>
 <h2>Pros of synthetic slate and shake</h2>
-<ul><li><b>Light weight:</b> synthetic slate usually needs no structural reinforcement, unlike natural slate. {_src(HG_SYNSLATE)}</li>
-<li><b>Impact resistance:</b> most synthetic slate brands carry a Class 4 impact rating, the highest available, tested against 2-inch hail. {_src(HG_SYNSLATE)} That's a plus in the hail belt; compare <a href="/impact-resistant-shingles/">Class 4 shingles</a>.</li>
+<ul><li><b>Light weight:</b> composite weighs about 3 lb per square foot, much like architectural shingles. Quarter-inch natural slate weighs about 10. {_src(RO_WEIGHT)} It usually needs no structural reinforcement. {_src(HG_SYNSLATE)}</li>
+<li><b>Impact resistance:</b> most synthetic slate brands carry a Class 4 impact rating, the highest available, tested against 2-inch hail. {_src(HG_SYNSLATE)} That's a plus in the hail belt; compare <a href="/impact-resistant-shingles/">Class 4 shingles</a>. An insurance research group has run its own hail tests on three composite shingles, but the full results are for members only, so ask your insurer whether it gives a discount for the exact product. {_src(IBHS_SYN)}</li>
 <li><b>Wind:</b> synthetic slate products are commonly rated for about 110 to 130 mph winds, depending on brand. {_src(HG_SYNSLATE)}</li>
 <li><b>Low maintenance:</b> synthetic shake doesn't warp, swell in rain or attract insects, and resists hail and falling limbs better than wood. {_src(ANGI_SYNSHAKE)}</li>
 <li><b>Easy repairs:</b> it doesn't age much visually, so replacement pieces blend in. {_src(ANGI_SYNSHAKE)}</li>
@@ -352,7 +400,7 @@ G6A = [
 <li><b>Reported problems:</b> curling or cracking tiles are among the common complaints. {_src(HG_SYNSLATE)}</li>
 <li><b>Track record:</b> many products have been on the market for far less time than their warranty terms, so read what the warranty actually covers and whether it's prorated. See <a href="/roof-warranty/">roof warranties</a>.</li>
 <li><b>Installer experience:</b> mistakes with fastening, spacing and flashing can void the warranty.</li>
-<li><b>Historic districts:</b> some require natural materials. Check before you buy.</li></ul>
+<li><b>Historic homes:</b> the National Park Service says historic slate should be repaired rather than replaced whenever possible, and some districts require natural materials. {_src(NPS_SYN)} Check before you buy.</li></ul>
 <h2>Fire ratings</h2>
 <p>Fire ratings vary by product. Some synthetic products reach Class A only as a tested assembly with a specific underlayment, and Class A versions can cost more than Class C. {_src(HG_SYNSLATE)} In wildfire areas, confirm the exact product and assembly are Class A and accepted by your local building department. In California, approved materials are listed by the Office of the State Fire Marshal. {_src(CDI)}</p>
 <h2>Synthetic vs. other look-alike options</h2>
@@ -372,7 +420,8 @@ G6A = [
 <h2>Get synthetic roofing quotes</h2>
 <p>Ask two or three roofers to quote the same product and scope so you can compare fairly. Bedrock Roof can connect you with independent local roofers for a <a href="#quote">free quote</a>.</p>""",
  "Synthetic roofing", "home4",
- [("How much does synthetic slate roofing cost?", "Synthetic slate typically costs about $9 to $12 per square foot installed, or about $12,500 to $26,000 for a typical home, according to HomeGuide."),
+ [("How much does synthetic slate cost per square?", "About $900 to $1,200 per square (100 square feet) installed, by HomeGuide's estimates. The material alone runs about $300 to $1,200 per square, depending on the brand."),
+  ("How much does synthetic slate roofing cost?", "Synthetic slate typically costs about $9 to $12 per square foot installed, or about $12,500 to $26,000 for a typical home, according to HomeGuide."),
   ("How much does a synthetic cedar shake roof cost?", "Angi's 2025 data puts the average at about $18,000, with most roofs between $13,000 and $24,000."),
   ("How long does synthetic slate last?", "Most synthetic slate is expected to last roughly 30 to 50 years depending on the material, and many products carry 50-year or limited lifetime warranties."),
   ("Is synthetic slate better than real slate?", "It's cheaper and much lighter, and most products are Class 4 impact-rated. Real slate lasts far longer, often 50 to 200 years, and looks more authentic."),
