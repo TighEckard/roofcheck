@@ -1,0 +1,28 @@
+{
+ "key": "Salem|VA",
+ "office": "City of Salem Building Inspections",
+ "src": "https://salemva.gov/m/faq?cat=18",
+ "src_name": "City of Salem, Building Inspections - Permits FAQ",
+ "facts": [
+  "Salem lists residential reroofs among the work that does not need a permit.",
+  "Replacing roof sheathing needs a permit when the area is over 256 square feet.",
+  "Replacing 256 square feet of roof sheathing or less does not need a permit.",
+  "Gutters are also on the city's list of work that does not need a permit.",
+  "The city says contractors need a valid business license."
+ ],
+ "faq": "Salem's permit FAQ says a residential reroof does not need a permit, but replacing more than 256 square feet of roof sheathing does, so check with Building Inspections if your decking may be bad.",
+ "notes": [
+  {
+   "h": "The May 26, 2024 tornado in Salem",
+   "p": "On Sunday, May 26, 2024, a tornado went through residential southwest Salem. Cardinal News reported the National Weather Service findings the next day. The tornado was rated EF-1, with top winds of 100 to 105 mph. It was on the ground for about 2 miles and was up to 300 yards wide. It touched down near Karen Drive and Joan Circle and lifted just east of Electric Road. Several homes and apartment buildings south of the Roanoke River lost roofing material. Metal roofing was blown against a bank building on Colorado Street. Trees were snapped or uprooted along the way, and one large tree went into the river. If you own a house near that track, find out what was done to the roof afterward. A patch, a new slope and a full replacement will age at different rates. Look in the attic for stains or newer wood as well. If you were outside the track, this report does not tell you that your roof was damaged, so judge it by its own condition.",
+   "src": "https://cardinalnews.org/2024/05/27/tornado-confirmed-in-salem-power-being-restored-to-thousands-in-virginia-after-damaging-winds/",
+   "src_name": "Cardinal News, Tornado confirmed in Salem"
+  },
+  {
+   "h": "Roof types in the downtown historic district",
+   "p": "The Downtown Salem Historic District covers about 25 acres, and its National Register nomination shows how mixed the roofs are. Many older shops have shed roofs hidden behind a raised front wall. Two-story commercial buildings from after the 1920s often have flat or shed roofs with parapet walls. Several blocks on East Main Street also carry pressed-metal cornices. St. Paul's Episcopal Church, built in 1911, has a steep slate roof. The former county courthouse of 1910 has a hipped roof. Houses in the district include a foursquare with a pyramid-shaped roof and hipped dormers, and an 1890s dwelling with a complex mix of hips and gables. Each type calls for different work. On a parapet building, the joint where the roof meets the wall and the drains deserve the closest look. On a steep roof with many valleys, the metal flashing matters as much as the shingles. Ask each bidder to list those details as separate items. Also ask the city whether any local design review applies to your address before work starts.",
+   "src": "https://www.dhr.virginia.gov/VLR_to_transfer/PDFNoms/129-0075_Downtown_Salem_HD_1996_Final_Nomination.pdf",
+   "src_name": "Virginia Department of Historic Resources, Downtown Salem Historic District nomination"
+  }
+ ]
+}
