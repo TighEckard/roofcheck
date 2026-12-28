@@ -1,0 +1,34 @@
+{
+ "key": "Vernon Hills|IL",
+ "office": "Village of Vernon Hills permit office",
+ "src": "https://www.vernonhills.org/DocumentCenter/View/7472/RESIDENTIAL-PERMIT-GUIDE",
+ "src_name": "Village of Vernon Hills, Residential Permit Informational Packet",
+ "facts": [
+  "The village allows a maximum of two roofing layers, and decayed wood has to be removed and replaced.",
+  "Ice and water shield must run from the eave edge to 24 inches inside the exterior wall line, and six feet along the full valley area.",
+  "Over plywood, the packet asks for at least 15-pound felt at a pitch of 4/12 or steeper, and 30-pound felt or two layers of 15-pound felt on lower slopes.",
+  "Roof permits carry no plan review fee, but there is a permit fee, set at 1% of job cost for work over $5,001, plus a completion bond.",
+  "Roofing contractors must supply a copy of their Illinois state license, and the only roof inspection listed is the final."
+ ],
+ "faq": "Yes, the village handles roofing as an over-the-counter permit, with a permit fee, a completion bond and a final inspection.",
+ "notes": [
+  {
+   "h": "Four subdivisions where cedar shakes are required",
+   "p": "Most Vernon Hills owners can pick an asphalt shingle, but the village permit packet names four places where that is not the rule. Cedar shakes are required in Sugar Creek, Pebble Beach, Royal Birkdale and Sawgrass. Elsewhere the packet sets a floor for shingles, which is a warranty of at least 25 years. The roof section of the packet also asks for old roof vents to be replaced and for soffit vents to be checked for blockage. Ventilation has to meet the current code, and that can mean adding vents that the old roof never had. This matters most when you compare prices. A quote for asphalt on a Sawgrass house may look like a bargain and still be for a roof the village will not accept. If you live in one of the four, get cedar priced from the start. Then ask the permit office to confirm that the rule still stands for your address, because rules like this can change. Get that answer in writing before you order any material.",
+   "src": "https://www.vernonhills.org/DocumentCenter/View/7472/RESIDENTIAL-PERMIT-GUIDE",
+   "src_name": "Village of Vernon Hills, Residential Permit Informational Packet"
+  },
+  {
+   "h": "The village code that took effect in March 2026",
+   "p": "Vernon Hills moved to a new set of building codes on March 1, 2026. Houses now fall under the 2024 International Residential Code, with local design numbers written in. The village uses a ground snow load of 30 pounds per square foot and a wind speed of 115 mph. It rates weathering as severe, puts the frost line at 42 inches and marks an ice barrier as required. Each of the first two numbers has a direct use on a roofing job. The wind figure is what a shingle's rating and nailing pattern should be checked against. The snow figure matters if you plan to change to a heavier roof covering, because the framing has to carry both. The ice barrier line means the membrane at the eaves is part of the job and should not show up as an optional extra. A bid drafted before March 2026 may quote an older code edition. Ask the roofer to state the 2024 code and the 115 mph figure on the contract, so everyone is working from the same page.",
+   "src": "https://www.vernonhills.org/DocumentCenter/View/11316/BuildingCode2026",
+   "src_name": "Village of Vernon Hills, Building Code 2026"
+  },
+  {
+   "h": "Walnut-size hail on April 25, 2016",
+   "p": "A hail report from inside Vernon Hills is on file with the National Weather Service. It is timed at 7:15 p.m. on April 25, 2016. The size was given as 1.25 inches, described as up to walnut size. It came from a member of the public over Twitter and is marked as an estimate, so nobody put a ruler on that stone. Reports from nearby towns help fill in the picture. A trained spotter just west of Mundelein estimated 1.50 inches at 7:09 p.m. Another spotter in Wauconda estimated 1.75 inches at 7:06 p.m., with damage to several vehicles and a home skylight. The Vernon Hills entry lists no damage. The spread of sizes shows how much one storm can change over a few miles. A neighbor's claim, or a report from the next town, does not tell you what hit your own shingles. Look for bruises on your own slopes and dents in soft metal such as vents and gutters. If your roof was already up in 2016, mention that date to whoever inspects it.",
+   "src": "https://www.weather.gov/media/lot/events/2016/Apr25/25Apr2016_lsrsummary.pdf",
+   "src_name": "National Weather Service Chicago, April 25, 2016 local storm report summary"
+  }
+ ]
+}
