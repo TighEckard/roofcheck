@@ -14,29 +14,70 @@ W_CIT = _wa("https://www.citizensfla.com/-/20260319-uniform-mitigation-verificat
 W_FORM = _wa("https://www.insurancejournal.com/app/uploads/2026/03/B1-1802-new-version.pdf", "Florida form OIR-B1-1802 (Rev. 04/26)")
 W_MSFH = _wa("https://www.flsenate.gov/Laws/Statutes/2025/215.5586", "Florida Statutes s. 215.5586")
 
+W_STEEL = _wa("https://www.angi.com/articles/steel-roof-cost.htm", "Angi, steel roof cost (2026 data)")
+W_TOHMS = _wa("https://www.thisoldhouse.com/roofing/shingles-vs-metal-roof-cost", "This Old House, shingles vs. metal cost (December 2026)")
+W_TOHMA = _wa("https://www.thisoldhouse.com/roofing/metal-vs-asphalt-roof", "This Old House, metal vs. asphalt (2026)")
+W_CVV = _wa("https://www.jlconline.com/cost-vs-value/2025/national/", "Journal of Light Construction, 2025 Cost vs. Value Report")
+W_WEIGHT = _wa("https://roofobservations.com/weight-of-roofing-materials/", "Roof Observations, weight of roofing materials")
+W_TDIM = _wa("https://tdi.texas.gov/blog/metal-roofs-and-home-insurance-4-key-facts-for-homeowners.html", "Texas Department of Insurance, metal roofs and home insurance")
+W_DOEC = _wa("https://www.energy.gov/sites/prod/files/guide_to_cool_roofs.pdf", "U.S. Department of Energy, Guide to Cool Roofs")
+W_ANGIT = _wa("https://www.angi.com/articles/how-much-does-tile-roof-cost.htm", "Angi, tile roof cost")
+W_TOHT = _wa("https://www.thisoldhouse.com/roofing/tile-roof-cost", "This Old House, tile roof cost (2026)")
+W_HGT = _wa("https://www.homeguide.com/costs/tile-roof-repair-cost", "HomeGuide, tile roof repair cost")
+W_FIXT = _wa("https://www.fixr.com/costs/repair-tile-roof", "Fixr, tile roof repair cost (2025)")
+W_JLCT = _wa("https://www.jlconline.com/how-to/roofing/roofing-with-concrete-tile-1_o", "JLC, Roofing With Concrete Tile")
+W_JLCQ = _wa("https://www.jlconline.com/how-to/roofing/q-a-heavy-roof-loads-from-tile_o", "JLC, heavy roof loads from tile")
+W_PNNL = _wa("https://basc.pnnl.gov/resource-guides/clay-or-concrete-tile-roofs", "Pacific Northwest National Laboratory, clay or concrete tile roofs")
+W_EAGLE = _wa("https://eagleroofing.com/glossary", "Eagle Roofing (tile maker), frequently asked questions")
+W_LCLR = _wa("https://latestcost.com/lift-relay-tile-roof-cost-u-s/", "LatestCost, lift and relay cost (October 2026)")
+
 G2 = [
 ("/metal-roof-vs-shingles/", "Metal Roof vs Shingles: Which Is Better? | Bedrock Roof", "Metal roof vs. asphalt shingles: which is better?",
  "Metal roofing vs asphalt shingles compared: lifespan, up-front cost, hail and wind, noise, energy use and resale, plus who each one suits.",
- "The two most common choices for a new roof on a U.S. home, compared side by side.",
- """<div class="callout quick"><b>Quick answer:</b> Asphalt shingles cost less up front and are what most U.S. homes have. Metal roofing usually costs more to install but lasts much longer, often 40 years or more versus roughly 15 to 30 for shingles, and it handles wind and wildfire embers well. If you plan to stay in the home a long time, metal can cost less over the roof's life. If you're selling in a few years or working to a tight budget, architectural shingles are usually the better value.</div>
-<h2>Side-by-side</h2>
-<table><thead><tr><th></th><th>Asphalt shingles</th><th>Metal (standing seam or panels)</th></tr></thead><tbody>
-<tr><td>Up-front cost</td><td>Lowest of the common options</td><td>Higher, often much higher for standing seam</td></tr>
-<tr><td>Typical lifespan</td><td>About 15&ndash;30 years</td><td>About 40&ndash;70 years</td></tr>
+ "Steel and other metal roofs against asphalt shingles: price, cost per year, hail, noise, weight and resale, with the numbers behind each.",
+ """<div class="callout quick"><b>Quick answer:</b> A metal roof is better if you'll stay about 20 years or more: it commonly lasts 40 to 70 years, against 15 to 30 for asphalt shingles. Shingles are better if you're selling sooner or the budget is tight, because they cost far less up front. On a 2,000 sq ft roof, expect roughly <b>$14,000 for shingles</b> and <b>$22,000 for steel</b> on average. """ + _wsrc(W_TOHMA, W_TOHMS, W_STEEL) + """</div>
+<h2>Steel roof vs shingles: side by side</h2>
+<table><thead><tr><th></th><th>Asphalt shingles</th><th>Metal (mostly steel)</th></tr></thead><tbody>
+<tr><td>Average installed cost</td><td>About $7 per sq ft</td><td>About $11 per sq ft for steel; most $6 to $16</td></tr>
+<tr><td>Typical lifespan</td><td>15 to 30 years</td><td>40 to 70 years</td></tr>
+<tr><td>Weight per sq ft</td><td>About 2 lb (3-tab) to 3 lb (architectural)</td><td>About 1.5 lb (24-gauge standing seam steel)</td></tr>
 <tr><td>Wind</td><td>Good with high-wind rated shingles and proper nailing</td><td>Very good when installed to the panel's rating</td></tr>
-<tr><td>Hail</td><td>Standard shingles bruise; Class 4 versions resist better</td><td>Resists punctures but can dent; dents may be cosmetic only</td></tr>
-<tr><td>Fire</td><td>Most carry a Class A fire rating</td><td>Noncombustible; Class A assemblies common</td></tr>
-<tr><td>Noise in rain</td><td>Quiet</td><td>Usually quiet over solid decking and underlayment</td></tr>
-<tr><td>Repairs</td><td>Easy and cheap to patch</td><td>Needs a crew familiar with metal</td></tr></tbody></table>
-<h2>When shingles make more sense</h2><ul><li>You expect to sell within about 10 years.</li><li>Your budget is fixed and the roof needs replacing now.</li><li>Your HOA limits roof materials or colors.</li></ul>
-<h2>When metal makes more sense</h2><ul><li>You plan to stay 20+ years and want one roof for the long haul.</li><li>You're in wildfire country or a high-wind coastal area.</li><li>You get heavy snow and want it to shed easily (add snow guards over doors and walkways).</li></ul>
-<h2>Hail and insurance</h2><p>In hail country, ask your insurer how they treat cosmetic dents on metal. Some policies exclude cosmetic damage to metal roofs, which can matter after a big storm. Class 4 impact-resistant shingles are the other option many hail-belt homeowners compare. See <a href="/impact-resistant-shingles/">Class 4 shingles</a>.</p>
-<h2>Get both priced</h2><p>Prices vary a lot by region and roof shape, so ask a roofer to quote both a shingle and a metal option on the same visit. Compare the full scope: tear-off, decking repair, underlayment, flashing, ventilation and warranty.</p>""",
+<tr><td>Hail</td><td>Standard shingles bruise; Class 4 versions resist better</td><td>Resists punctures but can dent</td></tr>
+<tr><td>Fire</td><td>Most carry a Class A rating</td><td>Noncombustible; Class A assemblies are common</td></tr>
+<tr><td>Rain noise</td><td>Quiet</td><td>About 8 decibels louder over a normal deck</td></tr>
+<tr><td>Share of cost recouped at resale</td><td>67.5%</td><td>50.1%</td></tr>
+<tr><td>Repairs</td><td>Easy and cheap to patch</td><td>Needs a crew that knows metal</td></tr></tbody></table>
+<p>""" + _wsrc(W_TOHMS, W_STEEL, W_TOHMA, W_WEIGHT, W_CVV) + """</p>
+<h2>What each costs by roof size</h2>
+<table class="snap"><thead><tr><th>Roof area</th><th>Asphalt shingles, average</th><th>Steel, average</th><th>Steel, usual range</th></tr></thead><tbody>
+<tr><td>1,500 sq ft</td><td>$10,500</td><td>$16,500</td><td>$9,000 to $24,000</td></tr>
+<tr><td>2,000 sq ft</td><td>$14,000</td><td>$22,000</td><td>$12,000 to $32,000</td></tr>
+<tr><td>2,500 sq ft</td><td>$17,500</td><td>$27,500</td><td>$15,000 to $40,000</td></tr>
+<tr><td>3,000 sq ft</td><td>$21,000</td><td>$33,000</td><td>$18,000 to $48,000</td></tr></tbody></table>
+<p>""" + _wsrc(W_TOHMS, W_STEEL) + """ Guides disagree on metal: the same This Old House page averages <b>$28 per square foot</b> across all metal roofs, more than double Angi's steel figure. The panel style explains much of the gap, so ask whether a price is for screwed-down panels or <a href="/standing-seam-metal-roof/">standing seam</a>. See <a href="/metal-roof-cost/">metal roof cost by style</a>.</p>
+<h2>Is metal cheaper in the long run?</h2>
+<p>Divide those averages for a 2,000 sq ft roof by how long each roof lasts:</p>
+<ul><li><b>Shingles:</b> $14,000 over 15 to 30 years is about $470 to $930 a year.</li>
+<li><b>Steel:</b> $22,000 over 40 to 70 years is about $310 to $550 a year.</li></ul>
+<p>So steel can win per year, but only for the years you own the house. The $8,000 difference pays off when it saves you from buying a second shingle roof, and that's usually 15 years or more away. At This Old House's $28 per square foot, a $56,000 metal roof works out to $800 to $1,400 a year, and shingles come out cheaper. The quote you get decides this, so run your own two numbers the same way. This is our arithmetic, and it leaves out loan interest, repairs and future price increases.</p>
+<h2>Metal roof vs architectural shingles</h2>
+<p>Architectural shingles are the fairer comparison, since most roofers now install them instead of thin 3-tab shingles. They're heavier, hold up better in wind and tend to sit at the longer end of the shingle lifespan range. That narrows metal's lead but doesn't erase it. If you like shingles but live where it hails, price a <a href="/impact-resistant-shingles/">Class 4 architectural shingle</a> as a third option. More in <a href="/architectural-vs-3-tab-shingles/">architectural vs 3-tab shingles</a>.</p>
+<h2>Hail and insurance: read this before choosing metal</h2>
+<p>A metal roof can lower a home insurance premium, but not every insurer offers a discount, and the Texas Department of Insurance warns that one may come with a condition: an exclusion for <b>cosmetic damage</b>. Under that exclusion, dents that don't let water in aren't paid for. """ + _wsrc(W_TDIM) + """ Before you sign for a metal roof, ask your agent in writing:</p>
+<ol><li>Is there a discount for this exact panel, and what rating must it have?</li><li>Does the discount add a cosmetic damage exclusion?</li><li>Will my wind and hail deductible change?</li></ol>
+<h2>Energy use and solar</h2>
+<p>Color and coating matter more than the material. The Department of Energy says a cool roof can cut a single-story building's yearly air-conditioning energy by up to 15% in warm climates, and that it can raise winter heating use. Cool versions come in both metal and asphalt shingles. """ + _wsrc(W_DOEC) + """</p>
+<p>Planning solar? Standing seam lets installers clamp panels to the seams, with no holes through the roof, and the roof should outlast the panels. Shingles work well too if they're new when the panels go on. See <a href="/replace-roof-before-solar/">replacing your roof before solar</a>.</p>
+<h2>When shingles make more sense</h2><ul><li>You expect to sell within about 10 years. An asphalt roof returned about $21,501 of a $31,871 job in the 2025 Cost vs. Value Report, and metal $25,972 of $51,865. """ + _wsrc(W_CVV) + """</li><li>Your budget is fixed and the roof needs replacing now.</li><li>Your HOA limits roof materials or colors.</li><li>The roof has many valleys and dormers, which raise metal labor sharply.</li></ul>
+<h2>When metal makes more sense</h2><ul><li>You plan to stay 20 years or more and want one roof for the long haul.</li><li>You're in wildfire country or a high-wind coastal area. Near salt water, compare <a href="/aluminum-vs-steel-roof/">aluminum vs steel</a>.</li><li>You get heavy snow and want it to slide off. Add snow guards over doors and walkways.</li></ul>
+<h2>Get both priced</h2><p>Ask one roofer to quote a shingle and a metal option on the same visit. Compare the full scope: tear-off, decking repair, underlayment, flashing, ventilation and warranty. If a bid says only "metal roof", ask for the gauge, the panel type and the paint finish.</p>""",
  "Metal vs shingles", "metal",
- [("Is a metal roof louder than shingles?", "Usually not by much. Over solid roof decking with underlayment, most homeowners say rain on a metal roof isn't noticeably louder. Metal over open framing, like on a barn, is louder."),
+ [("Is a metal roof better than shingles?", "It lasts longer, commonly 40 to 70 years against 15 to 30, and handles wind, snow and embers well. Shingles cost less up front, are easier to repair and return more of their cost at resale. Metal suits people staying 20 years or more."),
+  ("How much more does a steel roof cost than shingles?", "On average about $4 more per square foot: roughly $11 for steel, by Angi's 2026 data, against $7 for asphalt shingles, by This Old House. That's about $8,000 more on a 2,000 sq ft roof. Standing seam can cost much more."),
+  ("Is a metal roof louder than shingles?", "Only a little. This Old House puts it at about 8 decibels louder, because the metal sits over decking and insulation. Metal over open framing, like on a barn, is much louder."),
   ("Does a metal roof attract lightning?", "No. Metal doesn't make a strike more likely. If lightning does hit, metal is noncombustible and spreads the energy."),
   ("Can metal go over existing shingles?", "Sometimes, if local code allows it and the deck is sound. Many roofers still recommend a full tear-off so they can inspect and repair the decking."),
-  ("Which adds more resale value?", "A newer roof of either kind helps a sale. Metal can be a selling point in some markets, but buyers rarely pay back the full extra cost.")],
+  ("Which adds more resale value?", "Metal adds more dollars but returns a smaller share. The 2025 Cost vs. Value Report estimates $25,972 back on a $51,865 metal roof (50.1%) and $21,501 back on a $31,871 shingle roof (67.5%).")],
  "Cost, lifespan, hail, wind and who each suits.",
  ["/roofing-materials/", "/how-long-does-a-roof-last/", "/impact-resistant-shingles/", "/roof-replacement-cost/"]),
 
@@ -547,22 +588,41 @@ G2 = [
 
 ("/tile-roof/", "Tile Roofs: Clay vs Concrete, Lifespan and Repairs | Bedrock Roof", "Tile roofs: clay vs. concrete, lifespan and repairs",
  "Clay and concrete tile roofs explained: how long they last, weight, cost compared with shingles, why the underlayment matters, and common repairs.",
- "Tile roofs are common in Florida, the Southwest and California. Here's what owners and buyers should know.",
- """<div class="callout quick"><b>Quick answer:</b> Clay and concrete tiles can last 50 years or more, and they resist fire and heat well. They cost more than shingles and are much heavier, so the framing must be able to carry them. On many tile roofs, the underlayment beneath the tiles wears out long before the tiles do, so a "tile roof replacement" sometimes means lifting the tiles, replacing the underlayment and putting the tiles back.</div>
-<h2>Clay vs. concrete</h2>
-<table><thead><tr><th></th><th>Clay tile</th><th>Concrete tile</th></tr></thead><tbody>
-<tr><td>Look</td><td>Classic terracotta; color goes through the tile</td><td>Many shapes and colors; some colors fade over time</td></tr>
-<tr><td>Weight</td><td>Heavy</td><td>Usually heavier than clay</td></tr>
-<tr><td>Cost</td><td>Generally higher</td><td>Generally lower than clay</td></tr>
-<tr><td>Lifespan</td><td>Often 50+ years</td><td>Often 40&ndash;50+ years</td></tr></tbody></table>
-<h2>Strengths and weak spots</h2><ul><li><b>Strengths:</b> long life, Class A fire ratings, good in heat, and a look many buyers want.</li><li><b>Weak spots:</b> tiles can crack if walked on or hit by large hail, and the underlayment underneath ages.</li></ul>
-<h2>Common repairs</h2><ul><li>Replacing cracked or slipped tiles. Keep spare tiles from the original job if you can, since matching older tiles can be hard.</li><li>Re-setting ridge and hip tiles.</li><li>Fixing flashing at valleys and walls. See <a href="/roof-flashing/">roof flashing</a>.</li><li>Lift-and-relay: removing tiles, installing new underlayment and reinstalling the tiles.</li></ul>
-<h2>Hiring for tile work</h2><p>Not every roofer does tile. Ask how many tile roofs the crew has done, how they walk on the roof without cracking tiles, and whether the quote includes new underlayment and flashing. In hurricane areas, ask how the tiles will be fastened to meet local wind rules.</p>""",
+ "What a tile roof is, how long clay and concrete really last, what it weighs and costs, and when the tiles can stay.",
+ """<div class="callout quick"><b>Quick answer:</b> A tile roof is made of overlapping clay or concrete tiles laid over a waterproof underlayment. Clay tile can last about <b>100 years</b> and concrete up to about <b>50</b>, but the underlayment beneath often wears out after about 25 years or more. That's why many tile roofs need new underlayment, not new tiles. New tile runs about <b>$7 to $25 per square foot</b> installed. """ + _wsrc(W_TOHT, W_FIXT, W_ANGIT) + """</div>
+<h2>Clay vs. concrete tile</h2>
+<table><thead><tr><th></th><th>Clay tile</th><th>Concrete (cement) tile</th></tr></thead><tbody>
+<tr><td>Lifespan</td><td>About 100 years when properly installed</td><td>Up to about 50 years when well maintained</td></tr>
+<tr><td>Installed cost per sq ft</td><td>$8 to $25</td><td>$9 to $18</td></tr>
+<tr><td>Material only, per sq ft</td><td>$3 to $7</td><td>$2 to $4</td></tr>
+<tr><td>Weight per sq ft</td><td>About 8 lb is typical; products run 6 to 15 lb</td><td>About 9&frac12; to 12 lb; lightweight versions 5&frac12; to 7 lb</td></tr>
+<tr><td>Look</td><td>Classic terracotta; color goes through the tile</td><td>Many shapes and colors; surface color can fade</td></tr></tbody></table>
+<p>""" + _wsrc(W_TOHT, W_ANGIT, W_JLCQ, W_WEIGHT, W_JLCT) + """ White, chalky marks on concrete tile are usually efflorescence, a temporary surface effect that doesn't weaken the tile. """ + _wsrc(W_EAGLE) + """ For a deeper comparison, see <a href="/clay-vs-concrete-tile/">clay vs concrete tile</a>.</p>
+<h2>How a tile roof is built</h2>
+<p>The tiles shed most of the rain. The underlayment under them is what keeps the house dry, because wind-driven water does get past tile. From the bottom up:</p>
+<ol><li><b>Deck and framing</b> strong enough for the weight.</li><li><b>Underlayment</b>, which is the waterproof layer.</li><li><b>Battens</b> (thin wood strips) on some roofs, to hang the tiles on.</li><li><b>Tiles</b>, held by nails, screws or foam adhesive.</li><li><b>Flashing, ridge and hip tiles</b>, plus bird stops that close the open ends of curved tiles at the eaves.</li></ol>
+<p>Tile needs a slope of at least 2.5 in 12, and slopes from 2.5 to 4 in 12 need two layers of underlayment. In wildfire areas, bird stops also keep embers from blowing in under the tile. """ + _wsrc(W_PNNL) + """</p>
+<h2>Do tile roofs need to be replaced?</h2>
+<p>Eventually, but often only the hidden layer does. Match what you see to the likely job:</p>
+<table class="snap"><thead><tr><th>What you find</th><th>Likely job</th><th>Typical price</th></tr></thead><tbody>
+<tr><td>A few cracked or missing tiles</td><td>Swap the tiles</td><td>$60 to $125 per tile</td></tr>
+<tr><td>Tiles that slipped out of line</td><td>Re-secure them</td><td>$300 to $750</td></tr>
+<tr><td>One leak near a wall, valley or chimney</td><td>Repair <a href="/roof-flashing/">flashing</a></td><td>$200 to $1,700</td></tr>
+<tr><td>Leaks in several places, tiles still sound</td><td>Lift and relay: new underlayment, same tiles</td><td>About $8 to $18 per sq ft</td></tr>
+<tr><td>Tiles brittle or crumbling across the roof</td><td>Full replacement</td><td>$7 to $25 per sq ft</td></tr></tbody></table>
+<p>""" + _wsrc(W_HGT, W_LCLR, W_ANGIT) + """ The lift-and-relay range comes from a single cost guide, so treat it as a rough start and get local bids. Most companies also charge a $300 to $500 minimum, so fix several small things in one visit. """ + _wsrc(W_HGT) + """ Full price tables are on our <a href="/tile-roof-cost/">tile roof cost</a> page.</p>
+<h2>Can your house carry tile?</h2>
+<p>If it already has a tile roof, usually yes. If it has shingles, get it checked first. Tile weighs about three times as much as asphalt, and Pacific Northwest National Laboratory advises asking an engineer before swapping shingles for tile. """ + _wsrc(W_PNNL) + """ The engineer and any framing work typically cost $1,000 to $10,000. """ + _wsrc(W_ANGIT) + """ If the answer is no, lightweight concrete tile, <a href="/synthetic-roofing/">synthetic roofing</a> or stone-coated steel can give a similar look.</p>
+<h2>Strengths and weak spots</h2><ul><li><b>Strengths:</b> long life, good fire resistance, good in heat, and a look many buyers want in Florida, the Southwest and California.</li><li><b>Weak spots:</b> tiles crack if walked on badly or hit by large hail, the roof is heavy, and the underlayment ages out of sight.</li><li><b>High wind:</b> the outer rows matter most. Every tile along the edges needs at least one fastener, whatever the slope. """ + _wsrc(W_PNNL) + """</li></ul>
+<h2>Looking after a tile roof</h2><ul><li>Look from the ground after storms for slipped, cracked or missing tiles. A broken tile lets sun and rain reach the underlayment and wear it out faster. """ + _wsrc(W_EAGLE) + """</li><li>Stay off it. Leave walking to a roofer, and warn anyone servicing solar panels or air conditioning up there.</li><li>Keep spare tiles from the original job. Matching old tiles is hard.</li><li>Around year 20, ask a roofer to lift a few tiles and show you photos of the underlayment.</li></ul>
+<h2>Hiring for tile work</h2><p>Not every roofer does tile. Ask:</p><ol><li>How many tile roofs has this crew done in the past year?</li><li>If you recommend replacement, are the tiles worn out or just the underlayment?</li><li>For a lift and relay, how many broken tiles do you expect, and where will matches come from?</li><li>Which underlayment will you use, and how long is it warrantied?</li><li>In hurricane areas, how will the tiles be fastened to meet the local wind rules?</li></ol>""",
  "Tile roofs", "home5",
- [("How long does a tile roof last?", "The tiles often last 50 years or more. The underlayment beneath them usually needs replacing sooner, which can be done by lifting and relaying the tiles."),
-  ("Can you walk on a tile roof?", "Carefully, and ideally only by an experienced roofer. Tiles can crack under weight if stepped on in the wrong place."),
-  ("Is tile more expensive than shingles?", "Yes, tile generally costs more to buy and install, but it can last much longer."),
-  ("Can my house support a tile roof?", "Tile is heavy. Switching from shingles to tile may need an engineer to confirm the framing can carry it.")],
+ [("How long does a clay tile roof last?", "Clay tile can last about 100 years when properly installed. The underlayment beneath it wears out sooner, after about 25 years or more depending on climate, and can be replaced by lifting and relaying the same tiles."),
+  ("What is the lifespan of a concrete tile roof?", "Up to about 50 years for the tiles if they're well maintained. Expect to replace the underlayment at least once in that time."),
+  ("Do tile roofs need to be replaced?", "Not always. If the tiles are sound and only the underlayment has failed, a lift and relay puts new underlayment under the same tiles. Replace the tiles when they're brittle or broken across large areas."),
+  ("Can you walk on a tile roof?", "Leave it to a professional. Roofers step on the bottom three inches of each tile, where the tile below supports it. A step in the wrong place can crack it."),
+  ("Is tile more expensive than shingles?", "Yes. Tile runs about $7 to $25 per square foot installed, against about $4 to $11 for an asphalt shingle replacement, but it can last several times longer."),
+  ("Can my house support a tile roof?", "If it now has shingles, have an engineer check first. Tile weighs roughly 8 to 12 pounds per square foot, against about 2 to 3 for asphalt shingles.")],
  "Clay vs concrete, lifespan, underlayment and repairs.",
  ["/roofing-materials/", "/how-long-does-a-roof-last/", "/roof-underlayment/", "/roof-flashing/"]),
 ("/tpo-vs-epdm/", "TPO vs EPDM vs PVC: Flat Roof Membranes Compared | Bedrock Roof", "TPO vs. EPDM vs. PVC: which flat roof membrane is best?",
