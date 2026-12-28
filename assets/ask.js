@@ -22,24 +22,36 @@ var pf=f.querySelector('.pf'),town=null,ownz='';
 function fold(){pf.querySelector('span').textContent=pr.parentNode.textContent+' \u00b7 '+(town?town.name+(pz?' '+pz:''):'ZIP '+pz);pf.hidden=false;f.classList.add('short')}
 if(pr)pf.querySelector('button').addEventListener('click',function(){pf.hidden=true;f.classList.remove('short');if(!f.elements.z.value)f.elements.z.value=ownz;pr.focus()});
 if(pz&&pr)fold();
-/* Town links: /ask/?src=fb-dm&c=cherry-hill-nj&k=leak (c = the town's /roofers/ slug). Shows the town in the headline and its
-   sourced local facts under the form; the town then stands in for the ZIP. Data: /ask/towns/<state>.json (tools/ask.py). */
-var pc=(q.get('c')||'').toLowerCase(),pm=/^[a-z0-9-]+-([a-z]{2})$/.exec(pc);
-if(pm)fetch('/ask/towns/'+pm[1]+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
-var t=Object.prototype.hasOwnProperty.call(j,pc)&&j[pc];if(!t)return;town={name:t[0]};
-d.querySelector('.ask h1').textContent='Roof help in '+town.name;d.getElementById('ak_zo').textContent='(optional if the roof is in '+town.name+')';
-if(pr&&!started&&!f.hidden){if(!pz){ownz=f.elements.z.value;f.elements.z.value=''}fold()}else if(!pf.hidden)fold();
-var s=d.getElementById('askt'),ul=s.querySelector('ul'),u='/roofers/'+pc+'/';
+/* Town links: /ask/?src=fb-dm&c=cherry-hill-nj&k=leak (c = town-state). Shows the town in the headline and its sourced local facts
+   under the form; the town then stands in for the ZIP. Data (tools/ask.py): /ask/towns/<state>.json = towns with a page; any other
+   town is looked up in /ask/places/<state>.json (Census names): headline and any statewide rule only, and a name shared by places
+   far apart ("dup") still needs the ZIP. Only names from those files are shown, never the text in the link. */
+var pc=(q.get('c')||'').toLowerCase(),pm=/^([a-z0-9-]+)-([a-z]{2})$/.exec(pc);
+function key(s,sep){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\bsaint\b/g,'st').replace(/\bmount\b/g,'mt').replace(/\bfort\b/g,'ft').trim().replace(/ /g,sep||'')}
+function get(u){return fetch(u).then(function(r){if(r.status===404)return {};if(!r.ok)throw 0;return r.json()})}
+/* spaces and hyphens are ignored, but the exact spelling wins where a state has both (Lake View and Lakeview, AL) */
+function pick(a,s){var hit;for(var i=0;i<(a||[]).length;i++){if(key(a[i],'-')===key(s,'-'))return a[i];if(!hit&&key(a[i])===key(s))hit=a[i]}return hit}
+/* t = [name, permit text, source name, source url, local note headings]; pg = the town's page slug, '' if it has none */
+function showTown(t,pg,dup){town={name:t[0],dup:dup};
+d.querySelector('.ask h1').textContent='Roof help in '+town.name;d.getElementById('ak_zo').textContent=dup?'(there is more than one '+town.name+')':'(optional if the roof is in '+town.name+')';
+if(pr&&!dup&&!started&&!f.hidden){if(!pz){ownz=f.elements.z.value;f.elements.z.value=''}fold()}else if(!pf.hidden)fold();
+var s=d.getElementById('askt'),ul=s.querySelector('ul'),u='/roofers/'+pg+'/';
 function li(a,x,h,n){var e=d.createElement('li');if(a)e.appendChild(d.createTextNode(a+' '));if(x){var l=d.createElement('a');l.href=h;l.textContent=x;if(n)l.rel='nofollow noopener';l.addEventListener('click',function(){cl('event','ask_town_link')});e.appendChild(l)}ul.appendChild(e)}
 if(t[1])li('Permits: '+t[1]+' Source:',t[2],t[3],1);
-(t[4]||[]).forEach(function(h){li('',h,u+'#local')});
+if(pg)(t[4]||[]).forEach(function(h){li('',h,u+'#local')});
 if(ul.children.length){s.querySelector('h2').textContent='Good to know in '+town.name;s.hidden=false}
-cl('set','ask_town',pc);cl('event','ask_town_shown')}).catch(function(){});
+cl('set','ask_town',pg||pc);cl('event','ask_town_shown');if(!pg)cl('event','ask_town_fallback')}
+if(pm)get('/ask/towns/'+pm[2]+'.json').then(function(j){
+var pg=pick(Object.keys(j),pc);
+if(pg)return showTown(j[pg],pg,false);
+return get('/ask/places/'+pm[2]+'.json').then(function(o){
+var n=pick(o.n,pm[1]),dup=!n&&pick(o.dup,pm[1]);if(!n&&!dup){cl('event','ask_town_unknown');return}
+showTown([(n||dup)+', '+pm[2].toUpperCase()].concat(o.rule||[]),'',!!dup)})}).catch(function(){});
 f.addEventListener('submit',function(e){e.preventDefault();var RT=w.RT||{src:'bedrock-direct',vid:''},ft=RT.ft;
 var v=function(n){return (f.elements[n].value||'').trim()};
 var k=f.querySelector('input[name=k]:checked'),kind=k?k.value:'',need=k?k.getAttribute('data-need'):'inspection',kt=k?k.parentNode.textContent:'';var SOL=kind==='solar'||!!(f.elements.sol&&f.elements.sol.checked);if(need==='solar')need='roof check before solar';else if(SOL)need+=' + solar interest';
 var zip=v('z').replace(/\D/g,''),ph=v('p').replace(/\D/g,'').replace(/^1(?=\d{10}$)/,''),em=v('e'),nm=v('n'),msg=v('m');
-var bad=[];if(zip.length!==5&&!(town&&!zip))bad.push('a 5-digit ZIP code');if(ph.length!==10&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em))bad.push('a 10-digit mobile number or an email');
+var bad=[];if(zip.length!==5&&!(town&&!town.dup&&!zip))bad.push('a 5-digit ZIP code');if(ph.length!==10&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em))bad.push('a 10-digit mobile number or an email');
 if(bad.length){er.textContent='Please enter '+bad.join(' and ')+'.';er.hidden=false;ev('ask:invalid '+bad.length);return}
 er.hidden=true;ev('ask:submit_attempt '+asrc);b.disabled=true;b.textContent='Sending...';
 var place=zip||town.name;try{if(zip)localStorage.setItem('q_zip',zip)}catch(x){}

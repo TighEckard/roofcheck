@@ -15,9 +15,12 @@ Town links (2026-12-27): /ask/?src=fb-dm&c=cherry-hill-nj&k=leak (c = the /roofe
 Cherry Hill, NJ", needs no ZIP, and lists that town's sourced permit answer and local notes under the form, so a stranger who
 got the link in a chat sees it is about their town. Data: /ask/towns/<state>.json, written by write_extra from tools/cityfacts.
 Clarity: ask_town_shown, ask_town_link, ask_town_submitted, tag ask_town.
+Every town (2026-12-28): c= also works for the ~35,000 places we have no page for (/ask/places/<state>.json from
+tools/placenames.json, Census names). They get the headline and any statewide rule (staterules.py), no local facts; a name
+shared by places far apart still asks for the ZIP. Clarity: ask_town_fallback (also fires ask_town_shown), ask_town_unknown.
  The thank-you box offers a neighbor link, /ask/?src=neighbor (RTshare in site.js, share_neighbor).
 """
-import hashlib, json, os
+import hashlib, json, os, re, unicodedata
 
 import permitfindings as pf
 import staterules
@@ -112,11 +115,33 @@ def towns(b):
     return res
 
 
+def name_key(s):
+    """Same as key() in assets/ask.js: 'St. Marys', 'saint-marys' and 'st-marys' all match."""
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower()
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    for a, z in (("saint", "st"), ("mount", "mt"), ("fort", "ft")): s = re.sub(rf"\b{a}\b", z, s)
+    return s.replace(" ", "")
+
+
+def places(b, paged):
+    """{state: {"n": names, "dup": shared names, "rule": [text, source name, source url]}} for the towns that have no page."""
+    res = {}
+    for st, v in json.load(open(os.path.join(b.ROOT, "tools", "placenames.json"), encoding="utf-8")).items():
+        have = {name_key(s[:-3]) for s in paged.get(st.lower(), {})}
+        dup = [n for n in v["dup"] if name_key(n) not in have]
+        shared = {name_key(n) for n in v["dup"]}
+        res[st.lower()] = {"n": [n for n in v["n"] if name_key(n) not in have | shared], "dup": dup}
+        if st in staterules.NOTE: res[st.lower()]["rule"] = [staterules.NOTE[st], "N.J.A.C. 5:23-2.7", staterules.NJ_REG]
+    return res
+
+
 def write_extra(b, root):
     d = os.path.join(root, PATH.strip("/"))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(b.rebase(ask_page(b)))
-    td = os.path.join(d, "towns")
-    os.makedirs(td, exist_ok=True)
-    for st, t in towns(b).items():
-        json.dump(dict(sorted(t.items())), open(os.path.join(td, st + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    paged = towns(b)
+    for name, data in (("towns", {st: dict(sorted(t.items())) for st, t in paged.items()}), ("places", places(b, paged))):
+        os.makedirs(os.path.join(d, name), exist_ok=True)
+        for st, t in data.items():
+            with open(os.path.join(d, name, st + ".json"), "w", encoding="utf-8") as f:
+                json.dump(t, f, ensure_ascii=False, separators=(",", ":"))
