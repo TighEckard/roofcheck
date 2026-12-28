@@ -1,0 +1,27 @@
+{
+ "key": "White Bear Lake|MN",
+ "office": "City of White Bear Lake Building Department",
+ "src": "https://www.whitebearlake.org/sites/default/files/fileattachments/building/page/7427/roofing.pdf",
+ "src_name": "City of White Bear Lake, roofing guidelines (2022)",
+ "facts": [
+  "Roofing contractors must hold a Minnesota state license, with no exceptions. Owners may do their own work if they sign a Property Owner Waiver.",
+  "A final inspection is required, and the city asks for 24 hours' notice. Roofs with snow on them are not inspected in winter.",
+  "New shingles may not go over a roof that already has two or more layers of asphalt shingles.",
+  "Asphalt shingles need a roof slope of at least 2:12. The handout is marked 2022, so ask whether its figures are still current."
+ ],
+ "faq": "White Bear Lake takes roofing permits through its ePermit system and requires a final inspection; call the Building Department at 651-429-8518 to confirm what your job needs.",
+ "notes": [
+  {
+   "h": "Many 3-tab shingles miss the city's wind test",
+   "p": "White Bear Lake's 2022 roofing handout is unusually direct about shingle choice. Shingles have to meet one of two wind test standards, ASTM D7158 or ASTM D3161, with 90 mph given as the wind speed for the second. The handout adds that most 3-tab shingles do not comply. If a low bid is based on 3-tab, ask for the product data sheet and look for one of those standards before you compare prices. Attic airflow gets a number as well. The basic requirement is vent openings equal to 1/150 of the ventilated space, and 1/300 is allowed when certain conditions are met. Have the roofer show the math for your attic, since a new roof is the cheapest time to add vents. One caution: the handout refers to the 2012 International Building Code as adopted in Minnesota, so parts of it may have been overtaken by newer state rules. Call the Building Department at 651-429-8518 and ask whether these figures still stand before you order materials.",
+   "src": "https://www.whitebearlake.org/sites/default/files/fileattachments/building/page/7427/roofing.pdf",
+   "src_name": "City of White Bear Lake, roofing guidelines (2022)"
+  },
+  {
+   "h": "Overnight wind on June 9 and 10, 2026",
+   "p": "Storms that crossed Minnesota overnight from June 9 into June 10, 2026 left a mark on White Bear Lake. The National Weather Service lists tree damage from St. Paul north toward Shoreview and White Bear Lake, and on up to Forest Lake and Chisago City. Its page includes a photo of a tree in White Bear Lake snapped off at the base early on June 10. No wind speed is given for the city. The top reading of the night, 83 mph, came from near Marietta in far western Minnesota, so it should not be used to describe what happened here. More storms followed that afternoon and evening, with hail up to 2.5 inches in the wider region, but the page lists no hail report from White Bear Lake. It does not mention roof damage either. If a limb came down on or near your house that night, check for punctured shingles, bent vents and cracked decking seen from the attic. Small holes can go unnoticed until snow melts on them.",
+   "src": "https://www.weather.gov/mpx/MidJune2026_SevereStorms",
+   "src_name": "National Weather Service Twin Cities, June 9-10, 2026 storm summary"
+  }
+ ]
+}

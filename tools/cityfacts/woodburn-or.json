@@ -1,0 +1,27 @@
+{
+ "key": "Woodburn|OR",
+ "office": "City of Woodburn",
+ "src": "https://www.woodburn-or.gov/sites/default/files/fileattachments/community_dev._building/page/16832/building_permits_requirednot_required.pdf",
+ "src_name": "City of Woodburn, Building Permits Required / Not Required (September 2023)",
+ "facts": [
+  "On the residential side, reroofing sits in the \"Building Permits Not Required\" column when the new roofing and sheathing are similar in weight to the old, which the sheet describes as like for like replacement.",
+  "A residential reroofing permit is required when you change to a roofing material that is more than 30% heavier.",
+  "The same required column names townhouses and photovoltaic roof coverings (solar roofing systems).",
+  "The sheet has a separate commercial side, so the residential exemption should not be used for a business building."
+ ],
+ "faq": "Usually not for a like for like residential reroof of similar weight, according to the city's September 2023 sheet, but a permit is required for townhouses, solar roof coverings and a change to roofing more than 30% heavier.",
+ "notes": [
+  {
+   "h": "In Woodburn, the weight of the new roof decides the paperwork",
+   "p": "Woodburn's residential permit sheet, dated September 2023, turns on one question: how heavy is the new roof compared with the old one? Swapping roofing and sheathing for something of similar weight is listed among the jobs that need no building permit. Moving to a material that is more than 30% heavier goes in the other column, where a permit is required. Two cases are named there as well. Townhouses need a reroofing permit, and so do solar roofing systems that act as the roof covering. So a detached house going from one asphalt shingle to a similar one is treated differently from the same house going to a much heavier product. Before you sign, ask each bidder to write down the weight per square foot of the present roof and of the proposed one. If the numbers are close to the limit, or you share walls with a neighbor, call the city at 503-982-5250 and describe the job. Keep a note of the answer with your roof papers, since a future buyer may ask why no permit is on file.",
+   "src": "https://www.woodburn-or.gov/sites/default/files/fileattachments/community_dev._building/page/16832/building_permits_requirednot_required.pdf",
+   "src_name": "City of Woodburn, Building Permits Required / Not Required"
+  },
+  {
+   "h": "A downtown grant that can pay part of a roof, but not on a home",
+   "p": "Owners of commercial property in Woodburn's urban renewal area have a city program worth knowing about. The Building Improvement Program lists roof repair and replacement as eligible work, with downtown as its main focus. Roofs get a smaller share than most outside work: the grant covers 25% and the applicant pays 75%, while other exterior projects can be split evenly. The top award is $50,000 per property and application. Individual residences do not qualify. A business that rents its space can apply if the property owner signs an acknowledgement. Applications go through an eligibility check and a downtown review subcommittee, and the urban renewal board has the final say. Work must meet the city's design standards and be finished within twelve months of the award, although a six-month extension is possible. Money is given out in order of application and paid back after you submit documents, so you need the cash for the whole job first. The program sheet carries no date, so ask the city whether funds are available before you plan around it.",
+   "src": "https://www.woodburn-or.gov/sites/default/files/fileattachments/economic_development/page/6931/woodburn_building_improvements_program_-_current.pdf",
+   "src_name": "City of Woodburn, Building Improvements Program"
+  }
+ ]
+}

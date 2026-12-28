@@ -1,0 +1,33 @@
+{
+ "key": "Prior Lake|MN",
+ "office": "City of Prior Lake Building Inspections",
+ "src": "https://www.priorlakemn.gov/home/showpublisheddocument/2875/638723563513600000",
+ "src_name": "City of Prior Lake, re-roofing handout",
+ "facts": [
+  "A building permit is required to re-roof an existing dwelling.",
+  "The handout is based on the 2020 Minnesota Residential Code, and it leaves fees and inspections to the local building department.",
+  "Some roofs must be torn off rather than covered, including those that already have two layers or have wood shakes.",
+  "Asphalt shingles need a slope of at least 2:12, and slopes from 2:12 to 4:12 need double underlayment."
+ ],
+ "faq": "Yes, the re-roofing handout on Prior Lake's website says building permits are required for re-roofing existing dwellings.",
+ "notes": [
+  {
+   "h": "Two wind reports from July 28, 2025",
+   "p": "The evening of July 28, 2025 brought a line of storms with 60 to 70 mph gusts from the Twin Cities metro down to Mankato. The National Weather Service list has two entries tied to Prior Lake, and they are milder than that headline. At 10:00 PM, a weather station 5 miles southwest of the city measured a 55 mph gust along the leading edge of the storms. At 10:50 PM, a tree was reported down across Cassandra Street, 1 mile east of Prior Lake. Neighboring stations recorded more: 65 mph just outside Shakopee and 64 mph south of Credit River. No hail was listed anywhere in Scott County that night. This matters if someone tells you your shingles have hail damage from this date, because this list does not back that up. Wind is the thing to look for. Check for creased or lifted shingles, mainly along edges and ridges, and look at anything that sits beneath large trees.",
+   "src": "https://www.weather.gov/mpx/July28_2025_DamagingWinds",
+   "src_name": "National Weather Service Twin Cities, July 28, 2025 damaging winds"
+  },
+  {
+   "h": "An EF-0 close to Mystic Lake",
+   "p": "Prior Lake has had a confirmed tornado in recent memory, though a weak one. It came on Wednesday, August 16, 2017, during an outbreak across the region. Two days later, MPR News reported that the National Weather Service had confirmed an EF-0 near Prior Lake, with winds of about 70 mph and only minor damage. It was the eighth tornado confirmed from that outbreak, and its path passed very close to Mystic Lake Casino. The article gives no path length or width and does not mention roofs, so it cannot tell you whether a certain neighborhood was touched. If you are buying a house in that area, ask the seller whether the roof was repaired or replaced after August 2017, and request the paperwork. A patch from a small storm can be sound, but you want to know where it is. Shingles from different years also age at different rates, which makes a repaired slope easier to spot from the ground.",
+   "src": "https://www.mprnews.org/story/2017/08/18/nws-tornado-confirmed-in-prior-lake-wednesday",
+   "src_name": "MPR News, NWS: Tornado confirmed in Prior Lake Wednesday"
+  },
+  {
+   "h": "Wind rating and attic air in the city's handout",
+   "p": "The re-roofing handout that Prior Lake posts gives homeowners several numbers to check against a bid. The first is wind. It uses an ultimate design wind speed of 115 mph when it covers the wind resistance rating of shingles, so ask for the rating printed on the wrapper of the product you are being sold. The second is attic air. The minimum vent opening is 1/150 of the vented space, and it can drop to 1/300 under certain vapor retarder conditions. Ice protection at the eaves is required too. The handout also makes a fair point about cost: a leak often comes from bad flashing, which can sometimes be fixed without a whole new roof. Laying new shingles over old ones is cheaper, but it adds weight and may shorten the life of the roof. A tear-off lets the crew repair the deck and place the ice barrier properly. Ask each bidder to show the vent calculation for your attic, not only a count of vents.",
+   "src": "https://www.priorlakemn.gov/home/showpublisheddocument/2875/638723563513600000",
+   "src_name": "City of Prior Lake, re-roofing handout"
+  }
+ ]
+}
