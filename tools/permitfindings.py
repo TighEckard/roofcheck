@@ -104,6 +104,7 @@ READ = {
     "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
     "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
     "Huntley|IL": ("unclear", "exception for residential roof and siding"),
+    "Chanhassen|MN": ("unclear", "takes roofing permit applications online"),
     # two Fairfax County pages disagree (see the city's first note)
     "Springfield|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt

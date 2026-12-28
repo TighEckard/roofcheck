@@ -1,0 +1,27 @@
+{
+ "key": "Mercer Island|WA",
+ "office": "City of Mercer Island",
+ "src": "https://mercerisland.gov/node/24601",
+ "src_name": "City of Mercer Island, Re-Roof Permits - Single Family Residential",
+ "facts": [
+  "For a single-family house, the city requires a re-roof permit when sheathing is replaced or when the type of roofing material changes.",
+  "A typical roof replacement does not need plan review, but plan review is required if roof framing will be replaced, repaired or modified.",
+  "Applications are made online at mybuildingpermit.com.",
+  "The city tells owners to confirm that their roofing contractor holds a Mercer Island business license."
+ ],
+ "faq": "On Mercer Island, a single-family re-roof needs a permit when the sheathing is replaced or the roofing material changes, so check with the city before work starts if either could apply.",
+ "notes": [
+  {
+   "h": "Design numbers the city publishes for houses",
+   "p": "Mercer Island publishes its own Table R301.2, the sheet of local values used to design a house. For the 2021 code cycle it gives a wind speed of 98 mph, a ground snow load of 25 pounds per square foot, a frost line of 12 inches and seismic design category D2. An ice barrier under the roofing is marked as not required. Two footnotes matter for roofs. The first treats the snow figure as a minimum roof load, leaves drifting and sliding snow to an engineer's judgment, and calls for an extra 5 pounds per square foot for rain on snow where the slope is under 5 degrees. That affects the nearly flat roofs on some modern houses. The second says wind exposure is decided site by site, and so is the effect of hills. Two homes on the same island can therefore need different fastening. If you plan to move from a light material to a heavy one, such as tile, ask an engineer to check the framing against these values. Get the wind exposure your bidder assumed in writing.",
+   "src": "https://www.mercerisland.gov/sites/default/files/fileattachments/community_planning_amp_development/page/1981/2021_design_criteria_table_r301_-_mercer_island_.pdf",
+   "src_name": "City of Mercer Island, 2021 Design Criteria Table R301.2"
+  },
+  {
+   "h": "The night of November 19, 2024",
+   "p": "Most of Mercer Island was still without electricity on the morning of November 20, 2024, after a powerful windstorm, widely called a bomb cyclone, struck the evening before. The Mercer Island Reporter wrote that falling lines began cutting power between about 6 and 8 PM and that the failures then spread across the island grid. Some power poles were knocked over too. The utility was estimating repairs by noon on November 23, the school district cancelled classes, and two debris drop-off sites opened, at Homestead Park and the South Mercer Playfields. The article gives no count of damaged homes, so it cannot tell you how roofs on your street fared. Take it as a prompt to look. If your roof was in place that night and has not been checked since, ask for photos of the ridge, the valleys and any spot where a limb landed. A long outage is also a poor time to discover a leak, so keep a tarp and the number of a licensed roofer handy before the windy months.",
+   "src": "https://mi-reporter.com/?p=55814",
+   "src_name": "Mercer Island Reporter, Majority of MI without power following massive wind storm"
+  }
+ ]
+}

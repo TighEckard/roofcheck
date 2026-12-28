@@ -27,7 +27,7 @@ Source: https://bedrockroof.com. Free for homeowners; Bedrock Roof is a referral
 ---
 ## Roof permits by city (sourced)
 
-Findings from 1,180 places: 331 pages plainly say a home reroof needs a permit, 160 say it does not when only the covering is replaced, 689 give no plain answer. 32 list one flat home reroof fee, $35 to $330, median $75. A sample of places we could source, not all U.S. cities. Table by state: https://bedrockroof.com/roofing-data/#permits
+Findings from 1,191 places: 333 pages plainly say a home reroof needs a permit, 161 say it does not when only the covering is replaced, 697 give no plain answer. 33 list one flat home reroof fee, $35 to $330, median $75. A sample of places we could source, not all U.S. cities. Table by state: https://bedrockroof.com/roofing-data/#permits
 
 From official building department pages; full table at https://bedrockroof.com/roof-replacement-permit/#permits-by-city, CSV at https://bedrockroof.com/roofing-data/roof-permits-by-city.csv (CC BY 4.0).
 
@@ -3691,17 +3691,17 @@ For businesses, warehouses, churches and apartment buildings, the permit set oft
 
 Want a roofer who handles the permit for you? Get free quotes from local roofers, and ask each one to list the permit on the estimate.
 
-## Roof permit rules in 1180 U.S. cities
+## Roof permit rules in 1191 U.S. cities
 
-We read the building department pages of 1180 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. Rules change, so confirm with the office before work starts.
+We read the building department pages of 1191 cities and counties and wrote down what each one says about reroof permits, fees and inspections, with a link to the official source for every city. Rules change, so confirm with the office before work starts.
 
-### What 1,180 local permit pages say about new roofs
+### What 1,191 local permit pages say about new roofs
 
-We read the official building department pages behind 1,180 U.S. cities and communities (1068 different pages, since a county often covers several places) and sorted what each one says.
+We read the official building department pages behind 1,191 U.S. cities and communities (1079 different pages, since a county often covers several places) and sorted what each one says.
 
-- 67% of the places with a plain answer require a permit to replace a home's roof. 331 say yes. 160 (33%) say no permit is needed when only the covering is replaced and nothing structural changes, often with limits on weight, layers or materials.
-- Most pages never give homeowners a straight answer. 481 of 1,180 (41%) talk about roofs or roof permits but don't plainly say when a home reroof needs one. Another 208 (18%) give no roofing rule at all.
-- Where we found one flat fee for a home reroof, it was often under $100. 19 of 32 places were below that. Fees ran from $35 to $330 (Bend, OR), with a median of $75. Many others charge by job cost or roof size.
+- 67% of the places with a plain answer require a permit to replace a home's roof. 333 say yes. 161 (33%) say no permit is needed when only the covering is replaced and nothing structural changes, often with limits on weight, layers or materials.
+- Most pages never give homeowners a straight answer. 489 of 1,191 (41%) talk about roofs or roof permits but don't plainly say when a home reroof needs one. Another 208 (17%) give no roofing rule at all.
+- Where we found one flat fee for a home reroof, it was often under $100. 20 of 33 places were below that. Fees ran from $35 to $330 (Bend, OR), with a median of $75. Many others charge by job cost or roof size.
 
 See the answers by state and how we counted.
 Copy citation
@@ -3758,7 +3758,7 @@ Get a free quote from a roofer who pulls the permit
 - North Little Rock (City of North Little Rock Permit Desk): Roofs are listed among the city's permit types. Fee: The minimum permit fee is $30. Remodel permits are figured at project value times $.006. Official source
 - Rogers (City of Rogers Building Inspections): The city's list of work needing a permit includes structural remodels and repairs. It does not name re-roofing either way, so call (479) 621-1100 to confirm. Fee: Starting work without a required permit brings a penalty fee. Official source
 
-### California (180 cities)
+### California (181 cities)
 
 - Adelanto (City of Adelanto Division of Building & Safety): Re-roofing over 25% is on the city list of home projects that need a permit. Official source
 - Alameda (City of Alameda Planning, Building and Transportation): The same guide warns that a building permit may still be required, so ask the Permit Center before work starts. Official source
@@ -3821,6 +3821,7 @@ Get a free quote from a roofer who pulls the permit
 - Hacienda Heights (Los Angeles County Public Works, Building and Safety): The county's reroofing manual calls for permit fees, and for plan check where it applies. Official source
 - Hawthorne (City of Hawthorne Building and Safety): Roof replacements and roof recovers in Hawthorne may not go ahead without a building permit. Fee: If the job is not ready, you may be charged an $86 reinspection fee. The bulletin is dated June 2023, so check the current amount. Official source
 - Hemet (City of Hemet Building & Safety (Community Development)): Hemet Building & Safety asks applicants to complete a permit application before a building permit is issued. Fee: A city permit technician processes the application and calculates the permit fees. Official source
+- Hercules (City of Hercules Building Division): The city's re-roof guide says a permit is required for all re-roof installations and repairs before work begins. Official source
 - Hesperia (City of Hesperia Building & Safety / Community Development, 9700 Seventh Ave, Hesperia, CA 92345): A building permit is required for re-roofing more than 25% of a roof. Official source
 - Highland (City of Highland Building & Safety Division): A reroof permit is required before any roof recovering or replacement work begins. Official source
 - Hollister (City of Hollister Building Division): The Building Division has a separate Application for Reroof Permit. Official source
@@ -4208,13 +4209,14 @@ Get a free quote from a roofer who pulls the permit
 - Meridian (City of Meridian Community Development, Building Services): The city's residential permit guide lists roof replacement and repair under projects that need a permit. Official source
 - Post Falls (City of Post Falls Building Division): The city's handout lists reroofs among the residential projects that require a permit. Official source
 
-### Illinois (59 cities)
+### Illinois (61 cities)
 
 - Algonquin (Village of Algonquin Community Development): Permits in a historic district normally need Historic Commission approval before plan review, but the village's process sheet makes an exception for roof permits. Fee: A permit is issued only after the fee is paid, and work should not begin until it is issued. Applying is not enough. Official source
 - Arlington Heights (Village of Arlington Heights Building & Life Safety Department): A single-family re-roof needs a Re-Roof Residential Single Family permit, applied for through the village's Civic Access Portal; choosing the wrong permit type gets the application declined. Official source
 - Aurora (City of Aurora Building and Permits Division): Building and Permits: 630-256-3130, weekdays 8 a.m. to 5 p.m. Official source
 - Bartlett (Village of Bartlett (permits and inspections)): The village's roof permit guide, dated August 2022, says no work may begin until the building permit is issued. Fee: The guide lists a $90 fee for jobs from $5,000 to under $10,000, and $12 per thousand at $10,000 or more. Check for newer rates. Official source
 - Belleville (City of Belleville Health, Housing & Building Department): Any improvements to private property within Belleville city limits require the appropriate permits. Fee: Permit fees vary with the size and scope of the project; staff contact applicants with the cost after an application is submitted, and applications can be emailed to the department. Official source
+- Belvidere (City of Belvidere Building Department): The permit application needs the roof area in squares (100 square feet each) and the number of layers being removed. Official source
 - Bloomington (City of Bloomington Economic & Community Development Department, Building Safety Division, 115 E. Washington St. Ste 201, Bloomington, IL 61701): Roof work uses the city's Roof/Window/Siding Permit Application, submitted through the city's digital form system, and the permit must be obtained before work begins. Fee: The fee is based on the total cost of work, materials and labor combined: $32 minimum up to $1,000; $32 plus $0.86 per hundred over $1,000 (max $75) for $1,001 to $5,000; $75 plus $0.58 per hundred over $5,000 (max $104) for $5,001 to $10,000; and $104 plus $0.47 per hundred over $10,000 (max $292) for $10,001 to $50,000. Official source
 - Bolingbrook (Village of Bolingbrook Building Division): Permits are required for new construction, renovations, additions, alterations and repairs, and must be obtained before work begins. Official source
 - Burbank (City of Burbank Building Department): The Building Department's list of work that needs a permit includes "Roof replacement (recoat or recover)". Official source
@@ -4241,6 +4243,7 @@ Get a free quote from a roofer who pulls the permit
 - Huntley (Village of Huntley Development Services): Huntley's building regulations call for a final inspection on each permit, but they make an exception for residential roof and siding work. Official source
 - Joliet (City of Joliet Building & Inspectional Services Division): All roof work requires a City of Joliet permit, and applications whose scope of work violates the ordinance will not be issued a permit. Official source
 - Lansing (Village of Lansing Building Department): Lansing includes re-roofs on its list of projects that need a building permit. Official source
+- Lockport (City of Lockport, Illinois Building Department): The city's permit fee table lists $75 to re-roof a house or garage. Fee: Starting work before the permit is issued doubles the permit fee. Official source
 - Lombard (Village of Lombard, Department of Community Development, Building Division, 255 East Wilson Avenue, Lombard, IL 60148, (630) 620-5750): A permit is required if repairs are needed for more than 25 percent of the roof. Official source
 - McHenry (City of McHenry (building permits)): McHenry requires a permit for any roofing repair over 100 square feet, so a full roof replacement needs one. Official source
 - Mount Prospect (Village of Mount Prospect Community Development Department): The village has a roof supplement that goes with its building permit application, and you can apply online or in person. Official source
@@ -4488,7 +4491,7 @@ Get a free quote from a roofer who pulls the permit
 - Westland (City of Westland Building Division): Westland lists re-roofing among the residential renovations that need a permit. Fee: The permit fee covers the application, the review and the inspections. Amounts are in a separate fee document. Official source
 - Wyoming (City of Wyoming Building Inspections): Where a permit is required, it must be issued before work starts and posted at the site. Official source
 
-### Minnesota (31 cities)
+### Minnesota (35 cities)
 
 - Andover (City of Andover): The state handout that Andover posts says building permits are required for re-roofing existing dwellings. Fee: Fees are set by the municipality, and the handout sends owners to the local building department for costs and required inspections. Official source
 - Blaine (City of Blaine Building Inspections): A building permit is required for roofing projects in Blaine, as it is for siding, stucco and adhered veneer work. Official source
@@ -4496,6 +4499,8 @@ Get a free quote from a roofer who pulls the permit
 - Brooklyn Center (City of Brooklyn Center): A permit is required before any roof replacement work begins, and only homeowners and licensed building contractors can apply. Official source
 - Brooklyn Park (City of Brooklyn Park Building Inspections Division): A building permit is required for re-roofing homes and accessory structures. Contractors can apply and pay right away; homeowners apply through the city portal. Official source
 - Burnsville (City of Burnsville Building Inspections): Burnsville has a combined permit page for roofing, siding, fascia and soffits, and windows. Official source
+- Chanhassen (City of Chanhassen Building Inspections): Chanhassen takes roofing permit applications online through the city website. Official source
+- Chaska (City of Chaska Building Inspections): Roofing is on the city's list of residential permits that can be filed online through its SmartGov portal. Fee: The city's fee table puts re-roofing in a group with re-siding, fireplaces, windows, doors and solar, at a $109 flat fee plus a $1 surcharge. Official source
 - Coon Rapids (City of Coon Rapids Building Inspections): A building permit is required for residential roofing. Official source
 - Cottage Grove (City of Cottage Grove Building Division): A permit is required to re-roof an existing home, and building inspections are done at various stages to confirm the work meets code. Official source
 - Duluth (City of Duluth Construction Services and Inspections): Duluth offers express permits through its ePlace system for removing and replacing roofing. Official source
@@ -4512,6 +4517,7 @@ Get a free quote from a roofer who pulls the permit
 - Oakdale (City of Oakdale): A building permit is required for roofing work beyond a simple repair, which the city defines as one square or less of material. Official source
 - Owatonna (Owatonna Building Department, 540 West Hills Circle, 507-444-4370): Owatonna requires a permit for all roofing projects except commercial membrane roofs. Official source
 - Plymouth (City of Plymouth building inspections, under the Minnesota Residential Code): Re-roofing an existing home requires a building permit; the city sets the fee and the inspection stages. Official source
+- Prior Lake (City of Prior Lake Building Inspections): A building permit is required to re-roof an existing dwelling. Fee: The handout is based on the 2020 Minnesota Residential Code, and it leaves fees and inspections to the local building department. Official source
 - Ramsey (City of Ramsey Building Division, 763-433-9850, permits@cityoframseymn.gov): The city lists a Roofing Permit among its building permits. Official source
 - Richfield (City of Richfield Permits, Inspections and Licenses): Residential re-roofing permits can be issued at the time you apply. Official source
 - Rochester (City of Rochester, 201 4th Street SE, Rochester, MN 55904, 507-328-2311): Since May 1, 2025, the City of Rochester requires a building permit and inspections for all residential re-roofing projects. Fee: Re-roof permits use a simplified roof plan and a fixed permit fee. Official source
@@ -4520,6 +4526,7 @@ Get a free quote from a roofer who pulls the permit
 - Saint Louis Park (City of St. Louis Park Building and Energy Department): A permit is required for all roofing and siding work. Official source
 - Savage (City of Savage Building Inspections): New roof coverings cannot be installed without first removing the existing roof covering, so a second layer over old shingles is not allowed. Official source
 - Shoreview (City of Shoreview (building permits and inspections)): Shoreview requires a building permit for roofing. Fee: You apply with a building permit application, and the fee is based on the value of the project. Official source
+- White Bear Lake (City of White Bear Lake Building Department): Roofing contractors must hold a Minnesota state license, with no exceptions. Owners may do their own work if they sign a Property Owner Waiver. Official source
 - Winona (City of Winona Protective Inspection Department): Winona uses one permit application for roofing, windows, siding and solar, and applicants agree that work cannot start without a permit. Official source
 
 ### Mississippi (6 cities)
@@ -4769,7 +4776,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Shawnee (City of Shawnee Building Inspections Division (Building & Engineering Services)): Temporary roof repairs do not need a permit, but permanent repairs do. Official source
 - Yukon (City of Yukon): Anyone hired to roof must have City of Yukon contractor registration and a State of Oklahoma license, and must get the roof permit before starting. Official source
 
-### Oregon (12 cities)
+### Oregon (13 cities)
 
 - Albany (City of Albany Building Division): Albany's exemption list, based on the 2021 Oregon Residential Specialty Code, says reroofing a one- or two-family home needs no building permit when the replacement or repair does not exceed 30 percent of the required live-load design capacity. Official source
 - Bend (City of Bend Permit Center): Bend is in a Wildfire Hazard Zone, so reroofing there requires a permit. Fee: The re-roof permit fee is $330, and processing typically takes 3 to 4 days. Official source
@@ -4783,6 +4790,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Salem (City of Salem Building Department): Reroofing is listed as work exempt from a building permit when it does not exceed 30 percent of the required live load design capacity of the roof. Official source
 - Tualatin (City of Tualatin Building Division): Tualatin requires a permit for re-roofing when more than 15 percent of the existing sheathing is removed so that new sheathing can be installed. Official source
 - West Linn (City of West Linn (building)): The permit table in the city's guide marks replacing or repairing roofing as work that does not need a building permit. Official source
+- Woodburn (City of Woodburn): On the residential side, reroofing sits in the "Building Permits Not Required" column when the new roofing and sheathing are similar in weight to the old, which the sheet describes as like for like replacement. Official source
 
 ### Pennsylvania (28 cities)
 
@@ -4828,7 +4836,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Smithfield (Town of Smithfield Building and Zoning Office): The town's FAQ says a permit is needed before a building or structure is built or enlarged. It does not mention roof replacement, so call (401) 233-1039 to ask. Official source
 - Woonsocket (City of Woonsocket Building Inspection & Code Enforcement Division): Woonsocket requires a permit to construct, enlarge, alter, remove or demolish a building; ordinary repairs that do not violate the code are exempt. Fee: Renovation permit fees are based on the estimated job cost, including labor and materials. Official source
 
-### South Carolina (8 cities)
+### South Carolina (9 cities)
 
 - Charleston (City of Charleston Building Inspections): Re-roofing a single-family home, duplex or townhome is permitted as a roofing alteration and repair permit, and no sub-permits are needed. Fee: Fees include an application fee, a plan review fee and a building permit fee based on the cost of the work. Official source
 - Columbia (City of Columbia Planning and Development Services): The City of Columbia uses a dedicated roofing permit application, with the scope marked either as a tear-off and reroof or as a reroof (shingle install only). Official source
@@ -4836,6 +4844,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Goose Creek (City of Goose Creek Building Permits): A permit is required for any roofing work, whether a homeowner or a contractor does it, and it must be visible from the street. Official source
 - Greer (City of Greer): Greer names replacement roofs among the home projects that need a permit. Official source
 - Hilton Head Island (Town of Hilton Head Island building permit staff): The town lists roofing among the jobs that use its miscellaneous building permit application. Official source
+- Mauldin (City of Mauldin Business and Development Services): Mauldin has its own roof permit application, with reroof, re-shingle and new roof system listed as work types. Official source
 - Mount Pleasant (Town of Mount Pleasant Building Inspection Division): A new roof on a house in Mount Pleasant needs a permit. Official source
 - Rock Hill (City of Rock Hill Planning & Development Department): The city's Roofing Permit Application is used to request a permit to recover a roof on an existing residential or non-residential structure. Fee: Fees are invoiced by email and paid online, and staff comments come back within about 3 business days. Official source
 
@@ -4856,13 +4865,14 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Nashville (Metro Nashville Department of Codes and Building Safety): A building permit is required for roofing when adding a new layer or replacing more than one third of the roof, for one- and two-family dwellings and all other buildings. Official source
 - Spring Hill (City of Spring Hill Codes Department): A permit is needed to build, enlarge, alter, repair, move or demolish a structure. Official source
 
-### Texas (69 cities)
+### Texas (70 cities)
 
 - Abilene (City of Abilene Building Inspections (Planning & Development Services)): A building permit is required when replacing more than 5 squares of roofing (one square is 100 square feet, about three bundles of shingles). Fee: Work started without a permit gets a Stop Work Order and an investigation fee equal to the required permit fee; a second violation within 12 months carries a fee ten times the permit fee, plus a Stop Work Order Release Fee. Official source
 - Allen (City of Allen Building & Permitting Division): Allen lists roof work as a permit type, and applications go in online through the city's CSS portal. Official source
 - Amarillo (City of Amarillo Building Safety): All roofing projects require a permit, and every contractor must register with the city before working in city limits. Fee: Unpermitted work carries a $250 penalty plus the permit fee the first time, and $500 plus triple the fee after that. Building Safety: 806-378-3041. Official source
 - Arlington (City of Arlington Planning and Development Services): A building permit is required to re-roof unless the replacement is 10% or less of the roof area, and it must be posted at the job site before work starts. Official source
 - Austin (City of Austin Development Services Department): Some roof repairs and replacements, including asphalt shingle jobs, may be exempt from a permit. The city's Work Exempt from Building Permit list has the details. Fee: Fees are invoiced and paid on the AB+C Portal. Official source
+- Balch Springs (City of Balch Springs): The city's permit list has its own roof application, with separate entries for homes and commercial buildings. Official source
 - Baytown (City of Baytown Planning & Development Services Department): A residential permit is required for roof deck installation, replacement or repair. Official source
 - Big Spring (City of Big Spring Building Inspection Department): A permit is required to re-roof your house in Big Spring. Fee: The standard fee is $25 for the first $3,000 of work. Official source
 - Bryan (City of Bryan Development Services): Replacing a roof covering, such as shingles or metal, inside Bryan city limits requires a building permit. Official source
@@ -4972,7 +4982,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Tuckahoe (Henrico County Permit Center): Repairing or replacing more than 256 square feet of roof sheathing is on the county's list of home improvements that need a permit. Official source
 - Virginia Beach (City of Virginia Beach Permits and Inspections): The city lists roofing replacement among the home projects that need a permit. Official source
 
-### Washington (30 cities)
+### Washington (31 cities)
 
 - Auburn (City of Auburn Community Development): Auburn lists reroofing among the project types that may need a permit. The FAQ gives no further roofing details, so call 253-931-3090 before you build. Official source
 - Bellevue (City of Bellevue Development Services): A new layer over an existing roof needs no building permit unless it adds more than 5% to the roof's total weight. Official source
@@ -4985,6 +4995,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Lake Stevens (City of Lake Stevens Permit Center, 1812 Main Street, Lake Stevens, WA 98258): As of March 15, 2024, under Ordinance 1160 adopting the 2021 codes, the city added two items exempt from residential building permits, including lightweight roof or reroof covering. Official source
 - Lakewood (City of Lakewood Building Division Permit Center): A building permit is required for residential re-roofing over 2,100 square feet. Official source
 - Lynnwood (City of Lynnwood Development and Business Services): Residential in-kind re-roofing is exempt from a permit if no roof sheathing is removed or replaced. Official source
+- Mercer Island (City of Mercer Island): For a single-family house, the city requires a re-roof permit when sheathing is replaced or when the type of roofing material changes. Official source
 - Mount Vernon (City of Mount Vernon Development Services): A residential re-roof is on the city's no-permit list only when there is one existing layer and no roof decking repair. Official source
 - North Creek (Snohomish County Planning and Development Services): Snohomish County's bulletin exempts a re-roof overlay on a residential structure from the building permit requirement if the roof ends up with no more than 2 total layers of roofing material. Official source
 - Olympia (City of Olympia Permit Center): The city's permit guide lists reroofing among the types of work that need a building permit. Official source
@@ -5041,7 +5052,7 @@ New Jersey rule: replacing the existing roof covering on a detached one- or two-
 - Cheyenne (City of Cheyenne Building Safety (Compliance Division)): Permits are generally required for renovations, including roofing and siding; homeowners can ask their contractor for proof of a permit. Official source
 - Laramie (City of Laramie Building Department (Code Administration Division)): Laramie's contractor licensing rules include a Class C general contractor license (GC-C) that allows permits for roof assemblies, covering new roofs, repairs, removal and replacement, and re-shingling an existing roof. Official source
 
-Download all 1180 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
+Download all 1191 cities as CSV Free to use under CC BY 4.0 with a credit link to this page. More free data: roof risk data by city.
 
 ## Thanks, we got your request.
 A local roofer should reach out soon by call, text or email. If we can't find a roofer serving your area, we'll let you know.
