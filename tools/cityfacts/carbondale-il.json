@@ -1,0 +1,17 @@
+{
+ "key": "Carbondale|IL",
+ "notes": [
+  {
+   "h": "The May 8, 2009 windstorm",
+   "p": "On May 8, 2009, a violent windstorm hit Carbondale in the early afternoon. The automated station at the local airport recorded a peak gust of 81 mph and a sustained wind of 68 mph before it failed. A separate backup anemometer on a rooftop at the airport was read by eye at 106 mph. Both figures come from the airport, so winds in any one neighborhood may have been different. At 1:25 PM, emergency managers reported widespread structural damage in Carbondale, along with many downed trees and power lines. Debris made the city nearly impassable, and the roof of one school collapsed. In northern Jackson County, a separate survey found an EF1 tornado that blew shingles off several homes. If your house is older than 2009, ask when the roof was last replaced and whether any decking was changed after the storm. Patches from that year can hide under newer shingles. An attic check with a flashlight may show mismatched boards or old water stains.",
+   "src": "https://www.weather.gov/media/pah/Top10Events/2009/S%20IL%20Windstorm%20May%208%202009.pdf",
+   "src_name": "National Weather Service Paducah, Southern Illinois windstorm, May 8, 2009"
+  },
+  {
+   "h": "Ice barrier and design loads in city code",
+   "p": "Carbondale's residential code has a table of local climate values, and one entry speaks directly to roofs. Under the column for ice shield underlayment, the city's answer is \"Yes.\" This is the protective layer that goes beneath the shingles to stop water that backs up behind ice. Southern Illinois winters may seem mild, but a bid that leaves this layer out does not match the city's table. The same table sets a ground snow load of 20 and a wind speed of 90 mph. It prints no unit beside the snow figure. The frost line is 18 inches, which matters if your project adds posts for a porch roof. The section does not cover reroofing or permits, so ask the city about those before work starts. When you compare bids, look for a separate line for the ice barrier that says which product is used and how far up from the eaves it goes. Also ask how the shingles are rated against the wind figure.",
+   "src": "https://codelibrary.amlegal.com/codes/carbondaleil/latest/carbondale_il/0-0-0-3178",
+   "src_name": "Carbondale City Code, Section 4-5-1, Residential Code adoption"
+  }
+ ]
+}

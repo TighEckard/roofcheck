@@ -103,6 +103,7 @@ READ = {
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
     "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
     "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
+    "Huntley|IL": ("unclear", "exception for residential roof and siding"),
     # two Fairfax County pages disagree (see the city's first note)
     "Springfield|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt
@@ -115,6 +116,7 @@ READ = {
     "Fairland|MD": ("no", "No Permits Required"), "North Bethesda|MD": ("no", "No Permits Required"), "Olney|MD": ("no", "most likely does not need"),
     "Edgewood|MD": ("no", "ordinary repair"),
     "Spanaway|WA": ("no", "2 in 12"),
+    "North Creek|WA": ("no", "same type of roofing material and the roof sheathing"),
     # yes: a plain rule in wording the patterns miss
     "Joliet|IL": ("yes", "All roof work requires"), "Lowell|MA": ("yes", "need a building permit in Lowell"), "Paramus|NJ": ("yes", "projects that require a permit"),
     "Duncanville|TX": ("yes", "Shingle replacement is listed"), "Harrisburg|PA": ("yes", "need a building permit"), "Eau Claire|WI": ("yes", "requires a permit"),
@@ -123,6 +125,7 @@ READ = {
     "San Francisco|CA": ("yes", "required before installing"), "Thornton|CO": ("yes", "larger replacements do"),
     "Seguin|TX": ("yes", "work may not start until"), "Dodge City|KS": ("yes", "covers roofing along with"),
     "Wilmette|IL": ("yes", "required for new roofing"), "Shaker Heights|OH": ("yes", "roof permit application goes to"), "Winona|MN": ("yes", "work cannot start without a permit"),
+    "Kingsville|TX": ("yes", "covers all repairs or re-roofs"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 

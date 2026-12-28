@@ -1,0 +1,17 @@
+{
+ "key": "Mount Pleasant|MI",
+ "notes": [
+  {
+   "h": "Snow load: 40 in the city, 35 in Union Township",
+   "p": "Michigan lists ground snow loads place by place, and Isabella County is split. The state table, in force since August 29, 2025, gives 40 for the county as a whole. It then names the exceptions at 35: the village of Shepherd and the townships of Chippewa, Coe, Fremont, Lincoln and Union. The city of Mount Pleasant is not among those exceptions, so the county figure of 40 is the one that reads across to it. Union Township has the lower number, so a house there and a house inside the city fall under different values. The figure describes snow on the ground and is a starting point for design, not a limit you can test with a shovel. It matters most if you plan to change the roof's weight or shape, for example with a heavier covering or a new dormer. Confirm with Building Safety which side of the city line you are on, then have the framing checked against that number.",
+   "src": "https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-408.30515",
+   "src_name": "Cornell Legal Information Institute, Mich. Admin. Code R. 408.30515, Ground snow loads"
+  },
+  {
+   "h": "City for the building work, county for the wiring",
+   "p": "Work on a Mount Pleasant roof can involve two offices. The city's Building Safety department takes building permit applications through an online portal. For electrical, plumbing and mechanical work, it works with Isabella County, which helps issue those permits and carry out the inspections. That split can catch you out when a roofing job grows. A new bath fan duct, a moved plumbing vent or a powered attic fan may belong to a different trade than the shingles. The city page also lists the codes now in use, including the 2021 Michigan Building Code and the 2021 Michigan rehabilitation code for existing buildings, both effective April 9, 2025. The page does not mention roofs, so it does not settle whether your job needs a permit. Call Building Safety with a short list of everything that will change, not just the covering. Then ask each bidder to write down who will apply for which permit, and name the code edition in the contract.",
+   "src": "https://www.mt-pleasant.org/departments/building_safety/",
+   "src_name": "City of Mt. Pleasant, Building Safety"
+  }
+ ]
+}

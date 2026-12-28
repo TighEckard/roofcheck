@@ -1,0 +1,34 @@
+{
+ "key": "Norco|CA",
+ "office": "City of Norco",
+ "src": "https://norco.ca.us/home/showpublisheddocument/1903/638411769380370000",
+ "src_name": "City of Norco, Re-Roof Worksheet",
+ "facts": [
+  "Norco has a Re-Roof Worksheet that becomes part of the permit documentation.",
+  "The worksheet has to stay on site with the job card and be available for all inspections.",
+  "The contractor marks the job as either remove and replace or overlay, and records the existing roof type, the new roofing and the number of squares.",
+  "Roof sheathing is recorded as new, existing or partial, along with its size and material.",
+  "The form asks if the new roof is a cool roof, and if it is not, the contractor must check an exception that applies."
+ ],
+ "faq": "Plan on one: Norco's Re-Roof Worksheet has a space for the permit number, becomes part of the permit documentation and must be on site for all inspections.",
+ "notes": [
+  {
+   "h": "Class A roofing once half the roof is redone",
+   "p": "Norco's residential code has a clear trigger for fire-rated roofing. Class A roofing is required when 50% or more of the existing roof is replaced or overlaid within a one-year period. It is also required on any new building. Room additions are covered too, when the new roof area passes the 50% mark set in the code. The rule points to the 2025 California Building Code for what counts as Class A. Two details are easy to miss. First, an overlay counts the same as a tear-off, so leaving the old layer in place does not avoid the rule. Second, the clock runs for a year. Doing one slope in spring and another in fall can add up to half the roof, even if each job looked small by itself. If you are repairing in stages, add up the area before the second stage begins. Ask for the product's Class A listing in writing and check that it covers the whole assembly you are buying, including the underlayment, and not just the top layer.",
+   "src": "https://ecode360.com/48452808",
+   "src_name": "City of Norco Municipal Code, Chapter 15.07 Residential Code (eCode360)"
+  },
+  {
+   "h": "Norco is marked as a special wind region",
+   "p": "The design table in Norco's residential code gives a wind speed of 102 mph. It also answers yes under special wind region, a label that tells builders to take local wind seriously. The table lists Exposure B and says the city is not in a wind-borne debris zone. In practice, the 102 mph figure is the one to put in front of a roofer. Shingles and tiles are sold with wind ratings, and those ratings depend on the fastening method used. A product can meet the number with one nailing pattern and fall short with another. So ask two questions. What is the rated speed of this product, and which nailing or clip pattern earns that rating? Have the answer written into the contract. Edges deserve the same care, because hips, ridges and rakes are where wind gets its first grip. Barns and patio covers on the same lot are worth raising as well. Ask the city if the same design speed applies to them before you roof everything in one go.",
+   "src": "https://ecode360.com/48452808",
+   "src_name": "City of Norco Municipal Code, Chapter 15.07 Residential Code (eCode360)"
+  },
+  {
+   "h": "Ways a Norco roof can skip the cool roof rule",
+   "p": "The city's re-roof form asks a yes or no question about cool roofing. A yes means giving the reflectance, emittance and SRI values of the product. A no means picking an exception from a printed list. Several of them turn on what is already in your attic. Ceiling insulation of at least R-38 is one. A radiant barrier that meets the rules is another, and so is having no HVAC ducts in the attic. Ducts that are insulated and sealed can qualify, but only with HERS verification and its own form. The rest concern the roof itself, such as R-4 insulation at the deck, or a one-inch airspace between the deck and the roofing. An unconditioned building is also on the list. So climb up and look before you choose a color. Measure the insulation and note where the ducts run. If you already meet an exception, a darker product may be open to you. Energy rules change, so confirm with the city that the form you were given is the current one.",
+   "src": "https://norco.ca.us/home/showpublisheddocument/1903/638411769380370000",
+   "src_name": "City of Norco, Re-Roof Worksheet"
+  }
+ ]
+}
