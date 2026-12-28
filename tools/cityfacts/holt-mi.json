@@ -1,0 +1,26 @@
+{
+ "key": "Holt|MI",
+ "office": "Delhi Charter Township Community Development",
+ "src": "https://www.delhitownshipmi.gov/286/Building-Permits",
+ "src_name": "Delhi Charter Township, Building Permits",
+ "facts": [
+  "The township lists re-roofing with a second layer only as an exception to its permit requirement.",
+  "A tear-off requires a permit.",
+  "Existing roof coverings must be removed when the roof already has two or more layers of any type of roofing material."
+ ],
+ "faq": "Yes if the old roof is being torn off, because Delhi Charter Township requires a permit for a tear-off, while adding a second layer over a single existing one is listed as an exception.",
+ "notes": [
+  {
+   "h": "The August 2023 storms around Holt",
+   "p": "The night of August 24, 2023 is a useful date for Holt roofs. The National Weather Service rated a tornado in eastern Ingham County EF-2, with estimated peak winds of 125 mph. It was on the ground from Williamston to Webberville between 9:29 and 9:40 p.m., reached 500 yards wide, and covered 10.7 miles in the county before crossing into Livingston County. A few homes lost roofing, siding or windows. That track was well east of Holt, so those numbers do not describe what happened here. Closer by, a weather station two miles southeast of Mason measured a 61 mph gust at 9:35 p.m. In Holt itself, the report lists a house that caught fire after a lightning strike at 9:00 p.m. It gives no wind reading for Holt. Practical takeaway: if you are buying a house here, ask whether the roof was on before that date and whether anyone inspected it afterward. A strong gust can break the seal under shingles without tearing any off, so a clean view from the driveway does not settle it.",
+   "src": "https://www.weather.gov/grr/August24_2023_Tornadoes",
+   "src_name": "National Weather Service Grand Rapids, August 24, 2023 Tornadoes"
+  },
+  {
+   "h": "A big share of roofs from the 2000s",
+   "p": "Delhi Charter Township, which includes Holt, grew fastest fairly recently. Its 2023 Master Plan says the years 2000 to 2009 added more housing than any other period, and that homes from those years make up 21.6 percent of today's units. Construction then slowed: only 875 units, or 7.5 percent, have been added since 2010. Single-family houses are 70.7 percent of the stock, buildings with two to four units are 23.2 percent, and mobile homes are 6.1 percent. These are township-wide figures, not Holt alone, and the part of the plan we read says nothing about roof age or condition. Still, the dates matter. In late 2026, a house from that building wave is roughly 17 to 26 years old, and if the roof is original, it is the same age. Practical takeaway: if you own one of these homes, find out whether the roof has ever been replaced, and how many layers are on it, before you ask for bids. The township's permit rules treat a tear-off and a second layer differently.",
+   "src": "https://www.delhitownshipmi.gov/DocumentCenter/View/180/Master-Plan-PDF",
+   "src_name": "Delhi Charter Township, Master Plan 2023"
+  }
+ ]
+}

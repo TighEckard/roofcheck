@@ -1,0 +1,29 @@
+{
+ "key": "Trotwood|OH",
+ "office": "Montgomery County Building Regulations Division (handles building permits for Trotwood)",
+ "src": "https://www.selectmcohio.com/media/userfiles/subsite_116/files/Building/Re%20Roofing%20Issues%20Policy%202019%20RCO.pdf",
+ "src_name": "Montgomery County Building Regulations, Re-Roofing Issues policy memo",
+ "facts": [
+  "The county memo, dated October 9, 2020, says no permit is required for tear-offs and re-roofs that do not involve structural repairs.",
+  "A permit is required when structural changes are made, such as replacing rotted rafters.",
+  "Work without a permit must still meet code.",
+  "Old layers must come off first if the roof already has two or more coverings, or is water-soaked or deteriorated.",
+  "Ice barrier is required at the eaves, reaching at least 24 inches inside the exterior wall line.",
+  "Spaced or damaged sheathing that will not hold nails must be covered or replaced."
+ ],
+ "faq": "Usually not for shingles alone: Montgomery County, which handles Trotwood's building permits, says tear-offs and re-roofs without structural repairs need no permit, but structural changes do.",
+ "notes": [
+  {
+   "h": "The Memorial Day tornado of May 27, 2019",
+   "p": "The tornado that hit Trotwood on the night of May 27, 2019 was on the ground from 10:41 to 11:13 p.m. The National Weather Service rated it EF4, with estimated peak winds of 170 mph, a 20-mile path and a greatest width of 0.60 mile. That top rating came from apartment buildings near Riverside Drive and the Stillwater River. In eastern Trotwood, between Shiloh Springs Road and Westbrook Road, surveyors found high-end EF3 damage, estimated at 150 to 165 mph. Some homes on the south side of Westbrook Road lost their roofs and had outside walls collapse. The page labels its findings preliminary. No ordinary shingle is meant to survive winds like that, but many homes along the edges of a path are repaired and stay in use. If you are buying in eastern Trotwood, ask what was rebuilt after 2019, whether it covered framing or only shingles, and whether there are inspection records. When you reroof, have the attic checked for cracked rafters or patched trusses while the deck is open.",
+   "src": "https://www.weather.gov/iln/20190527_trotwood",
+   "src_name": "National Weather Service Wilmington, May 27, 2019 Trotwood tornado"
+  },
+  {
+   "h": "Shingles or structure: the storm repair line",
+   "p": "After the 2019 tornado, Trotwood posted a guide to residential storm repairs that draws a clear line through the roof. New sheathing and shingles alone count as exterior finish work and do not need a permit. New trusses or rafters do, and so does rebuilding walls. Because trusses are engineered parts, the guide wants sealed engineer drawings both for new ones and for repairs to old ones. Emergency repairs can start before the permit is in hand, but an application still has to be filed. It also warns owners not to cover repairs until they have been inspected and approved, and says an insurance adjuster's or engineer's assessment does not replace a permit or inspection. The guide dates from 2019 and lists no fees, so confirm the current steps by phone. For a homeowner, the test is simple. If a crew finds a broken truss after pulling the shingles, the job has changed: stop, take photos and sort out drawings and a permit before new decking hides the damage.",
+   "src": "https://trotwood.org/wp-content/uploads/2019/07/Residential-Storm-Damage-Next-Steps-002.pdf",
+   "src_name": "City of Trotwood, Residential Storm Damage Next Steps"
+  }
+ ]
+}

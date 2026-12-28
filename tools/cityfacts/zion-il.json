@@ -1,0 +1,30 @@
+{
+ "key": "Zion|IL",
+ "office": "City of Zion Building Department",
+ "src": "https://cityofzion.com/wp-content/uploads/2024/10/Roofing-handout-2024.pdf",
+ "src_name": "City of Zion, Roofing handout 2024",
+ "facts": [
+  "The roofing permit fee is 2.2% of construction cost, with a $55 minimum.",
+  "No more than two layers of shingles or roofing materials are allowed.",
+  "A decking inspection is required for every roof that is torn off.",
+  "Ice and water shield is required at all eaves and at closed valleys covered with shingles.",
+  "Drip edges are required.",
+  "Contractors must be registered with the city.",
+  "Homeowners doing their own roof must show a homeowner's policy with at least $300,000 in personal liability coverage."
+ ],
+ "faq": "Yes, Zion issues roofing permits, with a fee of 2.2% of the construction cost and a $55 minimum, and it inspects the decking on every tear-off.",
+ "notes": [
+  {
+   "h": "May 15, 2025: quarter-size hail on the west side",
+   "p": "Hail size changed over a few miles in the storm that crossed Zion on May 15, 2025. The National Weather Service list shows 1-inch hail at 6:50 p.m. at a point 2 miles west-northwest of Zion, with a note about quarter-size hail on the west side of the city. Neighbors had it worse. Winthrop Harbor had several public reports of hail up to 2 inches at 6:54 p.m., and a spot 1 mile west of Waukegan had 1.75-inch hail at 6:41 p.m. The Zion entry mentions no wind and no damage, and all of these reports came from the public, so they show where hail was seen and not everywhere it fell. If your home is in Zion, that date is worth writing down. Check soft metal first, such as vents, gutters and flashing, because dents there are easier to see than bruised shingles. An inspector who quotes 2-inch hail for your address should be asked whether that figure comes from Zion or from Winthrop Harbor.",
+   "src": "https://www.weather.gov/lot/2025_05_15_SevereWeather",
+   "src_name": "National Weather Service Chicago, May 15, 2025 severe weather"
+  },
+  {
+   "h": "Which code year applies to a Zion roof",
+   "p": "Zion publishes the list of building codes it enforces, and the current set is dated January 1, 2025. Houses fall under the 2021 International Residential Code, and larger buildings under the 2021 International Building Code. Both carry local changes found in Chapter 10, Article II of the city's own code. Work on older buildings also brings in the 2021 International Existing Building Code. The list is a mix of years: property upkeep is still judged by the 2015 International Property Maintenance Code, and electrical work by the 2011 National Electrical Code. That matters if a roof job also touches wiring, such as an attic fan or a relocated service mast. The page does not print snow load, wind speed or frost depth, so it will not settle a question about framing. When you compare bids, look for the words \"2021 IRC with Zion amendments\" in the scope. If a contractor cites another year or a neighboring town's rules, ask for a correction in writing before the permit application goes in.",
+   "src": "https://www.cityofzion.com/building-codes/",
+   "src_name": "City of Zion, adopted building codes"
+  }
+ ]
+}
