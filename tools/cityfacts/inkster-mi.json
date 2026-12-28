@@ -1,0 +1,26 @@
+{
+ "key": "Inkster|MI",
+ "office": "City of Inkster Building Department",
+ "src": "https://www.cityofinkstermi.gov/614/Permit-Required",
+ "src_name": "City of Inkster, Permit Required",
+ "facts": [
+  "Inkster's page says a building permit is usually required for home renovations, and it names re-roofing as an example.",
+  "Electrical, plumbing and heating or cooling work each need a separate trade permit.",
+  "If you are not sure whether a project needs a permit, the city says to contact the Building Department."
+ ],
+ "faq": "Usually yes: Inkster names re-roofing among the home renovations that usually need a building permit, and the Building Department can confirm it for your job.",
+ "notes": [
+  {
+   "h": "Inkster's houses: Minimal Traditional, Ranch and older styles",
+   "p": "A state-sponsored study of African American housing in Inkster gives a clear picture of what stands on local streets. Minimal Traditional and Ranch houses are the most common across the city, with earlier Craftsman, Colonial Revival and Prairie-influenced homes mixed in. LeMoyne Gardens went up in the 1940s. Watsonia Park was platted in 1925, yet most building there waited until the 1950s and carried on through the 1970s, which is why Modern, Ranch and Contemporary designs are found side by side. Few of the original George Washington Carver Homes remain. For an owner, the style is a hint about where to look. Ranch and Contemporary houses can have low slopes, so have the pitch measured and ask whether shingles are suitable for every section. On a compact 1940s house, check that the attic has working vents at both the eaves and the ridge. In the earliest part of the Dancy-Ford area, the study says people built with whatever materials they could find, so expect surprises under the old covering.",
+   "src": "https://www.miplace.org/492887/globalassets/documents/shpo/programs-and-services/civil-rights-project/african-american-housing-in-inkster-report---final---web-size.pdf",
+   "src_name": "Michigan State Historic Preservation Office, African American Housing in Inkster report"
+  },
+  {
+   "h": "June 12, 2026: a tree through a chimney near Inkster",
+   "p": "Shortly before 1 AM on June 12, 2026, thunderstorm winds brought a large tree down on a house about two miles east of Inkster. The National Weather Service entry says the chimney was partly destroyed and one person was hurt. It relies on photos passed on by local media and gives no wind speed, and the location is measured from Inkster, so it should not be read as damage across the city. The lesson for homeowners concerns trees more than shingles. Walk around the house and note any limb that hangs over the roof, any trunk that leans toward it, and any dead wood high up. An arborist can tell you which ones matter. After a tree strike, stay out of rooms below the damage until someone has checked the framing, and keep clear of a loose chimney. A tarp may keep rain out for a while, but rafters, decking and masonry all need a look before new shingles are ordered.",
+   "src": "https://www.weather.gov/dtx/severeweather061126",
+   "src_name": "National Weather Service Detroit, June 11, 2026 severe weather"
+  }
+ ]
+}
