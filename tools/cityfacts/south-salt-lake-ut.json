@@ -1,0 +1,27 @@
+{
+ "key": "South Salt Lake|UT",
+ "office": "City of South Salt Lake Building Permits",
+ "src": "https://sslc.gov/m/faq?cat=25",
+ "src_name": "City of South Salt Lake, Building Permits FAQs",
+ "facts": [
+  "Any reroof of a structure in South Salt Lake requires a building permit.",
+  "All building permits require an inspection, and work that was not inspected must be removed or replaced by the applicant.",
+  "Starting work without a permit may lead to a citation and a double application fee.",
+  "The city gives a review time of 15 business days, and applications are valid for 180 days."
+ ],
+ "faq": "Yes. The City of South Salt Lake says any reroof of a structure requires a building permit, and every building permit requires an inspection.",
+ "notes": [
+  {
+   "h": "South Salt Lake has its own permit office",
+   "p": "The name causes mix-ups. South Salt Lake is a separate city from Salt Lake City, with its own Building Permits division at 220 E Morris Avenue, and that is the office for a house inside its limits. Guides, forms and fees published by Salt Lake City are for a different place. Before you apply, check your property tax record or call the division at 801-483-6063, extension 2, because a Salt Lake City mailing address does not settle which city you live in. The division's main page says most construction projects need a permit, including repairs and remodels. It does not mention roofs by name; the city's separate question page does, and it says a reroof needs one. Plans are reviewed before a permit is issued, inspections follow during the work, and a certificate is issued when the work complies. When you compare bids, look at the city named on the permit line. A roofer who writes Salt Lake City there may be planning to apply at the wrong counter.",
+   "src": "https://sslc.gov/431/Building-Permits",
+   "src_name": "City of South Salt Lake, Building Permits"
+  },
+  {
+   "h": "About half of the single-family houses here date from before 1951",
+   "p": "South Salt Lake's older houses are concentrated in one group: the single-family homes. A housing study for the city used 2022 county assessor data and counted 3,514 of them, with a median year built of 1951 and a median size of 1,550 square feet. By its count 956 went up before 1940, 504 during the 1940s and 1,073 in the 1950s. Townhomes are a different story, with a median year of 2007, and mobile homes sit between the two at 1969. So a price your friend got for a newer townhome says little about a small postwar house. On a home of that age the first question is what lies under the shingles. Ask the estimator to look from the attic and say whether the deck is boards or panels, and whether any of it has sagged. The study also expects some owner-occupied homes to be deteriorating, but it judged that from age and value, not from inspections. Your own roof may be in better shape than its birthday suggests, so get it looked at before you budget for a full replacement.",
+   "src": "https://sslc.gov/DocumentCenter/View/1996/2023-SSL-Housing-Needs-Assessment",
+   "src_name": "City of South Salt Lake, 2023 Housing Needs Assessment"
+  }
+ ]
+}

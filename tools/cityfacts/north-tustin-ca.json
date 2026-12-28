@@ -1,0 +1,27 @@
+{
+ "key": "North Tustin|CA",
+ "office": "Orange County Public Works, OC Development Services",
+ "src": "https://pwds.oc.gov/service-areas/oc-development-services/permitting-services/faqs",
+ "src_name": "OC Development Services, Permitting Services FAQs",
+ "facts": [
+  "The county has a specific permit type for this work, listed as Re-Roof Permit (RS).",
+  "The first inspection listed for a re-roof permit is Roof Sheathing / Framing (code 130).",
+  "Inspections are required for all building permits.",
+  "The property owner can get the permit, or an authorized agent: a licensed contractor or someone with a notarized letter from the owner."
+ ],
+ "faq": "Plan on one: North Tustin is unincorporated, so Orange County handles permits, and the county lists a Re-Roof Permit with its own sheathing inspection.",
+ "notes": [
+  {
+   "h": "The county, not the City of Tustin, checks your roof",
+   "p": "A Tustin mailing address can mislead you here. North Tustin is unincorporated, so building permits go through OC Development Services rather than Tustin City Hall. The county's permit questions page lists a Re-Roof Permit for homes and names the first inspection that goes with it: roof sheathing and framing. That is the stage when the old covering is off and the wood can be seen. If your crew lays underlayment and new tile before the inspector has looked, some of it may have to come up again. Put the inspection into the written schedule, with a dry-weather plan for the hours the deck is open. The county says you may take out the permit yourself, or an authorized agent can do it, meaning a licensed contractor or a person holding a notarized letter from you. If your contractor applies, ask for the permit number and look at the inspection record before the last payment. Anyone who tells you the city has already approved the job is probably talking to the wrong office.",
+   "src": "https://pwds.oc.gov/service-areas/oc-development-services/permitting-services/faqs",
+   "src_name": "OC Development Services, Permitting Services FAQs"
+  },
+  {
+   "h": "Look up your lot on the 2025 fire hazard map",
+   "p": "Orange County adopted a new fire hazard map for its unincorporated areas on August 26, 2025, through Ordinance No. 25-015. The state fire agency had released the updated version that March. Land on it can be rated Moderate, High or Very High, based on things like slope, vegetation, weather and how far embers can travel. The rating matters most in the Very High zone, where the county says buildings must use fire-resistive features from the state's wildfire construction rules, Chapter 7A of the building code or Section R327 of the residential code. The county's summary does not name North Tustin or its hillside neighborhoods, so do not assume your street is in or out. Open the map linked from that page and find your own parcel. Then ask the county what the result means for a re-roof on an existing house, as opposed to a new one. If you are in the top zone, raise it before you pick a material, and have bidders price the ember-resistant details at vents, valleys and open tile ends as separate lines.",
+   "src": "https://pwds.oc.gov/service-areas/oc-development-services/planning-development/current-projects/all-districts-projects/orange-county-fire-hazard-severity-zones-map",
+   "src_name": "OC Development Services, Orange County Fire Hazard Severity Zones Map"
+  }
+ ]
+}

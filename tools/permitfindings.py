@@ -101,6 +101,7 @@ READ = {
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),
     "Lakewood|WA": ("unclear", "2,100"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
+    "Short Pump|VA": ("unclear", "256 square feet of roof sheathing"),
     "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
     "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
     "Huntley|IL": ("unclear", "exception for residential roof and siding"),
