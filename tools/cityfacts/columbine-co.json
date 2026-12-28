@@ -1,0 +1,27 @@
+{
+ "key": "Columbine|CO",
+ "office": "Jefferson County Building Safety",
+ "src": "https://www.jeffco.us/DocumentCenter/View/1487/24-Requirements-for-Roofing-PDF",
+ "src_name": "Jefferson County, Colorado, Requirements for Roofing",
+ "facts": [
+  "On the Jefferson County side, roof repairs are exempt from a permit only when they cover less than 25 percent of the roof and no more than 2 squares.",
+  "Each separate structure, such as a detached garage, needs its own permit.",
+  "A mid-roof inspection is required when the roof is between 10 and 25 percent complete.",
+  "Only one layer of asphalt shingles is allowed, so a complete tear-off is required."
+ ],
+ "faq": "On the Jefferson County side, yes for a full replacement: the county exempts only repairs under 25 percent of the roof and no more than 2 squares. Homes on the Arapahoe County side should ask that county.",
+ "notes": [
+  {
+   "h": "One shingle layer and a mid-roof visit in Jefferson County",
+   "p": "Columbine is unincorporated, so homes on its Jefferson County side follow the county's roofing sheet, updated July 1, 2026. The sheet allows a single layer of asphalt shingles, which means the old roof is torn off and never covered over. An inspector needs to see the job when it is between 10 and 25 percent complete, so ask your roofer who books that visit and what happens if weather gets in the way. Drip edge is required at both eaves and gables, and an ice barrier is required under several coverings, including asphalt, metal, slate and wood. Thinking about concrete or clay tile? The county wants a call before installation because of the added weight. Buildings in the mapped wildland-urban interface need a Class A roof assembly, and the county's overlay map shows whether a lot is inside it. If your address is on the Arapahoe County side, none of this should be assumed to apply. Look at your property tax bill first, then call the right building office.",
+   "src": "https://www.jeffco.us/DocumentCenter/View/1487/24-Requirements-for-Roofing-PDF",
+   "src_name": "Jefferson County, Colorado, Requirements for Roofing"
+  },
+  {
+   "h": "Reading the county's 129 mph wind figure",
+   "p": "Jefferson County's wind sheet lists 129 mph as the ultimate design speed for Risk Category II buildings in its unincorporated area, with Exposure B. Ordinary houses normally fall in that category. The same line gives 100 mph under the older allowable stress method, so two contractors can quote different numbers and both be right. Both are 3-second gusts used for design, not a measurement of any storm in Columbine. A separate and higher set of speeds covers a special wind zone at the airport. The sheet does not draw that boundary, and it sends location questions to the Building Safety office. For a Columbine homeowner on the Jefferson County side, the practical step is to ask which wind class is printed on the shingle wrapper and whether the starter strip, ridge caps and nails are part of the same tested system. Keep one wrapper with your paperwork. After a strong blow, look first at edges, corners and ridges, since that is where shingles usually begin to lift.",
+   "src": "https://www.jeffco.us/DocumentCenter/View/1482/24-Jefferson-County-Ultimate-Wind-Speed-Design-PDF",
+   "src_name": "Jefferson County, Colorado, Ultimate Wind Speed Design"
+  }
+ ]
+}

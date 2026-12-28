@@ -1,0 +1,32 @@
+{
+ "key": "Norfolk|NE",
+ "office": "City of Norfolk, Nebraska",
+ "src": "https://www.norfolkne.gov/citycode/Chapters/Chapter%206.htm",
+ "src_name": "City of Norfolk, City Code Chapter 6",
+ "facts": [
+  "Norfolk's residential code has a list of work that needs no permit, and its roofing item covers detached accessory structures that are not habitable.",
+  "That roofing item does not mention houses, so ask the city about a permit before re-roofing your home.",
+  "Being exempt from a permit does not authorize work that breaks the code."
+ ],
+ "faq": "Norfolk's code says reroofing permits are not required for detached, uninhabitable accessory structures. That item does not extend to houses, so check with the city before replacing the roof on your home.",
+ "notes": [
+  {
+   "h": "No second layer over architectural shingles",
+   "p": "Norfolk settles one common money-saving question in its own code. Architectural laminated asphalt shingles, the thicker kind with a layered look, may not be covered with another layer of asphalt shingles. The rule was added to the city's residential provisions, and matching wording appears in the section on recovering versus replacing roofs. If that is what is on your house now, plan for a tear-off, and be wary of a cheap bid that proposes to go over the top. Not sure which type you have? Laminated shingles look uneven and shadowed, while the older three-tab kind lies flat with regular slots. A photo of the roof edge will usually settle it. Removing the old covering has a benefit too, because it exposes the decking. Ask each bidder for a price per sheet to replace rotten wood, so that a surprise on the first day does not become an argument. Also have the quote state who hauls the debris and how the open roof will be protected if rain arrives.",
+   "src": "https://www.norfolkne.gov/citycode/Chapters/Chapter%206.htm",
+   "src_name": "City of Norfolk, City Code Chapter 6"
+  },
+  {
+   "h": "Snow and wind numbers in the city code",
+   "p": "Local design figures are written into Norfolk's residential code. The table lists a ground snow load of 25 pounds per square foot, a roof snow load of 30 pounds per square foot and a wind speed of 115 mph. Frost depth is set at 42 inches, which matters for a new porch or addition with footings of its own. Most shingle replacements never touch these numbers, but some projects do. Adding solar panels, switching to a heavier covering such as tile, or building a roof over a patio all change what the framing must carry. In those cases ask who has checked the structure, and against which loads. For an ordinary reroof, take the wind figure to the shingle discussion: ask for the product's wind rating in writing and for the nailing pattern the maker requires to reach it. After a heavy, drifting snowfall, look at the spots where a high roof drops onto a lower one, since snow piles deepest there. New cracks in a ceiling or doors that suddenly stick are reasons to call for help.",
+   "src": "https://www.norfolkne.gov/citycode/Chapters/Chapter%206.htm",
+   "src_name": "City of Norfolk, City Code Chapter 6"
+  },
+  {
+   "h": "A 64 mph gust before breakfast, July 12, 2023",
+   "p": "At 4:51 AM on July 12, 2023, the automated weather station at Norfolk's airport, south-southwest of the city, measured a gust of 64 mph. It was part of a line of thunderstorms that entered northeast Nebraska around 4 AM and left southwest Iowa about three and a half hours later. The National Weather Service describes gusts of 60 to 82 mph across the wider region, with many trees and power lines down and tens of thousands of customers in the dark. The Norfolk entry is a wind reading only and lists no damage, so it is a clue for local roofs, not proof of a problem. Storms that pass while people sleep are easy to forget by the weekend. Once it is light and dry, walk the yard for shingle pieces, then scan the ridge and the edges from the ground with binoculars. A shingle whose seal has let go may lie flat again and look normal, so mention the date to whoever next inspects the roof.",
+   "src": "https://www.weather.gov/oax/SevereWindJuly12",
+   "src_name": "National Weather Service Omaha, July 12, 2023 severe wind"
+  }
+ ]
+}

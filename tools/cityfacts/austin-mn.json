@@ -1,0 +1,27 @@
+{
+ "key": "Austin|MN",
+ "office": "City of Austin Building Department",
+ "src": "http://www.ci.austin.mn.us/Engineering/Building%20Dept%20Handouts/Residential%20Roofing.pdf",
+ "src_name": "City of Austin, Residential Roofing handout",
+ "facts": [
+  "Austin's residential roofing handout says a roofing permit is required for roofing houses and garages.",
+  "A final inspection is required once the roofing is finished.",
+  "The handout does not allow new shingles to be laid over old ones.",
+  "The handout is dated November 2013 and cites the 2006 residential code, so confirm current details with the Building Department."
+ ],
+ "faq": "Yes: Austin's residential roofing handout says a roofing permit is required for homes and garages, with a final inspection when the work is done.",
+ "notes": [
+  {
+   "h": "June 17, 2009: tornado across the north side of Austin",
+   "p": "On the evening of June 17, 2009, a tornado touched down near the Mower-Dodge county line northwest of Austin and tracked southeast through the north and northeast parts of town. The National Weather Service puts it on the ground from 8:00 to 8:23 p.m., with a path about 10 miles long and up to 120 yards wide. The worst damage was rated EF2, but that was about 3 miles north of downtown near 243rd Street, where metal work buildings were hit hard. Several homes had minor damage, and some nearby had minor roof damage. Todd Park lost hundreds of trees. The survey does not describe heavy roof losses across the city, and it should not be read that way. What it does show is how much loose material a storm can throw. After high winds, check each slope from the ground for punctures and scrapes as well as missing shingles, and look at metal vents and flashing for dents. Photograph what you find before anyone puts up a tarp.",
+   "src": "https://www.weather.gov/arx/jun1709",
+   "src_name": "National Weather Service La Crosse, June 17, 2009 tornadoes"
+  },
+  {
+   "h": "Ice, attic air and low slopes in Austin's roofing handout",
+   "p": "Austin's own roofing handout spends much of its space on keeping water out at the eaves. It calls for an ice barrier that reaches 24 inches inside the exterior wall line, made from a self-adhering sheet or from underlayment layers cemented together. Detached buildings without heated or cooled floor area are exempt from that item. Shingles need a slope of at least 2:12, and anything under 4:12 gets double underlayment. Attic vent area is part of a re-roof as well: 1 square foot for every 150 square feet of attic, or 1 for every 300 where there are soffit vents. The handout also asks for kick-out flashing where a low roof edge meets a wall, a small piece that is easy to leave off a bid. It cites the 2006 residential code, so have the Building Department confirm the current figures. Before the crew arrives, look in the attic for insulation packed against the eaves, because blocked soffit vents do little however many there are.",
+   "src": "http://www.ci.austin.mn.us/Engineering/Building%20Dept%20Handouts/Residential%20Roofing.pdf",
+   "src_name": "City of Austin, Residential Roofing handout"
+  }
+ ]
+}

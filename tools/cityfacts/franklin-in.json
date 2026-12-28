@@ -1,0 +1,26 @@
+{
+ "key": "Franklin|IN",
+ "office": "City of Franklin Department of Planning & Engineering",
+ "src": "https://www.franklin.in.gov/egov/documents/1626206003_17807.pdf",
+ "src_name": "City of Franklin, Planning & Engineering fee schedule",
+ "facts": [
+  "The city's fee schedule says replacing shingles and other non-structural items does not require a permit.",
+  "The same schedule lists a $15 fee for a home roof upgrade or repair that goes beyond the exempt shingle work.",
+  "Permit fees are tripled if work begins without a permit that was needed."
+ ],
+ "faq": "Not for shingles alone: Franklin's fee schedule says replacing shingles and other non-structural items does not require a permit. It lists a $15 fee for a roof upgrade or repair, so ask the city first if framing or other structural parts are involved.",
+ "notes": [
+  {
+   "h": "April 8, 2020: straight-line wind takes roofs in Franklin",
+   "p": "Straight-line wind, not a tornado, is what the National Weather Service recorded at Franklin on the evening of April 8, 2020. At 8:52 PM the emergency manager reported a roof off a building on East Jefferson Street, homes partly collapsed on North Home Avenue, a damaged church steeple, and trees and power lines down. A later entry mentions roof damage at a pub on Jefferson Street. No wind speed is given for Franklin itself; the measured 65 mph gust in the same list was at Edinburgh. For owners of older commercial buildings, the weak spot is often the edge of the roof. Wind gets beneath loose metal at a parapet or eave and peels the covering back from there. Have someone check edge metal, coping and chimney flashing before spring. On a house, start with ridge caps and the shingles along the gable ends. If a covering does come off, get people out of the rooms below until the ceiling has been checked.",
+   "src": "https://www.weather.gov/ind/Apr082020SvWx",
+   "src_name": "National Weather Service Indianapolis, April 8, 2020 severe weather"
+  },
+  {
+   "h": "Martin Place: eighteen houses, many roof shapes",
+   "p": "Martin Place is a tiny historic district, about one acre with 18 houses, along the street of that name and the adjoining part of North Main. Its National Register form covers buildings from 1850 to around 1925, and the roofs change almost from door to door. There is a low-pitched gable with returns on one of the Main Street houses, a low hipped roof with paired brackets, an American Four-Square with a central dormer, and a bungalow with a jerkinhead gable, meaning the peak is clipped back. Two houses are noted for complex roof lines. The form does not say what the roofs were covered with, so old photographs are a better guide for that. Anyone replacing a roof here should price the details separately: valleys, dormer sidewalls, and the clipped gable all take more cutting and flashing than a plain slope. Ask that brackets and gable returns be protected during tear-off. A new gutter should not hide or cut into them.",
+   "src": "https://npgallery.nps.gov/GetAsset/29765877-16b4-40ce-a126-cce477d46507",
+   "src_name": "National Park Service, Martin Place Historic District National Register nomination"
+  }
+ ]
+}
