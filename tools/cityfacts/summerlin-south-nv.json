@@ -1,0 +1,27 @@
+{
+ "key": "Summerlin South|NV",
+ "office": "Clark County Department of Building & Fire Prevention",
+ "src": "https://www.clarkcountynv.gov/assets/documents/government/departments/building___fire_prevention/codes/administrative-code-2nd-proof-final-08-18-22-printed-10-2022.pdf",
+ "src_name": "Clark County, Building Administrative Code, section 22.02.190",
+ "facts": [
+  "The code applies to the unincorporated area of Clark County.",
+  "Replacing roof covering other than tile is on the county's list of work exempt from a building permit, but only if no structural components are repaired or replaced.",
+  "The exemption also stops at 64 square feet: replacing more roof sheathing than that takes the job outside it.",
+  "Tile roofing is expressly left out of the exemption."
+ ],
+ "faq": "Clark County exempts replacement of non-tile roof coverings if no structural parts are repaired or replaced and no more than 64 square feet of sheathing is changed, but tile roofing is excluded from that exemption, so confirm a tile job with the county before work starts.",
+ "notes": [
+  {
+   "h": "Wood shakes are off the table",
+   "p": "Summerlin South sits outside Las Vegas city limits, so the residential rules that matter are the ones Clark County adopted. The county's amended version of the 2024 International Residential Code took effect on January 11, 2026, and it is blunt about wood on roofs. Section R905.7 says wood shingles may not be installed, and section R905.8 says the same about wood shakes. The same document sets Exposure Category C as the starting assumption for wind design unless someone supplies a site-specific justification, so a house here is not automatically treated as sheltered just because it has neighbors on every side. The amendments we read do not single out tile. Practical takeaway: if you like the look of shakes, ask for a tile, metal or composite product that imitates them, and check that the written quote names the product and the wind exposure used to choose its fastening. A bid priced from an older code book deserves a second look.",
+   "src": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:1bb5e7a7-96e5-4940-82c6-d6903f7c5695/original/as/2024-IRC-Southern-NV-Amendments---Clark-County-Amended.pdf",
+   "src_name": "Clark County, 2024 IRC Southern Nevada Amendments (Clark County Amended)"
+  },
+  {
+   "h": "Red Rock gusts outrun the airport",
+   "p": "The wind figure quoted for Las Vegas usually comes from the airport, and that can undersell the west edge of the valley. On Saturday, October 22, 2022, a cold front gave a clear example. The Las Vegas Review-Journal reported a 65 mph gust at Red Rock Canyon at about 1:35 p.m. The same story put the gust at Harry Reid International Airport at 45 mph, and Nellis Air Force Base, across the valley, had reached 52 mph by 2:15 p.m. That is a 20 mph gap between the canyon and the airport in one storm. None of those readings was taken in Summerlin South, and the article does not give one for it. It also says the weather service had no damage reports at that point. Practical takeaway: Summerlin South lies on the Red Rock side of the valley, so do not judge a windy day by the airport number alone. After a front like that one, look from the ground for slipped or cracked tiles, particularly along ridges, hips and roof edges.",
+   "src": "https://www.reviewjournal.com/local/weather/red-rock-canyon-records-65-mph-gust-as-cold-front-whistles-into-valley-2662330/",
+   "src_name": "Las Vegas Review-Journal, Red Rock Canyon records 65 mph gust"
+  }
+ ]
+}
