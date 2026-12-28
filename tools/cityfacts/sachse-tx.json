@@ -1,0 +1,28 @@
+{
+ "key": "Sachse|TX",
+ "office": "City of Sachse Development Services",
+ "src": "https://www.cityofsachse.com/DocumentCenter/View/11070/Residential-Re-Roofing-Permit-Procedures-012025",
+ "src_name": "City of Sachse, Residential Re-Roofing Permit Procedures",
+ "facts": [
+  "Sachse requires a re-roofing permit when the roof covering being replaced is more than five squares.",
+  "The city's procedures list the re-roofing permit fee as $75.",
+  "Only one overlay of asphalt shingles may go on top of an existing asphalt shingle roof.",
+  "Applications go through the city's SmartGov portal, and contractors must register there before applying.",
+  "The required inspection is a Building Final."
+ ],
+ "faq": "Yes, if the job replaces more than five squares of roof covering. Sachse lists a $75 fee, takes applications through its SmartGov portal and requires a Building Final inspection.",
+ "notes": [
+  {
+   "h": "October 2014: shingles gone around Sachse High School",
+   "p": "Storms that crossed North Texas early on Monday, October 13, 2014 left a small but clear patch of damage in Sachse. CBS Texas reported that at least a dozen homes were hurt, with as many as 15 hit near Sachse High School. High wind pulled shingles off roofs, flattened fences and damaged or destroyed sheds. The trouble stayed inside an area of about four blocks, and nobody was reported injured. A footprint that tight is a good reason not to judge your own roof by what the rest of town looks like. After a windy night, walk the yard and look for shingle pieces, then check each slope from the ground with binoculars. Pay attention to edges, ridges and corners, where wind tends to get its first grip. Creased shingles can lie flat again and still have lost their seal, so ask for a hands-on check if a neighbor has bare spots. Loose fence boards and shed panels can also strike a roof, so look for punctures too.",
+   "src": "https://www.cbsnews.com/amp/texas/news/sachse-homes-damaged-by-overnight-storms",
+   "src_name": "CBS Texas, Sachse Homes Damaged By Overnight Storms"
+  },
+  {
+   "h": "Pleasant Valley and the October 2019 tornado survey",
+   "p": "Sachse appears in the National Weather Service review of the October 2019 tornadoes, though the best documented spot is next door. Surveyors found EF1 damage on Hickox Road in Rowlett, close to the President George Bush Turnpike, and estimated the wind at 100 mph. They saw more tornado damage on Larkin Lane in Rowlett, in the Pleasant Valley area of Sachse and on Elm Grove Lane in Wylie. Eastview Drive is the Sachse street named on the page. The metal roof panels shown in its photos are labeled Rowlett, so they are not evidence of what happened to Sachse houses. If you are buying in Pleasant Valley, ask the seller for roof invoices and insurance paperwork from that period. Then compare them with what is up there now: mixed shingle colors, newer flashing beside old vents, or patched decking visible from the attic all suggest a partial repair. A partial repair can be perfectly sound, but it means the slopes may not wear out together.",
+   "src": "https://weather.gov/fwd/tornadoes-october2019",
+   "src_name": "National Weather Service Fort Worth, October 2019 tornadoes"
+  }
+ ]
+}
