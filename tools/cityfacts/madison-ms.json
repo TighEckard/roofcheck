@@ -1,0 +1,26 @@
+{
+ "key": "Madison|MS",
+ "office": "City of Madison permits office, 601-856-7116, permits@madisonthecity.com",
+ "src": "https://www.madisonthecity.com/departments/permits",
+ "src_name": "City of Madison, Permits",
+ "facts": [
+  "The city lists roofs among the work that needs a building permit.",
+  "The city enforces the 2018 family of International Building Codes, including the 2018 International Residential Code.",
+  "Permit questions go to permits@madisonthecity.com."
+ ],
+ "faq": "Yes, the City of Madison lists roof work among the projects that need a building permit.",
+ "notes": [
+  {
+   "h": "The August 17, 2018 tornado",
+   "p": "A short but strong tornado crossed part of Madison on August 17, 2018. The National Weather Service rated it EF-1, with top winds estimated at 105 mph. It began 1 mile south of Madison at 5:14 PM and ended 2 miles east-southeast of the city four minutes later. The path was 1.4 miles long and up to 250 yards wide. At Bruce Campbell Field, the airport's weather station recorded a 97 mph gust. Two hangars there were damaged, and one had minor roof damage. The tornado peaked in the Sandalwood subdivision. Several homes there had structural damage from falling trees. A few others had minor roof damage that did not come from trees. That split is useful to remember. Wind can loosen a roof even when nothing lands on it. If your house stood in that area in 2018, ask when the roof was last inspected or replaced. After any strong wind, look for lifted edges and missing ridge shingles, and have large limbs near the house checked.",
+   "src": "https://www.weather.gov/jan/20180817_madison_tornado",
+   "src_name": "National Weather Service Jackson, August 17, 2018 Madison tornado"
+  },
+  {
+   "h": "Madison's codes come from different years",
+   "p": "Madison names its building codes on the city permits page, and they are not all from one year. For houses, the main one is the 2018 International Residential Code. The building and fire codes are 2018 editions as well. The plumbing, mechanical and fuel gas codes are older, from 2012. The electric code listed is from 2011. Property upkeep falls under a 2021 code with local amendments. A roof job can touch more than one of these. Shingles and decking are one part. A plumbing vent, a gas flue or a powered attic fan can bring in another. So a bid that says \"2018 code\" may not cover every piece of the work. List each item that passes through your roof, and ask the city which rules apply to it. The phone number is 601-856-7116, and permit questions can also go to permits@madisonthecity.com. Then have the bid name the residential code edition, and state who will replace the pipe boots, flashing and vents.",
+   "src": "https://www.madisonthecity.com/departments/permits",
+   "src_name": "City of Madison, Permits"
+  }
+ ]
+}

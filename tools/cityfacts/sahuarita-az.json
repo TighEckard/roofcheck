@@ -1,0 +1,27 @@
+{
+ "key": "Sahuarita|AZ",
+ "office": "Town of Sahuarita Building Safety Division, 520-822-8866",
+ "src": "https://sahuaritaaz.gov/DocumentCenter/View/8991/DO-I-NEED-A-PERMIT",
+ "src_name": "Town of Sahuarita, Do I Need a Permit",
+ "facts": [
+  "Replacing roofing material like for like does not require a permit in Sahuarita.",
+  "Replacing only the underlayment does not require a permit.",
+  "Repairs to any part of the roof sheathing or structural members require a permit.",
+  "Changing to tile from another roofing material requires a permit."
+ ],
+ "faq": "Not for a like-for-like replacement, but Sahuarita does require a permit if you repair roof sheathing or structural members or change to tile from another material.",
+ "notes": [
+  {
+   "h": "When a simple reroof turns into a permit job",
+   "p": "Sahuarita's permit handout draws a clear line for roofs, and a job can cross it partway through. Swapping your roofing for the same kind of material does not need a permit. Neither does replacing only the underlayment, the moisture barrier below the surface. Two things change the answer. One is a repair to any part of the roof sheathing or the structural members. The other is a change to tile from another roofing material. The first is easy to miss, because nobody can see all the sheathing until the old roof is off. Ask each bidder what happens if they find rotten or cracked boards. The contract should say who calls the town, who gets the permit, and what each replaced sheet will cost. If you want to move to tile, settle the permit before you order material, and ask how the framing will be checked for the load. The handout says its lists do not cover everything. Call 520-822-8866 if your job does not fit neatly.",
+   "src": "https://sahuaritaaz.gov/DocumentCenter/View/8991/DO-I-NEED-A-PERMIT",
+   "src_name": "Town of Sahuarita, Do I Need a Permit"
+  },
+  {
+   "h": "Local design numbers and the 2024 code draft",
+   "p": "Sahuarita has published a draft set of local changes to the 2024 building codes, and it shows the numbers a roof here is designed around. For houses, the draft lists a ground snow load of zero and a frost depth of zero. It lowers the design wind speed from 115 mph to 105 mph, measured as a 3-second gust. Termite risk is listed as moderate to heavy, which matters for any roof wood that stays damp. The copy behind this note is a marked-up draft with a blank resolution number, so do not treat it as the rule in force. Ask the town which code edition and wind speed apply on the day you sign. Then ask your bidder to show that the shingles, tile or foam system is rated for that wind speed and fastened the way its maker requires. With no snow load to plan for, give your attention to wind, edge metal and drainage. Have any leak near wood trim fixed soon, before the damp draws insects.",
+   "src": "https://sahuaritaaz.gov/DocumentCenter/View/13430/Town-of-Sahuarita-2024-Code-Amendments-Redline-Package-20260226",
+   "src_name": "Town of Sahuarita, 2024 Code Amendments Redline Package"
+  }
+ ]
+}

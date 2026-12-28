@@ -126,6 +126,7 @@ READ = {
     "Seguin|TX": ("yes", "work may not start until"), "Dodge City|KS": ("yes", "covers roofing along with"),
     "Wilmette|IL": ("yes", "required for new roofing"), "Shaker Heights|OH": ("yes", "roof permit application goes to"), "Winona|MN": ("yes", "work cannot start without a permit"),
     "Kingsville|TX": ("yes", "covers all repairs or re-roofs"),
+    "Lafayette|CA": ("yes", "required for a re-roof in all circumstances"), "Owatonna|MN": ("yes", "requires a permit for all roofing projects"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 
