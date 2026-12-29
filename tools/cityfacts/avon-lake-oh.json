@@ -1,0 +1,25 @@
+{
+ "key": "Avon Lake|OH",
+ "office": "City of Avon Lake Building Department",
+ "src": "https://www.avonlake.org/platform/cms/Building/Permit%20Requirments.pdf",
+ "src_name": "City of Avon Lake, Permit Requirements",
+ "facts": [
+  "The city's permit table lists roofing as a project type with this footnote: \"Permit required only if structural changes/replacement necessary.\"",
+  "The table has separate columns for building permits and zoning permits."
+ ],
+ "faq": "It depends: Avon Lake's permit table says a roofing permit is \"required only if structural changes/replacement necessary,\" so call the Building Department to confirm how that applies to your job.",
+ "notes": [
+  {
+   "h": "August 6, 2024: an EF-1 tornado clips Avon Lake",
+   "p": "On August 6, 2024, a tornado started in the far northwest corner of Avon, south of an industrial plant near Miller Road. The National Weather Service in Cleveland says it moved east to Wedgewood Drive in Avon Lake, where several trees were snapped. It kept going to Rocky River. The survey rated it EF-1, with estimated peak winds of 110 mph, a path of 11.93 miles and a width of up to 200 yards. It lasted from 3:41 to 3:56 p.m., and no one was hurt. The summary also notes shingles stripped from a roof on Teasel Court. The peak wind is for the full path, so homes in Avon Lake may have seen less. If you live near that track, look at the roof from the ground with binoculars for missing tabs or a crooked ridge line. Check places where branches landed, because a limb can crack the decking while the shingles above look fine.",
+   "src": "https://www.weather.gov/cle/event_20240806_severeweather",
+   "src_name": "National Weather Service Cleveland, August 6, 2024 severe weather"
+  },
+  {
+   "h": "A lakefront house from around 1830",
+   "p": "Avon Lake still has a house that is close to 200 years old. Its state historical marker stands in Miller Road Park, on Lake Road east of Miller Road. The marker, put up in 2010, says the house was built around 1830 in the Greek Revival style. The marker also calls it one of the last lakefront houses in Lorain County that date from before the Civil War. Greek Revival houses often have a fairly low roof slope and wide trim boards under the eaves. If your own older home has that shape, those trim boards deserve attention at re-roofing time, since water that backs up at the edge can rot them from behind. Ask for the edge boards to be checked once the old roof is off, and have a price per foot for replacement agreed in advance. Close to the lake, also ask about corrosion-resistant nails and flashing, and about sealing the lower edge against ice.",
+   "src": "https://www.hmdb.org/m.asp?m=143225",
+   "src_name": "Historical Marker Database, Ohio marker 28-47, Avon Lake"
+  }
+ ]
+}

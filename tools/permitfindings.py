@@ -110,6 +110,7 @@ READ = {
     "Norfolk|NE": ("unclear", "That roofing item does not mention houses"),
     # two Fairfax County pages disagree (see the city's first note)
     "Springfield|VA": ("unclear", "as work that does not need a permit"),
+    "Baileys Crossroads|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt
     "Staten Island|NY": ("no", "is exempt if the energy code"), "Brooklyn|NY": ("no", "does not need a DOB permit"), "South Hill|WA": ("no", "2 in 12"),
     "Bellevue|WA": ("no", "a tear-off needs no permit"), "Salem|OR": ("no", "listed as work exempt"), "Kansas City|MO": ("no", "does not require a permit"),
@@ -120,6 +121,7 @@ READ = {
     "Fairland|MD": ("no", "No Permits Required"), "North Bethesda|MD": ("no", "No Permits Required"), "Olney|MD": ("no", "most likely does not need"),
     "Edgewood|MD": ("no", "ordinary repair"),
     "Spanaway|WA": ("no", "2 in 12"),
+    "Graham|WA": ("no", "2 in 12"),
     "North Creek|WA": ("no", "same type of roofing material and the roof sheathing"),
     # yes: a plain rule in wording the patterns miss
     "Joliet|IL": ("yes", "All roof work requires"), "Lowell|MA": ("yes", "need a building permit in Lowell"), "Paramus|NJ": ("yes", "projects that require a permit"),

@@ -1,0 +1,27 @@
+{
+ "key": "Terrytown|LA",
+ "office": "Jefferson Parish Department of Building Permits",
+ "src": "https://jeffparish.net/departments/Building-Permits/re-roofing-permit",
+ "src_name": "Jefferson Parish, Residential Re-Roofing Permits",
+ "facts": [
+  "Since August 5, 2023, a re-roofing permit is required on all one- and two-family homes in unincorporated Jefferson Parish, which includes Terrytown.",
+  "The permit applies when 50% or more of the roof covering is replaced.",
+  "The new roof must comply with the 2021 International Residential Code.",
+  "The parish says the permit gives homeowners documentation that the new roof covering meets the code."
+ ],
+ "faq": "Yes, if you are replacing 50% or more of the roof covering on a one- or two-family home, because Terrytown is in unincorporated Jefferson Parish and the parish requires a re-roofing permit.",
+ "notes": [
+  {
+   "h": "The March 2022 tornado began near Terrytown",
+   "p": "The tornado that tore through Arabi in March 2022 first touched down on this side of the river. The National Weather Service survey puts the start in Jefferson Parish, southwest of Terrytown, at 7:21 p.m. It stayed down for 11.5 miles, was up to 320 yards wide, and ended in Orleans Parish at 7:38 p.m. The survey rated it EF3, with peak winds estimated at 160 mph. That top rating belongs to Arabi, across the Mississippi, where a house was swept off its foundation. On the West Bank the survey found minor damage, including roofs, siding and fences. Minor damage is easy to miss from the street. Wind can break the seal under a shingle and let it lie flat again, so the roof looks fine until the next storm. If your roof is older than that evening and nobody has checked it closely, have someone lift a few tabs gently along the edges and ridge. Shingles that come up with no resistance have lost their seal.",
+   "src": "https://mesonet.agron.iastate.edu/api/1/nwstext/202203241635-KLIX-NOUS44-PNSLIX",
+   "src_name": "National Weather Service New Orleans, March 24, 2022 tornado survey statement (Iowa State archive)"
+  },
+  {
+   "h": "A second West Bank tornado in the same year",
+   "p": "On December 14, 2022, another tornado crossed the West Bank. The National Weather Service rated it EF-2, with top winds estimated at 125 mph. It started a mile southwest of Marrero at 3:49 p.m. and lifted near Chalmette at 4:06 p.m., after 10.72 miles. The survey page does not name Terrytown, but it describes damage in Harvey and Gretna, both close by. On the west side of Harvey, a couple of homes lost their whole roofs and several walls fell. Other homes there had minor roof and wall damage. The storm weakened as it entered Gretna, where it mostly hurt trees, then grew stronger again near the Westbank Expressway. A roof that comes off whole has usually failed where the framing meets the walls, not at the shingles. A re-roof is a good time to look at that joint. Ask for a price to check the metal straps or clips that tie rafters to walls, and to re-nail the roof deck while it is bare.",
+   "src": "https://www.weather.gov/lix/marrerotornado12142022",
+   "src_name": "National Weather Service New Orleans, Marrero tornado, December 14, 2022"
+  }
+ ]
+}

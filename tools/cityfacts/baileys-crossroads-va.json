@@ -1,0 +1,32 @@
+{
+ "key": "Baileys Crossroads|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County, When a Permit Is Required",
+ "facts": [
+  "For residential projects, Fairfax County lists replacement of roof shingles as work that does not need a permit.",
+  "Replacing less than 256 square feet (9 boards) of roof plywood does not need a permit either, unless the plywood has to be fire rated, as it can be on townhomes.",
+  "Roof repairs are listed under residential miscellaneous work that does need a permit, so ask the county first if the job goes beyond shingles."
+ ],
+ "faq": "Ask the county first: Fairfax County's permit guide lists replacing roof shingles on a home as work that needs no permit, but roof repairs and larger or fire-rated plywood replacement are not exempt, and another county page lists re-roofing among work that does need one.",
+ "notes": [
+  {
+   "h": "Fairfax County's re-roofing pages do not quite match",
+   "p": "Baileys Crossroads has no city hall, so permit questions go to Fairfax County, and two county pages give different impressions. The guide cited in the permit section lists replacing roof shingles as work that needs no permit. The page for the Residential Miscellaneous permit says that permit is required for a list of home projects, and the list includes both re-roofing and roof repair. We can't tell you which one the county would apply to your house, so get the answer from its staff before work starts. Describe the job in plain terms: only shingles, shingles plus sheets of plywood, or work on the framing. Mention if you live in a townhome, because the guide treats fire-rated roof plywood differently. Save the reply in writing with your contract. Also ask each bidder what happens if bad plywood turns up after the old shingles are off. Once enough sheets need replacing, a job that began as shingles only can turn into one that needs a permit, and nobody wants to learn that with the roof open.",
+   "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
+   "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit"
+  },
+  {
+   "h": "The March 2, 2018 windstorm next door in Lake Barcroft",
+   "p": "Local news coverage of the March 2, 2018 windstorm shows what trees can do to houses in this part of Fairfax County. The storm caused significant damage to homes and cars across Northern Virginia. In Lake Barcroft, the neighborhood next to Baileys Crossroads, a tree landed on a house on Stonybrae Drive and another blocked Woodland Circle. A road was also reported blocked in Seven Corners, on Shadeland Drive. The report does not name a damaged house in Baileys Crossroads itself, and it gives no wind speeds. If you have tall trees close to the house, look at them before you spend money on a roof. Have dead limbs and leaning trunks checked by an arborist, and trim branches that touch or hang low over the shingles. After a tree strike, the hole you can see may not be the whole problem. Ask for the rafters or trusses and the decking around it to be checked from inside the attic. In Fairfax County, structural roof repairs are a different matter from new shingles, so ask about a permit.",
+   "src": "https://annandaletoday.com/windstorm-causes-widespread-damage/",
+   "src_name": "Annandale Today, Windstorm causes widespread damage"
+  },
+  {
+   "h": "Heavy snow: flat roofs need the closest watch",
+   "p": "Fairfax County, which governs Baileys Crossroads, has its own advice page on snow and roof damage. It says most homes have sloped roofs, which are less likely to collapse. Flat roofs, flat sections and manufactured homes need closer watching. The county tells people to look for a sagging ceiling, new cracks, leaks, odd noises, and doors or windows that start to stick. If you see those signs, leave right away and call or text 9-1-1. Once it is safe, the county suggests clearing gutters, drains and downspouts so meltwater can get away, and clearing snow and ice from exhaust vents. It also warns about falls and nearby electrical wires. This matters most if your house has a low-slope addition, an enclosed porch or a flat section at the back. Before winter, make sure the drains on that section are open and that water does not pond after rain. If ponding is already a problem, deal with it when the roof is replaced, because new material over a dip will still hold water and snow.",
+   "src": "https://www.fairfaxcounty.gov/snow/snow-and-roof-damage",
+   "src_name": "Fairfax County, Snow and Roof Damage"
+  }
+ ]
+}
