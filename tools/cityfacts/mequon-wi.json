@@ -1,0 +1,28 @@
+{
+ "key": "Mequon|WI",
+ "office": "City of Mequon Inspections Department",
+ "src": "https://www.cityofmequonwi.gov/commdev/page/building-permit-information-residential",
+ "src_name": "City of Mequon, Building Permit Information - Residential",
+ "facts": [
+  "Roofing is on the city's partial list of residential work that requires a permit. The entry tells readers to check an FAQ for clarification.",
+  "If you are not sure whether your roof job needs a permit, the Inspections Department answers that question at 262-236-2924.",
+  "A contractor or homeowner who works without a permit is charged a penalty of twice the permit fee.",
+  "Work that gets covered before it is inspected may have to be opened up again. Inspections are booked through Central Scheduling at 262-236-2930.",
+  "A hired contractor must hold current State of Wisconsin Dwelling Contractor and Dwelling Contractor Qualifier numbers."
+ ],
+ "faq": "Yes, Mequon lists roofing among the residential work that requires a permit, but it adds that the item needs clarification, so call the Inspections Department at 262-236-2924 about your exact job.",
+ "notes": [
+  {
+   "h": "Low slopes and returned eaves on an 1850s farmstead",
+   "p": "A National Register nomination covers a farmstead on North Wauwatosa Road in Mequon that dates to about 1855. The farmhouse has Greek Revival details, a low-pitched gable roof and returned eaves, which are the short pieces of trim that turn the corner at each gable end. The summer kitchen is different. Its gable roof is steep, and it has a large stepped fieldstone chimney. The form lists asphalt as the roof material. If you own an older Mequon farmhouse, look at the same spots before you ask for prices. Have the roofer measure the slope of each wing, because a low section and a steep section may need different underlayment or a different product. Ask how the small roof surface on each eave return will be flashed. Ask who will check the mortar and flashing on a stone chimney. Later additions with shed roofs also deserve their own line in the estimate, since water collects where they meet the main wall.",
+   "src": "https://npgallery.nps.gov/GetAsset/577a97cc-a03e-4509-baaf-124053b3c8ec",
+   "src_name": "National Park Service, National Register nomination for the farmstead at 12112-12116 North Wauwatosa Road, Mequon"
+  },
+  {
+   "h": "Two state numbers to collect before work starts",
+   "p": "Mequon's residential permit page gives homeowners a simple test for anyone they hire. The contractor must hold current State of Wisconsin numbers as a Dwelling Contractor and as a Dwelling Contractor Qualifier. Those are two separate items, so ask for both and write them on your copy of the contract. The city says it follows the state's administrative code for one and two family homes. It also sets out what happens when steps are skipped. Working without a permit brings a penalty of twice the permit fee, and that applies to a homeowner as well as a contractor. Work that is hidden before the inspector sees it may have to be exposed again. On a roof, that could mean lifting new shingles. Settle the order of events early: who applies, who calls Central Scheduling at 262-236-2930, and at what stage the crew must pause. If your job is a small repair and you doubt that it needs a permit, ask the Inspections Department at 262-236-2924 first.",
+   "src": "https://www.cityofmequonwi.gov/commdev/page/building-permit-information-residential",
+   "src_name": "City of Mequon, Building Permit Information - Residential"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "key": "Lisle|IL",
+ "office": "Village of Lisle Development Services Department",
+ "src": "https://www.villageoflisle.org/DocumentCenter/View/8121/Residential-Roof-Permit-Guide",
+ "src_name": "Village of Lisle, Residential Roof Permit Guide",
+ "facts": [
+  "A permit is required for reroofing, roof repairs, recovers and replacements on one- and two-family homes. You apply online.",
+  "The permit fee is $85.",
+  "The application needs the manufacturer's specifications, the contract with the roofer and a copy of the roofer's Illinois state license.",
+  "No more than two layers of roof covering are allowed.",
+  "Ice and water shield must run from the roof edge to 24 inches past the exterior wall line.",
+  "Asphalt shingles need a slope of at least 2:12. Slopes from 2:12 to 4:12 need double underlayment.",
+  "Attic ventilation must be 1 square foot per 150 square feet of attic, or 1 per 300 if half of it is at the eaves. Power vents cannot be the only source.",
+  "A final inspection is required when the work is done. The village asks for 48 hours' notice.",
+  "Homeowners may do the work on their own primary residence and must show an Illinois driver's license as proof."
+ ],
+ "faq": "Yes, Lisle requires a permit for reroofing, roof repairs, recovers and replacements on one- and two-family homes, and the fee is $85.",
+ "notes": [
+  {
+   "h": "Winds near 80 mph hit part of Lisle in August 2026",
+   "p": "The National Weather Service mapped a strip of destructive straight-line wind from Warrenville into part of Lisle during the August 11, 2026 derecho. It estimated the peak at 80 mph along that strip. Several trees fell on homes and damaged them. Two reports came from close to town: a large tree down 1 mile west-northwest of Lisle at 10:31 in the morning, and a large tree torn out by the roots 1 mile east-southeast at 10:34. Only a portion of the village was in the strip, so check the weather service's description of the strip before you assume your roof saw that wind. If it did, a tree strike is not the only thing to look for. Strong straight-line wind can lift shingles and break the glue strip without tearing them off. Ask a roofer to test several shingles by hand on the slopes facing the wind and on the ridge. Loose tabs that lie flat are easy to miss from the ground.",
+   "src": "https://www.weather.gov/index.php/lot/2026_08_11_Derecho",
+   "src_name": "National Weather Service Chicago, August 11, 2026 Derecho"
+  },
+  {
+   "h": "Hail reported just outside Lisle on March 30, 2026",
+   "p": "Late on March 30, 2026, a member of the public reported hail about 1.25 inches across at a spot 1 mile east-northeast of Lisle. The time was 10:50 at night, and the size was an estimate. Two minutes later, a report from 2 miles north-northwest of Downers Grove put the hail at about 1.5 inches. A trained spotter near Naperville had measured 1 inch at 10:23. The storms arrived after dark, so many people would not have seen what fell on their own roof. Metal shows it best. Look for fresh round dents on roof vents, gutter tops, downspouts and the fins of the air conditioner. On shingles, look for round dark spots where the grit is gone. If the metal is clean, heavy shingle damage from this storm is less likely, and a roofer who claims it should be able to show you why. Write down the date, since later storms in 2026 can make causes harder to sort out.",
+   "src": "https://www.weather.gov/lot/2026_03_30-31_SevereWeather",
+   "src_name": "National Weather Service Chicago, March 30-31, 2026 Severe Weather"
+  },
+  {
+   "h": "DuPage County rehab help can cover a failed roof",
+   "p": "DuPage County runs a Single Family Rehabilitation Program that lists roofs and roof systems as eligible work. Funding goes up to $15,000 for a homeowner who qualifies, though the county does not promise that the full amount will be spent on any one house. The reason for the work matters. A roof must be failing, break a code, or be flagged by the county's Weatherization program. Work done only for looks is out, and so is insured damage. Materials should be in the middle of the price range. You cannot simply send in a form. Requests come by referral only, from county programs such as Weatherization or Senior Services, or from a town for a code violation. For a Lisle owner, the first call would be to the county at 630-407-6500. Ask if your address and income fit, if money is available now, and if you should wait to sign a roofing contract until you have an answer.",
+   "src": "https://www.dupagecounty.gov/government/departments/community_services/single_family_rehabilitation_program.php",
+   "src_name": "DuPage County Community Services, Single Family Rehabilitation Program"
+  }
+ ]
+}

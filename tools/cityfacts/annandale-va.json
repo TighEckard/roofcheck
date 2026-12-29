@@ -1,16 +1,15 @@
 {
  "key": "Annandale|VA",
  "office": "Fairfax County Land Development Services",
- "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
- "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County, When a Permit Is Required",
  "facts": [
-  "Annandale is unincorporated, so roof permits come from Fairfax County, which lists re-roof and roof repair work among the projects that need a Residential Miscellaneous (MISCR) permit.",
-  "The permit is requested online through the county's PLUS system under the Building tab, and reviewers check the work against the building code and county ordinances.",
-  "Property owners may pull the permit in their own name, though the county strongly recommends that a properly licensed contractor obtain it.",
-  "The county must be notified when the work reaches each stage that requires an inspection, and fees follow the county's published fee schedule.",
-  "Questions go to Land Development Services at 703-222-0801 (TTY 711)."
+  "Annandale is unincorporated, so Fairfax County sets the permit rules. Its guide lists replacement of roof shingles on a home as work that does not need a permit.",
+  "Swapping out less than 256 square feet of roof plywood (9 boards) is exempt as well, unless the boards must be fire rated, as on townhomes.",
+  "Roof repairs are listed as work that does need a permit, under the Residential Miscellaneous (MISCR) type.",
+  "The county handles questions at Land Development Services, 703-222-0801 (TTY 711)."
  ],
- "faq": "Yes: Fairfax County, which handles permits for unincorporated Annandale, requires a Residential Miscellaneous permit for re-roof and roof repair work.",
+ "faq": "Not for shingles alone: Fairfax County, which covers Annandale, lists replacing a home's roof shingles as work that needs no permit, but roof repairs and larger or fire-rated plywood replacement are not exempt, so confirm your job at 703-222-0801.",
  "notes": [
   {
    "h": "The June 2012 derecho and Northern Virginia roofs",

@@ -1,0 +1,28 @@
+{
+ "key": "Denison|TX",
+ "office": "City of Denison Building Department",
+ "src": "https://cityofdenison.com/building/page/roofing-requirements",
+ "src_name": "City of Denison, Roofing Requirements",
+ "facts": [
+  "A permit is required for all new roofs and all re-roofing work.",
+  "The permit application must describe all of the work, including any decking or rafters being replaced.",
+  "Homeowners may do their own roofing only on a homestead residential property where the Appraisal District shows a homestead exemption. Other roofing permits go only to a registered general contractor.",
+  "No more than two layers of shingles are allowed. If more than two are found at the final inspection, all of the shingles must come off.",
+  "Roof sheathing (OSB or plywood) must meet the 2018 International Residential Code table for structural panels, which typically means 7/16-inch thickness."
+ ],
+ "faq": "Yes, the City of Denison requires a permit for all new roofs and re-roofing, and the application must describe the full scope, including any decking or rafter replacement.",
+ "notes": [
+  {
+   "h": "Roof work in Denison's historic downtown",
+   "p": "Denison's commercial district joined the National Register of Historic Places in 1983. The city's downtown design guidelines cover exterior changes there. If the work can be seen from a public right-of-way and needs a building permit, the Historic Preservation Board must first issue a Certificate of Appropriateness. The application checklist asks about roof work on dormers, chimneys, slates, tiles, wood shingles and metal. Expect to supply photos, drawings and material samples. The board has 45 days to decide, and a certificate lapses if work does not begin within one year. Ordinary maintenance is treated differently. A like-for-like repair that keeps the same design, material, color and appearance is exempt from the certificate. For a flat roof, the guidelines accept rigid insulation being added while the roof is being replaced. Owners of older downtown buildings should settle the material and color before booking a crew. Ask the historic preservation officer whether your plan counts as in-kind work, and keep a sample of the existing roofing to support your answer.",
+   "src": "https://cityofdenison.com/historic-preservation/page/denison-historic-district-design-guidelines",
+   "src_name": "City of Denison, Denison Historic District Design Guidelines"
+  },
+  {
+   "h": "How the city's emergency repair loan works",
+   "p": "Denison has run an Emergency Home Repair Program with federal block grant money. It is for low- and moderate-income homeowners whose home has a problem that poses an imminent threat. Household income must be below 80 percent of the area median. Each household can receive one repair per program year. The money is a loan that is forgiven over three years. If you sell or transfer the home sooner, you repay a share. A sale two years after the repair, for example, means paying back one third of the cost. The city's page carries a notice dated June 7, 2024 saying that year's funds were spent and that new applications would open after October 1, 2024. There was no waiting list, so earlier applicants had to apply again. Call Community Development to learn the current status and whether your roof problem would qualify. Do this before you hire anyone. Under the program, staff obtain the contractor's estimate, complete an environmental review and pay the contractor after the job is finished properly.",
+   "src": "https://cityofdenison.com/community-development/page/emergency-repair-program",
+   "src_name": "City of Denison, Emergency Repair Program"
+  }
+ ]
+}
