@@ -1,0 +1,27 @@
+{
+ "key": "West Carson|CA",
+ "office": "Los Angeles County Public Works, Building and Safety",
+ "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+ "src_name": "Los Angeles County Public Works, Building Code Manual 1512 Article 1, Reroofing (April 1, 2025)",
+ "facts": [
+  "West Carson is unincorporated, so roof permits come from Los Angeles County, not the City of Carson.",
+  "The county manual refers to a building permit for reroofing. Putting solar panels back takes a separate permit on top of that.",
+  "Clay or concrete tile must be completely removed before any new roofing goes on.",
+  "New roofing must suit the pitch of the existing roof and its fire classification."
+ ],
+ "faq": "Yes. West Carson is unincorporated, and Los Angeles County's reroofing manual calls for a building permit for reroofing, plus a separate one if solar panels are taken off and put back.",
+ "notes": [
+  {
+   "h": "It is the county's rulebook, not the City of Carson's",
+   "p": "The name causes mix-ups. West Carson is not part of the City of Carson, so a roof job here follows Los Angeles County's reroofing manual, dated April 1, 2025. Tell bidders this at the start, and check that the permit names the county. Three rules in the manual can change a price. First, clay or concrete tile has to come off completely before any new material goes on. Second, an old roof covering may stay in place only if an inspection shows it meets the county's conditions, including a limit on existing layers. A bid that plans to cover old shingles should say what happens if the inspector says no. Third, solar panels that come off for the work need their own permit to go back up, on top of the roof permit. Ask who will apply for each one, who will disconnect the panels, and how long you will be without them. The manual does not deal with solar built into the roof itself, so ask the county about that case.",
+   "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+   "src_name": "Los Angeles County Public Works, Building Code Manual 1512 Article 1, Reroofing (April 1, 2025)"
+  },
+  {
+   "h": "Check whether you are inside the Carson Station plan",
+   "p": "Some West Carson blocks have an extra layer of planning rules. The county's transit plan covers about 319 acres within half a mile of Carson Station. Its rough edges are West Torrance Boulevard and the 208th Street channel to the north, 223rd Street to the south, the 110 freeway to the east and Normandie Avenue to the west. One of its zones, WC R-1, is meant to keep the scale and form of the single-family streets already there. The design guidance says a roof's form should match the style of the building, and it encourages green roofs. This is advice about design, not a list of banned shingles. It matters most if you plan to change the roof's shape, add a second story or build an addition. For a plain replacement in the same shape, ask county planning whether the plan affects you at all. The plan also puts home ownership in West Carson at 72% in 2022, against 46% countywide, so many of your neighbors have faced the same choice.",
+   "src": "https://planning.lacounty.gov/wp-content/uploads/2024/09/SBAP_West_Carson_TOD_Specific_Plan.pdf",
+   "src_name": "Los Angeles County Planning, West Carson TOD Specific Plan (2024)"
+  }
+ ]
+}
