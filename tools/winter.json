@@ -389,7 +389,21 @@
    "06085",
    "06087",
    "06097"
-  ]
+  ],
+  "reports": [
+   {
+    "k": "damage",
+    "t": "2026-12-29T13:07:00",
+    "p": "5 N San Leandro",
+    "c": "Alameda",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branch blocking the onramp from Keller Avenue to eastbound Interstate 580.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292112-KMTR-NWUS56-LSRMTR"
+   }
+  ],
+  "read_to": "2026-12-29T21:32:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-sacramento-ca",
@@ -627,7 +641,8 @@
    "06109",
    "06113",
    "06115"
-  ]
+  ],
+  "reports": []
  },
  {
   "slug": "2026-12-29-blizzard-warning-reno-nv",
@@ -793,7 +808,8 @@
    "06107",
    "06109"
   ],
-  "reports": []
+  "reports": [],
+  "read_to": "2026-12-29T20:57:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-sacramento-ca",
