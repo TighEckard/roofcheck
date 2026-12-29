@@ -2062,6 +2062,103 @@ W_PREP = {
  "High Wind Warning": ("damaging wind", "Strong gusts can lift and tear off shingles, peel back flashing and ridge caps, and drop trees and limbs onto roofs."),
 }
 
+# After the storm (2026-12-29): once the warning ends the page leads with checking damage and a button to /ask/?src=storm (leads
+# "bedrock-storm"), shows what the NWS office reported in those counties (r["reports"], tools/winter.py), and puts prep last.
+# Clarity: tag winter_alert=page_after, events winter_after_view, winter_after_ask_click (button), winter_after_town_click.
+def winter_place(p):
+    p = re.sub(r" Internati$", " International Airport", p)   # NWS cuts names at 24 characters
+    m = re.match(r"(\d+) ([NSEW]{1,3}) (.+)$", p)
+    return html.escape(f"{m.group(1)} mi {m.group(2)} of {m.group(3)}" if m else p)
+
+W_ROOF = re.compile(r"\b(roof\w*|shingles?|siding|home|homes|house|houses|building|buildings)\b", re.I)
+W_SKIP = re.compile(r"\b(injur\w*|fatal\w*|killed|died|death|dead|trapped)\b|\b\d+\s+(\w+\s+){1,3}(st|street|ave|avenue|rd|road|dr|drive|ln|lane|ct|court|blvd|way|pl|place)\b", re.I)
+
+def winter_measured(r):
+    rep = r.get("reports") or []
+    if not rep: return ""
+    src = {}
+    def cite(x):
+        u = x.get("src") or ""
+        return f' <a href="{html.escape(u)}" rel="nofollow noopener">[{src.setdefault(u, len(src) + 1)}]</a>' if u else ""
+    def when(x): t = _dt.datetime.fromisoformat(x["t"]); return f"{t.strftime('%b')} {t.day}, {t.strftime('%I:%M %p').lstrip('0')}"
+    out = ""
+    for k, head, fmt in (("gust", "Strongest gust reported", lambda x: f"{x['v']:.0f} mph" + (" (estimated)" if x.get("est") else "")), ("snow", "Most snow reported", lambda x: f"{x['v']:g} in.")):
+        top = {}
+        for x in rep:
+            if x["k"] == k and ((x["c"], x["s"]) not in top or x["v"] > top[(x["c"], x["s"])]["v"]): top[(x["c"], x["s"])] = x
+        if not top: continue
+        rows = "".join(f'<tr><td>{html.escape(c)}, {st}</td><td><b>{fmt(x)}</b></td><td>{winter_place(x["p"])}, {when(x)}{cite(x)}</td></tr>'
+                       for (c, st), x in sorted(top.items(), key=lambda z: -z[1]["v"])[:20])
+        out += f"<table><thead><tr><th>County</th><th>{head}</th><th>Where and when</th></tr></thead><tbody>{rows}</tbody></table>"
+    dmg = [x for x in rep if x["k"] == "damage"]
+    if dmg:
+        out += f'<p>The office also logged {len(dmg)} report{"s" if len(dmg) != 1 else ""} of wind damage in these counties, such as fallen trees or downed wires.'
+        q = [x for x in dmg if W_ROOF.search(x["x"]) and not W_SKIP.search(x["x"])][:6]
+        if q:
+            def say(x): t = re.sub(r"^Corrects previous report[^.]*\.\s*", "", x["x"]); return html.escape(t[:1].upper() + t[1:])
+            out += " Reports that mention a home, building or roof:</p><ul>" + "".join(f'<li>{winter_place(x["p"])}, {x["s"]}: &ldquo;{say(x)}&rdquo;{cite(x)}</li>' for x in q) + "</ul>"
+        else: out += "</p>"
+    if not out: return ""
+    return (f'<h2 id="measured">What was measured</h2><p>These are preliminary reports from the National Weather Service office in {html.escape(r["office"])}, for the counties in the warning.</p>{out}'
+            '<p class="small">A report from your county does not mean your roof was damaged, and no report does not mean it is fine. Conditions change from street to street. '
+            "Numbers in brackets link to a copy of the official National Weather Service text in Iowa State University's archive.</p>")
+
+W_AFTER = {
+ "High Wind Warning": "Strong gusts can lift or tear off shingles, peel back flashing and ridge caps, and drop limbs on a roof. A lifted shingle can settle back down and still leak in the next rain.",
+ "Blizzard Warning": "Wind-driven snow can get into attics through vents and lifted shingles, and drifts leave extra weight on lower roofs. Leaks often show up when it melts.",
+ "Ice Storm Warning": "Ice brings down limbs, pulls gutters loose and backs meltwater up under shingles at the eaves. Leaks often show up during the thaw.",
+ "Winter Storm Warning": "Melting snow refreezes at cold eaves into ice dams that push water under shingles, so leaks often show up days after the storm.",
+}
+W_JS = """<script>addEventListener('DOMContentLoaded',function(){var c=window.RTcl;if(!c)return;c('set','winter_alert','page_after');c('event','winter_after_view');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-after]');if(a)c('event','winter_after_'+a.getAttribute('data-after')+'_click')})})</script>"""
+
+def winter_after_page(r):
+    """(description, body) of a warning page once the warning is over."""
+    ev = r["event"]; wind = ev == "High Wind Warning"; cs = winter_cities(r); sts = sorted({st for _, st in cs})
+    sn = " and ".join(STATES[s][0] for s in sts[:3]) + (" and nearby states" if len(sts) > 3 else "")
+    lead3 = ", ".join(n for n, _ in cs[:3]); kind = ev.replace(" Warning", "").lower(); d = nice_date(r["start"][:10])
+    ask = "/ask/?src=storm&amp;k=storm"
+    newer = next((x for x in WINTER_PAGES if winter_active(x) and x["slug"] != r["slug"] and len({tuple(k) for k in x["cities"]} & {tuple(k) for k in r["cities"]}) >= 3), None)
+    status = f'<div class="callout"><b>This warning has ended.</b> It ran until {winter_time(r["end"])}.' + (
+        f' A newer one covers part of this area: <a href="{winter_path(newer)}">{newer["event"]}</a>, until {winter_time(newer["end"])}.' if newer else "") + "</div>"
+    towns = "".join(f'<li><a href="{ask}&amp;c={slug(n)}-{st.lower()}" rel="nofollow" data-after="town">{n}, {st}</a> <span class="small">(<a href="{city_path(n, st)}">local roof info</a>)</span></li>' for n, st in cs[:60])
+    more = f'<p class="small">Plus {len(cs) - 60} more cities in the warning area. Any U.S. town works: <a href="{ask}" rel="nofollow" data-after="ask">start here</a>.</p>' if len(cs) > 60 else ""
+    if wind:
+        steps = ("<li><b>Stay off the roof.</b> Keep away from downed wires and hanging limbs.</li>"
+                 "<li><b>Walk around the house and look up.</b> Look for missing, creased or lifted shingles, bent flashing or ridge caps, loose gutters, and shingle pieces in the yard. See <a href=\"/wind-damage-roof/\">what wind damage looks like</a>.</li>"
+                 "<li><b>Look inside.</b> Check ceilings and the attic for new stains, drips or daylight. See <a href=\"/roof-leak/\">what to do about a roof leak</a>.</li>")
+        prep = ("<li>Clear gutters and downspouts.</li><li>Have loose shingles, lifted flashing and sagging gutters fixed.</li><li>Trim limbs that hang over the roof.</li>"
+                "<li>Take dated photos of the roof and ceilings, so you can show what changed later.</li>")
+    else:
+        steps = ("<li><b>Stay off the roof.</b> Snow and ice hide the edges and make it slick.</li>"
+                 "<li><b>Look up from the ground.</b> Look for missing or lifted shingles, bent flashing, sagging gutters, fallen limbs, and long icicles at the eaves (a sign of an <a href=\"/ice-dams/\">ice dam</a>).</li>"
+                 "<li><b>Look inside, and look again as it thaws.</b> Check ceilings near outside walls and the attic for stains or drips. See <a href=\"/roof-leak-after-snow/\">roof leaking after snow</a>.</li>"
+                 "<li><b>Heavy snow still up there?</b> Read <a href=\"/snow-on-roof/\">how much snow a roof can hold</a> before anyone climbs up. For ice, see <a href=\"/ice-storm-roof-damage/\">ice storm roof damage</a>.</li>")
+        prep = ("<li>Clear gutters and downspouts so meltwater can drain instead of freezing at the eaves.</li><li>Have loose shingles, lifted flashing and sagging gutters fixed.</li>"
+                "<li>Trim limbs that hang over the roof.</li><li>Take dated photos of the roof and ceilings, so you can show what changed later.</li>")
+    hl = f'<p>The National Weather Service headline: &ldquo;{html.escape(r["headline"])}&rdquo;</p>' if r.get("headline") else ""
+    counties = html.escape("; ".join(r["counties"][:40])) + (" and more" if len(r["counties"]) > 40 else "")
+    note = html.escape(f"Winter alert: {ev}")[:45]
+    f = form(f"Free roof check after the {kind}", "w", "home", "storm").replace("data-clarity-mask=\"true\">", f'data-clarity-mask="true"><input type="hidden" name="ref" value="{note}">', 1)
+    body = f"""<section class="phero" data-winter-page><div class="wrap narrow"><p class="kick"><a href="/storms/">Storm reports</a> &rsaquo; {'High wind' if wind else 'Winter weather'}</p>
+<h1>After the {ev} for {lead3} and nearby: check your roof</h1>
+<p class="sub">The warning covered {len(cs)} cities we serve in {sn}. Here's how to check your roof now, and how to get a local roofer to look at it, free.</p>
+<p><a class="btn lg" href="{ask}" rel="nofollow" data-after="ask">Get a free roof check</a></p><p class="meta">{d} &middot; Source: National Weather Service</p></div></section>
+<div class="wrap narrow prose">
+{status}
+<div class="callout quick"><b>Quick answer:</b> {W_AFTER.get(ev, "")} Look at the roof from the ground, photograph anything that changed, cover openings, and have a roofer check it before the next round of weather.</div>
+<h2>What to do now</h2><ol>{steps}<li><b>Take dated photos</b> of any damage, inside and out, before anything is moved or repaired.</li><li><b>Stop water getting in.</b> See <a href="/emergency-roof-tarp/">emergency roof tarping</a>, and keep receipts for your insurer.</li><li><b>Report damage to your insurer promptly.</b> See <a href="/roof-insurance-claim/">how to file a roof claim</a>, or use the free <a href="/roof-insurance-claim-letter/">claim letter tool</a>.</li></ol>
+{winter_measured(r)}
+<h2>Get help in your town</h2><p>Tap your town to send a short request to one independent local roofer. It's free, for homes and commercial buildings, with no obligation.</p><ul class="cols">{towns}</ul>{more}
+<div class="callout"><b>Watch out for storm chasers.</b> After big storms, out-of-town crews go door to door. Don't sign anything on the spot, and never accept an offer to pay or waive your deductible. See <a href="/roofing-scams/">roofing scams and red flags</a>.</div>
+<h2>What the National Weather Service issued</h2><p><b>{ev}</b> from NWS {html.escape(r['office'])}, starting {winter_time(r['start'])} and running until {winter_time(r['end'])}.</p>{hl}
+<p><b>Counties and zones in the warning:</b> {counties}.</p>
+<p class="small">Times and areas come from the National Weather Service alert feed. For current weather, see <a href="{NWS_SRC}" rel="nofollow noopener">weather.gov</a>.</p>
+<h2>Before the next storm</h2><ul>{prep}</ul></div>
+<div class="wrap narrow">{f}</div>{cta()}{W_JS}"""
+    desc = f"After the {ev} from NWS {r['office']} for {lead3} and {max(len(cs) - 3, 0)} more cities, {d}: how to check your roof, what was reported, and a free roof check."
+    return desc, body
+
 def winter_page(r):
     ev = r["event"]; path = winter_path(r); short, how = W_PREP.get(ev, ("severe winter weather", ""))
     cs = winter_cities(r)
@@ -2070,8 +2167,12 @@ def winter_page(r):
     d = nice_date(r["start"][:10]); live = winter_active(r)
     links = "".join(f'<li><a href="{city_path(n, st)}">Roofers in {n}, {st}</a></li>' for n, st in cs[:60])
     more = f"<p class=\"small\">Plus {len(cs) - 60} more cities in the warning area.</p>" if len(cs) > 60 else ""
-    status = (f'<div class="callout"><b>In effect until {winter_time(r["end"])}.</b> Check <a href="{NWS_SRC}" rel="nofollow noopener">weather.gov</a> for the latest; warnings are often extended or changed.</div>' if live
-              else f'<div class="callout"><b>This warning has ended</b> (it ran until {winter_time(r["end"])}). The after-the-storm checklist below still applies.</div>')
+    status = f'<div class="callout"><b>In effect until {winter_time(r["end"])}.</b> Check <a href="{NWS_SRC}" rel="nofollow noopener">weather.gov</a> for the latest; warnings are often extended or changed.</div>'
+    wind = ev == "High Wind Warning"
+    gutters = "Clear gutters and downspouts." if wind else "Clear gutters and downspouts so meltwater can drain instead of freezing at the eaves."
+    limbs = "wind brings" if wind else "ice and wind bring"
+    after1 = ("<li>Stay off the roof, and keep away from downed wires.</li><li>From the ground, look for missing or lifted shingles, bent flashing, sagging gutters and fallen limbs. See <a href=\"/wind-damage-roof/\">wind damage to a roof</a>.</li><li>Inside, check ceilings and the attic for new stains or drips. See <a href=\"/roof-leak/\">what to do about a roof leak</a>.</li>" if wind else
+              "<li>Stay off the roof. Snow and ice hide the edges and make it slick.</li><li>From the ground, look for missing or lifted shingles, bent flashing, sagging gutters, fallen limbs and long icicles at the eaves (a sign of an <a href=\"/ice-dams/\">ice dam</a>).</li><li>Inside, check ceilings near outside walls and the attic for new stains or drips. See <a href=\"/roof-leak-after-snow/\">roof leaking after snow</a>.</li><li>If the roof is loaded with heavy snow, read <a href=\"/snow-on-roof/\">how much snow a roof can hold</a> before anyone climbs up.</li><li>Ice damage: see <a href=\"/ice-storm-roof-damage/\">ice storm roof damage</a>. Wind damage: see <a href=\"/wind-damage-roof/\">wind damage to a roof</a>.</li>")
     hl = f'<p>The National Weather Service headline: &ldquo;{html.escape(r["headline"])}&rdquo;</p>' if r.get("headline") else ""
     counties = html.escape("; ".join(r["counties"][:40])) + (" and more" if len(r["counties"]) > 40 else "")
     note = html.escape(f"Winter alert: {ev}")[:45]
@@ -2085,8 +2186,8 @@ def winter_page(r):
 <h2>What the National Weather Service issued</h2><p><b>{ev}</b> from NWS {html.escape(r['office'])}, starting {winter_time(r['start'])} and running until {winter_time(r['end'])}.</p>{hl}
 <p><b>Counties and zones in the warning:</b> {counties}.</p>
 <p class="small">Times and areas come from the National Weather Service alert feed and can change. Always follow your local NWS office and emergency managers for safety instructions.</p>
-<h2>Before the storm: roof prep</h2><ul><li>Clear gutters and downspouts so meltwater can drain instead of freezing at the eaves.</li><li>Look for loose shingles, lifted flashing or a sagging gutter from the ground, and have them fixed now if a roofer can get there in time.</li><li>Trim or note limbs hanging over the roof; ice and wind bring them down first.</li><li>Keep a tarp, buckets and towels where you can reach them, and know where your water shutoff is.</li><li>Take dated photos of the roof and ceilings now, so you can show what changed later.</li></ul>
-<h2>After the storm: what to check</h2><ol><li>Stay off the roof. Snow and ice hide the edges and make it slick.</li><li>From the ground, look for missing or lifted shingles, bent flashing, sagging gutters, fallen limbs and long icicles at the eaves (a sign of an <a href="/ice-dams/">ice dam</a>).</li><li>Inside, check ceilings near outside walls and the attic for new stains or drips. See <a href="/roof-leak-after-snow/">roof leaking after snow</a>.</li><li>If the roof is loaded with heavy snow, read <a href="/snow-on-roof/">how much snow a roof can hold</a> before anyone climbs up.</li><li>Ice damage: see <a href="/ice-storm-roof-damage/">ice storm roof damage</a>. Wind damage: see <a href="/wind-damage-roof/">wind damage to a roof</a>.</li><li>Cover any opening that lets water in. See <a href="/emergency-roof-tarp/">emergency roof tarping</a>, and keep receipts for your insurer.</li><li>Report damage to your insurer promptly. See <a href="/roof-insurance-claim/">how to file a roof claim</a>.</li></ol>
+<h2>Before the storm: roof prep</h2><ul><li>{gutters}</li><li>Look for loose shingles, lifted flashing or a sagging gutter from the ground, and have them fixed now if a roofer can get there in time.</li><li>Trim or note limbs hanging over the roof; {limbs} them down first.</li><li>Keep a tarp, buckets and towels where you can reach them, and know where your water shutoff is.</li><li>Take dated photos of the roof and ceilings now, so you can show what changed later.</li></ul>
+<h2>After the storm: what to check</h2><ol>{after1}<li>Cover any opening that lets water in. See <a href="/emergency-roof-tarp/">emergency roof tarping</a>, and keep receipts for your insurer.</li><li>Report damage to your insurer promptly. See <a href="/roof-insurance-claim/">how to file a roof claim</a>.</li></ol>
 <div class="callout"><b>Watch out for storm chasers.</b> After big storms, out-of-town crews go door to door. Don't sign anything on the spot, and never accept an offer to pay or waive your deductible. See <a href="/roofing-scams/">roofing scams and red flags</a>.</div>
 <h2>Cities in the warning area</h2><ul class="cols">{links}</ul>{more}
 <h2>Get a free roof check</h2><p>Bedrock Roof can connect you with one independent local roofer for a free inspection and written quote after the storm, for homes and commercial buildings. No obligation.</p></div>
@@ -2097,6 +2198,7 @@ def winter_page(r):
     m0 = _wts(r["start"])
     title = f"{ev}: {lead3} ({m0.strftime('%b')} {m0.day}, {m0.year}) Roof Prep & Damage Checklist | {BRAND}"
     desc = f"{ev} from NWS {r['office']} for {lead3} and {max(len(cs) - 3, 0)} more cities, {d}. Roof prep before the storm, what to check after, and a free roof check."
+    if not live: desc, body = winter_after_page(r)
     return path, page(path, title, desc, body, sch, [("Storm reports", "/storms/"), (f"{ev} {d}", path)], og_img=P["roofsky"])
 
 WINTER_PAGES = [r for r in WINTER if len(winter_cities(r)) >= 3]
