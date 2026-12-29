@@ -1,18 +1,18 @@
 {
  "key": "Centreville|VA",
  "office": "Fairfax County Land Development Services",
- "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
- "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County, When a Permit Is Required",
  "facts": [
-  "Fairfax County lists Re-Roof/Re-Line and Roof Repair among the residential projects that require a Residential Miscellaneous permit.",
-  "The county must be notified when the stages of construction are reached that require an inspection.",
-  "The county strongly recommends that a properly licensed contractor pull the permits as the responsible party."
+  "In unincorporated Centreville the Fairfax County guide applies, and it lists replacement of roof shingles on a home as work that does not need a permit.",
+  "If rotten decking turns up, replacing less than 256 square feet of roof plywood (9 boards) stays exempt, except where fire-rated plywood is required, as on townhomes.",
+  "The county lists roof repairs as work that does need a permit, so ask about any job that goes beyond new shingles."
  ],
- "faq": "Yes, because Centreville is unincorporated, Fairfax County rules apply, and the county lists re-roofing among the projects that require a Residential Miscellaneous permit.",
+ "faq": "A plain shingle replacement does not need one, according to Fairfax County, which covers Centreville, but roof repairs and larger or fire-rated plywood replacement are not exempt, so confirm your scope with the county.",
  "notes": [
   {
    "h": "Fairfax County handles Centreville roof permits",
-   "p": "Centreville has no town government of its own, so a homeowner planning a new roof deals with Fairfax County Land Development Services. The county's permit library puts Re-Roof/Re-Line and Roof Repair on its list of residential projects that call for a Residential Miscellaneous permit. Once work starts, the county must be notified when the job reaches each stage that requires an inspection, so the schedule should leave room for those visits. Fairfax County also strongly recommends that a properly licensed contractor pull the permit as the responsible party, and it links to the Virginia Department of Professional and Occupational Regulation license lookup so you can check a license before you sign. Fees are set by the county's fee schedule rather than listed on the permit page. The county notes that its summary does not cover every condition you may run into, so for an unusual roof, such as one with structural changes, ask Land Development Services what applies before work begins.",
+   "p": "Centreville has no town government of its own, so a homeowner planning a new roof deals with Fairfax County Land Development Services. Two county pages need to be read together. The permit library puts Re-Roof/Re-Line and Roof Repair under the Residential Miscellaneous permit, while the county's guide on when a permit is needed says replacing roof shingles alone does not need one. If your job does need a permit, the county must be notified when the job reaches each stage that requires an inspection, so the schedule should leave room for those visits. Fairfax County also strongly recommends that a properly licensed contractor pull the permit as the responsible party, and it links to the Virginia Department of Professional and Occupational Regulation license lookup so you can check a license before you sign. Fees are set by the county's fee schedule rather than listed on the permit page. The county notes that its summary does not cover every condition you may run into, so for an unusual roof, such as one with structural changes, ask Land Development Services what applies before work begins.",
    "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
    "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit"
   },

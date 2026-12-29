@@ -1,0 +1,26 @@
+{
+ "key": "Griffin|GA",
+ "office": "City of Griffin Permits & Inspections",
+ "src": "https://www.cityofgriffin.com/services/planning-development/permits-inspections",
+ "src_name": "City of Griffin, Permits & Inspections",
+ "facts": [
+  "Griffin requires a specialty permit for roofing work.",
+  "The same specialty permit category covers demolition, siding, signs and fence installation.",
+  "Permits & Inspections is at 100 S. Hill St., Griffin, GA 30223. The phone number is (770) 233-4130, and hours are Monday to Friday, 7:30 am to 4:30 pm."
+ ],
+ "faq": "Yes, the City of Griffin says specialty permits are required for roofing, so call Permits & Inspections at (770) 233-4130 before work starts.",
+ "notes": [
+  {
+   "h": "The January 2023 tornadoes in Griffin",
+   "p": "Several tornadoes crossed Spalding County on the afternoon of January 12, 2023. The National Weather Service rated the strongest one EF3, with a peak wind of 155 mph. Its path ran 32.80 miles through Pike, Spalding and Henry counties. A second long track, through Spalding, Butts, Newton and Jasper counties, was rated EF2 at 130 mph. County officials reported about 1,465 affected homes inside the city of Griffin and 754 more in the rest of the county. At least 250 had major damage or were destroyed, and counting was still under way when those figures were given. The Weather Service calls its own numbers preliminary. If you own or are buying a Griffin house that stood in 2023, ask what was done to the roof after that day. A patched slope, new decking in one area or a full replacement each tells a different story. Ask for the invoice and the city permit record, then compare both with what you can see from the attic.",
+   "src": "https://www.weather.gov/ffc/20230112_Tornado_Map",
+   "src_name": "National Weather Service Peachtree City, January 12, 2023 tornado map"
+  },
+  {
+   "h": "State rebuilding money for 2023 tornado damage",
+   "p": "Georgia runs a Homeowner Rehabilitation and Reconstruction Program tied to the January 2023 tornadoes. Spalding County, which includes Griffin, is one of seven counties whose residents may be eligible. The program is for people who owned a single-family home when the tornadoes came through and lived in it as their main residence. It can cover rehabilitation, reconstruction, replacement or elevation of damaged housing. The state page describes federal awards of $12,595,000 in 2023 and $9,346,000 in 2025, and only part of that goes to this program. The page showed the pre-application survey as open when we read it. It also says applications are handled first come, first served, and that no more projects will be considered once the money runs out. An application counts as complete only after every document has been submitted and reviewed. If your roof still has unrepaired damage from that storm, call the state at (404) 679-4840 to ask whether funds remain. Have proof of ownership and residence from January 2023 ready.",
+   "src": "https://dca.georgia.gov/node/21746",
+   "src_name": "Georgia Department of Community Affairs, 2023 Homeowner Rehabilitation and Reconstruction"
+  }
+ ]
+}

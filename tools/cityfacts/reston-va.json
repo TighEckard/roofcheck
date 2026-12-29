@@ -1,16 +1,15 @@
 {
  "key": "Reston|VA",
  "office": "Fairfax County Land Development Services",
- "src": "https://www.fairfaxcounty.gov/landdevelopment/permit-library/misc-residential",
- "src_name": "Fairfax County Land Development Services, Residential Miscellaneous Permit",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County, When a Permit Is Required",
  "facts": [
-  "Re-roof/re-line and roof repair are both listed among the home projects that require a Residential Miscellaneous permit.",
-  "Applications are submitted online in PLUS under the Building tab, with a Fairfax coversheet and architectural or structural drawings when the scope calls for them.",
-  "Owners may pull permits in their own name, but the county strongly recommends that a properly licensed contractor pull them; a License Exemption Affidavit is required if no licensed contractor is listed, and a Permit Authorization form is required if the applicant is neither the owner nor a licensed contractor.",
-  "A Property Ownership Affidavit is needed if the owner information does not match current tax records.",
-  "Land Development Services is at 12055 Government Center Pkwy, Suite 120, Fairfax, VA 22035, 703-222-0801 (TTY 711), open Monday to Thursday 8 a.m. to 4 p.m. and Friday 9:15 a.m. to 4 p.m."
+  "Reston follows Fairfax County's permit guide, which lists replacement of roof shingles on a home as work that does not need a permit.",
+  "The plywood under the shingles is exempt only up to a point: less than 256 square feet (9 boards), and never where it must be fire rated, such as on townhomes.",
+  "Roof repairs are on the county's list of residential work that does need a permit.",
+  "Land Development Services is at 12055 Government Center Pkwy, Suite 120, Fairfax, VA 22035, 703-222-0801 (TTY 711)."
  ],
- "faq": "Yes. Reston is in unincorporated Fairfax County, and the county lists re-roofing and roof repair among home projects that need a Residential Miscellaneous permit from Land Development Services, applied for online through PLUS.",
+ "faq": "Usually not for a shingle replacement: Fairfax County's guide says that work needs no permit in places like Reston, but roof repairs, fire-rated townhome plywood and 256 square feet or more of new plywood are not exempt, so check with the county at 703-222-0801.",
  "notes": [
   {
    "h": "The June 29, 2012 derecho",

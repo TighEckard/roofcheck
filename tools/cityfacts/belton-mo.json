@@ -1,0 +1,25 @@
+{
+ "key": "Belton|MO",
+ "office": "City of Belton Community Development",
+ "src": "https://www.belton.org/files/assets/public/v/4/building-department/building-permit-requirements.pdf",
+ "src_name": "City of Belton, Building Permit Requirements",
+ "facts": [
+  "Roofing replacement is on the city's list of work that requires a building permit.",
+  "For work that is not on the list, the city asks residents to contact Community Development at 816-892-1281."
+ ],
+ "faq": "Yes, the City of Belton lists roofing replacement among the projects that require a building permit.",
+ "notes": [
+  {
+   "h": "Belton requires an ice barrier under the roofing",
+   "p": "The City of Belton has a letter devoted to one roofing detail: the ice and water shield. It points to Section 10-5 of the city code, which adopts the 2018 International Residential Code with local changes. In the city's design table, the entry for ice barrier required is yes. The same table sets a ground snow load of 20 pounds per square foot, a design wind speed of 115 mph and a severe rating for weathering. An ice barrier is a layer beneath the shingles that helps block water when ice backs it up along the eaves. You cannot see it once the shingles are down, so the paperwork matters. Ask each bidder to list the ice barrier as its own line, with the product name and how far up from the eave it will go. Request photos of the eaves before shingles cover them. The letter is undated, so call Community Development at 816-892-1281 to confirm that the 2018 code still applies to your job.",
+   "src": "https://belton.org/files/assets/public/v/1/building-department/ice-and-water-shield-requirement.pdf",
+   "src_name": "City of Belton, Ice and Water Shield Requirement"
+  },
+  {
+   "h": "The April 17, 2026 tornado on the south side",
+   "p": "An EF1 tornado touched down on the south side of Belton on Friday, April 17, 2026. National Weather Service survey crews put its start at around 5:19 p.m. and its peak wind at an estimated 110 mph. It stayed on the ground for about five minutes and covered about two miles while moving northeast. At its widest it measured 100 yards. That is a narrow track, so two houses a few streets apart could have had very different winds. A duplex was among the damaged buildings, and no injuries were reported. If your home is on the south side, compare your address with the survey path before deciding how closely to inspect. Near the track, have the roof checked for creased shingles, loose ridge caps and bent flashing, even if a quick look from the yard seems fine. In a duplex, talk with the owner of the other half first. A shared roof is easier to inspect and repair as one job than as two separate patches.",
+   "src": "https://www.kshb.com/news/local-news/nws-ef1-tornado-confirmed-in-belton-missouri-efu-reported-in-atchison-county-kansas",
+   "src_name": "KSHB 41, NWS: EF1 tornado confirmed in Belton, Missouri"
+  }
+ ]
+}

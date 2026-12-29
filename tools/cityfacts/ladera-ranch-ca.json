@@ -1,0 +1,33 @@
+{
+ "key": "Ladera Ranch|CA",
+ "office": "OC Development Services (Orange County Public Works)",
+ "src": "https://pwds.oc.gov/service-areas/oc-development-services/permitting-services/faqs",
+ "src_name": "OC Development Services, Permitting Services FAQs",
+ "facts": [
+  "Orange County has a residential permit type called a Re-Roof Permit (RS).",
+  "The county groups the re-roof permit with its simple permits when it explains inspections.",
+  "The first inspection to call for on a re-roof permit is Roof Sheathing / Framing, code 130.",
+  "Permits for private property projects in unincorporated Orange County can be applied for online."
+ ],
+ "faq": "Yes, plan on one: Orange County, which handles permits for unincorporated areas like Ladera Ranch, has a residential re-roof permit whose first inspection is roof sheathing and framing.",
+ "notes": [
+  {
+   "h": "Match the roof when you add on or go solar",
+   "p": "The Ladera Ranch Maintenance Corporation, known as LARMAC, sets rules for how exteriors look. In its June 2019 Aesthetic Standards, an addition must follow the existing roof in material, color, pitch and eave detail. A solid patio cover has to match the house roof too, and solid flat covers are not permitted. Solar panels need written approval first. They must follow the slope, sit low, and have black frames or frames that suit the roof color. Silver frames are not allowed. The document has no separate section on swapping one roof tile for another, so ask the architectural committee how it treats a full re-roof before you order anything. The committee has 45 days to decide on a complete application, and work should be finished within 90 days unless it allows longer. Tile lines get discontinued, so bring a sample or product sheet and keep some spare tiles from the old roof. Check for a newer edition as well. A later LARMAC form refers to Version 21, while the 2019 document is Version 18.",
+   "src": "https://laderalife.com/upload/FormsAndDocument/Document/2019-08/Aesthetic_Standards_6.1.19.pdf",
+   "src_name": "Ladera Ranch Maintenance Corporation, Aesthetic Standards (June 2019)"
+  },
+  {
+   "h": "Community approval has its own paperwork and fees",
+   "p": "Exterior projects in Ladera Ranch can involve two separate approvals. LARMAC's property improvement packet, posted in 2023, says its approval does not replace any building permit the county may require. The packet asks for a completed form, a plan in PDF, an application fee and color photos of the front of the house and any other affected area. Fees in that packet ran from $125 for Level 1 to $400 for Level 4. Ask which level your roof work falls under, and whether the amounts have changed. Neighbors must also be shown the plans and asked to sign. An objection does not cause a denial, but if someone will not sign you need proof of certified mail. Some homes also belong to a smaller neighborhood corporation, and that group must approve before work begins. Collect signatures before you set a start date with a roofer. If the job is an urgent leak, call LARMAC first and ask how it handles temporary covering while the application is pending.",
+   "src": "https://laderalife.com/upload/FormsAndDocument/Document/2023-02/LARMAC%20Property%20Improvement%20Packet%202-27-23%20FILLABLE.pdf",
+   "src_name": "Ladera Ranch Maintenance Corporation, Property Improvement Packet"
+  },
+  {
+   "h": "Look up the county's 2025 fire zone map",
+   "p": "Orange County adopted a new fire hazard map for its unincorporated areas on August 26, 2025, through Ordinance No. 25-015. CAL FIRE had released the updated map on March 24 of that year. Ladera Ranch is unincorporated, so the county map is the one to use here, not a neighboring city's. The county page does not single out Ladera Ranch, which means you need to check your own address and not assume an answer for the whole community. The result matters for building work. The county says buildings in Very High zones must use fire-resistive features from Chapter 7A of the California Building Code, Section R327 of the residential code, or both. The page links to the county map in PDF and to CAL FIRE's interactive viewer. Save a copy of what the viewer shows for your lot and attach it when you ask for roofing bids. If the lot is in a Very High zone, have each bidder say in writing which vents, edge details and roof assembly would meet those sections.",
+   "src": "https://pwds.oc.gov/service-areas/oc-development-services/planning-development/current-projects/all-districts-projects/orange-county-fire-hazard-severity-zones-map",
+   "src_name": "OC Development Services, Orange County Fire Hazard Severity Zones Map"
+  }
+ ]
+}
