@@ -96,6 +96,7 @@ LIMIT = re.compile(r"\bexempt\w*\b[^.;]{0,40}\bonly\b[^.;]{0,90}(?:\d|percent)|\
 # Hand-read exceptions the rules get wrong: City|ST -> (class, snippet), used only while the page text still contains the snippet.
 READ = {
     # LaPlace's brochure puts shingle replacement on its no-permit list, with a scope caveat; Oak Park only exempts one small repair a year
+    "Wadsworth|OH": ("yes", "re-roof a dwelling"), "Decatur|GA": ("yes", "any roofing or structural work"),
     "LaPlace|LA": ("unclear", "disaster permitting brochure"), "Oak Park|MI": ("yes", "Larger work needs one"),
     # unclear: the page leaves it open, or only covers part of the question
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),

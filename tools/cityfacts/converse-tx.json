@@ -1,0 +1,27 @@
+{
+ "key": "Converse|TX",
+ "office": "City of Converse Building Department",
+ "src": "https://www.conversetx.gov/city_services/community_development/building/permits.php",
+ "src_name": "City of Converse, Building Permits",
+ "facts": [
+  "Converse lists roofing among the projects that typically require a permit.",
+  "A registered contractor, the property owner or an agent can submit the application.",
+  "The permit fee is due when the application is submitted.",
+  "Questions go to the building clerk at 210-658-8285 or buildingclerk@conversetx.net."
+ ],
+ "faq": "Yes, in most cases: the City of Converse lists roofing among projects that typically require a permit, and the building clerk at 210-658-8285 can confirm it for your job.",
+ "notes": [
+  {
+   "h": "Your roofer must be registered with Converse first",
+   "p": "Converse will not issue a permit to a contractor who is not registered with the city. The rule covers all contractors, and the registration must be current. A general contractor has to turn in an application, a $5,000 surety bond and a $100 fee. Trade contractors must show a master trade license and $1,000,000 in liability insurance. The registration lasts one year, and a general contractor pays $75 to renew. The city page does not mention roofers by name, so ask the building department which group a roofer falls in. This gives you an easy check before you sign. Call (210) 658-8285, give the company's name, and ask if its registration is active today. A crew that worked in Converse last year may have let it lapse. Remember that a $5,000 bond is small next to the price of most roofs. Ask for proof of insurance as well, and avoid paying a large sum before materials arrive.",
+   "src": "https://www.conversetx.gov/city_services/community_development/building/contractor_licensing.php",
+   "src_name": "City of Converse, Contractor Registration"
+  },
+  {
+   "h": "The April 2016 hailstorm in Bexar County",
+   "p": "Bexar County, where Converse sits, was hit by a major hailstorm on the night of April 12, 2016. The National Weather Service logged many reports of hail 2 to 3 inches wide. The largest stone was 4.5 inches across. It fell about 3 miles southeast of Helotes at 9:20 PM. The damage estimate in the report is about 1.36 billion dollars. The report does not name Converse, so it is not proof that your roof was hit. It does show how large hail can get in this county. If your roof was already in place in 2016, ask for its age and any past hail claims when you get it inspected. When you replace it, ask bidders to price an impact-rated shingle next to a standard one. Then call your insurer and ask if the better shingle changes your premium or your wind and hail deductible.",
+   "src": "https://www.weather.gov/media/ewx/wxevents/ewx-20160412.pdf",
+   "src_name": "National Weather Service Austin/San Antonio, April 12, 2016 hail event (PDF)"
+  }
+ ]
+}

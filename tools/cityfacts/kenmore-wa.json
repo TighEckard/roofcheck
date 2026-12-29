@@ -1,0 +1,32 @@
+{
+ "key": "Kenmore|WA",
+ "office": "City of Kenmore Development Services",
+ "src": "https://kenmorewa.gov/government/departments/development-services/permits/do-i-need-a-permit",
+ "src_name": "City of Kenmore, Do I Need a Permit?",
+ "facts": [
+  "Kenmore lists in-kind reroofing on homes built under the residential code (IRC) as work that does not need a building permit.",
+  "This applies only if no roof sheathing is removed, replaced or added.",
+  "The city bases its list of exempt work on Kenmore Municipal Code 15.30.205."
+ ],
+ "faq": "Usually not: the City of Kenmore exempts an in-kind reroof on a house as long as no roof sheathing is removed, replaced or added.",
+ "notes": [
+  {
+   "h": "Tear-off or second layer: what the 2026 permit table shows",
+   "p": "Kenmore is one of the cities in MyBuildingPermit, a shared permit service. Its table of work that does and does not need a permit is dated June 2026. The table shows no permit for Kenmore for either kind of roof job, but both have limits. New roofing over the old is limited to two layers in total. A tear-off has to go back with the same type of roofing, and the sheathing cannot be altered. Not every city in the table is the same. Nearby Bothell is shown as needing a permit for a tear-off, so advice from a neighbor across the city line may be wrong for you. An older MyBuildingPermit checklist from 2021 said Kenmore did need a permit for a second layer, so you may still hear that. If you plan to change from shingles to metal or tile, or if the crew finds bad sheathing, ask first. Email permittech@kenmorewa.gov with your address and a short description of the job, and keep the reply with your contract.",
+   "src": "https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf",
+   "src_name": "MyBuildingPermit, Permits Required and Not Required (June 2026, PDF)"
+  },
+  {
+   "h": "When the old roof has to come off",
+   "p": "The regional re-roof checklist that covers Kenmore lists cases where all old layers must be removed first. One is a roof that already has two or more layers. Another is roofing that is soaked or worn out. Wood shake, slate, clay and cement tile also have to come off. So a Kenmore house with old cedar shakes should be priced as a full tear-off. Once the deck is open, the checklist says to look for rot and for plywood or OSB that is coming apart. New sheathing calls for a nailing inspection. It also changes the permit answer, because the city exempts only reroofs that leave the sheathing alone. For attic vents, the general rule is an opening equal to 1/150 of the attic area. It can drop to 1/300 if certain conditions are met. The sheet is from February 2021 and uses the 2018 code, so confirm the current rule. Ask each bidder for a price per sheet of new decking before you sign.",
+   "src": "https://mybuildingpermit.com/sites/default/files/inline-files/IC_Residential_Re-Roof_Final.pdf",
+   "src_name": "MyBuildingPermit, Residential Re-Roof checklist, February 2021 (PDF)"
+  },
+  {
+   "h": "After the November 2024 windstorm",
+   "p": "A powerful windstorm struck Kenmore on November 19, 2024. In its bulletin of November 22, the city said it was still recovering and that some residents still had no power. The same bulletin told owners about property tax relief. King County had an online form for property that was damaged or destroyed. An approved claim could lower the assessed value, and with it the tax bill. The bulletin gives no count of damaged homes and does not mention roofs. It is now two years old, so ask the King County Assessor about today's rules and deadlines before you rely on it. The lesson for the next storm is simple. Tax relief is separate from an insurance claim, so ask about both. Take photos of the roof, the attic and any fallen limbs before cleanup. Save bills for tarps and emergency repairs. If the storm broke the roof sheathing, talk to the city about a permit before new sheets go on.",
+   "src": "https://content.govdelivery.com/accounts/WAKENMORE/bulletins/3c217ff",
+   "src_name": "City of Kenmore bulletin, November 22, 2024"
+  }
+ ]
+}
