@@ -1,0 +1,27 @@
+{
+ "key": "Anniston|AL",
+ "office": "City of Anniston Building Department",
+ "src": "https://annistonal.gov/building-department/",
+ "src_name": "City of Anniston, Building Department",
+ "facts": [
+  "The city puts roofing on its list of construction that requires a permit.",
+  "To get a construction permit, call the Building Department at 256-231-7720.",
+  "Residents and contractors can apply for and manage building permits online.",
+  "Historic properties can also need a Certificate of Appropriateness for alterations. One may not be required for preventative maintenance such as fixing a leaking roof, so call 256-231-7720 to check."
+ ],
+ "faq": "Yes, the City of Anniston lists roofing among the work that requires a permit, so call the Building Department at 256-231-7720 before the job starts and ask how the rule applies to a small repair.",
+ "notes": [
+  {
+   "h": "Clay tile, slate and metal roofs in the historic districts",
+   "p": "Anniston's historic district guidelines cover Downtown, West 15th Street and Tyler Hill. Tyler Hill's older houses are mostly Victorian. For houses, the guide wants the original roof shape kept. It asks owners to repair clay tile, slate, metal and asbestos shingles instead of replacing them, and to hold on to clay tile, slate and metal shingle roofs whenever possible. If you must reroof, the best choice is a material that matches the original. Where that is not feasible, asphalt or fiberglass shingles may be used, in a color that reflects the old roof. New dormers and roof decks should stay off the front. Skylights belong at the back or behind a dormer. Downtown shops are different. Most have flat tar and gravel roofs, often behind a parapet, and those roof lines are meant to stay. Any material change in how a historic property looks needs a Certificate of Appropriateness. Routine repairs do not. Ask the city which one your roof job is before you order materials. Asbestos shingles also need careful handling, so do not break or sand them yourself.",
+   "src": "https://www.annistonal.gov/wp-content/uploads/2020/09/Anniston_Design_Guidelines_032916.pdf",
+   "src_name": "City of Anniston, Anniston Historic District Design Guidelines"
+  },
+  {
+   "h": "Red barrel tile at Buckner Circle",
+   "p": "Buckner Circle, the old Fort McClellan post headquarters, has its own rules and its own roof. The historic district has 63 contributing buildings in the Spanish Colonial Revival style, built between 1930 and 1941. Nearly all of the buildings have red terra cotta barrel tile roofs. The city's guidelines treat that shared look as a defining feature of the district. Tile should be repaired when it can be. It should be replaced only when it is past repair, and then with a like material. Most of these roofs mix several shades of tile, and the guide wants that mix kept. A roof in one flat color is not the goal. Changes to the roof that can be seen from the public right-of-way are generally not allowed. If you own here, look for a roofer who works with clay tile, and ask to see sample tiles laid next to yours. Save sound tiles from any repair, because they are the closest match you will find.",
+   "src": "https://www.annistonal.gov/wp-content/uploads/2022/02/McClellan-Design-Guidelines.pdf",
+   "src_name": "City of Anniston, McClellan Design Guidelines"
+  }
+ ]
+}

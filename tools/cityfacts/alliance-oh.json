@@ -1,0 +1,27 @@
+{
+ "key": "Alliance|OH",
+ "office": "City of Alliance Building Department",
+ "src": "https://cityofalliance.com/documentCenter/View/2064",
+ "src_name": "City of Alliance, Building Department FAQs (PDF)",
+ "facts": [
+  "All roofing projects in Alliance need a permit.",
+  "No more than two layers of shingles are allowed.",
+  "A job that tears off the shingles and replaces the wood sheathing needs an ice guard and underlayment inspection and a final inspection.",
+  "The contractor must email photos to eng.bld.zon@allianceoh.gov. They must be taken from all sides and show the bare roof decking, the ice guard and the underlayment."
+ ],
+ "faq": "Yes, the City of Alliance Building Department says all roofing projects require a permit, so contact the department at eng.bld.zon@allianceoh.gov before work starts.",
+ "notes": [
+  {
+   "h": "Tear-off, ice barrier and attic vents in the city's handout",
+   "p": "Alliance prints the roofing code sections it uses right in its building department handout. The starting rule is that old layers come off down to the deck. A new layer over the old one can be allowed, but not in every case. It is ruled out when the roof already has two or more layers of any covering. It is also ruled out over slate, clay, cement or asbestos cement tile, so an older Alliance house with one of those needs a full tear-off. The handout also includes the ice barrier rule for asphalt shingles and metal roof shingles. For attic ventilation, it gives a minimum net free vent area of 1/150 of the vented space. As a worked example, a 1,500 square foot attic would need 10 square feet of vent opening. Ask each bidder how many layers are up there now, where the ice barrier will go, and how the vent area was worked out.",
+   "src": "https://cityofalliance.com/documentCenter/View/2064",
+   "src_name": "City of Alliance, Building Department FAQs (PDF)"
+  },
+  {
+   "h": "Help with home repairs runs through Stark County",
+   "p": "The Alliance community development page points homeowners to a housing rehabilitation program paid for with federal Community Development Block Grant money. It is meant for owners of single-family homes with low to moderate incomes. The goal is to bring a home up to decent, safe and sanitary standards. The program covers qualifying residents in Stark County's block grant area, and the county planning office handles the applications. To ask questions or request an interview, call Stark County Regional Planning at 330-451-7399. The page does not say whether applications are open now. It lists no dollar limits, and it does not mention roofs by name. Do not sign a roofing contract on the hope that the program will pay for it. Call first and ask three things. Is there a waiting list? Can a leaking roof qualify on its own? Would starting work early make you ineligible? If water is coming in while you wait, keep the receipts for any temporary cover.",
+   "src": "https://cityofalliance.com/148/Community-Development",
+   "src_name": "City of Alliance, Community Development"
+  }
+ ]
+}

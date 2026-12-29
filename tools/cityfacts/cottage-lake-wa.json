@@ -1,0 +1,26 @@
+{
+ "key": "Cottage Lake|WA",
+ "office": "King County Permitting Division",
+ "src": "https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit",
+ "src_name": "King County, Do you need a permit?",
+ "facts": [
+  "King County's list of work that does not need a building permit includes replacing the roofing on a detached one-family or two-family house.",
+  "That list has a condition: it applies unless the property contains critical areas.",
+  "Roof-mounted solar panels on homes are on the same list if they weigh less than 4 pounds per square foot."
+ ],
+ "faq": "Usually no: King County lists replacement roofing on detached one-family and two-family houses among the work that needs no permit, unless the property contains critical areas, so ask King County Permitting about your lot before work starts.",
+ "notes": [
+  {
+   "h": "The November 2024 windstorm on the Eastside",
+   "p": "On November 19, 2024, a storm known as the bomb cyclone hit western Washington. KOMO News looked back at it two years later. It reported that gusts passed 70 mph in localized pockets, with 74 mph at Enumclaw, and that the wind brought down trees across the Eastside. The story does not name Cottage Lake or give a reading for it, so treat those numbers as regional. The useful lesson is about trees. If tall trees stand within reach of your house, a roof check after a big blow should cover more than missing shingles. From the ground, look for broken limbs on the roof, bent gutters and a sagging ridge. In the attic, look for cracked rafters, daylight and wet insulation. Take dated photos before anything is moved. If a trunk or large limb has hit the roof, have the framing checked before new shingles go on. Ask for that check as its own line in the bid.",
+   "src": "https://komonews.com/weather/weather-whys/story/two-years-ago-bomb-cyclone-tears-through-western-washington-november-19-2024-severe-weather-storm-damaging-winds-downed-trees-eastside",
+   "src_name": "KOMO News, Two years ago today: western Washington's bomb cyclone"
+  },
+  {
+   "h": "County repair loans reach homes out here",
+   "p": "King County runs housing repair loans for owners who live in the county outside the cities of Seattle and Bellevue. Cottage Lake is unincorporated, so its homes fall inside that area. The deferred loan goes up to $34,000 with no interest, and nothing is due until you sell the home. A second loan also goes up to $34,000 with no interest, but the owner must match it. Used together they can cover $102,000 of work, counting the $34,000 the owner puts in. You must own and live in the home and have some equity in it. Household income must be under 80 percent of the county median. Assets are capped at $40,000, not counting home equity, personal vehicles and personal retirement accounts. People with a disability are exempt from the asset cap. The loan page does not mention roofs, and it does not say whether money is available now. Call 206-263-9095 and ask both questions before you sign a roofing contract.",
+   "src": "https://cd.kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/housing-repair/loans",
+   "src_name": "King County, Housing Repair Program: Loans"
+  }
+ ]
+}

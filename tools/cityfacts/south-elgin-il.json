@@ -1,0 +1,28 @@
+{
+ "key": "South Elgin|IL",
+ "office": "Village of South Elgin Community Development Department",
+ "src": "https://cms8.revize.com/revize/southelginil/Roof_Fillable.pdf",
+ "src_name": "Village of South Elgin, Roof Permit Fact Sheet and application",
+ "facts": [
+  "Roof work cannot start until the village has issued the permit.",
+  "The roof permit costs $60, which covers the in-progress and final inspections. Each additional inspection is $30, and a reinspection is $75.",
+  "One inspection is needed before the roof decking is covered, and a final one as soon as the roofing is done.",
+  "No more than two layers of shingles are allowed, and the old roof must be inspected before a second layer goes on.",
+  "A licensed roofing contractor must do the work unless the homeowner lives there and does it personally. Call (847) 741-3894 with questions."
+ ],
+ "faq": "Yes, South Elgin has a roof permit that costs $60 and says no work may start until it is issued, so call Community Development at (847) 741-3894 before you book a crew.",
+ "notes": [
+  {
+   "h": "Snow, wind and ice numbers in the village code",
+   "p": "South Elgin sets its own weather numbers for houses in section 150.02 of the village code. The table lists a ground snow load of 25 pounds and a wind design speed of 115 mph. It also answers yes to the question of whether an ice barrier is required under the roof covering. An ice barrier is a sticky, waterproof sheet that goes on the deck near the eaves. It helps when melting snow refreezes at the roof edge and pushes water back up under the shingles. You can use these three entries to compare bids. Ask each bidder to write down the wind rating of the shingle, and check it against the 115 mph figure with the village. Ask where the ice barrier starts and how far up the roof it runs. If you plan to add solar panels or a heavier roof material, bring up the snow figure too, because the framing has to carry both loads.",
+   "src": "https://codelibrary.amlegal.com/codes/southelgin/latest/southelgin_il/0-0-0-28481",
+   "src_name": "South Elgin Village Code, section 150.02, International Residential Code"
+  },
+  {
+   "h": "Two tornadoes passed close by on July 12, 2023",
+   "p": "On the evening of July 12, 2023, two tornadoes were on the ground at nearly the same time just outside South Elgin. The National Weather Service rated the weaker one EF-0, with peak winds of 85 mph and a path of 2.61 miles. It started in the Campton Hills area at 6:18 pm and ended at 6:23 pm, at a point the survey places 3 miles west of South Elgin. Most of its damage was broken tree limbs, but one home near Bowes Creek Country Club had roof and outside wall damage. The stronger one was an EF-1 with 100 mph winds. It ran about 11 miles from near Plato Center through Elgin and damaged roofs and siding on homes. The survey does not list damage inside South Elgin itself. If your roof dates from before that night and nobody has looked at it since, ask for a check of lifted shingles, loose ridge caps and dents from branches.",
+   "src": "https://www.weather.gov/media/lot/events/2023/12July2023/PNS.pdf",
+   "src_name": "National Weather Service Chicago, damage survey for July 12, 2023"
+  }
+ ]
+}

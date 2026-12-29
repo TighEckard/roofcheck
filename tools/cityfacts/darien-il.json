@@ -1,0 +1,28 @@
+{
+ "key": "Darien|IL",
+ "office": "City of Darien Community Development Department",
+ "src": "https://darien.il.us/reference-desk/forms-and-permits/",
+ "src_name": "City of Darien, Forms and Permits",
+ "facts": [
+  "The city lists a roof permit. It asks for the building permit application plus the contract given to the homeowner.",
+  "No permit is needed for a roof repair.",
+  "The city does not inspect work done under a roof permit.",
+  "Roofing contractors must register with the city and submit their state license. There is no registration fee for them.",
+  "Darien follows the 2021 International Residential Code. The permit phone number is (630) 353-8115."
+ ],
+ "faq": "Darien lists a roof permit and says a roof repair does not need one, but the page does not say where a repair ends and a replacement begins, so call (630) 353-8115 to confirm before work starts.",
+ "notes": [
+  {
+   "h": "Hundreds of roof permits after the spring 2026 storms",
+   "p": "Storms that began in March 2026 set off a wave of roof work in Darien. By April 20, 2026, the city had issued nearly 375 building permits for roofs, and officials expected about 200 more. The city has about 8,700 households, so that is a lot of roofs in a few weeks. The city also warned residents about roofing scams after the first storms in early March. Anyone selling door to door in Darien needs a solicitor's permit, and the background check can take up to 10 days. That means a person who knocks the morning after a storm may not have one yet. Ask to see it. If you are unsure about a caller, the city's advice was to phone the police, who can check for the license. Residents can also call the city to ask about roofers with a good record in town. If your roof was replaced in that rush, keep the permit and contract with your house papers.",
+   "src": "https://patch.com/illinois/darien-il/darien-issues-375-permits-wake-storms",
+   "src_name": "Patch Darien, Darien Issues 375 Permits In Wake Of Storms"
+  },
+  {
+   "h": "The June 2021 tornado reached southern Darien",
+   "p": "Late on June 20, 2021, a tornado crossed DuPage County from Naperville to Willow Springs. The National Weather Service gave it an EF-3 rating at its worst. It began at about 11:02 pm and ended at about 11:25 pm. Along the whole path it damaged more than 900 structures, and at least 300 of those had major damage or were destroyed. Darien is on the list of suburbs with the most significant damage. The detail matters, though. From Lemont Road into southern Darien, the survey describes mainly tree damage, so the EF-3 rating and the building count should not be read as Darien figures. Falling limbs can still crack decking or bruise shingles in places you cannot see from the yard. If you live in the south part of the city and bought your home after 2021, ask the seller or your insurer whether a claim was made. Trim large limbs that hang over the roof, since trees took most of the hit here.",
+   "src": "https://www.weather.gov/lot/2021jun2021",
+   "src_name": "National Weather Service Chicago, June 20-21, 2021 tornadoes and severe storms"
+  }
+ ]
+}
