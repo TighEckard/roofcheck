@@ -1,0 +1,26 @@
+{
+ "key": "Farmington|UT",
+ "office": "Farmington City Building Department",
+ "src": "https://farmington.utah.gov/building-department",
+ "src_name": "Farmington City, Building Department",
+ "facts": [
+  "Farmington includes roofs in its list of work that requires a permit.",
+  "The same list covers new construction, additions, decks, garages and renovations.",
+  "The city says most building permits also need a separate Excavation Permit from Public Works, so ask whether that applies to a roof-only job."
+ ],
+ "faq": "Yes, Farmington City names roofs in its list of work that requires a permit, so contact the Building Department before work starts.",
+ "notes": [
+  {
+   "h": "Fire-rated roofs near Farmington's wildland edge",
+   "p": "Some Farmington homes fall inside a wildland-urban interface area, where houses meet land that can burn. The city's plan review guide for single-family homes says it uses Davis County map data to judge how severe the fire hazard is. Homes built or modified in those areas must follow fire-resistant building rules in three classes. The strictest, Class 1, calls for a Class A roof covering or roof assembly. Classes 2 and 3 allow a few other choices. In all three, any gap between the covering and the deck at the eave ends must be blocked against fire. Vents need mesh that will not burn or corrode, with openings no larger than one quarter inch. Gutters and downspouts must be noncombustible in Classes 1 and 2. Before you choose a roof, ask the Building Department whether your lot is in the mapped area, which class it has, and how the rules apply to a reroof. Get the answer first if you want new gutters too.",
+   "src": "https://farmington.utah.gov/wp-content/uploads/2025/05/Farmington-Single-Family-Residental-Plan-Review-Guide.pdf",
+   "src_name": "Farmington City, Single Family Residential Plan Review Guide"
+  },
+  {
+   "h": "Two destructive windstorms in Davis County",
+   "p": "Farmington is in Davis County, which lists two windstorms with hurricane-force winds on its hazards page. The first came on December 1, 2011. It centered on Davis County and caused an estimated $20 million in damage, and the county declared an emergency the same day. The second struck northern Utah on September 8, 2020. It caused millions of dollars in damage and one death, and a federal major disaster declaration followed on January 12, 2021. These are county and regional figures, so they do not tell you what happened on one Farmington street. They do give you two useful dates. If you own an older roof here, find out whether it was installed before or after each storm. Ask past owners or your insurer about claims from those two months. When you get estimates, ask how the shingles will be nailed and how the edges will be sealed, and have both answers written into the contract, along with the product's wind rating.",
+   "src": "https://www.daviscountyutah.gov/emergency-management/hazards",
+   "src_name": "Davis County Emergency Management, Hazards"
+  }
+ ]
+}

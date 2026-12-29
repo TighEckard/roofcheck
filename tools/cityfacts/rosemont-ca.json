@@ -1,0 +1,27 @@
+{
+ "key": "Rosemont|CA",
+ "office": "Sacramento County Building Permits & Inspection Division",
+ "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+ "src_name": "Sacramento County, Building Permits & Inspection FAQs",
+ "facts": [
+  "Rosemont is unincorporated, so roof permits come from Sacramento County, not the City of Sacramento.",
+  "The county names \"Re-roof\" on its list of typical projects that require a permit.",
+  "A residential re-roof with no structural changes is on the county's over-the-counter list.",
+  "Book inspections online, at 916-875-5296, or by texting 855-280-5383; next-day visits, when available, must be scheduled by 5 p.m. the day before."
+ ],
+ "faq": "Yes. Sacramento County, which handles permits in unincorporated Rosemont, lists a re-roof among the projects that require a permit.",
+ "notes": [
+  {
+   "h": "The 95 mph number to ask shingle bidders about",
+   "p": "Sacramento County publishes a one-stop sheet of design numbers, and it covers Rosemont because the community is unincorporated. For ordinary houses, known as Risk Category II, the basic design wind speed is 95 mph. Lower-risk structures use 90 mph, and more critical buildings use 105 mph. The county does not require a snow load at all. For drainage, it gives a 100-year rainfall rate of 1.5 inches in an hour. The sheet was last updated on October 31, 2023 and is based on the 2022 state codes, so ask the county if a newer version now applies. For a homeowner, wind and rain are the numbers to use. Ask each bidder for the wind rating of the exact shingle, and for the nailing pattern the maker requires to reach it. If part of your house has a flat or low roof, such as a patio cover or addition, ask how the drains or gutters were sized against that hourly rain figure.",
+   "src": "https://development.saccounty.gov/content/dam/cd/building/docs/transition/ST-18%20Sacramento%20County%20Building%20Design%20Criteria.pdf",
+   "src_name": "Sacramento County, Building Design Criteria (ST-18)"
+  },
+  {
+   "h": "Planning inspection day for a Rosemont reroof",
+   "p": "A Sacramento mailing address can send Rosemont owners to the wrong counter. Roof permits here belong to Sacramento County, and its FAQ page explains how inspections run. You can book online, call 916-875-5296 and use the menu, or text 855-280-5383. The text line takes the words Schedule, Cancel, Reschedule or Results. A next-day visit may be possible, but only if you book by 5 p.m. the day before. The county cannot give you an exact time. That affects your crew more than it seems. If the roofer books late on a Thursday, the job may sit open into the weekend while everyone waits. Ask who will book each inspection, and have them send you the confirmation the same day. Have the crew keep tarps on site, in case rain comes during the wait. Afterward, text for the results yourself and keep that message with your permit number. It is simple proof for a future buyer or insurer that the roof was checked.",
+   "src": "https://development.saccounty.gov/us/en/building-permits-inspection/frequently-asked-questions.html",
+   "src_name": "Sacramento County, Building Permits & Inspection FAQs"
+  }
+ ]
+}
