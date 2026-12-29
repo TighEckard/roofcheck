@@ -138,6 +138,13 @@ READ = {
     "Wilmette|IL": ("yes", "required for new roofing"), "Shaker Heights|OH": ("yes", "roof permit application goes to"), "Winona|MN": ("yes", "work cannot start without a permit"),
     "Kingsville|TX": ("yes", "covers all repairs or re-roofs"),
     "Lafayette|CA": ("yes", "required for a re-roof in all circumstances"), "Owatonna|MN": ("yes", "requires a permit for all roofing projects"),
+    "Lincolnia|VA": ("unclear", "as work that needs no permit"), "Burke|VA": ("unclear", "as work that does not require a permit"),
+    "Pelham|AL": ("unclear", "under a general contractor's"), "Millbrae|CA": ("yes", "typical work requiring permits"),
+    "Valinda|CA": ("yes", "requires permit fees for reroofing"), "Lennox|CA": ("yes", "Permit fees are required for reroofing"),
+    "West Puente Valley|CA": ("yes", "calls for reroofing permit fees"), "Hacienda Heights|CA": ("yes", "calls for permit fees"),
+    "Rowland Heights|CA": ("yes", "calls for reroofing permit fees"),
+    "Hastings|MN": ("yes", "permit application for roofing"), "Avon|OH": ("yes", "residential re-roof at $60"),
+    "North Augusta|SC": ("yes", "require a building permit application"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 
