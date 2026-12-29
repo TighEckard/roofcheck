@@ -1,0 +1,26 @@
+{
+ "key": "Graham|WA",
+ "office": "Pierce County Planning and Public Works, Development Center",
+ "src": "https://www.piercecountywa.gov/FAQ.aspx?QID=663",
+ "src_name": "Pierce County, Is a building permit required to re-roof my house?",
+ "facts": [
+  "Graham is unincorporated, so Pierce County handles building permits.",
+  "The county does not require a building permit to re-roof a home or private garage if the slope is greater than 2 in 12 and all roof coverings together weigh no more than 7.5 pounds per square foot.",
+  "That exemption does not apply to replacing roof sheathing, the wood deck under the shingles."
+ ],
+ "faq": "Usually not: Pierce County does not require a building permit to re-roof a home with a slope greater than 2 in 12 if all roof coverings total no more than 7.5 pounds per square foot, but the exemption does not cover replacing roof sheathing.",
+ "notes": [
+  {
+   "h": "Snow load rules change at 700 feet",
+   "p": "Pierce County sets the snow weight that roofs must be designed around, and the rule depends on elevation. For sites up to 700 feet, the county code uses a ground snow load of 25 pounds per square foot. Above 700 feet there is no single number. The figure must be based on a statewide snow load analysis by the Structural Engineers Association of Washington, as approved by the county building official. So two homes in the same county can face different requirements, and it is worth looking up the elevation of your own lot instead of using a neighbor's figure. This matters most when a project changes the weight or shape of the roof. Going from light shingles to tile, adding a covered porch, or framing a new dormer are good examples. Ask the designer to write down which snow load they used and how they got it, and keep that page with your house records.",
+   "src": "https://pierce.county.codes/PCC/17C.20.170",
+   "src_name": "Pierce County Code 17C.20.170, Ground Snow Loads"
+  },
+  {
+   "h": "January 13, 2021: trees through a Graham roof",
+   "p": "A windstorm on Wednesday, January 13, 2021 showed what can matter more than shingles in Graham: the trees beside the house. Local TV news reported that a tree came down over the bedroom of a Graham home. A larger one then hit the living room, and two big branches punched through into the space where a resident had been standing. The couple survived but lost the roof over their heads. The report gives no wind speed for the property. No roofing product will stop a large falling tree. The useful work happens before the storm season. Have a certified arborist look at tall trees within reach of the house, mainly after wet weather or nearby clearing. Keep limbs off the roof surface as well. If a tree does land on your home, get out, stay clear of any wires, and have the framing checked before anyone lays new shingles over the damaged area.",
+   "src": "https://www.fox13seattle.com/news/graham-couple-says-mere-inches-saved-them-from-powerful-wind-storm",
+   "src_name": "FOX 13 Seattle, Graham couple and the January 2021 windstorm"
+  }
+ ]
+}
