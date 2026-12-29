@@ -3,7 +3,8 @@
 G11I: "Does <insurer> cover roof replacement?" for the biggest U.S. home insurers and the Texas/Florida
 residual-market plans. G11S: "Roof replacement help and grants in <state>" for states with a verified
 roof grant program. Same tuple layout as guides7.py. Every insurer- or program-specific fact is cited
-inline to the page it came from (checked 2026-12-14). Policy terms differ by state and by policy, so the
+inline to the page it came from (checked 2026-12-14; Farmers, Allstate, Travelers and Liberty Mutual re-checked
+2026-12-29). Policy terms differ by state and by policy, so the
 pages never promise coverage; they tell the reader how to check and how to report.
 """
 
@@ -25,6 +26,25 @@ _LINKS = ('<p>More on roof claims: <a href="/roof-insurance-claim/">how a roof i
           '<a href="/roof-insurance-claim-letter/">free roof claim letter</a> and <a href="/roof-claim-denied/">what to do if a roof claim is denied</a>.</p>')
 
 # Per-insurer content. Each entry: slug, name, short, phone, online, quick, sections (h2, html), faqs, related, photo.
+AL_WH = _a("https://www.allstate.com/claims/catastrophe/wind-and-hail", "Allstate, wind and hail claims")
+AL_FAQ = _a("https://www.allstate.com/help-support/claims/faqs", "Allstate, claims FAQ")
+AL_REC = _a("https://www.allstate.com/claims/catastrophe/allstate-good-hands-recovery-guide", "Allstate, recovery guide")
+AL_POL = _a("https://delivery.contenthub.allstate.com/api/public/content/29e94de4229a48dbb02cec33e45f128b?v=3222325b", "Allstate Vehicle and Property, Standard House &amp; Home Policy, form AVP128")
+AL_OK = _a("https://www.oid.ok.gov/wp-content/uploads/2019/08/Allstate_AVP1HouseHome.pdf", "Oklahoma Insurance Department copy of Allstate's House &amp; Home form")
+FA_HOME = _a("https://www.farmers.com/claims/home-insurance-claims/", "Farmers, home insurance claims")
+FA_FAQ = _a("https://www.farmers.com/faq/claims/", "Farmers, claims FAQ")
+FA_PA = _a("https://www.farmers.com/pennsylvania/home-insurance/", "Farmers, Pennsylvania home insurance")
+FA_HAIL = _a("https://www.farmers.com/hail-preparation-insights/", "Farmers, hail preparation")
+TR_FILE = _a("https://www.travelers.com/claims/file-claim/individual", "Travelers, file a claim")
+TR_PROC = _a("https://www.travelers.com/claims/manage-claim/property-claim-process", "Travelers, property claim process")
+TR_DEP = _a("https://www.travelers.com/claims/guides/understanding-depreciation", "Travelers, understanding depreciation")
+TR_WIND = _a("https://www.travelers.com/resources/home/maintenance/homeowners-insurance-for-wind-damage", "Travelers, wind damage")
+TR_ASK = _a("https://www.travelers.com/resources/home/insuring/should-i-file-a-property-damage-claim", "Travelers, should I file a claim")
+LM_HOME = _a("https://www.libertymutual.com/claims-center/home-insurance-claims", "Liberty Mutual, home insurance claims")
+LM_ROOF = _a("https://www.libertymutual.com/insurance-resources/property/roofs-and-home-insurance", "Liberty Mutual, roofs and home insurance")
+LM_DISC = _a("https://www.libertymutual.com/claims-center/claims-faq/property-claims-disclosures", "Liberty Mutual, property claims disclosures")
+LM_GUIDE = _a("https://www.libertymutual.com/insurance-content/documents/claims/liberty-mutual-guide-home-insurance-claims.pdf?v=2018072810093732", "Liberty Mutual, guide to home insurance claims")
+
 INS = [
  dict(slug="state-farm", n="State Farm", photo="home1",
   quick=f"State Farm homeowners policies cover sudden roof damage from covered events like hail, wind and falling trees, not wear and age. Report it online at statefarm.com/claims, in the State Farm app, through your agent or at <b>800-732-5246</b> (800-SF-CLAIM), 24/7. You choose who repairs the roof. {_src(_a('https://www.statefarm.com/claims/home-and-property/roof-claims.html', 'State Farm, roof claims'))}",
@@ -42,16 +62,27 @@ INS = [
   rel=["/hail-damage-roof/", "/roof-insurance-claim/", "/insurance-roof-replacement/", "/roof-claim-denied/"]),
 
  dict(slug="allstate", n="Allstate", photo="home3",
-  quick=f"Allstate covers roof damage from covered perils like wind, hail and fire, not wear and tear, subject to your deductible. To report, use allstate.com/claims/file-track or call <b>1-800-255-7828</b>. Some Allstate policies carry a separate wind/hail deductible, which matters most for roof claims. {_src(UT)}",
+  quick=f"Allstate covers roof damage from covered perils like wind, hail and fire, not wear and tear, minus your deductible. Report it in My Account at allstate.com/claims/file-track or call <b>1-800-255-7828</b>. Check one thing first: some Allstate House &amp; Home policies pay wind and hail damage to the roof surface at depreciated value only. {_src(AL_FAQ, AL_POL)}",
   secs=[("How to report a roof claim to Allstate", f"""<table><thead><tr><th>Way to report</th><th>Details</th></tr></thead><tbody>
-<tr><td>Online</td><td>allstate.com/claims/file-track</td></tr><tr><td>Phone</td><td>1-800-255-7828</td></tr><tr><td>Storm line (Kentucky list)</td><td>800-547-8676 (800-54-STORM)</td></tr></tbody></table>
-<p>{_src(UT, KY)}</p>"""),
-   ("Your deductible may be different for wind and hail", f"""<p>In its Missouri roof-coverage summary, Allstate Vehicle and Property lists all-peril deductibles of a flat $250 to $5,000 or 0.5% to 2% of the dwelling amount, plus an optional wind/hail deductible of a flat $500 to $5,000 or 1% to 5%. It lists replacement cost for roof damage, with the settlement option depending on the product the homeowner chose. {_src(MO('allstate-vehicle-and-property-insurance-company', 'Allstate Vehicle and Property'))}</p>
-<p>A percentage deductible is figured on the dwelling coverage, not on the claim. On a home insured for $300,000, a 2% wind/hail deductible is $6,000, which can be more than a small roof repair costs. Check that number before you file. Our <a href="/roof-claim-vs-paying-out-of-pocket/">claim vs. paying out of pocket</a> guide walks through the math.</p>"""),
-   ("Get your own roof estimate first", """<p>An adjuster's estimate is the insurer's number. A written estimate from a roofer gives you something to compare it with: the roof size in squares, the shingle line, tear-off, underlayment, drip edge, flashing and code items. If the two don't match, you can ask Allstate to review the gaps. Keep photos with dates and any receipts for emergency tarping.</p>""")],
-  faqs=[("What number do I call for an Allstate home claim?", "The Utah Insurance Department's 2026 claim contact list gives 1-800-255-7828 and allstate.com/claims/file-track for Allstate."),
-        ("Does Allstate have a separate hail deductible?", "It can. Allstate's Missouri summary lists an optional wind/hail deductible of $500 to $5,000 or 1% to 5%. Your declarations page shows which you have."),
-        ("Does Allstate pay full replacement cost for roofs?", "Its Missouri summary lists replacement cost for roof damage, with the settlement option depending on the product chosen. Other states and policies differ, so check your policy.")],
+<tr><td>Online</td><td>My Account, from allstate.com/claims/file-track</td></tr><tr><td>Claims support</td><td>1-800-255-7828 (1-800-ALLSTATE)</td></tr><tr><td>National Catastrophe Team</td><td>1-800-547-8676 (1-800-54-STORM), 24 hours a day</td></tr></tbody></table>
+<p>{_src(AL_FAQ, AL_REC)}</p>"""),
+   ("What happens after you file a wind or hail claim", f"""<ol><li><b>Inspection:</b> an inspection vendor contacts you within 24 to 72 hours to schedule, unless the inspection is waived. You need to be home for an interior inspection, not for an exterior one.</li>
+<li><b>Review:</b> the vendor's photos go to an adjuster, who on average can evaluate the claim within 48 hours of introducing themselves. Severity, access and safety can slow that down.</li>
+<li><b>Estimate and payment:</b> if the covered damage is above your deductible, the adjuster goes over payment options.</li>
+<li><b>More damage found later:</b> contact the adjuster through MyClaim before the extra work is done. Your roofer sends an estimate for the new damage.</li></ol>
+<p>Temporary repairs are fine right away: photograph the damage first and keep receipts. Allstate says not to make permanent repairs until the adjuster has reviewed the inspection. {_src(AL_WH)}</p>
+<p>The person who photographs your roof may not be the person who decides the claim. Allstate recommends having your contractor there, which helps creased shingles and loose flashing get into the photos.</p>"""),
+   ("Check whether your roof is paid at depreciated value", f"""<p>On many homeowners claims, the insurer pays actual cash value first, then the rest once the work is done. Two Allstate House &amp; Home forms we read leave the roof out of that second payment: it "will not apply to" roof surfaces "when the loss is caused by windstorm or hail." One form's text refers to the Pennsylvania governor; the other is posted by Oklahoma's insurance regulator. {_src(AL_POL, AL_OK)}</p>
+<p>An example of what that means, using round numbers: a $16,000 roof that the adjuster depreciates by 50% has an actual cash value of $8,000. With a $1,000 deductible, the payment would be $7,000, with no second check for the roof surface. An endorsement on your policy can change this.</p>
+<p>Other Allstate policies are better. In Missouri, Allstate Vehicle and Property tells the state that replacement cost applies to roof damage, depending on the product chosen. {_src(MO('allstate-vehicle-and-property-insurance-company', 'Allstate Vehicle and Property'))} To find out which you have, look for "roof surface" in your policy and endorsements, or ask your agent in writing: "Is wind damage to my roof paid at replacement cost or actual cash value?"</p>"""),
+   ("Your deductible may be different for wind and hail", f"""<p>The same Missouri summary lists an all-peril deductible of $250 to $5,000, or 0.5% to 2%, plus an optional wind/hail deductible of $500 to $5,000, or 1% to 5%. {_src(MO('allstate-vehicle-and-property-insurance-company', 'Allstate Vehicle and Property'))}</p>
+<p>A percentage deductible is normally figured on the dwelling coverage, not on the claim. On a home insured for $300,000, 2% is $6,000, which can be more than a small roof repair costs. See <a href="/roof-claim-vs-paying-out-of-pocket/">claim vs. paying out of pocket</a>.</p>"""),
+   ("Mortgage company on the check, and the 180-day clock", f"""<p>Your mortgage company is usually named on payments above a set amount, so call the lender early to ask how to get its endorsement. You typically pay the deductible to the contractor once repairs are complete. If you disagree with the estimate, Allstate says to contact your claim representative. {_src(AL_FAQ)}</p>
+<p>Where the second payment does apply (for example, decking or a loss caused by fire), the forms above require the repair within 180 days of the actual cash value payment. {_src(AL_POL)}</p>""")],
+  faqs=[("What number do I call for an Allstate home claim?", "Allstate claims support is 1-800-255-7828. Its National Catastrophe Team line is 1-800-547-8676, 24 hours a day. You can also file in My Account."),
+        ("Does Allstate pay full replacement cost for roofs?", "It depends on the policy. Some House & Home forms pay wind and hail damage to roof surfaces at actual cash value only, while Allstate's Missouri summary lists replacement cost. Look for the words roof surface in your policy."),
+        ("How long does Allstate take to inspect a roof?", "Allstate says an inspection vendor contacts you within 24 to 72 hours of filing to schedule, unless the inspection is waived. Big storms can take longer."),
+        ("Does Allstate have a separate wind or hail deductible?", "It can. Allstate's Missouri summary lists an optional wind/hail deductible of $500 to $5,000 or 1% to 5%. Your declarations page shows which you have.")],
   rel=["/roof-claim-vs-paying-out-of-pocket/", "/roof-insurance-claim/", "/hail-damage-roof/", "/storm-damage/"]),
 
  dict(slug="usaa", n="USAA", photo="home4",
@@ -70,39 +101,80 @@ INS = [
   rel=["/roof-insurance-claim/", "/hail-damage-roof/", "/roofing-scams/", "/insurance-roof-replacement/"]),
 
  dict(slug="liberty-mutual", n="Liberty Mutual", photo="home5",
-  quick=f"Liberty Mutual dwelling coverage helps pay to repair a roof damaged by fire, storms or other covered events. File in your online account (Liberty says it takes 5 to 10 minutes), in the app, or at <b>800-225-2467</b> (800-2CLAIMS). Covered claims are generally paid at actual cash value first, with more paid later if you have replacement cost coverage. {_src(_a('https://www.libertymutual.com/claims-insurance/claims-home', 'Liberty Mutual, home claims'))}",
-  secs=[("Liberty Mutual's claim steps", f"""<ol><li><b>File</b> online 24/7, in the app or by phone. Have the approximate date and what happened.</li>
-<li><b>Review the damage.</b> Sometimes photos are enough; you get a repair estimate that your adjuster goes over with you.</li>
-<li><b>Pay your deductible</b> toward repairs; Liberty covers the rest up to your limits.</li>
-<li><b>Track the claim</b> online or in the app.</li></ol>{_src(_a('https://www.libertymutual.com/claims-insurance/claims-home', 'Liberty Mutual, home claims'))}"""),
-   ("ACV first, then the rest", f"""<p>Liberty Mutual says covered claims are generally paid at actual cash value, meaning replacement cost minus depreciation, minus your deductible. If your policy has replacement cost coverage, additional payments may follow. {_src(_a('https://www.libertymutual.com/claims-insurance/claims-home', 'Liberty Mutual, home claims'))}</p>
-<p>On a roof, the depreciation held back can be thousands of dollars. It's usually released once you show the work is done, so keep the roofer's final invoice and photos. Ask your adjuster what paperwork they need and the deadline to send it. Read more in <a href="/recoverable-depreciation/">recoverable depreciation on a roof claim</a> and our <a href="/roof-insurance-claim/">roof claim guide</a>.</p>"""),
-   ("Safeco policies", f"""<p>Safeco is part of the Liberty Mutual group. If your policy says Safeco, use Safeco's claim line, 1-800-332-3226. {_src(UT, _a('https://libertymutualgroup.com/about-lm/news/articles/liberty-mutual-and-safeco-insurance-catastrophe-teams-mobilized-assist-customers-tornado-claims', 'Liberty Mutual Group news'))}</p>""")],
-  faqs=[("What is Liberty Mutual's claim number?", "800-225-2467 (800-2CLAIMS). You can also file in your online account or the app."),
-        ("Does Liberty Mutual pay the full roof cost up front?", "Usually not. Liberty says covered claims are generally paid at actual cash value first, with additional payments if you have replacement cost coverage."),
+  quick=f"Liberty Mutual can cover a roof damaged by wind, hail, fire or another covered event, but not one that has simply worn out. File in your online account (Liberty says it takes 5 to 10 minutes) or call <b>800-225-2467</b> (800-2CLAIMS), any time. The first payment is generally actual cash value, and in many states you have 6 months from it to claim the rest. {_src(LM_HOME, LM_ROOF, LM_DISC)}",
+  secs=[("Liberty Mutual's claim steps", f"""<ol><li><b>File</b> in your online account or by phone. Have the approximate date and what happened.</li>
+<li><b>Damage review.</b> In some cases only photos are needed. It may also be done by phone, by video chat or with a visit.</li>
+<li><b>Estimate.</b> Liberty gives you a repair estimate and your adjuster goes over it with you.</li>
+<li><b>Repairs.</b> You pay your deductible toward them, and Liberty covers the rest up to your limits. You can pick your own contractor or ask for one from its preferred network.</li>
+<li><b>Track</b> the claim online.</li></ol><p>If your roofer's estimate is higher than Liberty's, its claims guide says to call them. Do that before work starts, and send the roofer's line-by-line estimate and photos. {_src(LM_HOME, LM_GUIDE)}</p>"""),
+   ("How the first check is worked out", f"""<p>Liberty pays the actual cash value of the damage, meaning replacement cost minus depreciation, minus your deductible. Policies with replacement cost coverage may get more later. {_src(LM_HOME)}</p>
+<p>Its own example shows how much age matters. A new roof costs $15,000, but the 20-year-old roof on the house has depreciated by 80%. On an actual cash value policy the payout is $3,000, minus the deductible. {_src(LM_ROOF)} With a $1,000 deductible, that leaves $2,000 toward a $15,000 job.</p>"""),
+   ("The 6-month deadline for the second check", f"""<p>If you have replacement cost coverage, the money held back is called recoverable depreciation, and it isn't automatic. Liberty's state notices say you must claim it within 6 months of the later of:</p>
+<ul><li>the last date you received an actual cash value payment, or</li><li>a final court order declaring your right to replacement cost.</li></ul>
+<p>That wording appears for New Jersey, New York, Connecticut, Massachusetts, Delaware and Florida, among others. California's notice gives 12 months. Your policy and state law have the final word. {_src(LM_DISC)}</p>
+<p>Roofers get backed up after a big storm, so put the date on your calendar when the first check arrives. If the work can't be finished in time, ask the adjuster in writing for an extension. Read <a href="/recoverable-depreciation/">how recoverable depreciation works</a>.</p>"""),
+   ("Northeast rules in Liberty's notices", f"""<table><thead><tr><th>State</th><th>What the notice says</th></tr></thead><tbody>
+<tr><td>New Jersey</td><td>You can appeal a decision to an internal committee, which finishes its review within 10 business days of receiving your letter</td></tr>
+<tr><td>Pennsylvania</td><td>Liberty expects to complete its investigation within 45 days</td></tr>
+<tr><td>New York</td><td>A lawsuit must start within two years after the date of loss; complaints go to the Department of Financial Services</td></tr>
+<tr><td>Connecticut</td><td>A lawsuit must start within two years after the date of loss</td></tr>
+<tr><td>Rhode Island</td><td>Two-year limit on property claims; denials can be reviewed by the state Insurance Division</td></tr></tbody></table><p>{_src(LM_DISC)}</p>"""),
+   ("What Liberty says it won't pay for", f"""<p>Typical exclusions on its roof page are wear and tear, lack of maintenance, long-term mold or rot, bad installation, flooding and earthquakes. It also warns that some policies specifically exclude wind or hail, and that an endorsement can add it back. {_src(LM_ROOF)} If you live near the coast, check for that before the next storm.</p>
+<p>If your policy says Safeco, which is part of the Liberty Mutual group, use the steps on our <a href="/safeco-roof-claim/">Safeco roof claim</a> page instead.</p>""")],
+  faqs=[("What is Liberty Mutual's claim number?", "800-225-2467 (800-2CLAIMS), any time. You can also file in your online account."),
+        ("Does Liberty Mutual pay the full roof cost up front?", "Usually not. Covered claims are generally paid at actual cash value first, with additional payments if you have replacement cost coverage."),
+        ("How long do I have to claim recoverable depreciation from Liberty Mutual?", "Its notices for many states, including New Jersey, New York, Connecticut and Massachusetts, say 6 months from the last actual cash value payment or a final court order, whichever is later. California's says 12 months."),
         ("Is Safeco the same as Liberty Mutual?", "Safeco is part of the Liberty Mutual group, but it has its own claim line: 1-800-332-3226.")],
   rel=["/roof-insurance-claim/", "/insurance-roof-replacement/", "/old-roof-insurance/", "/roof-claim-denied/"]),
 
  dict(slug="farmers", n="Farmers Insurance", photo="home2",
-  quick=f"Farmers home policies cover roof damage from covered events like wind, hail and fire. Report online (Farmers says in under 5 minutes) or call the Farmers Claims Center at <b>1-800-435-7764</b>. Some Farmers policies can pay older or worn roofs at actual cash value. {_src(_a('https://www.farmers.com/claims/home-insurance-claims/', 'Farmers, home insurance claims'))}",
-  secs=[("How a Farmers roof claim works", f"""<p>After you report, a claims representative reviews the claim and contacts you about what happened and your coverage. You can collect photos, get an estimate and take steps to prevent more damage. In the online portal you can upload receipts, see payments and letters, and track status. Farmers can pay the contractor directly, reimburse you by direct deposit or debit card, or send a check. {_src(_a('https://www.farmers.com/claims/home-insurance-claims/', 'Farmers, home insurance claims'))}</p>"""),
-   ("Roof terms in a Farmers Smart Plan policy (Missouri example)", f"""<p>In its Missouri summary for the Farmers Smart Plan Home policy, Farmers Insurance Exchange lists both replacement cost and actual cash value. The homeowner picks, but Farmers may require ACV if the roof still protects the home but is past its expected life or shows wear like granule loss, minor lifting or shrinkage. The same summary lists depreciation of labor, an exclusion for marring of metal roof parts, and limited matching of roof materials, with matching and metal coverage available for extra premium. {_src(MO('farmers-insurance-exchange', 'Farmers Insurance Exchange'))}</p>
-<p>Matching matters when hail damages one slope and the shingle is discontinued. See <a href="/shingle-matching-insurance/">shingle matching and insurance</a>.</p>"""),
-   ("Before you call Farmers", """<ul><li>Photograph each slope, the gutters and any interior stains, with dates.</li><li>Tarp any opening and keep the receipt.</li><li>Find your declarations page and note the deductible and whether your roof is listed at ACV.</li><li>Get a roofer's written estimate so you know what a full repair costs.</li></ul>""")],
+  quick=f"Farmers home policies typically cover roof damage from events like wind, hail and fire. Report it online (Farmers says it takes under 5 minutes) or call the Farmers Claims Center at <b>1-800-435-7764</b>. Most claims are handled from photos, apps or drones, and an older or worn roof may be paid at actual cash value. {_src(FA_HOME, FA_FAQ, MO('farmers-insurance-exchange', 'Farmers Insurance Exchange'))}",
+  secs=[("How a Farmers roof claim works", f"""<ol><li><b>Report it</b> online or at 1-800-435-7764. The same number arranges an on-site appointment.</li>
+<li><b>Talk to the claims representative</b>, who reviews your coverage and goes over what happened.</li>
+<li><b>Damage review.</b> Farmers says most claims are handled remotely with photos, mobile apps and drones, but some need an on-site inspection.</li>
+<li><b>Choose how to repair.</b> Farmers can refer you to a contractor, and emergency services are available around the clock.</li>
+<li><b>Payment.</b> Farmers can pay the contractor directly, reimburse you by direct deposit or debit card, or mail a check.</li></ol>
+<p>In the claim portal you can upload receipts, read letters, see payments and check status. {_src(FA_HOME, FA_FAQ)}</p>"""),
+   ("If your roof is reviewed from photos or a drone", """<p>Photos show missing shingles well. They are weaker on shingles that lifted, lost their seal and lay back down, because those can look normal from above. If a roofer finds creased or unsealed shingles, send Farmers close-up photos labeled by slope and ask for an on-site inspection. See <a href="/wind-damage-roof/">how to tell if wind damaged your roof</a>.</p>"""),
+   ("When Farmers may pay only actual cash value", f"""<p>The clearest public description is the roof summary Farmers Insurance Exchange gave Missouri regulators:</p>
+<table><thead><tr><th>Question</th><th>Farmers' Missouri answer</th></tr></thead><tbody>
+<tr><td>Replacement cost or actual cash value?</td><td>Both are offered and the homeowner picks, but Farmers may require actual cash value based on the roof's condition</td></tr>
+<tr><td>What condition?</td><td>The roof still protects the house but is past its expected life, or shows wear such as granule loss, minor lifting or shrinkage</td></tr>
+<tr><td>Separate roof deductible?</td><td>No. The all-peril deductible applies, or a wind/hail deductible if you chose one</td></tr>
+<tr><td>Labor</td><td>Depreciation of labor is listed as a limitation</td></tr>
+<tr><td>Matching shingles</td><td>Limited; more matching coverage can be bought</td></tr>
+<tr><td>Metal roofs</td><td>Marring is excluded unless you buy that coverage</td></tr></tbody></table>
+<p>{_src(MO('farmers-insurance-exchange', 'Farmers Insurance Exchange'))} Other states can differ. On its Pennsylvania page, Farmers says some insurers may pay actual cash value on older roofs or ask for an inspection first. {_src(FA_PA)}</p>
+<p>Labor is a large part of a roofing bill, so depreciating it lowers the first check. Ask the representative whether labor was depreciated and how much of the depreciation you can recover. See <a href="/recoverable-depreciation/">recoverable depreciation</a> and <a href="/shingle-matching-insurance/">shingle matching</a>.</p>"""),
+   ("Before you call Farmers", f"""<ul><li>Photograph each slope, the gutters and any interior stains, with dates.</li><li>Cover any opening. Farmers gives a tarp over a hole in the roof as an example of preventing more damage, and says to keep all receipts for emergency repairs. {_src(FA_HAIL)}</li><li>Find your declarations page. Note the deductible, whether wind and hail have their own, and whether the roof is listed at actual cash value.</li><li>Get a roofer's written estimate so you know what a full repair costs.</li></ul>""")],
   faqs=[("What's the Farmers home claim phone number?", "The Farmers Claims Center is 1-800-435-7764. You can also report online."),
-        ("Does Farmers pay actual cash value on roofs?", "It can. In Farmers' Missouri Smart Plan summary, the company may require ACV for roofs past their expected life or showing wear."),
-        ("Does Farmers match shingles after hail?", "Its Missouri summary lists limited matching for roof materials, with broader matching available for extra premium. Check your policy.")],
+        ("Does Farmers pay actual cash value on roofs?", "It can. In Farmers' Missouri summary, the company may require it for roofs past their expected life or showing wear such as granule loss."),
+        ("Does Farmers send someone to inspect the roof?", "Not always. Farmers says most claims are handled remotely with photos, apps and drones, and that some need an on-site inspection. You can ask for one."),
+        ("Does Farmers match shingles after hail or wind?", "Its Missouri summary lists limited matching for roof materials, with more matching coverage available for extra premium. Check your policy.")],
   rel=["/shingle-matching-insurance/", "/roof-insurance-claim/", "/old-roof-insurance/", "/hail-damage-roof/"]),
 
  dict(slug="travelers", n="Travelers", photo="home1",
-  quick=f"Travelers homeowners policies cover roof damage from covered events like wind and hail. Report personal property claims at travelers.com/claims/file-claim or <b>1-800-252-4633</b> (800-CLAIM33). Travelers may inspect the roof virtually or on site, then pays covered damage minus your deductible. {_src(UT, _a('https://www.travelers.com/claims/manage-claim/property-claim-process', 'Travelers, property claim process'))}",
-  secs=[("What happens after you file with Travelers", f"""<ul><li>A claim professional contacts you about your policy and next steps, and may ask you to register for MyTravelers to message, track status and share documents.</li>
-<li>Travelers evaluates the damage and writes a repair estimate. Inspections can be virtual, with exterior measurements taken on a mobile device or by video, or on site.</li>
-<li>If covered, payment is issued after inspection, minus the deductible, by check or ePay. ePay isn't available if your mortgage company must be on the payment.</li>
-<li>If the repair may cost more than the estimate, Travelers asks you to contact your claim professional as soon as possible.</li></ul>{_src(_a('https://www.travelers.com/claims/manage-claim/property-claim-process', 'Travelers, property claim process'))}"""),
-   ("Virtual roof inspections: what to watch", """<p>A virtual inspection measures the roof from photos or video. That works well for clear storm damage, but it can miss hail bruising you only feel by hand, soft decking, or damage on a slope you can't see from the ground. If the estimate seems low, ask whether an on-site inspection is possible and send your roofer's photos and measurements.</p>"""),
-   ("Mortgage company on the check", """<p>Roof claim checks often name both you and your lender. The lender may hold the money and release it in stages as work is finished. Call your loan servicer early to ask how they handle insurance checks, so your roofer isn't kept waiting. See our <a href="/roof-insurance-claim/">roof claim guide</a>.</p>""")],
-  faqs=[("What is the Travelers home claim number?", "The Utah Insurance Department lists 1-800-252-4633 (800-CLAIM33) and travelers.com/claims/file-claim for Travelers personal claims."),
+  quick=f"Travelers homeowners policies typically cover roof damage from wind and hail. File in MyTravelers, as a guest at travelers.com/claims/file-claim, or by phone at <b>1-800-252-4633</b>, 24 hours a day. The first payment is usually actual cash value minus your deductible, and Travelers asks you to tell them within 6 months or 180 days of the loss if you plan to recover the depreciation. {_src(TR_FILE, TR_DEP)}",
+  secs=[("What happens after you file with Travelers", f"""<ol><li>A claim professional contacts you about the claim and may suggest registering for MyTravelers.</li>
+<li>Travelers evaluates the damage and writes a repair estimate. The inspection can be virtual or on site.</li>
+<li>You choose a contractor. Travelers says to use one that is licensed and bonded, and to give them a copy of its estimate. It may also offer you its repair network, with a short list of contractors, but the choice is yours.</li>
+<li>If the loss is covered, payment is issued at or shortly after inspection, minus the deductible.</li></ol>
+<p>If the repair may cost more than the estimate, Travelers asks you to contact the claim professional as soon as possible, so call before the roofer starts the extra work. {_src(TR_PROC)}</p>"""),
+   ("How Travelers depreciates a roof", f"""<p>Travelers publishes its math. A 25-year composition shingle roof loses 4% a year under normal conditions, so a 10-year-old roof is depreciated 40%. {_src(TR_DEP)} Here is that rule applied to a $20,000 replacement with a $1,500 deductible (our numbers):</p>
+<table><thead><tr><th>Roof age</th><th>Depreciation</th><th>First payment</th><th>Held back</th></tr></thead><tbody>
+<tr><td>5 years</td><td>20%</td><td>$14,500</td><td>$4,000</td></tr>
+<tr><td>10 years</td><td>40%</td><td>$10,500</td><td>$8,000</td></tr>
+<tr><td>15 years</td><td>60%</td><td>$6,500</td><td>$12,000</td></tr></tbody></table>
+<p>With replacement cost coverage you can recover the held-back part after the work is done, but only up to what you actually spend. With actual cash value coverage you don't get it. If your shingles are a longer-lived line, show the adjuster the product name, because a longer expected life means less depreciation.</p>"""),
+   ("Deadline to recover the depreciation", f"""<p>In most cases, Travelers says to notify your claim professional that you intend to recover depreciation within 6 months or 180 days of the <b>date of loss</b>. That runs from the storm, not from the first check. Some states and policies give more or less time, so ask. For the December 28, 2026 storm, 180 days ends on June 26, 2027.</p>
+<p>Keep the signed contract, invoice and proof of payment, and put the claim number on everything you send. {_src(TR_DEP)}</p>"""),
+   ("Roof options and deductibles (Missouri example)", f"""<p>Travelers Home and Marine told Missouri regulators that its policy pays replacement cost for roof damage unless the customer chose actual cash value. It lists wind/hail deductibles of $1,500 to $5,000, or 1% to 10%. {_src(MO('travelers-home-and-marine-insurance-company', 'Travelers Home and Marine'))} A 1% deductible on a home insured for $400,000 is $4,000.</p>
+<p>Travelers also says roof age and unresolved maintenance may affect how much is reimbursed, and that some states have higher deductibles for certain windstorms, such as hurricanes. {_src(TR_WIND)}</p>"""),
+   ("When a claim may not be worth filing", f"""<p>Travelers' own example of a loss that may fall below the deductible is a few shingles blown off in a windstorm. {_src(TR_ASK)} Get a repair price first. But have the rest of the roof checked too, because shingles near the missing ones may be creased or unsealed. See <a href="/roof-claim-vs-paying-out-of-pocket/">claim vs. paying out of pocket</a>.</p>"""),
+   ("Mortgage company on the check", f"""<p>If the payment includes your mortgage company, contact it as soon as possible about its release rules. ePay isn't available on those payments. {_src(TR_PROC)}</p>""")],
+  faqs=[("What is the Travelers home claim number?", "1-800-252-4633, 24 hours a day. You can also file at travelers.com/claims/file-claim, with or without a MyTravelers login."),
+        ("How does Travelers depreciate a roof?", "Its published example takes 4% a year off a 25-year shingle roof, so a 10-year-old roof is depreciated 40% for the first payment."),
+        ("How long do I have to recover depreciation from Travelers?", "In most cases Travelers says to notify your claim professional within 6 months or 180 days of the date of loss. Some states and policies differ."),
         ("Does Travelers inspect roofs in person?", "Travelers says inspections can be virtual or on site, depending on the claim."),
         ("Can I get paid by direct deposit?", "Travelers offers ePay, but not when a mortgage company or lienholder has to be on the payment.")],
   rel=["/roof-insurance-claim/", "/storm-damage/", "/insurance-roof-replacement/", "/roof-claim-denied/"]),
