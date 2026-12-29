@@ -3,6 +3,14 @@ Every law, dollar figure and rating below was checked against a named source thi
 Insurance rules vary by state and by policy; the pages say so and avoid promising outcomes."""
 
 OC_WIND = '<a href="https://www.owenscorning.com/roofing/tools/understanding-asphalt-roofing-shingles-wind-resistance" rel="nofollow noopener">Owens Corning</a>'
+NWS_BEAU = '<a href="https://www.weather.gov/tbw/beaufort" rel="nofollow noopener">National Weather Service, Beaufort wind scale</a>'
+NWS_PHI = '<a href="https://partnerservices.nws.noaa.gov/products/cache/362-2026/PNSPHI/33645b1e9005d35067803a5583d22b97" rel="nofollow noopener">National Weather Service Mount Holly, spotter and station reports, 8:56 AM December 28, 2026</a>'
+B25 = '<a href="https://www.boston25news.com/news/local/power-outages-climb-mass-noreasters-whipping-winds-topple-trees-down-wires/XP4JX7WZ3ZG4PGRRNKSUJSQZLY/" rel="nofollow noopener">Boston 25 News</a>'
+IBHS_DER = '<a href="https://www.lcc.mn.gov/hcpi/background/1.%20Risk%20Mitigation%20and%20Property%20Resilience%20to%20Natural%20Hazards,%20and%20the%20Effect%20on%20Insurance/1%20-%20IBHS%20ShinglePerformanceMidwestDerecho_Report.pdf" rel="nofollow noopener">IBHS, shingle performance in the 2020 Midwest derecho</a>'
+NIST_AGE = '<a href="https://www.nist.gov/publications/effects-roof-age-asphalt-shingle-performance-during-high-wind-events" rel="nofollow noopener">NIST</a>'
+NAIC_HD = '<a href="https://content.naic.org/insurance-topics/hurricane-deductibles" rel="nofollow noopener">NAIC, hurricane deductibles</a>'
+NJ_HD = '<a href="https://www.law.cornell.edu/regulations/new-jersey/N-J-Admin-Code-Tit-11-ch-2-subch-42-app-APPENDIX" rel="nofollow noopener">N.J. Admin. Code 11:2-42, appendix</a>'
+CT_HD = '<a href="https://portal.ct.gov/cid/knowledge-base/articles/homeowners-storm-claims" rel="nofollow noopener">Connecticut Insurance Department</a>'
 IBHS_ROOF = '<a href="https://fortifiedhome.org/roof/" rel="nofollow noopener">IBHS FORTIFIED</a>'
 AL_SAH = '<a href="https://www.strengthenalabamahomes.com/" rel="nofollow noopener">Strengthen Alabama Homes</a>'
 LA_LFHP = '<a href="https://ldi.la.gov/fortifyhomesfaq" rel="nofollow noopener">Louisiana Department of Insurance</a>'
@@ -31,8 +39,28 @@ G6D = [
 ("/wind-damage-roof/", "How to Tell if Wind Damaged Your Roof | Bedrock Roof", "How to tell if wind damaged your roof",
  "Signs of wind damage on a shingle roof: creased or lifted shingles, missing tabs, torn ridge caps. Plus shingle wind ratings and how to file a claim.",
  "Wind damage often hides in plain sight. Here's what it looks like, why it starts, and what to do before you call your insurer.",
- f"""<div class="callout quick"><b>Quick answer:</b> Wind damage on a shingle roof usually shows up as missing shingles or tabs, shingles that were lifted and creased across the top, broken seal strips, torn ridge caps and loose flashing, most often along edges, corners and ridges. Standard shingles are tested to set wind speeds: under ASTM D3161 the classes are 60, 90 and 110 mph, and under ASTM D7158 they are rated up to 90, 120 or 150 mph. Gusts below a shingle's rating can still lift an older or poorly nailed roof, so get it inspected after any strong storm. <span class="src">Source: {OC_WIND}.</span></div>
+ f"""<div class="callout quick"><b>Quick answer:</b> Wind damage on a shingle roof usually shows up as missing shingles or tabs, shingles that were lifted and creased across the top, broken seal strips, torn ridge caps and loose flashing, most often along edges, corners and ridges. Standard shingles are tested to set wind speeds: under ASTM D3161 the classes are 60, 90 and 110 mph, and under ASTM D7158 they are rated up to 90, 120 or 150 mph. On real houses, the National Weather Service scale puts minor roof damage at about 47 to 54 mph and up, so an older roof can lose shingles well below those lab ratings. <span class="src">Sources: {OC_WIND}; {NWS_BEAU}.</span></div>
 {NOTE}
+<h2>If the storm just passed, do this first</h2>
+<ol><li><b>Stay off the roof</b> and away from downed wires. Walk around the house and look up from the ground, using binoculars or your phone's zoom.</li>
+<li><b>Check the yard.</b> Shingle pieces or ridge caps on the lawn mean the roof has lost material, even if you can't see where from.</li>
+<li><b>Check inside.</b> Look at top-floor ceilings and the attic for drips, wet wood or daylight.</li>
+<li><b>Photograph everything</b> before anyone moves or fixes it.</li>
+<li><b>Get openings covered</b> and keep the receipt. See <a href="/emergency-roof-tarp/">emergency roof tarps</a>.</li>
+<li><b>Have a roofer look</b>, because creased and unsealed shingles are hard to see from the ground. You can <a href="#quote">request a free inspection</a> here.</li></ol>
+
+<h2>The December 28, 2026 nor'easter: what was measured</h2>
+<p>These are preliminary peak gusts reported by 8:56 AM that day, while the storm was still going, so final numbers may be higher. A gust near you doesn't prove your roof was damaged, but it is useful to attach to a claim.</p>
+<table><thead><tr><th>Place</th><th>Peak gust reported</th></tr></thead><tbody>
+<tr><td>Near Lewes, DE</td><td>68 mph</td></tr>
+<tr><td>Mystic Island, NJ (Ocean County)</td><td>66 mph</td></tr>
+<tr><td>Near Seaside Park, NJ (Ocean County)</td><td>64 mph</td></tr>
+<tr><td>Sea Bright, NJ (Monmouth County)</td><td>63 mph</td></tr>
+<tr><td>Near Strathmere, NJ (Cape May County)</td><td>62 mph</td></tr>
+<tr><td>Atlantic City International Airport, NJ</td><td>54 mph</td></tr>
+<tr><td>Philadelphia International Airport, PA</td><td>52 mph</td></tr></tbody></table>
+<p>Boston's Logan Airport recorded a 70 mph gust later that day. <span class="src">Sources: {NWS_PHI}; {B25}.</span> Warning areas and dates: <a href="/storms/2026-12-28-high-wind-warning-mount-holly-nj/">New Jersey and Delaware coast</a>, <a href="/storms/2026-12-28-high-wind-warning-upton-ny/">New York City area and coastal Connecticut</a>, <a href="/storms/2026-12-28-high-wind-warning-boston-norton-ma/">eastern Massachusetts</a>.</p>
+
 <h2>What wind damage looks like</h2>
 <p>Wind damage is mostly about uplift. Air rushing over the roof creates suction that pulls on shingle edges. Once a shingle's adhesive seal breaks, the wind can flap it, crease it or tear it off. Look for these signs:</p>
 <ul><li><b>Missing shingles or tabs:</b> bare patches showing the black underlayment or the wood deck.</li>
@@ -45,7 +73,15 @@ G6D = [
 <p>Hail leaves a different pattern (bruises, granule loss in round spots, dents in soft metal), so if your storm had both, ask your roofer to document each type separately.</p>
 
 <h2>How much wind does it take to damage shingles?</h2>
-<p>It depends on the shingle's rating, its age and how it was installed. Manufacturers test shingles under two common standards. The class printed on the bundle or spec sheet tells you the wind speed it was tested to.</p>
+<p>It depends on the shingle's rating, its age and how it was installed. As a rough guide, this is what the National Weather Service says each wind range does on land:</p>
+<table><thead><tr><th>Wind speed</th><th>What to expect</th></tr></thead><tbody>
+<tr><td>39 to 46 mph</td><td>Twigs break off trees</td></tr>
+<tr><td>47 to 54 mph</td><td>Slight structural damage; roofs can suffer minor damage</td></tr>
+<tr><td>55 to 63 mph</td><td>Small trees uprooted; brick and wood-frame houses get minor structural and roof damage</td></tr>
+<tr><td>64 to 73 mph</td><td>Large branches snap, chimneys topple, power lines come down</td></tr>
+<tr><td>74 to 95 mph</td><td>Moderate roof damage to wood and brick homes</td></tr></tbody></table>
+<p class="src">Source: {NWS_BEAU}.</p>
+<p>Shingles have their own lab ratings. Manufacturers test shingles under two common standards. The class printed on the bundle or spec sheet tells you the wind speed it was tested to.</p>
 <table><thead><tr><th>Test standard</th><th>Class</th><th>Rated wind speed</th></tr></thead><tbody>
 <tr><td>ASTM D3161 (fan-induced)</td><td>Class A</td><td>60 mph</td></tr>
 <tr><td>ASTM D3161</td><td>Class D</td><td>90 mph</td></tr>
@@ -54,14 +90,17 @@ G6D = [
 <tr><td>ASTM D7158</td><td>Class G</td><td>Up to 120 mph</td></tr>
 <tr><td>ASTM D7158</td><td>Class H</td><td>Up to 150 mph</td></tr></tbody></table>
 <p class="src">Source: {OC_WIND}.</p>
-<p>A rating is a lab result for a new, properly sealed shingle. Real roofs lose strength as sealant ages, as nails back out, or if shingles were nailed too high (above the manufacturer's nail line). That's why a 15-year-old roof can lose shingles in a storm that a new roof shrugs off. Nailing matters a lot: IBHS testing found that ring-shank nails in a tighter pattern can roughly double the uplift a roof deck withstands. <span class="src">Source: {IBHS_ROOF}.</span></p>
+<p>A rating is a lab result for a new, properly sealed shingle. Real roofs lose strength as sealant ages, as nails back out, or if shingles were nailed too high (above the manufacturer's nail line). Nailing matters a lot: IBHS testing found that ring-shank nails in a tighter pattern can roughly double the uplift a roof deck withstands. <span class="src">Source: {IBHS_ROOF}.</span></p>
 
-<h2>Where wind damage is most common</h2>
-<p>Every region gets wind, but the risk looks different:</p>
-<ul><li><b>Hurricane coast</b> (Gulf and Atlantic): long-lasting tropical winds. See <a href="/hurricane-roof-preparation/">how to prepare your roof for hurricane season</a>.</li>
-<li><b>Plains and Midwest:</b> thunderstorm straight-line winds and tornadoes, often with hail.</li>
-<li><b>Mountain West and Front Range:</b> strong downslope winds in winter.</li>
-<li><b>Snow country:</b> winter storms that combine wind with ice and snow load.</li></ul>
+<h2>Roof age matters more than most people think</h2>
+<p>After the August 2020 derecho, researchers at the Insurance Institute for Business and Home Safety (IBHS) checked asphalt shingle roofs across Cedar Rapids, Iowa, where winds reached roughly 80 to 120 mph:</p>
+<ul><li>Almost 1 in 5 shingle roofs had visible damage.</li>
+<li>For roofs older than ten years it was about 25%. For roofs 3 to 6 years old it was about 5%.</li>
+<li>Only about 5% lost shingles across more than a quarter of the roof, so most of the damage was partial.</li></ul>
+<p>A separate study of Hurricane Laura (2020), listed by the National Institute of Standards and Technology, saw damage rise notably at around the 8-year mark. <span class="src">Sources: {IBHS_DER}; {NIST_AGE}.</span> If your roof is past ten, a check after a strong storm is worth the hour it takes.</p>
+
+<h2>Flat and low-slope roofs</h2>
+<p>On commercial buildings, wind usually starts at the edge. Look for metal edging or coping that is bent or missing, membrane that has lifted, wrinkled or flutters, displaced rooftop units and vents, and gravel blown into piles. Loose edge metal should be secured quickly, since the next storm can peel the membrane back from there. See <a href="/commercial-roofing/">commercial roofing</a>.</p>
 
 <h2>What to photograph (before anything is fixed)</h2>
 <ol><li><b>Wide shots</b> of each side of the house from the ground, so you can show the whole roof.</li>
@@ -77,11 +116,24 @@ G6D = [
 
 <h2>Filing a wind claim: the short version</h2>
 <ol><li><b>Prevent more damage.</b> Cover openings with a tarp if it's safe or have a roofer do it, and keep receipts. See <a href="/emergency-roof-tarp/">emergency roof tarps</a>.</li>
-<li><b>Check your deductible.</b> Many policies in coastal and storm-prone states have a separate wind, hail or hurricane deductible, often a percentage of your dwelling coverage rather than a flat dollar amount.</li>
+<li><b>Check which deductible applies.</b> It may be a percentage of your home's insured value instead of a flat amount (see the next section).</li>
 <li><b>Get a roofer's inspection</b> with photos and a written estimate so you know whether the damage is likely above your deductible.</li>
 <li><b>Report the claim promptly</b> and write down your claim number.</li>
 <li><b>Be there for the adjuster's visit</b>, ideally with your roofer, and ask for a copy of the adjuster's estimate.</li></ol>
 <p>For every step in detail, see <a href="/roof-insurance-claim/">how to file a roof insurance claim</a>. If the insurer says the damage is wear and tear rather than wind, read <a href="/roof-claim-denied/">roof claim denied? what to do next</a>.</p>
+
+<h2>Which deductible applies: regular, wind or hurricane?</h2>
+<p>This can change what you pay by thousands of dollars. Your declarations page lists the ones you have.</p>
+<table><thead><tr><th>Deductible</th><th>When it applies</th></tr></thead><tbody>
+<tr><td>All-peril (regular)</td><td>Covered losses with no special deductible</td></tr>
+<tr><td>Windstorm or wind/hail</td><td>Any wind or hail damage, including an ordinary windy day</td></tr>
+<tr><td>Named storm</td><td>Hurricanes plus other named tropical storms</td></tr>
+<tr><td>Hurricane</td><td>Only hurricanes, and only when the trigger in your policy is met</td></tr></tbody></table>
+<p>Percentages can run from 1% to as high as 15% of the insured value. On a home insured for $400,000, a 2% wind deductible is $8,000. <span class="src">Source: {NAIC_HD}.</span></p>
+<p>A winter nor'easter is not a hurricane, so a hurricane deductible normally stays out of it. New Jersey's rule needs sustained winds of 74 mph or more measured in the state, from a hurricane named by the National Weather Service. In Connecticut it can't start before the National Hurricane Center issues a hurricane warning. A wind/hail deductible is different and can still apply. <span class="src">Sources: {NJ_HD}; {CT_HD}.</span></p>
+
+<h2>Claim numbers and roof rules by insurer</h2>
+<p>We keep a page for each large insurer with its claim line, steps and published roof terms: <a href="/state-farm-roof-claim/">State Farm</a>, <a href="/allstate-roof-claim/">Allstate</a>, <a href="/usaa-roof-claim/">USAA</a>, <a href="/farmers-roof-claim/">Farmers</a>, <a href="/travelers-roof-claim/">Travelers</a> and <a href="/liberty-mutual-roof-claim/">Liberty Mutual</a>.</p>
 
 <h2>Red flags after a windstorm</h2>
 <ul><li>A door-knocker who "noticed damage" and wants you to sign today.</li>
@@ -92,11 +144,13 @@ G6D = [
 <h2>Get a free wind damage inspection</h2>
 <p>If you've had a strong storm and aren't sure what the wind did, a local roofer can check the edges, ridges and attic and give you photos and a written opinion. Bedrock Roof connects you with independent local roofers for free. Request a <a href="#quote">free inspection</a> using the form below.</p>""",
  "Wind damage", "roofsky",
- [("What wind speed damages a roof?", "It depends on the shingle and its condition. Shingles are lab-rated at set speeds, such as 60, 90 or 110 mph under ASTM D3161, or up to 90, 120 or 150 mph under ASTM D7158, but older or poorly nailed roofs can lose shingles in lower gusts."),
+ [("What wind speed damages a roof?", "Minor roof damage can start around 47 to 54 mph on the National Weather Service scale, and it becomes more likely from 55 mph up. New shingles are lab-rated higher, from 60 to 150 mph depending on the test and class, but older or poorly nailed roofs can lose shingles in lower gusts."),
   ("What does wind damage look like on shingles?", "Look for missing shingles or tabs, horizontal creases near the nail line, lifted edges that no longer stick down, torn ridge caps and loose flashing, especially at roof edges and corners."),
   ("Is a creased shingle considered damaged?", "Usually yes. A crease means the shingle bent backward in the wind and its mat was weakened, so it can tear off in the next storm even if it lies flat now."),
   ("Does homeowners insurance cover wind damage to a roof?", "Most standard homeowners policies cover sudden wind damage, minus your deductible, but not wear and tear. Many coastal and storm-prone areas have separate wind or hurricane deductibles, so check your policy."),
-  ("How long do I have to file a wind damage claim?", "It depends on your policy and state. Many policies require prompt notice and set a deadline, so report damage as soon as you can.")],
+  ("How long do I have to file a wind damage claim?", "It depends on your policy and state. Many policies require prompt notice and set a deadline, so report damage as soon as you can."),
+  ("Does a hurricane deductible apply to a nor'easter?", "Normally no. A hurricane deductible needs a hurricane that meets the trigger in your policy or state rule. A separate wind/hail deductible can still apply to a nor'easter, so check your declarations page."),
+  ("Are older roofs more likely to be damaged by wind?", "Yes. After the 2020 Midwest derecho, IBHS found visible damage on about 25% of shingle roofs older than ten years, compared with about 5% of roofs 3 to 6 years old.")],
  "Signs of wind damage, shingle wind ratings and claim steps.",
  ["/storm-damage/", "/roof-insurance-claim/", "/hail-damage-roof/", "/emergency-roof-tarp/"]),
 
