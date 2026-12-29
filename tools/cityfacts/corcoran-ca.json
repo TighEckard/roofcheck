@@ -1,0 +1,27 @@
+{
+ "key": "Corcoran|CA",
+ "office": "City of Corcoran",
+ "src": "https://cms9files.revize.com/corcoranca/Building%20Fees%20-%20Update%202024%20-%20Master%20Copy.pdf",
+ "src_name": "City of Corcoran, Building Permit Fees",
+ "facts": [
+  "Corcoran's building permit fee schedule has two separate re-roof lines: one for an overlay and one for a re-roof with sheathing.",
+  "Project-specific permits must be paid in full when they are issued.",
+  "The schedule says fees are doubled for work done without a required permit.",
+  "The fees took effect on July 1, 2019, under a resolution approved on May 28, 2019."
+ ],
+ "faq": "Corcoran's building permit fee schedule lists re-roof permits, both for an overlay and for a re-roof with sheathing, but it does not spell out which home projects need one, so call the City of Corcoran's building staff before work starts.",
+ "notes": [
+  {
+   "h": "A zero-interest city loan that covers roofing",
+   "p": "Corcoran's housing division lists a housing rehabilitation program, and roofing is the first kind of repair it names. Electrical, plumbing, foundation and window work are on the list too. The help is a loan, not a grant. It carries zero percent interest, and monthly payments are deferred for households that qualify. Deferred does not mean forgiven, so ask when the balance comes due and what happens if you sell, refinance or move out. The city says its programs are offered each year while funding is available. That means the money can run out, and the page does not say how much is left now. It also does not show a loan limit or the income rules. For those, the city sends people to Self-Help Enterprises at (559) 802-1621. Call before you sign a roofing contract. Ask whether work started before approval can still be covered, and whether the program needs its own inspection or bids.",
+   "src": "https://cityofcorcoran.ca.gov/departments/community_development/housing_division.php",
+   "src_name": "City of Corcoran, Housing Division"
+  },
+  {
+   "h": "Older homes and a survey that found many needing repair",
+   "p": "The state-filed housing plan adopted in 2016 has a close look at Corcoran's homes. Census figures from 2009 to 2013 put 16.1 percent of units in the 1960s, 14.6 percent in the 1970s and 19.8 percent in the 1980s. Another 4.9 percent dated from 1939 or earlier. Detached single-family houses made up 73.7 percent of the city's 4,009 units in 2015, and mobile homes were 4.9 percent. The plan also cites condition surveys from 2008 and 2009. They found that 55 percent of Corcoran homes needed repairs and a further 8 percent were dilapidated. Those counts are old and cover the whole house, not just the roof. Still, the plan names a new roof as a common repair once a home passes 30 years. If you are buying an older house here, ask how old the roof is and how many layers it has. Get a price for replacing bad sheathing before the old roof comes off.",
+   "src": "https://www.hcd.ca.gov/housing-elements/docs/corcoran-5th-adopted051016.pdf",
+   "src_name": "California HCD, Corcoran housing element (5th cycle, adopted 2016)"
+  }
+ ]
+}

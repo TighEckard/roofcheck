@@ -106,10 +106,13 @@ READ = {
     "Los Altos|CA": ("unclear", "needed to get a roofing permit"),
     "Huntley|IL": ("unclear", "exception for residential roof and siding"),
     "Chanhassen|MN": ("unclear", "takes roofing permit applications online"),
+    # "commonly require", and the page adds that it depends on the scope of work
+    "Port Hueneme|CA": ("unclear", "projects that commonly require a building permit"),
     # the exemption covers only uninhabitable accessory buildings; the code page is silent on houses
     "Norfolk|NE": ("unclear", "That roofing item does not mention houses"),
     # two Fairfax County pages disagree (see the city's first note)
     "Springfield|VA": ("unclear", "as work that does not need a permit"),
+    "West Springfield|VA": ("unclear", "among the projects that do not need a permit"),
     "Baileys Crossroads|VA": ("unclear", "as work that does not need a permit"),
     "Chantilly|VA": ("unclear", "as work that does not need a permit"),
     "Annandale|VA": ("unclear", "as work that does not need a permit"),
