@@ -13575,18 +13575,18 @@
 "pub": "2026-12-27"
 },
 "/storms/2026-12-29-blizzard-warning-hanford-ca/": {
-"h": "1b9e9a2ab44e8d05",
+"h": "41a92ecf090a2e5f",
 "mod": "2026-12-29",
 "pub": "2026-12-29"
 },
 "/storms/2026-12-29-blizzard-warning-reno-nv/": {
-"h": "62317e97c6783d10",
-"mod": "2026-12-28",
+"h": "ec31bc5e327436e2",
+"mod": "2026-12-29",
 "pub": "2026-12-28"
 },
 "/storms/2026-12-29-blizzard-warning-sacramento-ca/": {
-"h": "ea4a5e576b80a4ec",
-"mod": "2026-12-28",
+"h": "8b5dadfa13003243",
+"mod": "2026-12-29",
 "pub": "2026-12-28"
 },
 "/storms/2026-12-29-high-wind-warning-sacramento-ca/": {
@@ -13595,7 +13595,7 @@
 "pub": "2026-12-29"
 },
 "/storms/2026-12-29-high-wind-warning-san-francisco-ca/": {
-"h": "1fe119a5d8ad7b0a",
+"h": "c3fd3943bf8f331d",
 "mod": "2026-12-29",
 "pub": "2026-12-29"
 },

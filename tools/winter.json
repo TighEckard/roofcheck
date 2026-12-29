@@ -5,7 +5,7 @@
   "office": "San Francisco, CA",
   "start": "2026-12-29T13:00:00-08:00",
   "end": "2026-12-30T01:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 1 PM TUESDAY TO 1 AM PST WEDNESDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 1 PM THIS AFTERNOON TO 1 AM PST WEDNESDAY",
   "counties": [
    "San Francisco",
    "Marin Coastal Range",
@@ -21,7 +21,9 @@
    "East Bay Hills",
    "Northern Salinas Valley/Hollister Valley and Carmel Valley",
    "Northern Monterey Bay",
-   "Southern Monterey Bay and Big Sur Coast"
+   "Southern Monterey Bay and Big Sur Coast",
+   "Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+   "Santa Lucia Mountains and Los Padres National Forest"
   ],
   "cities": [
    [
@@ -202,7 +204,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aab1ac7145e9a328067c60c92442e2b9d341a6d.001.1"
   ]
  },
  {
@@ -374,7 +377,7 @@
   "office": "Reno, NV",
   "start": "2026-12-29T10:00:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "BLIZZARD WARNING IN EFFECT FROM 10 AM TUESDAY TO 4 AM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 4 AM PST TUESDAY",
+  "headline": "BLIZZARD WARNING REMAINS IN EFFECT FROM 10 AM THIS MORNING TO 4 AM PST SATURDAY",
   "counties": [
    "Greater Lake Tahoe Area"
   ],
@@ -409,7 +412,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4098c125dcc08ade8bfc907cac1577959bd3a809.001.2"
   ]
  },
  {
@@ -418,7 +422,7 @@
   "office": "Hanford, CA",
   "start": "2026-12-29T10:00:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "BLIZZARD WARNING IN EFFECT FROM 10 AM TUESDAY TO 4 AM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 4 AM PST TUESDAY",
+  "headline": "WINTER WEATHER ADVISORY WILL EXPIRE AT 4 AM PST EARLY THIS MORNING... ...BLIZZARD WARNING REMAINS IN EFFECT FROM 10 AM THIS MORNING TO 4 AM PST SATURDAY",
   "counties": [
    "Yosemite NP outside of the valley",
    "Upper San Joaquin River",
@@ -464,7 +468,9 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.002.1"
   ]
  },
  {
@@ -473,7 +479,7 @@
   "office": "Sacramento, CA",
   "start": "2026-12-29T04:00:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "BLIZZARD WARNING IN EFFECT FROM 4 AM TUESDAY TO 4 AM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT UNTIL 4 AM PST TUESDAY",
+  "headline": "WINTER WEATHER ADVISORY IS CANCELLED... ...BLIZZARD WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
   "counties": [
    "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
    "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
@@ -498,7 +504,8 @@
    ]
   ],
   "ids": [
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eff0d2bed3f4526675aa07d178d155fc051c74d5.001.2"
   ]
  },
  {
