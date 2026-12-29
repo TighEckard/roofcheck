@@ -1,5 +1,374 @@
 [
  {
+  "slug": "2026-12-29-high-wind-warning-san-francisco-ca",
+  "event": "High Wind Warning",
+  "office": "San Francisco, CA",
+  "start": "2026-12-29T13:00:00-08:00",
+  "end": "2026-12-30T01:00:00-08:00",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 1 PM TUESDAY TO 1 AM PST WEDNESDAY",
+  "counties": [
+   "San Francisco",
+   "Marin Coastal Range",
+   "Sonoma Coastal Range",
+   "North Bay Interior Mountains",
+   "Coastal North Bay Including Point Reyes National Seashore",
+   "North Bay Interior Valleys",
+   "San Francisco Bay Shoreline",
+   "San Francisco Peninsula Coast",
+   "East Bay Interior Valleys",
+   "Santa Cruz Mountains",
+   "Eastern Santa Clara Hills",
+   "East Bay Hills",
+   "Northern Salinas Valley/Hollister Valley and Carmel Valley",
+   "Northern Monterey Bay",
+   "Southern Monterey Bay and Big Sur Coast"
+  ],
+  "cities": [
+   [
+    "Alameda",
+    "CA"
+   ],
+   [
+    "Antioch",
+    "CA"
+   ],
+   [
+    "Berkeley",
+    "CA"
+   ],
+   [
+    "Brentwood",
+    "CA"
+   ],
+   [
+    "Campbell",
+    "CA"
+   ],
+   [
+    "Castro Valley",
+    "CA"
+   ],
+   [
+    "Concord",
+    "CA"
+   ],
+   [
+    "Cupertino",
+    "CA"
+   ],
+   [
+    "Daly City",
+    "CA"
+   ],
+   [
+    "Danville",
+    "CA"
+   ],
+   [
+    "Dublin",
+    "CA"
+   ],
+   [
+    "Fremont",
+    "CA"
+   ],
+   [
+    "Gilroy",
+    "CA"
+   ],
+   [
+    "Hayward",
+    "CA"
+   ],
+   [
+    "Livermore",
+    "CA"
+   ],
+   [
+    "Milpitas",
+    "CA"
+   ],
+   [
+    "Morgan Hill",
+    "CA"
+   ],
+   [
+    "Mountain View",
+    "CA"
+   ],
+   [
+    "Napa",
+    "CA"
+   ],
+   [
+    "Novato",
+    "CA"
+   ],
+   [
+    "Oakland",
+    "CA"
+   ],
+   [
+    "Palo Alto",
+    "CA"
+   ],
+   [
+    "Petaluma",
+    "CA"
+   ],
+   [
+    "Pittsburg",
+    "CA"
+   ],
+   [
+    "Pleasanton",
+    "CA"
+   ],
+   [
+    "Redwood City",
+    "CA"
+   ],
+   [
+    "Richmond",
+    "CA"
+   ],
+   [
+    "Rohnert Park",
+    "CA"
+   ],
+   [
+    "Salinas",
+    "CA"
+   ],
+   [
+    "San Bruno",
+    "CA"
+   ],
+   [
+    "San Francisco",
+    "CA"
+   ],
+   [
+    "San Jose",
+    "CA"
+   ],
+   [
+    "San Leandro",
+    "CA"
+   ],
+   [
+    "San Mateo",
+    "CA"
+   ],
+   [
+    "San Rafael",
+    "CA"
+   ],
+   [
+    "San Ramon",
+    "CA"
+   ],
+   [
+    "Santa Clara",
+    "CA"
+   ],
+   [
+    "Santa Cruz",
+    "CA"
+   ],
+   [
+    "Santa Rosa",
+    "CA"
+   ],
+   [
+    "South San Francisco",
+    "CA"
+   ],
+   [
+    "Sunnyvale",
+    "CA"
+   ],
+   [
+    "Union City",
+    "CA"
+   ],
+   [
+    "Walnut Creek",
+    "CA"
+   ],
+   [
+    "Watsonville",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.001.1"
+  ]
+ },
+ {
+  "slug": "2026-12-29-high-wind-warning-sacramento-ca",
+  "event": "High Wind Warning",
+  "office": "Sacramento, CA",
+  "start": "2026-12-29T13:00:00-08:00",
+  "end": "2026-12-30T19:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 1 PM TUESDAY TO 7 PM PST WEDNESDAY",
+  "counties": [
+   "South-Central Shasta County Including Redding Metro",
+   "Eastern Shasta County Foothills Between 1000-3000 ft",
+   "Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft",
+   "Northern Motherlode Between 1000-3000 ft",
+   "Central Motherlode Between 1000-3000 ft",
+   "Southern Motherlode Between 1000-3000 ft",
+   "Northern Sacramento Valley in Tehama County",
+   "Central Glenn County Including Interstate 5",
+   "Eastern Glenn County",
+   "Butte County Below 1000 ft",
+   "Western Glenn and Colusa County Foothills Between 1000-3000 ft",
+   "Central Colusa County Including Interstate 5",
+   "Eastern Colusa County",
+   "Sutter and Yuba Counties Below 1000 ft",
+   "Capay Hills of Yolo County and Vaca Hills of Solano County",
+   "Western Yolo County Including Capay Valley and Interstate 505",
+   "Central Yolo and Northeast Solano Counties Including Woodland and Davis",
+   "Sacramento Metro and Western El Dorado and Amador Counties",
+   "Central Solano County Including Fairfield and Vacaville",
+   "Southwestern Solano County Including Vallejo",
+   "Sacramento County Delta",
+   "San Joaquin County Delta",
+   "Central San Joaquin County Including Stockton Metro",
+   "Tracy Triangle Below 1000 ft",
+   "Northeastern San Joaquin Valley Below 1000 ft",
+   "Eastern Diablo Range Above 1000 ft",
+   "Western Stanislaus County Below 1000 ft Including Interstate 5",
+   "Central Stanislaus County Including Modesto Metro"
+  ],
+  "cities": [
+   [
+    "Antelope",
+    "CA"
+   ],
+   [
+    "Arden-Arcade",
+    "CA"
+   ],
+   [
+    "Carmichael",
+    "CA"
+   ],
+   [
+    "Ceres",
+    "CA"
+   ],
+   [
+    "Chico",
+    "CA"
+   ],
+   [
+    "Citrus Heights",
+    "CA"
+   ],
+   [
+    "Davis",
+    "CA"
+   ],
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Elk Grove",
+    "CA"
+   ],
+   [
+    "Fairfield",
+    "CA"
+   ],
+   [
+    "Florin",
+    "CA"
+   ],
+   [
+    "Folsom",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Lodi",
+    "CA"
+   ],
+   [
+    "Manteca",
+    "CA"
+   ],
+   [
+    "Modesto",
+    "CA"
+   ],
+   [
+    "North Highlands",
+    "CA"
+   ],
+   [
+    "Rancho Cordova",
+    "CA"
+   ],
+   [
+    "Redding",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "Sacramento",
+    "CA"
+   ],
+   [
+    "Stockton",
+    "CA"
+   ],
+   [
+    "Tracy",
+    "CA"
+   ],
+   [
+    "Turlock",
+    "CA"
+   ],
+   [
+    "Vacaville",
+    "CA"
+   ],
+   [
+    "Vallejo",
+    "CA"
+   ],
+   [
+    "West Sacramento",
+    "CA"
+   ],
+   [
+    "Woodland",
+    "CA"
+   ],
+   [
+    "Yuba City",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92af0e03fa36d601761e9332087f8053ad9d6235.001.2"
+  ]
+ },
+ {
   "slug": "2026-12-29-blizzard-warning-reno-nv",
   "event": "Blizzard Warning",
   "office": "Reno, NV",
@@ -41,6 +410,61 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.001.2"
+  ]
+ },
+ {
+  "slug": "2026-12-29-blizzard-warning-hanford-ca",
+  "event": "Blizzard Warning",
+  "office": "Hanford, CA",
+  "start": "2026-12-29T10:00:00-08:00",
+  "end": "2027-01-02T04:00:00-08:00",
+  "headline": "BLIZZARD WARNING IN EFFECT FROM 10 AM TUESDAY TO 4 AM PST SATURDAY... ...WINTER WEATHER ADVISORY REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO 4 AM PST TUESDAY",
+  "counties": [
+   "Yosemite NP outside of the valley",
+   "Upper San Joaquin River",
+   "Kaiser to Rodgers Ridge",
+   "Kings Canyon NP",
+   "Grant Grove Area",
+   "Sequoia NP",
+   "South End of the Upper Sierra"
+  ],
+  "cities": [
+   [
+    "Bakersfield",
+    "CA"
+   ],
+   [
+    "Clovis",
+    "CA"
+   ],
+   [
+    "Delano",
+    "CA"
+   ],
+   [
+    "Fresno",
+    "CA"
+   ],
+   [
+    "Madera",
+    "CA"
+   ],
+   [
+    "Porterville",
+    "CA"
+   ],
+   [
+    "Tulare",
+    "CA"
+   ],
+   [
+    "Visalia",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.002.2"
   ]
  },
  {
