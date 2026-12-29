@@ -1,0 +1,33 @@
+{
+ "key": "Decatur|GA",
+ "office": "City of Decatur permit office",
+ "src": "https://www.decaturga.com/dec/page/how-obtain-permit",
+ "src_name": "City of Decatur, How to Obtain a Permit",
+ "facts": [
+  "Decatur says a building permit is needed when the work includes any roofing or structural work.",
+  "Any work inside a Local Historic District is also on the city's list of reasons a permit is needed.",
+  "You apply and pay fees through the city's online permitting portal.",
+  "The permit office phone number is 404-377-6198."
+ ],
+ "faq": "Yes, the City of Decatur says a building permit is required when the work includes any roofing, and you apply through the city, not DeKalb County.",
+ "notes": [
+  {
+   "h": "Roof rules in the city's preservation guidelines",
+   "p": "Decatur has design guidelines for its local historic districts, and they have a section on roofs. There are three main points. Keep the pitch and shape of the roof as seen from the street. Repair or replace roof materials in kind, which means with the same type of material. Keep the cornice and eave details that people can see from the street. If you add on to the building, the new roof should follow the design and pitch of the old one. So a change from one roof material to another, or a new roof shape at the front, can raise questions that a like-for-like job may not. The guidelines give no list of approved shingle brands or colors. They carry no clear date, and residential guidance is covered in a separate section. Call the city at 404-377-6198 before you order materials. Ask if your address is in a local district and how the roof section applies to your house. Save the answer in writing.",
+   "src": "https://www.decaturga.com/sites/default/files/fileattachments/planning_and_zoning/page/6451/designguidelinesforpreserv_2.pdf",
+   "src_name": "City of Decatur, design guidelines for preservation (PDF)"
+  },
+  {
+   "h": "Historic district paperwork comes before the permit",
+   "p": "If your Decatur home is in a local historic district, plan for one more step. The city has a form called a Certificate of Exemption. The form says an application is needed for any material change to a property in a historic district. It also says the city will not issue a building permit without proof of the certificate. Repair and maintenance is one of the project types on the form, and for that type you must attach a list of materials. For a roof, that could mean the shingle or metal product, the color, the flashing and the gutters. The form does not mention roofs by name, and this version was revised in April 2015. Ask the city for the current form and whether your roof job fits it or needs a fuller review. Do this before you set a start date. Ask your roofer for the material list early, and do not let the old roof come off until the certificate and the permit are both in hand.",
+   "src": "https://www.decaturga.com/sites/default/files/fileattachments/planning_and_zoning/page/6501/certificateofexemptionmay2.pdf",
+   "src_name": "City of Decatur, Certificate of Exemption form (PDF, revised April 2015)"
+  },
+  {
+   "h": "Irma showed how much trees matter here",
+   "p": "Tropical Storm Irma reached Decatur on a Monday in September 2017. The city reported more than 100 tree problems from that one storm. Crews cleared the main roads first and then moved to side streets, and the work was expected to run through the rest of the week. Three elementary schools and an early learning center were among the places without power. The report does not count damaged houses or roofs. Still, it shows that in Decatur a wind storm can be a tree problem as much as a shingle problem. Look at what hangs over your roof before you pay for a new one. Get limbs trimmed first, so falling wood and foot traffic do not mark new shingles. Check the city's tree rules before you remove a whole tree. After a storm, expect help to be slow if streets are blocked. Keep a tarp and your insurer's claim number handy, and take photos before anyone moves a fallen limb.",
+   "src": "https://decaturish.com/2017/09/decatur-deals-with-more-than-100-tree-issues-caused-by-hurricane-irma/",
+   "src_name": "Decaturish, September 2017 report on Irma tree damage"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "Ashland|CA",
+ "office": "Alameda County Public Works Agency, Building Inspection Department",
+ "src": "https://www.acpwa.org/acpwa-assets/docs/permits/forms-and-handouts/2023/QandA_Permit_Exemptions_2022-CBC.pdf",
+ "src_name": "Alameda County Public Works Agency, Permit Exemptions Q and A, 2022 code (PDF)",
+ "facts": [
+  "The county sheet covers building permits in unincorporated Alameda County.",
+  "The county says no building permit is needed to repair less than 200 square feet in total of a previously permitted roof.",
+  "The Building Inspection Department phone number is 510-670-5440."
+ ],
+ "faq": "Plan on a permit, because the only roof exemption on Alameda County's sheet is for repairs under 200 square feet in total on a previously permitted roof; the sheet does not discuss full replacement, so confirm at 510-670-5440.",
+ "notes": [
+  {
+   "h": "The county's 200 square foot line for roof repairs",
+   "p": "Ashland is not a city, so there is no city hall to call about a roof. Building permits come from the Alameda County Public Works Agency. Its question and answer sheet on permit exemptions has one entry on roofs. A building permit is not required to repair less than 200 square feet of roof, added up across the whole roof, if the roof was permitted before. Roofers price by the square, which is 100 square feet, so the limit is just under two squares. A few small patches in different spots count together. The words \"previously permitted\" matter too. If you bought the house with a newer roof or an addition, ask the county if a permit is on file. The sheet was written for the 2022 California code, which took effect on January 1, 2023, so check that the same limit still applies. Call Building Inspection at 510-670-5440, and have your address and the size of the repair ready.",
+   "src": "https://www.acpwa.org/acpwa-assets/docs/permits/forms-and-handouts/2023/QandA_Permit_Exemptions_2022-CBC.pdf",
+   "src_name": "Alameda County Public Works Agency, Permit Exemptions Q and A, 2022 code (PDF)"
+  },
+  {
+   "h": "County repair help names Ashland, but not roofs",
+   "p": "The Alameda County Healthy Homes Department lists Ashland as part of the service area for its Minor Home Repair Program. You must own and live in the home, and your household income must be at or below the federal limits. The 2025 brochure lists small plumbing, carpentry and electrical jobs, and mobile homes can be included. It does not mention roofs, so ask before you count on it for a leak. A second program, the Lead Hazard Repair Grant, is for homes built before 1978, with priority for those built before 1960. It is for low-income households, and in most cases a young child or a pregnant woman must live there or a young child must visit often. If your Ashland house is that old, ask about lead paint on the eaves and trim before a roofing crew disturbs it. The number for both programs is 510-567-8280. The brochure uses 2025 income limits, so ask for the current ones.",
+   "src": "https://dublin.ca.gov/DocumentCenter/View/39833/ACHHD---Fix-Your-Home-Brochure-Revised-2025",
+   "src_name": "Alameda County Healthy Homes Department, Fix Your Home brochure, 2025 (hosted by the City of Dublin)"
+  }
+ ]
+}

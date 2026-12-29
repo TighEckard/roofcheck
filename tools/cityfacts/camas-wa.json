@@ -1,0 +1,27 @@
+{
+ "key": "Camas|WA",
+ "office": "City of Camas Building Division",
+ "src": "https://www.cityofcamas.us/node/5921",
+ "src_name": "City of Camas, Building FAQs & Resources",
+ "facts": [
+  "Camas requires a permit for residential roof work.",
+  "The permit is generally issued the same day the application is submitted.",
+  "If the job includes structural changes or repair, you need a remodel, alteration or repair permit.",
+  "The permit email is permits@cityofcamas.us and the phone number is 360-817-1568."
+ ],
+ "faq": "Yes, Camas requires a permit for residential roofing, and the city says it is generally issued the same day you apply.",
+ "notes": [
+  {
+   "h": "Wind, snow and ice numbers for a Camas roof",
+   "p": "Camas publishes the design numbers its building staff use, and three of them matter for a roof. The design wind speed is 97 mph, measured as a 3-second gust, for ordinary buildings in Exposure B. The roof snow load is 25 pounds per square foot. For an ice shield under the roof covering, the city's table says no. The page lists the 2021 code set. So an ice barrier along the eaves is not a listed requirement here, unlike in many colder places. A bidder may still suggest one for a shady valley or a low slope. That can be a fair choice, but it should be priced as an extra and not described as a city rule. Ask for shingles with a wind rating that meets the 97 mph figure, and ask how many nails per shingle that rating needs. If you plan to switch to a heavier covering such as tile, ask the city whether the framing must be checked. Structural work needs a different permit from a plain reroof.",
+   "src": "https://cityofcamas.us/node/5951",
+   "src_name": "City of Camas, Building Construction Standards"
+  },
+  {
+   "h": "The January 2024 wind, snow and ice",
+   "p": "Two winter storms hit the Camas area within days in January 2024. The first came on January 13 with snow and hard wind. The city of Camas reported many trees down, a number of closed roads and a lot of burst pipes. At a house fire outside the city that afternoon, it was about 16 degrees, with gusts to 40 mph. Gusts passed 50 mph closer to the Columbia River Gorge. A second storm brought ice across Clark County on January 16. City offices stayed closed through January 18. Most Camas residents kept their power through the worst of it. The local report does not describe roof damage in Camas, but downed trees and frozen pipes are both reasons to check a house from the top down. Look for branches that rub the roof and for broken or shifted shingles below them. In the attic, a stain may come from a pipe and not from the roof, so find the source before you pay for roof work.",
+   "src": "https://origin.camaspostrecord.com/news/2024/jan/18/storms-bring-freezing-wind-ice-and-snow-to-camas-washougal/",
+   "src_name": "Camas-Washougal Post-Record, January 18, 2024"
+  }
+ ]
+}
