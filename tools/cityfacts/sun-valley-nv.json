@@ -1,0 +1,34 @@
+{
+ "key": "Sun Valley|NV",
+ "office": "Washoe County Building Program",
+ "src": "https://www.washoecounty.gov/building/Files_2020/REROOF-2020.pdf",
+ "src_name": "Washoe County Building Program, Reroof Permit Application",
+ "facts": [
+  "Washoe County has a reroof permit application that asks for the roofing material, its weight and the number of existing layers.",
+  "Engineering may be required when the roofing weighs more than 8 pounds per square foot.",
+  "Written approval is needed when the home is in an active homeowners association.",
+  "An owner-builder permit is only for a primary residence.",
+  "Permits expire 18 months after they are issued, and inspections must be requested at least one day ahead."
+ ],
+ "faq": "Washoe County, which covers unincorporated Sun Valley, handles roof replacement through its reroof permit application; for a manufactured home, ask the Nevada Housing Division's Manufactured Housing section first.",
+ "notes": [
+  {
+   "h": "Manufactured homes follow a state roof form",
+   "p": "First find out what kind of house you own, because it changes who checks the roof. Nevada's Housing Division has a Manufactured Housing section with its own inspectors and its own form for roof work. The form, revised in February 2025, makes the roofing company swear to the parts that an inspector cannot see later. It lists the permit number, the company's state manufactured housing license number, the sheathing, the underlayment and the fasteners. Old roofing must come off completely, since only one layer is allowed. If the new covering is heavier than the old one, an engineer has to be involved. The form warns that the added weight of a second layer can cancel the home's certification. So a cheap quote to go over the top is a red flag on this type of house. Ask bidders for that state license number, not just a general contractor license. Call the state office before work starts, and keep a signed copy of the form.",
+   "src": "https://housing.nv.gov/uploadedFiles/housingnewnvgov/Content/ManfHousing/PIP/PIP%20208%20Affidavit%20of%20Roof%20Sheathing.pdf",
+   "src_name": "Nevada Housing Division, Manufactured Housing, PIP 208 Roof Sheathing Affidavit"
+  },
+  {
+   "h": "Built for 120 mph and a real snow load",
+   "p": "Washoe County sets its design wind speed for homes at 120 mph and marks the area as a special wind region. That is the figure to have in mind when you read a shingle wrapper. Ask for the wind rating in writing, and for the nail count and starter strip that the maker requires to reach it. Snow is the other half. The county table gives a ground snow load of 43 pounds per square foot at both 4,500 and 5,000 feet, and the roof itself must be designed for at least 29. Above 5,000 feet the numbers start to climb, and faster on the west side of US 395 than on the east. An ice barrier becomes a must above 5,300 feet. Look up the elevation of your own lot, since a hillside street can sit well above the valley floor. Below the line, ice barrier along the eaves is still a fair extra to price if you have had icicles or stained soffits.",
+   "src": "https://washoecounty.gov/building/getting_started/Construction_Design_Requirements.php",
+   "src_name": "Washoe County Building Program, Construction Design Requirements"
+  },
+  {
+   "h": "Weight, layers and an 18-month clock",
+   "p": "The county's reroof application is short, but its questions tell you what to settle early. It wants the type of roofing, the number of layers already in place, and the weight per square foot. Past 8 pounds per square foot, the county may ask for engineering, so a switch from shingles to heavy tile can add a step and a bill. Get the weight from the product sheet before you fall for a sample. If your home is in an active homeowners association, you need its approval in writing. Permits run out 18 months after issue with no grace period, and it is up to the permit holder to renew. The county is also frank about its visits: they are limited spot checks and do not certify that all of the work meets code. That puts more weight on your own records. Ask for photos of the bare deck, the underlayment and the flashing, and link the last payment to a passed final inspection.",
+   "src": "https://www.washoecounty.gov/building/Files_2020/REROOF-2020.pdf",
+   "src_name": "Washoe County Building Program, Reroof Permit Application"
+  }
+ ]
+}

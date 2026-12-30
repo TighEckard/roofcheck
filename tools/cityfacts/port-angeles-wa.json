@@ -1,0 +1,26 @@
+{
+ "key": "Port Angeles|WA",
+ "office": "City of Port Angeles",
+ "src": "https://www.cityofpa.us/m/faq?cat=27",
+ "src_name": "City of Port Angeles, Permit FAQs",
+ "facts": [
+  "The city lists roofing and siding replacements among its over-the-counter permit applications.",
+  "Residential re-roofs are given as an example of a Type 0, or over-the-counter, permit.",
+  "A permit is generally required for structural, electrical, mechanical or plumbing changes to a home."
+ ],
+ "faq": "Yes, plan on one: the City of Port Angeles lists roofing replacements and residential re-roofs among its over-the-counter permits.",
+ "notes": [
+  {
+   "h": "Mountain wave winds in December 2018",
+   "p": "Wind in Port Angeles does not only come off the water. In mid-December 2018 the National Weather Service described gusts of 60 to 65 mph in the Port Angeles area on a Friday morning and early afternoon, and tied them to a mountain wave coming off the Olympics. Two days later the city was still working to reconnect its last 100 customers. The county utility had about 1,609 customers out, mostly between Port Angeles and Joyce. The local paper mentioned trees landing on homes and vehicles, though it did not say which towns those homes were in. What can an owner take from this? Look hard at the slopes that face the mountains as well as those that face the water. Shingles that have lost their seal may lie flat again once the air is still, so ask an inspector to test a few tabs by hand. Have big trees near the house checked before winter. If a limb does come down, stay out of the rooms below it until someone has looked at the framing.",
+   "src": "https://www.peninsuladailynews.com/news/assessing-the-damage-port-angeles-others-adding-up-costs-of-wind-storm",
+   "src_name": "Peninsula Daily News, Assessing the damage: Port Angeles, others adding up costs of wind storm"
+  },
+  {
+   "h": "Six inches on the flats, three feet uphill",
+   "p": "How much snow your roof carries here depends a lot on your elevation. During the storm of February 9, 2019, reports from the Port Angeles flats ran from about 6 to 8 inches, while higher ground had 2 to 3 feet. Around 6,200 customers across the Peninsula lost power, and 1,124 in Clallam County were still waiting at 3:30 that afternoon. The report did not list any roof failures. Even so, a gap that wide means a neighbor's experience down the hill may tell you little about your own house. If you live higher up, ask the city or county what snow load applies at your address before you add solar panels or a heavier roof covering. Carports and patio covers deserve a look too, since they are often built lighter than the house. During a thaw, check ceilings along the outside walls for new stains. Clear snow from the ground with a roof rake if you must, and leave ladders in the garage while anything is icy.",
+   "src": "https://www.peninsuladailynews.com/2019/02/09/up-to-3-feet-of-snowfall-reported-in-middle-of-peninsula/",
+   "src_name": "Peninsula Daily News, Portions of North Olympic Peninsula hammered with several feet of snow"
+  }
+ ]
+}
