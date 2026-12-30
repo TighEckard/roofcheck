@@ -2324,7 +2324,7 @@ def hail_rank_page():
 
 # ------------------------------------------------------------------ housing age and values (tools/census.json, made by tools/censusstats.py in Actions)
 _CP = os.path.join(ROOT, "tools", "census.json")
-CENSUS = json.loads(open(_CP, encoding="utf-8").read().replace("Ca\u00c3\u00b1ada", "Ca\u00f1ada")) if os.path.exists(_CP) else None  # Census file has the name double-encoded
+CENSUS = json.loads(open(_CP, encoding="utf-8").read().replace("Ca\\u00c3\\u00b1ada", "Ca\\u00f1ada")) if os.path.exists(_CP) else None  # Census file has the name double-encoded, as JSON escapes
 HOME_AGE_PATH = "/home-age-by-city/"
 ROOFDUE_PATH = "/is-my-roof-due/"
 NOW_YEAR = int((os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat())[:4])
