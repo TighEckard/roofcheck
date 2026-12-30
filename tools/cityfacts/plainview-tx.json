@@ -1,0 +1,29 @@
+{
+ "key": "Plainview|TX",
+ "office": "City of Plainview Building Inspections",
+ "src": "https://www.plainviewtx.org/DocumentCenter/View/6280/Roofing-Application-Permit",
+ "src_name": "City of Plainview, Roofing Application Permit (PDF, revised 10.21.2024)",
+ "facts": [
+  "The city has a separate permit application for roofing, and it covers residential and commercial property.",
+  "The form says all existing roof layers must be removed.",
+  "A building official must sign the form before the permit is valid, and the permit is good for 180 days.",
+  "The form calls for $100,000 in liability insurance on residential roofing work.",
+  "It asks for the number of squares, the deck type, the number of existing layers and where the old roof will be dumped.",
+  "It advises having vents inspected after the new roof is on, and notes a city rule on carbon monoxide detectors."
+ ],
+ "faq": "Plan on one: Plainview has its own roofing permit application that a building official must sign before it is valid, so confirm with the city's inspections office before work starts.",
+ "notes": [
+  {
+   "h": "The May 25, 2019 tornado on the north side",
+   "p": "On May 25, 2019, a tornado touched down at Plainview at 5:39 p.m. and lasted about five minutes. The National Weather Service in Lubbock rated it EF-2, with peak winds estimated at 110 to 132 mph. It was short and narrow, at 0.89 miles long and 100 yards wide. Damage began near the northbound I-27 off-ramp and North Columbia Street, where tin roofs came off storage buildings. The tornado then moved toward Fence Road and east near County Road 65, also called East 34th Street. Small outbuildings were destroyed, a mobile home sitting on a trailer was blown over, and a cell tower fell across the road. Up to 2,400 people lost power, and water covered several streets. The metal roofs on those storage buildings are the lesson for homeowners. If you have a metal roof on a shop, carport or barn, check the screws and the edges. Loose panels can fly off and hit the house. In that part of town, ask the seller if the roof was repaired after May 2019.",
+   "src": "https://www.weather.gov/lub/events-2019-20190525-tornadoes",
+   "src_name": "National Weather Service Lubbock, May 25, 2019 tornadoes"
+  },
+  {
+   "h": "The May 28, 2024 wind storm",
+   "p": "Plainview had a long spell of hard wind on the evening of May 28, 2024. The West Texas Mesonet station on the south side of town measured a top gust of 70 mph at 6:33 p.m. Severe gusts came and went there from 6:21 to 7:20 p.m., close to an hour. Several power poles were knocked down in and around the city. Near Aiken, also in Hale County, another station measured 77 mph at 6:58 p.m. The weather service page lists no roof damage in Plainview, so treat this as a date to check and not as proof of harm. The length of the storm matters. A shingle that comes loose in the first gust can be bent back and forth many times before the wind stops. Look for creases across the top of shingle tabs, and for missing pieces along the ridge and the edges. If your roof was on before that night and has creased tabs, take photos and ask your insurer whether a claim from May 2024 is still open to you.",
+   "src": "https://www.weather.gov/lub/events-2024-20240528-storms",
+   "src_name": "National Weather Service Lubbock, May 28, 2024 storms"
+  }
+ ]
+}

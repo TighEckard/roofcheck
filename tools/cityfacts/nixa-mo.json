@@ -1,0 +1,33 @@
+{
+ "key": "Nixa|MO",
+ "office": "City of Nixa Building Permits",
+ "src": "https://www.nixa.com/residential/",
+ "src_name": "City of Nixa, Residential Building Permits",
+ "facts": [
+  "A note on the city's residential permits page says no permit is required for re-roofing. The same note covers water heaters, sinks, faucet fixtures and toilets.",
+  "Solar panels are treated differently: the city lists a separate Solar Installation Permit for them.",
+  "A new or replacement deck, any accessory structure and any storm shelter each need their own permit.",
+  "The number listed on the page is (417) 725-5850."
+ ],
+ "faq": "No, not for a plain reroof: Nixa's residential permits page says no permit is required for re-roofing, but call (417) 725-5850 first if the job also changes framing or adds solar panels.",
+ "notes": [
+  {
+   "h": "April 28, 2026: two rounds of hail in one day",
+   "p": "The April 28, 2026 hailstorm is best known for what it did to Springfield, where the weather service office measured hail 4 inches across. Nixa was on the smaller end, but it was hit too. The weather service table lists 1.75 inch hail 3 miles west-northwest of Nixa at 11:40 a.m. About two hours later, more hail came. Reports of 1 inch hail came from 2 miles west of town at 1:46 p.m., 1 mile northwest at 1:47 p.m., and Nixa itself at 1:48 p.m. The main storm was tracked through several counties, including Christian. These are spot reports, so hail on your street may have been larger or smaller. The table does suggest that homes west of town had the bigger stones. If your roof was up that day, write down both times and the address. An adjuster may ask which storm caused the marks. Do not let anyone use the Springfield hail size to describe your Nixa roof. Ask for photos of dents on your own vents and gutters.",
+   "src": "https://www.weather.gov/sgf/Hailstorm_April_28_2026",
+   "src_name": "National Weather Service Springfield, April 28, 2026 Hailstorm"
+  },
+  {
+   "h": "The December 2026 hail broke skylights",
+   "p": "Hail came back to Nixa on a Saturday in early December 2026. Local TV station KY3 reported on the Monday after, December 7, as roofs were being checked around town. At one home, hail broke two skylight windows. The family found broken glass across the living room and water on the furniture. The report gives no hail size. It does warn about storm chasers, meaning crews from outside the area who go door to door and push people to file claims. Some falsely say they are local. The report also mentions made-up damage and poor work. The advice was to check a company online, be wary of a Facebook page that is only weeks old, and ask for past local references before you sign. This matters more in Nixa because the city does not require a permit for a reroof, so you should not count on a city inspector to look at the job. If you have skylights, have the glass, frame and flashing checked along with the shingles, and ask how old each unit is.",
+   "src": "https://www.ky3.com/2026/12/07/roofers-inspect-hail-damage-after-saturday-storm-nixa-mo/",
+   "src_name": "KY3, Roofers inspect hail damage after Saturday storm in Nixa, Mo."
+  },
+  {
+   "h": "April 29, 2025: an 87 mph wind report",
+   "p": "Severe storms crossed southwest Missouri on the morning of April 29, 2025. The weather service page for that day has a table of wind reports, and Nixa is in it. The entry shows 87 mph at 9:27 a.m. It came from a member of the public, not from an official weather station, so treat it as a good clue and not as an exact reading. The table does not say what the wind did to roofs in Nixa. Still, wind near that speed can break the seal that holds one shingle to the next. A shingle can lift, lie back down and look fine from the yard. It may then come off in a much weaker storm. If your roof is older than spring 2025, ask for a hand check of the seal strips on the slopes that face the open side of your lot, plus the ridge and the edges. Look for a crease line near the top of the tabs. If you bought your home after that date, ask the seller if any shingles were replaced that spring.",
+   "src": "https://www.weather.gov/sgf/April29_2025_SevereThunderstorms",
+   "src_name": "National Weather Service Springfield, April 29, 2025 Severe Thunderstorms"
+  }
+ ]
+}

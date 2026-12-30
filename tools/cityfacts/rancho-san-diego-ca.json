@@ -1,0 +1,28 @@
+{
+ "key": "Rancho San Diego|CA",
+ "office": "County of San Diego Planning & Development Services",
+ "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds136.pdf",
+ "src_name": "County of San Diego, Building Self-Certification Program, form PDS 136 (revised August 22, 2025)",
+ "facts": [
+  "Rancho San Diego is unincorporated, so the county handles building permits.",
+  "The county's self-certification permit program accepts re-roofs on existing single-family houses when there are no structural changes.",
+  "The program's checklist calls for a Class A rated roof, with underlayment, flashing and covering installed to code.",
+  "A licensed contractor, engineer or architect signs off the inspections, and the county can still audit the job.",
+  "The permit counter listed on the form is at 5510 Overland Ave., Suite 110, San Diego, phone 858-565-5920."
+ ],
+ "faq": "San Diego County handles permits here and lists non-structural re-roofs among the permits in its self-certification program, which calls for a Class A roof; ask the permit counter at 858-565-5920 which route fits your job.",
+ "notes": [
+  {
+   "h": "The December 2020 Willow Fire put embers on a roof",
+   "p": "Rancho San Diego has seen a wind-driven fire reach its houses. On the night of Wednesday, December 2, 2020, a fire started around 10 p.m. in open land between Willow Glen Drive and Wind River Road, southeast of Valhalla High School. The San Diego Union-Tribune reported that Santa Ana winds pushed it west toward homes. It burned 30 acres, gutted one house and damaged six others. About 200 homes were threatened. It was fully contained by 6 p.m. the next day. Residents told the paper about flying embers. One bush in a front yard caught fire, and one roof began to smolder until a man climbed up and wet it down. That last detail is the lesson for a roof here. A 30-acre fire is small, yet embers still found a roof. Ask for a Class A covering, and ask how the open ends of tile, the vents and the gutters will be kept from catching embers. Clear dry leaves from valleys and gutters before the Santa Ana season. Do not plan on climbing up during a fire.",
+   "src": "https://www.pressreader.com/usa/san-diego-union-tribune/20201204/281646782710809",
+   "src_name": "The San Diego Union-Tribune, Rancho San Diego fire destroys home, damages six (December 4, 2020)"
+  },
+  {
+   "h": "Built in villages, starting in 1970",
+   "p": "Rancho San Diego was planned as a set of villages, not built one house at a time. The county's Valle de Oro Community Plan says work began in 1970 with Sweetwater Village West, which ended up with 1,022 homes on 260 acres. Cottonwood Village was much larger in area, with 1,972 homes on 789 acres. Sweetwater Village East and Avocado Village are named as other parts. The plan does not describe the roofs, and it gives no build dates for Cottonwood. Still, the pattern is useful. A house from the first village is more than 50 years old, so its roof has likely been redone at least once. Homes in one village may be close in age, so your neighbors' roofs could be wearing out along with yours. Ask what they found under the old covering. If the first roof was tile and is still there, ask for a look at the underlayment, because it can fail while the tile looks fine. Check any homeowner association rules on color and material before you order.",
+   "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/CP/Valle-De-Oro-CP.pdf",
+   "src_name": "County of San Diego, Valle de Oro Community Plan"
+  }
+ ]
+}

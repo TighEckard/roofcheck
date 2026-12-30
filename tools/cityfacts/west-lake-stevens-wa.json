@@ -1,0 +1,27 @@
+{
+ "key": "West Lake Stevens|WA",
+ "office": "City of Lake Stevens Permit Center",
+ "src": "https://lakestevenswa.gov/158",
+ "src_name": "City of Lake Stevens, Permit Center",
+ "facts": [
+  "For homes inside the City of Lake Stevens, lightweight roof or reroof covering has been exempt from residential building permits since March 15, 2024.",
+  "Lightweight means composition, metal or similar roofing that weighs under 4 pounds per square foot installed.",
+  "The city takes online applications for re-roofing work that does need a permit.",
+  "Applicants must be the owner, the owner's agent or a contractor licensed in Washington."
+ ],
+ "faq": "Often not: if your address is inside the City of Lake Stevens, home roofing under 4 pounds per square foot installed is exempt from a building permit, but confirm your address and roof weight with the Permit Center first.",
+ "notes": [
+  {
+   "h": "The city's design numbers: 110 mph wind, 25 pound roof snow",
+   "p": "West Lake Stevens is an older census name, so roof rules depend on which government covers your address. For homes in the City of Lake Stevens, a one-page city sheet lists the design values used with the 2021 building and residential codes. Wind speed is 110 mph, measured as a 3-second gust. Roof snow load is 25 pounds per square foot, and ground snow load is 20. Ice shield underlayment is marked no. The seismic category for homes is D2. These numbers let you test a bid. Ask for the shingle's wind rating in writing and compare it with 110 mph. If a bid adds ice and water membrane along the eaves, the city's sheet does not call for it, so ask what it is meant to do. It can still make sense in a valley or on a low slope. Weight matters too. If you plan to go from shingles to tile, or add solar panels, ask how the framing was checked with the 25 pound snow load on top.",
+   "src": "https://lakestevenswa.gov/DocumentCenter/View/13315/DRAFT_Design-Criteria-12-22",
+   "src_name": "City of Lake Stevens, Design and Geographical Design Criteria (2021 codes)"
+  },
+  {
+   "h": "Trees came down in the November 2022 windstorm",
+   "p": "A Friday night windstorm on November 4, 2022 brought trees down around Lake Stevens. FOX 13 Seattle, reporting the next day, said residents compared the noise to a war zone. Several trees blocked Vernon Road. A large evergreen was torn out by its roots off 99th Avenue NE. One giant tree landed on a house and was still lying there when the crew visited. The report gives no wind speed, no total for the trees and no details on the roof that was hit, so treat it as a record of the date and the streets. If you live near those roads, that date is a good one to ask about when you buy a house or file old repairs. An uprooted evergreen is a different problem from a snapped limb, since the whole trunk comes down. Look at the soil around tall trees after long rain. Fresh cracks or a lifted root plate mean you should call an arborist before you put money into new roofing. If a tree does land, take photos before anyone moves it.",
+   "src": "https://www.fox13seattle.com/news/residents-say-lake-stevens-sounded-like-war-zone-with-trees-coming-down-in-friday-night-storm",
+   "src_name": "FOX 13 Seattle, Lake Stevens sounded like \"war zone\" with trees coming down in Friday night storm"
+  }
+ ]
+}
