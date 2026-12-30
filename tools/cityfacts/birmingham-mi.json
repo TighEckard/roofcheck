@@ -1,0 +1,26 @@
+{
+ "key": "Birmingham|MI",
+ "office": "City of Birmingham Building Department, 248-530-1850",
+ "src": "https://bhamgov.org/about_birmingham/city_departments/building_department/frequently_asked_questions.php",
+ "src_name": "City of Birmingham, Building Department Frequently Asked Questions",
+ "facts": [
+  "The city says a new roof needs a building permit.",
+  "The city says repair of an existing roof also needs a building permit.",
+  "The Building Department answers permit questions at 248-530-1850."
+ ],
+ "faq": "Yes, the City of Birmingham says a new roof or the repair of an existing roof requires a building permit.",
+ "notes": [
+  {
+   "h": "Roof work in a local historic district",
+   "p": "Birmingham has several local historic districts, including Bates Street, Mill Pond and Shain Park. The Historic District Commission reviews proposed exterior work in them. The city's design guidelines say a certificate of appropriateness is needed before exterior work begins. That applies to every property in a local district, even if the house itself is not historic. For homes, the guidelines call for keeping the historic roof, dormers, gutters and chimney, including their materials. They accept that slate, wood shake and clay tile can be hard to find. A substitute may be considered if it closely matches the original. Changing the shape of the roof is not recommended, and neither are dormers of the wrong size or in the wrong place. One Bates Street example treats a wood shingle roof and a prominent dormer as features to preserve. Check your address with the city before you order materials.",
+   "src": "https://cms7files1.revize.com/birmingham/Birmingham%20Design%20Guidelines%20Summ_reduced%20image%20quality_FINAL_07-11-23.pdf",
+   "src_name": "City of Birmingham, Historic District Design Guidelines summary, July 2023"
+  },
+  {
+   "h": "Solar panels and rooftop equipment",
+   "p": "Birmingham's historic design guidelines also cover what goes on top of a roof. For homes, solar panels are recommended only in spots that do not damage, hide or draw attention away from historic features. Panels on a newer building that is not historic, such as a modern garage, can be acceptable if they are not placed in plain view. Panels in a conspicuous place that take away from a historic house or district are not recommended. Commercial buildings have their own advice. Rooftop equipment should not be visible from nearby buildings or from the public right-of-way. The roof's form or pitch should not be changed. These points matter if your property is in one of the city's local historic districts, where exterior work needs a certificate of appropriateness first. If you want both a new roof and solar panels, plan them together and show the city both parts.",
+   "src": "https://cms7files1.revize.com/birmingham/Birmingham%20Design%20Guidelines%20Summ_reduced%20image%20quality_FINAL_07-11-23.pdf",
+   "src_name": "City of Birmingham, Historic District Design Guidelines summary, July 2023"
+  }
+ ]
+}

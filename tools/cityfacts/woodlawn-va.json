@@ -1,0 +1,27 @@
+{
+ "key": "Woodlawn|VA",
+ "office": "Fairfax County Land Development Services, 703-222-0801",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County, When a permit is required",
+ "facts": [
+  "Fairfax County lists \"Replacement of roof shingles\" under residential work that does not need a permit.",
+  "Replacing less than 256 square feet (9 boards) of roof plywood is also on the no-permit list, unless the plywood must be fire rated, such as in townhomes.",
+  "Roof repairs are listed under miscellaneous residential work that does need a permit.",
+  "The county says its list is general guidance and not exhaustive."
+ ],
+ "faq": "Usually not for shingles alone: Fairfax County lists replacement of roof shingles as work that needs no permit, but it lists roof repairs as needing one, so call 703-222-0801 if your job goes beyond shingles.",
+ "notes": [
+  {
+   "h": "Roofs near the Woodlawn historic district",
+   "p": "Fairfax County has a historic overlay district around the Woodlawn estate and a Usonian house nearby. The county's design guidelines put it at about 639 acres in southeast Fairfax County. The roofs there are a real mix. The guidelines list hipped, gable, jerkinhead and flat shapes. Coverings include metal, slate, wood shake and asphalt shingles. The mansion has a jerkinhead roof, which is a gable with its tip clipped back. The Usonian house has a flat roof with a wide overhang. The county's Architectural Review Board reviews projects inside the district, but the guidelines say review is only required for work that needs a permit. Not every Woodlawn address is inside the boundary, so check the county map for yours. If you are inside it and your roof job needs a permit, ask about review before you order materials.",
+   "src": "https://ffxocr.virginiainteractive.org/sites/default/files/Assets/documents/PDF/2024-HOD-DG-Woodlawn.pdf",
+   "src_name": "Fairfax County, Woodlawn Historic Overlay District Design Guidelines (2024)"
+  },
+  {
+   "h": "County repair help, and its limits for roof work",
+   "p": "Fairfax County runs a Home Repair for the Elderly Program that is free to homeowners who qualify. You must live in the county and own and live in the home. You must also be 62 or older, have a disability, or have a family member with a disability living with you. The page lists an income limit of $66,750 for one person and $76,250 for two. A county crew gives up to one week of labor, with up to $1,000 in materials. This is help for small jobs, not a new roof. The page does not mention roofs at all. It rules out emergency repairs, work that needs more than a six-foot ladder, and jobs that need a building permit. It does list gutter and downspout repair on homes of one story. The page was last modified in March 2026. Call 703-246-5179 to confirm the program is open and the limits are current.",
+   "src": "https://www.fairfaxcounty.gov/housing/home-repair-elderly-program",
+   "src_name": "Fairfax County, Home Repair for the Elderly Program"
+  }
+ ]
+}

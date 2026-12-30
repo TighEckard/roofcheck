@@ -1,0 +1,25 @@
+{
+ "key": "East Millcreek|UT",
+ "office": "Millcreek Building Department (East Millcreek is part of Millcreek city)",
+ "src": "https://millcreekut.gov/m/faq?cat=20",
+ "src_name": "City of Millcreek, Building Department FAQs",
+ "facts": [
+  "The city says a separate demolition permit is required if you are removing the roof, floor system, bearing walls or exterior walls.",
+  "If work needs a permit and you do not get one, the city may stop the job and may double the permit fees."
+ ],
+ "faq": "The page does not say whether a simple shingle replacement needs a permit, only that removing the roof itself calls for a separate demolition permit; call the Millcreek Building Department before work starts.",
+ "notes": [
+  {
+   "h": "Snow, wind and ice numbers for Millcreek",
+   "p": "East Millcreek is part of the city of Millcreek, so the city's design numbers apply here. The city lists a ground snow load of 28 pounds per square foot at an elevation of 4,239 feet. A note says the figure applies at and below that height, with a tolerance of 100 feet. That detail matters on the east side, where the ground climbs toward the mountains. If your home sits higher, ask the city which snow load to use. The listed design wind speed is 115 mph. The city does not mark Millcreek as a special wind region. Weathering is rated severe. The table also says ice barrier underlayment is required. This is a layer under the shingles that helps stop water when ice builds up at the roof edge. Ask for it by name on your quote, and ask how far up the roof it will go. If you plan to switch to a heavier material such as tile, have someone check that the framing can carry it along with the snow.",
+   "src": "https://millcreekut.gov/DocumentCenter/View/3758/Millcreek-Climate-and-Geographic-Design-Criteria",
+   "src_name": "City of Millcreek, Climate and Geographic Design Criteria"
+  },
+  {
+   "h": "Wildfire map for the eastern neighborhoods",
+   "p": "Some homes on Millcreek's east side are in the area where houses meet wildland. A city newsletter from the fall of 2025 names Olympus Cove and Grandeur Peak. It says that, under a state law known as HB 48, Millcreek must adopt its own map of this area. New construction and remodels inside the mapped area would have to follow the 2006 Utah Wildland Urban Interface Code. The newsletter lists three kinds of steps: clear space around the home, building materials that resist ignition, and care of plants and trees. The state also has a separate map of high-risk areas, and residents can check whether their property is likely to be on it. The newsletter does not give any rules for roofs, and it does not say if a new roof counts as a remodel. Ask the city about both before you choose a material. The notice is from 2025, so also ask whether the city map is now final and whether your address is on it.",
+   "src": "https://www.millcreekut.gov/DocumentCenter/View/5792/Wildland-Urban-Interface-map-will-soon-require-mitigation-planning-in-Millcreek-eastern-neighborhoods",
+   "src_name": "City of Millcreek, Wildland Urban Interface map newsletter"
+  }
+ ]
+}

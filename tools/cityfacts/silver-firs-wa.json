@@ -1,0 +1,27 @@
+{
+ "key": "Silver Firs|WA",
+ "office": "Snohomish County Planning and Development Services",
+ "src": "https://snohomishcountywa.gov/DocumentCenter/View/8072/74---Exemptions-Common-Permit-Exemptions-PDF?bidId=",
+ "src_name": "Snohomish County Planning and Development Services, Assistance Bulletin #74: Common Building Permit Exemptions",
+ "facts": [
+  "Silver Firs is unincorporated, so Snohomish County handles its building permits.",
+  "The county bulletin lists a residential overlay as exempt if the roof ends up with no more than 2 total layers.",
+  "A tear-off and replacement is also listed as exempt if it uses the same type of roofing and the roof sheathing is not removed or replaced.",
+  "The bulletin was revised in February 2025. The county number on it is 425-388-3311."
+ ],
+ "faq": "Often no: Snohomish County lists same-type residential re-roofs as exempt when the sheathing is not removed or replaced, and overlays when there are no more than 2 total layers, but its general permit page also lists re-roofs as needing a permit, so call 425-388-3311 to confirm.",
+ "notes": [
+  {
+   "h": "When a re-roof is exempt here",
+   "p": "Silver Firs has no city hall of its own, so county rules apply. Snohomish County's bulletin covers only land in unincorporated areas, not land inside city limits. It gives two re-roof cases that do not need a building permit. The first is an overlay on a residential structure, as long as the roof has no more than 2 total layers of roofing. The second is a tear-off and replacement with the same type of roofing, as long as the roof sheathing is not removed or replaced. That last condition matters. If the crew opens the roof and finds rotten sheathing that must come out, the job no longer fits the exemption as written. A switch to a different type of roofing does not fit it either. The version we read was revised in February 2025. Before work starts, call the county at 425-388-3311 and describe the job. Ask what to do if bad sheathing turns up partway through.",
+   "src": "https://snohomishcountywa.gov/DocumentCenter/View/8072/74---Exemptions-Common-Permit-Exemptions-PDF?bidId=",
+   "src_name": "Snohomish County Planning and Development Services, Assistance Bulletin #74: Common Building Permit Exemptions"
+  },
+  {
+   "h": "The November 2024 windstorm",
+   "p": "A strong windstorm hit Snohomish County on Tuesday, November 19, 2024, and lasted into the night. The Everett newspaper reported peak winds of 48 mph at Paine Field and 49 mph at Arlington Airport. The report does not give a reading for Silver Firs. The county's public utility district had about 135,000 customers without power around midnight. More than 42,000 were still out at 4:30 p.m. the next day. Falling trees did some of the worst damage to homes. In Everett, a tree came down on a two-unit townhome at about 7:30 p.m. and crushed the roof over a bedroom. No one was hurt there. In Lake Stevens, another tree broke through an apartment window. These numbers show that a storm does not need extreme local gusts to break a roof when tall trees stand close by. After a storm like this, look for fallen limbs, lifted shingles and new ceiling stains, and take dated photos.",
+   "src": "https://www.heraldnet.com/news/it-almost-killed-me-bomb-cyclone-wreaks-havoc-in-snohomish-county/",
+   "src_name": "The Daily Herald (Everett), bomb cyclone report, November 20, 2024"
+  }
+ ]
+}

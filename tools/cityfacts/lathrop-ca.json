@@ -1,0 +1,27 @@
+{
+ "key": "Lathrop|CA",
+ "office": "City of Lathrop Building Department",
+ "src": "https://www.ci.lathrop.ca.us/sites/default/files/fileattachments/building_department/page/28811/residential_re-roof_permit_requirements.pdf",
+ "src_name": "City of Lathrop Building Department, Residential Re-Roof Permit Requirements",
+ "facts": [
+  "A permit is required for all re-roof projects, including full tear-offs and new layers over an existing roof.",
+  "The application must give the original roofing material, the number of layers, and whether the job is a tear-off or an overlay.",
+  "A signed CF1R energy form goes in with the application. The installer completes a CF2R form at final inspection.",
+  "Cool roof rules can apply when more than 50% of the roof surface is replaced and the slope is at least 2:12."
+ ],
+ "faq": "Yes, the City of Lathrop requires a permit for all re-roof projects, including tear-offs and added layers over an existing roof.",
+ "notes": [
+  {
+   "h": "Cool roof rules for new shingles or tile",
+   "p": "Lathrop's re-roof handout includes the state energy rules for roofs. They come into play when more than 50% of the roof surface is replaced and the slope is at least 2:12. The numbers depend on weight. Lighter products under 5 pounds per square foot, such as asphalt shingles, need an aged solar reflectance of 0.20 and a thermal emittance of 0.75. An SRI of 16 also works. Heavier products, such as concrete or clay tile, need 0.15 and 0.75, or an SRI of 10. The product must be tested and labeled by the Cool Roof Rating Council. The handout also lists other ways to comply. One is roof or ceiling insulation of at least R-38. Others include a radiant barrier, or having no ducts in the attic. Ask which path your estimate uses, because it can change the shingle colors you can pick. State energy rules get updated, so confirm the current numbers with the city.",
+   "src": "https://www.ci.lathrop.ca.us/sites/default/files/fileattachments/building_department/page/28811/residential_re-roof_permit_requirements.pdf",
+   "src_name": "City of Lathrop Building Department, Residential Re-Roof Permit Requirements"
+  },
+  {
+   "h": "Local wind and design values",
+   "p": "Lathrop publishes the design values that builders must use in the city. The ultimate design wind speed is 93 mph. The wind exposure is Category C. The city allows the milder Category B for homes only when an engineering study supports it, or for a master plan housing development. The city is in Seismic Category D, so earthquake forces count in design as well. It is in Climate Zone 12 for energy rules. The sheet also says Lathrop is not inside a designated Wildland Urban Interface area. It does not list a snow load. These values matter most when a roof job touches the structure. A move from light shingles to heavy tile is one example, since the added weight affects the framing and the earthquake design. Ask who will check the framing before you agree to a heavier roof. For any roof, ask for the wind rating of the product and the nailing pattern in writing.",
+   "src": "https://www.ci.lathrop.ca.us/sites/default/files/fileattachments/building_department/page/28811/building_code_and_structural_design_criteria.pdf",
+   "src_name": "City of Lathrop Building Department, Building Code and Structural Design Criteria"
+  }
+ ]
+}

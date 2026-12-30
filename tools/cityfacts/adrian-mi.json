@@ -1,0 +1,26 @@
+{
+ "key": "Adrian|MI",
+ "office": "City of Adrian Inspection Department, 517-264-4814",
+ "src": "https://adriancity.com/departments/community_development/construction_inspection.php",
+ "src_name": "City of Adrian, Construction Inspection",
+ "facts": [
+  "The city has a separate building permit application form for roofing.",
+  "The city also posts a roofing handout.",
+  "Inspections are scheduled through the Inspection Department at 517-264-4814."
+ ],
+ "faq": "The page does not say outright, but the city has a building permit application just for roofing; call the Inspection Department at 517-264-4814 to confirm.",
+ "notes": [
+  {
+   "h": "When the old shingles must come off",
+   "p": "Adrian's Building Department gives out a roofing handout. It reprints part of the Michigan residential code, 2015 edition. The handout explains when new roofing can go over old roofing and when it cannot. A new layer is not allowed if the old roof is soaked with water or too worn to be a sound base. It is not allowed over slate, clay, cement or asbestos-cement tile. It is also not allowed if the roof already has two or more layers of any covering. A full replacement means taking the old layers down to the roof deck. There is one exception for ice protection. If an ice barrier is already stuck to the deck, it may stay, and another ice barrier layer can be added over it. Codes are updated over time, so ask the city which edition applies now. Before you compare prices, find out how many layers your roof has.",
+   "src": "https://cms8.revize.com/revize/adrianmi/Document%20Center/Department/Community%20Development/Construction%20Inspection/Handouts/Roofing.pdf",
+   "src_name": "City of Adrian Building/Inspection Department, Roofing handout"
+  },
+  {
+   "h": "Forms to check before a roof job",
+   "p": "Adrian keeps its building forms on one Construction Inspection page. Roofing has its own building permit application, separate from the general one. The same page links to a roofing handout. It also links to a certificate of appropriateness application for the Historic District Commission. The page does not explain which roof jobs need that certificate, so owners of older homes should ask before they choose materials. The page does not print fees either. It says the fee schedules are in the individual applications, and that they were updated in June 2022. Ask the city whether those amounts are still current. To schedule an inspection, call the Inspection Department at 517-264-4814. City Hall is open Monday to Friday, 8:00 a.m. to 4:30 p.m. Before work begins, agree on who will file the roofing form and who will call for the inspection.",
+   "src": "https://adriancity.com/departments/community_development/construction_inspection.php",
+   "src_name": "City of Adrian, Construction Inspection"
+  }
+ ]
+}
