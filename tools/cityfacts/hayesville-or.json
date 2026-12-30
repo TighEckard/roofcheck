@@ -1,0 +1,33 @@
+{
+ "key": "Hayesville|OR",
+ "office": "Marion County Building Inspection",
+ "src": "https://www.co.marion.or.us/PW/BuildingInspection/Documents/do_i_need_a_structural_permit.pdf",
+ "src_name": "Marion County Building Inspection, Do I Need a Structural Permit?",
+ "facts": [
+  "Hayesville is unincorporated, so Marion County handles building permits there.",
+  "The county lists a permit as needed when all of the old roofing comes off and new sheathing is installed.",
+  "The county also lists a permit as needed for a reroof in a wildfire hazard zone.",
+  "Replacing roofing is on the county's no-permit list only within a weight limit, and only where the roof is not required to be fire resistant."
+ ],
+ "faq": "Marion County, which covers unincorporated Hayesville, says you need a permit if all the old roofing is removed and new sheathing is installed, or if you reroof in a wildfire hazard zone; some lighter replacements are on its no-permit list.",
+ "notes": [
+  {
+   "h": "New sheathing is the line to watch",
+   "p": "Hayesville sits next to Salem but is not part of a city, so Marion County is the place to ask about permits. Give your address when you call, because homes nearby may fall under Salem instead. The county has a handout that sorts common jobs. A structural permit is needed when all of the old roofing is taken off and new sheathing goes on. One is also needed for a reroof in a wildfire hazard zone. On the other side, the handout lets you replace roofing without a permit if the new material weighs no more than 30 percent of the live load the roof was designed to carry, and if the roof is not required to be fire resistant. That weight test matters most when someone wants to change from light shingles to tile, or to add another layer. Ask your roofer for the weight per square foot of the new product. If you do not know what your roof was designed for, let the county or an engineer settle it. The handout shows no date, so confirm that it is still current.",
+   "src": "https://www.co.marion.or.us/PW/BuildingInspection/Documents/do_i_need_a_structural_permit.pdf",
+   "src_name": "Marion County Building Inspection, Do I Need a Structural Permit?"
+  },
+  {
+   "h": "Snow load is looked up by address",
+   "p": "Marion County does not print one snow number for every house. Its design information sheet, revised in September 2021, sends people to an online lookup tool to find the design snow load for a site. That makes sense in a county that runs from the valley floor to the mountains. The same sheet gives wind speeds from the state structural code. For Risk Category II, the group that covers most ordinary buildings, it lists 98 mph. The codes named on the sheet may have been replaced since 2021, so ask the county which edition applies today. For most homes with a simple shingle swap, these numbers stay in the background. They matter when you change to a heavier material, remove a wall or post under the roof, add solar panels, or build a covered patio. In those cases ask who will check the framing, and get the snow and wind figures they used in writing. Keep that page with your house papers for the next owner or the next roof.",
+   "src": "https://www.co.marion.or.us/PW/BuildingInspection/Documents/Building%20Codes%20and%20Design%20Information%20for%20Marion%20County%20Oregon%202021.pdf",
+   "src_name": "Marion County, Building Codes and Design Information for Marion County Oregon"
+  },
+  {
+   "h": "A December 2025 windstorm next door in Keizer",
+   "p": "In mid-December 2025, an overnight windstorm hit Keizer, which is close to Hayesville. The Keizertimes reported that local crews went to 14 storm calls across Salem and Keizer. A tree fell on one house in Keizer, and a fir came down across a road and took power lines with it. All Salem Electric customers in Keizer lost power around 1 a.m. The report does not mention Hayesville, and it gives no wind speeds, so treat it as a picture of the area and not a record of your street. Tall firs near a house deserve attention before winter. An arborist can tell you if one is leaning, rotting or shedding large limbs. On the roof side, clear needles out of the valleys and gutters in the fall so rain can drain. If a tree does hit your home, wait for the utility to deal with any wire, then have the rafters checked along with the shingles. A tarp only buys time.",
+   "src": "https://www.keizertimes.com/2025/12/17/keizer-recovers-from-overnight-windstorm-that-cut-power-downed-trees/",
+   "src_name": "Keizertimes, Keizer recovers from overnight windstorm that cut power, downed trees"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "key": "Eastmont|WA",
+ "office": "Snohomish County Planning and Development Services",
+ "src": "https://snohomishcountywa.gov/DocumentCenter/View/8072/74---Exemptions-Common-Permit-Exemptions-PDF?bidId=",
+ "src_name": "Snohomish County Planning and Development Services, Assistance Bulletin 74: Common Building Permit Exemptions",
+ "facts": [
+  "Eastmont is unincorporated, so Snohomish County handles building permits there.",
+  "The county lists tear-off and replacement with the same type of roofing as exempt from a building permit, as long as the roof sheathing is not removed or replaced.",
+  "A residential overlay is also on the exempt list if the roof ends up with no more than 2 total layers.",
+  "The bulletin says other permits may still be needed, and a flood hazard permit is still required in a flood hazard zone."
+ ],
+ "faq": "Snohomish County's bulletin says a re-roof with the same type of material is exempt from a building permit if the roof sheathing is not removed or replaced, but other permits can still apply, such as in a flood hazard zone.",
+ "notes": [
+  {
+   "h": "Bad sheathing can change the permit answer",
+   "p": "Eastmont is not a city, so its roof rules come from Snohomish County. The county's Assistance Bulletin 74, revised in February 2025, lists common jobs that are exempt from a building permit. A tear-off and re-roof with the same type of material is on the list, but only if the roof sheathing is not removed or replaced. Sheathing is the wood deck under the shingles. That matters because nobody can see all of it until the old roof is off. If your crew finds rot halfway through the job, the exemption may no longer fit. Settle this before work starts. Ask the roofer to look at the deck from inside the attic, and to write down who will call the county if boards need replacing. A switch to a different kind of roofing is also outside the wording of that exemption. The bulletin is only a guide, and it warns that a flood hazard permit is still needed in a flood hazard zone. The county can check your address.",
+   "src": "https://snohomishcountywa.gov/DocumentCenter/View/8072/74---Exemptions-Common-Permit-Exemptions-PDF?bidId=",
+   "src_name": "Snohomish County Planning and Development Services, Assistance Bulletin 74: Common Building Permit Exemptions"
+  },
+  {
+   "h": "Snow and wind numbers in the county code",
+   "p": "Snohomish County sets its own design numbers for houses, and they cover unincorporated places like Eastmont. The county's changes to the residential code say the roof snow load used in design cannot be less than 25 pounds per square foot. They also set a wind speed of 110 mph for homes designed with the standard code tables. These are design figures, not a record of weather at your address. You will not need them for every shingle job. They matter when the weight or shape of the roof changes. Moving from light shingles to tile, adding solar panels, or framing a new porch roof all put new demands on the structure. Ask who has checked that the framing can take the load, and ask for that answer in writing. For a plain re-roof, ask which nailing pattern the shingle maker requires for its wind rating. Then ask for photos of the nailing before the next rows cover it.",
+   "src": "https://snohomish.county.codes/SCC/30.52F_Part300",
+   "src_name": "Snohomish County Code, Chapter 30.52F Part 300, Amendments to the International Residential Code"
+  }
+ ]
+}

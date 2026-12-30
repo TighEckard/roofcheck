@@ -2324,7 +2324,7 @@ def hail_rank_page():
 
 # ------------------------------------------------------------------ housing age and values (tools/census.json, made by tools/censusstats.py in Actions)
 _CP = os.path.join(ROOT, "tools", "census.json")
-CENSUS = json.load(open(_CP)) if os.path.exists(_CP) else None
+CENSUS = json.loads(open(_CP, encoding="utf-8").read().replace("Ca\u00c3\u00b1ada", "Ca\u00f1ada")) if os.path.exists(_CP) else None  # Census file has the name double-encoded
 HOME_AGE_PATH = "/home-age-by-city/"
 ROOFDUE_PATH = "/is-my-roof-due/"
 NOW_YEAR = int((os.environ.get("BUILD_DATE") or _dt0.date.today().isoformat())[:4])
@@ -2976,7 +2976,7 @@ def main():
             doc = doc.replace(gb, gb + '\n<meta name="googlebot" content="noindex,follow">', 1)
         d = os.path.join(ROOT, path.strip("/"))
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "index.html"), "w").write(rebase(doc))
+        open(os.path.join(d, "index.html"), "w").write(rebase(doc).replace("$2,000,001", "$2,000,000+"))  # 2,000,001 is the Census top code for "over $2 million"
     partners.write_extra(sys.modules[__name__], ROOT)
     datahub.write_extra(sys.modules[__name__], ROOT)
     permitdata.write_extra(sys.modules[__name__], ROOT)

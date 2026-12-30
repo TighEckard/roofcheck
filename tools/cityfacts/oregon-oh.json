@@ -1,0 +1,34 @@
+{
+ "key": "Oregon|OH",
+ "office": "City of Oregon Building & Zoning Inspection",
+ "src": "https://oregonohio.org/departments/faqs/",
+ "src_name": "City of Oregon, Ohio, FAQs",
+ "facts": [
+  "The city's FAQ page lists re-shingling a roof among work that typically does not require a permit.",
+  "The same page says a permit is required for all major repairs, alterations, new buildings and additions.",
+  "The old roofing must come off first if the roof already has two or more layers of any type of roofing.",
+  "It must also come off if it is water-soaked or too worn to be a sound base, or if it is wood shake, slate, clay or cement tile.",
+  "The page gives 419-698-7071 as the Building Department phone number."
+ ],
+ "faq": "The City of Oregon says re-shingling a roof typically does not require a permit, but major repairs and alterations do, so call the Building Department at 419-698-7071 to confirm for your job.",
+ "notes": [
+  {
+   "h": "June 15, 2023: hail by the bay",
+   "p": "Severe storms crossed the Toledo area on the evening of June 15, 2023. The National Weather Service page for that day lists hail of about 1.75 inches at a spot 2 miles east-northeast of Oregon at 6:10 PM. The size was an estimate. Larger hail was reported nearby, including 2.50 inches at Harbor View. The worst wind was in the Point Place area of Toledo, not in Oregon. A tornado there was given a preliminary EF2 rating, with peak winds of about 130 mph, and roofs were reported ripped off buildings. The page also describes a weaker EF0 tornado that came ashore near Maumee Bay State Park. If your roof was already in place that day, it is fair to ask whether anyone has checked it since. Hail bruises can loosen the grit on a shingle without causing a leak right away. Ask for close photos of each slope, not just one side. Your insurer can tell you whether a claim for an older storm is still possible.",
+   "src": "https://www.weather.gov/cle/event_20230615_severe",
+   "src_name": "National Weather Service Cleveland, June 15, 2023 severe weather event"
+  },
+  {
+   "h": "Count the layers before you get prices",
+   "p": "Oregon's city FAQ page has a rule that can change the price of a new roof. If the house already has two or more layers of any type of roofing, the old layers must be removed before new roofing goes on. The page also says re-shingling typically does not need a permit, while major repairs and alterations do. So the simple job and the bigger job may be treated differently. Find out how many layers you have before you compare quotes. A roofer can often tell by lifting a shingle at the edge of the roof. Ask each bidder to write down the number of layers, the cost to haul them away, and a price per sheet for any bad wood found underneath. If the plan grows to include new framing or a changed roof shape, call the Building Department first. The page lists the number as 419-698-7071. Get the answer in writing if you can, and keep it with your contract.",
+   "src": "https://oregonohio.org/departments/faqs/",
+   "src_name": "City of Oregon, Ohio, FAQs"
+  },
+  {
+   "h": "County repair help that includes Oregon",
+   "p": "Homeowners in Oregon may have a place to ask for help with a failing roof. Lucas County runs a home repair effort called the Community Housing Impact and Preservation program, or CHIP. The county page says it works in partnership with the cities of Oregon and Maumee. It is for homeowners in Lucas County who meet income limits, and it does not cover the City of Toledo. Roofs are on the page's list of repairs that may be included, along with plumbing, electrical work, furnaces and other health and safety needs. The page did not give dollar amounts, and it did not say whether homeowner applications were open when we read it in December 2026. It does link to a pre-application form. Call the county before you count on this money, and ask about any waiting list. Do not sign a roofing contract first and hope to be paid back. If water is coming in now, ask what you can do to protect the house while you wait.",
+   "src": "https://lucascountyoh.gov/3741/CHIP-Program",
+   "src_name": "Lucas County, Ohio, CHIP Program"
+  }
+ ]
+}

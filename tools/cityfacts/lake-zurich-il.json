@@ -1,0 +1,28 @@
+{
+ "key": "Lake Zurich|IL",
+ "office": "Village of Lake Zurich",
+ "src": "https://lakezurich.org/DocumentCenter/View/12648/Roof-and-Siding-Application",
+ "src_name": "Village of Lake Zurich, Roof and Siding Application (Rev 1/26)",
+ "facts": [
+  "The village has a roof and siding permit application, and it lists a $58 permit fee for a residential roof.",
+  "New roofing may not go over a roof that already has two or more layers of any roof covering.",
+  "Ice and water shield, or an equal product, is required at all roof edges and valleys.",
+  "Contractors must be registered with the village.",
+  "An inspection is not required for a residential roof, but the applicant may ask for one."
+ ],
+ "faq": "Lake Zurich has a roof permit application with a $58 fee for a residential roof, so apply to the village before work starts.",
+ "notes": [
+  {
+   "h": "You can ask for an inspection, so ask",
+   "p": "Lake Zurich's roof form has a detail that is easy to miss. The village does not require an inspection for a residential roof, but the person applying can request one. The form, marked as revised in January 2026, asks for 48 hours of notice, and visits run Monday through Friday. If you would like a second set of eyes, tell your roofer before the job is booked, so the visit can be fitted into the work. Ask the village which stage it would look at. Much of what matters gets covered up on the first day. That includes the ice and water shield, which the village requires at all edges and valleys. The form says it must run from the roof's edge to at least 24 inches past the inside face of the exterior wall. On a house with deep eaves, one strip may not reach that far, so ask how many rows the bid includes. Also count your layers. A roof with two or more coverings cannot get another on top, which means a tear-off belongs in the price.",
+   "src": "https://lakezurich.org/DocumentCenter/View/12648/Roof-and-Siding-Application",
+   "src_name": "Village of Lake Zurich, Roof and Siding Application (Rev 1/26)"
+  },
+  {
+   "h": "The snow and wind numbers behind your roof",
+   "p": "Lake Zurich sets its own local design figures in the village code. Section 8-4-3 amends the 2018 International Residential Code and fills in the table for local climate. The ground snow load is 30, and the wind design figure is 115. The table also answers yes on whether ice barrier underlayment is required. You will not need to do any math with these, but they give you good questions to ask. For wind, ask what rating the shingle carries, and what nail count and starter strip the maker calls for to reach it. For snow, think about weight. If you are moving from asphalt shingles to something heavier, such as tile or slate, ask whether an engineer should check the framing. Sagging ridges or cracked rafters should be looked at before new roofing goes on. The ice barrier answer tells you the village expects ice at the eaves. A membrane only limits the harm from an ice dam, though. Good attic insulation and clear vents help stop one from forming. Codes get updated, so confirm the current edition with the village.",
+   "src": "https://codelibrary.amlegal.com/codes/lakezurichil/latest/lakezurich_il/0-0-0-6166",
+   "src_name": "Village of Lake Zurich Municipal Code, Section 8-4-3, Residential Code amendments"
+  }
+ ]
+}

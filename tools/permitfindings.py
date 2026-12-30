@@ -153,6 +153,8 @@ READ = {
     "North Augusta|SC": ("yes", "require a building permit application"),
     "East Moline|IL": ("yes", "permit list includes roofing"), "Erie|CO": ("yes", "more than one square of roof covering"),
     "West Carson|CA": ("yes", "refers to a building permit for reroofing"),
+    "Rose Hill|VA": ("unclear", "as work that does not need a permit"), "Hayesville|OR": ("unclear", "only within a weight limit"),
+    "Socastee|SC": ("no", "does not apply to replacing shingles"), "Mill Creek|WA": ("no", "in-kind reroofing where the roof sheathing"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 
