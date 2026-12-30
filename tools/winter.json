@@ -1,5 +1,420 @@
 [
  {
+  "slug": "2026-12-29-high-wind-warning-los-angeles-oxnard-ca",
+  "event": "High Wind Warning",
+  "office": "Los Angeles/Oxnard, CA",
+  "start": "2026-12-29T19:44:00-08:00",
+  "end": "2027-01-01T16:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT UNTIL 4 PM PST FRIDAY",
+  "counties": [
+   "Northern Ventura County Mountains",
+   "Eastern San Gabriel Mountains",
+   "Santa Lucia Mountains",
+   "San Luis Obispo County Interior Valleys",
+   "San Luis Obispo County Mountains",
+   "Santa Barbara County Southwestern Coast",
+   "Santa Ynez Mountains Western Range",
+   "Santa Barbara County Interior Mountains",
+   "Santa Susana Mountains",
+   "Interstate 5 Corridor",
+   "Western San Gabriel Mountains and Highway 14 Corridor",
+   "Western Antelope Valley Foothills",
+   "Eastern Antelope Valley Foothills",
+   "Antelope Valley"
+  ],
+  "cities": [
+   [
+    "Agoura Hills",
+    "CA"
+   ],
+   [
+    "Alhambra",
+    "CA"
+   ],
+   [
+    "Altadena",
+    "CA"
+   ],
+   [
+    "Arcadia",
+    "CA"
+   ],
+   [
+    "Atascadero",
+    "CA"
+   ],
+   [
+    "Azusa",
+    "CA"
+   ],
+   [
+    "Baldwin Park",
+    "CA"
+   ],
+   [
+    "Bell",
+    "CA"
+   ],
+   [
+    "Bell Gardens",
+    "CA"
+   ],
+   [
+    "Bellflower",
+    "CA"
+   ],
+   [
+    "Beverly Hills",
+    "CA"
+   ],
+   [
+    "Burbank",
+    "CA"
+   ],
+   [
+    "Calabasas",
+    "CA"
+   ],
+   [
+    "Camarillo",
+    "CA"
+   ],
+   [
+    "Carson",
+    "CA"
+   ],
+   [
+    "Cerritos",
+    "CA"
+   ],
+   [
+    "Claremont",
+    "CA"
+   ],
+   [
+    "Compton",
+    "CA"
+   ],
+   [
+    "Covina",
+    "CA"
+   ],
+   [
+    "Cudahy",
+    "CA"
+   ],
+   [
+    "Diamond Bar",
+    "CA"
+   ],
+   [
+    "Downey",
+    "CA"
+   ],
+   [
+    "Duarte",
+    "CA"
+   ],
+   [
+    "East Los Angeles",
+    "CA"
+   ],
+   [
+    "El Monte",
+    "CA"
+   ],
+   [
+    "Florence-Graham",
+    "CA"
+   ],
+   [
+    "Gardena",
+    "CA"
+   ],
+   [
+    "Glendale",
+    "CA"
+   ],
+   [
+    "Glendora",
+    "CA"
+   ],
+   [
+    "Goleta",
+    "CA"
+   ],
+   [
+    "Hacienda Heights",
+    "CA"
+   ],
+   [
+    "Hawthorne",
+    "CA"
+   ],
+   [
+    "Hermosa Beach",
+    "CA"
+   ],
+   [
+    "Huntington Park",
+    "CA"
+   ],
+   [
+    "Inglewood",
+    "CA"
+   ],
+   [
+    "Isla Vista",
+    "CA"
+   ],
+   [
+    "La Ca\u00f1ada Flintridge",
+    "CA"
+   ],
+   [
+    "La Crescenta-Montrose",
+    "CA"
+   ],
+   [
+    "La Mirada",
+    "CA"
+   ],
+   [
+    "La Puente",
+    "CA"
+   ],
+   [
+    "La Verne",
+    "CA"
+   ],
+   [
+    "Lakewood",
+    "CA"
+   ],
+   [
+    "Lancaster",
+    "CA"
+   ],
+   [
+    "Lawndale",
+    "CA"
+   ],
+   [
+    "Lennox",
+    "CA"
+   ],
+   [
+    "Lomita",
+    "CA"
+   ],
+   [
+    "Lompoc",
+    "CA"
+   ],
+   [
+    "Long Beach",
+    "CA"
+   ],
+   [
+    "Los Angeles",
+    "CA"
+   ],
+   [
+    "Lynwood",
+    "CA"
+   ],
+   [
+    "Manhattan Beach",
+    "CA"
+   ],
+   [
+    "Maywood",
+    "CA"
+   ],
+   [
+    "Monrovia",
+    "CA"
+   ],
+   [
+    "Montebello",
+    "CA"
+   ],
+   [
+    "Monterey Park",
+    "CA"
+   ],
+   [
+    "Moorpark",
+    "CA"
+   ],
+   [
+    "Norwalk",
+    "CA"
+   ],
+   [
+    "Orcutt",
+    "CA"
+   ],
+   [
+    "Oxnard",
+    "CA"
+   ],
+   [
+    "Palmdale",
+    "CA"
+   ],
+   [
+    "Paramount",
+    "CA"
+   ],
+   [
+    "Pasadena",
+    "CA"
+   ],
+   [
+    "Paso Robles",
+    "CA"
+   ],
+   [
+    "Pico Rivera",
+    "CA"
+   ],
+   [
+    "Pomona",
+    "CA"
+   ],
+   [
+    "Port Hueneme",
+    "CA"
+   ],
+   [
+    "Rancho Palos Verdes",
+    "CA"
+   ],
+   [
+    "Redondo Beach",
+    "CA"
+   ],
+   [
+    "Rosemead",
+    "CA"
+   ],
+   [
+    "Rowland Heights",
+    "CA"
+   ],
+   [
+    "San Dimas",
+    "CA"
+   ],
+   [
+    "San Gabriel",
+    "CA"
+   ],
+   [
+    "San Luis Obispo",
+    "CA"
+   ],
+   [
+    "Santa Barbara",
+    "CA"
+   ],
+   [
+    "Santa Clarita",
+    "CA"
+   ],
+   [
+    "Santa Maria",
+    "CA"
+   ],
+   [
+    "Santa Monica",
+    "CA"
+   ],
+   [
+    "Santa Paula",
+    "CA"
+   ],
+   [
+    "Simi Valley",
+    "CA"
+   ],
+   [
+    "South El Monte",
+    "CA"
+   ],
+   [
+    "South Gate",
+    "CA"
+   ],
+   [
+    "South Pasadena",
+    "CA"
+   ],
+   [
+    "South San Jose Hills",
+    "CA"
+   ],
+   [
+    "South Whittier",
+    "CA"
+   ],
+   [
+    "Temple City",
+    "CA"
+   ],
+   [
+    "Thousand Oaks",
+    "CA"
+   ],
+   [
+    "Torrance",
+    "CA"
+   ],
+   [
+    "Valinda",
+    "CA"
+   ],
+   [
+    "Ventura",
+    "CA"
+   ],
+   [
+    "West Carson",
+    "CA"
+   ],
+   [
+    "West Covina",
+    "CA"
+   ],
+   [
+    "West Puente Valley",
+    "CA"
+   ],
+   [
+    "West Whittier-Los Nietos",
+    "CA"
+   ],
+   [
+    "Whittier",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.003.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.002.2"
+  ],
+  "fips": [
+   "06037",
+   "06079",
+   "06083",
+   "06111"
+  ],
+  "wfo": "LOX",
+  "reports": []
+ },
+ {
   "slug": "2026-12-29-winter-storm-warning-reno-nv",
   "event": "Winter Storm Warning",
   "office": "Reno, NV",
@@ -45,7 +460,8 @@
    "32031",
    "32510"
   ],
-  "wfo": "REV"
+  "wfo": "REV",
+  "reports": []
  },
  {
   "slug": "2026-12-29-high-wind-warning-san-francisco-ca",
@@ -53,7 +469,7 @@
   "office": "San Francisco, CA",
   "start": "2026-12-29T13:00:00-08:00",
   "end": "2026-12-30T01:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 1 PM THIS AFTERNOON TO 1 AM PST WEDNESDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY",
   "counties": [
    "San Francisco",
    "Marin Coastal Range",
@@ -71,7 +487,8 @@
    "Northern Monterey Bay",
    "Southern Monterey Bay and Big Sur Coast",
    "Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
-   "Santa Lucia Mountains and Los Padres National Forest"
+   "Santa Lucia Mountains and Los Padres National Forest",
+   "Santa Clara Valley Including San Jose"
   ],
   "cities": [
    [
@@ -374,7 +791,9 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aab1ac7145e9a328067c60c92442e2b9d341a6d.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd64a530425cb279d0f40f6b115782c32f8e9414.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd64a530425cb279d0f40f6b115782c32f8e9414.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8fa795212b7170b0994b482ba3d67a898c08ff8.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8fa795212b7170b0994b482ba3d67a898c08ff8.001.2"
   ],
   "wfo": "MTR",
   "fips": [
@@ -392,6 +811,28 @@
   ],
   "reports": [
    {
+    "k": "gust",
+    "t": "2026-12-29T18:21:00",
+    "p": "2 E Santa Clara",
+    "c": "Santa Clara",
+    "s": "CA",
+    "v": 61.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300240-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-29T17:45:00",
+    "p": "SFO",
+    "c": "San Mateo",
+    "s": "CA",
+    "v": 60.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300218-KMTR-NWUS56-LSRMTR"
+   },
+   {
     "k": "damage",
     "t": "2026-12-29T13:07:00",
     "p": "5 N San Leandro",
@@ -401,9 +842,218 @@
     "est": false,
     "x": "Tree branch blocking the onramp from Keller Avenue to eastbound Interstate 580.",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292112-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T14:27:00",
+    "p": "3 N Napa",
+    "c": "Napa",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down blocking Silverado Trail at Hardman Avenue.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292305-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T15:02:00",
+    "p": "4 SE Lexington Hills",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down on Soquel San Jose Road south of Summit Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292323-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T15:08:00",
+    "p": "1 SW Fairview",
+    "c": "Alameda",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down blocking both lanes of Hansen Road at Oak Creek Place.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292322-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T15:11:00",
+    "p": "2 NW Occidental",
+    "c": "Sonoma",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down blocking all lanes of Hampton Road at East Avenue.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292324-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T15:26:00",
+    "p": "1 S Millbrae",
+    "c": "San Mateo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branch blocking a lane of southbound Interstate 280 at Trousdale Drive.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292338-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T15:59:00",
+    "p": "3 S Occidental",
+    "c": "Sonoma",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down blocking the eastbound lane of Bodega Highway at Freestone Valley Ford Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300026-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:01:00",
+    "p": "5 N Yountville",
+    "c": "Napa",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree downed blocking northbound Silverado Trail north of Oakville Cross Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300019-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:02:00",
+    "p": "1 N Occidental",
+    "c": "Sonoma",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree downed on power line on Graton Road at Harrison Grade Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300018-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:14:00",
+    "p": "4 W Yountville",
+    "c": "Napa",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree blocking both lanes of Mount Veeder Road west of Dry Creek Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300025-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:34:00",
+    "p": "2 NE Felton",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Multiple trees fallen on West Zayante Road near Storm Lane.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300114-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:38:00",
+    "p": "1 E San Francisco",
+    "c": "San Francisco",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Fallen tree blocking both lanes of the offramp from westbound Interstate 80 to 9th Street.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300112-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:54:00",
+    "p": "2 NW Bodega Bay",
+    "c": "Sonoma",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree blocking Ranch Road at California Highway 1.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300120-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:56:00",
+    "p": "10 W Boulder Creek",
+    "c": "San Mateo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree blocking southbound California Highway 1 at Green Oaks Way.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300101-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T17:10:00",
+    "p": "5 SW Saratoga",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree down across both lanes of California Highway 35 near Mount Bielawski.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300117-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:57:00",
+    "p": "1 NW Live Oak",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Report of large branch on SB SR-1/Soquel.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300321-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:20:00",
+    "p": "1 E Soquel",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Report of tree down blocking right lane SB Soquel Dr / Cabrillo College Dr.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300325-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:21:00",
+    "p": "3 W Felton",
+    "c": "Santa Cruz",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Report tree down across both lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300325-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:22:00",
+    "p": "1 W San Francisco",
+    "c": "San Francisco",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Social media report of tree limbs down in San Francisco due to high winds.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300324-KMTR-NWUS56-LSRMTR"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T21:32:00",
+    "p": "2 SE Del Monte Forest",
+    "c": "Monterey",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Law enforcement reporting a tree down in the right lane. Cars are able to move around it.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300541-KMTR-NWUS56-LSRMTR"
    }
   ],
-  "read_to": "2026-12-29T21:32:00+00:00"
+  "read_to": "2026-12-30T05:59:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-sacramento-ca",
@@ -642,7 +1292,174 @@
    "06113",
    "06115"
   ],
-  "reports": []
+  "reports": [
+   {
+    "k": "damage",
+    "t": "2026-12-29T14:23:00",
+    "p": "2 E Florin",
+    "c": "Sacramento",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reports downed power lines blocking all eastbound lanes at Florin Rd and Hedge Ave.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292259-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T14:59:00",
+    "p": "1 S Grass Valley",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reports a downed tree blocking the slow lane on State Route 49 southbound just north of Mcknight Way.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292323-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:16:00",
+    "p": "1 NE Cool",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a power line down near 1456 American River Trl.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300024-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:23:00",
+    "p": "3 E Yolo Fliers Club",
+    "c": "Yolo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree down across northbound SR16 / Cr97.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300031-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:39:00",
+    "p": "S River Rd / Freeport B",
+    "c": "Yolo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree in the northbound lane of S River Rd.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300045-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:43:00",
+    "p": "3 N El Dorado Hills",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree has fallen across/into the roadway by 1615 Lakehills Dr.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300053-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T17:09:00",
+    "p": "Central Ave / Kenneth A",
+    "c": "Sacramento",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported that a large oak tree branch is down in the westbound lane at Central Ave / Kenneth Ave.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300118-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T17:20:00",
+    "p": "El Macero",
+    "c": "Yolo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a downed tree is blocking a lane on the Mace Blvd overcrossing of I-80.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300143-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T17:38:00",
+    "p": "Mather Afb",
+    "c": "Sacramento",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "NWS employee reports small/medium sized tree uprooted/fallen near Mather AFB.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300145-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T17:56:00",
+    "p": "1 W Carmichael",
+    "c": "Sacramento",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported that a large fallen tree is blocking multiple lanes by 3801 Horton Ln.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300208-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:10:00",
+    "p": "3 SW Granite Bay",
+    "c": "Placer",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a large fallen tree in the westbound lanes at the intersection of Douglas Blvd / Seeno Ave.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300216-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:32:00",
+    "p": "1 S Carmichael",
+    "c": "Sacramento",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a large tree branch in the roadway which has blocked the entire intersection at Stanley Ave / Shurwin Ln.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300246-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:42:00",
+    "p": "2 S Cameron Park",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported reported a downed tree blocking the eastbound lanes at Country Club Dr and Garden Cir in the Placerville area with upper tree branches in the lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300253-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:21:00",
+    "p": "3 SE Lockeford",
+    "c": "San Joaquin",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a telephone pole leaning over the road near E Kettleman Ln and North Tully Road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300325-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:28:00",
+    "p": "El Dorado Hills",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree in the roadway at Brookline Cir / Tam O Shanter Dr.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300336-KSTO-NWUS56-LSRSTO"
+   }
+  ],
+  "read_to": "2026-12-30T05:32:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-reno-nv",
@@ -797,7 +1614,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5df17d147282c257e3793b74b541f28ce5c448e.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0882492ee5dbe05245098bccc26baa35253050f.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.513e0a2b6c18fd0dffd65a048742a27dc56d29aa.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.513e0a2b6c18fd0dffd65a048742a27dc56d29aa.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d8faf5199da440ceb94e55dcad18b594fcf70a6.001.1"
   ],
   "wfo": "HNX",
   "fips": [
@@ -1030,9 +1848,75 @@
     "est": true,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612291706-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T14:59:00",
+    "p": "1 S Grass Valley",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reports a downed tree blocking the slow lane on State Route 49 southbound just north of Mcknight Way.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612292323-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:16:00",
+    "p": "1 NE Cool",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a power line down near 1456 American River Trl.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300024-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T16:43:00",
+    "p": "3 N El Dorado Hills",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree has fallen across/into the roadway by 1615 Lakehills Dr.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300053-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:10:00",
+    "p": "3 SW Granite Bay",
+    "c": "Placer",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a large fallen tree in the westbound lanes at the intersection of Douglas Blvd / Seeno Ave.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300216-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T18:42:00",
+    "p": "2 S Cameron Park",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported reported a downed tree blocking the eastbound lanes at Country Club Dr and Garden Cir in the Placerville area with upper tree branches in the lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300253-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-29T19:28:00",
+    "p": "El Dorado Hills",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "CHP reported a tree in the roadway at Brookline Cir / Tam O Shanter Dr.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300336-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2026-12-29T18:24:00+00:00"
+  "read_to": "2026-12-30T05:32:00+00:00"
  },
  {
   "slug": "2026-12-28-high-wind-warning-boston-norton-ma",
@@ -3432,7 +4316,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612282112-KPHI-NWUS51-LSRPHI"
    }
   ],
-  "read_to": "2026-12-29T15:08:00+00:00"
+  "read_to": "2026-12-30T04:59:00+00:00"
  },
  {
   "slug": "2026-12-27-winter-storm-warning-blacksburg-va",
@@ -4271,7 +5155,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612281558-KRNK-NWUS51-LSRRNK"
    }
   ],
-  "read_to": "2026-12-29T14:25:00+00:00"
+  "read_to": "2026-12-30T02:11:00+00:00"
  },
  {
   "slug": "2026-12-26-winter-storm-warning-sacramento-ca",
@@ -6190,7 +7074,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612262230-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2026-12-29T18:24:00+00:00"
+  "read_to": "2026-12-30T05:32:00+00:00"
  },
  {
   "slug": "2026-12-24-high-wind-warning-boston-norton-ma",

@@ -3338,30 +3338,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-26-high-wind-warning-seattle-wa/"
   },
   {
-   "town": "Los Angeles",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 3971883,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=los-angeles-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Long Beach",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 474140,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=long-beach-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Minneapolis",
    "state": "MN",
    "sunwise": false,
@@ -3422,102 +3398,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
-   "town": "Oxnard",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 207254,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=oxnard-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Glendale",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 201020,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=glendale-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Santa Clarita",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 182371,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=santa-clarita-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Lancaster",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 161103,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lancaster-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Palmdale",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 158351,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=palmdale-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Pomona",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 153266,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=pomona-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Torrance",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 148475,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=torrance-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Pasadena",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 142250,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=pasadena-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Roseville",
    "state": "CA",
    "sunwise": false,
@@ -3530,126 +3410,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
   },
   {
-   "town": "Thousand Oaks",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 129339,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=thousand-oaks-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Simi Valley",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 126788,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=simi-valley-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "East Los Angeles",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 126496,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=east-los-angeles-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "El Monte",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 116732,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=el-monte-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Downey",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 114219,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=downey-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Inglewood",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 111666,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=inglewood-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "West Covina",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 108484,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=west-covina-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Norwalk",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 107140,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=norwalk-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Burbank",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 105319,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=burbank-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Santa Maria",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 105093,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=santa-maria-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Roanoke",
    "state": "VA",
    "sunwise": false,
@@ -3660,42 +3420,6 @@
    "pop": 99897,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=roanoke-va&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
-  },
-  {
-   "town": "Compton",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 98462,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=compton-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Ventura",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 96769,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=ventura-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "South Gate",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 96401,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=south-gate-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Sparks",
@@ -3722,42 +3446,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-spokane-wa/"
   },
   {
-   "town": "Carson",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 93281,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=carson-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Santa Monica",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 93220,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=santa-monica-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Santa Barbara",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 91842,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=santa-barbara-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Redding",
    "state": "CA",
    "sunwise": false,
@@ -3782,30 +3470,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
   },
   {
-   "town": "Hawthorne",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 88451,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=hawthorne-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Whittier",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 87438,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=whittier-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Bloomington",
    "state": "MN",
    "sunwise": false,
@@ -3818,18 +3482,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Alhambra",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 85551,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=alhambra-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Bellingham",
    "state": "WA",
    "sunwise": false,
@@ -3840,18 +3492,6 @@
    "pop": 85146,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=bellingham-wa&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-seattle-wa/"
-  },
-  {
-   "town": "Lakewood",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 81611,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lakewood-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Lynchburg",
@@ -3878,30 +3518,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Bellflower",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 78441,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=bellflower-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Baldwin Park",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 77071,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=baldwin-park-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Plymouth",
    "state": "MN",
    "sunwise": false,
@@ -3912,18 +3528,6 @@
    "pop": 75907,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=plymouth-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
-  },
-  {
-   "town": "Lynwood",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 71989,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lynwood-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Waterloo",
@@ -3950,18 +3554,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Redondo Beach",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 68166,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=redondo-beach-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Woodbury",
    "state": "MN",
    "sunwise": false,
@@ -3984,18 +3576,6 @@
    "pop": 67778,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=eau-claire-wi&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
-  },
-  {
-   "town": "Camarillo",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 67608,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=camarillo-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Eagan",
@@ -4034,18 +3614,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
-   "town": "Pico Rivera",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 64218,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=pico-rivera-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "West Des Moines",
    "state": "IA",
    "sunwise": false,
@@ -4058,18 +3626,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
-   "town": "Montebello",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 63921,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=montebello-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Eden Prairie",
    "state": "MN",
    "sunwise": false,
@@ -4080,18 +3636,6 @@
    "pop": 63496,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=eden-prairie-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
-  },
-  {
-   "town": "Florence-Graham",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 63387,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=florence-graham-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Coon Rapids",
@@ -4130,18 +3674,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Monterey Park",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 61468,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=monterey-park-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Rocklin",
    "state": "CA",
    "sunwise": false,
@@ -4166,66 +3698,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Gardena",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 60447,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=gardena-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Huntington Park",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 59430,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=huntington-park-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Arcadia",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 58408,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=arcadia-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "South Whittier",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 57156,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=south-whittier-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Diamond Bar",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 56897,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=diamond-bar-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Ankeny",
    "state": "IA",
    "sunwise": false,
@@ -4238,30 +3710,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
-   "town": "Paramount",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 55412,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=paramount-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Rosemead",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 54908,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rosemead-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Carson City",
    "state": "NV",
    "sunwise": false,
@@ -4272,30 +3720,6 @@
    "pop": 54521,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=carson-city-nv&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-26-winter-storm-warning-reno-nv/"
-  },
-  {
-   "town": "Hacienda Heights",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 54038,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=hacienda-heights-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Glendora",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 52009,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=glendora-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Minnetonka",
@@ -4334,42 +3758,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Cerritos",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 49975,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=cerritos-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Azusa",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 49690,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=azusa-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "La Mirada",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 49520,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=la-mirada-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Coeur d'Alene",
    "state": "ID",
    "sunwise": false,
@@ -4380,30 +3768,6 @@
    "pop": 49122,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=coeur-d-alene-id&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-spokane-wa/"
-  },
-  {
-   "town": "Rowland Heights",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 48993,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rowland-heights-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Covina",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 48984,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=covina-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Lincoln",
@@ -4442,18 +3806,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
   },
   {
-   "town": "Lompoc",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 44164,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lompoc-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Urbandale",
    "state": "IA",
    "sunwise": false,
@@ -4464,42 +3816,6 @@
    "pop": 44062,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=urbandale-ia&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
-   "town": "Bell Gardens",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 43106,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=bell-gardens-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Altadena",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 42777,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=altadena-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
-   "town": "Rancho Palos Verdes",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 42732,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rancho-palos-verdes-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "El Dorado Hills",
@@ -4550,18 +3866,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "La Puente",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 40745,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=la-puente-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
-  },
-  {
    "town": "Maplewood",
    "state": "MN",
    "sunwise": false,
@@ -4572,18 +3876,6 @@
    "pop": 40567,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=maplewood-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
-  },
-  {
-   "town": "San Gabriel",
-   "state": "CA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-22T18:00:00-08:00",
-   "county": null,
-   "county_top_gust_mph": null,
-   "pop": 40424,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=san-gabriel-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-21-high-wind-warning-los-angeles-oxnard-ca/"
   },
   {
    "town": "Shakopee",
