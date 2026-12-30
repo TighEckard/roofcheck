@@ -118,6 +118,9 @@ READ = {
     "Chantilly|VA": ("unclear", "as work that does not need a permit"),
     "Annandale|VA": ("unclear", "as work that does not need a permit"),
     "Reston|VA": ("unclear", "as work that does not need a permit"),
+    "Tysons Corner|VA": ("unclear", "Roof repairs are listed as miscellaneous residential work"),
+    # the page only offers a "Roofing Permit Requirements" handout
+    "Columbia Heights|MN": ("unclear", "Roofing Permit Requirements"),
     "Centreville|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt
     "Staten Island|NY": ("no", "is exempt if the energy code"), "Brooklyn|NY": ("no", "does not need a DOB permit"), "South Hill|WA": ("no", "2 in 12"),
@@ -128,6 +131,7 @@ READ = {
     "Renton|WA": ("no", "when roof sheathing is replaced"), "Sammamish|WA": ("no", "like for like is exempt"), "Janesville|WI": ("no", "does not need one"),
     "Fairland|MD": ("no", "No Permits Required"), "North Bethesda|MD": ("no", "No Permits Required"), "Olney|MD": ("no", "most likely does not need"),
     "Edgewood|MD": ("no", "ordinary repair"),
+    "Sand Springs|OK": ("no", "only requires a permit to repair or replace a roof if the decking"),
     "Spanaway|WA": ("no", "2 in 12"),
     "Graham|WA": ("no", "2 in 12"),
     "Picnic Point-North Lynnwood|WA": ("no", "same type of roofing material and the roof sheathing"),

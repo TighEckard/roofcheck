@@ -1,0 +1,28 @@
+{
+ "key": "La Crescenta-Montrose|CA",
+ "office": "Los Angeles County Public Works, Building and Safety Division",
+ "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+ "src_name": "Los Angeles County Public Works, Building Code Manual 1512 A1: Reroofing on Roofs With or Without Solar Energy Systems",
+ "facts": [
+  "The county manual refers to a building permit for reroofing, with permit fees and a plan check fee where one applies.",
+  "The Building Official may let an old covering stay if there is no more than one layer and an inspection finds it sound, well attached and not water-soaked.",
+  "Existing clay or concrete tile must be completely removed before a new roof goes on.",
+  "Existing asphalt shingles may be overlaid only outside Very High Fire Hazard Severity Zones.",
+  "If rooftop solar panels come off for the work, putting them back needs a separate permit."
+ ],
+ "faq": "Plan on one: this is unincorporated Los Angeles County, and the county's reroofing manual refers to a building permit for reroofing, plus a separate permit to reinstall any solar panels, so confirm with the county Building and Safety office.",
+ "notes": [
+  {
+   "h": "The windstorm of November 30, 2011",
+   "p": "Late on Wednesday, November 30, 2011, a violent windstorm swept the Crescenta Valley. The local weekly paper reported gusts above 95 mph, and one resident's backyard was hit by gusts that reached 97 mph. That resident found a rowboat behind the house the next morning. An 80-foot tree on another lot broke halfway up its trunk instead of tipping over at the roots. One household on Willow Haven went about 40 hours without power. The story does not list roof damage, but the falling trees are a useful warning for anyone here with tall trunks close to the house. Walk your lot before the windy months and note which limbs could reach the roof. Take dated photos of every roof slope from the ground, so you have a record of its condition. After a big blow, look for lifted edges, loose ridge pieces and debris in the gutters. Stay off the roof while branches or wires are down.",
+   "src": "https://www.crescentavalleyweekly.com/?p=20985",
+   "src_name": "Crescenta Valley Weekly, Blown Away: Recovery Continues From Blasting Winds"
+  },
+  {
+   "h": "Solar panels and fire zones change the job",
+   "p": "Do you have solar on the roof? Los Angeles County wants photos or videos before the panels come down and before the first inspection. Reinstalling the panels takes its own permit, on top of the one for the roof. The manual also says old Weeb clips, small parts used in mounting panels, cannot be used again. If you switch materials, such as shingle to tile, the spacing of the panel supports has to be checked against a county table. A new metal roof needs a grounding and bonding plan sent in for review. Fire zones matter as well. In a Very High Fire Hazard Severity Zone, wood shakes and wood shingles are banned, and a new layer cannot simply go over old asphalt shingles. Ask the county which zone your address is in before you compare bids. Then ask each bidder to list tear-off, panel removal, panel reinstallation and both permits as separate lines, so nothing turns up later as an extra.",
+   "src": "https://ladpw.org/bsd/lib/fp/Building/Building%20Code%20Manuals/2023/BCM%201512%20A1%20-%20Reroofing%20on%20Roofs%20With%20or%20Without%20Solar%20Energy%20Systems%20(04-01-25).pdf",
+   "src_name": "Los Angeles County Public Works, Building Code Manual 1512 A1: Reroofing on Roofs With or Without Solar Energy Systems"
+  }
+ ]
+}

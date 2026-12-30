@@ -1528,7 +1528,7 @@ def outlook_html(r, c, st, m, near):
             out.append(_pick(c, st, "olw", [
                 f"Damaging wind is more frequent here than in {wp}% of our cities ({h['w']} reports of 58 mph or stronger nearby), so ask for shingles rated for 110 to 130 mph and the manufacturer's high-wind nailing pattern.",
                 f"Wind, not age, takes many {c} roofs: NOAA logged {h['w']} gusts of 58 mph or more nearby, a higher count than {wp}% of the cities we cover. Put the high-wind nailing pattern and starter strip at the eaves in the contract.",
-                f"{h['w']} damaging-wind reports nearby put {c} in the windiest {100 - wp}% of our list. Edge metal, sealed starter courses and six nails per shingle keep the next gust from peeling the roof."]))
+                f"{h['w']} damaging-wind reports nearby put {c} in the windiest {max(1, 100 - wp)}% of our list. Edge metal, sealed starter courses and six nails per shingle keep the next gust from peeling the roof."]))
     if r.get("coast_km") is not None and r["coast_km"] <= 8:
         mi_, oc_ = max(1, citygen.km_mi(r['coast_km'])), citygen.OCEAN.get(r.get('ocean'), 'ocean')
         out.append(_pick(c, st, "olc", [
