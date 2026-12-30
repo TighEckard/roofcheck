@@ -1,0 +1,27 @@
+{
+ "key": "Ramona|CA",
+ "office": "County of San Diego Planning & Development Services, Building Division",
+ "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds136.pdf",
+ "src_name": "County of San Diego Planning & Development Services, Building Self-Certification Program (PDS 136)",
+ "facts": [
+  "Ramona is unincorporated, so the county handles building permits there.",
+  "The county includes non-structural re-roofs in a program that lets some licensed professionals certify minor permit work themselves.",
+  "The program is only for existing single family homes and accessory structures.",
+  "The program's re-roof checklist calls for a Class A rated roof."
+ ],
+ "faq": "The county lists non-structural re-roofs among the minor residential permits in its self-certification program, so ask the county Building Division what your job needs.",
+ "notes": [
+  {
+   "h": "Wildfire has reached Ramona before",
+   "p": "Ramona has lost many homes to wildfire. The community's 2026 wildfire protection plan says the Witch Creek Fire burned through the east and north parts of Ramona in October 2007. It lists the fire at 198,000 acres and says 501 homes were lost that year. The plan also lists the 2003 Cedar Fire, at more than 270,000 acres. It says the dry, strong Santa Ana winds from the north and east are the bigger problem for the area. The local fire safe council promotes home hardening, and the plan mentions checking for places where embers can get caught, such as vents, attics and rain gutters. Use that list when you plan a roof. Ask for a Class A roof system, not only a Class A shingle. Ask how the vents will keep embers out and how gaps at the eaves will be closed. Then keep leaves and needles out of the gutters, most of all before the windy season.",
+   "src": "https://firesafesdcounty.org/wp-content/uploads/2026/05/Ramona_CWPP_2026_FINAL.pdf",
+   "src_name": "Fire Safe Council of Ramona West End, 2026 Community Wildfire Protection Plan"
+  },
+  {
+   "h": "A county shortcut for simple re-roofs",
+   "p": "Ramona is unincorporated, so building permits go through San Diego County. The county has a Building Self-Certification Program that can cover a simple re-roof. It lets certain licensed contractors, architects and engineers certify the work, without the usual county building inspections. The program is only for existing single family homes and accessory structures. The re-roof must not involve structural changes. The checklist asks for a Class A rated roof, and for rotted or water-soaked parts to be replaced with sound material. It also covers flashing, underlayment and attic ventilation that meets wildfire area rules. A built-up roof needs a slope of at least 2%. The property owner signs part of the form too, and the county may audit the work. Fewer inspections means fewer outside eyes on the job. Ask your contractor whether they plan to use this program, and ask for photos of the deck and flashing before they are covered. The form is dated August 22, 2025.",
+   "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds136.pdf",
+   "src_name": "County of San Diego Planning & Development Services, Building Self-Certification Program (PDS 136)"
+  }
+ ]
+}

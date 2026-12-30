@@ -1,0 +1,33 @@
+{
+ "key": "Harvey|LA",
+ "office": "Jefferson Parish Department of Building Permits",
+ "src": "https://jeffparish.net/departments/Building-Permits/re-roofing-permit",
+ "src_name": "Jefferson Parish, Residential Re-Roofing Permits",
+ "facts": [
+  "Harvey is not its own city, so the parish handles permits for homes there.",
+  "The parish requires a re-roofing permit before you replace 50% or more of the roof covering on a one- or two-family home in unincorporated Jefferson Parish.",
+  "The rule started on August 5, 2023.",
+  "The parish says the work must comply with the 2021 International Residential Code."
+ ],
+ "faq": "Yes, if you are replacing 50% or more of the roof covering on a one- or two-family home, Jefferson Parish requires a re-roofing permit in unincorporated areas such as Harvey.",
+ "notes": [
+  {
+   "h": "The December 14, 2022 tornado",
+   "p": "A strong tornado crossed Harvey on the afternoon of December 14, 2022. The National Weather Service rated it EF2, with top winds estimated at 125 mph. It started southwest of Marrero at 3:49 PM, moved through Harvey and other West Bank communities, and ended near Chalmette at 4:06 PM. The path was 10.72 miles long and up to 200 yards wide. Six people were hurt. On the west side of Harvey, a couple of homes lost their whole roofs, had several walls collapse and shifted off their foundations. The rating was based on homes that lost all or most of the roof structure. That is a reminder that shingles are only part of a roof. How the framing is tied to the walls matters as well. When you replace a roof here, ask the contractor to check the deck, the nails holding it down and any straps you can see from the attic. It is easier to fix weak spots while the old covering is off.",
+   "src": "https://www.weather.gov/lix/marrerotornado12142022",
+   "src_name": "National Weather Service New Orleans/Baton Rouge, Marrero to Arabi tornado"
+  },
+  {
+   "h": "The March 29, 2011 wind and hail storm",
+   "p": "Harvey took the worst of a severe storm on March 29, 2011. The National Weather Service found the greatest concentration of damage there, on Manhattan Boulevard. It was not a tornado. The survey blamed straight-line wind and said the damage fit speeds of 100 mph. The swath was 1.8 miles wide. More than a mile of power poles were snapped or pushed over. The survey photos include a home with roof damage from a large tree branch, and a building with roof and awning damage. Hail reached quarter size, and it piled up nearly one foot deep in parts of Harvey. No one was hurt. For a roof decision, this means planning for wind from ordinary thunderstorms as well as hurricanes. Ask for the wind rating of the full roof system, including the ridge and the edges. After a hail storm, clear valleys and gutters once it is safe, because piled ice can hold water on the roof.",
+   "src": "https://weather.gov/lix/harveysevere03292011",
+   "src_name": "National Weather Service New Orleans/Baton Rouge, March 29, 2011 severe weather"
+  },
+  {
+   "h": "Photos take the place of a site visit",
+   "p": "The re-roofing permit that covers Harvey works differently from many others. Jefferson Parish does not send an inspector to the house while the roof goes on. Instead, you submit geotagged photos of every phase of the job. The photos need to show that the roof was installed in line with the 2021 residential code. Once the parish approves them, it issues a certificate of completeness. The parish announced a flat fee of $50 when the rule began on August 5, 2023, and said no construction plans are needed. You apply online. The fee may have changed since then, so confirm it first. The permit applies when 50% or more of the roof covering is replaced on a one- or two-family home. Decide in the contract who will take the photos and who will upload them. Steps like deck nailing and underlayment are hidden once the shingles are on. Keep the certificate, because the parish says owners can use the paperwork with insurers or roof grant programs.",
+   "src": "https://www.jeffparish.net/press-releases/jefferson-parish-introduces-residential-re-roofing-permit-process-for-unincorporated-areas/08-03-yyyy",
+   "src_name": "Jefferson Parish, residential re-roofing permit news release"
+  }
+ ]
+}

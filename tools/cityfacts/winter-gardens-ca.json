@@ -1,0 +1,28 @@
+{
+ "key": "Winter Gardens|CA",
+ "office": "County of San Diego Planning & Development Services, Building Division",
+ "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds641a.pdf",
+ "src_name": "County of San Diego Planning & Development Services, Residential Re-Roof Referral Sheet (PDS 641A)",
+ "facts": [
+  "Winter Gardens is unincorporated, so San Diego County handles re-roof permits.",
+  "The county has a referral sheet for residential re-roofs, revised April 15, 2024.",
+  "The county says a roof nail inspection is required when any roof sheathing is repaired, replaced or installed.",
+  "Structural changes need an analysis by a California-licensed engineer.",
+  "The Building Division is at 5510 Overland Ave., Suite 110, San Diego, and the phone number is (858) 565-5981."
+ ],
+ "faq": "Winter Gardens is unincorporated, so San Diego County handles re-roof permits; call (858) 565-5981 to ask what your job needs, including small repairs.",
+ "notes": [
+  {
+   "h": "Cool roof rules can shape your shingle choice",
+   "p": "For a home re-roof in Winter Gardens, San Diego County's referral sheet looks at how the roof handles heat. On a steep roof, meaning a slope above 2:12, the sheet asks for an aged solar reflectance of at least 0.20 and a thermal emittance of at least 0.75. A solar reflectance index of 16 or more also works. Low-slope roofs face a higher bar, with a reflectance of at least 0.63 or an index of 75 or more. There are ways out of the cool roof rule. One is replacing 50% or less of the roof area. Another is having at least R-38 insulation in the ceiling. These are exceptions to the heat rule, not to the permit. The rules also change by state climate zone, so ask the county which zone your address is in. Then have your contractor write the product's rated values into the quote before you pick a color.",
+   "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds641a.pdf",
+   "src_name": "County of San Diego Planning & Development Services, Residential Re-Roof Referral Sheet (PDS 641A)"
+  },
+  {
+   "h": "County repair help, with a grant for mobile homes",
+   "p": "Winter Gardens is unincorporated, and San Diego County's Home Repair Program covers unincorporated areas. Mobile home owners may qualify for a grant of up to $20,000 that does not have to be repaid. Owners of houses, condos, townhomes, duplexes and triplexes can borrow up to $25,000. That loan carries 3% simple interest with no monthly payments. The full balance comes due when the home is sold or transferred, at 30 years, or when you stop living there. Household income must be at or below 80% of the area median, and you must have lived in the home for at least 12 months. The program is for minor health and safety repairs. Its page does not mention roofs, so ask if a leaking roof counts. It also says this is not an emergency program, and it points people to a waitlist. Do not count on it for a roof that is leaking today. Call 858-694-4847 to check the current terms.",
+   "src": "https://www.sandiegocounty.gov/content/sdc/sdhcd/home-buyers-owners/loan-grant.html",
+   "src_name": "County of San Diego Housing and Community Development Services, Home Repair Loans and Grants"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Raymore|MO",
+ "office": "City of Raymore Building Inspection Division",
+ "src": "https://raymore.com/home/showpublisheddocument/94/636783238772670000",
+ "src_name": "City of Raymore, Residential Roofing Application / Permit",
+ "facts": [
+  "The city has a Residential Roofing Application / Permit form for homes.",
+  "The form lists a $30 fee. Our copy may be an older version, so confirm the current fee.",
+  "It asks what roof covering you will use, how many layers are there now, and whether the job is a complete tear-off.",
+  "It also asks whether ice and water shield will be used, and has a line for a final inspection."
+ ],
+ "faq": "Raymore has a residential roofing permit form, but the form does not say which roof jobs need one, so check with the city before work starts.",
+ "notes": [
+  {
+   "h": "Ice and water shield is required",
+   "p": "Raymore has a local roofing rule that should show up in every quote. The city's Building Inspections page carries a notice aimed at roofers. It says all new and replacement roof projects need ice and water shield. The rule took effect on December 10, 2019, under Ordinance 2019-079. Ice and water shield is a sticky membrane that goes on the roof deck under the shingles. It helps stop water that backs up behind ice at the edge of the roof. Because the rule covers replacements, an older house without the membrane should get it when the roof is redone. The same page says the city moved to the 2018 family of international codes on January 1, 2020. Codes get updated, so ask Building Inspections which edition applies now. When you compare bids, check that each one lists the membrane as its own line and says how far up the roof it will go. A low price that leaves it out is not a fair comparison.",
+   "src": "https://raymore.com/government/city-departments/development-services/building-inspections",
+   "src_name": "City of Raymore, Building Inspections"
+  },
+  {
+   "h": "The April 2026 tornado",
+   "p": "A tornado was confirmed over Raymore on the night of Friday, April 17, 2026. Local public radio reported that it brought down trees, damaged roofs and scattered debris. More than 11,000 Evergy customers lost power across the wider area after the storm. The report did not give a rating, a wind speed or a count of damaged homes, so we do not list any here. If your house was near the damage, a check is still worth doing, even if you saw no leak at the time. Wind can break the seal under a shingle and leave it lying flat, which is hard to spot from the ground. Look for shingle pieces in the yard, bent metal at the roof edge and new stains in the attic. Take dated photos of what you find. Then read your policy for the claim deadline, because some insurers limit how long you have to report storm damage. Get the cause of any damage in writing from the person who inspects the roof.",
+   "src": "https://www.kcur.org/environment-agriculture/2026-04-18/raymore-tornado-belton-storm-spring-hail-damage-roof-siding-broken-windows",
+   "src_name": "KCUR, April 18, 2026 report on the Raymore tornado"
+  },
+  {
+   "h": "Straight-line winds in August 2026",
+   "p": "Raymore was hit by strong wind again in August 2026. A local TV report published on August 6 described damage from a storm that came through overnight, around midnight. The National Weather Service looked at radar data and said the damage fit straight-line winds of at least 70 mph. A barn on a Raymore ranch was torn apart, and another barn about a mile away was struck. Power lines were bent and tree limbs fell in the nearby Creekmoor neighborhood. The report does not describe damage to house roofs. Still, a storm like this shows why wind matters here even without a tornado. Ask for the wind rating of any shingle you are quoted, and ask what nailing pattern and starter strip the maker requires for that rating. If you have a barn, shed or detached garage, have its roof checked at the same time as the house. Trim limbs that hang over the roof before the next storm season.",
+   "src": "https://www.kctv5.com/2026/08/06/straight-line-winds-tear-through-raymore-ranch-nearby-neighborhood/",
+   "src_name": "KCTV5, Straight-line winds tear through Raymore ranch, nearby neighborhood"
+  }
+ ]
+}

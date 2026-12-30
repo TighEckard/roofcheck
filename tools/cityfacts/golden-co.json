@@ -1,0 +1,27 @@
+{
+ "key": "Golden|CO",
+ "office": "City of Golden Building Division",
+ "src": "https://www.cityofgolden.net/government/departments-divisions/building/",
+ "src_name": "City of Golden, Building Division page",
+ "facts": [
+  "The city says re-roof permits can be applied for by email.",
+  "The city's building page says it does mid-roof inspections.",
+  "The city lists a roof snow load of 30 pounds per square foot and an ultimate design wind speed of 150 mph, exposure C.",
+  "The page lists 2018 building codes. Ask the Building Division if a newer code now applies."
+ ],
+ "faq": "Golden has a re-roof permit, and the city says you can apply for it by email.",
+ "notes": [
+  {
+   "h": "Built for 150 mph wind and foothill snow",
+   "p": "Golden publishes the wind and snow numbers that buildings there must be designed for. The city's Building Division lists an ultimate design wind speed of 150 mph, with exposure C. It lists a ground snow load of 42.9 pounds per square foot. The roof snow load is 30 pounds per square foot. These are design figures, not a forecast. They still matter when you compare quotes. Ask which shingle or metal product is being offered and what wind rating it carries. Ask how many nails go in each shingle and how the edges and ridge will be fastened. If you want to switch to a heavier material, such as tile, ask whether the framing can carry it along with the snow. The city page we read lists the 2018 building codes, so check with the Building Division for any newer rules before you sign.",
+   "src": "https://www.cityofgolden.net/government/departments-divisions/building/",
+   "src_name": "City of Golden, Building Division page"
+  },
+  {
+   "h": "The May 8, 2017 hailstorm",
+   "p": "A severe hailstorm crossed the Golden area on May 8, 2017. The National Weather Service lists a hail report from Golden at 2:52 p.m. that day, with stones 1.75 inches across. The storm grew stronger over Jefferson County, from Golden to Wheat Ridge and south to Lakewood. The Weather Service says many reports and videos showed hail of 2 to 2.75 inches in the area from Wheat Ridge west to the Colorado Mills mall. It puts the damage across metro Denver at $2.3 billion. That total covers the whole metro area, not Golden alone. If you are buying a home in Golden, ask when the roof was last replaced and whether that was before or after this storm. When you replace a roof, ask for prices on both standard and impact-rated shingles. Then ask your insurer in writing how it treats hail claims and whether an impact-rated roof changes your premium.",
+   "src": "https://www.weather.gov/bou/May8_2017_Hailstorm",
+   "src_name": "National Weather Service Denver/Boulder, May 8 2017 Hailstorm"
+  }
+ ]
+}
