@@ -28,6 +28,14 @@ IA_MATCH = '<a href="https://www.propertyinsurancecoveragelaw.com/2021/02/articl
 UP_MN = '<a href="https://uphelp.org/does-minnesota-have-a-match-law/" rel="nofollow noopener">United Policyholders</a>'
 ITEL = '<a href="https://www.nearmap.com/products/itel-now" rel="nofollow noopener">Nearmap (itel)</a>'
 MD_TREE = '<a href="https://insurance.maryland.gov/Consumer/Pages/fallen-tree.aspx" rel="nofollow noopener">Maryland Insurance Administration</a>'
+CT_TREE = '<a href="https://portal.ct.gov/cid/knowledge-base/articles/homeowners-storm-claims" rel="nofollow noopener">Connecticut Insurance Department</a>'
+HO3 = '<a href="https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/ho00-03-05-11-homeowners3-special-form.pdf" rel="nofollow noopener">ISO homeowners form HO 00 03 05 11, posted by the Maine Bureau of Insurance</a>'
+OSHA_TREE = '<a href="https://www.osha.gov/etools/hurricane/activity-sheets/waste-debris-removal/tree-trimming" rel="nofollow noopener">OSHA, tree trimming and removal after storms</a>'
+LL_TREE = '<a href="https://lawnlove.com/blog/tree-removal-cost/" rel="nofollow noopener">Lawn Love, October 2026</a>'
+HG_TREE = '<a href="https://homeguide.com/costs/tree-removal-cost" rel="nofollow noopener">HomeGuide, February 2026</a>'
+FIXR_ROOF = '<a href="https://www.fixr.com/costs/repair-roof" rel="nofollow noopener">Fixr, January 2026</a>'
+SM_TRUSS = '<a href="https://www.structuremag.org/article/code-requirements-for-residential-roof-trusses/" rel="nofollow noopener">Structure magazine, code requirements for roof trusses</a>'
+SM_FIX = '<a href="https://www.structuremag.org/article/metal-plate-connected-wood-roof-trusses/" rel="nofollow noopener">Structure magazine, truss repair</a>'
 IJ_180 = '<a href="https://www.insurancejournal.com/blogs/big-i-insights/2020/08/19/578375.htm" rel="nofollow noopener">Insurance Journal (Big I)</a>'
 IRMI = '<a href="https://www.irmi.com/articles/expert-commentary/appraisal-clause-in-homeowners-policies" rel="nofollow noopener">IRMI</a>'
 NAIC_COMPLAINT = '<a href="https://content.naic.org/consumer/how-to-file-complaint" rel="nofollow noopener">NAIC</a>'
@@ -462,63 +470,86 @@ G6D = [
 ("/tree-fell-on-roof/", "Tree Fell on Your House Roof? What to Do Now | Bedrock Roof", "What to do when a tree falls on your house roof",
  "Tree fell on your roof? Safety first, then tarping, photos, who pays (your policy or your neighbor's), tree removal limits and choosing a contractor.",
  "A tree through the roof is frightening. Here's what to do in the first hour, the first day and the weeks after.",
- f"""<div class="callout quick"><b>Quick answer:</b> Get everyone out of the damaged area, stay away from downed power lines and call 911 if anyone's hurt or wires are down. Photograph the damage, then have a tree service remove the tree and a roofer tarp the opening. If the tree hit your house, your own homeowners policy usually covers the damage even if it was your neighbor's tree. Tree removal is often capped, with many policies paying about $500 to $1,000. <span class="src">Source: {MD_TREE}.</span></div>
+ f"""<div class="callout quick"><b>Quick answer:</b> Get everyone out from under the tree, stay away from wires and call 911 if anyone is hurt or a line is down. Take photos, call your insurer, then have a tree service lift the tree off and a roofer tarp the hole. Your own homeowners policy usually pays for the house, even if it was your neighbor's tree. The well-known $500 to $1,000 cap is for clearing the tree away, not for fixing the roof. <span class="src">Sources: {MD_TREE}; {CT_TREE}.</span></div>
 {NOTE}
-<h2>First hour: safety</h2>
-<ul><li><b>Get out of the rooms under the tree.</b> Damaged framing can shift, and a soaked ceiling can fall.</li>
-<li><b>Look for power lines.</b> If lines are down or touching the tree, stay far away and call 911 and your utility.</li>
-<li><b>Shut off utilities if needed.</b> Turn off electricity to wet areas at the breaker if it's safe, and leave if you smell gas.</li>
-<li><b>Don't climb on the roof or try to cut the tree yourself.</b> Trees resting on a roof are under tension and can roll or snap.</li></ul>
+<h2>The first hour</h2>
+<ol><li><b>Leave the rooms under the tree.</b> Broken framing can shift and a wet ceiling can fall.</li>
+<li><b>Look for wires before you go outside.</b> If a line is down or touching the tree, keep everyone away and call 911 and the utility. OSHA has storm crews keep at least 10 feet from overhead lines unless they are confirmed dead.</li>
+<li><b>If you smell gas,</b> leave and call from outside.</li>
+<li><b>Turn off power</b> to the wet rooms at the breaker, if you can reach it without stepping in water.</li>
+<li><b>Leave the saw in the garage.</b> OSHA warns that trees under pressure can spring back when cut. A tree resting on a roof is exactly that.</li></ol>
+<p class="src">Source: {OSHA_TREE}.</p>
 
-<h2>First day: document and stop the water</h2>
-<ol><li><b>Photograph everything</b> before anything moves: the tree on the roof, the stump or root ball, inside damage, and any damaged cars, fences or sheds. The Maryland Insurance Administration notes that your policy will likely require proof of loss. <span class="src">Source: {MD_TREE}.</span></li>
-<li><b>Call your insurer</b> to report the claim and ask whether they want to see the tree before removal.</li>
-<li><b>Get the tree removed</b> by a tree service that can lift it off without causing more damage, often with a crane on large trees.</li>
-<li><b>Tarp the roof.</b> Once the tree is off, a roofer can tarp or board the opening. Most policies expect you to take reasonable steps to prevent more damage. See <a href="/emergency-roof-tarp/">emergency roof tarps</a> and <a href="/emergency-roof-repair/">emergency roof repair</a>.</li>
-<li><b>Keep every receipt</b>: tree removal, tarping, hotel stays and supplies.</li></ol>
+<h2>The first 24 hours, in order</h2>
+<table><thead><tr><th>Step</th><th>Who</th><th>What to keep</th></tr></thead><tbody>
+<tr><td>1. Photograph the tree on the roof, the stump or root ball, every damaged room, and any car, fence or shed</td><td>You, from the ground</td><td>Photos with the date</td></tr>
+<tr><td>2. Report the claim, and ask if they need to see the tree before it moves</td><td>Your insurer</td><td>Claim number, and the name of the person who answered</td></tr>
+<tr><td>3. Lift the tree off</td><td>Insured tree service, often with a crane</td><td>An invoice that prices "off the house" and "haul away" as two lines</td></tr>
+<tr><td>4. Tarp or board the opening</td><td>Roofer</td><td>Invoice, and photos of the hole before it is covered</td></tr>
+<tr><td>5. Dry the inside</td><td>You or a drying company</td><td>Receipts, and photos of what you throw away</td></tr></tbody></table>
+<p>If the tree is letting in rain or could slide, don't wait days for an adjuster. The standard homeowners form pays the reasonable cost of steps taken only to protect the house after covered damage. It wants you to keep it from getting worse. <span class="src">Source: {HO3}.</span> See <a href="/emergency-roof-tarp/">emergency roof tarps</a> and <a href="/emergency-roof-repair/">emergency roof repair</a>.</p>
 
-<h2>Who pays: your tree vs. your neighbor's tree</h2>
-<p>For damage to your house, it usually doesn't matter whose tree it was. Many homeowners policies cover damage to your home and other insured structures, like a fence or detached garage, whether the tree was on your property or your neighbor's, up to your policy limits and minus your deductible. If your neighbor knew the tree was dead and did nothing, your insurer may try to recover its costs from the neighbor through subrogation. <span class="src">Source: {MD_TREE}.</span></p>
-<table><thead><tr><th>Situation</th><th>Who usually handles it</th></tr></thead><tbody>
-<tr><td>Your tree falls on your house in a storm</td><td>Your homeowners policy</td></tr>
-<tr><td>Neighbor's healthy tree falls on your house in a storm</td><td>Your homeowners policy</td></tr>
-<tr><td>Neighbor's tree they knew was dead falls on your house</td><td>Your policy pays you; your insurer may seek reimbursement from the neighbor</td></tr>
-<tr><td>Your tree falls on your neighbor's house</td><td>Usually your neighbor's policy; you may hear from them if negligence is claimed</td></tr>
-<tr><td>Tree falls on your car</td><td>Usually your auto policy's comprehensive coverage, not homeowners</td></tr></tbody></table>
-<p class="src">Source: {MD_TREE}. Every policy and state is different, so confirm with your insurer.</p>
+<h2>Who pays: your tree or your neighbor's</h2>
+<p>For damage to your own house, it usually doesn't matter whose tree it was. You claim on your policy, minus your deductible.</p>
+<table><thead><tr><th>What happened</th><th>Who usually handles it</th></tr></thead><tbody>
+<tr><td>Your tree hits your house in a storm</td><td>Your homeowners policy</td></tr>
+<tr><td>Your neighbor's healthy tree hits your house in a storm</td><td>Your homeowners policy</td></tr>
+<tr><td>Your neighbor knew the tree was dead and left it</td><td>Your policy pays you. Your insurer may then go after the neighbor for the money</td></tr>
+<tr><td>Your tree hits your neighbor's house</td><td>Usually your neighbor's policy. You may be liable if your negligence caused the fall</td></tr>
+<tr><td>Any tree hits your car</td><td>The comprehensive part of your auto policy</td></tr>
+<tr><td>A tree falls in the yard and hits nothing</td><td>Usually you</td></tr></tbody></table>
+<p class="src">Sources: {MD_TREE}; {CT_TREE}. Policies and state rules differ, so confirm with your insurer.</p>
+<p>If you think your neighbor ignored a dead tree, photograph the rotten trunk or stump before it is hauled off. It is the best proof, and it goes to the chipper first.</p>
 
-<h2>Tree removal coverage limits</h2>
-<p>Removing the tree is often covered separately from the house damage, with a lower limit. In Maryland's guidance, many policies pay "usually between $500 and $1,000" for removal, based on the event rather than the number of trees. <span class="src">Source: {MD_TREE}.</span> If a large tree needs a crane, removal can cost more than that limit, so ask your insurer how removal is handled before you approve the job. Whether removal is covered when a tree falls in the yard without hitting anything depends on your policy.</p>
+<h2>The $500 and $1,000 tree removal limits, explained</h2>
+<p>This is where many people lose money, because one tree makes two different jobs.</p>
+<ul><li><b>Getting the tree off the house.</b> Connecticut's regulator says a policy generally covers removing the tree <i>from the house</i> when a covered peril brought it down, and names no dollar cap for that part. <span class="src">Source: {CT_TREE}.</span></li>
+<li><b>Clearing it from your property.</b> The standard form pays up to <b>$1,000 per loss, and no more than $500 for any one tree</b>. The tree must have come down from wind, hail, or the weight of ice, snow or sleet (or be a neighbor's tree brought down by a covered cause), and must have damaged a covered structure or blocked your driveway or an accessibility ramp. <span class="src">Source: {HO3}.</span></li></ul>
+<p>So ask the tree service for two prices on one invoice, and ask your adjuster how each line is handled. Some insurers use their own wording, so your policy has the final say.</p>
+<p>The tree itself is rarely covered. The standard form's coverage for trees and shrubs lists causes such as fire, lightning and theft. Wind is not one of them. <span class="src">Source: {HO3}.</span></p>
 
-<h2>What the roof repair usually involves</h2>
-<ul><li><b>Framing:</b> broken rafters or trusses need to be replaced or sistered, sometimes with an engineer's input.</li>
-<li><b>Decking:</b> cracked or punctured roof sheathing is replaced.</li>
-<li><b>Roof covering:</b> new underlayment and shingles or other roofing over the repaired area, and possibly more if matching is a problem. See <a href="/shingle-matching-insurance/">shingle matching and insurance</a>.</li>
-<li><b>Interior:</b> drywall, insulation and drying out any wet areas to prevent mold.</li>
-<li><b>Gutters, fascia and soffits</b> along the impact area.</li></ul>
-<p>Expect a building permit for structural repairs in most places. See <a href="/roof-replacement-permit/">roof permits</a>.</p>
+<h2>What does it cost?</h2>
+<table><thead><tr><th>Job</th><th>Typical national range</th><th>Source</th></tr></thead><tbody>
+<tr><td>Tree removal, no emergency</td><td>$385 to $1,070</td><td>{LL_TREE}</td></tr>
+<tr><td>Emergency removal, such as a tree through a roof</td><td>$450 to $3,000</td><td>{LL_TREE}</td></tr>
+<tr><td>Same-day or next-day service</td><td>Often 2 to 3 times the normal rate</td><td>{HG_TREE}</td></tr>
+<tr><td>Roof repair after a tree or large branch</td><td>$900 to $6,000</td><td>{FIXR_ROOF}</td></tr>
+<tr><td>Roof decking</td><td>$150 to $1,000</td><td>{FIXR_ROOF}</td></tr>
+<tr><td>Rafter repair</td><td>$300 to $5,000</td><td>{FIXR_ROOF}</td></tr>
+<tr><td>Truss repair</td><td>$500 to $5,000</td><td>{FIXR_ROOF}</td></tr></tbody></table>
+<p>These are averages for ordinary jobs. A big tree that breaks several trusses and opens up rooms can cost far more, and prices climb after a storm that hits a whole region.</p>
+<p><b>Check your deductible before you file.</b> On a home insured for $400,000, a flat $1,000 deductible leaves the insurer paying $5,000 of a $6,000 repair. If a 2% wind deductible applies instead, that is $8,000, and the same claim pays nothing. More: <a href="/roof-claim-vs-paying-out-of-pocket/">file a claim or pay yourself</a>.</p>
 
-<h2>Choosing a contractor after a tree strike</h2>
-<p>You may need two companies: a tree service and a roofer or general contractor for the structural repair. Before you hire:</p>
-<ul><li>Ask for proof of liability insurance and workers' compensation, and check licenses where your state requires them.</li>
-<li>Get a written, itemized estimate that separates framing, decking, roofing and interior work.</li>
-<li>Don't sign anything that hands over your insurance claim before you've read it.</li>
-<li>Avoid large up-front payments, and never agree to have your deductible waived.</li></ul>
-<p>See <a href="/choosing-a-roofer/">how to choose a roofer</a>.</p>
+<h2>What gets repaired</h2>
+<ul><li><b>Framing first.</b> Ask whether your roof has rafters or factory-built trusses. The building code model requires a design professional's written approval before truss members are altered, so a carpenter should not simply cut and patch one. <span class="src">Source: {SM_TRUSS}.</span> One engineer's rule of thumb is that replacing the whole truss may be better once more than 25% of its members need repair. <span class="src">Source: {SM_FIX}.</span></li>
+<li><b>Decking, underlayment and shingles.</b> If new shingles won't match, see <a href="/shingle-matching-insurance/">shingle matching and insurance</a>.</li>
+<li><b>Gutters, fascia and soffits</b> along the impact.</li>
+<li><b>Inside:</b> wet insulation and drywall. The impact can also crack drywall or shift framing in rooms the tree never touched, so ask for the attic to be checked on both sides.</li></ul>
+<p>Structural repairs usually need a permit. See <a href="/roof-replacement-permit/">roof permits</a>.</p>
+
+<h2>Hiring under pressure</h2>
+<p>You may need a tree service and a roofer or general contractor. Before you sign:</p>
+<ul><li>Ask both for proof of liability insurance and workers' compensation.</li>
+<li>Get framing, decking, roofing and interior work priced as separate lines.</li>
+<li>Don't sign anything that hands over your insurance claim.</li>
+<li>Avoid large up-front payments, and turn down anyone who offers to waive your deductible.</li></ul>
+<p>See <a href="/choosing-a-roofer/">how to choose a roofer</a> and <a href="/roofing-scams/">roofing scams</a>.</p>
 
 <h2>If you can't stay in the house</h2>
-<p>If the damage makes your home unlivable, ask your insurer about loss of use (often called additional living expenses) coverage, which can help pay for a hotel or rental and extra costs while repairs happen. Keep receipts and ask what limits apply before you book anything long term.</p>
-<h2>Prevent the next one</h2>
-<p>Have an arborist look at large trees near the house every few years, especially those that lean toward the roof, have dead limbs, cracks or fungus at the base. Trimming branches that hang over the roof also cuts down on gutter clogs and storm damage.</p>
+<p>When covered damage makes your home unfit to live in, the standard form pays the <i>extra</i> cost of living elsewhere for the shortest time needed to repair it. <span class="src">Source: {HO3}.</span> Connecticut's regulator lists motel rooms, a food allowance and added travel costs as examples. Losing power because of damage somewhere else usually doesn't count. <span class="src">Source: {CT_TREE}.</span></p>
 
-<h2>Get a roofer out quickly</h2>
-<p>After the tree is off, the priority is getting the opening covered and the damage documented. Bedrock Roof connects you with independent local roofers for a <a href="#quote">free inspection and quote</a>. Use the form below.</p>""",
+<h2>Before the next storm</h2>
+<p>Have an arborist look at big trees near the house, starting with any that lean toward the roof, have dead limbs, or have cracks or fungus at the base. If a neighbor's tree worries you, tell them in writing with a photo and keep a copy.</p>
+
+<h2>Get a roofer out</h2>
+<p>Bedrock Roof connects you with independent local roofers for a <a href="#quote">free inspection and quote</a>. Say in the form that a tree hit the roof, and whether it is still there.</p>""",
  "Tree on roof", "home2",
  [("Does homeowners insurance cover a tree falling on my house?", "Usually yes, when the tree damages your home or another insured structure, minus your deductible and up to your limits. Many policies cover it whether the tree was yours or your neighbor's."),
   ("Who pays if my neighbor's tree falls on my house?", "Usually your own homeowners policy. If your neighbor knew the tree was dead or dangerous, your insurer may try to recover its costs from the neighbor through subrogation."),
-  ("Does insurance pay to remove a fallen tree?", "Often, with a separate limit. Maryland's insurance regulator says many policies pay about $500 to $1,000 for removal, based on the event rather than the number of trees."),
+  ("Does insurance pay to remove a fallen tree?", "Lifting the tree off the house is generally covered when a covered storm brought it down. Clearing it from your property has its own limit: the standard homeowners form pays up to $1,000 per loss and $500 per tree, if the tree damaged a covered structure or blocked your driveway."),
   ("Should I remove the tree before the adjuster comes?", "Take thorough photos first and call your insurer. If the tree is causing more damage or a safety risk, you can usually have it removed and the roof tarped, keeping receipts."),
-  ("Does homeowners insurance cover a tree falling on my car?", "Generally no. Damage to a car from a falling tree is usually covered by the comprehensive part of your auto policy.")],
+  ("Does homeowners insurance cover a tree falling on my car?", "Generally no. Damage to a car from a falling tree is usually covered by the comprehensive part of your auto policy."),
+  ("How much does it cost to fix a roof after a tree falls on it?", "Fixr puts tree and branch damage repairs at $900 to $6,000 in 2026, plus $450 to $3,000 for emergency tree removal (Lawn Love). Broken trusses or damaged rooms can push the total well past that.")],
  "Safety, tarping, who pays and tree removal limits.",
  ["/emergency-roof-tarp/", "/emergency-roof-repair/", "/storm-damage/", "/roof-insurance-claim/"]),
 ]

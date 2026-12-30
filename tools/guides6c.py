@@ -286,6 +286,22 @@ G6C = [
 <li>Typical wind/hail percentages run 1% to 5%; named storm or hurricane deductibles, where they apply, can be higher. <span class="src">Source: """ + _INSUREON + """.</span></li>
 <li>Under the ISO percentage-deductible form discussed by FC&amp;S, the percentage applies to the limit on the building that was damaged, and each damaged building carries its own deductible. On a multi-building campus, that matters a lot. <span class="src">Source: """ + _PC360_DED + """.</span></li>
 </ul>
+<h2>Three clauses that shrink a roof payment</h2>
+<p>All three are in the standard ISO building form. Look for them in yours before a storm, while you can still change the policy.</p>
+<h3>1. Vacancy</h3>
+<p>If the building was vacant for <b>more than 60 days in a row</b> before the loss, the form pays nothing for some causes, including vandalism, theft and water damage, and cuts other covered losses, such as wind or hail, by <b>15%</b>. For a building owner, "vacant" is broader than empty: it applies unless at least <b>31%</b> of the floor area is rented and used, or used by the owner for normal operations. A strip center with one small tenant left can qualify.</p>
+<h3>2. Coinsurance</h3>
+<p>If you insure the building for less than the required share of its value, you share the loss. The form's own example:</p>
+<table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Building value</td><td>$250,000</td></tr>
+<tr><td>Coinsurance percentage</td><td>80%, so $200,000 of insurance is required</td></tr>
+<tr><td>Insurance bought</td><td>$100,000, half of what is required</td></tr>
+<tr><td>Loss</td><td>$40,000</td></tr>
+<tr><td>Paid after a $250 deductible</td><td><b>$19,750</b></td></tr></tbody></table>
+<p>Replacement costs have moved, so an old building value is the usual trap. Ask your agent when yours was last updated.</p>
+<h3>3. Code upgrades</h3>
+<p>Replacement cost under the form does not include the added cost of meeting a building law. The built-in extra for a damaged building is only <b>$10,000 or 5% of its limit, whichever is less</b>. Roofs run into this often. In Philadelphia, for example, when old above-deck insulation comes out in a commercial roof replacement, the new insulation must meet current energy code levels, with an exception where the added thickness can't fit. <span class="src">Source: <a href="https://www.phila.gov/media/20250519125910/PB_004_FAQ-Roof-Covering-Replacement_-Energy-Code-2021-code.pdf" rel="nofollow noopener">City of Philadelphia, roof replacement and the energy code</a>.</span> Ask your agent about ordinance or law coverage, and ask your roofer to price code items as a separate line.</p>
+<p class="src">Source for all three clauses: <a href="https://www.propertyinsurancecoveragelaw.com/wp-content/uploads/2023/12/CP-00-10-10-12-Building-and-Personal-Property-Coverage-Form.pdf" rel="nofollow noopener">ISO form CP 00 10 10 12</a>.</p>
 <h2>Documentation that helps a claim</h2>
 <ol>
 <li><b>Date and storm details:</b> when it happened, and local hail size or wind reports if you have them.</li>
@@ -300,7 +316,11 @@ G6C = [
 <li><b>Prompt notice:</b> commercial forms require prompt notice of a loss. Don't wait until the next renewal.</li>
 <li><b>Proof of loss:</b> under CP 00 10, you must send a signed, sworn proof of loss within 60 days after the insurer requests it. <span class="src">Source: """ + _CP0010 + """.</span></li>
 <li><b>Replacement cost:</b> the 180-day notice window above if you take ACV first.</li>
-<li><b>Lawsuit and state deadlines:</b> suit limitation periods and state claim-filing rules vary. Ask your agent, attorney or state insurance department.</li>
+<li><b>Debris removal:</b> report these costs in writing within 180 days. <span class="src">Source: <a href="https://www.propertyinsurancecoveragelaw.com/wp-content/uploads/2023/12/CP-00-10-10-12-Building-and-Personal-Property-Coverage-Form.pdf" rel="nofollow noopener">ISO form CP 00 10 10 12</a>.</span></li>
+<li><b>Payment:</b> the insurer pays within 30 days after it gets your sworn proof of loss, but only once you have met the policy terms and the amount is agreed or set by appraisal. <span class="src">Source: <a href="https://www.propertyinsurancecoveragelaw.com/wp-content/uploads/2023/12/CP-00-10-10-12-Building-and-Personal-Property-Coverage-Form.pdf" rel="nofollow noopener">ISO form CP 00 10 10 12</a>.</span></li>
+<li><b>Lawsuits:</b> the standard conditions form allows two years from the date of the <i>damage</i>, not from the date of a denial. State law can change that. <span class="src">Source: <a href="https://www.propertycasualty360.com/fcs/2018/07/09/commercial-property-conditions/" rel="nofollow noopener">FC&amp;S, commercial property conditions</a>.</span></li>
+<li><b>Florida:</b> a new or reopened property claim is barred unless the insurer has notice within one year of the date of loss, and a supplemental claim within 18 months. <span class="src">Source: <a href="https://m.flsenate.gov/statutes/627.70132" rel="nofollow noopener">Fla. Stat. &sect; 627.70132</a>.</span></li>
+<li><b>Other states:</b> rules differ. Ask your agent, an attorney or the state insurance department.</li>
 </ul>
 <h2>Business interruption</h2>
 <p>If roof damage forces you to close or limit operations, business interruption (business income) coverage may pay lost net income while repairs are made, and may also cover items like rent, payroll and relocation. It is generally triggered by physical damage from a covered peril. <span class="src">Source: """ + _NAIC_BI + """.</span> Check your policy for waiting periods and limits, and track lost revenue and extra expenses from day one.</p>
@@ -318,7 +338,9 @@ G6C = [
   ("Will insurance pay to replace an old commercial roof?", "It depends on the policy and the damage. Many insurers now pay older roofs at actual cash value, which subtracts depreciation, and some exclude cosmetic hail damage. Your insurer decides coverage."),
   ("What is the CP 10 36 endorsement?", "An ISO commercial property endorsement that can change roof surfacing coverage from replacement cost to actual cash value and can exclude cosmetic wind or hail damage, where states allow it."),
   ("How long do I have to file a commercial roof claim?", "Policies require prompt notice. Standard ISO commercial forms require a sworn proof of loss within 60 days after the insurer asks for it. Other deadlines vary by policy and state."),
-  ("Does business interruption insurance cover roof damage?", "It can cover lost income while repairs are made if covered physical damage, such as wind or hail, forces you to close or cut operations. Check your policy's terms and waiting period.")],
+  ("Does business interruption insurance cover roof damage?", "It can cover lost income while repairs are made if covered physical damage, such as wind or hail, forces you to close or cut operations. Check your policy's terms and waiting period."),
+  ("Does insurance pay for roof damage on a vacant commercial building?", "Often less. The standard ISO form cuts wind and hail payments by 15% once a building has been vacant more than 60 days in a row, and pays nothing for some other causes. An owner's building counts as vacant unless at least 31% of it is in use."),
+  ("Does a commercial roof claim cover building code upgrades?", "Only a little by default. The standard form limits the added cost of code compliance to $10,000 or 5% of the building's limit, whichever is less. Ordinance or law coverage can add more.")],
  "Policies, deductibles, ACV vs RCV and deadlines for roof claims.",
  ["/hail-damage-roof/", "/wind-damage-roof/", "/roof-insurance-claim/", "/public-adjuster-roof-claim/"]),
 # ---------------------------------------------------------------- 5

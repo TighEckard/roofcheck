@@ -740,6 +740,17 @@ G2 = [
  "Leaks on flat roofs are hard to trace because water travels. Here's how to respond quickly and in the right order.",
  """<div class="callout quick"><b>Quick answer:</b> Protect people and equipment first, then document the leak with photos, times and weather. Check for clogged drains and ponding water, which cause many flat-roof leaks. If the roof is under a manufacturer or contractor warranty, call the warranty holder before anyone else works on it, so the warranty isn't voided. Water travels under membranes, so the leak inside is often not directly under the hole.</div>
 <h2>First hour</h2><ol><li>Move people away, and shut off power to anything wet if you can do it safely.</li><li>Contain the water with bins, tarps and plastic sheeting.</li><li>A bulging ceiling is holding water. Keep people out from under it.</li><li>Photograph the ceiling, the floor and any stains. Write down the time and the weather.</li><li>If the roof is safe to walk, have maintenance check the drains and scuppers for clogs. Never do this in a storm or on snow and ice.</li></ol>
+<h2>Standing water on the roof? Do the math</h2>
+<p>One inch of water weighs <b>5.2 pounds per square foot</b>. A 50 by 50 foot low spot holding 2 inches carries about 26,000 pounds, or 13 tons. The weight bends the deck, the deeper dip holds more water, and engineers call the runaway version ponding instability. It can end in collapse. <span class="src">Source: <a href="https://iibec.org/wp-content/uploads/2020-09-Patterson-Mehta.pdf" rel="nofollow noopener">IIBEC, rain loads and roof drainage</a>.</span></p>
+<p>If water is deep, a drain is blocked, or you see a sagging deck, doors that suddenly stick or new cracks, clear the space below and call a structural engineer and a roofer. Don't send someone out to wade to the drain.</p>
+<h2>Before you send staff up to look</h2>
+<p>OSHA's rules for work on low-slope roofs cover your own maintenance people, not just roofers:</p>
+<table><thead><tr><th>Distance from the roof edge</th><th>What OSHA requires</th></tr></thead><tbody>
+<tr><td>Under 6 feet</td><td>Guardrail, safety net, travel restraint or fall arrest</td></tr>
+<tr><td>6 to under 15 feet</td><td>The same. A marked designated area is allowed only if the work is both infrequent and temporary</td></tr>
+<tr><td>15 feet or more</td><td>The same or a designated area. Neither is needed for infrequent, temporary work, if a rule keeps staff 15 feet back</td></tr>
+<tr><td>Skylights and holes 4 feet or more above the floor below</td><td>Covers, guardrails, travel restraint or fall arrest</td></tr></tbody></table>
+<p><span class="src">Source: <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.28" rel="nofollow noopener">OSHA 29 CFR 1910.28</a>.</span> Skylights are easy to miss under leaves, snow or ponded water. If you don't have the gear, wait for the roofer.</p>
 <h2>The first two days: dry it or throw it out</h2>
 <p>The EPA's guide for commercial buildings is built around drying wet materials within <b>24 to 48 hours</b> to prevent mold:</p>
 <table><thead><tr><th>Wet with clean water</th><th>What the EPA says</th></tr></thead><tbody>
@@ -770,7 +781,7 @@ G2 = [
 <ul><li><b>Rain damage inside</b> is covered only if a covered cause, such as wind or hail, first damaged the roof or walls and let the rain in. Damage from thawing snow or ice on the building is an exception.</li>
 <li><b>Slow leaks</b> that go on for 14 days or more are excluded. Dated photos and quick action protect you.</li>
 <li><b>Wear and tear, rust, decay and poor maintenance</b> are excluded.</li></ul>
-<p><span class="src">Source: <a href="https://ogs.ny.gov/system/files/documents/2021/09/cp10300917-sample.pdf" rel="nofollow noopener">ISO form CP 10 30 09 17 (sample)</a>.</span> So ask the roofer to write down what opened the roof, with photos, before the repair covers it up. Your own policy may differ. More: <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
+<p><span class="src">Source: <a href="https://ogs.ny.gov/system/files/documents/2021/09/cp10300917-sample.pdf" rel="nofollow noopener">ISO form CP 10 30 09 17 (sample)</a>.</span> That form does list the weight of rain collecting on a roof among the causes in its collapse coverage, with conditions. So ask the roofer to write down what opened the roof, with photos, before the repair covers it up. Your own policy may differ. More: <a href="/commercial-roof-insurance-claim/">commercial roof insurance claims</a>.</p>
 <h2>Preventing the next one</h2><p>Twice-yearly inspections and after-storm checks catch most problems early. Use our <a href="/commercial-roof-maintenance/">commercial roof maintenance checklist</a>.</p>""",
  "Commercial roof leak", "crew3",
  [("Why does my flat roof leak only sometimes?", "Leaks that appear with wind-driven rain or heavy storms often come from flashing, edges or HVAC curbs. Leaks after any rain often point to drains, seams or punctures."),
@@ -778,7 +789,8 @@ G2 = [
   ("Does insurance cover a commercial roof leak?", "Often only if a covered event such as wind or hail opened the roof first. Common policy forms exclude wear and tear, poor maintenance and leaks that continue for 14 days or more. Check your own policy."),
   ("Is the leak above where the water drips?", "Not always. Water can travel across the deck or through insulation before it shows up inside."),
   ("Should I call the original installer?", "If the roof is under warranty, yes. Repairs by others can void some warranties."),
-  ("How fast should a commercial leak be fixed?", "As soon as possible. Wet insulation loses value and can lead to deck rust or rot and mold.")],
+  ("How fast should a commercial leak be fixed?", "As soon as possible. Wet insulation loses value and can lead to deck rust or rot and mold."),
+  ("How much does standing water on a flat roof weigh?", "About 5.2 pounds per square foot for each inch of depth. Two inches over a 50 by 50 foot area is about 26,000 pounds.")],
  "Protect, document, trace the source and use the warranty.",
  ["/commercial-roof-maintenance/", "/commercial-roofing/", "/roof-leak/", "/commercial-roof-warranty/"]),
 
