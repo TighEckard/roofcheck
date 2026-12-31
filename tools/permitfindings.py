@@ -97,10 +97,11 @@ LIMIT = re.compile(r"\bexempt\w*\b[^.;]{0,40}\bonly\b[^.;]{0,90}(?:\d|percent)|\
 READ = {
     # LaPlace's brochure puts shingle replacement on its no-permit list, with a scope caveat; Oak Park only exempts one small repair a year
     "Wadsworth|OH": ("yes", "re-roof a dwelling"), "Decatur|GA": ("yes", "any roofing or structural work"),
+    "Brownwood|TX": ("no", "not required for replacing non-structural roof covering"),
     "LaPlace|LA": ("unclear", "disaster permitting brochure"), "Oak Park|MI": ("yes", "Larger work needs one"),
     # unclear: the page leaves it open, or only covers part of the question
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),
-    "Lakewood|WA": ("unclear", "2,100"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
+    "Lakewood|WA": ("unclear", "2,100"), "Silverdale|WA": ("unclear", "2,100 square feet"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
     "Short Pump|VA": ("unclear", "256 square feet of roof sheathing"),
     "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
