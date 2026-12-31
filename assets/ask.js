@@ -1,8 +1,7 @@
-/* /ask/ one-step help form (growth experiment 2026-12-17). Same lead destinations as the quote form in site.js:
+/* /ask/ one-step help form (growth experiment 2026-12-17). Sent by RTlead in site.js, like the quote form:
    Supabase signups row (slot roofing) + FormSubmit email. Lead source = "bedrock-<src>" where src is ?src= (default "ask"). */
 (function(){
 var d=document,w=window,f=d.getElementById('askf');if(!f)return;
-var U='https://yhsxxblilclylzgejehk.supabase.co/rest/v1/signups',K='sb_publishable_9BiONVmj8Ht4k7lBsxGkkA_Yajbl8Rj';
 var q=new URLSearchParams(location.search),asrc=(q.get('src')||q.get('utm_source')||'ask').toLowerCase().replace(/[^a-z0-9_-]+/g,'-').slice(0,30)||'ask';
 function ev(n){if(w.RT&&RT.ev)RT.ev(n)}
 function cl(){if(w.RTcl)RTcl.apply(null,arguments)}
@@ -58,10 +57,8 @@ var place=zip||town.name;try{if(zip)localStorage.setItem('q_zip',zip)}catch(x){}
 var note=('ASK PAGE'+(kt?': '+kt:'')+(msg?' | '+msg:'')+(ph&&em?' | email '+em:''));
 var ua=navigator.userAgent||'',dv=(/Mobi|iPhone|Android/.test(ua)?'phone':'computer')+(/FBAN|FBAV/.test(ua)?' (Facebook app)':/Instagram/.test(ua)?' (Instagram app)':'');
 var srcv='bedrock-'+asrc;
-var mail=fetch('https://formsubmit.co/ajax/bedrockroofs@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New Bedrock Roof lead (ask page): '+(SOL?'SOLAR ':'')+(kt||need)+' '+place,Solar:SOL?'YES':'no',_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Town:town?town.name:'',Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv})}).then(function(r){if(!r.ok)throw 0;return r});
-var db=fetch(U,{method:'POST',headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
-body:JSON.stringify({name:((SOL?'SOLAR | ':'')+(nm||'Ask page')+(zip?' | ZIP '+zip:'')+(town?' | '+town.name:'')+' | '+need+' | '+note).slice(0,100),email:ph.length===10?ph+'@roofing.lead':em.slice(0,80),slot:'roofing',source:SOL?(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,71)+'|solar=1':(srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname).slice(0,79)})}).then(function(r){if(!r.ok)throw 0;return r});
-Promise.all([db.then(function(){return 1},function(){return 0}),mail.then(function(){return 1},function(){return 0})]).then(function(ok){if(!ok[0]&&!ok[1])throw 0;
+var mail={_subject:'New Bedrock Roof lead (ask page): '+(SOL?'SOLAR ':'')+(kt||need)+' '+place,Solar:SOL?'YES':'no',_template:'table',_captcha:'false',Name:nm,Phone:ph,Email:em,ZIP:zip,Town:town?town.name:'',Need:need,Problem:kt,Note:msg,Page:location.pathname,Source:srcv,'Visit source':RT.ssrc||'','First found us':ft?(ft.s+', landed on '+ft.l+', '+ft.d):'',Device:dv};
+RTlead({ev:'ask',person:nm,mail:mail,name:(SOL?'SOLAR | ':'')+(nm||'Ask page')+(zip?' | ZIP '+zip:'')+(town?' | '+town.name:'')+' | '+need+' | '+note,email:ph.length===10?ph+'@roofing.lead':em,source:srcv+'|'+(RT.vid||'').slice(0,12)+'|'+location.pathname,tag:SOL?'|solar=1':''}).then(function(){
 ev('ask:submitted '+asrc+' '+(kind||'none'));if(SOL){ev('ask:solar_submitted '+asrc);cl('set','solar','yes')}if(ft)ev(('lead:first '+ft.s+' '+ft.l).slice(0,80));try{localStorage.setItem('lead_sent','1')}catch(x){}
 cl('event','quote_submitted');if(town)cl('event','ask_town_submitted');cl('set','lead','yes');cl('upgrade','lead');if(w.RTga)RTga('generate_lead',{page:location.pathname,need:need,src:asrc});
 f.hidden=true;if(w.RTshare)RTshare(box);box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'})})
