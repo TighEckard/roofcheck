@@ -3470,6 +3470,18 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-san-francisco-ca/"
   },
   {
+   "town": "Redding",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Shasta",
+   "county_top_gust_mph": 62,
+   "pop": 91582,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=redding-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "San Ramon",
    "state": "CA",
    "sunwise": false,
@@ -3926,6 +3938,162 @@
    "page": "https://bedrockroof.com/storms/2026-12-26-high-wind-warning-seattle-wa/"
   },
   {
+   "town": "Sacramento",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 490712,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=sacramento-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Elk Grove",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 166913,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=elk-grove-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Arden-Arcade",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 92186,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=arden-arcade-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Citrus Heights",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 87056,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=citrus-heights-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Folsom",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 76375,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=folsom-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Rancho Cordova",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 71017,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rancho-cordova-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Carmichael",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 61762,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=carmichael-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Florin",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 47513,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=florin-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Antelope",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 45770,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=antelope-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "North Highlands",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 42694,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=north-highlands-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Orangevale",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 33960,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=orangevale-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Galt",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 25303,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=galt-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Vineyard",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 24836,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=vineyard-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Oak Harbor",
    "state": "WA",
    "sunwise": false,
@@ -3936,6 +4104,78 @@
    "pop": 22693,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=oak-harbor-wa&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-high-wind-warning-seattle-wa/"
+  },
+  {
+   "town": "Rosemont",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sacramento",
+   "county_top_gust_mph": 60,
+   "pop": 22681,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rosemont-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Stockton",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "San Joaquin",
+   "county_top_gust_mph": 56,
+   "pop": 305658,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=stockton-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Tracy",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "San Joaquin",
+   "county_top_gust_mph": 56,
+   "pop": 87075,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=tracy-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Manteca",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "San Joaquin",
+   "county_top_gust_mph": 56,
+   "pop": 75448,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=manteca-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Lodi",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "San Joaquin",
+   "county_top_gust_mph": 56,
+   "pop": 64596,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lodi-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Lathrop",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "San Joaquin",
+   "county_top_gust_mph": 56,
+   "pop": 20866,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lathrop-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Holland",
@@ -4274,6 +4514,18 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-spokane-wa/"
   },
   {
+   "town": "Modesto",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 211266,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=modesto-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Des Moines",
    "state": "IA",
    "sunwise": false,
@@ -4289,13 +4541,37 @@
    "town": "Roseville",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "Placer",
    "county_top_gust_mph": null,
    "pop": 130269,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=roseville-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Vallejo",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 121253,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=vallejo-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Fairfield",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 112970,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=fairfield-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Roanoke",
@@ -4308,6 +4584,18 @@
    "pop": 99897,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=roanoke-va&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
+  },
+  {
+   "town": "Vacaville",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 96803,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=vacaville-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Sparks",
@@ -4334,28 +4622,16 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-spokane-wa/"
   },
   {
-   "town": "Redding",
-   "state": "CA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
-   "county": "Shasta",
-   "county_top_gust_mph": null,
-   "pop": 91582,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=redding-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
-  },
-  {
    "town": "Chico",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "Butte",
    "county_top_gust_mph": null,
    "pop": 90316,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=chico-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Bloomington",
@@ -4418,6 +4694,18 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
+   "town": "Turlock",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 72292,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=turlock-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Waterloo",
    "state": "IA",
    "sunwise": false,
@@ -4464,6 +4752,30 @@
    "pop": 67778,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=eau-claire-wi&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
+  },
+  {
+   "town": "Davis",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Yolo",
+   "county_top_gust_mph": null,
+   "pop": 67666,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=davis-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Yuba City",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Sutter",
+   "county_top_gust_mph": null,
+   "pop": 66941,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=yuba-city-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Eagan",
@@ -4565,13 +4877,13 @@
    "town": "Rocklin",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "Placer",
    "county_top_gust_mph": null,
    "pop": 61213,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rocklin-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Lakeville",
@@ -4584,6 +4896,18 @@
    "pop": 60633,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lakeville-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
+  },
+  {
+   "town": "Woodland",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Yolo",
+   "county_top_gust_mph": null,
+   "pop": 58567,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=woodland-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Ankeny",
@@ -4608,6 +4932,18 @@
    "pop": 54521,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=carson-city-nv&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-26-winter-storm-warning-reno-nv/"
+  },
+  {
+   "town": "West Sacramento",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Yolo",
+   "county_top_gust_mph": null,
+   "pop": 52721,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=west-sacramento-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Minnetonka",
@@ -4658,16 +4994,28 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-spokane-wa/"
   },
   {
+   "town": "Ceres",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 47963,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=ceres-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Lincoln",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "Placer",
    "county_top_gust_mph": null,
    "pop": 46474,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lincoln-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Saint Louis Park",
@@ -4709,13 +5057,13 @@
    "town": "El Dorado Hills",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "El Dorado",
    "county_top_gust_mph": null,
    "pop": 42108,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=el-dorado-hills-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Danville",
@@ -4884,6 +5232,30 @@
    "pop": 30391,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=savage-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
+  },
+  {
+   "town": "Benicia",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 28167,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=benicia-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Suisun",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 28111,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=suisun-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Oakdale",
@@ -5066,6 +5438,18 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-blizzard-warning-des-moines-ia/"
   },
   {
+   "town": "Riverbank",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 24122,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=riverbank-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Elk River",
    "state": "MN",
    "sunwise": false,
@@ -5162,6 +5546,18 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
+   "town": "Oakdale",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 22259,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=oakdale-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
    "town": "Christiansburg",
    "state": "VA",
    "sunwise": false,
@@ -5177,13 +5573,25 @@
    "town": "South Lake Tahoe",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "El Dorado",
    "county_top_gust_mph": null,
    "pop": 21706,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=south-lake-tahoe-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
+  },
+  {
+   "town": "Patterson",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Stanislaus",
+   "county_top_gust_mph": null,
+   "pop": 21498,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=patterson-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Golden Valley",
@@ -5237,13 +5645,13 @@
    "town": "Granite Bay",
    "state": "CA",
    "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-27T10:00:00-08:00",
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
    "county": "Placer",
    "county_top_gust_mph": null,
    "pop": 20402,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=granite-bay-ca&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-sacramento-ca/"
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Northfield",
@@ -5316,6 +5724,18 @@
    "pop": 19540,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=west-saint-paul-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
+  },
+  {
+   "town": "Dixon",
+   "state": "CA",
+   "sunwise": false,
+   "event": "High Wind Warning",
+   "ended": "2026-12-30T19:00:00-08:00",
+   "county": "Solano",
+   "county_top_gust_mph": null,
+   "pop": 19390,
+   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=dixon-ca&k=storm",
+   "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
    "town": "Sun Valley",
@@ -5418,6 +5838,14 @@
    "local_time": "2026-12-28T10:58:00",
    "report": "Tree down on house on Cleveland Dr in Croton-on-Hudson.",
    "source": "https://mesonet.agron.iastate.edu/p.php?pid=202612290204-KOKX-NWUS51-LSROKX"
+  },
+  {
+   "place": "1 E Nevada City",
+   "county": "Nevada",
+   "state": "CA",
+   "local_time": "2026-12-30T09:53:00",
+   "report": "Broadcast media reported a downed tree with major damage to a house on Park Ave Extension in Nevada City.",
+   "source": "https://mesonet.agron.iastate.edu/p.php?pid=202612302048-KSTO-NWUS56-LSRSTO"
   },
   {
    "place": "1 N Cave Spring",
