@@ -1,0 +1,26 @@
+{
+ "key": "North Salt Lake|UT",
+ "office": "City of North Salt Lake Building Department",
+ "src": "https://nslcity.org/149/Design-Criteria",
+ "src_name": "City of North Salt Lake, Design Criteria",
+ "facts": [
+  "The city says most repairs or alterations require a building, plumbing, electrical or mechanical permit, and it names re-roofing and siding among them.",
+  "Roof snow load varies from 30 to 46 pounds based on elevation, and elevations above 5,000 feet require an engineered design.",
+  "State law requires that a contractor or owner obtain the necessary permits and have the required inspections."
+ ],
+ "faq": "Yes, the City of North Salt Lake lists re-roofing among the repairs and alterations that require a permit.",
+ "notes": [
+  {
+   "h": "Snow load changes with the hillside",
+   "p": "How much snow a roof must be designed to hold in North Salt Lake depends on where the house sits. The city's design criteria give a roof snow load of 30 to 46 pounds, rising or falling with elevation. Above 5,000 feet, an engineered design is required. The same page lists a winter design temperature of 8 degrees and rates local weathering as severe. For a homeowner, the first step is to learn the elevation of the lot and ask the building department which number goes with it. That matters most when the new roof will weigh more than the old one, as with a change from shingles to tile, or when solar panels are planned. Ask the bidder to write the roofing weight into the proposal, and ask who will confirm that the framing can carry it. A neighbor's answer from lower down the hill may not fit your house. If you own plans or truss drawings from when the home was built, find them before the first site visit.",
+   "src": "https://nslcity.org/149/Design-Criteria",
+   "src_name": "City of North Salt Lake, Design Criteria"
+  },
+  {
+   "h": "Timing a roof permit and the inspection",
+   "p": "Roof permits usually move fast here. A 2025 fact sheet from the city says most residential roofing permits skip plan review and are normally issued by the next business day once all fees are paid. Applications go in through an online portal called City Inspect, and sending every document at the start speeds things up. Paying by credit card adds a 2% service fee. Inspections are the part to plan around: they are offered Monday through Thursday only, in a morning or afternoon window, and not on the day you ask. Most can be done the next day. So a crew that finishes on a Thursday afternoon may have to wait until the following week. Before you sign, ask your contractor which steps need an inspector to look, who will book the visit, and how the roof will be kept dry in the meantime. Ask for a copy of the permit before tear-off begins, and hold the final payment until you have seen the inspection result.",
+   "src": "https://www.nslcity.org/DocumentCenter/View/7437/Permitting-Process-Quick-Facts-Sheet-2025",
+   "src_name": "City of North Salt Lake, Permitting Process Quick Facts Sheet 2025"
+  }
+ ]
+}

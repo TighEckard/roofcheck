@@ -1,0 +1,26 @@
+{
+ "key": "Germantown|WI",
+ "office": "Village of Germantown Building Inspection Department",
+ "src": "https://germantownwi.gov/DocumentCenter/View/182",
+ "src_name": "Village of Germantown, residential permits general information sheet",
+ "facts": [
+  "The village lists siding and reroofing among the residential projects that require a permit.",
+  "Applications are handled in the order they come in.",
+  "For questions, the sheet gives the Building Inspection Department number, 262-346-4460."
+ ],
+ "faq": "Yes, the Village of Germantown lists reroofing among the residential projects that require a permit.",
+ "notes": [
+  {
+   "h": "A short tornado northeast of the village",
+   "p": "Small tornadoes can form here with almost no notice. The National Weather Service has a page on one that touched down about 3 miles northeast of Germantown, in Washington County. The page is filed under August 10, 2015. The tornado was rated EF0, the lowest rating. It lasted from about 2:12 to 2:15 pm, and its path was roughly 1 mile long and 50 feet wide. Those times were early estimates. The survey found broken branches and uprooted trees, and it does not mention roof damage. No warning was issued and the sirens did not sound. For a homeowner, the point is that you may not know a strong gust came through until you look. After any sudden storm, walk around the house. Check for shingle pieces in the yard, dents in gutters and vents, and limbs on the roof. Then look in the attic with a flashlight for wet wood. Stay off the roof itself. If a tree is down, take pictures before it is cut up, since your insurer may want to see how it fell.",
+   "src": "https://www.weather.gov/mkx/tornado-081015",
+   "src_name": "National Weather Service Milwaukee/Sullivan, Germantown area tornado page"
+  },
+  {
+   "h": "A no-interest loan that can cover a roof",
+   "p": "Germantown homeowners on a tighter budget should know about a regional loan. Waukesha County's website describes a HOME rehabilitation loan that also serves Washington, Ozaukee and Jefferson counties. It charges no interest and has no monthly payments. You pay it back when the home is sold or transferred, when you refinance for cash, or when you stop living there. Roofs are first on the list of repairs that get priority for health and safety. Household income must be below 80% of the county median. The home must also be in an eligible area, which the county shows in a separate document, so check your address first. The page does not say if money is available right now. Plan for extra steps. The process includes a home inspection, a written scope of work and contractor bids before the loan closes. The loan is recorded as a lien, and contractors are not paid until a final inspection. Tell any roofer about that payment timing before they bid. An active leak may need a temporary fix while the paperwork moves along.",
+   "src": "https://www.waukeshacounty.gov/parks-and-land-use/community-development/housing/apply-for-a-home-loan-or-grant/rehabilitation-purchase-rehabilitation-for-homeowners/",
+   "src_name": "Waukesha County, Rehabilitation and Purchase Rehabilitation for Homeowners"
+  }
+ ]
+}

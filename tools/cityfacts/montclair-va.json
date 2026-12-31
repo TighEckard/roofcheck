@@ -1,0 +1,32 @@
+{
+ "key": "Montclair|VA",
+ "office": "Prince William County Building Development Division",
+ "src": "https://www.pwcva.gov/department/building-development-division/do-i-need-permit",
+ "src_name": "Prince William County Building Development Division, Do I Need a Permit?",
+ "facts": [
+  "The county lists re-roofing among the work that does not need a permit.",
+  "Replacing 256 square feet or less of roof decking does not need a permit either, unless that decking had to be fire-retardant-treated or otherwise protected, which the county says mostly applies to townhouses.",
+  "The county tells owners to check with their homeowners association before exterior work, including re-roofing."
+ ],
+ "faq": "No for a plain re-roof: Prince William County lists re-roofing among the work that does not need a permit, and up to 256 square feet of roof decking is also exempt in most houses.",
+ "notes": [
+  {
+   "h": "Watch the 256 square foot decking limit",
+   "p": "Prince William County, which handles building permits for Montclair, treats new shingles and new roof decking as two separate questions. Its roof replacement FAQ, in a version dated June 2021, lets homes have up to 256 square feet of decking replaced without a permit. That is about eight full sheets of plywood at 4 by 8 feet. Decking that had to be fire-retardant-treated is left out of that allowance, which is a point to raise if you own a townhouse. Nobody knows the exact number of bad sheets until the old shingles are off, so settle the plan before work starts. Ask for a price per sheet, and ask the crew to stop and call you if they get near the limit. Have them photograph each bad area with a tape measure in view, and count the sheets that go on. If the job does need a permit, the county wants a final inspection, and its inspector must be able to get into the attic when sheathing was replaced.",
+   "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+   "src_name": "Prince William County Building Development Division, Residential Roof Replacements FAQ"
+  },
+  {
+   "h": "The owners association has its own approval",
+   "p": "A county rule is only half of the story in Montclair. The Montclair Property Owners Association asks for a Property Improvement Request before any exterior change to a home or lot. A Covenants Committee reviews the requests on the second and fourth Thursday of each month. The form needs your signature and those of your neighbors, and an incomplete one does not go to the committee. Decisions are mailed within five business days of the meeting. Even with a yes, work must wait until ten days after the postmark on the notice. That can add weeks to a roof job, so start early. The page does not name roofs in its examples, so call the office and ask whether a same-color shingle swap needs the form. Get that answer by email. If you plan a new color, metal, or solar panels, have a sample or product sheet ready. Do not set a start date with a contractor, or order materials, until you hold the approval letter.",
+   "src": "https://www.montclairva.com/property-improvements",
+   "src_name": "Montclair Property Owners Association, Property Improvements"
+  },
+  {
+   "h": "Ice barrier and drip edge at the eaves",
+   "p": "What goes under the first rows of shingles matters as much as the shingles. The county's roof FAQ says an ice barrier is needed where ice has a history of backing up along the eaves. It can be two layers of underlayment cemented together or a self-sticking modified bitumen sheet. It has to reach at least 24 inches inside the outer wall line. On steep roofs, 8:12 or more, it must also run 36 inches up the slope. Detached buildings with no heated or cooled floor area are exempt. The same paper says drip edge is not a blanket code rule in Virginia, but it becomes required when the shingle maker calls for it. So ask which shingle is being quoted and read its installation sheet yourself. If you have seen icicles, ceiling stains or wet walls near the eaves in past winters, tell the contractor and ask for ice barrier in writing. Take a photo of the eaves once the underlayment is down.",
+   "src": "https://www.pwcva.gov/assets/2021-04/roofreplacements.pdf",
+   "src_name": "Prince William County Building Development Division, Residential Roof Replacements FAQ"
+  }
+ ]
+}

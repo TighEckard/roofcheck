@@ -1,0 +1,27 @@
+{
+ "key": "Fairwood|WA",
+ "office": "King County Permitting (Department of Local Services)",
+ "src": "https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit",
+ "src_name": "King County, Do you need a permit?",
+ "facts": [
+  "The page covers permits in unincorporated King County.",
+  "Replacing the roofing on a detached one or two-family house does not need a building permit, unless the property contains critical areas.",
+  "Roof-mounted solar panels that weigh less than 4 pounds per square foot on a residence are on the same list.",
+  "Properties with conditions such as critical areas, flood zones, shorelines or wetlands may need permits."
+ ],
+ "faq": "Usually not: King County says replacing the roofing on a detached one or two-family house does not need a building permit unless the property contains critical areas, so check your parcel with the county first.",
+ "notes": [
+  {
+   "h": "The January 2019 windstorm put trees through homes",
+   "p": "A large windstorm hit Western Washington on the morning of Sunday, January 6, 2019. KIRO 7 reported that trees smashed into homes in south King County, blocked roads and knocked over power lines, with Fairwood and the nearby Petrovitsky area among the places it visited. In Fairwood, a tree crashed into a second-floor home office near the center of a house. Residents spent a day getting tarps onto damaged roofs. The report gives no wind speed. The lesson for a Fairwood homeowner is that the main roof risk in a storm like this can be the tree beside the house, not only the shingles. Before winter, have an arborist look at large trees within falling distance. After a hit, stay out of the rooms below, call the power company if lines are down, take photos before anything is moved, and save receipts for tarps and other emergency work.",
+   "src": "https://www.kiro7.com/news/local/trees-fell-into-homes-knocked-out-power-in-south-king-county/900245043/",
+   "src_name": "KIRO 7, Trees fell into homes, knocked out power in south King County"
+  },
+  {
+   "h": "Check for critical areas before you skip the permit",
+   "p": "King County handles permits for unincorporated areas such as Fairwood. Its permit page lists replacement of roofing on detached one and two-family houses among the jobs that do not need a building permit, but only if the property does not contain critical areas. The county also warns that land with special conditions, such as flood zones, shorelines or wetlands, may need permits. Solar panels on a home's roof are on the same list if they weigh less than 4 pounds per square foot. So two houses on the same street could get different answers. Before you book a crew, ask the county whether your parcel has a critical area on it and keep the reply with your roof papers. The listed item is for detached one and two-family houses, so if you live in a townhouse or condo building, ask the county about your case. Also ask about any plan that changes the framing or shape of the roof.",
+   "src": "https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit",
+   "src_name": "King County, Do you need a permit?"
+  }
+ ]
+}

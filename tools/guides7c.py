@@ -8,6 +8,13 @@ def _src(*links):
     return '<span class="src">Source: ' + "; ".join(links) + ".</span>"
 
 EPA_MOLD = _a("https://www.epa.gov/mold", "U.S. EPA, mold")
+HG_SHINGLE = _a("https://homeguide.com/costs/roof-shingle-repair-cost", "HomeGuide, shingle repair cost")
+FIXR_ROOF = _a("https://www.fixr.com/costs/repair-roof", "Fixr, roof repair cost, January 2026")
+GAF_126 = _a("https://gaf.com/en-us/document-library/documents/technical-bulletins-&amp;-notes/r-126-replacement-of-storm-damaged-shingles.pdf", "GAF bulletin R-126, storm-damaged shingles")
+GAF_114 = _a("https://www.gaf.com/en-us/document-library/documents/technical-bulletins-&amp;-notes/r-114-hand-sealing-shingles.pdf", "GAF bulletin R-114, hand-sealing")
+IKO_82 = _a("https://www.iko.com/na/document/tbr82-sealant-bond-damages-due-to-high-wind-events-product-bulletin/?doclang=en", "IKO bulletin R-82, wind and sealant bonds")
+IKO_HOW = _a("https://www.iko.com/na/blog/how-to-replace-missing-shingles/", "IKO, how missing shingles are replaced")
+ARMA_FIX = _a("https://asphaltroofing.org/asphalt-shingle-roofs-are-repairable-what-you-need-to-know/", "Asphalt Roofing Manufacturers Association")
 HA_GUT = _a("https://www.homeadvisor.com/cost/gutters/install-gutters-and-downspouts", "HomeAdvisor, 2025 gutter replacement cost")
 NW_GUT = _a("https://www.nerdwallet.com/home-ownership/home-improvement/learn/gutters-cost", "NerdWallet, gutter cost (2026)")
 HA_SKY = _a("https://homeadvisor.com/cost/doors-and-windows/repair-or-seal-a-skylight", "HomeAdvisor, skylight replacement cost (2024 data)")
@@ -34,28 +41,57 @@ G7C = [
 ("/missing-shingles/", "Missing Shingles: What to Do and Repair Cost | Bedrock Roof", "Missing shingles: what to do right now",
  "Shingles blew off your roof? What to do first, whether a few missing shingles mean a leak, matching problems, insurance and when to replace.",
  "Found shingles in the yard after a windy night? Here's how serious it is and what to do today.",
- f"""<div class="callout quick"><b>Quick answer:</b> A few missing shingles usually aren't an emergency, but they expose the underlayment and nails to sun and rain, so get them replaced within days, not months. If you see exposed wood decking, water inside, or shingles missing across several areas, call a roofer now and cover the spot with a tarp if it's safe to do so from a ladder. Wind damage may be covered by insurance; take photos before anything is fixed.</div>
+ f"""<div class="callout quick"><b>Quick answer:</b> A few missing shingles is a repair, not a new roof. Get them replaced within days, because the layer underneath isn't meant to be the roof. Call today if you see bare wood, water inside, or gaps in several places. Replacing 3 to 25 shingles runs about $100 to $300, but many roofers have a $150 to $300 minimum, so expect at least that. {_src(HG_SHINGLE)}</div>
+<h2>How urgent is it?</h2>
+<table><thead><tr><th>What you see from the ground</th><th>How fast to act</th></tr></thead><tbody>
+<tr><td>One to a few shingles gone, dark felt or synthetic layer still in place</td><td>Repair within days, before the next heavy rain if you can</td></tr>
+<tr><td>Bare wood showing</td><td>Same-day tarp</td></tr>
+<tr><td>Damp spot on a ceiling or in the attic</td><td>Same-day call. See <a href="/roof-leak/">roof leaking? what to do now</a></td></tr>
+<tr><td>Ridge caps gone along the peak</td><td>Within a day or two. The gap underneath is often an open vent</td></tr>
+<tr><td>Gaps on several slopes</td><td>Full inspection before anyone patches it</td></tr></tbody></table>
 <h2>What to do first</h2>
-<ol><li><b>Stay off the roof.</b> Look from the ground with binoculars or take zoomed photos.</li>
-<li><b>Check the attic and ceilings</b> under the area for damp spots or daylight.</li>
-<li><b>Photograph</b> the missing spots, the shingles on the ground and the date. These help with an insurance claim.</li>
-<li><b>Call a roofer</b> for a repair or temporary cover. See <a href="/emergency-roof-tarp/">emergency roof tarping</a>.</li></ol>
+<ol><li><b>Stay off the roof.</b> Use binoculars or your phone's zoom.</li>
+<li><b>Photograph</b> the gaps, and the shingles on the ground next to something for scale. Write down the date of the storm.</li>
+<li><b>Keep a fallen shingle.</b> It shows the roofer the brand, size and color to match, and the adjuster how it failed.</li>
+<li><b>Check the attic</b> under the gap for daylight or damp wood.</li>
+<li><b>Be careful with tarps.</b> GAF, a shingle maker, warns that nailing a tarp through good shingles damages them, and those shingles must then be replaced. Caulking the holes isn't a lasting fix. {_src(GAF_126)} A <a href="/emergency-roof-tarp/">roofer's tarp</a> is worth it for a real opening, not for one lost tab.</li></ol>
+<h2>What a proper repair includes</h2>
+<p>Replacing one shingle means disturbing its neighbors. The shingles above are sealed and nailed over it, so a roofer has to break those seals, pull nails from two rows, slide in a new shingle of the same size, and nail it all back. {_src(IKO_HOW)} Then comes the step cheap repairs skip:</p>
+<ul><li><b>Hand-sealing.</b> GAF says the surrounding shingles "must be resealed by hand" after a storm repair. {_src(GAF_126)} That means quarter-sized dabs of roofing cement under each one. More isn't better, since too much can cause blisters. {_src(GAF_114)}</li>
+<li><b>In winter it matters more.</b> Shingles normally bond with the sun's heat. In cold weather that may not happen for a long time, so ask the roofer to hand-seal and to say so on the invoice.</li>
+<li><b>A check of the shingles that stayed.</b> After high wind, shingles can look fine and be loose. IKO says a broken bond usually won't get its full strength back, and recommends hand-sealing if there is no other damage. {_src(IKO_82)}</li></ul>
+<p>A smear of roofing cement over the gap is a stopgap. The industry association warns against treating it as a permanent repair. {_src(ARMA_FIX)}</p>
+<h2>What it costs</h2>
+<table><thead><tr><th>Repair</th><th>Typical range</th></tr></thead><tbody>
+<tr><td>Replace 3 to 25 shingles</td><td>$100 to $300 (HomeGuide)</td></tr>
+<tr><td>Minimum call-out fee</td><td>$150 to $300 (HomeGuide)</td></tr>
+<tr><td>Missing or damaged shingles, including larger patches</td><td>$150 to $700 (Fixr)</td></tr>
+<tr><td>Same-day or next-day service</td><td>Add $100 to $300 (Fixr)</td></tr>
+<tr><td>Roof decking, if the wood got wet and rotted</td><td>$150 to $1,000 (Fixr)</td></tr></tbody></table>
+<p>{_src(HG_SHINGLE, FIXR_ROOF)} Because of the minimum fee, have small jobs done together: loose flashing, a cracked pipe boot, a few nail pops. {REPAIR_LINK}</p>
 <h2>Why shingles blow off</h2>
-<ul><li><b>Wind beyond the shingle's rating</b>, or gusts at edges and ridges where uplift is strongest.</li>
-<li><b>Failed sealant strips:</b> shingles that never sealed (installed in cold weather) or lost their bond with age.</li>
-<li><b>Poor nailing:</b> nails too high, too few, or overdriven.</li>
-<li><b>Old, brittle shingles</b> that crack at the nail line.</li></ul>
-<h2>Repair or replace?</h2>
-<p>A roofer can usually replace a handful of shingles in an hour or two. Matching is the catch: older shingles may be discontinued or faded. If shingles keep blowing off in different areas, the sealant has likely failed across the roof, and replacement is often the better value. See <a href="/roof-repair-or-replace/">repair or replace</a> and <a href="/shingle-matching-insurance/">shingle matching and insurance</a>. {REPAIR_LINK}</p>
+<ul><li><b>Gusts</b> at edges, corners and ridges, where wind lifts hardest.</li>
+<li><b>Seals that never bonded or gave out</b>, from cold-weather installation, dust or age.</li>
+<li><b>Bad nailing:</b> too high, too few or driven through the shingle.</li>
+<li><b>Brittle old shingles</b> that snap at the nail line.</li></ul>
+<h2>Patch it or replace the roof?</h2>
+<table><thead><tr><th>Patch</th><th>Think about replacing</th></tr></thead><tbody>
+<tr><td>One area, after one storm</td><td>New gaps after every windy day</td></tr>
+<tr><td>Shingles around it lie flat and bend without cracking</td><td>Shingles crack when a roofer lifts them, so the repair breaks more than it fixes</td></tr>
+<tr><td>A close match is available</td><td>Your shingle size or line is no longer made</td></tr></tbody></table>
+<p>For a match, look for spare bundles in the garage, or find the color name and installation year in your paperwork. {_src(ARMA_FIX)} See <a href="/roof-repair-or-replace/">repair or replace</a> and <a href="/shingle-matching-insurance/">shingle matching and insurance</a>.</p>
 <h2>Will insurance pay?</h2>
-<p>Sudden wind damage is commonly covered under homeowners policies, minus your deductible; wear and tear isn't. A small repair may cost less than your deductible, but document it anyway in case more damage shows up. See <a href="/wind-damage-roof/">wind damage</a> and <a href="/roof-insurance-claim/">how to file a roof claim</a>.</p>
+<p>Wind damage is commonly covered, minus your deductible. Wear and tear isn't. The math often decides it: a $400 repair is under a $1,000 deductible, so a claim would pay nothing. Still take photos, and have the rest of the roof checked before you decide. GAF notes that storm damage to the shingles nearby "is difficult to assess" and may not show for years. {_src(GAF_126)} If the damage turns out to be wide, see <a href="/wind-damage-roof/">wind damage</a> and <a href="/roof-insurance-claim/">how to file a roof claim</a>.</p>
+<p>Don't count on the shingle warranty for a storm. GAF's excludes storm damage, and its wind coverage depends on the product and how it was installed. {_src(GAF_126)}</p>
 <h2>Get it fixed</h2>
 <p>Bedrock Roof can connect you with an independent local roofer for a <a href="#quote">free inspection and quote</a>.</p>""",
  "Missing shingles", "shingles",
  [("Is it OK to have a few missing shingles?", "Not for long. Missing shingles expose underlayment and nails to sun and rain, which leads to leaks. Get them replaced within days."),
   ("Does insurance cover missing shingles?", "Shingles lost to a windstorm are commonly covered minus your deductible. Shingles lost to age and wear usually are not."),
   ("Can a roofer match my old shingles?", "Often closely, but older shingles may be discontinued or faded. Ask the roofer to show you the closest match before the repair."),
-  ("Why do my shingles keep blowing off?", "Usually failed sealant strips, poor nailing or old brittle shingles. If it keeps happening in different spots, the roof may need replacing.")],
+  ("Why do my shingles keep blowing off?", "Usually failed sealant strips, poor nailing or old brittle shingles. If it keeps happening in different spots, the roof may need replacing."),
+  ("How much does it cost to replace a few missing shingles?", "HomeGuide lists $100 to $300 for 3 to 25 shingles, with a common minimum fee of $150 to $300. Fixr puts missing or damaged shingles at $150 to $700."),
+  ("Can shingles be replaced in winter?", "Yes, if the roof is free of ice and frost. Shingles may not seal on their own in the cold, so ask the roofer to hand-seal the new shingles and the ones around them.")],
  "What to do first, repair vs replace and insurance.",
  ["/wind-damage-roof/", "/roof-repair-cost/", "/emergency-roof-tarp/", "/shingle-matching-insurance/"]),
 

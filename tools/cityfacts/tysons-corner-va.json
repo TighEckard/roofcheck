@@ -1,0 +1,28 @@
+{
+ "key": "Tysons Corner|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County Land Development Services, Does My Project Require a Permit?",
+ "facts": [
+  "For residential projects, a permit is not required for replacement of roof shingles.",
+  "For residential projects, a permit is not required to replace less than 256 square feet (9 boards) of roof plywood, unless it must be fire rated, such as in townhomes.",
+  "Roof repairs are listed as miscellaneous residential work that does require a permit.",
+  "For commercial projects, roof repairs require a permit, but replacing less than 100 square feet of roof covering does not.",
+  "Solar panels require a permit on both homes and commercial buildings."
+ ],
+ "faq": "Usually not for shingles on a home: Fairfax County says replacement of roof shingles does not require a permit, but it lists roof repairs, and larger or fire-rated roof plywood replacement, as work to check on first.",
+ "notes": [
+  {
+   "h": "A one-minute tornado beside the mall",
+   "p": "Tysons had its own tornado on March 31, 2022. The National Weather Service rated it EF-0, the lowest step on the scale, with a top wind of 85 mph. It touched down at 8:41 p.m. at Chain Bridge Road and International Drive, lasted about a minute and covered roughly 150 yards. In that short run it partly collapsed the canopy at one gas station. At another about 120 feet away it broke windows, tore metal panels and pushed a garage door 10 to 15 feet. The report does not describe roof damage to homes. Still, metal panels and canopies were what gave way, and many shops and offices have both. If you manage a building here, add canopies, metal edge trim and rooftop equipment covers to your check after a storm. Photograph each one twice a year so you can show what changed. Condo and townhome owners should ask their association who checks the shared roof and how fast the report reaches residents.",
+   "src": "https://wtop.com/fairfax-county/2022/04/tornado-touched-down-in-tysons-corner-on-thursday-nws-says",
+   "src_name": "WTOP News, Tornado touched down in Tysons Corner on Thursday, NWS says"
+  },
+  {
+   "h": "Shops, offices and townhomes follow different lines",
+   "p": "Fairfax County sorts roof work by building type, which matters in a place that mixes towers, stores and townhomes. On the commercial list, roof repairs need a permit. The small exception is replacing less than 100 square feet of roof covering. On the home list, new shingles do not need one, and neither does replacing less than 256 square feet of roof plywood, about nine boards. Townhomes are the catch: the plywood exception does not apply where the wood has to be fire rated, and the county names townhomes as an example. The county calls its lists general guidance and says they are not complete, so call with your address and the scope of work. Property managers should ask for the measured repair area in writing before deciding that a patch falls under the limit. Townhome owners should ask what happens if bad plywood is found after the old shingles come off, who will contact the county, and what each extra sheet will cost.",
+   "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+   "src_name": "Fairfax County Land Development Services, Does My Project Require a Permit?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Orinda|CA",
+ "office": "Contra Costa County Building Department (after City of Orinda Planning review)",
+ "src": "https://www.cityoforinda.gov/432/Building-Permits",
+ "src_name": "City of Orinda, Building Permits",
+ "facts": [
+  "Only the Contra Costa County Building Department issues building permits for work in Orinda.",
+  "The City of Orinda Planning Department checks projects such as re-roofs for its Waste Management Plan rules.",
+  "Applications to the city are made online, and emailed submittals are not accepted.",
+  "Approval from other agencies, such as the fire district or sanitary district, may also be needed, and the owner applies to them directly."
+ ],
+ "faq": "Orinda reroof permits are reviewed by the city's Planning Department for waste rules, and the building permit itself is issued only by Contra Costa County.",
+ "notes": [
+  {
+   "h": "City first, county second",
+   "p": "Orinda does not run a building department. The city contracts with Contra Costa County, and only the county's building office can issue the permit. That does not mean you can skip city hall. The city's own steps start with an online application to its Planning Department, and end with the application to the county. In between, an owner may have to answer comments, pay a plan check fee, and get sign-off from outside bodies such as the fire district or the sanitary district. The city does not send papers to those agencies for you. For a roof job, ask your contractor one plain question: who is handling each stop? Put the answer in the contract. Then ask for the county permit number, not just a city receipt, before the first shingle comes off. When the work is done, keep the county's final sign-off with your house papers. A future buyer who checks only with the city may not find the whole record there.",
+   "src": "https://www.cityoforinda.gov/432/Building-Permits",
+   "src_name": "City of Orinda, Building Permits"
+  },
+  {
+   "h": "Why planners care about your old shingles",
+   "p": "It can seem odd that a planning office would look at a plain reroof. In Orinda the reason is waste, not looks. The city page explains that planners review reroof permits because of its Waste Management Plan rules, which deal with the debris a project creates. A tear-off fills a dumpster fast, so sort this out while you are still comparing bids. Ask each bidder where the old material will go, whether any of it will be recycled, and who keeps the weight tickets or receipts from the yard. A good answer is short and specific. Get copies, because the owner is the one left with the problem if papers go missing. The city takes applications online only and wants files as PDFs, so scan the forms cleanly. Think about the bin as well. On a narrow or steep hillside lot, agree on where it will sit, how long it will stay, and who will sweep up nails at the end of each day.",
+   "src": "https://www.cityoforinda.gov/432/Building-Permits",
+   "src_name": "City of Orinda, Building Permits"
+  },
+  {
+   "h": "A 2026 wildfire ordinance, with a catch",
+   "p": "On January 21, 2026, the Moraga-Orinda Fire Protection District passed Ordinance 26-02. It adopts California's 2025 Wildland-Urban Interface Code, the state's rules for building where homes meet wild land, and treats the whole district as that kind of area. There is a catch for homeowners. The building standards do not count inside a city until that city's own council ratifies them. So before you choose a roof, ask the city or the county which wildfire standards apply on the day you apply for your permit. The ordinance text does not spell out roofing products, and it would be unwise to accept a salesperson's summary of it. Whatever the legal answer is, some choices make sense in fire country. Ask for the fire rating of the full roof assembly, not only the shingle. Keep leaves and needles out of valleys and gutters. Have the crew close gaps at the eaves where embers could blow in, and ask about finer mesh on attic vents.",
+   "src": "https://www.mofd.org/home/showpublisheddocument/4184/639047766979600000",
+   "src_name": "Moraga-Orinda Fire Protection District, Ordinance No. 26-02"
+  }
+ ]
+}

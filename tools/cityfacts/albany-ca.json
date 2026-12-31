@@ -1,0 +1,25 @@
+{
+ "key": "Albany|CA",
+ "office": "City of Albany Building Division",
+ "src": "https://www.albanyca.gov/Departments/Community-Development/Building/Building-Permits",
+ "src_name": "City of Albany, Building Permits",
+ "facts": [
+  "The city lists re-roofs under its small scale, over-the-counter permits.",
+  "The re-roof entry links to a fire code form about open flames."
+ ],
+ "faq": "The City of Albany lists re-roofs among its small scale, over-the-counter permits, so apply with the Building Division before work starts.",
+ "notes": [
+  {
+   "h": "MacGregor houses and other prewar roofs",
+   "p": "Much of Albany was built in one burst. The city's design guidelines say most of the land was subdivided in the first three decades of the 20th century, and that most homes show styles from 1910 to 1950. One builder's firm put up more than 1,500 houses here from the late 1920s through the 1940s. People still call them MacGregors. They were often two-bedroom homes of about 800 square feet, and the guide praises one restoration that kept its clay tile roof, decorative vent pipes and eyebrow roof. Tudor homes with steep slopes and Craftsman homes with brackets and rafter tails are part of the mix too. Before you ask for bids on a house like this, photograph the tile, vents, brackets and rafter ends from the street. Ask each bidder which pieces will be saved, which will be replaced, and with what. Have the answer written into the contract, with a price for any extra matching tile.",
+   "src": "https://albanyca.gov/files/assets/city/v/1/planning-and-zoning/documents/design-review-process-amp-guidelines/2018-final-residential-des.pdf",
+   "src_name": "City of Albany, Residential Design Guidelines (2018)"
+  },
+  {
+   "h": "Hot roofing work gets a fire visit",
+   "p": "Albany's fire department has a notice just for roofing crews. It says an inspector will visit during the job to check that the crew follows the state fire code on asphalt kettles and on keeping sparks and flames under control. Each violation carries a fine of $175.76, and the crew could also lose its permit. The company must sign a form saying it has read the rules and will follow them. The form covers heat guns, hot air tools and kettles, and asks for the job address and dates. This matters most to owners of flat or low-slope buildings, where heat may be part of the method. Ask your bidder how the seams will be sealed and whether any flame, hot air or kettle will be used. If so, request a copy of the signed form, and find out who will watch the roof for smoldering after the tools are turned off. Tell tenants the work dates as well.",
+   "src": "https://www.albanyca.gov/files/assets/city/v/1/community-development/building/documents/reroofing-2025-fire-code-affidavit.pdf",
+   "src_name": "Albany Fire Department, Fire Prevention Bureau, reroofing Fire Code Affidavit (2025 California Fire Code)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Matteson|IL",
+ "office": "Village of Matteson Building Services",
+ "src": "https://codelibrary.amlegal.com/codes/matteson/latest/matteson_il/0-0-0-22378",
+ "src_name": "Village of Matteson Code of Ordinances, Section 150.004",
+ "facts": [
+  "Matteson requires dissimilar roofing materials to be removed when a home is reroofed.",
+  "Roof material must match across the entire structure.",
+  "Ice barrier underlayment is required.",
+  "The village's residential design table uses a ground snow load of 30 pounds per square foot and a wind speed of 115 mph."
+ ],
+ "faq": "Ask Matteson Building Services before work starts: the village code sets its own reroofing rules, but the section we read does not state whether a reroof needs a permit.",
+ "notes": [
+  {
+   "h": "Matching materials across the whole roof",
+   "p": "Matteson adds its own wording to the residential code section on reroofing. Dissimilar roofing materials must be removed when a home is reroofed, and the roof material must match across the entire structure. This matters most when only part of a roof is damaged. If wind strips one slope and your shingle is no longer sold, a patch in a different product may not meet the matching rule. Ask the village's building office how it applies the rule to repairs, a change of color, or a newer version of the same shingle. Get that answer before you settle an insurance claim, and send the code section to your adjuster if the claim covers only one slope. It also affects additions, porches and attached garages, so walk around the house and note any part with a different roof covering. Tell each bidder about it. The quote should say which old materials will be taken off, which product goes on, and that every section will get the same one.",
+   "src": "https://codelibrary.amlegal.com/codes/matteson/latest/matteson_il/0-0-0-22378",
+   "src_name": "Village of Matteson Code of Ordinances, Section 150.004"
+  },
+  {
+   "h": "Ice barrier, snow and wind values",
+   "p": "Matteson's residential code table sets the local conditions a roof must handle. It says ice barrier underlayment is required. It gives a ground snow load of 30 pounds per square foot and a design wind speed of 115 mph. Put these three items on your list when you compare quotes. The ice barrier is the easiest to miss, because it is hidden once the shingles are on. Ask the roofer to name the product, state how far up from the eaves it will run, and send photos before it is covered. For wind, ask for the shingle's rated speed and the nailing pattern needed to reach it. The snow figure matters if you want a heavier roof, such as tile, or plan to add solar panels. In that case, have someone qualified check the framing first. An ice barrier helps stop leaks but does not cure ice dams, so have attic insulation and air flow checked at the same time if you see large icicles each winter.",
+   "src": "https://codelibrary.amlegal.com/codes/matteson/latest/matteson_il/0-0-0-22378",
+   "src_name": "Village of Matteson Code of Ordinances, Section 150.004"
+  },
+  {
+   "h": "The June 23, 2010 tornado",
+   "p": "An EF1 tornado hit Matteson and Park Forest on June 23, 2010. The National Weather Service estimated winds of 90 to 105 mph along a path about 2.5 miles long and 200 yards wide. In its account, a few buildings around Lincoln Mall had damage to roofs and rooftop heating and cooling units. A train platform roof was also damaged, a garage was destroyed, and service station garage doors were blown in. Many large limbs fell and some trees were uprooted. The storm is old, but it can help you ask better questions about a house near that path. Find out whether the roof was replaced or patched after 2010, and look in the attic for newer decking or repaired rafters. The tree damage is a useful reminder as well. Have large limbs over the roof checked and trimmed. Garage doors also deserve a look, because once a large door fails, wind can push up on the roof from inside.",
+   "src": "https://www.weather.gov/lot/2010jun23",
+   "src_name": "NWS Chicago, June 23, 2010 severe weather event"
+  }
+ ]
+}

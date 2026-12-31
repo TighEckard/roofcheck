@@ -97,10 +97,11 @@ LIMIT = re.compile(r"\bexempt\w*\b[^.;]{0,40}\bonly\b[^.;]{0,90}(?:\d|percent)|\
 READ = {
     # LaPlace's brochure puts shingle replacement on its no-permit list, with a scope caveat; Oak Park only exempts one small repair a year
     "Wadsworth|OH": ("yes", "re-roof a dwelling"), "Decatur|GA": ("yes", "any roofing or structural work"),
+    "Brownwood|TX": ("no", "not required for replacing non-structural roof covering"),
     "LaPlace|LA": ("unclear", "disaster permitting brochure"), "Oak Park|MI": ("yes", "Larger work needs one"),
     # unclear: the page leaves it open, or only covers part of the question
     "Milwaukee|WI": ("unclear", '"Maybe"'), "Austin|TX": ("unclear", "may be exempt"), "Prescott|AZ": ("unclear", "second layer"),
-    "Lakewood|WA": ("unclear", "2,100"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
+    "Lakewood|WA": ("unclear", "2,100"), "Silverdale|WA": ("unclear", "2,100 square feet"), "Scottsdale|AZ": ("unclear", "sheathing"), "Wheaton|IL": ("unclear", "sets out permit requirements"),
     "Denver|CO": ("unclear", "pull a roofing permit themselves"), "Palm Coast|FL": ("unclear", "added to or altered"),
     "Short Pump|VA": ("unclear", "256 square feet of roof sheathing"),
     "Maryland Heights|MO": ("unclear", "Roof sheathing replacement"), "Eagle Mountain|UT": ("unclear", "Roof structure modifications"),
@@ -118,6 +119,9 @@ READ = {
     "Chantilly|VA": ("unclear", "as work that does not need a permit"),
     "Annandale|VA": ("unclear", "as work that does not need a permit"),
     "Reston|VA": ("unclear", "as work that does not need a permit"),
+    "Tysons Corner|VA": ("unclear", "Roof repairs are listed as miscellaneous residential work"),
+    # the page only offers a "Roofing Permit Requirements" handout
+    "Columbia Heights|MN": ("unclear", "Roofing Permit Requirements"),
     "Centreville|VA": ("unclear", "as work that does not need a permit"),
     # no: covering-only jobs are exempt
     "Staten Island|NY": ("no", "is exempt if the energy code"), "Brooklyn|NY": ("no", "does not need a DOB permit"), "South Hill|WA": ("no", "2 in 12"),
@@ -128,6 +132,7 @@ READ = {
     "Renton|WA": ("no", "when roof sheathing is replaced"), "Sammamish|WA": ("no", "like for like is exempt"), "Janesville|WI": ("no", "does not need one"),
     "Fairland|MD": ("no", "No Permits Required"), "North Bethesda|MD": ("no", "No Permits Required"), "Olney|MD": ("no", "most likely does not need"),
     "Edgewood|MD": ("no", "ordinary repair"),
+    "Sand Springs|OK": ("no", "only requires a permit to repair or replace a roof if the decking"),
     "Spanaway|WA": ("no", "2 in 12"),
     "Graham|WA": ("no", "2 in 12"),
     "Picnic Point-North Lynnwood|WA": ("no", "same type of roofing material and the roof sheathing"),
@@ -142,6 +147,8 @@ READ = {
     "Wilmette|IL": ("yes", "required for new roofing"), "Shaker Heights|OH": ("yes", "roof permit application goes to"), "Winona|MN": ("yes", "work cannot start without a permit"),
     "Kingsville|TX": ("yes", "covers all repairs or re-roofs"),
     "Lafayette|CA": ("yes", "required for a re-roof in all circumstances"), "Owatonna|MN": ("yes", "requires a permit for all roofing projects"),
+    "Woodlawn|VA": ("unclear", "under residential work that does not need a permit"),
+    "Silver Firs|WA": ("no", "uses the same type of roofing and the roof sheathing"),
     "Lincolnia|VA": ("unclear", "as work that needs no permit"), "Burke|VA": ("unclear", "as work that does not require a permit"),
     "Pelham|AL": ("unclear", "under a general contractor's"), "Millbrae|CA": ("yes", "typical work requiring permits"),
     "Valinda|CA": ("yes", "requires permit fees for reroofing"), "Lennox|CA": ("yes", "Permit fees are required for reroofing"),
@@ -151,6 +158,8 @@ READ = {
     "North Augusta|SC": ("yes", "require a building permit application"),
     "East Moline|IL": ("yes", "permit list includes roofing"), "Erie|CO": ("yes", "more than one square of roof covering"),
     "West Carson|CA": ("yes", "refers to a building permit for reroofing"),
+    "Rose Hill|VA": ("unclear", "as work that does not need a permit"), "Hayesville|OR": ("unclear", "only within a weight limit"),
+    "Socastee|SC": ("no", "does not apply to replacing shingles"), "Mill Creek|WA": ("no", "in-kind reroofing where the roof sheathing"),
     "Lakeville|MN": ("yes", "calls for a building permit"), "Weston|FL": ("yes", "still needs a permit"),
 }
 

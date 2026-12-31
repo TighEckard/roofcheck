@@ -1,0 +1,33 @@
+{
+ "key": "Lakeside|CA",
+ "office": "County of San Diego Planning & Development Services, Building Division",
+ "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds641a.pdf",
+ "src_name": "County of San Diego Planning & Development Services, Residential Re-Roof Referral Sheet (PDS 641A)",
+ "facts": [
+  "Lakeside is unincorporated, so San Diego County handles re-roof permits.",
+  "The county uses a referral sheet for residential re-roof permits that asks for roof slope, roofing type and product listing numbers.",
+  "New roof sheathing calls for a roof nail inspection.",
+  "The office is at 5510 Overland Ave., Suite 110, San Diego, and the phone number is (858) 565-5981."
+ ],
+ "faq": "Lakeside is unincorporated, so San Diego County handles residential re-roof permits; the county sheet does not say which small repairs are exempt, so call (858) 565-5981.",
+ "notes": [
+  {
+   "h": "What the county asks about your new roof",
+   "p": "Lakeside has no city hall of its own for permits. San Diego County's Planning & Development Services handles them. For a home re-roof, the county uses a two-page referral sheet, revised in April 2024. It splits roofs by slope. Steep roofs are over 2:12, and low-slope roofs are 2:12 or less. You list the roofing type and its ICC or UL listing number. The sheet also covers cool roof values, which measure how well a roof reflects sun and sheds heat. Low-slope roofs have insulation rules too. If roof sheathing is part of the job, a roof nail inspection is required. County staff can send a project on for a permit, ask for more details, or call for a structural analysis by a California-licensed engineer. Have your contractor give you the product listing numbers early. The county office can be reached at (858) 565-5981.",
+   "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds641a.pdf",
+   "src_name": "County of San Diego Planning & Development Services, Residential Re-Roof Referral Sheet (PDS 641A)"
+  },
+  {
+   "h": "Self-certified re-roofs in the county",
+   "p": "San Diego County lets some licensed professionals certify certain home projects themselves. A non-structural roof replacement is on the list. The program covers existing single-family homes and their accessory structures. Those who can sign include a licensed general building contractor, some specialty contractors, architects, and civil or structural engineers. The signer checks off the work as it is done. County inspectors do not visit during construction, though the county may audit the job later. The checklist calls for a Class A rated roof and underlayment installed to code. Soaked or rotted parts must be removed and replaced with sound material. Attic vents must meet code, including wildfire area rules. This path may be simpler, but it means no county inspector checks the roof as it is built. Ask your contractor which path they plan to use. If they self-certify, ask for photos of the deck and a copy of the signed checklist. The county form was revised in August 2025.",
+   "src": "https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds136.pdf",
+   "src_name": "County of San Diego Planning & Development Services, Building Self-Certification Program (PDS 136)"
+  },
+  {
+   "h": "Roof design rules for Lakeside apartments",
+   "p": "Lakeside has its own roof design standards for some multi-family projects. They are in a county checklist for housing that uses state streamlining laws. The Lakeside Design Review Board confirms that a project meets them. The checklist is not written for replacing the roof on a single-family house. Gable, hip and shed roofs must have a pitch of at least 4:12. A sloped roof more than 100 feet long needs a change in plane or a similar break. Allowed materials include clay tile, concrete tile and high profile composition shingles. Wood shakes and shingles are not allowed. Neither is corrugated or galvanized metal, or a highly reflective surface other than solar panels. Rooftop equipment has to be screened from view from public streets. If you own or manage a multi-family building, ask the county whether these standards or an earlier site plan affect your roof choice before you pick a material.",
+   "src": "https://sandiegocounty.gov/content/dam/sdc/pds/longrangeplanning/objective-checklists/CoSD_ODS%20Checklist_Lakeside_Design%20Review_FINAL.pdf",
+   "src_name": "County of San Diego, Lakeside Multi-Family Objective Design Standards Checklist"
+  }
+ ]
+}

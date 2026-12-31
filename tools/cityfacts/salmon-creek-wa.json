@@ -1,0 +1,26 @@
+{
+ "key": "Salmon Creek|WA",
+ "office": "Clark County Community Development, Permit Center",
+ "src": "https://clark.wa.gov/community-development/residential-permits",
+ "src_name": "Clark County, Residential permits",
+ "facts": [
+  "Re-roofing permits are required for all buildings in Clark County.",
+  "A separate permit may be required if structural work, such as replacing roof sheathing, is necessary.",
+  "Generally, a maximum of two layers of roofing may be applied to a residential structure."
+ ],
+ "faq": "Yes, Clark County says re-roofing permits are required for all buildings in the county, and Salmon Creek is an unincorporated area where the county handles permits.",
+ "notes": [
+  {
+   "h": "The January 2019 windstorm",
+   "p": "Salmon Creek was one of the areas hit hardest by power cuts when wind swept Clark County on the night of Saturday, January 5, 2019. The Columbian reported that outages were concentrated in Hazel Dell, Felida and Salmon Creek. Winds picked up around 9 p.m., and a gust of 53 mph was recorded at 10:27 p.m. on the Interstate 5 Bridge. By 11:38 p.m. the county count had reached 44,771 customers without power. A storm that peaks after dark is hard to judge until morning, so plan for that. Keep a flashlight and a bucket near the attic hatch, and check the ceilings below roof valleys and chimneys before you go to bed. At first light, look from the yard for lifted shingles, bent flashing and branches in the gutters. Photograph any pieces you find on the ground before you clear them, and write down the time you first noticed a leak. Never go onto a wet roof yourself.",
+   "src": "https://www.columbian.com/news/2019/jan/05/windstorm-leaves-tens-of-thousands-without-power-in-clark-county/",
+   "src_name": "The Columbian, Windstorm leaves tens of thousands without power in Clark County"
+  },
+  {
+   "h": "Snow and wind numbers for commercial roofs",
+   "p": "Owners of shops, offices and other commercial buildings in Salmon Creek fall under Clark County's structural rules. The county's sheet for buildings designed to the International Building Code sets a minimum roof snow load of 25 pounds per square foot, and it does not allow that figure to be reduced. Ground snow is listed at 30 pounds. The basic design wind is 135 mph for Risk Category II, measured as a three-second gust, and 155 mph for Categories III and IV. Snow drift must be worked out and shown on the plans. The sheet is marked as revised in April 2021, so confirm that it is still current. These figures are for commercial design and should not be used for a house. When you collect bids, ask what wind rating the full roof system carries at the corners and edges. If new insulation, rooftop units or solar panels will add weight, ask an engineer to check the frame first.",
+   "src": "https://clark.wa.gov/community-development/commercial-structural-design-criteria",
+   "src_name": "Clark County, Commercial Structural Design Criteria"
+  }
+ ]
+}

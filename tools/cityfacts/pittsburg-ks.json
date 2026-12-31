@@ -1,0 +1,32 @@
+{
+ "key": "Pittsburg|KS",
+ "office": "City of Pittsburg Building Safety Division",
+ "src": "https://www.pittks.org/residents/permits-building/",
+ "src_name": "City of Pittsburg, Building Permit Information",
+ "facts": [
+  "The city lists roofing among the projects that would require a permit.",
+  "The city recommends contacting its office with any questions about permit requirements.",
+  "The city's page links to a building permit application and an online permitting portal."
+ ],
+ "faq": "Yes. Pittsburg lists roofing among the projects that would require a permit.",
+ "notes": [
+  {
+   "h": "Large hail and high wind in Crawford County",
+   "p": "The National Weather Service keeps a hazard book for Crawford County, which includes Pittsburg. The largest hail it lists for the county was 4 inches across, on June 19, 1981. It says reports of hail 2 inches or larger are most common in April, May and June. The highest wind gust it lists is 80 mph, on April 16, 2003. These are county figures, so they do not show what fell on any one street in Pittsburg. The book is also an older record, and its tornado counts stop in June 2008. Newer storms may not be in it. Still, it gives a good reason to plan for hail. If you are replacing a roof, ask for a price on impact-rated shingles next to the standard price. Then ask your insurer whether they change your premium or deductible. Take clear photos of your roof before spring. They will help you show what is new if a hailstorm comes through.",
+   "src": "https://www.weather.gov/media/sgf/hazard_book/Hazard_Book_Crawford.pdf",
+   "src_name": "National Weather Service Springfield, Hazard Book for Crawford County"
+  },
+  {
+   "h": "The May 2003 tornado and the county record",
+   "p": "Crawford County has a long tornado record. The National Weather Service hazard book covers 1950 to June 2008. It says the county averaged about 2 tornadoes every 3 years in that time. The strongest was an F4 on May 4, 2003. It had a 35-mile track, killed 4 people and caused millions of dollars in damage. It is the only F4 in that county record, and there was no F5. Most were weaker. The book puts 19 of them, or 56 percent, at F0 or F1. No normal roof is built to survive a direct hit from a violent tornado. The weaker storms and the winds around them are where good roof work can help. Ask how the deck will be nailed, how many nails go in each shingle and how the starter row is sealed at the edges. If a storm does pass close by, have the roof checked even when it looks fine from the yard.",
+   "src": "https://www.weather.gov/media/sgf/hazard_book/Hazard_Book_Crawford.pdf",
+   "src_name": "National Weather Service Springfield, Hazard Book for Crawford County"
+  },
+  {
+   "h": "Older buildings near downtown Pittsburg",
+   "p": "A 2024 survey looked at the Off-Broadway area of Pittsburg. It covers about 32 acres and 97 parcels. The report documents 85 buildings and other structures, and 80 of them count as historic in age. For this survey, that means built in or before 1973. Dates run from about 1890 to about 2010. The styles include Queen Anne, Folk Victorian, National Folk and Craftsman or Bungalow, along with commercial buildings. About 21 percent of the historic-age properties are low-density homes. We read most of the report but not its final pages, and we found no count of roof materials. An older house can still hide costs under its shingles. There may be more than one layer of roofing, or old boards in place of plywood. Ask for a per-sheet or per-foot price for deck repair before work begins. If your building is listed as historic, ask the city whether a change of roof material needs any extra review.",
+   "src": "https://www.kansashistory.gov/preserve/pdfs/Pittsburg%20Off-Broadway%20Historic%20Resources%20Survey%20Report_04172024_final.pdf",
+   "src_name": "Kansas Historical Society, Pittsburg Off-Broadway Historic Resources Survey Report (2024)"
+  }
+ ]
+}

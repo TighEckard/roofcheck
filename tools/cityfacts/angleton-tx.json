@@ -1,0 +1,26 @@
+{
+ "key": "Angleton|TX",
+ "office": "City of Angleton Development Services",
+ "src": "https://www.angleton.tx.us/302/Building-Permits",
+ "src_name": "City of Angleton, Building Permits",
+ "facts": [
+  "Re-roofing an existing roof requires a permit.",
+  "New roofing also needs a permit when it is not already covered by a building permit.",
+  "The city lists roof work under its own heading, Roof Structure or Cover."
+ ],
+ "faq": "Yes, the City of Angleton requires a permit to re-roof an existing roof.",
+ "notes": [
+  {
+   "h": "Beryl's strongest listed gust was in this county",
+   "p": "Hurricane Beryl came ashore on the Texas coast on July 8, 2024, and Brazoria County took some of its hardest wind. The National Weather Service storm report puts the highest gust at 97 mph, recorded near State Highway 36 at the Brazos River. That is inside the county, but it is not a reading from Angleton, and the report has no separate figure for the city. The same report warns that instruments were unlikely to have caught the true peak. At Freeport Harbor, also in the county, the gust reached 76 knots, or about 87 mph. If your roof was in place that summer, it is worth a careful look even if it never leaked. Wind can break the seal under a shingle and leave it lying flat, so the damage is hard to see from the ground. Ask an inspector to test the edges, ridges and corners gently by hand. Keep dated photos of each slope, along with any repair bills, because a later claim may turn on which storm did the harm.",
+   "src": "https://www.weather.gov/media/hgx/TropicalEventSummary/PSHHGX_2024AL02_Beryl_Summary.pdf",
+   "src_name": "National Weather Service Houston/Galveston, Hurricane Beryl Post Tropical Cyclone Report"
+  },
+  {
+   "h": "The state windstorm certificate is a second step",
+   "p": "A city permit and a state windstorm certificate are two different papers. The Texas Department of Insurance says 14 coastal counties, plus parts of Harris County, are in its designated catastrophe area. Its page shows them on a map, so look up your Angleton address there before you sign a contract. Inside that area, a roof replacement generally needs an inspection and a certificate of compliance. Roof repairs under 100 square feet are on the state's list of work that needs no inspection, but only if the decking is not involved. Most homes must have a certificate to buy a policy from the Texas Windstorm Insurance Association, the fallback for owners who cannot find private wind and hail cover. Timing matters. While work is under way, the check is done by a state inspector or an engineer appointed by the department. Once the job is finished, it takes a Texas licensed professional engineer. So settle who will book the inspection, and who pays for it, before the old shingles come off. Ask for the certificate with your final invoice.",
+   "src": "https://tdi.texas.gov/tips/need-windstorm-inspection.html",
+   "src_name": "Texas Department of Insurance, Do you need a windstorm inspection?"
+  }
+ ]
+}

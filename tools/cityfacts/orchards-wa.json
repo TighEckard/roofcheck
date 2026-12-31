@@ -1,0 +1,33 @@
+{
+ "key": "Orchards|WA",
+ "office": "Clark County Community Development, 564.397.2375",
+ "src": "https://clark.wa.gov/community-development/residential-permits",
+ "src_name": "Clark County Community Development, Residential permits",
+ "facts": [
+  "The county says re-roofing permits are required for all buildings in Clark County.",
+  "A separate permit may be required if structural work, such as replacing roof sheathing, is necessary.",
+  "Generally, a maximum of two layers of roofing may be applied to a residential structure.",
+  "Residential re-roofing falls under the RSW permit (Re-Roofing/Re-Siding/Windows)."
+ ],
+ "faq": "Yes, Clark County says re-roofing permits are required for all buildings in the county, and a separate permit may be needed if sheathing is replaced.",
+ "notes": [
+  {
+   "h": "Two layers is the usual limit",
+   "p": "Can you put new shingles over the old ones in Orchards? Clark County's residential permit page says that two layers of roofing is generally the most a home may have. It also says a re-roof permit is needed for every building in the county, and that replacing roof sheathing may call for another permit. So the first job is to find out what is up there now. Look at the shingle edge along a gable end, where the layers often show, and take a close photo. Old permit papers can help too. If there are already two layers, budget for removing both and for hauling the waste away. If there is one, get two prices, one for a cover-over and one for a full tear-off. A cover-over hides the wood, so nobody can check it for rot. Ask each bidder who will apply for the county's RSW permit, which covers roofs, siding and windows, and what happens to the price and schedule if bad sheathing turns up.",
+   "src": "https://clark.wa.gov/community-development/residential-permits",
+   "src_name": "Clark County Community Development, Residential permits"
+  },
+  {
+   "h": "The tornado warning of September 2019",
+   "p": "Shortly before 8 p.m. on Sunday, September 8, 2019, the National Weather Service issued a tornado warning that named Orchards and Walnut Grove. It ran until 8:15 p.m. The Columbian reported light damage in the two areas, and said penny-sized hail was possible. At the time of the story, the weather service had not confirmed that a funnel had touched the ground here, and staff planned a survey for the next day. It is a good example of a short storm that leaves small marks rather than wrecked roofs. After an evening like that, wait for daylight. Walk around the house and look for lifted or creased shingles, bent flashing, and branches resting on the roof. Check the gutters for a sudden load of shingle grit. Photograph what you see with the date showing, and look at the attic ceiling after the next rain. If you do find damage, call your insurer before you sign anything, and save the news report as proof of the date.",
+   "src": "https://columbian.com/news/2019/sep/08/tornado-warning-issued-for-orchards-walnut-grove-areas",
+   "src_name": "The Columbian, Tornado warning issued for Orchards, Walnut Grove areas"
+  },
+  {
+   "h": "Snow and wind numbers for commercial roofs",
+   "p": "Owners of stores, warehouses and other commercial buildings in this area have clear figures to work from. Clark County publishes structural design criteria for commercial projects, revised in April 2021. Ground snow is set at 30 pounds per square foot. The roof itself must be designed for at least 25 pounds per square foot, and that figure cannot be reduced. Snow drifts have to be worked out and shown on the plans. The design wind speed is 135 mph for ordinary buildings and 155 mph for the higher risk groups. Bring these numbers up when you replace a flat roof or add weight to one, such as thicker insulation, new rooftop units or solar panels. Ask who will check that the frame can carry the extra load, and ask for the wind uplift rating of the new system in writing. The sheet is titled for commercial structures, so homeowners should ask the county which values apply to a house. Confirm that the 2021 revision is still current, too.",
+   "src": "https://clark.wa.gov/community-development/commercial-structural-design-criteria",
+   "src_name": "Clark County Community Development, Commercial Structural Design Criteria"
+  }
+ ]
+}

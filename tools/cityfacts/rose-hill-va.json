@@ -1,0 +1,28 @@
+{
+ "key": "Rose Hill|VA",
+ "office": "Fairfax County Land Development Services",
+ "src": "https://www.fairfaxcounty.gov/landdevelopment/when-permit-required",
+ "src_name": "Fairfax County Land Development Services, When a Permit Is Required",
+ "facts": [
+  "Rose Hill is unincorporated, so Fairfax County sets the permit rules here.",
+  "For homes, the county lists replacement of roof shingles as work that does not need a permit.",
+  "Replacing less than 256 square feet of roof plywood (9 boards) is also on the no-permit list, unless the plywood has to be fire rated, as on townhomes.",
+  "Roof repairs are listed under miscellaneous residential work that does need a permit.",
+  "Land Development Services answers questions at 703-222-0801 (TTY 711)."
+ ],
+ "faq": "Fairfax County, which covers Rose Hill, lists replacing roof shingles on a home as work that does not need a permit, but it lists roof repairs as work that does, so call 703-222-0801 if your job goes beyond shingles.",
+ "notes": [
+  {
+   "h": "Marine clay: where your roof water goes matters",
+   "p": "The ground is part of the roofing story in Rose Hill. Fairfax County's comprehensive plan puts the homes along Rose Hill Drive in its Lehigh planning sector. The plan says that sector contains marine clay soils with unstable characteristics. These clays shrink and swell as the amount of water in them changes. The plan is a land use document, not roofing advice, but the link is easy to see. A roof collects a lot of rain and drops it at a few points beside the house. If gutters overflow or a downspout ends at the wall, that soil gets soaked again and again. So price the drainage along with the shingles. Have the roofer check gutter slope, loose hangers and the metal edge that guides water into the gutter. Find out where each downspout empties, and extend any that stop close to the foundation. If you already see new cracks in walls or a leaning retaining wall, speak to an engineer before spending money on the roof.",
+   "src": "https://www.fairfaxcounty.gov/planning-development/sites/planning-development/files/Assets/compplan/area4/rosehill.pdf",
+   "src_name": "Fairfax County Comprehensive Plan, Area IV, Rose Hill Planning District"
+  },
+  {
+   "h": "What the 2012 derecho measured nearby",
+   "p": "The closest official wind reading we found for a major storm near Rose Hill comes from Reagan National Airport. The National Weather Service says a derecho, a fast and long-lived line of thunderstorms, produced a peak gust of 70 mph there at 10:48 PM on June 29, 2012. About 1.2 million customers in the DC metro region lost power in the immediate aftermath. The same report says a power loss at a key communications site knocked out 911 service for a time in northern Virginia. Those are airport and regional figures. The report does not mention Rose Hill, so it cannot tell you what any one roof here went through. It does show why it helps to prepare for a night when help may be slow. Keep a tarp, a flashlight and your insurer's claim number together. After strong wind, look from the ground for lifted tabs, missing ridge pieces and branches resting on the roof. Take dated photos before anyone moves debris, and leave the climbing to a professional.",
+   "src": "https://www.weather.gov/lwx/20120629svrwx",
+   "src_name": "National Weather Service Baltimore/Washington, June 29, 2012 severe weather event"
+  }
+ ]
+}
