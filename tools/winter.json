@@ -1,11 +1,154 @@
 [
  {
+  "slug": "2027-01-01-high-wind-warning-phoenix-az",
+  "event": "High Wind Warning",
+  "office": "Phoenix, AZ",
+  "start": "2027-01-01T13:00:00-08:00",
+  "end": "2027-01-01T22:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT FROM 1 PM TO 10 PM PST FRIDAY",
+  "counties": [
+   "Chuckwalla Valley",
+   "Parker Valley",
+   "Kofa",
+   "Yuma",
+   "Central La Paz",
+   "Southeast Yuma County",
+   "Gila River Valley",
+   "Palo Verde Valley"
+  ],
+  "cities": [
+   [
+    "Fortuna Foothills",
+    "AZ"
+   ],
+   [
+    "Yuma",
+    "AZ"
+   ],
+   [
+    "Beaumont",
+    "CA"
+   ],
+   [
+    "Blythe",
+    "CA"
+   ],
+   [
+    "Brawley",
+    "CA"
+   ],
+   [
+    "Calexico",
+    "CA"
+   ],
+   [
+    "Cathedral City",
+    "CA"
+   ],
+   [
+    "Coachella",
+    "CA"
+   ],
+   [
+    "Corona",
+    "CA"
+   ],
+   [
+    "Desert Hot Springs",
+    "CA"
+   ],
+   [
+    "Eastvale",
+    "CA"
+   ],
+   [
+    "El Centro",
+    "CA"
+   ],
+   [
+    "Hemet",
+    "CA"
+   ],
+   [
+    "Indio",
+    "CA"
+   ],
+   [
+    "Jurupa Valley",
+    "CA"
+   ],
+   [
+    "La Quinta",
+    "CA"
+   ],
+   [
+    "Lake Elsinore",
+    "CA"
+   ],
+   [
+    "Menifee",
+    "CA"
+   ],
+   [
+    "Moreno Valley",
+    "CA"
+   ],
+   [
+    "Murrieta",
+    "CA"
+   ],
+   [
+    "Norco",
+    "CA"
+   ],
+   [
+    "Palm Desert",
+    "CA"
+   ],
+   [
+    "Palm Springs",
+    "CA"
+   ],
+   [
+    "Perris",
+    "CA"
+   ],
+   [
+    "Riverside",
+    "CA"
+   ],
+   [
+    "San Jacinto",
+    "CA"
+   ],
+   [
+    "Temecula",
+    "CA"
+   ],
+   [
+    "Wildomar",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bae2d90378580038b0de95c1785bd2061bfa1552.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bae2d90378580038b0de95c1785bd2061bfa1552.002.2"
+  ],
+  "fips": [
+   "04012",
+   "04027",
+   "06025",
+   "06065"
+  ],
+  "wfo": "PSR"
+ },
+ {
   "slug": "2027-01-01-winter-storm-warning-san-diego-ca",
   "event": "Winter Storm Warning",
   "office": "San Diego, CA",
   "start": "2027-01-01T01:00:00-08:00",
   "end": "2027-01-02T22:00:00-08:00",
-  "headline": "WINTER STORM WARNING IN EFFECT FROM 1 AM FRIDAY TO 10 PM PST SATURDAY",
+  "headline": "WINTER STORM WARNING NOW IN EFFECT FROM 4 PM FRIDAY TO 4 AM PST SATURDAY",
   "counties": [
    "San Bernardino County Mountains",
    "Riverside County Mountains",
@@ -283,7 +426,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.002.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.002.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e5c347ee72b6d18bc3217791962070974c4917a.002.1"
   ],
   "fips": [
    "06065",
@@ -655,6 +799,711 @@
   "wfo": "LOX"
  },
  {
+  "slug": "2026-12-31-blizzard-warning-hanford-ca",
+  "event": "Blizzard Warning",
+  "office": "Hanford, CA",
+  "start": "2026-12-31T04:16:00-08:00",
+  "end": "2027-01-02T04:00:00-08:00",
+  "headline": "BLIZZARD WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
+  "counties": [
+   "Yosemite NP outside of the valley",
+   "Upper San Joaquin River",
+   "Kaiser to Rodgers Ridge",
+   "Kings Canyon NP",
+   "Grant Grove Area",
+   "Sequoia NP",
+   "South End of the Upper Sierra"
+  ],
+  "cities": [
+   [
+    "Arvin",
+    "CA"
+   ],
+   [
+    "Bakersfield",
+    "CA"
+   ],
+   [
+    "Clovis",
+    "CA"
+   ],
+   [
+    "Delano",
+    "CA"
+   ],
+   [
+    "Dinuba",
+    "CA"
+   ],
+   [
+    "Fresno",
+    "CA"
+   ],
+   [
+    "Madera",
+    "CA"
+   ],
+   [
+    "Porterville",
+    "CA"
+   ],
+   [
+    "Reedley",
+    "CA"
+   ],
+   [
+    "Ridgecrest",
+    "CA"
+   ],
+   [
+    "Sanger",
+    "CA"
+   ],
+   [
+    "Selma",
+    "CA"
+   ],
+   [
+    "Tulare",
+    "CA"
+   ],
+   [
+    "Visalia",
+    "CA"
+   ],
+   [
+    "Wasco",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.befd8fc94d362ddf1723681ec730571c0f2df8e4.001.1"
+  ],
+  "fips": [
+   "06019",
+   "06029",
+   "06039",
+   "06043",
+   "06107",
+   "06109"
+  ],
+  "wfo": "HNX",
+  "reports": [
+   {
+    "k": "gust",
+    "t": "2026-12-31T04:59:00",
+    "p": "13 ENE Bass Lake",
+    "c": "Madera",
+    "s": "CA",
+    "v": 41.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-31T04:30:00",
+    "p": "1 ENE Pine Mountain Club",
+    "c": "Kern",
+    "s": "CA",
+    "v": 40.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-31T05:00:00",
+    "p": "6 NNW El Portal",
+    "c": "Mariposa",
+    "s": "CA",
+    "v": 39.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-31T05:00:00",
+    "p": "9 E Oynx",
+    "c": "Kern",
+    "s": "CA",
+    "v": 36.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-31T04:40:00",
+    "p": "11 N Springville",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 31.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-31T04:50:00",
+    "p": "1 NE Lebec",
+    "c": "Kern",
+    "s": "CA",
+    "v": 31.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   }
+  ],
+  "read_to": "2026-12-31T14:37:00+00:00"
+ },
+ {
+  "slug": "2026-12-31-winter-storm-warning-las-vegas-nv",
+  "event": "Winter Storm Warning",
+  "office": "Las Vegas, NV",
+  "start": "2026-12-31T03:40:00-08:00",
+  "end": "2027-01-02T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST SATURDAY",
+  "counties": [
+   "Sheep Range",
+   "Spring Mountains-Red Rock Canyon",
+   "Esmeralda and Central Nye County"
+  ],
+  "cities": [
+   [
+    "Enterprise",
+    "NV"
+   ],
+   [
+    "Henderson",
+    "NV"
+   ],
+   [
+    "Las Vegas",
+    "NV"
+   ],
+   [
+    "North Las Vegas",
+    "NV"
+   ],
+   [
+    "Pahrump",
+    "NV"
+   ],
+   [
+    "Paradise",
+    "NV"
+   ],
+   [
+    "Spring Valley",
+    "NV"
+   ],
+   [
+    "Summerlin South",
+    "NV"
+   ],
+   [
+    "Sunrise Manor",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.003.1"
+  ],
+  "fips": [
+   "32003",
+   "32009",
+   "32017",
+   "32023"
+  ],
+  "wfo": "VEF",
+  "reports": [],
+  "read_to": "2026-12-31T15:12:00+00:00"
+ },
+ {
+  "slug": "2026-12-31-high-wind-warning-los-angeles-oxnard-ca",
+  "event": "High Wind Warning",
+  "office": "Los Angeles/Oxnard, CA",
+  "start": "2026-12-31T01:56:00-08:00",
+  "end": "2026-12-31T16:00:00-08:00",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 10 AM PST THIS MORNING... ...WIND ADVISORY REMAINS IN EFFECT FROM 9 PM THIS EVENING TO 9 AM PST SATURDAY",
+  "counties": [
+   "Antelope Valley",
+   "Santa Susana Mountains",
+   "Interstate 5 Corridor",
+   "Western San Gabriel Mountains and Highway 14 Corridor",
+   "Western Antelope Valley Foothills",
+   "Eastern Antelope Valley Foothills",
+   "Northern Ventura County Mountains",
+   "Eastern San Gabriel Mountains"
+  ],
+  "cities": [
+   [
+    "Agoura Hills",
+    "CA"
+   ],
+   [
+    "Alhambra",
+    "CA"
+   ],
+   [
+    "Altadena",
+    "CA"
+   ],
+   [
+    "Arcadia",
+    "CA"
+   ],
+   [
+    "Azusa",
+    "CA"
+   ],
+   [
+    "Baldwin Park",
+    "CA"
+   ],
+   [
+    "Bell",
+    "CA"
+   ],
+   [
+    "Bell Gardens",
+    "CA"
+   ],
+   [
+    "Bellflower",
+    "CA"
+   ],
+   [
+    "Beverly Hills",
+    "CA"
+   ],
+   [
+    "Burbank",
+    "CA"
+   ],
+   [
+    "Calabasas",
+    "CA"
+   ],
+   [
+    "Camarillo",
+    "CA"
+   ],
+   [
+    "Carson",
+    "CA"
+   ],
+   [
+    "Cerritos",
+    "CA"
+   ],
+   [
+    "Claremont",
+    "CA"
+   ],
+   [
+    "Compton",
+    "CA"
+   ],
+   [
+    "Covina",
+    "CA"
+   ],
+   [
+    "Cudahy",
+    "CA"
+   ],
+   [
+    "Diamond Bar",
+    "CA"
+   ],
+   [
+    "Downey",
+    "CA"
+   ],
+   [
+    "Duarte",
+    "CA"
+   ],
+   [
+    "East Los Angeles",
+    "CA"
+   ],
+   [
+    "El Monte",
+    "CA"
+   ],
+   [
+    "Florence-Graham",
+    "CA"
+   ],
+   [
+    "Gardena",
+    "CA"
+   ],
+   [
+    "Glendale",
+    "CA"
+   ],
+   [
+    "Glendora",
+    "CA"
+   ],
+   [
+    "Hacienda Heights",
+    "CA"
+   ],
+   [
+    "Hawthorne",
+    "CA"
+   ],
+   [
+    "Hermosa Beach",
+    "CA"
+   ],
+   [
+    "Huntington Park",
+    "CA"
+   ],
+   [
+    "Inglewood",
+    "CA"
+   ],
+   [
+    "La Ca\u00f1ada Flintridge",
+    "CA"
+   ],
+   [
+    "La Crescenta-Montrose",
+    "CA"
+   ],
+   [
+    "La Mirada",
+    "CA"
+   ],
+   [
+    "La Puente",
+    "CA"
+   ],
+   [
+    "La Verne",
+    "CA"
+   ],
+   [
+    "Lakewood",
+    "CA"
+   ],
+   [
+    "Lancaster",
+    "CA"
+   ],
+   [
+    "Lawndale",
+    "CA"
+   ],
+   [
+    "Lennox",
+    "CA"
+   ],
+   [
+    "Lomita",
+    "CA"
+   ],
+   [
+    "Long Beach",
+    "CA"
+   ],
+   [
+    "Los Angeles",
+    "CA"
+   ],
+   [
+    "Lynwood",
+    "CA"
+   ],
+   [
+    "Manhattan Beach",
+    "CA"
+   ],
+   [
+    "Maywood",
+    "CA"
+   ],
+   [
+    "Monrovia",
+    "CA"
+   ],
+   [
+    "Montebello",
+    "CA"
+   ],
+   [
+    "Monterey Park",
+    "CA"
+   ],
+   [
+    "Moorpark",
+    "CA"
+   ],
+   [
+    "Norwalk",
+    "CA"
+   ],
+   [
+    "Oxnard",
+    "CA"
+   ],
+   [
+    "Palmdale",
+    "CA"
+   ],
+   [
+    "Paramount",
+    "CA"
+   ],
+   [
+    "Pasadena",
+    "CA"
+   ],
+   [
+    "Pico Rivera",
+    "CA"
+   ],
+   [
+    "Pomona",
+    "CA"
+   ],
+   [
+    "Port Hueneme",
+    "CA"
+   ],
+   [
+    "Rancho Palos Verdes",
+    "CA"
+   ],
+   [
+    "Redondo Beach",
+    "CA"
+   ],
+   [
+    "Rosemead",
+    "CA"
+   ],
+   [
+    "Rowland Heights",
+    "CA"
+   ],
+   [
+    "San Dimas",
+    "CA"
+   ],
+   [
+    "San Gabriel",
+    "CA"
+   ],
+   [
+    "Santa Clarita",
+    "CA"
+   ],
+   [
+    "Santa Monica",
+    "CA"
+   ],
+   [
+    "Santa Paula",
+    "CA"
+   ],
+   [
+    "Simi Valley",
+    "CA"
+   ],
+   [
+    "South El Monte",
+    "CA"
+   ],
+   [
+    "South Gate",
+    "CA"
+   ],
+   [
+    "South Pasadena",
+    "CA"
+   ],
+   [
+    "South San Jose Hills",
+    "CA"
+   ],
+   [
+    "South Whittier",
+    "CA"
+   ],
+   [
+    "Temple City",
+    "CA"
+   ],
+   [
+    "Thousand Oaks",
+    "CA"
+   ],
+   [
+    "Torrance",
+    "CA"
+   ],
+   [
+    "Valinda",
+    "CA"
+   ],
+   [
+    "Ventura",
+    "CA"
+   ],
+   [
+    "West Carson",
+    "CA"
+   ],
+   [
+    "West Covina",
+    "CA"
+   ],
+   [
+    "West Puente Valley",
+    "CA"
+   ],
+   [
+    "West Whittier-Los Nietos",
+    "CA"
+   ],
+   [
+    "Whittier",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.003.1"
+  ],
+  "fips": [
+   "06037",
+   "06111"
+  ],
+  "wfo": "LOX",
+  "reports": []
+ },
+ {
+  "slug": "2026-12-31-high-wind-warning-san-diego-ca",
+  "event": "High Wind Warning",
+  "office": "San Diego, CA",
+  "start": "2026-12-31T01:39:00-08:00",
+  "end": "2026-12-31T13:00:00-08:00",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 1 PM PST THIS AFTERNOON",
+  "counties": [
+   "Apple and Lucerne Valleys"
+  ],
+  "cities": [
+   [
+    "Adelanto",
+    "CA"
+   ],
+   [
+    "Apple Valley",
+    "CA"
+   ],
+   [
+    "Barstow",
+    "CA"
+   ],
+   [
+    "Bloomington",
+    "CA"
+   ],
+   [
+    "Chino",
+    "CA"
+   ],
+   [
+    "Chino Hills",
+    "CA"
+   ],
+   [
+    "Colton",
+    "CA"
+   ],
+   [
+    "Fontana",
+    "CA"
+   ],
+   [
+    "Hesperia",
+    "CA"
+   ],
+   [
+    "Highland",
+    "CA"
+   ],
+   [
+    "Loma Linda",
+    "CA"
+   ],
+   [
+    "Montclair",
+    "CA"
+   ],
+   [
+    "Ontario",
+    "CA"
+   ],
+   [
+    "Rancho Cucamonga",
+    "CA"
+   ],
+   [
+    "Redlands",
+    "CA"
+   ],
+   [
+    "Rialto",
+    "CA"
+   ],
+   [
+    "San Bernardino",
+    "CA"
+   ],
+   [
+    "Twentynine Palms",
+    "CA"
+   ],
+   [
+    "Upland",
+    "CA"
+   ],
+   [
+    "Victorville",
+    "CA"
+   ],
+   [
+    "Yucaipa",
+    "CA"
+   ],
+   [
+    "Yucca Valley",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec2c67ab7f5ba93406be957e999c999ebfee022e.001.1"
+  ],
+  "fips": [
+   "06071"
+  ],
+  "wfo": "SGX",
+  "reports": [],
+  "read_to": "2026-12-31T15:22:00+00:00"
+ },
+ {
   "slug": "2026-12-30-blizzard-warning-sacramento-ca",
   "event": "Blizzard Warning",
   "office": "Sacramento, CA",
@@ -706,8 +1555,31 @@
    "06109"
   ],
   "wfo": "STO",
-  "reports": [],
-  "read_to": "2026-12-31T01:03:00+00:00"
+  "reports": [
+   {
+    "k": "damage",
+    "t": "2026-12-31T05:02:00",
+    "p": "Sweetland",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large tree covering entire road at the intersection of Pleasant Valley Rd and Highway 49.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-31T05:31:00",
+    "p": "2 SW Alta Sierra",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large pine tree blocking both lanes at the intersection of Lime Kiln Rd and Retrac Way.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
+   }
+  ],
+  "read_to": "2026-12-31T16:00:00+00:00"
  },
  {
   "slug": "2026-12-30-winter-storm-warning-reno-nv",
@@ -769,9 +1641,53 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310231-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "Diamond Peak Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 30.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:58:00",
+    "p": "Mt. Rose Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 27.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:30:00",
+    "p": "1 NW Incline Village",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 20.5,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "3 N Virginia City",
+    "c": "Storey",
+    "s": "NV",
+    "v": 7.5,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    }
   ],
-  "read_to": "2026-12-31T04:33:00+00:00"
+  "read_to": "2026-12-31T15:59:00+00:00"
  },
  {
   "slug": "2026-12-30-blizzard-warning-reno-nv",
@@ -839,8 +1755,108 @@
    "32510"
   ],
   "wfo": "REV",
-  "reports": [],
-  "read_to": "2026-12-31T04:33:00+00:00"
+  "reports": [
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "Diamond Peak Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 30.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:58:00",
+    "p": "Mt. Rose Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 27.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:30:00",
+    "p": "1 NW Incline Village",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 20.5,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:25:00",
+    "p": "1 S Northstar Ski Base",
+    "c": "Placer",
+    "s": "CA",
+    "v": 17.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:48:00",
+    "p": "Heavenly Ski Base",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": 17.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "Palisades Tahoe Ski Bas",
+    "c": "Placer",
+    "s": "CA",
+    "v": 17.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:35:00",
+    "p": "4 NW Truckee",
+    "c": "Nevada",
+    "s": "CA",
+    "v": 17.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "3 N Northstar Ski Base",
+    "c": "Nevada",
+    "s": "CA",
+    "v": 10.6,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:41:00",
+    "p": "Homewood Mountain Ski B",
+    "c": "Placer",
+    "s": "CA",
+    "v": 10.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   }
+  ],
+  "read_to": "2026-12-31T15:59:00+00:00"
  },
  {
   "slug": "2026-12-30-high-wind-warning-san-diego-ca",
@@ -949,7 +1965,8 @@
    "06071"
   ],
   "wfo": "SGX",
-  "reports": []
+  "reports": [],
+  "read_to": "2026-12-31T15:22:00+00:00"
  },
  {
   "slug": "2026-12-30-high-wind-warning-los-angeles-oxnard-ca",
@@ -1468,6 +2485,17 @@
   "reports": [
    {
     "k": "gust",
+    "t": "2026-12-30T20:30:00",
+    "p": "8 ESE Shaver Lake",
+    "c": "Fresno",
+    "s": "CA",
+    "v": 85.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
     "t": "2026-12-30T05:50:00",
     "p": "11 NNW Coalinga",
     "c": "Fresno",
@@ -1534,17 +2562,6 @@
    },
    {
     "k": "gust",
-    "t": "2026-12-30T09:00:00",
-    "p": "8 ESE Shaver Lake",
-    "c": "Fresno",
-    "s": "CA",
-    "v": 64.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
     "t": "2026-12-30T05:30:00",
     "p": "10 SSE Buck Meadows Fss",
     "c": "Mariposa",
@@ -1564,6 +2581,28 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-30T18:00:00",
+    "p": "2 SE Grant Grove",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 58.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-30T21:10:00",
+    "p": "8 S Kennedy Meadows",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 52.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
    },
    {
     "k": "gust",
@@ -1589,6 +2628,17 @@
    },
    {
     "k": "gust",
+    "t": "2026-12-30T17:55:00",
+    "p": "9 NNW Three Rivers",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 43.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
     "t": "2026-12-30T07:10:00",
     "p": "9 NW Coarsegold",
     "c": "Madera",
@@ -1600,31 +2650,9 @@
    },
    {
     "k": "gust",
-    "t": "2026-12-30T09:35:00",
-    "p": "6 ESE Three Rivers",
-    "c": "Tulare",
-    "s": "CA",
-    "v": 39.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
     "t": "2026-12-30T04:53:00",
     "p": "9 NNW Yosemite Valley",
     "c": "Tuolumne",
-    "s": "CA",
-    "v": 38.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
-    "t": "2026-12-30T06:55:00",
-    "p": "9 NNW Three Rivers",
-    "c": "Tulare",
     "s": "CA",
     "v": 38.0,
     "est": false,
@@ -1643,7 +2671,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302038-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2026-12-31T04:14:00+00:00"
+  "read_to": "2026-12-31T14:37:00+00:00"
  },
  {
   "slug": "2026-12-30-winter-storm-warning-las-vegas-nv",
@@ -1721,7 +2749,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310401-KVEF-NWUS55-LSRVEF"
    }
   ],
-  "read_to": "2026-12-31T04:01:00+00:00"
+  "read_to": "2026-12-31T15:12:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-los-angeles-oxnard-ca",
@@ -2294,36 +3322,36 @@
    },
    {
     "k": "snow",
-    "t": "2026-12-30T06:52:00",
-    "p": "1 N Incline Village",
-    "c": "Washoe",
-    "s": "NV",
-    "v": 15.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
-   },
-   {
-    "k": "snow",
-    "t": "2026-12-30T06:40:00",
+    "t": "2026-12-31T07:00:00",
     "p": "Diamond Peak Ski Base",
     "c": "Washoe",
     "s": "NV",
-    "v": 14.0,
+    "v": 30.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
-    "t": "2026-12-30T08:00:00",
-    "p": "5 N Washoe City",
+    "t": "2026-12-31T06:58:00",
+    "p": "Mt. Rose Ski Base",
     "c": "Washoe",
     "s": "NV",
-    "v": 14.0,
+    "v": 27.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310344-KREV-NWUS55-LSRREV"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:30:00",
+    "p": "1 NW Incline Village",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 20.5,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
@@ -2359,7 +3387,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310433-KREV-NWUS55-LSRREV"
    }
   ],
-  "read_to": "2026-12-31T04:33:00+00:00"
+  "read_to": "2026-12-31T15:59:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-san-francisco-ca",
@@ -3391,7 +4419,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300833-KMTR-NWUS56-LSRMTR"
    }
   ],
-  "read_to": "2026-12-31T05:14:00+00:00"
+  "read_to": "2026-12-31T13:33:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-sacramento-ca",
@@ -4138,7 +5166,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302358-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2026-12-31T01:03:00+00:00"
+  "read_to": "2026-12-31T16:00:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-reno-nv",
@@ -4309,6 +5337,28 @@
    },
    {
     "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "Diamond Peak Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 30.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:58:00",
+    "p": "Mt. Rose Ski Base",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 27.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
     "t": "2026-12-30T06:12:00",
     "p": "1 S Northstar Ski Base",
     "c": "Placer",
@@ -4317,6 +5367,17 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T06:30:00",
+    "p": "1 NW Incline Village",
+    "c": "Washoe",
+    "s": "NV",
+    "v": 20.5,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
@@ -4331,58 +5392,36 @@
    },
    {
     "k": "snow",
-    "t": "2026-12-30T06:40:00",
+    "t": "2026-12-31T06:48:00",
+    "p": "Heavenly Ski Base",
+    "c": "El Dorado",
+    "s": "CA",
+    "v": 17.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
     "p": "Palisades Tahoe Ski Bas",
     "c": "Placer",
     "s": "CA",
-    "v": 16.0,
+    "v": 17.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
-    "t": "2026-12-30T06:52:00",
-    "p": "1 N Incline Village",
-    "c": "Washoe",
-    "s": "NV",
-    "v": 15.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
-   },
-   {
-    "k": "snow",
-    "t": "2026-12-30T06:40:00",
-    "p": "Diamond Peak Ski Base",
-    "c": "Washoe",
-    "s": "NV",
-    "v": 14.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
-   },
-   {
-    "k": "snow",
-    "t": "2026-12-30T07:07:00",
+    "t": "2026-12-31T07:35:00",
     "p": "4 NW Truckee",
     "c": "Nevada",
     "s": "CA",
-    "v": 14.0,
+    "v": 17.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
-   },
-   {
-    "k": "snow",
-    "t": "2026-12-30T08:00:00",
-    "p": "5 N Washoe City",
-    "c": "Washoe",
-    "s": "NV",
-    "v": 14.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310344-KREV-NWUS55-LSRREV"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
@@ -4394,6 +5433,17 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
+   },
+   {
+    "k": "snow",
+    "t": "2026-12-31T07:00:00",
+    "p": "3 N Northstar Ski Base",
+    "c": "Nevada",
+    "s": "CA",
+    "v": 10.6,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311558-KREV-NWUS55-LSRREV"
    },
    {
     "k": "snow",
@@ -4420,17 +5470,6 @@
    {
     "k": "snow",
     "t": "2026-12-30T07:00:00",
-    "p": "3 S Stampede Reservoir",
-    "c": "Nevada",
-    "s": "CA",
-    "v": 4.5,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301712-KREV-NWUS55-LSRREV"
-   },
-   {
-    "k": "snow",
-    "t": "2026-12-30T07:00:00",
     "p": "1 NE Genoa",
     "c": "Douglas",
     "s": "NV",
@@ -4451,7 +5490,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612310433-KREV-NWUS55-LSRREV"
    }
   ],
-  "read_to": "2026-12-31T04:33:00+00:00"
+  "read_to": "2026-12-31T15:59:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-hanford-ca",
@@ -4562,6 +5601,17 @@
    },
    {
     "k": "gust",
+    "t": "2026-12-30T20:30:00",
+    "p": "8 ESE Shaver Lake",
+    "c": "Fresno",
+    "s": "CA",
+    "v": 85.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
     "t": "2026-12-30T05:50:00",
     "p": "11 NNW Coalinga",
     "c": "Fresno",
@@ -4628,17 +5678,6 @@
    },
    {
     "k": "gust",
-    "t": "2026-12-30T04:20:00",
-    "p": "9 WNW Coalinga",
-    "c": "Fresno",
-    "s": "CA",
-    "v": 67.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
     "t": "2026-12-30T04:30:00",
     "p": "10 SSW Smith Station",
     "c": "Mariposa",
@@ -4650,6 +5689,17 @@
    },
    {
     "k": "gust",
+    "t": "2026-12-30T18:00:00",
+    "p": "2 SE Grant Grove",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 58.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
     "t": "2026-12-30T02:30:00",
     "p": "2 WSW Oakhurst",
     "c": "Madera",
@@ -4658,6 +5708,17 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
+   },
+   {
+    "k": "gust",
+    "t": "2026-12-30T21:10:00",
+    "p": "8 S Kennedy Meadows",
+    "c": "Tulare",
+    "s": "CA",
+    "v": 52.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
    },
    {
     "k": "gust",
@@ -4683,42 +5744,20 @@
    },
    {
     "k": "gust",
-    "t": "2026-12-30T00:30:00",
-    "p": "9 ENE Johnsondale",
+    "t": "2026-12-30T17:55:00",
+    "p": "9 NNW Three Rivers",
     "c": "Tulare",
     "s": "CA",
-    "v": 39.0,
+    "v": 43.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
-    "t": "2026-12-30T09:35:00",
-    "p": "6 ESE Three Rivers",
-    "c": "Tulare",
-    "s": "CA",
-    "v": 39.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311437-KHNX-NOUS46-PNSHNX"
    },
    {
     "k": "gust",
     "t": "2026-12-30T04:53:00",
     "p": "9 NNW Yosemite Valley",
     "c": "Tuolumne",
-    "s": "CA",
-    "v": 38.0,
-    "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612301908-KHNX-NOUS46-PNSHNX"
-   },
-   {
-    "k": "gust",
-    "t": "2026-12-30T06:55:00",
-    "p": "9 NNW Three Rivers",
-    "c": "Tulare",
     "s": "CA",
     "v": 38.0,
     "est": false,
@@ -4759,7 +5798,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302038-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2026-12-31T04:14:00+00:00"
+  "read_to": "2026-12-31T14:37:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-sacramento-ca",
@@ -5145,9 +6184,31 @@
     "est": false,
     "x": "Broadcast media reported a downed tree with major damage to a house on Park Ave Extension in Nevada City.",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302048-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-31T05:02:00",
+    "p": "Sweetland",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large tree covering entire road at the intersection of Pleasant Valley Rd and Highway 49.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "damage",
+    "t": "2026-12-31T05:31:00",
+    "p": "2 SW Alta Sierra",
+    "c": "Nevada",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large pine tree blocking both lanes at the intersection of Lime Kiln Rd and Retrac Way.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2026-12-31T01:03:00+00:00"
+  "read_to": "2026-12-31T16:00:00+00:00"
  },
  {
   "slug": "2026-12-28-high-wind-warning-boston-norton-ma",
@@ -8408,7 +9469,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612281558-KRNK-NWUS51-LSRRNK"
    }
   ],
-  "read_to": "2026-12-30T19:53:00+00:00"
+  "read_to": "2026-12-31T12:24:00+00:00"
  },
  {
   "slug": "2026-12-26-winter-storm-warning-sacramento-ca",

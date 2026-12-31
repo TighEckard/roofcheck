@@ -4094,18 +4094,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
-   "town": "Oak Harbor",
-   "state": "WA",
-   "sunwise": false,
-   "event": "High Wind Warning",
-   "ended": "2026-12-24T07:00:00-08:00",
-   "county": "Island",
-   "county_top_gust_mph": 60,
-   "pop": 22693,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=oak-harbor-wa&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-high-wind-warning-seattle-wa/"
-  },
-  {
    "town": "Rosemont",
    "state": "CA",
    "sunwise": false,
@@ -4526,18 +4514,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
-   "town": "Des Moines",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Polk",
-   "county_top_gust_mph": null,
-   "pop": 210330,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=des-moines-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
    "town": "Roseville",
    "state": "CA",
    "sunwise": false,
@@ -4706,18 +4682,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
-   "town": "Waterloo",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Black Hawk",
-   "county_top_gust_mph": null,
-   "pop": 68460,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=waterloo-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
    "town": "Maple Grove",
    "state": "MN",
    "sunwise": false,
@@ -4802,30 +4766,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Ames",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Story",
-   "county_top_gust_mph": null,
-   "pop": 65060,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=ames-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
-   "town": "West Des Moines",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Polk",
-   "county_top_gust_mph": null,
-   "pop": 64113,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=west-des-moines-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
    "town": "Eden Prairie",
    "state": "MN",
    "sunwise": false,
@@ -4908,18 +4848,6 @@
    "pop": 58567,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=woodland-ca&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
-  },
-  {
-   "town": "Ankeny",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Polk",
-   "county_top_gust_mph": null,
-   "pop": 56764,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=ankeny-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
    "town": "Carson City",
@@ -5042,18 +4970,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
   },
   {
-   "town": "Urbandale",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Polk",
-   "county_top_gust_mph": null,
-   "pop": 44062,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=urbandale-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
    "town": "El Dorado Hills",
    "state": "CA",
    "sunwise": false,
@@ -5076,18 +4992,6 @@
    "pop": 42082,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=danville-va&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
-  },
-  {
-   "town": "Cedar Falls",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Black Hawk",
-   "county_top_gust_mph": null,
-   "pop": 41255,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=cedar-falls-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
    "town": "Mankato",
@@ -5282,30 +5186,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
   },
   {
-   "town": "Marshalltown",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Marshall",
-   "county_top_gust_mph": null,
-   "pop": 27620,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=marshalltown-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
-   "town": "Mason City",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Cerro Gordo",
-   "county_top_gust_mph": null,
-   "pop": 27366,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=mason-city-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
-  },
-  {
    "town": "Shoreview",
    "state": "MN",
    "sunwise": false,
@@ -5424,18 +5304,6 @@
    "pop": 24922,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=cave-spring-va&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-27-winter-storm-warning-blacksburg-va/"
-  },
-  {
-   "town": "Fort Dodge",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Blizzard Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Webster",
-   "county_top_gust_mph": null,
-   "pop": 24649,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=fort-dodge-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-blizzard-warning-des-moines-ia/"
   },
   {
    "town": "Riverbank",
@@ -5628,18 +5496,6 @@
    "pop": 21032,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=new-hope-mn&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-twin-cities-chanhassen-mn/"
-  },
-  {
-   "town": "Johnston",
-   "state": "IA",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-24T06:00:00-06:00",
-   "county": "Polk",
-   "county_top_gust_mph": null,
-   "pop": 20871,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=johnston-ia&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-23-winter-storm-warning-des-moines-ia/"
   },
   {
    "town": "Granite Bay",
