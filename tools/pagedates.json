@@ -200,13 +200,13 @@
 "pub": "2026-11-26"
 },
 "/commercial-roof-insurance-claim/": {
-"h": "6af92874531f981f",
-"mod": "2026-12-17",
+"h": "890d66aab3624b00",
+"mod": "2026-12-30",
 "pub": "2026-12-02"
 },
 "/commercial-roof-leak/": {
-"h": "1a7ece14ee800f09",
-"mod": "2026-12-25",
+"h": "8ecb756fd198ec05",
+"mod": "2026-12-30",
 "pub": "2026-11-26"
 },
 "/commercial-roof-lifespan/": {
@@ -1005,8 +1005,8 @@
 "pub": "2026-12-02"
 },
 "/missing-shingles/": {
-"h": "e809cd4bd0822793",
-"mod": "2026-12-17",
+"h": "7eaf5d2a21ac627b",
+"mod": "2026-12-30",
 "pub": "2026-12-02"
 },
 "/mixed-use-building-roofing/": {
@@ -1245,8 +1245,8 @@
 "pub": "2026-12-02"
 },
 "/roof-leak/": {
-"h": "699388299f5323cf",
-"mod": "2026-12-17",
+"h": "64e89360240f649b",
+"mod": "2026-12-30",
 "pub": "2026-11-26"
 },
 "/roof-life-calculator/": {
@@ -13695,8 +13695,8 @@
 "pub": "2026-12-14"
 },
 "/tree-fell-on-roof/": {
-"h": "38878e1346b731d5",
-"mod": "2026-12-17",
+"h": "1c3af8deb3e7d8a2",
+"mod": "2026-12-30",
 "pub": "2026-12-02"
 },
 "/twia-roof-claim/": {
