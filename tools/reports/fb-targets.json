@@ -3902,18 +3902,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-sacramento-ca/"
   },
   {
-   "town": "Holland",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Ottawa",
-   "county_top_gust_mph": 55,
-   "pop": 33742,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=holland-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
-  },
-  {
    "town": "Napa",
    "state": "CA",
    "sunwise": false,
@@ -3924,30 +3912,6 @@
    "pop": 80434,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=napa-ca&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-san-francisco-ca/"
-  },
-  {
-   "town": "Muskegon",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Muskegon",
-   "county_top_gust_mph": 54,
-   "pop": 38401,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=muskegon-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
-  },
-  {
-   "town": "Norton Shores",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Muskegon",
-   "county_top_gust_mph": 54,
-   "pop": 24208,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=norton-shores-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
   },
   {
    "town": "American Canyon",
@@ -3974,18 +3938,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-29-high-wind-warning-san-francisco-ca/"
   },
   {
-   "town": "Grand Rapids",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 46,
-   "pop": 195097,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=grand-rapids-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
-  },
-  {
    "town": "Everett",
    "state": "WA",
    "sunwise": false,
@@ -3998,18 +3950,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-26-high-wind-warning-seattle-wa/"
   },
   {
-   "town": "Wyoming",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 46,
-   "pop": 75275,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=wyoming-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
-  },
-  {
    "town": "Marysville",
    "state": "WA",
    "sunwise": false,
@@ -4020,18 +3960,6 @@
    "pop": 66773,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=marysville-wa&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-26-high-wind-warning-seattle-wa/"
-  },
-  {
-   "town": "Kentwood",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 46,
-   "pop": 51357,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=kentwood-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
   },
   {
    "town": "Edmonds",
@@ -4080,30 +4008,6 @@
    "pop": 26410,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=north-creek-wa&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-26-high-wind-warning-seattle-wa/"
-  },
-  {
-   "town": "Forest Hills",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 46,
-   "pop": 25867,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=forest-hills-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
-  },
-  {
-   "town": "Walker",
-   "state": "MI",
-   "sunwise": false,
-   "event": "Winter Storm Warning",
-   "ended": "2026-12-25T10:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 46,
-   "pop": 24647,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=walker-mi&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-winter-storm-warning-grand-rapids-mi/"
   },
   {
    "town": "Picnic Point-North Lynnwood",
