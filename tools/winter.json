@@ -5,7 +5,7 @@
   "office": "Tucson, AZ",
   "start": "2027-01-01T16:00:00-07:00",
   "end": "2027-01-02T02:00:00-07:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 7 PM FRIDAY TO 2 AM MST SATURDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 7 PM THIS EVENING TO 2 AM MST SATURDAY",
   "counties": [
    "Tohono O'odham Nation including Sells",
    "Baboquivari Mountains including Kitt Peak",
@@ -59,7 +59,9 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0896b84d9aad0d55562f8bf4dbd8ca8c7daa0b.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0896b84d9aad0d55562f8bf4dbd8ca8c7daa0b.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0896b84d9aad0d55562f8bf4dbd8ca8c7daa0b.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86c727f4194f066355dabf027eb155b694c576ba.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86c727f4194f066355dabf027eb155b694c576ba.001.1"
   ],
   "fips": [
    "04019",
@@ -73,7 +75,7 @@
   "office": "Phoenix, AZ",
   "start": "2027-01-01T13:00:00-08:00",
   "end": "2027-01-01T23:00:00-07:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 2 PM MST /1 PM PST/ TO 11 PM MST /10 PM PST/ FRIDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 2 PM MST /1 PM PST/ THIS AFTERNOON TO 11 PM MST /10 PM PST/ THIS EVENING",
   "counties": [
    "Chuckwalla Valley",
    "Parker Valley",
@@ -201,7 +203,8 @@
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bae2d90378580038b0de95c1785bd2061bfa1552.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bae2d90378580038b0de95c1785bd2061bfa1552.002.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11c6a51c9c4f1ff1c64b1a0a60d648647bad06f4.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11c6a51c9c4f1ff1c64b1a0a60d648647bad06f4.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec3165c661ee41c71828a733d5b442496abdc051.001.1"
   ],
   "fips": [
    "04012",
@@ -212,12 +215,168 @@
   "wfo": "PSR"
  },
  {
+  "slug": "2027-01-01-winter-storm-warning-hanford-ca",
+  "event": "Winter Storm Warning",
+  "office": "Hanford, CA",
+  "start": "2027-01-01T03:14:00-08:00",
+  "end": "2027-01-02T04:00:00-08:00",
+  "headline": "BLIZZARD WARNING IS DOWNGRADED... ...WINTER STORM WARNING IN EFFECT UNTIL 4 AM PST SATURDAY",
+  "counties": [
+   "Yosemite NP outside of the valley",
+   "Upper San Joaquin River",
+   "Kaiser to Rodgers Ridge",
+   "Kings Canyon NP",
+   "Grant Grove Area",
+   "Sequoia NP",
+   "South End of the Upper Sierra"
+  ],
+  "cities": [
+   [
+    "Arvin",
+    "CA"
+   ],
+   [
+    "Bakersfield",
+    "CA"
+   ],
+   [
+    "Clovis",
+    "CA"
+   ],
+   [
+    "Delano",
+    "CA"
+   ],
+   [
+    "Dinuba",
+    "CA"
+   ],
+   [
+    "Fresno",
+    "CA"
+   ],
+   [
+    "Madera",
+    "CA"
+   ],
+   [
+    "Porterville",
+    "CA"
+   ],
+   [
+    "Reedley",
+    "CA"
+   ],
+   [
+    "Ridgecrest",
+    "CA"
+   ],
+   [
+    "Sanger",
+    "CA"
+   ],
+   [
+    "Selma",
+    "CA"
+   ],
+   [
+    "Tulare",
+    "CA"
+   ],
+   [
+    "Visalia",
+    "CA"
+   ],
+   [
+    "Wasco",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69aaa5d73739c66157f0ec6649b25b7eb5a9d839.001.2"
+  ],
+  "fips": [
+   "06019",
+   "06029",
+   "06039",
+   "06043",
+   "06107",
+   "06109"
+  ],
+  "wfo": "HNX",
+  "reports": [],
+  "read_to": "2027-01-01T03:14:00-08:00"
+ },
+ {
+  "slug": "2027-01-01-winter-storm-warning-las-vegas-nv",
+  "event": "Winter Storm Warning",
+  "office": "Las Vegas, NV",
+  "start": "2027-01-01T03:03:00-08:00",
+  "end": "2027-01-02T16:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST SATURDAY",
+  "counties": [
+   "Sheep Range",
+   "Spring Mountains-Red Rock Canyon",
+   "Esmeralda and Central Nye County"
+  ],
+  "cities": [
+   [
+    "Enterprise",
+    "NV"
+   ],
+   [
+    "Henderson",
+    "NV"
+   ],
+   [
+    "Las Vegas",
+    "NV"
+   ],
+   [
+    "North Las Vegas",
+    "NV"
+   ],
+   [
+    "Pahrump",
+    "NV"
+   ],
+   [
+    "Paradise",
+    "NV"
+   ],
+   [
+    "Spring Valley",
+    "NV"
+   ],
+   [
+    "Summerlin South",
+    "NV"
+   ],
+   [
+    "Sunrise Manor",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.003.1"
+  ],
+  "fips": [
+   "32003",
+   "32009",
+   "32017",
+   "32023"
+  ],
+  "wfo": "VEF",
+  "reports": []
+ },
+ {
   "slug": "2027-01-01-winter-storm-warning-san-diego-ca",
   "event": "Winter Storm Warning",
   "office": "San Diego, CA",
   "start": "2027-01-01T01:00:00-08:00",
   "end": "2027-01-02T22:00:00-08:00",
-  "headline": "WINTER STORM WARNING NOW IN EFFECT FROM 1 PM FRIDAY TO 4 AM PST SATURDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 1 PM FRIDAY TO 4 AM PST SATURDAY",
   "counties": [
    "San Bernardino County Mountains",
    "Riverside County Mountains",
@@ -497,14 +656,165 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.002.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e5c347ee72b6d18bc3217791962070974c4917a.002.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b43595f7008347c5232015a82ae2510919ce1922.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b43595f7008347c5232015a82ae2510919ce1922.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e3da53f7be3de06566cddac9a2ca543c4400038.001.1"
   ],
   "fips": [
    "06065",
    "06071",
    "06073"
   ],
-  "wfo": "SGX"
+  "wfo": "SGX",
+  "reports": []
+ },
+ {
+  "slug": "2027-01-01-winter-storm-warning-reno-nv",
+  "event": "Winter Storm Warning",
+  "office": "Reno, NV",
+  "start": "2027-01-01T00:19:00-08:00",
+  "end": "2027-01-02T04:00:00-08:00",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST FRIDAY",
+  "counties": [
+   "Greater Reno-Carson City-Minden Area",
+   "Greater Lake Tahoe Area"
+  ],
+  "cities": [
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Granite Bay",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "South Lake Tahoe",
+    "CA"
+   ],
+   [
+    "Carson City",
+    "NV"
+   ],
+   [
+    "Fernley",
+    "NV"
+   ],
+   [
+    "Reno",
+    "NV"
+   ],
+   [
+    "Sparks",
+    "NV"
+   ],
+   [
+    "Sun Valley",
+    "NV"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.001.2"
+  ],
+  "fips": [
+   "06003",
+   "06017",
+   "06057",
+   "06061",
+   "32005",
+   "32019",
+   "32029",
+   "32031",
+   "32510"
+  ],
+  "wfo": "REV",
+  "reports": []
+ },
+ {
+  "slug": "2026-12-31-winter-storm-warning-sacramento-ca",
+  "event": "Winter Storm Warning",
+  "office": "Sacramento, CA",
+  "start": "2026-12-31T23:56:00-08:00",
+  "end": "2027-01-02T04:00:00-08:00",
+  "headline": "BLIZZARD WARNING HAS BEEN DOWNGRADED... ...WINTER STORM WARNING IN EFFECT UNTIL 4 AM PST SATURDAY",
+  "counties": [
+   "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
+   "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
+   "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
+   "Lassen Volcanic National Park",
+   "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+   "Western Shasta County Mountains Above 3000 ft",
+   "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+   "Burney Basin"
+  ],
+  "cities": [
+   [
+    "Chico",
+    "CA"
+   ],
+   [
+    "El Dorado Hills",
+    "CA"
+   ],
+   [
+    "Granite Bay",
+    "CA"
+   ],
+   [
+    "Lincoln",
+    "CA"
+   ],
+   [
+    "Redding",
+    "CA"
+   ],
+   [
+    "Rocklin",
+    "CA"
+   ],
+   [
+    "Roseville",
+    "CA"
+   ],
+   [
+    "South Lake Tahoe",
+    "CA"
+   ]
+  ],
+  "ids": [
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.004.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.002.1"
+  ],
+  "fips": [
+   "06003",
+   "06005",
+   "06007",
+   "06009",
+   "06017",
+   "06035",
+   "06057",
+   "06061",
+   "06063",
+   "06089",
+   "06091",
+   "06103",
+   "06109"
+  ],
+  "wfo": "STO",
+  "reports": []
  },
  {
   "slug": "2026-12-31-winter-storm-warning-los-angeles-oxnard-ca",
@@ -867,8 +1177,20 @@
    "06111"
   ],
   "wfo": "LOX",
-  "reports": [],
-  "read_to": "2027-01-01T01:13:00+00:00"
+  "reports": [
+   {
+    "k": "gust",
+    "t": "2027-01-01T02:56:00",
+    "p": "1 N Camarillo",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 60.0,
+    "est": true,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011113-KLOX-NWUS56-LSRLOX"
+   }
+  ],
+  "read_to": "2027-01-01T11:38:00+00:00"
  },
  {
   "slug": "2026-12-31-winter-storm-warning-reno-nv",
@@ -1217,7 +1539,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612312127-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T01:12:00+00:00"
+  "read_to": "2027-01-01T08:48:00+00:00"
  },
  {
   "slug": "2026-12-31-winter-storm-warning-las-vegas-nv",
@@ -1291,7 +1613,7 @@
   "office": "Los Angeles/Oxnard, CA",
   "start": "2026-12-31T01:56:00-08:00",
   "end": "2027-01-02T09:00:00-08:00",
-  "headline": "HIGH WIND WARNING IN EFFECT FROM 9 PM THIS EVENING TO 9 AM PST SATURDAY",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 3 PM PST FRIDAY",
   "counties": [
    "Antelope Valley",
    "Santa Susana Mountains",
@@ -1678,7 +2000,9 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.003.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.005.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d892599b72a62ef715650e6fef152ea7e11e29b9.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d892599b72a62ef715650e6fef152ea7e11e29b9.002.1"
   ],
   "fips": [
    "06037",
@@ -1686,8 +2010,42 @@
    "06111"
   ],
   "wfo": "LOX",
-  "reports": [],
-  "read_to": "2027-01-01T01:13:00+00:00"
+  "reports": [
+   {
+    "k": "gust",
+    "t": "2027-01-01T03:13:00",
+    "p": "34 S Refugio State Beac",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T02:56:00",
+    "p": "1 N Camarillo",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 60.0,
+    "est": true,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011113-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T03:10:00",
+    "p": "11 SE Lompoc",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 60.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   }
+  ],
+  "read_to": "2027-01-01T11:38:00+00:00"
  },
  {
   "slug": "2026-12-31-high-wind-warning-san-diego-ca",
@@ -2684,7 +3042,7 @@
   ],
   "wfo": "LOX",
   "reports": [],
-  "read_to": "2027-01-01T01:13:00+00:00"
+  "read_to": "2027-01-01T11:38:00+00:00"
  },
  {
   "slug": "2026-12-30-blizzard-warning-hanford-ca",
@@ -2989,7 +3347,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302038-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T01:12:00+00:00"
+  "read_to": "2027-01-01T08:48:00+00:00"
  },
  {
   "slug": "2026-12-30-winter-storm-warning-las-vegas-nv",
@@ -3488,8 +3846,42 @@
    "06111"
   ],
   "wfo": "LOX",
-  "reports": [],
-  "read_to": "2027-01-01T01:13:00+00:00"
+  "reports": [
+   {
+    "k": "gust",
+    "t": "2027-01-01T03:13:00",
+    "p": "34 S Refugio State Beac",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T02:56:00",
+    "p": "1 N Camarillo",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 60.0,
+    "est": true,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011113-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T03:10:00",
+    "p": "11 SE Lompoc",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 60.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   }
+  ],
+  "read_to": "2027-01-01T11:38:00+00:00"
  },
  {
   "slug": "2026-12-29-winter-storm-warning-reno-nv",
@@ -6138,7 +6530,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302038-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T01:12:00+00:00"
+  "read_to": "2027-01-01T08:48:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-sacramento-ca",

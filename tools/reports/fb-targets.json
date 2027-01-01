@@ -590,102 +590,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
   },
   {
-   "town": "New Bedford",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 94958,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=new-bedford-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Fall River",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 88777,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=fall-river-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Taunton",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 56789,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=taunton-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Attleboro",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 44284,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=attleboro-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Easton",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 23459,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=easton-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Mansfield",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 23380,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=mansfield-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Bristol",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 22795,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=bristol-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Norton",
-   "state": "MA",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Bristol",
-   "county_top_gust_mph": 67,
-   "pop": 19808,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=norton-ma&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
    "town": "Bridgeport",
    "state": "CT",
    "sunwise": true,
@@ -912,18 +816,6 @@
    "pop": 26391,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=westport-ct&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Newport",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Newport",
-   "county_top_gust_mph": 61,
-   "pop": 24232,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=newport-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "North Haven",
@@ -1814,18 +1706,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
   },
   {
-   "town": "Providence",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 179207,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=providence-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
    "town": "Elizabeth",
    "state": "NJ",
    "sunwise": true,
@@ -1836,30 +1716,6 @@
    "pop": 129007,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=elizabeth-nj&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Cranston",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 81073,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=cranston-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Pawtucket",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 71591,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=pawtucket-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "Union",
@@ -1886,18 +1742,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
   },
   {
-   "town": "East Providence",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 47408,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=east-providence-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
    "town": "Linden",
    "state": "NJ",
    "sunwise": true,
@@ -1908,42 +1752,6 @@
    "pop": 42021,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=linden-nj&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Woonsocket",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 41475,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=woonsocket-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Cumberland",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 34843,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=cumberland-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "North Providence",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 33835,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=north-providence-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "Westfield",
@@ -1968,18 +1776,6 @@
    "pop": 29508,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=rahway-nj&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Johnston",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 29247,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=johnston-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "Scotch Plains",
@@ -2030,30 +1826,6 @@
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
   },
   {
-   "town": "Smithfield",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 21872,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=smithfield-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
-   "town": "Lincoln",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 21670,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=lincoln-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
-  },
-  {
    "town": "Roselle",
    "state": "NJ",
    "sunwise": true,
@@ -2064,18 +1836,6 @@
    "pop": 21670,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=roselle-nj&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Central Falls",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Providence",
-   "county_top_gust_mph": 55,
-   "pop": 19303,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=central-falls-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "Yonkers",
@@ -2100,18 +1860,6 @@
    "pop": 86764,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=greenburgh-ny&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Warwick",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 51,
-   "pop": 81699,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=warwick-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "New Rochelle",
@@ -2184,18 +1932,6 @@
    "pop": 36672,
    "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=fort-lee-nj&k=storm",
    "page": "https://bedrockroof.com/storms/2026-12-28-high-wind-warning-upton-ny/"
-  },
-  {
-   "town": "Coventry",
-   "state": "RI",
-   "sunwise": true,
-   "event": "High Wind Warning",
-   "ended": "2026-12-25T01:00:00-05:00",
-   "county": "Kent",
-   "county_top_gust_mph": 51,
-   "pop": 35525,
-   "ask": "https://bedrockroof.com/ask/?src=fb-dm&c=coventry-ri&k=storm",
-   "page": "https://bedrockroof.com/storms/2026-12-24-high-wind-warning-boston-norton-ma/"
   },
   {
    "town": "Fair Lawn",
