@@ -88,7 +88,7 @@
   "office": "Tucson, AZ",
   "start": "2027-01-01T16:00:00-07:00",
   "end": "2027-01-02T02:00:00-07:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 4 PM THIS AFTERNOON TO MIDNIGHT MST TONIGHT",
+  "headline": "HIGH WIND WARNING REMAINS IN EFFECT FROM 7 PM THIS EVENING TO 2 AM MST SATURDAY",
   "counties": [
    "Tohono O'odham Nation including Sells",
    "Baboquivari Mountains including Kitt Peak",
@@ -152,7 +152,8 @@
    "04019",
    "04021"
   ],
-  "wfo": "TWC"
+  "wfo": "TWC",
+  "reports": []
  },
  {
   "slug": "2027-01-01-high-wind-warning-phoenix-az",
@@ -299,7 +300,53 @@
    "06065"
   ],
   "wfo": "PSR",
-  "reports": []
+  "reports": [
+   {
+    "k": "gust",
+    "t": "2027-01-01T20:07:00",
+    "p": "3 SE Yuma",
+    "c": "Yuma",
+    "s": "AZ",
+    "v": 70.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020342-KPSR-NWUS55-LSRPSR"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T20:01:00",
+    "p": "11 S Fortuna Foothills",
+    "c": "Yuma",
+    "s": "AZ",
+    "v": 53.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020342-KPSR-NWUS55-LSRPSR"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T20:29:00",
+    "p": "9 SE Martinez Lake",
+    "c": "Yuma",
+    "s": "AZ",
+    "v": 51.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020342-KPSR-NWUS55-LSRPSR"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T20:27:00",
+    "p": "4 S Martinez Lake",
+    "c": "Imperial",
+    "s": "CA",
+    "v": 50.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020342-KPSR-NWUS55-LSRPSR"
+   }
+  ],
+  "read_to": "2027-01-02T05:10:00+00:00"
  },
  {
   "slug": "2027-01-01-winter-storm-warning-sacramento-ca",
@@ -307,7 +354,7 @@
   "office": "Sacramento, CA",
   "start": "2027-01-01T12:08:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "WINTER STORM WATCH IN EFFECT FROM SATURDAY EVENING THROUGH SUNDAY EVENING... ...WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY... ...WINTER STORM WATCH REMAINS IN EFFECT FROM SATURDAY EVENING THROUGH SUNDAY EVENING",
   "counties": [
    "Lassen Volcanic National Park",
    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
@@ -372,16 +419,28 @@
    "06109"
   ],
   "wfo": "STO",
-  "reports": [],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "reports": [
+   {
+    "k": "snow",
+    "t": "2027-01-01T17:30:00",
+    "p": "2 NW Quincy",
+    "c": "Plumas",
+    "s": "CA",
+    "v": 7.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020150-KSTO-NWUS56-LSRSTO"
+   }
+  ],
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2027-01-01-high-wind-warning-los-angeles-oxnard-ca",
   "event": "High Wind Warning",
   "office": "Los Angeles/Oxnard, CA",
   "start": "2027-01-01T05:50:00-08:00",
-  "end": "2027-01-02T09:00:00-08:00",
-  "headline": "HIGH WIND WARNING REMAINS IN EFFECT UNTIL 9 AM PST SATURDAY",
+  "end": "2027-01-02T10:00:00-08:00",
+  "headline": "HIGH WIND WARNING IN EFFECT UNTIL 10 AM PST SATURDAY",
   "counties": [
    "Santa Barbara County Southwestern Coast",
    "Santa Ynez Mountains Western Range",
@@ -764,7 +823,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.001.1"
   ],
   "fips": [
    "06037",
@@ -775,14 +835,91 @@
   "reports": [
    {
     "k": "gust",
-    "t": "2027-01-01T06:55:00",
-    "p": "1 S Palos Verdes Estate",
+    "t": "2027-01-01T07:00:00",
+    "p": "6 NE Pyramid Lake",
     "c": "Los Angeles",
     "s": "CA",
-    "v": 60.0,
+    "v": 66.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011631-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:42:00",
+    "p": "35 S Avalon",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T05:55:00",
+    "p": "5 N San Fernando",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 62.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:30:00",
+    "p": "3 S Oak View",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 56.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:40:00",
+    "p": "6 W Santa Paula",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 45.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T07:09:00",
+    "p": "5 NE Ventura",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 44.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:04:00",
+    "p": "2 E Santa Barbara",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 38.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:10:00",
+    "p": "3 NW Goleta",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 38.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    },
    {
     "k": "damage",
@@ -804,10 +941,76 @@
     "v": null,
     "est": false,
     "x": "Large eucalyptus tree down at Hale Park, likely 60-80 feet tall.",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011812-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T06:53:00",
+    "p": "3 SE San Pedro",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large section of tree snapped and in road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T07:00:00",
+    "p": "1 S Palos Verdes Estate",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "About 7:00 AM PST, Jan 1, 2027, Rancho Palos Verdes near Whites Point. Strong wind gust tumbled patio furniture across the yard. Estimated 60+ mph, not measured. Observer is an airline captain. Tree damage in the neighborhood.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:25:00",
+    "p": "3 SE Monrovia",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:26:00",
+    "p": "3 W San Fernando",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree partially blocking lane.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:39:00",
+    "p": "4 NW Ventura",
+    "c": "Ventura",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branches blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T15:44:00",
+    "p": "3 E Alhambra",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Fallen tree blocking off ramp lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    }
   ],
-  "read_to": "2027-01-01T20:10:00+00:00"
+  "read_to": "2027-01-02T05:34:00+00:00"
  },
  {
   "slug": "2027-01-01-winter-storm-warning-hanford-ca",
@@ -815,7 +1018,7 @@
   "office": "Hanford, CA",
   "start": "2027-01-01T03:14:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
+  "headline": "WINTER STORM WATCH IN EFFECT FROM LATE SATURDAY NIGHT THROUGH LATE SUNDAY NIGHT... ...WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
   "counties": [
    "Yosemite NP outside of the valley",
    "Upper San Joaquin River",
@@ -889,7 +1092,8 @@
   ],
   "ids": [
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69aaa5d73739c66157f0ec6649b25b7eb5a9d839.001.2",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69398b43a1ada4814d6d87e7ba6bdfb49e018eca.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69398b43a1ada4814d6d87e7ba6bdfb49e018eca.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b61b978fbe08762e8a071ea1e0997efda3c426.001.2"
   ],
   "fips": [
    "06019",
@@ -935,7 +1139,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012053-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T20:53:00+00:00"
+  "read_to": "2027-01-02T03:58:00+00:00"
  },
  {
   "slug": "2027-01-01-winter-storm-warning-las-vegas-nv",
@@ -1009,7 +1213,7 @@
   "office": "San Diego, CA",
   "start": "2027-01-01T01:00:00-08:00",
   "end": "2027-01-02T22:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT FROM 1 PM THIS AFTERNOON TO 4 AM PST SATURDAY",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY",
   "counties": [
    "San Bernardino County Mountains",
    "Riverside County Mountains",
@@ -1291,7 +1495,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e5c347ee72b6d18bc3217791962070974c4917a.002.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b43595f7008347c5232015a82ae2510919ce1922.001.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e3da53f7be3de06566cddac9a2ca543c4400038.001.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7644c03fc62b746cffdfd9e5f17b0a1f47c414d.001.1"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7644c03fc62b746cffdfd9e5f17b0a1f47c414d.001.1",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ccbcfdea1bef38a66f2fa9b4217551a1e99b433b.001.1"
   ],
   "fips": [
    "06065",
@@ -1323,7 +1528,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012008-KSGX-NWUS56-LSRSGX"
    }
   ],
-  "read_to": "2027-01-01T20:08:00+00:00"
+  "read_to": "2027-01-02T01:49:00+00:00"
  },
  {
   "slug": "2027-01-01-winter-storm-warning-reno-nv",
@@ -1331,7 +1536,7 @@
   "office": "Reno, NV",
   "start": "2027-01-01T00:19:00-08:00",
   "end": "2027-01-02T04:00:00-08:00",
-  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 PM PST THIS AFTERNOON",
+  "headline": "WINTER STORM WARNING REMAINS IN EFFECT UNTIL 4 AM PST SATURDAY... ...WINTER STORM WATCH REMAINS IN EFFECT FROM SATURDAY EVENING THROUGH SUNDAY EVENING",
   "counties": [
    "Greater Reno-Carson City-Minden Area",
    "Greater Lake Tahoe Area"
@@ -1386,7 +1591,8 @@
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.004.1",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.001.2",
    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.003.1",
-   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.001.2"
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.001.2",
+   "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.003.1"
   ],
   "fips": [
    "06003",
@@ -1809,6 +2015,17 @@
    },
    {
     "k": "snow",
+    "t": "2027-01-01T17:30:00",
+    "p": "2 NW Quincy",
+    "c": "Plumas",
+    "s": "CA",
+    "v": 7.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020150-KSTO-NWUS56-LSRSTO"
+   },
+   {
+    "k": "snow",
     "t": "2027-01-01T07:00:00",
     "p": "5 NE Bucks Lake",
     "c": "Plumas",
@@ -1830,7 +2047,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012027-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2026-12-31-winter-storm-warning-los-angeles-oxnard-ca",
@@ -2196,6 +2413,39 @@
   "reports": [
    {
     "k": "gust",
+    "t": "2027-01-01T04:20:00",
+    "p": "7 SE Acton",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 76.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T07:00:00",
+    "p": "6 NE Pyramid Lake",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 66.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:42:00",
+    "p": "35 S Avalon",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
     "t": "2027-01-01T02:56:00",
     "p": "1 N Camarillo",
     "c": "Ventura",
@@ -2207,17 +2457,94 @@
    },
    {
     "k": "gust",
-    "t": "2027-01-01T06:55:00",
+    "t": "2027-01-01T06:30:00",
+    "p": "3 S Oak View",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 56.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:40:00",
+    "p": "6 W Santa Paula",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 45.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T06:53:00",
+    "p": "3 SE San Pedro",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large section of tree snapped and in road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T07:00:00",
     "p": "1 S Palos Verdes Estate",
     "c": "Los Angeles",
     "s": "CA",
-    "v": 60.0,
+    "v": null,
     "est": false,
-    "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011631-KLOX-NWUS56-LSRLOX"
+    "x": "About 7:00 AM PST, Jan 1, 2027, Rancho Palos Verdes near Whites Point. Strong wind gust tumbled patio furniture across the yard. Estimated 60+ mph, not measured. Observer is an airline captain. Tree damage in the neighborhood.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:25:00",
+    "p": "3 SE Monrovia",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:26:00",
+    "p": "3 W San Fernando",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree partially blocking lane.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:39:00",
+    "p": "4 NW Ventura",
+    "c": "Ventura",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branches blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T15:44:00",
+    "p": "3 E Alhambra",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Fallen tree blocking off ramp lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    }
   ],
-  "read_to": "2027-01-01T20:10:00+00:00"
+  "read_to": "2027-01-02T05:34:00+00:00"
  },
  {
   "slug": "2026-12-31-winter-storm-warning-reno-nv",
@@ -2796,7 +3123,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012027-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2026-12-31-blizzard-warning-hanford-ca",
@@ -3012,7 +3339,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012053-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T20:53:00+00:00"
+  "read_to": "2027-01-02T03:58:00+00:00"
  },
  {
   "slug": "2026-12-31-winter-storm-warning-las-vegas-nv",
@@ -3486,6 +3813,28 @@
   "reports": [
    {
     "k": "gust",
+    "t": "2027-01-01T04:20:00",
+    "p": "7 SE Acton",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 76.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T07:00:00",
+    "p": "6 NE Pyramid Lake",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 66.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
     "t": "2027-01-01T03:13:00",
     "p": "34 S Refugio State Beac",
     "c": "Santa Barbara",
@@ -3494,6 +3843,17 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:42:00",
+    "p": "35 S Avalon",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    },
    {
     "k": "gust",
@@ -3519,14 +3879,36 @@
    },
    {
     "k": "gust",
-    "t": "2027-01-01T06:55:00",
-    "p": "1 S Palos Verdes Estate",
-    "c": "Los Angeles",
+    "t": "2027-01-01T06:30:00",
+    "p": "3 S Oak View",
+    "c": "Ventura",
     "s": "CA",
-    "v": 60.0,
+    "v": 56.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011631-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T04:50:00",
+    "p": "4 N Refugio State Beach",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 48.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:40:00",
+    "p": "6 W Santa Paula",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 45.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    },
    {
     "k": "damage",
@@ -3548,10 +3930,76 @@
     "v": null,
     "est": false,
     "x": "Large eucalyptus tree down at Hale Park, likely 60-80 feet tall.",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011812-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T06:53:00",
+    "p": "3 SE San Pedro",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large section of tree snapped and in road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T07:00:00",
+    "p": "1 S Palos Verdes Estate",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "About 7:00 AM PST, Jan 1, 2027, Rancho Palos Verdes near Whites Point. Strong wind gust tumbled patio furniture across the yard. Estimated 60+ mph, not measured. Observer is an airline captain. Tree damage in the neighborhood.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:25:00",
+    "p": "3 SE Monrovia",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:26:00",
+    "p": "3 W San Fernando",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree partially blocking lane.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:39:00",
+    "p": "4 NW Ventura",
+    "c": "Ventura",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branches blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T15:44:00",
+    "p": "3 E Alhambra",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Fallen tree blocking off ramp lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    }
   ],
-  "read_to": "2027-01-01T20:10:00+00:00"
+  "read_to": "2027-01-02T05:34:00+00:00"
  },
  {
   "slug": "2026-12-31-high-wind-warning-san-diego-ca",
@@ -3661,7 +4109,7 @@
   ],
   "wfo": "SGX",
   "reports": [],
-  "read_to": "2027-01-01T20:08:00+00:00"
+  "read_to": "2027-01-02T01:49:00+00:00"
  },
  {
   "slug": "2026-12-30-blizzard-warning-sacramento-ca",
@@ -3893,7 +4341,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2026-12-30-winter-storm-warning-reno-nv",
@@ -4412,7 +4860,7 @@
   ],
   "wfo": "SGX",
   "reports": [],
-  "read_to": "2027-01-01T20:08:00+00:00"
+  "read_to": "2027-01-02T01:49:00+00:00"
  },
  {
   "slug": "2026-12-30-high-wind-warning-los-angeles-oxnard-ca",
@@ -4834,7 +5282,7 @@
   ],
   "wfo": "LOX",
   "reports": [],
-  "read_to": "2027-01-01T20:10:00+00:00"
+  "read_to": "2027-01-02T05:34:00+00:00"
  },
  {
   "slug": "2026-12-30-blizzard-warning-hanford-ca",
@@ -5172,7 +5620,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012053-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T20:53:00+00:00"
+  "read_to": "2027-01-02T03:58:00+00:00"
  },
  {
   "slug": "2026-12-30-winter-storm-warning-las-vegas-nv",
@@ -5674,6 +6122,28 @@
   "reports": [
    {
     "k": "gust",
+    "t": "2027-01-01T04:20:00",
+    "p": "7 SE Acton",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 76.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T07:00:00",
+    "p": "6 NE Pyramid Lake",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 66.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
     "t": "2027-01-01T03:13:00",
     "p": "34 S Refugio State Beac",
     "c": "Santa Barbara",
@@ -5682,6 +6152,17 @@
     "est": false,
     "x": "",
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011138-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:42:00",
+    "p": "35 S Avalon",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": 63.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    },
    {
     "k": "gust",
@@ -5707,14 +6188,36 @@
    },
    {
     "k": "gust",
-    "t": "2027-01-01T06:55:00",
-    "p": "1 S Palos Verdes Estate",
-    "c": "Los Angeles",
+    "t": "2027-01-01T06:30:00",
+    "p": "3 S Oak View",
+    "c": "Ventura",
     "s": "CA",
-    "v": 60.0,
+    "v": 56.0,
     "est": false,
     "x": "",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011631-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T04:50:00",
+    "p": "4 N Refugio State Beach",
+    "c": "Santa Barbara",
+    "s": "CA",
+    "v": 48.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "gust",
+    "t": "2027-01-01T06:40:00",
+    "p": "6 W Santa Paula",
+    "c": "Ventura",
+    "s": "CA",
+    "v": 45.0,
+    "est": false,
+    "x": "",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    },
    {
     "k": "damage",
@@ -5736,10 +6239,87 @@
     "v": null,
     "est": false,
     "x": "Large eucalyptus tree down at Hale Park, likely 60-80 feet tall.",
-    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701011812-KLOX-NWUS56-LSRLOX"
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T06:53:00",
+    "p": "3 SE San Pedro",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large section of tree snapped and in road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T07:00:00",
+    "p": "1 S Palos Verdes Estate",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "About 7:00 AM PST, Jan 1, 2027, Rancho Palos Verdes near Whites Point. Strong wind gust tumbled patio furniture across the yard. Estimated 60+ mph, not measured. Observer is an airline captain. Tree damage in the neighborhood.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T10:50:00",
+    "p": "2 NE Templeton",
+    "c": "San Luis Obispo",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Large tree down blocking entire road.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020205-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:25:00",
+    "p": "3 SE Monrovia",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:26:00",
+    "p": "3 W San Fernando",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Downed tree partially blocking lane.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T14:39:00",
+    "p": "4 NW Ventura",
+    "c": "Ventura",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Tree branches blocking off ramp.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
+   },
+   {
+    "k": "damage",
+    "t": "2027-01-01T15:44:00",
+    "p": "3 E Alhambra",
+    "c": "Los Angeles",
+    "s": "CA",
+    "v": null,
+    "est": false,
+    "x": "Fallen tree blocking off ramp lanes.",
+    "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701020424-KLOX-NWUS56-LSRLOX"
    }
   ],
-  "read_to": "2027-01-01T20:10:00+00:00"
+  "read_to": "2027-01-02T05:34:00+00:00"
  },
  {
   "slug": "2026-12-29-winter-storm-warning-reno-nv",
@@ -7042,7 +7622,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612300833-KMTR-NWUS56-LSRMTR"
    }
   ],
-  "read_to": "2027-01-01T21:36:00+00:00"
+  "read_to": "2027-01-01T22:20:00+00:00"
  },
  {
   "slug": "2026-12-29-high-wind-warning-sacramento-ca",
@@ -7789,7 +8369,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612302358-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-reno-nv",
@@ -8509,7 +9089,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202701012053-KHNX-NWUS56-LSRHNX"
    }
   ],
-  "read_to": "2027-01-01T20:53:00+00:00"
+  "read_to": "2027-01-02T03:58:00+00:00"
  },
  {
   "slug": "2026-12-29-blizzard-warning-sacramento-ca",
@@ -8919,7 +9499,7 @@
     "src": "https://mesonet.agron.iastate.edu/p.php?pid=202612311541-KSTO-NWUS56-LSRSTO"
    }
   ],
-  "read_to": "2027-01-01T21:33:00+00:00"
+  "read_to": "2027-01-02T01:50:00+00:00"
  },
  {
   "slug": "2026-12-28-high-wind-warning-boston-norton-ma",
