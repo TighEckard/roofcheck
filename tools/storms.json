@@ -1,5 +1,55 @@
 [
  {
+  "date": "2027-01-01",
+  "n": "Santa Barbara",
+  "st": "CA",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 70,
+  "wind_n": 2,
+  "places": [
+   "5 N Santa Barbara (Santa Barbara County)",
+   "1 W Montecito (Santa Barbara County)"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "n": "Goleta",
+  "st": "CA",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 72,
+  "wind_n": 1,
+  "places": [
+   "6 Nw Goleta (Santa Barbara County)"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "n": "Chino",
+  "st": "CA",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 74,
+  "wind_n": 1,
+  "places": [
+   "6 S Chino (San Bernardino County)"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "n": "Yuma",
+  "st": "AZ",
+  "hail_max": 0,
+  "hail_n": 0,
+  "wind_max": 70,
+  "wind_n": 2,
+  "places": [
+   "3 Se Yuma (Yuma County)",
+   "7 Se Yuma (Yuma County)"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "n": "Lubbock",
   "st": "TX",
